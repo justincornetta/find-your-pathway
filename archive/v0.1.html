@@ -1,0 +1,1116 @@
+<title>Find Your Pathway</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: one working column; a 3-step flow (where am I → map & education → library) over one shared, growing library. IPN journey colors carry the four need-states. */
+:root{
+  --bg:#f5f4fa; --surface:#ffffff; --ink:#1b1840; --muted:#5c5878; --line:#e2dff0; --brand:#2a1f78; --accent:#5b3fc4;
+  --s1:#6a4cd0; --s1-soft:#eee9fb; --s2:#b8460f; --s2-soft:#fde9df; --s3:#11796a; --s3-soft:#e0f3ee; --s4:#9a2c6c; --s4-soft:#f7e5ef;
+  --perk:#8a5a00; --perk-soft:#fdf3df; --warn:#9a4b1a; --warn-soft:#fbeadf; --focus:#5b3fc4;
+  --f-display:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --f-body:"Public Sans","Helvetica Neue",Arial,system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --r:10px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#110f20; --surface:#1a1730; --ink:#ecebf7; --muted:#a6a2c4; --line:#2e2a4c; --brand:#c9c3ff; --accent:#a592f5;
+  --s1:#ab98f6; --s1-soft:#2a2350; --s2:#ff9d6e; --s2-soft:#3d2216; --s3:#55c8ac; --s3-soft:#11342e; --s4:#ec93c6; --s4-soft:#3a1a2f;
+  --perk:#f2c46b; --perk-soft:#3a2c12; --warn:#f2a679; --warn-soft:#3b2218; --focus:#a592f5; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#110f20; --surface:#1a1730; --ink:#ecebf7; --muted:#a6a2c4; --line:#2e2a4c; --brand:#c9c3ff; --accent:#a592f5;
+  --s1:#ab98f6; --s1-soft:#2a2350; --s2:#ff9d6e; --s2-soft:#3d2216; --s3:#55c8ac; --s3-soft:#11342e; --s4:#ec93c6; --s4-soft:#3a1a2f;
+  --perk:#f2c46b; --perk-soft:#3a2c12; --warn:#f2a679; --warn-soft:#3b2218; --focus:#a592f5; color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(28px,5vw,40px);font-weight:700;color:var(--brand);letter-spacing:-.01em}
+h2{font-size:22px;font-weight:700}
+h3{font-size:17px;font-weight:700}
+p{margin:0}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.eyebrow{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.muted{color:var(--muted)} .small{font-size:13px}
+.tag{font-family:var(--f-mono);font-size:11px;letter-spacing:.04em;padding:3px 8px;border-radius:99px;background:var(--s2-soft);color:var(--s2);white-space:nowrap}
+
+header.top{display:grid;gap:10px;margin-bottom:18px}
+.top .lede{max-width:66ch;color:var(--muted)}
+.toprow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.regionbar{display:grid;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:10px 14px;margin-bottom:18px}
+.barrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.barrow label{min-width:140px}
+.planbox{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:8px}
+.planbox ul{margin:0;padding-left:18px;display:grid;gap:3px;font-size:13.5px}
+.stale{font-size:12px;color:var(--warn);font-weight:600}
+.bars{display:grid;gap:5px}
+.barline{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) 36px;gap:8px;align-items:center;font-size:13px}
+.barline .bt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.barline .track{height:8px;background:var(--bg);border-radius:99px;overflow:hidden}
+.barline .fill{height:100%;background:var(--accent);border-radius:99px}
+.barline .num{font-family:var(--f-mono);font-variant-numeric:tabular-nums;text-align:right;color:var(--muted)}
+.insgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.regionbar label{font-weight:600;font-size:14px}
+.regionbar select{width:auto;min-width:200px}
+.regionbar .hint{font-size:13px;color:var(--muted);flex:1 1 260px;min-width:0}
+
+.journey{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:22px}
+.jstep{padding:10px 12px;border-radius:8px;min-width:0}
+.jstep b{display:block;font-family:var(--f-display);font-size:15px}
+.jstep span{font-size:12.5px;color:var(--muted)}
+.st1{background:var(--s1-soft)} .st1 b{color:var(--s1)}
+.st2{background:var(--s2-soft)} .st2 b{color:var(--s2)}
+.st3{background:var(--s3-soft)} .st3 b{color:var(--s3)}
+.st4{background:var(--s4-soft)} .st4 b{color:var(--s4)}
+@media (max-width:640px){.journey{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+nav.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:24px;overflow-x:auto}
+nav.tabs button{font:600 14px var(--f-body);color:var(--muted);background:none;border:0;border-bottom:3px solid transparent;padding:10px 12px;cursor:pointer;white-space:nowrap}
+nav.tabs button .vl{font-family:var(--f-mono);font-size:11px;line-height:1;margin-right:6px;display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;border:1px solid currentColor;vertical-align:middle}
+nav.tabs button .vl svg{display:block}
+nav.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.panel-intro{display:grid;gap:6px;margin-bottom:20px;max-width:70ch}
+.seg{display:inline-flex;gap:2px;padding:3px;background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-bottom:18px;flex-wrap:wrap}
+.seg button{font:600 13.5px var(--f-body);border:0;background:none;color:var(--muted);padding:7px 14px;border-radius:7px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--surface)}
+
+.btn{font:600 14px var(--f-body);border-radius:8px;padding:9px 14px;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.btn.sm{font-size:12.5px;padding:5px 10px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.linkbtn{background:none;border:0;padding:0;color:var(--accent);font:600 13px var(--f-body);cursor:pointer;text-decoration:underline}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.c1{background:var(--s1-soft);color:var(--s1)} .c2{background:var(--s2-soft);color:var(--s2)} .c3{background:var(--s3-soft);color:var(--s3)} .c4{background:var(--s4-soft);color:var(--s4)}
+.cx{background:var(--bg);color:var(--muted);border:1px solid var(--line)}
+.flag{font-size:12px;color:var(--warn);background:var(--warn-soft);border-radius:6px;padding:4px 8px}
+.perkline{font-size:13px;color:var(--perk);background:var(--perk-soft);border-radius:6px;padding:6px 9px}
+
+/* step 1 */
+.quiz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;align-items:start}
+@media (max-width:860px){.quiz{grid-template-columns:1fr}}
+.q{display:grid;gap:10px;margin-bottom:22px}
+.q legend{font-family:var(--f-display);font-weight:700;font-size:16px;margin-bottom:8px;padding:0}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.opts{display:grid;gap:6px}
+.opts.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:480px){.opts.two{grid-template-columns:1fr}}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);cursor:pointer;font-size:14px}
+.opt input{margin-top:4px;accent-color:var(--accent)}
+.opt:has(input:checked){border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.result{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:grid;gap:16px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px)}
+@media (max-width:860px){.result{position:static}}
+.who{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.steps{display:grid;gap:10px}
+.step{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:baseline}
+.step .k{font-family:var(--f-mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.obstacle{border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:12px 14px;display:grid;gap:8px;background:var(--bg)}
+.reslist{display:grid;gap:8px}
+.res-mini{font-size:14px;min-width:0}
+.res-mini a,.res-mini b{font-weight:600}
+.note{font-size:13px;background:var(--bg);border-radius:8px;padding:10px 12px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+
+/* step 2 */
+.mapwrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+table.map{border-collapse:collapse;width:100%;min-width:760px}
+.map th,.map td{border-bottom:1px solid var(--line);padding:0;text-align:left;vertical-align:top}
+.map thead th{padding:12px;font-family:var(--f-display);font-size:14px}
+.map thead th small{display:block;font-family:var(--f-body);font-weight:400;color:var(--muted);font-size:12px}
+.map tbody th{padding:12px;font-family:var(--f-display);font-size:14px;width:170px;background:var(--bg)}
+.map tbody th small{display:block;font-family:var(--f-body);font-weight:400;color:var(--muted);font-size:12px;margin-top:2px}
+.cell{display:block;width:100%;text-align:left;background:none;border:0;padding:12px;font:13px/1.45 var(--f-body);color:var(--ink);cursor:pointer;min-height:84px}
+.cell:hover{background:var(--bg)}
+.cell[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--accent);background:var(--bg)}
+.cell .n{font-family:var(--f-mono);font-size:11px;color:var(--muted);display:block;margin-top:6px}
+.cell .n.zero{color:var(--warn)}
+.detail{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:grid;gap:14px}
+.detail .row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px}
+@media (max-width:600px){.detail .row{grid-template-columns:1fr;gap:2px}}
+.rules{margin-top:22px;display:grid;gap:10px}
+.rulegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.rule{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px;display:grid;gap:6px;min-width:0;align-content:start}
+.rule.empty{border-style:dashed}
+
+/* education */
+.edu{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:22px;align-items:start}
+@media (max-width:820px){.edu{grid-template-columns:1fr}}
+.outcomes{display:grid;gap:14px}
+.ogroup{display:grid;gap:4px}
+.obtn{text-align:left;font:500 14px var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 11px;cursor:pointer}
+.obtn[aria-pressed="true"]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);font-weight:600}
+.ladder{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:grid;gap:16px;min-width:0}
+.rungs{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.rung{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;position:relative;padding-bottom:16px}
+.rung:last-child{padding-bottom:0}
+.rung .dot{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font:600 12px var(--f-mono);background:var(--s2-soft);color:var(--s2);position:relative;z-index:1}
+.rung:not(:last-child)::before{content:"";position:absolute;left:13px;top:28px;bottom:0;width:2px;background:var(--line)}
+.rung .lbl{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:2px}
+.rungd{margin:6px 0 0;padding-left:18px;display:grid;gap:4px;font-size:14px;color:var(--muted)}
+
+/* step 3 */
+.filters{display:grid;gap:12px;margin-bottom:18px}
+.fgroup{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.fgroup .eyebrow{width:84px}
+.fbtn{font:500 13px var(--f-body);padding:5px 11px;border-radius:99px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.fbtn[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.search{font:14px var(--f-body);padding:9px 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);width:100%;max-width:360px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:grid;gap:8px;align-content:start;min-width:0}
+.card.perk{border-left:4px solid var(--perk)}
+.meta{display:flex;flex-wrap:wrap;gap:5px}
+.card .foot{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:8px;margin-top:2px}
+.count{font-family:var(--f-mono);font-size:12px;color:var(--muted);margin-bottom:10px;display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.groupnav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.groupnav a{font-size:12.5px;text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--ink);background:var(--surface)}
+.group{display:grid;gap:10px;margin-bottom:26px;scroll-margin-top:16px}
+.grouphead{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:6px}
+.grouphead p{font-size:13px;color:var(--muted);flex:1 1 260px}
+.emptystate{background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:22px;display:grid;gap:8px}
+.benefits-intro{display:grid;gap:6px;margin-bottom:16px;max-width:70ch}
+
+/* step 4 */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-bottom:28px}
+@media (max-width:760px){.two{grid-template-columns:1fr}}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:grid;gap:10px;align-content:start;min-width:0}
+.box ol,.box ul{margin:0;padding-left:20px;display:grid;gap:6px}
+form.f{display:grid;gap:14px}
+.l{font-weight:600;font-size:14px;display:block;margin-bottom:6px}
+.checks{display:flex;flex-wrap:wrap;gap:6px}
+.checks label{display:inline-flex;gap:6px;align-items:center;font-size:13px;border:1px solid var(--line);border-radius:99px;padding:4px 10px;cursor:pointer;background:var(--surface)}
+.checks input{accent-color:var(--accent)}
+.checks label:has(input:checked){border-color:var(--accent);color:var(--accent)}
+.scale{display:flex;gap:6px;flex-wrap:wrap}
+.scale label{display:inline-flex;align-items:center;justify-content:center;width:40px;height:36px;border:1px solid var(--line);border-radius:8px;cursor:pointer;font-family:var(--f-mono);background:var(--surface)}
+.scale input{position:absolute;opacity:0;pointer-events:none}
+.scale label:has(input:checked){background:var(--accent);color:var(--surface);border-color:var(--accent)}
+.scale label:has(input:focus-visible){outline:2px solid var(--focus);outline-offset:2px}
+input[type=text],input[type=url],select,textarea{font:14px var(--f-body);padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);width:100%}
+textarea{min-height:76px;resize:vertical}
+.hintline{font-size:12.5px;color:var(--muted);margin-top:4px}
+.status{font-size:13px;color:var(--muted);min-height:1.2em}
+.feed{display:grid;gap:8px;max-height:380px;overflow:auto}
+.feeditem{font-size:13.5px;border-left:3px solid var(--line);padding:2px 0 2px 10px;display:grid;gap:4px}
+.scores{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.scorebox{background:var(--bg);border-radius:8px;padding:10px 12px}
+.scorebox b{display:block;font-family:var(--f-mono);font-variant-numeric:tabular-nums;font-size:18px}
+footer{margin-top:40px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;display:grid;gap:4px}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="toprow"><span class="eyebrow">Intercollegiate Psychedelics Network · Community</span><span class="tag">v0.1 · team testing</span></div>
+    <h1>Find Your Pathway</h1>
+    <p class="lede">A growing guide to careers in psychedelics, wherever you are in the world. Find where you are on the journey, see the routes and education open to you, and reach credible programs, people, and IPN member benefits.</p>
+  </header>
+
+  <div class="regionbar">
+    <div class="barrow">
+      <label for="region">Showing resources for</label>
+      <select id="region"></select>
+      <span class="hint">Rules and access differ between countries. Global and online resources always show.</span>
+    </div>
+    <div class="barrow notranslate">
+      <label for="lang">Language</label>
+      <select id="lang"></select>
+      <input type="text" id="lang-other" maxlength="40" placeholder="Type a language" hidden>
+      <button class="btn sm" type="button" id="lang-go" hidden>Translate</button>
+      <span class="hint" id="lang-status"></span>
+    </div>
+  </div>
+
+  <div class="journey" aria-label="The four need-states">
+    <div class="jstep st1"><b>Curious Explorer</b><span>Testing whether the field fits</span></div>
+    <div class="jstep st2"><b>Pathway Seeker</b><span>Wants in; still choosing how</span></div>
+    <div class="jstep st3"><b>Emerging Specialist</b><span>Building targeted experience</span></div>
+    <div class="jstep st4"><b>Professional in Psychedelics</b><span>Peers, collaboration, giving back</span></div>
+  </div>
+
+  <nav class="tabs" role="tablist" aria-label="Find Your Pathway sections">
+    <button role="tab" id="tab-a" aria-controls="p-a" aria-selected="true"><span class="vl">1</span>Where am I?</button>
+    <button role="tab" id="tab-b" aria-controls="p-b" aria-selected="false"><span class="vl">2</span>Pathways &amp; education</button>
+    <button role="tab" id="tab-c" aria-controls="p-c" aria-selected="false"><span class="vl">3</span>Resource library</button>
+    <button role="tab" id="tab-d" aria-controls="p-d" aria-selected="false"><span class="vl" aria-hidden="true"><svg width="8" height="8" viewBox="0 0 8 8"><path d="M4 0.5v7M0.5 4h7" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg></span>Contribute</button>
+  </nav>
+
+  <!-- 1 -->
+  <section id="p-a" role="tabpanel" aria-labelledby="tab-a">
+    <div class="panel-intro">
+      <h2>Where am I right now?</h2>
+      <p class="muted">Five quick questions. You'll get a short plan built around what's in your way: a first move, one thing to learn, and one place to connect. Then see your square on the map, the education behind it, or every matching resource.</p>
+    </div>
+    <div class="quiz">
+      <form id="quiz" onsubmit="return false">
+        <fieldset class="q"><legend>1. Which sounds most like you?</legend><div class="opts" id="q-state"></div></fieldset>
+        <fieldset class="q"><legend>2. Which area pulls at you most?</legend><div class="opts" id="q-lane"></div></fieldset>
+        <fieldset class="q"><legend>3. Where are you in your education or career?</legend><div class="opts" id="q-stage"></div></fieldset>
+        <fieldset class="q"><legend>4. What's getting in the way most?</legend><div class="opts" id="q-barrier"></div></fieldset>
+        <fieldset class="q"><legend>5. Where are you based?</legend><div class="opts two" id="q-region"></div></fieldset>
+      </form>
+      <aside class="result" id="result" aria-live="polite"></aside>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="p-b" role="tabpanel" aria-labelledby="tab-b" hidden>
+    <div class="seg" role="group" aria-label="View">
+      <button type="button" id="v-map" aria-pressed="true">Career map</button>
+      <button type="button" id="v-edu" aria-pressed="false">Education routes</button>
+    </div>
+    <div id="view-map">
+      <div class="panel-intro">
+        <h2>The pathway map</h2>
+        <p class="muted">Many routes, one coordinated journey. Rows are fields, columns are need-states. Select a square to see what that stage looks like, the next credible step, and the resources available in your region.</p>
+      </div>
+      <div class="mapwrap"><table class="map" id="map"></table></div>
+      <div class="detail" id="detail" aria-live="polite"></div>
+      <div class="rules">
+        <h2>How access differs by region</h2>
+        <p class="muted small">Legal status changes quickly. Each note shows when we last checked it and where it comes from. Not legal or clinical advice.</p>
+        <div class="rulegrid" id="rules"></div>
+      </div>
+    </div>
+    <div id="view-edu" hidden>
+      <div class="panel-intro">
+        <h2>Education routes</h2>
+        <p class="muted">Start from the work you want to do and see the education behind it, in four steps: undergraduate study, a graduate or professional degree, licensure or certification, and psychedelic-specific training and experience. Each step explains what to choose and what to do while you're there.</p>
+      </div>
+      <div class="edu">
+        <div class="outcomes" id="outcomes"></div>
+        <div class="ladder" id="ladder" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="p-c" role="tabpanel" aria-labelledby="tab-c" hidden>
+    <div class="seg" role="group" aria-label="Library view">
+      <button type="button" id="l-lib" aria-pressed="true">Resource library</button>
+      <button type="button" id="l-ben" aria-pressed="false">IPN programs &amp; member benefits</button>
+    </div>
+    <div id="lib-view">
+      <div class="panel-intro">
+        <p class="muted">Programs, degrees, licenses, research centers, and communities across the field. Each entry says who runs it, why we trust it, and when it was last checked. The library grows as members, partners, and the team add to it.</p>
+      </div>
+      <div class="filters">
+        <input class="search" id="search" type="search" placeholder="Search programs, organizations, countries" aria-label="Search the library">
+        <div class="fgroup" id="f-stage"><span class="eyebrow">Stage</span></div>
+        <div class="fgroup" id="f-lane"><span class="eyebrow">Field</span></div>
+        <div class="fgroup" id="f-type"><span class="eyebrow">Type</span></div>
+        <div class="fgroup" id="f-topic"><span class="eyebrow">Focus</span></div>
+        <div class="fgroup" id="f-group"><span class="eyebrow">Group by</span></div>
+      </div>
+      <div class="count"><span id="count"></span><span><button class="linkbtn" id="go-suggest" type="button">Suggest a resource</button> · <button class="linkbtn" id="go-become" type="button">List your organization</button></span></div>
+      <div class="groupnav" id="groupnav"></div>
+      <div id="cards"></div>
+    </div>
+    <div id="ben-view" hidden>
+      <div class="benefits-intro">
+        <h2>IPN programs &amp; member benefits</h2>
+        <p class="muted">What IPN runs itself, and the discounts and access our partners offer members. Codes and sign-up links live in the IPN member portal.</p>
+      </div>
+      <div id="benefits"></div>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="p-d" role="tabpanel" aria-labelledby="tab-d" hidden>
+    <div class="panel-intro">
+      <h2>Help this grow</h2>
+      <p class="muted">Suggest a resource you trust, or, if you represent an organization, ask to be listed or to partner with IPN. Everything is reviewed by the IPN Community team before it appears in the library.</p>
+    </div>
+
+    <div class="box" id="insights" hidden style="margin-bottom:24px">
+      <h3>Usage insights <span class="chip cx" id="ins-n">0 sessions</span></h3>
+      <p class="small muted">Visible to editors only. Anonymous counts per browser session: no names or accounts are stored. Use these to see which need-states, barriers, regions, routes, and resources members actually use.</p>
+      <div class="insgrid" id="ins-grid"></div>
+    </div>
+
+    <div class="box" id="review" hidden style="margin-bottom:24px">
+      <h3>Review queue <span class="chip cx" id="review-n">0</span></h3>
+      <p class="small muted">Visible to editors only. Approving a suggestion adds it to the library with today's checked date. Organization requests stay here until someone follows up.</p>
+      <div class="feed" id="review-list"></div>
+    </div>
+
+    <div class="seg" role="group" aria-label="Contribution type">
+      <button type="button" id="c-suggest" aria-pressed="true">Suggest a resource</button>
+      <button type="button" id="c-become" aria-pressed="false">Become a resource (organizations)</button>
+    </div>
+
+    <div class="two">
+      <div class="box" id="suggest-box">
+        <h3>Suggest a resource</h3>
+        <p class="small muted">For members who know a program, community, or opportunity others should see.</p>
+        <form class="f" id="sg">
+          <div><label class="l" for="sg-name">Name</label><input type="text" id="sg-name" maxlength="140" required></div>
+          <div><label class="l" for="sg-org">Who runs it</label><input type="text" id="sg-org" maxlength="140"></div>
+          <div><label class="l" for="sg-url">Link</label><input type="url" id="sg-url" maxlength="400" placeholder="https://"></div>
+          <div><label class="l" for="sg-type">Type</label><select id="sg-type"></select></div>
+          <div><span class="l">Region</span><div class="checks" id="sg-regions"></div></div>
+          <div><label class="l" for="sg-country">Country or city (optional)</label><input type="text" id="sg-country" maxlength="80"></div>
+          <div><span class="l">Stages it helps</span><div class="checks" id="sg-stages"></div></div>
+          <div><span class="l">Fields</span><div class="checks" id="sg-lanes"></div></div>
+          <div><label class="l" for="sg-desc">What it offers</label><textarea id="sg-desc" maxlength="600"></textarea></div>
+          <div><label class="l" for="sg-why">Why it's credible</label><textarea id="sg-why" maxlength="400" placeholder="Who runs it, how long it has existed, accreditation, your own experience"></textarea></div>
+          <div class="checks"><label><input type="checkbox" id="sg-isperk"> IPN partnership or member discount</label></div>
+          <div id="sg-perkwrap" hidden><label class="l" for="sg-perk">Member benefit and how to claim it</label><input type="text" id="sg-perk" maxlength="200"></div>
+          <div class="actions" style="align-items:center"><button class="btn primary" id="sg-send" type="submit">Send suggestion</button><span class="status" id="sg-status"></span></div>
+        </form>
+      </div>
+
+      <div class="box" id="become-box" hidden>
+        <h3>Become a resource</h3>
+        <p class="small muted">For universities, nonprofits, training providers, research teams, and companies that want to reach IPN's global member community.</p>
+        <form class="f" id="bc">
+          <div><label class="l" for="bc-org">Organization</label><input type="text" id="bc-org" maxlength="140" required></div>
+          <div><label class="l" for="bc-url">Website</label><input type="url" id="bc-url" maxlength="400" placeholder="https://"></div>
+          <div><label class="l" for="bc-kind">Organization type</label><select id="bc-kind"><option>University or college</option><option>Nonprofit or charity</option><option>Training provider</option><option>Research team or lab</option><option>Company</option><option>Government or public body</option><option>Other</option></select></div>
+          <div><span class="l">Where you operate</span><div class="checks" id="bc-regions"></div></div>
+          <div><span class="l">Who you serve</span><div class="checks" id="bc-stages"></div></div>
+          <div><span class="l">What you'd like to do with IPN</span><div class="checks" id="bc-wants"></div></div>
+          <div><label class="l" for="bc-offer">What you offer members</label><textarea id="bc-offer" maxlength="800" placeholder="Programs, eligibility, cost, scholarships, and anything specific to students or early-career professionals"></textarea></div>
+          <div><label class="l" for="bc-contact">Organization contact</label><input type="text" id="bc-contact" maxlength="160" placeholder="A shared inbox or partnerships page"><p class="hintline">Use a general organizational address, not a personal one. During the pilot, requests are visible to signed-in IPN members as well as the review team.</p></div>
+          <div class="actions" style="align-items:center"><button class="btn primary" id="bc-send" type="submit">Send request</button><span class="status" id="bc-status"></span></div>
+        </form>
+      </div>
+
+      <div class="box">
+        <h3>Was this useful?</h3>
+        <form class="f" id="fb">
+          <div><label class="l" for="fb-part">Which part are you rating?</label>
+            <select id="fb-part"><option value="all">The whole resource</option><option value="A">1 · Where am I?</option><option value="B">2 · Pathways &amp; education</option><option value="C">3 · Resource library</option></select></div>
+          <div><span class="l">It showed me where I am (1 = not at all, 5 = clearly)</span><div class="scale" id="fb-where"></div></div>
+          <div><span class="l">It gave me a next step I would actually take</span><div class="scale" id="fb-next"></div></div>
+          <div><label class="l" for="fb-who">You are…</label>
+            <select id="fb-who"><option>IPN team member</option><option>IPN member: student</option><option>IPN member: professional</option><option>Partner organization</option><option>Other</option></select></div>
+          <div><label class="l" for="fb-comment">What worked, what was missing?</label><textarea id="fb-comment" maxlength="1200"></textarea></div>
+          <div class="actions" style="align-items:center"><button class="btn primary" id="fb-send" type="submit">Send feedback</button><span class="status" id="fb-status"></span></div>
+        </form>
+        <div class="scores" id="scores"></div>
+        <div class="feed" id="comments"></div>
+      </div>
+    </div>
+
+    <div class="two">
+      <div class="box">
+        <h3>What counts as a credible source</h3>
+        <ol class="small">
+          <li>Run by an accredited university, a government agency, an established nonprofit or charity with public leadership, or an IPN partner.</li>
+          <li>States prerequisites, cost, and format openly, or the entry says it doesn't.</li>
+          <li>Makes no unsupported clinical or legal claims.</li>
+          <li>Checked by an IPN reviewer within the last six months; the date shows on the entry.</li>
+          <li>Partnerships and discounts are labeled as member benefits, so a perk never reads as an endorsement.</li>
+          <li>Local and cultural communities: active within the last 12 months, a public events page, a stated safety or harm-reduction stance, and no selling, providing, or brokering access to substances.</li>
+        </ol>
+      </div>
+      <div class="box">
+        <h3>How it stays current</h3>
+        <ol class="small">
+          <li>The Community Resources Coordinator owns the library and the review queue.</li>
+          <li>Entries older than six months get re-checked in a quarterly sweep.</li>
+          <li>Members flag outdated entries from the entry itself.</li>
+          <li>Regional volunteers keep their region's entries and access notes accurate.</li>
+          <li>New partnerships and member discounts are added the week they're signed.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Model and evidence: IPN Business Model 2026, Executive Summary and Personas tabs. Need-states are overlapping planning tools, not fixed identities.</span>
+    <span>Library, education routes, and regional notes checked October 14, 2026. Education routes are typical paths, not admissions or licensing advice; requirements vary by state, country, and institution. Nothing here is clinical or legal advice.</span>
+  </footer>
+</div>
+
+<script>
+const STATES=[
+ {id:1,name:"Curious Explorer",short:"Explore",line:"I'm interested in psychedelics and want to see whether the field fits me."},
+ {id:2,name:"Pathway Seeker",short:"Choose",line:"I want to work in this field but I'm still figuring out which role or path."},
+ {id:3,name:"Emerging Specialist",short:"Build",line:"I've picked a direction and I'm building the experience and credentials to advance."},
+ {id:4,name:"Professional in Psychedelics",short:"Contribute",line:"I already work in the field and want peers, collaborators, and ways to give back."}];
+const LANES=[
+ {id:"research",name:"Research",sub:"Most common in member data"},
+ {id:"clinical",name:"Clinical & mental health",sub:"Most common in member data"},
+ {id:"support",name:"Facilitation & peer support",sub:"Harm reduction, integration, licensed facilitation"},
+ {id:"business",name:"Business & operations",sub:"Industry, startups, services"},
+ {id:"policy",name:"Policy, law & ethics",sub:"Law, advocacy, equity, ethics"}];
+const REGIONS=[
+ {id:"global",name:"Global / online"},{id:"na",name:"North America"},{id:"eu",name:"Europe & UK"},{id:"latam",name:"Central America & Caribbean"},{id:"sam",name:"South America"},
+ {id:"oce",name:"Oceania"},{id:"asia",name:"Asia"},{id:"afme",name:"Africa & Middle East"}];
+const CAREER=[
+ {id:"ug",name:"Undergraduate",note:"At your stage, near-peers and a first small project matter more than credentials. Start with something you can finish this term."},
+ {id:"grad",name:"Graduate or professional-degree student",note:"Your program may not offer psychedelic-specific mentors. Look across institutions and countries; a mentor outside your school is normal in this field."},
+ {id:"adj",name:"Professional in another field",note:"Your existing skills transfer. Lead with them and look for applied entry points rather than starting over."},
+ {id:"inf",name:"Already working in psychedelics",note:"You can be both a learner and a resource. IPN members at earlier stages are looking for people like you."}];
+const LIB_TYPES=[
+ {id:"Degree program",label:"Degree programs",about:"Accredited undergraduate and graduate study with a psychedelic focus."},
+ {id:"Training",label:"Certificates & training",about:"Shorter professional programs, usually for people already in a field."},
+ {id:"Licensure",label:"Licensure & regulation",about:"Official rules and licenses that decide who may practice where."},
+ {id:"Research center",label:"Research centers",about:"Academic teams running studies; useful for roles, mentors, and reading."},
+ {id:"Learn",label:"Learn",about:"Free or low-cost places to build field literacy."},
+ {id:"Opportunities",label:"Opportunities",about:"Jobs, trials, and industry intelligence for finding openings."},
+ {id:"Local community",label:"Local & cultural communities",about:"Psychedelic societies, meetups, integration circles, harm-reduction groups, and cultural events that bring people together locally and online. Listed for connection, education, and safety; a listing is not an endorsement, and none of these groups should sell or provide substances."},
+ {id:"Community",label:"Professional & academic networks",about:"Mentoring networks, professional societies, and advocacy organizations."},
+ {id:"Conference",label:"Conferences",about:"Where to present work and meet people a stage ahead of you."}];
+const BEN_TYPES=["IPN program","IPN partner perk"];
+const TYPE_ORDER=Object.fromEntries(["Degree program","Training","Licensure","Research center","Learn","Opportunities","Local community","Community","Conference"].map((t,i)=>[t,i]));
+const typeLabel=t=>(LIB_TYPES.find(x=>x.id===t)||{label:t==="IPN partner perk"?"Member benefit":t}).label;
+
+const BARRIERS=[
+ {id:"opp",name:"I can't find the right opportunity",why:"The most common barrier in IPN's member data. Openings in this field are rarely posted publicly.",
+  moves:["Look for low-commitment ways in: open events, volunteer shifts, or a reading group. You're testing fit, not applying for jobs yet.",
+         "List ten organizations in your field and region, then send two short notes a week asking how people there got started.",
+         "Search active trials and programs in your field, and ask a supervisor or mentor to introduce you to one team.",
+         "Post your own openings, projects, or placements through IPN so members can find them."],
+  pick:r=>["Opportunities","Conference"].includes(r.type)},
+ {id:"qual",name:"I feel underqualified",why:"Many people now in the field entered through adjacent roles: coordinator, research assistant, operations, harm-reduction volunteer.",
+  moves:["You don't need credentials to explore. Start with a free course or a harm-reduction training to build confidence.",
+         "Pick one credential-free step that shows interest: a volunteer role, a short training, or a literature review you can share.",
+         "Close one specific gap. Compare what roles ask for with what you have, then choose a certificate, skill, or project to fill it.",
+         "Mentor someone earlier on; explaining your route often clarifies your own next credential."],
+  pick:r=>["Training","Degree program","Learn"].includes(r.type)||r.id==="zendo",edu:true},
+ {id:"unsure",name:"I'm not sure what to do",why:"That's what the Explorer and Seeker stages are for. Uncertainty is normal in a field this new.",
+  moves:["Sample before you commit: one study summary, one talk, and one conversation with someone in the field.",
+         "Compare two fields on the map, then do one small task in each before deciding.",
+         "Write down the role you want in five years, then work backwards using the education routes.",
+         "Talk with peers in other fields; adjacent roles in research, policy, or training may fit your next chapter."],
+  pick:r=>["Learn","Research center"].includes(r.type),edu:true},
+ {id:"people",name:"I don't know the right people",why:"Members consistently link community to their next step: a mentor, collaborator, or introduction.",
+  moves:["Join one community space and introduce yourself with what you're curious about.",
+         "Ask IPN for an introduction to a member one or two stages ahead of you in your field.",
+         "Present your work, even informally. Talks and posters are the fastest way to be found.",
+         "Join or start a specialized peer group across institutions."],
+  pick:r=>["Local community","Community","Conference"].includes(r.type)||r.id==="mentor"||r.id==="pdx"},
+ {id:"cost",name:"Cost, location, or legal access",why:"Under-measured in our data but serious for the members it affects, especially outside North America and Europe.",
+  moves:["Start with free education and member benefits before paying for anything.",
+         "Ask every program about scholarships, sliding scales, and member discounts; compare total cost, not tuition alone.",
+         "Look for funded roles (paid research posts, fellowships, employer-sponsored training) instead of self-funded certificates.",
+         "Offer scholarships or reduced-fee places in your own programs, and tell IPN so members can find them."],
+  pick:r=>/free/i.test(r.cost||"")||!!r.perk||(r.regions||[]).includes("global")}
+];
+
+const MAP={
+ research:[
+  {look:"Learn how psychedelic studies are designed and who runs them.",step:"Read three recent study summaries and note which labs keep appearing, including ones in your country."},
+  {look:"Choose between preclinical (lab) work, clinical trials, and social-science research.",step:"Shortlist three teams running studies near you and ask one about research-assistant, volunteer, or postgraduate roles."},
+  {look:"Build a body of work: posters, co-authorship, methods skills, small grants.",step:"Turn your current project into a talk or poster, and ask your supervisor what authorship would take."},
+  {look:"Host projects, review work, and mentor the next cohort.",step:"Offer one project slot or mentor through IPN."}],
+ clinical:[
+  {look:"Understand what psychedelic-assisted therapy is, and where it's legally available. That varies by country.",step:"Learn the difference between licensed clinical roles and non-clinical support roles where you live."},
+  {look:"Most psychedelic-assisted therapy training expects a recognized clinical credential first. The titles differ by country.",step:"Use the education routes to see which credential fits your timeline, then talk to a clinician who took that route."},
+  {look:"Specialized training and supervised experience with qualified partners.",step:"Compare training programs on prerequisites, supervised hours, cost, and whether your country recognizes them."},
+  {look:"Peer consultation, standards, and continuing learning.",step:"Join a specialized peer group, or mentor clinicians in training."}],
+ support:[
+  {look:"Non-clinical roles: harm reduction, peer support, integration, and, in a few jurisdictions, licensed facilitation.",step:"Learn the basics of psychedelic harm reduction; it's useful in every role and every country."},
+  {look:"Decide between harm reduction, integration support, and licensed facilitation where it exists (for example Oregon and Colorado).",step:"Talk with someone doing this work about day-to-day reality and income before paying for training."},
+  {look:"Hands-on training, supervised practice, and licensure where your jurisdiction requires it.",step:"Confirm that any training is recognized where you plan to work."},
+  {look:"Continuing education, peer support, and shaping practice standards.",step:"Join or start a peer group and keep up with continuing-education requirements."}],
+ business:[
+  {look:"See how the industry is structured: drug developers, clinics, service centers, retreats, software, and services.",step:"Follow industry news for a month and list ten organizations whose work interests you."},
+  {look:"Translate existing skills (operations, finance, marketing, data, design) into psychedelic organizations.",step:"Rewrite your CV summary for one specific organization type."},
+  {look:"Applied operating project or startup work. IPN's startup sprint is a future program idea.",step:"Take on a scoped project for a real organization and document the result."},
+  {look:"Lead, advise, and open doors for others.",step:"Host an applied project or speak on an IPN panel."}],
+ policy:[
+  {look:"Follow how psychedelic law, ethics, and access are changing in your country and internationally.",step:"Pick one national and one international issue to follow for a term."},
+  {look:"Choose law, government, advocacy, ethics, or equity and access work.",step:"Volunteer on one campaign, policy effort, or ethics reading group to test the fit."},
+  {look:"Advocacy projects, policy internships, legal or ethics research.",step:"Apply for a policy internship, or bring a policy or ethics project to PsychedelX."},
+  {look:"Shape policy and bring members into the work.",step:"Mentor through IPN or host a policy project."}]
+};
+
+/* Education routes: four steps per role, each with a summary and practical detail. */
+const R=(t,...d)=>({t,d});
+const OUTCOMES=[
+ {group:"Clinical & mental health",items:[
+  {id:"psychiatrist",lane:"clinical",title:"Psychiatrist",what:"Medical doctor who diagnoses, prescribes, and often leads psychedelic trials as an investigator.",
+   ug:R("Any major, as long as you complete pre-med coursework.","Pre-med requirements usually include biology, general and organic chemistry, physics, and biochemistry, plus the MCAT.","Psychology, neuroscience, and philosophy give useful grounding for psychiatry.","Clinical exposure (shadowing, scribing, crisis-line volunteering) and research experience strengthen applications.","In the UK, much of Europe, and Australia, medicine is usually entered directly as an undergraduate degree."),
+   grad:R("MD or DO, then a psychiatry residency.","Medical school covers the basic sciences, then clinical rotations that include psychiatry.","Residency is paid, supervised training across inpatient, outpatient, and emergency psychiatry.","Look for residencies at institutions running psychedelic trials; some offer research tracks or electives."),
+   lic:R("Medical license and board certification in psychiatry.","Pass the national licensing exams (USMLE or COMLEX) and obtain a state medical license.","Board certification in psychiatry follows residency.","Prescribing controlled substances also requires a DEA registration in the US."),
+   psy:R("Trial roles and psychedelic-assisted therapy training.","Many trials need psychiatrists for screening, medical oversight, and as investigators.","Complete a psychedelic-assisted therapy training program once licensed.","Research fellowships at psychedelic centers are a common route into leadership.")},
+  {id:"psychologist",lane:"clinical",title:"Clinical psychologist",what:"Doctoral-level clinician who provides therapy and assessment and often runs research.",
+   ug:R("Psychology or neuroscience, with research experience.","Join a faculty lab early; doctoral programs weigh research experience heavily.","Take statistics and research methods seriously; they carry into every later step.","Many applicants work as research coordinators or lab managers before applying."),
+   grad:R("PhD or PsyD in clinical or counseling psychology.","PhD programs emphasize research and are often funded; PsyD programs emphasize practice.","Training includes supervised practicum placements and a full-time clinical internship.","Choose faculty doing psychedelic, psychopharmacology, or consciousness research if you want to stay close to the field."),
+   lic:R("State license after supervised hours and the national exam.","Licensure requires supervised hours, the EPPP exam, and any state-specific requirements.","Outside the US, the UK uses a Doctorate in Clinical Psychology and Australia registers psychologists through its national regulator."),
+   psy:R("Trial therapist roles and psychedelic-assisted therapy training.","Psychologists serve as therapists, assessors, and investigators on psychedelic trials.","Certificates add session-specific skills such as preparation, in-session support, and integration.")},
+  {id:"counselor",lane:"clinical",title:"Licensed counselor or therapist",what:"Master's-level therapist (LPC, LMHC, or marriage and family therapist) providing ongoing therapy and integration.",
+   ug:R("Psychology, human services, or any major.","Coursework in psychology, sociology, or human development helps but isn't required.","Volunteer on crisis lines or in peer support or community mental health to test the fit."),
+   grad:R("Master's in clinical mental health counseling or marriage and family therapy.","Choose an accredited program (CACREP for counseling, COAMFTE for marriage and family therapy); it simplifies licensure in most states.","Programs include a supervised practicum and internship in a clinical setting.","Electives in trauma, addiction, or humanistic and existential approaches pair well with psychedelic work."),
+   lic:R("LPC/LMHC or LMFT.","After graduating, you practice under supervision as an associate, then pass a licensing exam such as the NCE or NCMHCE.","Requirements and titles vary by state, so check the board where you plan to practice.","In the UK and Australia, counsellors register with professional bodies such as BACP, UKCP, ACA, or PACFA."),
+   psy:R("Psychedelic-assisted therapy certificates and integration work.","Most clinician trainings require a license or license-eligible status.","Integration support, helping clients make sense of psychedelic experiences, involves no substances and is a common early focus.")},
+  {id:"socialwork",lane:"clinical",title:"Clinical social worker",what:"Licensed clinician combining therapy with case management, advocacy, and access work.",
+   ug:R("Social work (BSW) or any major.","A BSW can qualify you for advanced standing, shortening the MSW.","Field placements in community mental health or harm reduction build relevant experience."),
+   grad:R("Master of Social Work (MSW).","Choose a CSWE-accredited program with a clinical or mental-health concentration.","Field education is built in; seek placements in psychiatry, addiction, or hospice and palliative care."),
+   lic:R("LCSW.","After the MSW, complete supervised clinical practice and the ASWB clinical exam.","Social work is regulated in most countries, for example through Social Work England in the UK."),
+   psy:R("Therapy, access, and equity roles.","Social workers serve as trial therapists and lead community access and equity work.","Clinician trainings in psychedelic-assisted therapy accept licensed social workers.")},
+  {id:"nurse",lane:"clinical",title:"Psychiatric nurse or nurse practitioner",what:"Nurses monitor sessions and patients; psychiatric nurse practitioners can assess and, in many states, prescribe.",
+   ug:R("Bachelor of Science in Nursing (BSN), then the RN exam.","Pass the NCLEX-RN to become a registered nurse.","Psychiatric or emergency nursing experience is valued for psychedelic roles.","In the UK, mental health nursing is its own undergraduate degree, followed by registration with the Nursing and Midwifery Council."),
+   grad:R("MSN or DNP as a psychiatric-mental health nurse practitioner.","PMHNP programs train you to assess, diagnose, and manage psychiatric medications.","Some programs are starting to add psychedelic-assisted therapy content; UC Irvine and UC Davis are early examples through the University Psychedelic Education Program."),
+   lic:R("PMHNP board certification and a state NP license.","Certification is through the ANCC (PMHNP-BC).","Prescribing authority and physician-oversight rules vary by state."),
+   psy:R("Trial nursing and session roles.","Research nurses monitor safety and vital signs during dosing sessions.","Nurse practitioners can serve as clinicians on trials and in future approved treatment settings.")}]},
+ {group:"Research & science",items:[
+  {id:"neuro",lane:"research",title:"Neuroscientist",what:"Studies how psychedelics act on receptors, brain networks, and neuroplasticity, from cells and animal models to human brain imaging.",
+   ug:R("Neuroscience, biology, psychology, chemistry, or biomedical engineering.","Core courses: neurobiology, pharmacology, statistics, and some programming.","Lab experience matters most, whether cell or animal labs or human brain-imaging (MRI, EEG) labs.","Computational skills open doors to brain-imaging and network-analysis work."),
+   grad:R("PhD in neuroscience or a related field.","Choose labs studying serotonin receptors, neuroplasticity, brain networks, or imaging with psychedelics.","Many US programs start with lab rotations, so you can try several groups.","Online courses (Johns Hopkins on Coursera, Monash's postgraduate microcredential) are low-cost ways to explore first."),
+   lic:R("Research training rather than a license.","Animal research requires institutional animal-care training; human imaging requires ethics and safety training.","A postdoctoral position usually follows, often in a different lab to broaden your methods."),
+   psy:R("Psychedelic neuroscience labs.","Neuroscience-focused centers include UC Davis's Institute for Psychedelics and Neurotherapeutics, Mass General's Center for the Neuroscience of Psychedelics, Imperial's Centre for Psychedelic Research, Copenhagen's Neurobiology Research Unit, and Tel Aviv University's institute.","Filter the library by the Neuroscience focus to see them all.")},
+  {id:"researcher",lane:"research",title:"Clinical or psychological researcher",what:"Designs and runs studies of psychedelic treatments, experiences, and outcomes.",
+   ug:R("Psychology, neuroscience, pharmacology, public health, or biology.","Get into a research lab as early as you can, even as a volunteer.","Learn statistics and a programming language such as R or Python.","An undergraduate thesis or poster shows you can finish research."),
+   grad:R("PhD, often after a research job or a master's.","Pick a supervisor and lab first; in research, who you train with matters more than the school's name.","Focused master's programs, such as Exeter's MSc Psychedelics or UW–Madison's degree in psychoactive pharmaceutical investigation, can be a bridge.","UK and European PhDs are usually shorter and expect a master's first."),
+   lic:R("No license; research certifications.","Human-subjects research requires ethics and Good Clinical Practice training.","Postdoctoral positions at psychedelic centers are the usual route to independent research."),
+   psy:R("Join or start psychedelic studies.","Read recent papers from the research centers in the library before reaching out.","Present at ICPR, Psychedelic Science, CAPS, or PsychedelX to become known.")},
+  {id:"coordinator",lane:"research",title:"Clinical research coordinator",what:"Runs day-to-day trial operations: recruitment, scheduling, data, and compliance. A common entry point.",
+   ug:R("A bachelor's in psychology, neuroscience, public health, or nursing.","Coursework in research methods and ethics helps.","Clinical or customer-facing experience transfers to participant recruitment."),
+   grad:R("Not required.","Many coordinators later move into graduate study, medicine, or clinical training with strong references from their study team.","A master's in clinical research or public health can lead to management roles."),
+   lic:R("Good Clinical Practice training; optional certification.","GCP training is the international standard for anyone working on trials.","After work experience, you can certify through ACRP or SOCRA."),
+   psy:R("Apply to sites running psychedelic trials.","Use ClinicalTrials.gov to find active sites, then check their job pages.","Research centers in the library regularly hire coordinators.")},
+  {id:"drugdev",lane:"business",title:"Drug development and pharmacy",what:"Pharmacology, chemistry, regulatory affairs, and clinical development for psychedelic medicines.",
+   ug:R("Chemistry, pharmacology, biology, or pre-pharmacy.","Medicinal and organic chemistry matter for drug discovery roles.","Internships at pharmaceutical companies or contract research organizations help."),
+   grad:R("PharmD, MS, or PhD.","A PharmD leads to pharmacist roles, including research pharmacy on trials.","UW–Madison's master's in psychoactive pharmaceutical investigation focuses on psychedelic drug development and regulation.","PhDs in medicinal chemistry or pharmacology lead to discovery science."),
+   lic:R("Pharmacist license or regulatory credentials.","Pharmacists need a license (the NAPLEX in the US).","Regulatory affairs roles value certifications such as the RAC."),
+   psy:R("Industry and trial roles.","Drug developers, contract research organizations, and research pharmacies all hire.","Follow industry news to learn which companies run which programs.")}]},
+ {group:"Support & facilitation",items:[
+  {id:"facilitator",lane:"support",title:"Licensed facilitator",what:"Non-clinical guide who supports clients through psilocybin sessions where state law allows it.",
+   ug:R("No degree required.","Backgrounds in counseling, nursing, chaplaincy, social work, or harm reduction are common and helpful.","Experience supporting people through crisis or grief transfers well."),
+   grad:R("Not required.","Some facilitators later add a counseling or social work degree to work clinically.","Contemplative, somatic, or trauma-informed trainings can complement facilitation."),
+   lic:R("State-approved training, exam, and license.","Oregon and Colorado license psilocybin facilitators; each approves its own training programs and sets an exam.","Confirm a program is approved in the state where you plan to work before paying.","Most countries have no equivalent license."),
+   psy:R("Practicum and continuing education.","Training includes a supervised practicum.","Licensed facilitators keep up with continuing education and peer consultation.")},
+  {id:"harm",lane:"support",title:"Harm reduction and peer support",what:"Supports people at events, in communities, and through integration, without a clinical role.",
+   ug:R("No degree required.","Volunteer with harm-reduction or peer-support groups to start."),
+   grad:R("Optional: public health or social work.","An MPH or MSW can lead to program design and leadership roles."),
+   lic:R("Harm-reduction training; peer certification.","Psychedelic harm-reduction trainings, such as the Zendo Project's, teach how to support people through difficult experiences.","Many US states certify peer support specialists."),
+   psy:R("Event teams and integration circles.","Volunteer with established harm-reduction teams at events.","Harm-reduction organizations operate worldwide and are often the most accessible entry point outside North America and Europe.")}]},
+ {group:"Law, policy & humanities",items:[
+  {id:"law",lane:"policy",title:"Lawyer or policy professional",what:"Drafts, analyzes, and advocates for drug policy, regulation, and access.",
+   ug:R("Political science, philosophy, public policy, or any major.","Strong writing and argument matter more than the major.","Volunteer with drug policy groups or student policy organizations."),
+   grad:R("JD for law; MPP, MPA, or MPH for policy.","Look for law schools with health law or drug policy programs, such as Harvard's Petrie-Flom Center.","Policy degrees suit legislative, government, and nonprofit roles.","In the UK and much of Europe, law starts as an undergraduate degree (LLB)."),
+   lic:R("Bar admission for lawyers.","Pass the bar exam where you plan to practice.","Policy professionals don't need a license."),
+   psy:R("Psychedelic law and policy work.","Regulatory law firms, advocacy organizations, and state programs all need legal and policy staff.","Internships with policy nonprofits are a common first step.")},
+  {id:"philosophy",lane:"policy",title:"Philosophy, ethics, and religion",what:"Bioethics, research ethics and consent, spiritual care, consciousness studies, and teaching.",
+   ug:R("Philosophy, religious studies, psychology, or cognitive science.","Courses in philosophy of mind, ethics, and religion connect directly to psychedelic questions.","Some science coursework helps you engage with research."),
+   grad:R("MA or PhD in philosophy, bioethics, or religious studies; an MDiv for chaplaincy.","Bioethics programs prepare you for research ethics and clinical ethics roles.","Divinity degrees lead to chaplaincy and spiritual care.","Interdisciplinary programs such as Exeter's MSc Psychedelics combine science and culture."),
+   lic:R("Certification for clinical roles.","Hospital chaplains usually complete Clinical Pastoral Education and board certification.","Clinical ethics consultants can pursue certification such as the HEC-C."),
+   psy:R("Ethics, spirituality, and teaching.","Research teams need ethicists for consent, safety, and equity questions.","University initiatives on psychedelics, religion, and society host events and research.")},
+  {id:"anthro",lane:"policy",title:"Anthropology and social science",what:"Studies cultural, Indigenous, and community contexts of psychedelic use; equity and reciprocity work.",
+   ug:R("Anthropology, sociology, or global health.","Learn a language relevant to the communities you hope to work with.","Courses in Indigenous studies and ethnobotany are directly relevant."),
+   grad:R("MA or PhD in anthropology or a related social science.","Fieldwork is central, and long-term community relationships matter.","Look for supervisors working on plant medicines, drug policy, or global health."),
+   lic:R("Ethics review for fieldwork.","Community research requires ethics approval and, increasingly, agreements on reciprocity and benefit-sharing."),
+   psy:R("Reciprocity, equity, and policy.","Organizations such as Chacruna and ICEERS work on cultural context and Indigenous reciprocity.","Much of this work happens in Latin America; Brazil is a research hub.")}]},
+ {group:"Business & operations",items:[
+  {id:"ops",lane:"business",title:"Operations, business, and communications",what:"Runs and grows clinics, research organizations, nonprofits, and companies.",
+   ug:R("Business, economics, communications, or any major.","Business or communications experience transfers directly.","Learn the basics of healthcare and clinical research."),
+   grad:R("Optional: MBA, MPH in health management, or a specialized master's.","Graduate degrees help for leadership roles but aren't needed to start."),
+   lic:R("None required.","Clinical research operations or regulatory certificates help in research organizations."),
+   psy:R("Psychedelic organizations.","Clinics, research centers, nonprofits, and companies all need operations, finance, and communications staff.","Applied projects show you can deliver.")}]}
+];
+const OUT=Object.fromEntries(OUTCOMES.flatMap(g=>g.items).map(o=>[o.id,o]));
+
+const RULES={
+ na:{title:"North America",body:"United States: access to psychedelic-assisted therapy is mainly through clinical trials and state programs. Oregon and Colorado license psilocybin facilitators. Canada: clinicians can request psilocybin or MDMA for individual patients through Health Canada's Special Access Program.",src:[["Oregon Health Authority","https://www.oregon.gov/oha/ph/preventionwellness/pages/psilocybin-license-facilitator.aspx"],["Colorado DORA","https://dpo.colorado.gov/NaturalMedicine"],["Canada SAP explainer","https://psychedeliclaw.ca/psychedelics-request-special-access-program"]]},
+ eu:{title:"Europe & UK",body:"Czechia allows medical psilocybin treatment from 1 January 2026. Germany runs a psilocybin compassionate-use program. The Netherlands, home to OPEN Foundation and the ICPR conference, is a hub for European research. Access and rules differ by country.",src:[["NUDZ statement (Czechia)","https://www.nudz.cz/en/news-and-events/official-statement-on-the-availability-of-psilocybin-treatment"],["Blossom: Germany","https://www.moreblossom.com/countries/germany"]]},
+ oce:{title:"Oceania",body:"Australia: since 1 July 2023, psychiatrists authorised by the Therapeutic Goods Administration can prescribe MDMA for PTSD and psilocybin for treatment-resistant depression. The framework has since been updated.",src:[["Explainer (Astris Law)","https://www.astrislaw.com/article/authorised-prescriber-mdma-psilocybin"]]},
+ latam:{title:"Central America & Caribbean",body:"Few verified academic programs so far. Retreat centers operate in parts of the region, including Jamaica, where psilocybin mushrooms are not prohibited, but standards vary widely, so check credibility carefully. Puerto Rico hosts research mentorship through PRISMA. ICEERS and Chacruna cover traditional and Indigenous contexts.",src:[["ICEERS","https://iceers.org"],["Chacruna","https://chacruna.net"]]},
+ sam:{title:"South America",body:"Brazil is the region's research hub: a 2010 national resolution sets norms for religious ayahuasca use, universities including UFRN, USP, and UNICAMP run ayahuasca, DMT, and ibogaine research, and USP began recruiting a phase II trial of ayahuasca for PTSD in 2026. Chile runs a permission-based, research-led framework and the Universidad de Santiago offers a certificate program in psychedelics. Argentina strictly prohibits classic psychedelics but has active neuroscience research. Peru and Colombia are strongest in ethnobotany and traditional practice.",src:[["Blossom: Latin America roundup","https://www.moreblossom.com/regions/latin-america"],["Chacruna: psychedelic science in Brazil","https://chacruna.net/psychedelic-science-in-brazil/"],["Usach","https://usach.cl/en/news/psilocybin-mental-health-usach-2026-reino-fungi-festival"]]},
+ asia:{title:"Asia",body:"Formal programs are few and drug laws in many countries are strict, so access often means online education, international conferences, or remote research roles. Monash University Malaysia launched an Asia-Pacific Consortium of Psychedelic Medicine in 2025, and CAPS 2027 in Melbourne brings the region together. If you know a credible local organization, suggest it.",src:[["Monash University Malaysia","https://www.monash.edu.my/pages/latest/articles/2025/mapping-new-frontiers-in-psychedelic-medicine"],["Blossom: Asia-Pacific","https://www.moreblossom.com/regions/asia-pacific"]]},
+ afme:{title:"Africa & Middle East",body:"Israel has active psychedelic research at Tel Aviv University and Hadassah. Elsewhere, formal programs are few and laws vary widely, so online and global resources matter most. If you know a credible local organization, suggest it.",src:[["Tel Aviv University IPR-TLV","https://en-sagol.m.tau.ac.il/node/2182"],["Blossom: MENA","https://www.moreblossom.com/regions/mena"]]}
+};
+
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const chip=s=>`<span class="chip c${s}">${STATES[s-1].name}</span>`;
+const laneName=id=>(LANES.find(l=>l.id===id)||{name:id}).name;
+const regionName=id=>(REGIONS.find(r=>r.id===id)||{name:id}).name;
+const safeUrl=u=>/^https:\/\//i.test(u||"")?u:"";
+const resLink=r=>safeUrl(r.url)?`<a class="notranslate" data-rid="${esc(r.id)}" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a>`:`<b class="notranslate">${esc(r.name)}</b>`;
+const STALE_DAYS=180;
+const isStale=r=>{if(!r.checked)return true;const d=new Date(r.checked+"T12:00:00");return isNaN(d)||(Date.now()-d.getTime())/864e5>STALE_DAYS;};
+function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem("fyp-"+k));localStorage.setItem("fyp-"+k,JSON.stringify(v))}catch(e){return null}}
+const TODAY=new Date().toISOString().slice(0,10);
+const fmtDate=d=>{if(!d)return"";const x=new Date(d+"T12:00:00");return isNaN(x)?d:x.toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"})};
+const st=(id,t)=>document.getElementById(id).textContent=t;
+
+/* state */
+let RES=[],loaded=false,dbNull=false,db=null;
+let region=store("region")||"all";
+const inRegion=r=>region==="all"||(r.regions||[]).includes(region)||(r.regions||[]).includes("global");
+const rank=r=>(r.type==="IPN partner perk"?0:r.type==="IPN program"?1:(region!=="all"&&(r.regions||[]).includes(region))?2:3)+(r.flag?1.5:0);
+const isBen=r=>BEN_TYPES.includes(r.type);
+const match=(stage,lane)=>RES.filter(r=>inRegion(r)&&(r.stages||[]).includes(stage)&&(r.lanes||[]).includes(lane)).sort((a,b)=>rank(a)-rank(b));
+const miniRes=r=>`<div class="res-mini">${resLink(r)} <span class="muted small">· ${esc(typeLabel(r.type))}${r.country?" · "+esc(r.country):""}</span>${r.flag?` <span class="flag">${esc(r.flag)}</span>`:''}${r.perk?`<div class="perkline" style="margin-top:4px">${esc(r.perk)}</div>`:''}</div>`;
+const loadingLine=()=>`<span class="small muted">${dbNull?'Sign in to load resources from the library.':'Loading resources…'}</span>`;
+
+/* region */
+const regionSel=document.getElementById("region");
+regionSel.innerHTML=`<option value="all">All regions</option>`+REGIONS.filter(r=>r.id!=="global").map(r=>`<option value="${r.id}">${esc(r.name)}</option>`).join("");
+regionSel.value=region;
+function setRegion(v){region=v;regionSel.value=v;store("region",v);const q=document.getElementById("q-region-"+v);if(q)q.checked=true;renderAll();}
+regionSel.addEventListener("change",e=>{setRegion(e.target.value);track('region',e.target.value);});
+
+/* tabs + segmented views */
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function showTab(id){tabs.forEach(t=>{const on=t.id===id;t.setAttribute('aria-selected',on);document.getElementById(t.getAttribute('aria-controls')).hidden=!on});store('tab',id);}
+tabs.forEach(t=>t.addEventListener('click',()=>{showTab(t.id);track('tab',t.id);}));
+const jump=id=>{showTab(id);document.querySelector('nav.tabs').scrollIntoView({behavior:'smooth',block:'start'});};
+function seg(pairs,key){const set=on=>{pairs.forEach(([b,v])=>{const a=b===on;document.getElementById(b).setAttribute('aria-pressed',a);document.getElementById(v).hidden=!a});store(key,on);};pairs.forEach(([b])=>document.getElementById(b).addEventListener('click',()=>set(b)));return set;}
+const setMapView=seg([["v-map","view-map"],["v-edu","view-edu"]],"mapview");
+const setLibView=seg([["l-lib","lib-view"],["l-ben","ben-view"]],"libview");
+const setContrib=seg([["c-suggest","suggest-box"],["c-become","become-box"]],"contrib");
+const hashMap={start:"tab-a",map:"tab-b",education:"tab-b",library:"tab-c",benefits:"tab-c",contribute:"tab-d",partner:"tab-d"};
+const h=location.hash.slice(1);
+showTab(hashMap[h]||store('tab')||'tab-a');
+setMapView(h==="education"?"v-edu":(store("mapview")||"v-map"));
+setLibView(h==="benefits"?"l-ben":(store("libview")||"l-lib"));
+setContrib(h==="partner"?"c-become":(store("contrib")||"c-suggest"));
+
+/* 1: self-check */
+function radios(el,name,items,label,checkedId){el.innerHTML=items.map(it=>`<label class="opt"><input type="radio" name="${name}" id="${name}-${it.id}" value="${it.id}" ${it.id==checkedId?'checked':''}><span>${esc(label(it))}</span></label>`).join('');}
+const LANE_OPTS=[...LANES.map(l=>({id:l.id,name:l.name})),{id:"unsure",name:"Not sure yet"}];
+const REGION_OPTS=[{id:"all",name:"Prefer not to say"},...REGIONS.filter(r=>r.id!=="global")];
+const saved=store("answers")||{};
+radios(document.getElementById('q-state'),'state',STATES,s=>s.line,saved.state||2);
+radios(document.getElementById('q-lane'),'lane',LANE_OPTS,l=>l.name,saved.lane||'clinical');
+radios(document.getElementById('q-stage'),'career',CAREER,c=>c.name,saved.career||'grad');
+radios(document.getElementById('q-barrier'),'barrier',BARRIERS,b=>b.name,saved.barrier||'opp');
+radios(document.getElementById('q-region'),'q-region',REGION_OPTS,r=>r.name,region);
+const val=n=>{const x=document.querySelector(`input[name="${n}"]:checked`);return x&&x.value};
+document.getElementById('quiz').addEventListener('change',e=>{
+  if(e.target.name==="q-region"){setRegion(e.target.value);}
+  store("answers",{state:+val('state'),lane:val('lane'),career:val('career'),barrier:val('barrier')});
+  setSnapshot(currentAnswers());
+  renderResult();
+});
+const EDU_FOR_LANE={research:"researcher",clinical:"counselor",support:"facilitator",business:"ops",policy:"law"};
+let lastResult={stage:2,lane:"clinical"};
+function renderResult(){
+  const s=+val('state'),laneId=val('lane'),c=CAREER.find(x=>x.id===val('career')),b=BARRIERS.find(x=>x.id===val('barrier'));
+  const stt=STATES[s-1],unsure=laneId==='unsure';
+  const GEN={1:"Sample three fields: read one study summary, one policy update, and one industry story, and notice which one stays with you.",2:"Compare two fields on the map, then talk to one person in each.",3:"Name the field your current work is closest to, then find its next step on the map.",4:"Join a cross-disciplinary peer group and offer to mentor."};
+  const cell=unsure?{look:"",step:GEN[s]}:MAP[laneId][s-1];
+  const laneLabel=unsure?"Exploring across fields":laneName(laneId);
+  const pool=(unsure?RES.filter(r=>inRegion(r)&&(r.stages||[]).includes(s)):match(s,laneId)).sort((a,b)=>rank(a)-rank(b));
+  lastResult={stage:s,lane:unsure?"research":laneId,unsure};
+  // barrier-matched resources: prefer this lane + stage, then widen to any lane at this stage
+  let forB=pool.filter(b.pick);
+  if(forB.length<2)forB=forB.concat(RES.filter(r=>inRegion(r)&&(r.stages||[]).includes(s)&&b.pick(r)&&!forB.includes(r)).sort((x,y)=>rank(x)-rank(y)));
+  if(b.id==="people")forB.sort((x,y)=>(y.type==="Local community")-(x.type==="Local community"));
+  forB=forB.filter(r=>!r.flag).slice(0,3);
+  const used=new Set(forB);
+  const learn=pool.find(r=>!used.has(r)&&["Learn","Research center","Licensure","Training","Degree program"].includes(r.type));
+  if(learn)used.add(learn);
+  const connect=pool.find(r=>!used.has(r)&&["Local community","Community","Conference","IPN program","IPN partner perk"].includes(r.type)&&!r.flag&&(r.type!=="Local community"||region==="all"||(r.regions||[]).includes(region)));
+  if(connect)used.add(connect);
+  const rule=region!=="all"?RULES[region]:null;
+  document.getElementById('result').innerHTML=`
+    <div class="eyebrow">Your pathway snapshot</div>
+    <div class="who">${chip(s)}<span class="chip cx">${esc(laneLabel)}</span><span class="chip cx">${esc(c.name)}</span>${region!=="all"?`<span class="chip cx">${esc(regionName(region))}</span>`:""}</div>
+    <h2>You're likely a${/^[AEIOU]/.test(stt.name)?'n':''} ${esc(stt.name)}${unsure?'':' in '+esc(laneLabel.toLowerCase())}.</h2>
+    <div class="obstacle">
+      <span class="eyebrow">Start with what's in your way · ${esc(b.name)}</span>
+      <p><b>${esc(b.moves[s-1])}</b></p>
+      <p class="small muted">${esc(b.why)}</p>
+      ${loaded?(forB.length?`<div class="reslist">${forB.map(miniRes).join('')}</div>`:`<span class="small muted">No matching resources in your region yet.</span>`):loadingLine()}
+      ${b.edu?`<button class="linkbtn" type="button" id="to-edu-b">See education routes for ${esc(unsure?"any field":laneLabel.toLowerCase())}</button>`:""}
+    </div>
+    ${cell.look?`<p class="muted">${esc(cell.look)}</p>`:''}
+    <div class="steps">
+      <div class="step"><span class="k">Then</span><span>${esc(cell.step)}</span></div>
+      ${learn?`<div class="step"><span class="k">Learn</span><span>${resLink(learn)}: ${esc(learn.desc)}</span></div>`:""}
+      ${connect?`<div class="step"><span class="k">Connect</span><span>${resLink(connect)}: ${esc(connect.desc)}${connect.perk?`<div class="perkline" style="margin-top:6px">${esc(connect.perk)}</div>`:""}</span></div>`:""}
+    </div>
+    <div class="note"><b>As a${/^[AEIOU]/.test(c.name)?'n':''} ${esc(c.name.toLowerCase())}:</b> ${esc(c.note)}</div>
+    ${rule?`<div class="note"><b>In ${esc(rule.title)}:</b> ${esc(rule.body)}</div>`:""}
+    <div class="actions"><button class="btn primary sm" id="to-map" type="button">See this on the map</button><button class="btn sm" id="to-edu" type="button">Education routes</button><button class="btn sm" id="to-lib" type="button">All matching resources</button></div>
+    ${planHTML()}
+    <p class="small muted">These stages overlap and change over time. Retake this whenever your situation shifts.</p>`;
+  wirePlan();
+  const goEdu=()=>{selOut=unsure?selOut:EDU_FOR_LANE[laneId];renderEdu();setMapView("v-edu");jump('tab-b');};
+  document.getElementById('to-map').onclick=()=>{sel={lane:lastResult.lane,stage:s};renderMap();setMapView("v-map");jump('tab-b');};
+  document.getElementById('to-edu').onclick=goEdu;
+  const eb=document.getElementById('to-edu-b');if(eb)eb.onclick=goEdu;
+  document.getElementById('to-lib').onclick=()=>{setFilter('stage',String(s));setFilter('lane',unsure?null:laneId);setFilter('type',null);setLibView("l-lib");jump('tab-c');};
+}
+
+/* 2: map */
+let sel={lane:"clinical",stage:2};
+document.getElementById('map').addEventListener('click',e=>{const b=e.target.closest('.cell');if(!b)return;sel={lane:b.dataset.lane,stage:+b.dataset.stage};track('square',sel.lane+'-'+sel.stage);renderMap();});
+function renderMap(){
+  const head=`<thead><tr><th style="background:var(--bg)"><span class="eyebrow">Field ↓ · Need-state →</span></th>${STATES.map(s=>`<th><span class="chip c${s.id}">${s.short}</span><small>${esc(s.name)}</small></th>`).join('')}</tr></thead>`;
+  const body=LANES.map(l=>`<tr><th scope="row">${esc(l.name)}<small>${esc(l.sub)}</small></th>${MAP[l.id].map((c,i)=>{const n=loaded?match(i+1,l.id).length:null;return `<td><button class="cell" data-lane="${l.id}" data-stage="${i+1}" aria-pressed="${sel.lane===l.id&&sel.stage===i+1}">${esc(c.look)}<span class="n${n===0?' zero':''}">${n===null?'':n===0?'No resources here yet':n+' resource'+(n===1?'':'s')+' →'}</span></button></td>`}).join('')}</tr>`).join('');
+  document.getElementById('map').innerHTML=head+'<tbody>'+body+'</tbody>';
+  const c=MAP[sel.lane][sel.stage-1],list=match(sel.stage,sel.lane);
+  const eduIds=OUTCOMES.flatMap(g=>g.items).filter(o=>o.lane===sel.lane);
+  document.getElementById('detail').innerHTML=`
+    <div class="who">${chip(sel.stage)}<span class="chip cx">${esc(laneName(sel.lane))}</span>${region!=="all"?`<span class="chip cx">${esc(regionName(region))}</span>`:""}</div>
+    <h2>${esc(laneName(sel.lane))} · ${esc(STATES[sel.stage-1].name)}</h2>
+    <div class="row"><span class="eyebrow">What it looks like</span><span>${esc(c.look)}</span></div>
+    <div class="row"><span class="eyebrow">Next credible step</span><span><b>${esc(c.step)}</b></span></div>
+    <div class="row"><span class="eyebrow">Education behind it</span><span class="actions">${eduIds.map(o=>`<button class="btn sm" type="button" data-edu="${o.id}">${esc(o.title)}</button>`).join('')}</span></div>
+    <div class="row"><span class="eyebrow">Where to go</span><div class="reslist">${!loaded?loadingLine():list.length?list.slice(0,6).map(r=>miniRes(r)+`<div class="small muted" style="margin-top:-4px">${esc(r.desc)}</div>`).join('')+(list.length>6?`<span class="small muted">+${list.length-6} more in the library</span>`:''):`<span class="small muted">Nothing for this square in your region yet. You can suggest one.</span>`}</div></div>
+    ${sel.stage<4?`<div class="row"><span class="eyebrow">Moving forward</span><span class="muted">Next on this row: ${esc(MAP[sel.lane][sel.stage].look)}</span></div>`:''}
+    <div class="actions"><button class="btn sm" id="map-lib" type="button">Open this square in the library</button><button class="btn sm" id="map-sg" type="button">Suggest a resource for it</button></div>`;
+  document.getElementById('map-lib').onclick=()=>{setFilter('stage',String(sel.stage));setFilter('lane',sel.lane);setFilter('type',null);setLibView("l-lib");jump('tab-c');};
+  document.getElementById('map-sg').onclick=()=>{prefillSuggest(sel.stage,sel.lane);setContrib("c-suggest");jump('tab-d');};
+}
+document.getElementById('detail').addEventListener('click',e=>{const b=e.target.closest('[data-edu]');if(!b)return;selOut=b.dataset.edu;renderEdu();setMapView("v-edu");});
+function renderRules(){
+  const keys=region==="all"?Object.keys(RULES):[region];
+  document.getElementById('rules').innerHTML=keys.map(k=>{const r=RULES[k];return `<div class="rule${r.empty?' empty':''}"><h3>${esc(r.title)}</h3><p class="small">${esc(r.body)}</p>${r.src.length?`<p class="small muted">Sources: ${r.src.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join(" · ")}</p>`:`<button class="linkbtn" type="button" data-sg-region="${k}">Suggest a resource for ${esc(r.title)}</button>`}<span class="eyebrow">Checked Oct 14, 2026</span></div>`}).join('');
+}
+document.getElementById('rules').addEventListener('click',e=>{const b=e.target.closest('[data-sg-region]');if(!b)return;prefillSuggest(null,null,b.dataset.sgRegion);setContrib("c-suggest");jump('tab-d');});
+
+/* 2: education */
+let selOut=store("outcome")||"counselor";
+document.getElementById('outcomes').innerHTML=`<span class="eyebrow">I want to work as…</span>`+OUTCOMES.map(g=>`<div class="ogroup"><span class="small muted" style="font-weight:600">${esc(g.group)}</span>${g.items.map(o=>`<button class="obtn" type="button" data-out="${o.id}">${esc(o.title)}</button>`).join('')}</div>`).join('');
+document.getElementById('outcomes').addEventListener('click',e=>{const b=e.target.closest('[data-out]');if(!b)return;selOut=b.dataset.out;store("outcome",selOut);track('route',selOut);renderEdu();});
+function renderEdu(){
+  const o=OUT[selOut]||OUT.counselor;
+  document.querySelectorAll('.obtn').forEach(b=>b.setAttribute('aria-pressed',b.dataset.out===o.id));
+  const progs=RES.filter(r=>inRegion(r)&&!isBen(r)&&((r.outcomes||[]).includes(o.id))).sort((a,b)=>(TYPE_ORDER[a.type]??9)-(TYPE_ORDER[b.type]??9)||rank(a)-rank(b));
+  const rungs=[["1","Undergraduate",o.ug],["2","Graduate or professional degree",o.grad],["3","License or certification",o.lic],["4","Psychedelic-specific training & experience",o.psy]];
+  document.getElementById('ladder').innerHTML=`
+    <div><span class="eyebrow">${esc(laneName(o.lane))}</span><h2 style="margin-top:4px">${esc(o.title)}</h2><p class="muted" style="margin-top:6px">${esc(o.what)}</p></div>
+    <ol class="rungs">${rungs.map(([n,l,r])=>`<li class="rung"><span class="dot">${n}</span><div><span class="lbl">${esc(l)}</span><b>${esc(r.t)}</b>${r.d.length?`<ul class="rungd">${r.d.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:""}</div></li>`).join('')}</ol>
+    <div><span class="eyebrow">Programs and places in the library${region!=="all"?" for "+esc(regionName(region)):""}</span><div class="reslist" style="margin-top:8px">${!loaded?loadingLine():progs.length?progs.map(r=>miniRes(r)+`<div class="small muted" style="margin-top:-4px">${esc(r.desc)}</div>`).join(''):`<span class="small muted">No programs listed for this route${region!=="all"?" in your region":""} yet.</span>`}</div></div>
+    <div class="actions"><button class="btn sm" type="button" id="edu-map">See ${esc(laneName(o.lane).toLowerCase())} on the map</button><button class="btn sm" type="button" id="edu-sg">Suggest a program</button></div>
+    <p class="small muted">Typical routes, not admissions or licensing advice. Requirements vary by state, country, and institution, so confirm with the program or licensing board.</p>`;
+  document.getElementById('edu-map').onclick=()=>{sel={lane:o.lane,stage:sel.stage};renderMap();setMapView("v-map");};
+  document.getElementById('edu-sg').onclick=()=>{prefillSuggest(null,o.lane);document.getElementById('sg-type').value="Degree program";setContrib("c-suggest");jump('tab-d');};
+}
+
+/* 3: library */
+const F={stage:null,lane:null,type:null,topic:null,q:"",group:store("group")||"type"};
+function fbtns(id,items,key,withAll=true){document.getElementById(id).insertAdjacentHTML('beforeend',[...(withAll?[{v:null,l:"All"}]:[]),...items].map(it=>`<button class="fbtn" type="button" data-k="${key}" data-v="${it.v??''}" aria-pressed="${(it.v??null)===(F[key]??null)}">${esc(it.l)}</button>`).join(''));}
+fbtns('f-stage',STATES.map(s=>({v:String(s.id),l:s.name})),'stage');
+fbtns('f-lane',LANES.map(l=>({v:l.id,l:l.name})),'lane');
+fbtns('f-type',LIB_TYPES.map(t=>({v:t.id,l:t.label})),'type');
+fbtns('f-topic',[{v:"neuroscience",l:"Neuroscience"}],'topic');
+fbtns('f-group',[{v:"type",l:"Type"},{v:"stage",l:"Stage"},{v:"lane",l:"Field"},{v:"region",l:"Region"}],'group',false);
+function setFilter(k,v){F[k]=v||null;if(k==="group"){F.group=v||"type";store("group",F.group);}document.querySelectorAll(`.fbtn[data-k=${k}]`).forEach(x=>x.setAttribute('aria-pressed',(x.dataset.v||null)===(F[k]||null)));renderCards();}
+document.querySelector('.filters').addEventListener('click',e=>{const b=e.target.closest('.fbtn');if(b){setFilter(b.dataset.k,b.dataset.v);if(b.dataset.v)track('filter',b.dataset.k+'-'+b.dataset.v);}});
+document.getElementById('search').addEventListener('input',e=>{F.q=e.target.value.toLowerCase();renderCards();});
+document.getElementById('go-suggest').onclick=()=>{prefillSuggest(F.stage?+F.stage:null,F.lane);setContrib("c-suggest");jump('tab-d');};
+document.getElementById('go-become').onclick=()=>{setContrib("c-become");jump('tab-d');};
+function card(r){return `<article class="card${r.perk?' perk':''}">
+    <div class="eyebrow">${esc(typeLabel(r.type))}${r.country?" · "+esc(r.country):""}</div>
+    <h3>${resLink(r)}</h3>
+    <div class="small muted">${esc(r.org)}${r.cost?" · "+esc(r.cost):""}</div>
+    <p class="small">${esc(r.desc)}</p>
+    ${r.perk?`<div class="perkline">${esc(r.perk)}</div>`:""}
+    <div class="meta">${(r.stages||[]).map(s=>`<span class="chip c${s}">${STATES[s-1].short}</span>`).join('')}${(r.topics||[]).includes("neuroscience")?`<span class="chip c3">Neuroscience</span>`:""}${(r.regions||[]).map(g=>`<span class="chip cx">${esc(regionName(g))}</span>`).join('')}</div>
+    ${r.flag?`<div class="flag">${esc(r.flag)}</div>`:''}
+    <div class="foot"><span>Why we trust it: ${esc(r.trust||"Under review")}</span><span>${isStale(r)?`<span class="stale">Needs re-check</span> · `:""}Checked ${esc(fmtDate(r.checked))} ·<button class="linkbtn" type="button" data-report="${esc(r.id)}">Report outdated</button></span></div>
+  </article>`;}
+function groupsFor(list){
+  const g=F.group;
+  if(g==="stage")return STATES.map(s=>({key:"s"+s.id,title:s.name,about:s.line,items:list.filter(r=>(r.stages||[]).includes(s.id))}));
+  if(g==="lane")return LANES.map(l=>({key:"l"+l.id,title:l.name,about:l.sub,items:list.filter(r=>(r.lanes||[]).includes(l.id))}));
+  if(g==="region")return REGIONS.map(x=>({key:"r"+x.id,title:x.name,about:x.id==="global"?"Available anywhere, usually online.":"",items:list.filter(r=>(r.regions||[]).includes(x.id))}));
+  return LIB_TYPES.map(t=>({key:"t"+t.id.replace(/\W/g,""),title:t.label,about:t.about,items:list.filter(r=>r.type===t.id)}));
+}
+function renderCards(){
+  const el=document.getElementById('cards'),nav=document.getElementById('groupnav');
+  if(!loaded){el.innerHTML=`<div class="emptystate"><h3>${dbNull?'Sign in to see the library':'Loading the library…'}</h3><p class="small muted">${dbNull?'The library is shared with IPN members and loads when you open this page signed in.':'Degrees, certificates, licenses, research centers, communities, and conferences will appear here.'}</p></div>`;nav.innerHTML="";st('count',"");return;}
+  const lib=RES.filter(r=>!isBen(r));
+  const list=lib.filter(r=>inRegion(r)&&(!F.stage||(r.stages||[]).includes(+F.stage))&&(!F.lane||(r.lanes||[]).includes(F.lane))&&(!F.type||r.type===F.type)&&(!F.topic||(r.topics||[]).includes(F.topic))&&(!F.q||[r.name,r.org,r.desc,typeLabel(r.type),r.country,(r.regions||[]).map(regionName).join(" ")].join(" ").toLowerCase().includes(F.q))).sort((a,b)=>rank(a)-rank(b)||Math.min(...(a.stages||[9]))-Math.min(...(b.stages||[9]))||a.name.localeCompare(b.name));
+  st('count',`${list.length} of ${lib.length} entries${region!=="all"?" · "+regionName(region)+" + global":""}`);
+  if(!list.length){nav.innerHTML="";el.innerHTML=`<div class="emptystate"><h3>Nothing matches yet</h3><p class="small muted">${region!=="all"?"Few entries are verified for "+esc(regionName(region))+" so far. Try All regions, or ":"Clear a filter, or "}suggest a resource so the next member finds it.</p></div>`;return;}
+  const groupBy=(F.group==="type"&&F.type)||(F.group==="stage"&&F.stage)||(F.group==="lane"&&F.lane)?null:F.group;
+  if(!groupBy){nav.innerHTML="";el.innerHTML=`<div class="cards">${list.map(card).join('')}</div>`;return;}
+  const groups=groupsFor(list).filter(g=>g.items.length);
+  nav.innerHTML=groups.map(g=>`<a href="#g-${g.key}" data-jump="g-${g.key}">${esc(g.title)} · ${g.items.length}</a>`).join('');
+  el.innerHTML=groups.map(g=>`<section class="group" id="g-${g.key}"><div class="grouphead"><h3>${esc(g.title)}</h3><span class="chip cx">${g.items.length}</span>${g.about?`<p>${esc(g.about)}</p>`:""}</div><div class="cards">${g.items.map(card).join('')}</div></section>`).join('');
+}
+document.getElementById('groupnav').addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(!a)return;e.preventDefault();const t=document.getElementById(a.dataset.jump);if(t)t.scrollIntoView({behavior:'smooth',block:'start'});});
+async function reportHandler(e){
+  const b=e.target.closest('[data-report]');if(!b)return;
+  if(!db){b.textContent="Sign in to report";return;}
+  const r=RES.find(x=>x.id===b.dataset.report);
+  try{await db.collection("suggestions").doc("rep-"+Date.now().toString(36)+Math.random().toString(36).slice(2,6)).set({kind:"report",resourceId:r.id,name:r.name,at:Date.now()});b.textContent="Reported. Thank you.";b.disabled=true;}
+  catch(err){b.textContent="Couldn't report";}
+}
+document.getElementById('cards').addEventListener('click',reportHandler);
+document.getElementById('benefits').addEventListener('click',reportHandler);
+function renderBenefits(){
+  const el=document.getElementById('benefits');
+  if(!loaded){el.innerHTML=`<div class="emptystate"><h3>${dbNull?'Sign in to see member benefits':'Loading…'}</h3></div>`;return;}
+  const ben=RES.filter(isBen).sort((a,b)=>rank(a)-rank(b)||a.name.localeCompare(b.name));
+  const perks=ben.filter(r=>r.type==="IPN partner perk"),progs=ben.filter(r=>r.type==="IPN program");
+  const sec=(t,about,items,empty)=>`<section class="group"><div class="grouphead"><h3>${esc(t)}</h3><span class="chip cx">${items.length}</span><p>${esc(about)}</p></div>${items.length?`<div class="cards">${items.map(card).join('')}</div>`:`<div class="emptystate"><p class="small muted">${esc(empty)}</p></div>`}</section>`;
+  el.innerHTML=sec("Partner perks & discounts","Access and discounts IPN has arranged with partner organizations. Find codes in the IPN member portal.",perks,"No partner perks listed yet.")+
+    sec("IPN programs","Programs IPN runs or is building for members at each stage.",progs,"No programs listed yet.")+
+    `<div class="emptystate"><h3>Want to offer IPN members something?</h3><p class="small muted">Organizations can propose a discount, placement, or co-hosted program.</p><div><button class="btn sm" type="button" id="ben-become">Become a resource</button></div></div>`;
+  document.getElementById('ben-become').onclick=()=>{setContrib("c-become");jump('tab-d');};
+}
+
+/* 4: forms */
+const checks=(id,items,name)=>document.getElementById(id).innerHTML=items.map(it=>`<label><input type="checkbox" name="${name}" id="${name}-${it.id}" value="${it.id}">${esc(it.name)}</label>`).join('');
+document.getElementById('sg-type').innerHTML=[...LIB_TYPES.map(t=>[t.id,t.label]),["IPN partner perk","Member benefit (IPN partner)"]].map(([v,l])=>`<option value="${esc(v)}">${esc(l)}</option>`).join('');
+checks('sg-regions',REGIONS,'sgr');checks('sg-stages',STATES,'sgs');checks('sg-lanes',LANES,'sgl');
+checks('bc-regions',REGIONS,'bcr');checks('bc-stages',STATES,'bcs');
+checks('bc-wants',[{id:"listing",name:"Be listed in the library"},{id:"discount",name:"Offer a member discount"},{id:"cohost",name:"Co-host a program or event"},{id:"mentors",name:"Provide mentors or speakers"},{id:"placements",name:"Offer research or internship placements"}],'bcw');
+document.getElementById('sg-isperk').addEventListener('change',e=>{document.getElementById('sg-perkwrap').hidden=!e.target.checked;if(e.target.checked)document.getElementById('sg-type').value="IPN partner perk";});
+function prefillSuggest(stage,lane,reg){
+  document.querySelectorAll('#sg input[type=checkbox]').forEach(i=>{if(i.id!=="sg-isperk")i.checked=false});
+  if(stage)document.getElementById('sgs-'+stage).checked=true;
+  if(lane)document.getElementById('sgl-'+lane).checked=true;
+  const rg=reg||(region!=="all"?region:null);if(rg)document.getElementById('sgr-'+rg).checked=true;
+}
+const picked=n=>[...document.querySelectorAll(`input[name=${n}]:checked`)].map(i=>i.value);
+const newId=p=>p+"-"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const denied=err=>err&&err.code==='permission_denied'?"Your access level can't send this. Ask the IPN Community team for access.":"Couldn't send. Check your connection and try again.";
+document.getElementById('sg').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const name=document.getElementById('sg-name').value.trim(),url=document.getElementById('sg-url').value.trim();
+  if(!name){st('sg-status',"Add the resource's name.");return;}
+  if(url&&!/^https:\/\//i.test(url)){st('sg-status',"Links need to start with https://");return;}
+  const regions=picked('sgr'),stages=picked('sgs').map(Number),lanes=picked('sgl');
+  if(!regions.length||!stages.length||!lanes.length){st('sg-status',"Pick at least one region, stage, and field.");return;}
+  if(!db){st('sg-status',"Sign in to send suggestions.");return;}
+  const btn=document.getElementById('sg-send');btn.disabled=true;st('sg-status',"Sending…");
+  const doc={kind:"new",name,url,org:document.getElementById('sg-org').value.trim(),type:document.getElementById('sg-type').value,regions,stages,lanes,country:document.getElementById('sg-country').value.trim(),desc:document.getElementById('sg-desc').value.trim(),trust:document.getElementById('sg-why').value.trim(),perk:document.getElementById('sg-isperk').checked?document.getElementById('sg-perk').value.trim():"",at:Date.now()};
+  try{await db.collection("suggestions").doc(newId("sg")).set(doc);st('sg-status',"Sent. The Community team will review it.");track('contrib','suggest');document.getElementById('sg').reset();document.getElementById('sg-perkwrap').hidden=true;}
+  catch(err){st('sg-status',denied(err));}
+  btn.disabled=false;
+});
+document.getElementById('bc').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const org=document.getElementById('bc-org').value.trim(),url=document.getElementById('bc-url').value.trim();
+  if(!org){st('bc-status',"Add your organization's name.");return;}
+  if(url&&!/^https:\/\//i.test(url)){st('bc-status',"Links need to start with https://");return;}
+  const wants=picked('bcw');if(!wants.length){st('bc-status',"Choose at least one way you'd like to work with IPN.");return;}
+  if(!db){st('bc-status',"This form needs a signed-in view of the page.");return;}
+  const btn=document.getElementById('bc-send');btn.disabled=true;st('bc-status',"Sending…");
+  try{await db.collection("suggestions").doc(newId("org")).set({kind:"org",name:org,url,orgType:document.getElementById('bc-kind').value,regions:picked('bcr'),stages:picked('bcs').map(Number),wants,desc:document.getElementById('bc-offer').value.trim(),contact:document.getElementById('bc-contact').value.trim(),at:Date.now()});
+    st('bc-status',"Sent. The IPN Community team will be in touch.");track('contrib','org');document.getElementById('bc').reset();}
+  catch(err){st('bc-status',denied(err));}
+  btn.disabled=false;
+});
+
+/* 4: review (editors) */
+let isEditor=false,SUGG=[];
+const WANT_LABEL={listing:"library listing",discount:"member discount",cohost:"co-hosted program",mentors:"mentors or speakers",placements:"placements"};
+function renderReview(){
+  const box=document.getElementById('review');box.hidden=!isEditor;if(!isEditor)return;
+  const staleList=RES.filter(isStale);
+  st('review-n',SUGG.length+staleList.length);
+  const el=document.getElementById('review-list');
+  const staleHTML=staleList.length?`<div class="feeditem"><span><b>Due for re-check (older than six months):</b> ${staleList.length}</span>${staleList.slice(0,20).map(r=>`<div class="actions" style="align-items:center"><span class="small">${esc(r.name)} · checked ${esc(fmtDate(r.checked))}</span><button class="btn sm" data-recheck="${esc(r.id)}">Mark checked today</button></div>`).join('')}</div>`:"";
+  if(!SUGG.length){el.innerHTML=staleHTML+'<p class="small muted">No suggestions waiting. Suggestions, organization requests, outdated-entry reports, and entries due for re-check appear here.</p>';return;}
+  el.innerHTML=staleHTML+[...SUGG].sort((a,b)=>(a.at||0)-(b.at||0)).map(s=>{
+    if(s.kind==="report")return `<div class="feeditem"><span><b>Reported outdated:</b> ${esc(s.name)}</span><div class="actions"><button class="btn sm" data-resolve="${esc(s._id)}">Mark checked today</button><button class="btn sm" data-dismiss="${esc(s._id)}">Dismiss</button></div></div>`;
+    if(s.kind==="org")return `<div class="feeditem"><span><b>Organization request:</b> ${esc(s.name)}${safeUrl(s.url)?` · <a href="${esc(s.url)}" target="_blank" rel="noopener">website</a>`:""} <span class="small muted">· ${esc(s.orgType)} · ${esc((s.regions||[]).map(regionName).join(", "))}</span></span><span class="small">Wants: ${esc((s.wants||[]).map(w=>WANT_LABEL[w]||w).join(", "))}</span><span class="small">${esc(s.desc)}</span>${s.contact?`<span class="small muted">Contact: ${esc(s.contact)}</span>`:""}<div class="actions"><button class="btn sm" data-dismiss="${esc(s._id)}">Mark followed up</button></div></div>`;
+    return `<div class="feeditem"><span><b>${esc(s.name)}</b>${safeUrl(s.url)?` · <a href="${esc(s.url)}" target="_blank" rel="noopener">link</a>`:""} <span class="small muted">· ${esc(typeLabel(s.type))} · ${esc((s.regions||[]).map(regionName).join(", "))}${s.country?" · "+esc(s.country):""}</span></span><span class="small">${esc(s.desc)}</span><span class="small muted">Why credible: ${esc(s.trust||"not given")}</span>${s.perk?`<div class="perkline">${esc(s.perk)}</div>`:""}<div class="actions"><button class="btn primary sm" data-approve="${esc(s._id)}">Approve</button><button class="btn sm" data-dismiss="${esc(s._id)}">Dismiss</button></div></div>`;
+  }).join('');
+}
+document.getElementById('review-list').addEventListener('click',async e=>{
+  const t=e.target.closest('button');if(!t||!db)return;t.disabled=true;
+  try{
+    if(t.dataset.approve){const s=SUGG.find(x=>x._id===t.dataset.approve);const id=(s.name||"entry").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,48)+"-"+Date.now().toString(36).slice(-4);
+      const {kind,at,_id,...rest}=s;await db.collection("resources").doc(id).set({...rest,id,checked:TODAY,addedAt:Date.now()});await db.collection("suggestions").doc(s._id).delete();}
+    else if(t.dataset.resolve){const s=SUGG.find(x=>x._id===t.dataset.resolve);await db.collection("resources").doc(s.resourceId).update({checked:TODAY});await db.collection("suggestions").doc(s._id).delete();}
+    else if(t.dataset.dismiss){await db.collection("suggestions").doc(t.dataset.dismiss).delete();}
+    else if(t.dataset.recheck){await db.collection("resources").doc(t.dataset.recheck).update({checked:TODAY});}
+  }catch(err){t.disabled=false;t.textContent="Didn't save. Try again";}
+});
+
+/* 4: feedback */
+['fb-where','fb-next'].forEach(id=>{document.getElementById(id).innerHTML=[1,2,3,4,5].map(n=>`<label><input type="radio" name="${id}" id="${id}-${n}" value="${n}">${n}</label>`).join('')});
+let FB=[];
+function renderFeedback(){
+  const parts=[["all","Whole resource"],["A","Where am I?"],["B","Pathways & education"],["C","Library"]];
+  document.getElementById('scores').innerHTML=parts.map(([k,l])=>{const rs=FB.filter(r=>(r.part||r.version)===k);const avg=f=>rs.length?(rs.reduce((a,r)=>a+(+r[f]||0),0)/rs.length).toFixed(1):"–";return `<div class="scorebox"><span class="eyebrow">${esc(l)}</span><b>${avg('where')} · ${avg('next')}</b><span class="small muted">${rs.length} response${rs.length===1?'':'s'} · where / next</span></div>`}).join('');
+  const el=document.getElementById('comments');el.innerHTML='';
+  FB.filter(r=>r.comment).sort((a,b)=>(b.at||0)-(a.at||0)).slice(0,30).forEach(r=>{const d=document.createElement('div');d.className='feeditem';const m=document.createElement('span');m.className='small muted';m.textContent=`${r.who||''} · ${r.where}/${r.next}`;const p=document.createElement('span');p.textContent=r.comment;d.append(m,p);el.append(d);});
+}
+document.getElementById('fb').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const where=(document.querySelector('input[name=fb-where]:checked')||{}).value,next=(document.querySelector('input[name=fb-next]:checked')||{}).value;
+  if(!where||!next){st('fb-status',"Pick a score from 1 to 5 for both questions.");return;}
+  if(!db){st('fb-status',"Sign in to send feedback.");return;}
+  const btn=document.getElementById('fb-send');btn.disabled=true;st('fb-status',"Sending…");
+  try{await db.collection("feedback").doc(newId("fb")).set({part:document.getElementById('fb-part').value,where:+where,next:+next,who:document.getElementById('fb-who').value,comment:document.getElementById('fb-comment').value.trim().slice(0,1200),region,at:Date.now()});
+    st('fb-status',"Thanks. Your feedback is in.");track('contrib','feedback');document.getElementById('fb-comment').value='';document.querySelectorAll('.scale input').forEach(i=>i.checked=false);}
+  catch(err){st('fb-status',denied(err));}
+  btn.disabled=false;
+});
+
+/* ---------- Save my plan (private to each signed-in member) ---------- */
+let UID=null,PLANS=[],planMsg="";
+const PLAN_FIELDS=[["state","Need-state",v=>STATES[v-1]?.name||v],["lane","Field",v=>v==="unsure"?"Not sure yet":laneName(v)],["career","Education or career",v=>(CAREER.find(c=>c.id===v)||{name:v}).name],["barrier","Main obstacle",v=>(BARRIERS.find(b=>b.id===v)||{name:v}).name],["region","Region",v=>v==="all"?"Not specified":regionName(v)]];
+function currentAnswers(){return {state:+val('state'),lane:val('lane'),career:val('career'),barrier:val('barrier'),region};}
+function planHTML(){
+  if(dbNull)return `<div class="planbox"><span class="eyebrow">Save my plan</span><span class="small muted">Sign in to save this plan and see how it changes over time.</span></div>`;
+  if(!db||!UID)return "";
+  const cur=currentAnswers(),last=PLANS[0];
+  let cmp="";
+  if(last){
+    const diffs=PLAN_FIELDS.filter(([k])=>String(last[k])!==String(cur[k])).map(([k,l,f])=>`<li>${esc(l)}: ${esc(f(last[k]))} → <b>${esc(f(cur[k]))}</b></li>`);
+    cmp=diffs.length?`<span class="small">Since your plan from ${esc(fmtDate(new Date(last.at).toISOString().slice(0,10)))}:</span><ul>${diffs.join('')}</ul>`:`<span class="small muted">Matches your plan saved ${esc(fmtDate(new Date(last.at).toISOString().slice(0,10)))}.</span>`;
+  }
+  const hist=PLANS.length>1?`<details><summary class="small">Saved plans (${PLANS.length})</summary><ul>${PLANS.slice(0,8).map(p=>`<li>${esc(fmtDate(new Date(p.at).toISOString().slice(0,10)))}: ${esc(STATES[p.state-1]?.name||"")} · ${esc(p.lane==="unsure"?"Not sure yet":laneName(p.lane))}</li>`).join('')}</ul></details>`:"";
+  return `<div class="planbox"><span class="eyebrow">Save my plan</span>${cmp}<div class="actions" style="align-items:center"><button class="btn sm" type="button" id="plan-save">${last?"Save an updated plan":"Save this plan"}</button><span class="status">${esc(planMsg)}</span></div>${hist}<span class="small muted">Saved plans are private to you.</span></div>`;
+}
+function wirePlan(){
+  const b=document.getElementById('plan-save');if(!b)return;
+  b.onclick=async()=>{b.disabled=true;
+    try{await db.collection("data/users/"+UID).doc("plan-"+Date.now()).set({...currentAnswers(),at:Date.now()});planMsg="Saved.";track('plan','saved');}
+    catch(err){planMsg="Couldn't save. Try again.";}
+    renderResult();};
+}
+
+/* ---------- Usage tracking (anonymous, one document per browser session) ---------- */
+const USAGE={counts:{},snapshot:null,dirty:false,busy:false,timer:null,mem:null};
+function sessionId(){try{let s=sessionStorage.getItem('fyp-sid');if(!s){s=Date.now().toString(36)+Math.random().toString(36).slice(2,8);sessionStorage.setItem('fyp-sid',s);}return s;}catch(e){return USAGE.mem||(USAGE.mem=Date.now().toString(36)+Math.random().toString(36).slice(2,8));}}
+function track(group,key){key=String(key).replace(/[^A-Za-z0-9_-]/g,'_').slice(0,60);const g=USAGE.counts[group]||(USAGE.counts[group]={});g[key]=(g[key]||0)+1;USAGE.dirty=true;scheduleFlush();}
+function setSnapshot(s){USAGE.snapshot=s;USAGE.dirty=true;scheduleFlush();}
+function scheduleFlush(){clearTimeout(USAGE.timer);USAGE.timer=setTimeout(flushUsage,4000);}
+async function flushUsage(){
+  if(!db||!USAGE.dirty||USAGE.busy)return;
+  USAGE.busy=true;USAGE.dirty=false;
+  try{await db.collection("usage").doc("s-"+sessionId()).set({day:TODAY,region,lang:LANG,counts:USAGE.counts,snapshot:USAGE.snapshot,at:Date.now()});}catch(e){}
+  USAGE.busy=false;if(USAGE.dirty)scheduleFlush();
+}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')flushUsage();});
+document.querySelector('.wrap').addEventListener('click',e=>{const a=e.target.closest('a[data-rid]');if(a)track('click',a.dataset.rid);});
+
+/* ---------- Usage insights (editors) ---------- */
+let USAGE_ROWS=[];
+function bars(title,entries,label){
+  const top=entries.sort((a,b)=>b[1]-a[1]).slice(0,8),max=Math.max(1,...top.map(x=>x[1]));
+  return `<div class="bars"><span class="eyebrow">${esc(title)}</span>${top.length?top.map(([k,n])=>`<div class="barline"><span class="bt" title="${esc(label(k))}">${esc(label(k))}</span><span class="track"><span class="fill" style="width:${Math.round(n/max*100)}%;display:block"></span></span><span class="num">${n}</span></div>`).join(''):`<span class="small muted">No data yet.</span>`}</div>`;
+}
+function renderInsights(){
+  const box=document.getElementById('insights');box.hidden=!isEditor;if(!isEditor)return;
+  const rows=USAGE_ROWS;st('ins-n',`${rows.length} session${rows.length===1?'':'s'}`);
+  const tally=(fn)=>{const m={};rows.forEach(r=>{const v=fn(r);if(v!=null&&v!=="")m[v]=(m[v]||0)+1;});return Object.entries(m);};
+  const sum=(g)=>{const m={};rows.forEach(r=>{const c=(r.counts||{})[g]||{};for(const k in c)m[k]=(m[k]||0)+c[k];});return Object.entries(m);};
+  const snap=rows.filter(r=>r.snapshot);
+  const sq=k=>{const [l,s]=k.split('-');return `${laneName(l)} · ${STATES[+s-1]?.short||s}`;};
+  const resName=k=>(RES.find(r=>r.id===k)||{name:k}).name;
+  document.getElementById('ins-grid').innerHTML=[
+    bars(`Need-state (${snap.length} completed self-checks)`,tally(r=>r.snapshot?.state),k=>STATES[k-1]?.name||k),
+    bars("Main obstacle",tally(r=>r.snapshot?.barrier),k=>(BARRIERS.find(b=>b.id===k)||{name:k}).name),
+    bars("Field",tally(r=>r.snapshot?.lane),k=>k==="unsure"?"Not sure yet":laneName(k)),
+    bars("Education or career stage",tally(r=>r.snapshot?.career),k=>(CAREER.find(c=>c.id===k)||{name:k}).name),
+    bars("Region (all sessions)",tally(r=>r.region),k=>k==="all"?"Not specified":regionName(k)),
+    bars("Language",tally(r=>r.lang),k=>langLabel(k)),
+    bars("Map squares opened",sum('square'),sq),
+    bars("Education routes opened",sum('route'),k=>(OUT[k]||{title:k}).title),
+    bars("Resources clicked",sum('click'),resName),
+    bars("Library filters used",sum('filter'),k=>k.replace('-',': ')),
+    bars("Saved plans and contributions",[...sum('plan'),...sum('contrib')],k=>({saved:"Plans saved",suggest:"Resource suggestions",org:"Organization requests",feedback:"Feedback"}[k]||k))
+  ].join('');
+}
+
+/* ---------- Translation (Claude, in the page; cached per language) ---------- */
+const LANGS=[["en","English"],["es","Español"],["pt-BR","Português (Brasil)"],["fr","Français"],["de","Deutsch"],["it","Italiano"],["nl","Nederlands"],["cs","Čeština"],["pl","Polski"],["sv","Svenska"],["da","Dansk"],["el","Ελληνικά"],["ru","Русский"],["uk","Українська"],["tr","Türkçe"],["he","עברית"],["ar","العربية"],["fa","فارسی"],["ur","اردو"],["hi","हिन्दी"],["bn","বাংলা"],["zh-CN","中文（简体）"],["zh-TW","中文（繁體）"],["ja","日本語"],["ko","한국어"],["th","ไทย"],["vi","Tiếng Việt"],["id","Bahasa Indonesia"],["ms","Bahasa Melayu"],["tl","Filipino"],["sw","Kiswahili"],["yo","Yorùbá"],["am","አማርኛ"]];
+const RTL=new Set(["he","ar","fa","ur"]);
+const langLabel=c=>(LANGS.find(l=>l[0]===c)||[c,String(c).replace(/^x-/,'')])[1];
+let LANG=store("lang")||"en";
+const TR={},FAILED={},ORIG=new WeakMap(),ORIGPH=new WeakMap(),TOUCHED=new Set();
+let sampleFn=null,trBusy=false,trQueue=new Set(),moTimer=null;const INFLIGHT=new Set();
+const ROOT=document.querySelector('.wrap');
+const hashStr=s=>{let h=5381;for(let i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))|0;return (h>>>0).toString(36);};
+const bucketOf=h=>parseInt(h,36)%16;
+const shouldTr=s=>/[A-Za-z]{2,}/.test(s);
+const langSel=document.getElementById('lang'),langOther=document.getElementById('lang-other'),langGo=document.getElementById('lang-go');
+langSel.innerHTML=LANGS.map(([c,n])=>`<option value="${c}">${esc(n)}</option>`).join('')+`<option value="other">Other language…</option>`;
+const setTrStatus=t=>st('lang-status',t);
+function loadLocal(l){try{return JSON.parse(localStorage.getItem("fyp-tr-"+l)||"{}");}catch(e){return {};}}
+function saveLocal(l){try{localStorage.setItem("fyp-tr-"+l,JSON.stringify(TR[l]));}catch(e){}}
+const docKey=(l,b)=>(l.replace(/[^A-Za-z0-9-]/g,'_').slice(0,40))+"-"+b;
+async function loadShared(l){if(!db)return;for(let b=0;b<16;b++){try{const s=await db.collection("translations").doc(docKey(l,b)).get();if(s.exists){Object.assign(TR[l],(s.data()||{}).s||{});}}catch(e){}}}
+async function saveShared(l,fresh){
+  if(!db)return;const byB={};for(const h in fresh)(byB[bucketOf(h)]||(byB[bucketOf(h)]={}))[h]=fresh[h];
+  for(const b in byB){const ref=db.collection("translations").doc(docKey(l,b));try{await ref.update({s:byB[b]});}catch(e){try{const s=await ref.get();if(!s.exists)await ref.set({lang:l,s:byB[b]});}catch(e2){}}}
+}
+function textNodes(){
+  const out=[],w=document.createTreeWalker(ROOT,NodeFilter.SHOW_TEXT,{acceptNode(n){if(!n.nodeValue.trim())return NodeFilter.FILTER_REJECT;const p=n.parentElement;if(!p||p.closest('script,style,.notranslate,[hidden]'))return NodeFilter.FILTER_REJECT;return NodeFilter.FILTER_ACCEPT;}});
+  while(w.nextNode())out.push(w.currentNode);return out;
+}
+function applyAll(){
+  if(LANG==="en"){restoreAll();return;}
+  const m=TR[LANG]||(TR[LANG]={}),fail=FAILED[LANG]||(FAILED[LANG]=new Set());
+  for(const n of textNodes()){
+    let o=ORIG.get(n);if(o===undefined){o=n.nodeValue;ORIG.set(n,o);}
+    const core=o.trim();if(!shouldTr(core))continue;
+    const t=m[hashStr(core)];
+    if(t!=null){const v=o.replace(core,t);if(n.nodeValue!==v)n.nodeValue=v;TOUCHED.add(n);}
+    else if(!fail.has(core)&&!INFLIGHT.has(core))trQueue.add(core);
+  }
+  ROOT.querySelectorAll('[placeholder]').forEach(el=>{if(el.closest('.notranslate'))return;let o=ORIGPH.get(el);if(o===undefined){o=el.getAttribute('placeholder');ORIGPH.set(el,o);}if(!shouldTr(o))return;const t=m[hashStr(o)];if(t!=null)el.setAttribute('placeholder',t);else if(!fail.has(o)&&!INFLIGHT.has(o))trQueue.add(o);TOUCHED.add(el);});
+  mo.takeRecords();
+  if(trQueue.size)pump();
+}
+function restoreAll(){
+  for(const n of TOUCHED){if(!n.isConnected)continue;if(n.nodeType===3){const o=ORIG.get(n);if(o!=null&&n.nodeValue!==o)n.nodeValue=o;}else{const o=ORIGPH.get(n);if(o!=null)n.setAttribute('placeholder',o);}}
+  TOUCHED.clear();mo.takeRecords();
+}
+const trPrompt=(l,batch)=>`Translate each English string in the JSON array below into ${langLabel(l)}. The text is from a careers guide for students and professionals in psychedelic science, medicine, and policy. Use a clear, professional register. Keep the names of organizations, universities, programs, conferences, laws, credentials, and acronyms (for example IPN, MAPS, LPC, PhD, MSc) in their original form. Keep numbers, dates, and symbols such as "·" and "→". Return only a JSON array of translated strings, with the same length and order as the input.\n\n${JSON.stringify(batch)}`;
+async function pump(){
+  if(trBusy||!trQueue.size||LANG==="en")return;
+  if(!sampleFn){try{sampleFn=await window.claude?.use?.("sample");}catch(e){sampleFn=null;}
+    if(!sampleFn){setTrStatus("Translation isn't available in this view. Open the page signed in to Claude.");trQueue.clear();return;}}
+  trBusy=true;const l=LANG;let done=0;
+  while(trQueue.size&&l===LANG){
+    const batch=[];let chars=0;
+    for(const s of trQueue){if(batch.length&&(batch.length>=40||chars+s.length>4000))break;batch.push(s);chars+=s.length;}
+    batch.forEach(s=>{trQueue.delete(s);INFLIGHT.add(s);});
+    setTrStatus(`Translating into ${langLabel(l)}… ${done} done, ${trQueue.size+batch.length} to go`);
+    try{
+      const out=await sampleFn.json(trPrompt(l,batch),{modelTier:"quick"});
+      const m=TR[l]||(TR[l]={}),fresh={};
+      if(Array.isArray(out)&&out.length===batch.length){batch.forEach((s,i)=>{if(typeof out[i]==="string"&&out[i].trim()){const h=hashStr(s);m[h]=out[i];fresh[h]=out[i];}else FAILED[l].add(s);});}
+      else batch.forEach(s=>FAILED[l].add(s));
+      done+=batch.length;saveLocal(l);saveShared(l,fresh);
+      if(l===LANG)applyAll();
+    }catch(e){
+      const code=e&&e.code;
+      if(code==="not_granted"){setTrStatus("Translation needs your permission. Choose the language again to allow it.");trQueue.clear();sampleFn=null;break;}
+      if(code==="rate_limited"){setTrStatus("Translation paused because a usage limit was reached. Try again later.");trQueue.clear();break;}
+      batch.forEach(s=>FAILED[l].add(s));
+    }
+    batch.forEach(s=>INFLIGHT.delete(s));
+  }
+  trBusy=false;
+  if(LANG!=="en"&&!trQueue.size&&l===LANG)setTrStatus(`Translated into ${langLabel(LANG)} by Claude. Program and organization names stay in their original language. Translations can contain errors.`);
+}
+const mo=new MutationObserver(()=>{if(LANG==="en")return;clearTimeout(moTimer);moTimer=setTimeout(applyAll,80);});
+mo.observe(ROOT,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:["hidden"]});
+async function setLang(code,{fromUser=false}={}){
+  LANG=code;store("lang",code);
+  const known=LANGS.some(l=>l[0]===code);langSel.value=known?code:"other";langOther.hidden=known;langGo.hidden=known;if(!known)langOther.value=langLabel(code);
+  document.documentElement.lang=/^x-/.test(code)?"":code;document.documentElement.dir=RTL.has(code)?"rtl":"ltr";
+  if(code==="en"){restoreAll();setTrStatus("");return;}
+  if(fromUser)track('lang',code);
+  if(!TR[code])TR[code]=loadLocal(code);FAILED[code]=FAILED[code]||new Set();
+  setTrStatus(`Loading ${langLabel(code)}…`);
+  await loadShared(code);
+  if(LANG===code){applyAll();if(!trQueue.size&&!trBusy)setTrStatus(`Translated into ${langLabel(code)} by Claude. Program and organization names stay in their original language. Translations can contain errors.`);}
+}
+langSel.addEventListener('change',()=>{if(langSel.value==="other"){langOther.hidden=false;langGo.hidden=false;langOther.focus();return;}langOther.hidden=true;langGo.hidden=true;setLang(langSel.value,{fromUser:true});});
+langGo.addEventListener('click',()=>{const n=langOther.value.trim();if(!n){setTrStatus("Type the language you'd like.");return;}setLang("x-"+n.slice(0,40),{fromUser:true});});
+langOther.addEventListener('keydown',e=>{if(e.key==="Enter"){e.preventDefault();langGo.click();}});
+
+function renderData(){renderResult();renderMap();renderEdu();renderCards();renderBenefits();renderReview();}
+function renderAll(){renderData();renderRules();renderReview();renderFeedback();renderInsights();}
+renderAll();
+
+/* data */
+(async()=>{
+  try{db=await window.claude?.use?.("db");}catch(e){db=null;}
+  if(!db){dbNull=true;renderAll();setLang(LANG);return;}
+  db.collection("resources").onSnapshot(snap=>{RES=snap.docs.map(d=>({id:d.id,...d.data()}));loaded=true;renderData();renderInsights();},()=>{dbNull=true;renderAll();});
+  db.collection("feedback").onSnapshot(snap=>{FB=snap.docs.map(d=>d.data());renderFeedback();},()=>{});
+  let user=null;
+  try{user=await window.claude.use("user");}catch(e){user=null;}
+  try{isEditor=user?await user.canEdit():false;}catch(e){isEditor=false;}
+  try{UID=user?await user.id():null;}catch(e){UID=null;}
+  if(UID){db.collection("data/users/"+UID).onSnapshot(snap=>{PLANS=snap.docs.map(d=>d.data()).filter(p=>p&&p.at).sort((a,b)=>b.at-a.at);renderResult();},()=>{});}
+  if(isEditor){
+    db.collection("suggestions").onSnapshot(snap=>{SUGG=snap.docs.map(d=>({_id:d.id,...d.data()}));renderReview();},()=>{});
+    db.collection("usage").onSnapshot(snap=>{USAGE_ROWS=snap.docs.map(d=>d.data());renderInsights();},()=>{});
+  }
+  renderReview();renderInsights();renderResult();
+  setLang(LANG);
+})();
+</script>
