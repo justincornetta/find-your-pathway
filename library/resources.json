@@ -179,6 +179,33 @@
   "checked": "2026-10-19"
  },
  {
+  "checked": "2026-10-23",
+  "cost": "Free",
+  "country": "Gabon",
+  "desc": "Gabonese cultural advocacy and preservation work on iboga and Bwiti, with many hours of teaching on YouTube from traditional practitioners.",
+  "flag": "",
+  "id": "blessings-of-the-forest",
+  "lanes": [
+   "policy"
+  ],
+  "name": "Blessings of the Forest",
+  "org": "Blessings of the Forest",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "afme",
+   "global"
+  ],
+  "stages": [
+   1,
+   2
+  ],
+  "topics": [],
+  "trust": "UK community interest company working with Gabonese communities",
+  "type": "Learn",
+  "url": "https://blessingsoftheforest.org"
+ },
+ {
   "checked": "2026-10-14",
   "cost": "Free",
   "country": "",
@@ -705,6 +732,32 @@
   "checked": "2026-10-19"
  },
  {
+  "checked": "2026-10-23",
+  "cost": "Free articles; paid courses",
+  "country": "Online",
+  "desc": "Psychedelic magazine with news, guides, and paid courses.",
+  "flag": "Media company that sells courses; treat course claims with care.",
+  "id": "doubleblind",
+  "lanes": [
+   "support",
+   "policy"
+  ],
+  "name": "DoubleBlind",
+  "org": "DoubleBlind",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "global"
+  ],
+  "stages": [
+   1
+  ],
+  "topics": [],
+  "trust": "Established publication",
+  "type": "Learn",
+  "url": "https://doubleblindmag.com"
+ },
+ {
   "checked": "2026-10-14",
   "cost": "Free",
   "country": "United Kingdom",
@@ -793,6 +846,35 @@
   "url": "https://guides.libraries.emory.edu/ecps"
  },
  {
+  "checked": "2026-10-23",
+  "cost": "",
+  "country": "Irvine, California",
+  "desc": "Summit and working session hosted by the Etheridge Foundation, November 12, 2026.",
+  "flag": "",
+  "id": "etheridge-foundation-rise-summit",
+  "lanes": [
+   "clinical",
+   "research",
+   "policy"
+  ],
+  "name": "Etheridge Foundation RISE Summit",
+  "org": "Etheridge Foundation",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
+  "stages": [
+   2,
+   3,
+   4
+  ],
+  "topics": [],
+  "trust": "Established foundation",
+  "type": "Conference",
+  "url": "https://etheridgefoundation.org"
+ },
+ {
   "checked": "2026-10-14",
   "cost": "Paid (graduate tuition)",
   "country": "United Kingdom",
@@ -858,6 +940,34 @@
   "checked": "2026-10-19"
  },
  {
+  "checked": "2026-10-23",
+  "cost": "Free",
+  "country": "",
+  "desc": "International network linking local psychedelic societies. Shares resources between societies and publishes a starter kit for founding and running one.",
+  "flag": "",
+  "id": "global-psychedelic-society",
+  "lanes": [
+   "support",
+   "policy"
+  ],
+  "name": "Global Psychedelic Society",
+  "org": "Global Psychedelic Society",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "global"
+  ],
+  "stages": [
+   1,
+   2,
+   4
+  ],
+  "topics": [],
+  "trust": "Network of established local societies with public co-directors",
+  "type": "Community",
+  "url": "https://globalpsychedelic.org"
+ },
+ {
   "checked": "2026-10-14",
   "cost": "Free to explore",
   "country": "Israel",
@@ -918,6 +1028,33 @@
   "trust": "Accredited university",
   "type": "Research center",
   "url": "https://psychedelics-study.harvard.edu"
+ },
+ {
+  "checked": "2026-10-23",
+  "cost": "Free",
+  "country": "United States",
+  "desc": "Nonprofit helping military veterans access psychedelic-assisted therapy, with coaching and peer support. Volunteer and outreach roles.",
+  "flag": "",
+  "id": "heroic-hearts-project",
+  "lanes": [
+   "support",
+   "clinical"
+  ],
+  "name": "Heroic Hearts Project",
+  "org": "Heroic Hearts Project",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
+  "stages": [
+   1,
+   2
+  ],
+  "topics": [],
+  "trust": "Established nonprofit",
+  "type": "Community",
+  "url": "https://heroicheartsproject.org"
  },
  {
   "checked": "2026-10-14",
@@ -987,6 +1124,37 @@
   "trust": "Accredited university",
   "type": "Learn",
   "url": "https://www.hopkinspsychedelic.org/online-course"
+ },
+ {
+  "checked": "2026-10-23",
+  "cost": "Paid; talks free online",
+  "country": "New York, NY",
+  "desc": "Annual three-day conference, now in its 19th year, held each October at the New York Academy of Medicine. Talks are released free on YouTube in the weeks after.",
+  "flag": "",
+  "id": "horizons-perspectives-on-psychedelics",
+  "lanes": [
+   "research",
+   "clinical",
+   "policy",
+   "support"
+  ],
+  "name": "Horizons: Perspectives on Psychedelics",
+  "org": "Horizons Media, Inc.",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
+  "stages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "topics": [],
+  "trust": "Educational 501(c)(3) charity; sponsors do not direct the program",
+  "type": "Conference",
+  "url": "https://horizonsconference.org"
  },
  {
   "checked": "2026-10-14",
@@ -1077,6 +1245,66 @@
   "trust": "Accredited university",
   "type": "Research center",
   "url": "https://www.imperial.ac.uk/psychedelic-research-centre/about/"
+ },
+ {
+  "checked": "2026-10-23",
+  "cost": "Free",
+  "country": "",
+  "desc": "Indigenous-led fund supporting the conservation of keystone traditional medicines and their stewards, and benefit-sharing as psychedelic markets grow.",
+  "flag": "",
+  "id": "indigenous-medicine-conservation-fund",
+  "lanes": [
+   "policy"
+  ],
+  "name": "Indigenous Medicine Conservation Fund",
+  "org": "Indigenous Medicine Conservation Fund",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "global",
+   "latam",
+   "sam",
+   "afme",
+   "na"
+  ],
+  "stages": [
+   1,
+   2,
+   4
+  ],
+  "topics": [],
+  "trust": "Registered 501(c)(3), Indigenous-led",
+  "type": "Learn",
+  "url": "https://imc.fund"
+ },
+ {
+  "checked": "2026-10-23",
+  "cost": "",
+  "country": "Túcume, Peru",
+  "desc": "Third International Huachuma Conference, January 29 to 31, 2027, at Museo Túcume in northern Peru, centering Andean traditions and communities.",
+  "flag": "",
+  "id": "international-huachuma-conference",
+  "lanes": [
+   "policy",
+   "research",
+   "support"
+  ],
+  "name": "International Huachuma Conference",
+  "org": "Huachuma Collective and Museo Túcume",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "sam"
+  ],
+  "stages": [
+   2,
+   3,
+   4
+  ],
+  "topics": [],
+  "trust": "Hosted at a national museum in Peru",
+  "type": "Conference",
+  "url": "https://huachumacollective.substack.com"
  },
  {
   "checked": "2026-10-14",
@@ -1509,6 +1737,33 @@
   "flag": "No events listed since 2024; confirm the group is active.",
   "perk": "",
   "checked": "2026-10-19"
+ },
+ {
+  "checked": "2026-10-23",
+  "cost": "Free",
+  "country": "",
+  "desc": "Ethical trade association for the psychedelic field, incubated by Auryn Project. Runs an ethics pledge for organizations, plus a risk-mitigation worksheet and guiding principles.",
+  "flag": "",
+  "id": "north-star",
+  "lanes": [
+   "business",
+   "policy"
+  ],
+  "name": "North Star",
+  "org": "North Star",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "global"
+  ],
+  "stages": [
+   3,
+   4
+  ],
+  "topics": [],
+  "trust": "Ethics initiative with public founders, incubated by Auryn Project",
+  "type": "Community",
+  "url": "https://northstar.guide"
  },
  {
   "checked": "2026-10-14",
@@ -2064,6 +2319,147 @@
   "url": "https://psychedelicscience.org"
  },
  {
+  "checked": "2026-10-23",
+  "cost": "Membership for organizations",
+  "country": "Canada",
+  "desc": "Canada's nonprofit trade association for licensed psychedelic medicine and therapy businesses. Members include researchers, clinics, labs, drug developers, and suppliers; active on federal policy and patient access.",
+  "flag": "",
+  "id": "psycan-psychedelics-canada",
+  "lanes": [
+   "business",
+   "policy"
+  ],
+  "name": "PsyCan (Psychedelics Canada)",
+  "org": "PsyCan",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
+  "stages": [
+   2,
+   3,
+   4
+  ],
+  "topics": [],
+  "trust": "National nonprofit trade association",
+  "type": "Community",
+  "url": "https://psychedelicscanada.org"
+ },
+ {
+  "checked": "2026-10-23",
+  "cost": "Paid",
+  "country": "San Francisco, California",
+  "desc": "Chacruna's annual conference on psychedelic culture, equity, and policy, March 11 to 13, 2027.",
+  "flag": "",
+  "id": "psychedelic-culture-2027-beyond-consensus",
+  "lanes": [
+   "policy",
+   "clinical",
+   "support"
+  ],
+  "name": "Psychedelic Culture 2027: Beyond Consensus",
+  "org": "Chacruna Institute",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
+  "stages": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "topics": [],
+  "trust": "Established nonprofit",
+  "type": "Conference",
+  "url": "https://chacruna.net/events/2027-03-12/"
+ },
+ {
+  "checked": "2026-10-23",
+  "cost": "Free",
+  "country": "New York City and online",
+  "desc": "Community connecting psychedelic and climate work through gatherings and an annual Psychedelic-Climate Week alongside Climate Week NYC, with 25+ partner organizations.",
+  "flag": "",
+  "id": "psychedelics-for-climate-action-psyca",
+  "lanes": [
+   "policy"
+  ],
+  "name": "Psychedelics for Climate Action (PSYCA)",
+  "org": "Psychedelics for Climate Action",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "na",
+   "global"
+  ],
+  "stages": [
+   1,
+   2
+  ],
+  "topics": [],
+  "trust": "Community organization with public founder and partners",
+  "type": "Local community",
+  "url": "https://www.psyca.org"
+ },
+ {
+  "checked": "2026-10-23",
+  "cost": "Free",
+  "country": "",
+  "desc": "Advances research and awareness on psychedelics for chronic pain: research databases, a free clinician course, and a network connecting researchers, providers, and patients with studies and funding.",
+  "flag": "",
+  "id": "psychedelics-pain-association",
+  "lanes": [
+   "research",
+   "clinical"
+  ],
+  "name": "Psychedelics & Pain Association",
+  "org": "Psychedelics & Pain Association",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "global"
+  ],
+  "stages": [
+   2,
+   3,
+   4
+  ],
+  "topics": [],
+  "trust": "Field association with public research databases and a clinician course",
+  "type": "Community",
+  "url": "https://www.psychedelicsandpain.org"
+ },
+ {
+  "checked": "2026-10-23",
+  "cost": "Free podcast; paid courses",
+  "country": "Online",
+  "desc": "Podcast, articles, and courses, including the Vital program aimed at people building careers in psychedelic therapy.",
+  "flag": "Commercial provider; check cost and fit before enrolling.",
+  "id": "psychedelics-today",
+  "lanes": [
+   "clinical",
+   "support"
+  ],
+  "name": "Psychedelics Today",
+  "org": "Psychedelics Today",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "global"
+  ],
+  "stages": [
+   1,
+   2,
+   3
+  ],
+  "topics": [],
+  "trust": "Established education company",
+  "type": "Training",
+  "url": "https://psychedelicstoday.com"
+ },
+ {
   "id": "psysoc-uk",
   "name": "The Psychedelic Society",
   "org": "The Psychedelic Society (UK)",
@@ -2150,6 +2546,37 @@
   "trust": "Government database",
   "type": "Learn",
   "url": "https://pubmed.ncbi.nlm.nih.gov"
+ },
+ {
+  "checked": "2026-10-23",
+  "cost": "",
+  "country": "United States, with programs focused on the Middle East",
+  "desc": "Nonprofit using shared psychedelic practice, research, and art for peacebuilding and healing from collective trauma, currently focused on Palestinian and Israeli groups. Leor Roseman of the University of Exeter sits on its board.",
+  "flag": "",
+  "id": "ripples",
+  "lanes": [
+   "support",
+   "research",
+   "policy"
+  ],
+  "name": "Ripples",
+  "org": "Ripples Alliance",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "afme",
+   "eu",
+   "global"
+  ],
+  "stages": [
+   2,
+   3,
+   4
+  ],
+  "topics": [],
+  "trust": "Registered 501(c)(3) with a university researcher on its board",
+  "type": "Community",
+  "url": "https://ripplesalliance.org"
  },
  {
   "id": "sf-ps",
@@ -2277,6 +2704,34 @@
   "url": "https://med.stanford.edu/spsg.html"
  },
  {
+  "checked": "2026-10-23",
+  "cost": "Free",
+  "country": "",
+  "desc": "Student-led network with campus chapters working on drug policy and harm reduction. A route into advocacy, leadership, and organizing experience.",
+  "flag": "",
+  "id": "students-for-sensible-drug-policy",
+  "lanes": [
+   "policy",
+   "support"
+  ],
+  "name": "Students for Sensible Drug Policy",
+  "org": "Students for Sensible Drug Policy",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "global",
+   "na"
+  ],
+  "stages": [
+   1,
+   2
+  ],
+  "topics": [],
+  "trust": "Established student-led nonprofit",
+  "type": "Community",
+  "url": "https://ssdp.org"
+ },
+ {
   "checked": "2026-10-14",
   "cost": "Varies",
   "country": "Peru (Tarapoto)",
@@ -2371,6 +2826,32 @@
   "url": "https://www.tga.gov.au/products/unapproved-therapeutic-goods/mdma-and-psilocybin-hub/prescribe-mdma-or-psilocybin-psychiatrists"
  },
  {
+  "checked": "2026-10-23",
+  "cost": "About $30 per event; members free",
+  "country": "New York City",
+  "desc": "Member-supported New York community holding monthly \"Find the Others\" nights. Alcohol-free; organizers do not sell or supply substances.",
+  "flag": "",
+  "id": "the-psychedelic-assembly",
+  "lanes": [
+   "support"
+  ],
+  "name": "The Psychedelic Assembly",
+  "org": "The Psychedelic Assembly",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
+  "stages": [
+   1,
+   2
+  ],
+  "topics": [],
+  "trust": "Recurring community with a stated no-substances policy",
+  "type": "Local community",
+  "url": "https://thepsychedelicassembly.com"
+ },
+ {
   "id": "toronto-ps",
   "name": "Toronto Psychedelic Society",
   "org": "Toronto Psychedelic Society",
@@ -2397,6 +2878,31 @@
   "flag": "",
   "perk": "",
   "checked": "2026-10-19"
+ },
+ {
+  "checked": "2026-10-23",
+  "cost": "Free",
+  "country": "Online",
+  "desc": "Psychedelic education newsletter written for a general audience, owned since January 2026 by Althea, a psychedelic care company.",
+  "flag": "",
+  "id": "tricycle-day",
+  "lanes": [
+   "support"
+  ],
+  "name": "Tricycle Day",
+  "org": "Tricycle Day (Althea)",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "global"
+  ],
+  "stages": [
+   1
+  ],
+  "topics": [],
+  "trust": "Established newsletter",
+  "type": "Learn",
+  "url": "https://www.tricycleday.com"
  },
  {
   "id": "tryp",
@@ -2648,6 +3154,34 @@
   "trust": "Accredited university",
   "type": "Training",
   "url": "https://news.uci.edu/2025/07/21/uc-irvine-tapped-to-bring-psychedelic-therapy-education-to-nursing-students"
+ },
+ {
+  "checked": "2026-10-23",
+  "cost": "Free",
+  "country": "New York City",
+  "desc": "Indigenous-led New York City nonprofit building culturally tailored healthcare and community resources. Has co-hosted Chacruna events on Indigenous healthcare.",
+  "flag": "",
+  "id": "urban-indigenous-collective",
+  "lanes": [
+   "clinical",
+   "policy",
+   "support"
+  ],
+  "name": "Urban Indigenous Collective",
+  "org": "Urban Indigenous Collective",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
+  "stages": [
+   1,
+   2
+  ],
+  "topics": [],
+  "trust": "Registered 501(c)(3), Indigenous-led",
+  "type": "Local community",
+  "url": "https://urbanindigenouscollective.org"
  },
  {
   "checked": "2026-10-14",
