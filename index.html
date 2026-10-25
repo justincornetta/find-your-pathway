@@ -1052,7 +1052,7 @@ function card(r){return `<article class="card">
     <div class="meta">${(r.stages||[]).map(s=>`<span class="chip c${s}">${STATES[s-1].short}</span>`).join('')}${(r.topics||[]).includes("neuroscience")?`<span class="chip cx">Neuroscience</span>`:""}</div>
     <p class="regions">${esc((r.regions||[]).map(regionName).join(", "))}</p>
     ${r.flag?`<div class="flag">${esc(r.flag)}</div>`:''}
-    <div class="foot"><span>Why we trust it: ${esc(r.trust||"Under review")}</span><span class="fl"><span>${isStale(r)?`<span class="stale">Needs re-check.</span> `:""}Checked ${esc(fmtDate(r.checked))}</span><button class="linkbtn" type="button" data-report="${esc(r.id)}">Report outdated</button></span></div>
+    <div class="foot"><span>Why we trust it: ${esc(r.trust||"Under review")}</span><span class="fl"><span>${isStale(r)?`<span class="stale">Needs re-check.</span> `:""}Checked ${esc(fmtDate(r.checked))}</span>${db?`<button class="linkbtn" type="button" data-report="${esc(r.id)}">Report outdated</button>`:""}</span></div>
   </article>`;}
 function groupsFor(list){
   const g=F.group;
@@ -1359,7 +1359,7 @@ renderAll();
 /* data */
 (async()=>{
   try{db=await window.claude?.use?.("db");}catch(e){db=null;}
-  if(!db){dbNull=true;renderAll();setLang(LANG);return;}
+  if(!db){dbNull=true;try{const r=await fetch("library/resources.json");if(r.ok){RES=await r.json();loaded=true;}}catch(e){}renderAll();setLang(LANG);return;}
   db.collection("resources").onSnapshot(snap=>{RES=snap.docs.map(d=>({id:d.id,...d.data()}));loaded=true;renderData();renderInsights();},()=>{dbNull=true;renderAll();});
   db.collection("feedback").onSnapshot(snap=>{FB=snap.docs.map(d=>d.data());renderFeedback();},()=>{});
   let user=null;
