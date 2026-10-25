@@ -1,0 +1,67 @@
+name: Slack PR Notification
+
+# Posts PR opened / ready for review / review requested / merged to IPN Slack #github-updates.
+# Adapted from IPN-Member-Portal's slack-pr-review.yml.
+
+on:
+  pull_request:
+    types: [opened, ready_for_review, review_requested, closed]
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    if: |
+      github.event.pull_request.draft == false
+      && (github.event.action != 'closed' || github.event.pull_request.merged == true)
+    steps:
+      - name: Send Slack notification
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          ACTION: ${{ github.event.action }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          REVIEWER_GH: ${{ github.event.requested_reviewer.login }}
+        run: |
+          set -euo pipefail
+          if [ -z "${SLACK_WEBHOOK_URL:-}" ]; then
+            echo "SLACK_WEBHOOK_URL secret is not set; skipping." >&2
+            exit 0
+          fi
+          declare -A SLACK_USER_MAP=(
+            ["justincornetta"]="U061Z7YC3DX"
+            ["LukeStro47"]="U0A9VJCD3AT"
+          )
+          case "$ACTION" in
+            opened|ready_for_review) HEADER="PR Opened — Find Your Pathway" ;;
+            closed) HEADER="PR Merged — Find Your Pathway" ;;
+            review_requested)
+              HEADER="PR Review Requested — Find Your Pathway"
+              ID="${SLACK_USER_MAP[${REVIEWER_GH:-}]:-}"
+              if [ -n "$ID" ]; then REVIEWER="<@${ID}>"; else REVIEWER="${REVIEWER_GH:-}"; fi
+              ;;
+          esac
+          if [ -z "${PR_BODY:-}" ]; then
+            SUMMARY="_No description provided._"
+          else
+            SUMMARY=$(echo "$PR_BODY" | awk 'BEGIN {RS=""} {print; exit}')
+            [ ${#SUMMARY} -gt 400 ] && SUMMARY="${SUMMARY:0:400}…"
+          fi
+          PAYLOAD=$(jq -n \
+            --arg header "$HEADER" --arg num "$PR_NUMBER" --arg title "$PR_TITLE" \
+            --arg url "$PR_URL" --arg author "$PR_AUTHOR" --arg summary "$SUMMARY" \
+            --arg reviewer "${REVIEWER:-}" \
+            '{
+              text: ("\($header): #\($num) \($title)" + (if $reviewer != "" then " — reviewer \($reviewer)" else "" end)),
+              blocks: ([
+                { type: "header", text: { type: "plain_text", text: $header, emoji: true } },
+                { type: "section", fields: [
+                  { type: "mrkdwn", text: ("*PR:*\n<\($url)|#\($num) — \($title)>") },
+                  { type: "mrkdwn", text: ("*Opened by:*\n\($author)") } ] } ]
+                + (if $reviewer != "" then [ { type: "section", text: { type: "mrkdwn", text: ("*Reviewer:*\n\($reviewer)") } } ] else [] end)
+                + [ { type: "section", text: { type: "mrkdwn", text: ("*Summary:*\n\($summary)") } },
+                    { type: "actions", elements: [ { type: "button", text: { type: "plain_text", text: "Open PR" }, url: $url } ] } ])
+            }')
+          curl -sf -X POST "$SLACK_WEBHOOK_URL" -H 'Content-type: application/json' -d "$PAYLOAD"
