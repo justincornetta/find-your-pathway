@@ -8,11 +8,11 @@ IPN's asynchronous career pathways resource (Intercollegiate Psychedelics Networ
 |---|---|
 | `index.html` | v0.3 preview (dark plum brand draft): IPN-branded redesign with a guided self-check, live pathway panel, career map, education routes, library, member benefits, and contribution forms |
 | `archive/v0.1.html` | v0.1, the first version shared with the team on Oct 14, 2026 |
-| `library/resources.json` | Snapshot of the resource library (114 entries; 19 added from the Horizons 2026 Community Allies list on Oct 23, 2026) |
+| `library/resources.json` | Snapshot of the resource library (134 entries as of Oct 25, 2026, matching the build demoed at the Oct 25 Community sync) |
 
 ## How it runs today
 
-The page is a single HTML file published as a Claude artifact. The library, suggestions, feedback, usage counts, translations and saved plans live in the artifact's database (`window.claude.use("db")`), so opening `index.html` directly in a browser shows the layout with an empty library. Moving it onto the IPN website or member portal means swapping that data layer for the site's own backend.
+The page is a single HTML file, also published as a Claude artifact. Inside Claude, the library, suggestions, feedback, usage counts, translations and saved plans live in the artifact's database (`window.claude.use("db")`). Anywhere else (a local server, Netlify), the page loads the library read-only from `library/resources.json`; suggestions, feedback, saved plans and translation need the Claude database and stay off. To preview locally, run `python3 -m http.server` in this folder and open http://localhost:8000 (opening the file directly blocks the fetch). Moving it onto the IPN website or member portal means swapping that data layer for the site's own backend.
 
 ## Design
 

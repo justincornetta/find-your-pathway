@@ -1,5 +1,37 @@
 [
  {
+  "checked": "2026-10-25",
+  "cost": "Paid (graduate tuition)",
+  "country": "United Kingdom (fully online)",
+  "desc": "Part-time online MSc with a dedicated Entheogens and Psychedelics specialist module in the first year. Usually three years part-time, with a postgraduate certificate or diploma as earlier exit points.",
+  "flag": "",
+  "id": "alef-msc",
+  "lanes": [
+   "research",
+   "policy"
+  ],
+  "name": "MSc Consciousness, Spirituality and Transpersonal Psychology (Entheogens and Psychedelics option)",
+  "org": "Alef Trust, validated by Liverpool John Moores University",
+  "outcomes": [
+   "researcher",
+   "philosophy",
+   "anthro"
+  ],
+  "perk": "",
+  "regions": [
+   "eu",
+   "global"
+  ],
+  "stages": [
+   2,
+   3
+  ],
+  "topics": [],
+  "trust": "Accredited university (validated by LJMU)",
+  "type": "Degree program",
+  "url": "https://www.aleftrust.org/academic-learning/masters-degree/psychedelics-and-entheogens/"
+ },
+ {
   "checked": "2026-10-14",
   "cost": "Paid",
   "country": "Brazil (hybrid: online plus São Paulo)",
@@ -58,36 +90,36 @@
   "url": "https://www.monash.edu.my/pages/latest/articles/2025/mapping-new-frontiers-in-psychedelic-medicine"
  },
  {
+  "checked": "2026-10-19",
+  "cost": "Low-cost events",
+  "country": "Australia (Adelaide chapter, regional meetups, online)",
+  "desc": "Monthly integration circles, regional meetups, and an online women's group, with chapters and volunteers across Australia.",
+  "flag": "",
   "id": "aps",
+  "lanes": [
+   "support",
+   "policy"
+  ],
   "name": "Australian Psychedelic Society",
   "org": "Australian Psychedelic Society",
-  "url": "https://www.psychedelicsociety.org.au",
-  "type": "Local community",
+  "outcomes": [
+   "harm"
+  ],
+  "perk": "",
+  "regions": [
+   "oce"
+  ],
   "stages": [
    1,
    2,
    4
   ],
-  "lanes": [
-   "support",
-   "policy"
-  ],
-  "regions": [
-   "oce"
-  ],
-  "country": "Australia (Adelaide chapter, regional meetups, online)",
-  "cost": "Low-cost events",
-  "desc": "Monthly integration circles, regional meetups, and an online women's group, with chapters and volunteers across Australia.",
-  "trust": "Established community organization",
-  "outcomes": [
-   "harm"
-  ],
   "topics": [
    "community"
   ],
-  "flag": "",
-  "perk": "",
-  "checked": "2026-10-19"
+  "trust": "Established community organization",
+  "type": "Local community",
+  "url": "https://www.psychedelicsociety.org.au"
  },
  {
   "checked": "2026-10-14",
@@ -121,6 +153,38 @@
   "url": "https://drugfoundation.org.nz/news-and-reports/auckland-university-microdosing-study"
  },
  {
+  "checked": "2026-10-25",
+  "cost": "Free to explore",
+  "country": "Switzerland",
+  "desc": "One of Europe's most active clinical psychedelic labs, known for human studies of LSD, MDMA, and psilocybin, and for trials in anxiety, depression, and cluster headache. Doctoral theses come out of the group through the University of Basel.",
+  "flag": "",
+  "id": "basel-liechti",
+  "lanes": [
+   "research",
+   "clinical"
+  ],
+  "name": "Psychopharmacology Research Group (Liechti lab)",
+  "org": "University of Basel and University Hospital Basel",
+  "outcomes": [
+   "researcher",
+   "neuro",
+   "drugdev",
+   "psychiatrist"
+  ],
+  "perk": "",
+  "regions": [
+   "eu"
+  ],
+  "stages": [
+   3,
+   4
+  ],
+  "topics": [],
+  "trust": "Accredited university",
+  "type": "Research center",
+  "url": "https://pharma.unibas.ch/en/research/research-groups/clinical-pharmacology-toxicology/research/psychopharmacology/"
+ },
+ {
   "checked": "2026-10-14",
   "cost": "Paid certificate; free public education",
   "country": "United States",
@@ -151,32 +215,32 @@
   "url": "https://psychedelics.berkeley.edu"
  },
  {
+  "checked": "2026-10-19",
+  "cost": "Varies",
+  "country": "Berlin, Germany",
+  "desc": "Berlin network running local talks, meetups, and an online community.",
+  "flag": "No specific 2026 event dates confirmed.",
   "id": "berlin-ps",
+  "lanes": [
+   "support"
+  ],
   "name": "Psychedelic Society Berlin",
   "org": "Psychedelic Society Berlin",
-  "url": "https://psychedelic-society.de",
-  "type": "Local community",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "eu"
+  ],
   "stages": [
    1,
    2
   ],
-  "lanes": [
-   "support"
-  ],
-  "regions": [
-   "eu"
-  ],
-  "country": "Berlin, Germany",
-  "cost": "Varies",
-  "desc": "Berlin network running local talks, meetups, and an online community.",
-  "trust": "Community organization",
-  "outcomes": [],
   "topics": [
    "community"
   ],
-  "flag": "No specific 2026 event dates confirmed.",
-  "perk": "",
-  "checked": "2026-10-19"
+  "trust": "Community organization",
+  "type": "Local community",
+  "url": "https://psychedelic-society.de"
  },
  {
   "checked": "2026-10-23",
@@ -379,65 +443,65 @@
   "url": "https://breakingconvention.co.uk"
  },
  {
+  "checked": "2026-10-19",
+  "cost": "Ticketed circles; free book club",
+  "country": "Brighton, United Kingdom",
+  "desc": "Integration circles every six weeks or so, facilitated by a small team of psychiatrists, psychologists, and counsellors, plus a free book club.",
+  "flag": "",
   "id": "brighton-psy",
+  "lanes": [
+   "support",
+   "clinical"
+  ],
   "name": "Brighton Psychedelics",
   "org": "Brighton Psychedelics",
-  "url": "https://www.brightonpsychedelics.com",
-  "type": "Local community",
+  "outcomes": [
+   "harm"
+  ],
+  "perk": "",
+  "regions": [
+   "eu"
+  ],
   "stages": [
    1,
    2,
    4
   ],
-  "lanes": [
-   "support",
-   "clinical"
-  ],
-  "regions": [
-   "eu"
-  ],
-  "country": "Brighton, United Kingdom",
-  "cost": "Ticketed circles; free book club",
-  "desc": "Integration circles every six weeks or so, facilitated by a small team of psychiatrists, psychologists, and counsellors, plus a free book club.",
-  "trust": "Clinician-facilitated community group",
-  "outcomes": [
-   "harm"
-  ],
   "topics": [
    "community"
   ],
-  "flag": "",
-  "perk": "",
-  "checked": "2026-10-19"
+  "trust": "Clinician-facilitated community group",
+  "type": "Local community",
+  "url": "https://www.brightonpsychedelics.com"
  },
  {
+  "checked": "2026-10-19",
+  "cost": "Varies",
+  "country": "Brooklyn, New York, United States",
+  "desc": "New York community founded in 2015, known for Trip Tales Tuesday storytelling nights, film screenings, talks, and advocacy.",
+  "flag": "No current website or 2026 events confirmed; link is a 2021 profile. Confirm the group is active.",
   "id": "brooklyn-ps",
-  "name": "Brooklyn Psychedelic Society",
-  "org": "Brooklyn Psychedelic Society",
-  "url": "https://www.bkmag.com/2021/09/02/high-society-the-brooklyn-psychedelic-society-preaches-psychedelic-healing/",
-  "type": "Local community",
-  "stages": [
-   1,
-   2
-  ],
   "lanes": [
    "support",
    "policy"
   ],
+  "name": "Brooklyn Psychedelic Society",
+  "org": "Brooklyn Psychedelic Society",
+  "outcomes": [],
+  "perk": "",
   "regions": [
    "na"
   ],
-  "country": "Brooklyn, New York, United States",
-  "cost": "Varies",
-  "desc": "New York community founded in 2015, known for Trip Tales Tuesday storytelling nights, film screenings, talks, and advocacy.",
-  "trust": "Community organization",
-  "outcomes": [],
+  "stages": [
+   1,
+   2
+  ],
   "topics": [
    "community"
   ],
-  "flag": "No current website or 2026 events confirmed; link is a 2021 profile. Confirm the group is active.",
-  "perk": "",
-  "checked": "2026-10-19"
+  "trust": "Community organization",
+  "type": "Local community",
+  "url": "https://www.bkmag.com/2021/09/02/high-society-the-brooklyn-psychedelic-society-preaches-psychedelic-healing/"
  },
  {
   "checked": "2026-10-14",
@@ -530,6 +594,70 @@
   "url": "https://chacruna.net"
  },
  {
+  "checked": "2026-10-25",
+  "cost": "Free to explore",
+  "country": "Portugal (Lisbon)",
+  "desc": "Runs PsyPal, a phase II trial of psilocybin therapy for psychological distress in palliative care patients that began in 2025. A growing center for psychedelic research in Portugal.",
+  "flag": "Link goes to the trial record; the foundation's main site is fchampalimaud.org.",
+  "id": "champalimaud",
+  "lanes": [
+   "clinical",
+   "research"
+  ],
+  "name": "Champalimaud Centre for the Unknown (psilocybin research)",
+  "org": "Champalimaud Foundation",
+  "outcomes": [
+   "psychiatrist",
+   "psychologist",
+   "researcher"
+  ],
+  "perk": "",
+  "regions": [
+   "eu"
+  ],
+  "stages": [
+   3,
+   4
+  ],
+  "topics": [],
+  "trust": "Established research foundation",
+  "type": "Research center",
+  "url": "https://clinicaltrials.gov/study/NCT06782724"
+ },
+ {
+  "checked": "2026-10-25",
+  "cost": "Paid (graduate tuition)",
+  "country": "United States (online, with optional time in Encinitas, California)",
+  "desc": "A 48-unit master's concentration that can be done fully online, full-time in about a year or part-time. Prepares students for transformation-focused and research work and can lead into the school's PhD.",
+  "flag": "This degree does not lead to a counseling or therapy license on its own; check licensure plans before enrolling.",
+  "id": "cihs-ma",
+  "lanes": [
+   "clinical",
+   "research",
+   "support"
+  ],
+  "name": "MA in Psychology: Psychedelics, Consciousness & Transformation",
+  "org": "California Institute for Human Science",
+  "outcomes": [
+   "facilitator",
+   "researcher",
+   "philosophy"
+  ],
+  "perk": "",
+  "regions": [
+   "na",
+   "global"
+  ],
+  "stages": [
+   2,
+   3
+  ],
+  "topics": [],
+  "trust": "Accredited university (WSCUC)",
+  "type": "Degree program",
+  "url": "https://cihs.edu/degrees-and-programs/ma-in-psychology-psychedelics-consciousness-transformation-concentration/"
+ },
+ {
   "checked": "2026-10-14",
   "cost": "Paid",
   "country": "United States",
@@ -561,6 +689,71 @@
   "url": "https://www.ciis.edu/continuing-education/center-for-psychedelic-therapies-and-research"
  },
  {
+  "checked": "2026-10-25",
+  "cost": "Paid (undergraduate tuition)",
+  "country": "United States (online)",
+  "desc": "The first bachelor's degree in psychedelic studies, built for people finishing a degree: mostly online with weekend virtual intensives, completed in about three semesters. Combines research and neuroscience with ethics, law, and Indigenous and spiritual perspectives. Requires at least 54 transferable units.",
+  "flag": "",
+  "id": "ciis-bs",
+  "lanes": [
+   "support",
+   "research",
+   "policy"
+  ],
+  "name": "BS in Psychedelic Studies (online degree completion)",
+  "org": "California Institute of Integral Studies (CIIS)",
+  "outcomes": [
+   "facilitator",
+   "harm",
+   "philosophy",
+   "anthro"
+  ],
+  "perk": "",
+  "regions": [
+   "na",
+   "global"
+  ],
+  "stages": [
+   1,
+   2
+  ],
+  "topics": [],
+  "trust": "Accredited university",
+  "type": "Degree program",
+  "url": "https://www.ciis.edu/academics/continuing-undergraduate-programs/bachelor-science-psychedelic-studies"
+ },
+ {
+  "checked": "2026-10-25",
+  "cost": "Free to explore",
+  "country": "Germany",
+  "desc": "Led Germany's government-funded EPIsoDE trial of psilocybin for treatment-resistant depression with the Charité in Berlin, with support from the MIND Foundation. A key German hub for clinical psychedelic research.",
+  "flag": "",
+  "id": "cimh-mannheim",
+  "lanes": [
+   "research",
+   "clinical"
+  ],
+  "name": "Department of Molecular Neuroimaging (psilocybin research)",
+  "org": "Central Institute of Mental Health (CIMH), Mannheim",
+  "outcomes": [
+   "researcher",
+   "psychiatrist",
+   "neuro"
+  ],
+  "perk": "",
+  "regions": [
+   "eu"
+  ],
+  "stages": [
+   3,
+   4
+  ],
+  "topics": [],
+  "trust": "Academic medical center",
+  "type": "Research center",
+  "url": "https://www.zi-mannheim.de/en/research/departments-research-groups-institutes/molecular-neuroimaging.html"
+ },
+ {
   "checked": "2026-10-14",
   "cost": "Paid training and license fees",
   "country": "United States (Colorado)",
@@ -588,6 +781,34 @@
   "trust": "Government agency",
   "type": "Licensure",
   "url": "https://dpo.colorado.gov/NaturalMedicine"
+ },
+ {
+  "checked": "2026-10-25",
+  "cost": "No added cost to MSW tuition",
+  "country": "United States (New York)",
+  "desc": "Psychedelic-assisted therapy training built into the Master of Social Work: four courses, asynchronous learning, and a 600-hour practicum. For admitted Columbia MSW students; a shorter online minor is opening to all final-year MSW students.",
+  "flag": "",
+  "id": "columbia-pttp",
+  "lanes": [
+   "clinical"
+  ],
+  "name": "Psychedelic Therapy Training Program (within the MSW)",
+  "org": "Columbia University School of Social Work",
+  "outcomes": [
+   "socialwork"
+  ],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
+  "stages": [
+   2,
+   3
+  ],
+  "topics": [],
+  "trust": "Accredited university",
+  "type": "Degree program",
+  "url": "https://pttp.socialwork.columbia.edu/"
  },
  {
   "checked": "2026-10-14",
@@ -638,36 +859,36 @@
   "url": "https://clinicaltrials.gov"
  },
  {
+  "checked": "2026-10-19",
+  "cost": "Free event services; paid test kits",
+  "country": "United States",
+  "desc": "Health and safety nonprofit providing harm reduction at music events and festivals, drug-checking supplies, consent education, and volunteer opportunities.",
+  "flag": "",
   "id": "dancesafe",
+  "lanes": [
+   "support",
+   "policy"
+  ],
   "name": "DanceSafe",
   "org": "DanceSafe",
-  "url": "https://dancesafe.org",
-  "type": "Local community",
+  "outcomes": [
+   "harm"
+  ],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
   "stages": [
    1,
    2,
    3
   ],
-  "lanes": [
-   "support",
-   "policy"
-  ],
-  "regions": [
-   "na"
-  ],
-  "country": "United States",
-  "cost": "Free event services; paid test kits",
-  "desc": "Health and safety nonprofit providing harm reduction at music events and festivals, drug-checking supplies, consent education, and volunteer opportunities.",
-  "trust": "Established nonprofit",
-  "outcomes": [
-   "harm"
-  ],
   "topics": [
    "community"
   ],
-  "flag": "",
-  "perk": "",
-  "checked": "2026-10-19"
+  "trust": "Established nonprofit",
+  "type": "Local community",
+  "url": "https://dancesafe.org"
  },
  {
   "checked": "2026-10-14",
@@ -701,35 +922,35 @@
   "url": "https://dellmed.utexas.edu/units/charmaine-and-gordon-mcgill-center-for-psychedelic-research-and-therapy"
  },
  {
+  "checked": "2026-10-19",
+  "cost": "Mostly free",
+  "country": "Denver, Colorado, United States",
+  "desc": "Nonprofit community of 6,000+ members: educational talks, a book club, processing groups, mycology meetups, and the annual Colorado Psychedelic Cup.",
+  "flag": "",
   "id": "denver-pc",
-  "name": "Psychedelic Club of Denver",
-  "org": "Psychedelic Club of Denver",
-  "url": "https://www.meetup.com/psychedelic-club-of-denver/",
-  "type": "Local community",
-  "stages": [
-   1,
-   2,
-   4
-  ],
   "lanes": [
    "support",
    "policy",
    "research"
   ],
+  "name": "Psychedelic Club of Denver",
+  "org": "Psychedelic Club of Denver",
+  "outcomes": [],
+  "perk": "",
   "regions": [
    "na"
   ],
-  "country": "Denver, Colorado, United States",
-  "cost": "Mostly free",
-  "desc": "Nonprofit community of 6,000+ members: educational talks, a book club, processing groups, mycology meetups, and the annual Colorado Psychedelic Cup.",
-  "trust": "Established community organization",
-  "outcomes": [],
+  "stages": [
+   1,
+   2,
+   4
+  ],
   "topics": [
    "community"
   ],
-  "flag": "",
-  "perk": "",
-  "checked": "2026-10-19"
+  "trust": "Established community organization",
+  "type": "Local community",
+  "url": "https://www.meetup.com/psychedelic-club-of-denver/"
  },
  {
   "checked": "2026-10-23",
@@ -908,36 +1129,36 @@
   "url": "https://www.exeter.ac.uk/research-centres/psychedelic-interdisciplinary-centre/education/"
  },
  {
+  "checked": "2026-10-19",
+  "cost": "Free",
+  "country": "United States (phone and text)",
+  "desc": "Free, confidential psychedelic peer support line by call or text, running since 2021, staffed by trained volunteers.",
+  "flag": "",
   "id": "fireside",
+  "lanes": [
+   "support"
+  ],
   "name": "Fireside Project",
   "org": "Fireside Project",
-  "url": "https://firesideproject.org",
-  "type": "Community",
+  "outcomes": [
+   "harm"
+  ],
+  "perk": "",
+  "regions": [
+   "na",
+   "global"
+  ],
   "stages": [
    1,
    2,
    3
   ],
-  "lanes": [
-   "support"
-  ],
-  "regions": [
-   "na",
-   "global"
-  ],
-  "country": "United States (phone and text)",
-  "cost": "Free",
-  "desc": "Free, confidential psychedelic peer support line by call or text, running since 2021, staffed by trained volunteers.",
-  "trust": "Established nonprofit",
-  "outcomes": [
-   "harm"
-  ],
   "topics": [
    "community"
   ],
-  "flag": "",
-  "perk": "",
-  "checked": "2026-10-19"
+  "trust": "Established nonprofit",
+  "type": "Community",
+  "url": "https://firesideproject.org"
  },
  {
   "checked": "2026-10-23",
@@ -966,6 +1187,36 @@
   "trust": "Network of established local societies with public co-directors",
   "type": "Community",
   "url": "https://globalpsychedelic.org"
+ },
+ {
+  "checked": "2026-10-25",
+  "cost": "€375 for bachelor's and master's students; €500 for PhDs and postdocs",
+  "country": "Netherlands (Groningen)",
+  "desc": "A five-day interdisciplinary summer school on psychedelic research methods for bachelor's, master's, and PhD students, postdocs, and alumni. About 50 places; applications usually open in spring.",
+  "flag": "The 2026 edition ran July 6 to 10. Check the page for 2027 dates.",
+  "id": "groningen-summer",
+  "lanes": [
+   "research",
+   "clinical"
+  ],
+  "name": "Psychedelic Research summer school",
+  "org": "University of Groningen and UMCG, with the OPEN Foundation",
+  "outcomes": [
+   "researcher",
+   "neuro"
+  ],
+  "perk": "",
+  "regions": [
+   "eu"
+  ],
+  "stages": [
+   1,
+   2
+  ],
+  "topics": [],
+  "trust": "Accredited university",
+  "type": "Training",
+  "url": "https://www.rug.nl/research/gradschool-medical-sciences/summer-schools/psychedelic-research/"
  },
  {
   "checked": "2026-10-14",
@@ -1089,6 +1340,37 @@
   "trust": "Accredited university",
   "type": "Research center",
   "url": "https://hopkinspsychedelic.org"
+ },
+ {
+  "checked": "2026-10-25",
+  "cost": "Paid positions",
+  "country": "United States (Maryland)",
+  "desc": "NIDA-funded T32 postdoctoral training at the unit behind Hopkins' psilocybin research, focused on psychedelics and cannabinoids. Open to people finishing a PhD, MD, DO, or PsyD in psychology, pharmacology, neuroscience, nursing, public health, social work, or related fields.",
+  "flag": "T32 slots require US citizenship or permanent residency.",
+  "id": "hopkins-bpru-postdoc",
+  "lanes": [
+   "research",
+   "clinical"
+  ],
+  "name": "Postdoctoral fellowship in psychedelic and drug research",
+  "org": "Johns Hopkins Behavioral Pharmacology Research Unit (BPRU)",
+  "outcomes": [
+   "researcher",
+   "psychologist",
+   "psychiatrist",
+   "neuro"
+  ],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
+  "stages": [
+   3
+  ],
+  "topics": [],
+  "trust": "Academic medical center",
+  "type": "Opportunities",
+  "url": "https://www.hopkinsmedicine.org/psychiatry/research/BPRU/"
  },
  {
   "checked": "2026-10-14",
@@ -1338,35 +1620,35 @@
   "url": "https://www.kcl.ac.uk/research/psychoactive-trials-group"
  },
  {
+  "checked": "2026-10-19",
+  "cost": "Free services; volunteer roles",
+  "country": "Portugal",
+  "desc": "Long-running psychedelic harm-reduction and crisis-support service at Boom Festival, including drug checking. A model for festival care and a place to volunteer.",
+  "flag": "",
   "id": "kosmicare",
+  "lanes": [
+   "support"
+  ],
   "name": "Kosmicare",
   "org": "Kosmicare (at Boom Festival)",
-  "url": "https://boomfestival.org/boom-guide/kosmicare/",
-  "type": "Local community",
+  "outcomes": [
+   "harm"
+  ],
+  "perk": "",
+  "regions": [
+   "eu"
+  ],
   "stages": [
    1,
    2,
    3
   ],
-  "lanes": [
-   "support"
-  ],
-  "regions": [
-   "eu"
-  ],
-  "country": "Portugal",
-  "cost": "Free services; volunteer roles",
-  "desc": "Long-running psychedelic harm-reduction and crisis-support service at Boom Festival, including drug checking. A model for festival care and a place to volunteer.",
-  "trust": "Established harm-reduction project",
-  "outcomes": [
-   "harm"
-  ],
   "topics": [
    "community"
   ],
-  "flag": "",
-  "perk": "",
-  "checked": "2026-10-19"
+  "trust": "Established harm-reduction project",
+  "type": "Local community",
+  "url": "https://boomfestival.org/boom-guide/kosmicare/"
  },
  {
   "checked": "2026-10-14",
@@ -1398,36 +1680,67 @@
   "url": "https://intercollegiatepsychedelics.net"
  },
  {
+  "checked": "2026-10-19",
+  "cost": "Varies",
+  "country": "United States and online",
+  "desc": "Community connecting Latinas with personal, professional, or spiritual ties to psychedelics through events, culturally responsive education, and advocacy.",
+  "flag": "Shares a website with Latinas in Cannabis; confirm a dedicated link.",
   "id": "lip",
-  "name": "Latinas in Psychedelics",
-  "org": "Latinas in Psychedelics (with Latinas in Cannabis)",
-  "url": "https://www.latinas-cannabis.com",
-  "type": "Local community",
-  "stages": [
-   1,
-   2,
-   4
-  ],
   "lanes": [
    "support",
    "policy",
    "business"
   ],
+  "name": "Latinas in Psychedelics",
+  "org": "Latinas in Psychedelics (with Latinas in Cannabis)",
+  "outcomes": [],
+  "perk": "",
   "regions": [
    "na",
    "global"
   ],
-  "country": "United States and online",
-  "cost": "Varies",
-  "desc": "Community connecting Latinas with personal, professional, or spiritual ties to psychedelics through events, culturally responsive education, and advocacy.",
-  "trust": "Community organization",
-  "outcomes": [],
+  "stages": [
+   1,
+   2,
+   4
+  ],
   "topics": [
    "community"
   ],
-  "flag": "Shares a website with Latinas in Cannabis; confirm a dedicated link.",
+  "trust": "Community organization",
+  "type": "Local community",
+  "url": "https://www.latinas-cannabis.com"
+ },
+ {
+  "checked": "2026-10-25",
+  "cost": "Paid",
+  "country": "Portugal (Lisbon, blended)",
+  "desc": "University postgraduate course (1.5 ECTS, about 48 hours) on psychedelic therapy research and clinical practice for health professionals and researchers. Blended format, taught in Portuguese and English.",
+  "flag": "The first edition ran February to June 2026. Check FMUL for the next edition's dates.",
+  "id": "lisbon-fmul",
+  "lanes": [
+   "clinical",
+   "research"
+  ],
+  "name": "Introduction to Psychedelic Therapy: Research and Clinic (postgraduate course)",
+  "org": "Faculty of Medicine, University of Lisbon (FMUL)",
+  "outcomes": [
+   "psychiatrist",
+   "psychologist",
+   "researcher"
+  ],
   "perk": "",
-  "checked": "2026-10-19"
+  "regions": [
+   "eu"
+  ],
+  "stages": [
+   2,
+   3
+  ],
+  "topics": [],
+  "trust": "Accredited university",
+  "type": "Degree program",
+  "url": "https://www.medicina.ulisboa.pt/sites/default/files/2025-09/programa-preliminar-introducao-terapia-com-psicadelicos.pdf"
  },
  {
   "checked": "2026-10-14",
@@ -1458,35 +1771,35 @@
   "url": "https://maps.org"
  },
  {
+  "checked": "2026-10-19",
+  "cost": "Free to browse",
+  "country": "Worldwide",
+  "desc": "Calendar of community-run psychedelic events worldwide: talks, summits, harm-reduction conferences, and gatherings. A good way to find what is happening near you.",
+  "flag": "",
   "id": "maps-events",
-  "name": "Psychedelic community events calendar",
-  "org": "MAPS",
-  "url": "https://maps.org/take-action/events/",
-  "type": "Local community",
-  "stages": [
-   1,
-   2,
-   4
-  ],
   "lanes": [
    "support",
    "policy",
    "research"
   ],
+  "name": "Psychedelic community events calendar",
+  "org": "MAPS",
+  "outcomes": [],
+  "perk": "",
   "regions": [
    "global"
   ],
-  "country": "Worldwide",
-  "cost": "Free to browse",
-  "desc": "Calendar of community-run psychedelic events worldwide: talks, summits, harm-reduction conferences, and gatherings. A good way to find what is happening near you.",
-  "trust": "Established nonprofit",
-  "outcomes": [],
+  "stages": [
+   1,
+   2,
+   4
+  ],
   "topics": [
    "community"
   ],
-  "flag": "",
-  "perk": "",
-  "checked": "2026-10-19"
+  "trust": "Established nonprofit",
+  "type": "Local community",
+  "url": "https://maps.org/take-action/events/"
  },
  {
   "checked": "2026-10-14",
@@ -1684,6 +1997,38 @@
   "url": "https://www.monash.edu/medicine/scs/research/clinical-psychedelic-lab"
  },
  {
+  "checked": "2026-10-25",
+  "cost": "Free to explore",
+  "country": "United States (Michigan)",
+  "desc": "Psychedelic neuroscience and clinical research center. Graduate students in neuroscience, pharmacology, and psychology have taken its Psychedelic Neuroscience course, doctoral students run a seminar series, and any U-M student can join the Student Association for Psychedelic Studies.",
+  "flag": "",
+  "id": "mpsyc",
+  "lanes": [
+   "research",
+   "clinical"
+  ],
+  "name": "Michigan Psychedelic Center (M-PsyC)",
+  "org": "University of Michigan Medical School",
+  "outcomes": [
+   "neuro",
+   "researcher",
+   "psychiatrist"
+  ],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
+  "stages": [
+   1,
+   2,
+   3
+  ],
+  "topics": [],
+  "trust": "Academic medical center",
+  "type": "Research center",
+  "url": "https://michiganpsychedelic.med.umich.edu/"
+ },
+ {
   "checked": "2026-10-14",
   "cost": "Paid",
   "country": "United States (Colorado)",
@@ -1710,33 +2055,65 @@
   "url": ""
  },
  {
-  "id": "nl-ps",
-  "name": "Psychedelic Society of the Netherlands",
-  "org": "Psychedelic Society of the Netherlands",
-  "url": "https://thepsychedelicsociety.nl",
-  "type": "Local community",
+  "checked": "2026-10-25",
+  "cost": "Paid (undergraduate tuition)",
+  "country": "United States (Colorado; some courses online)",
+  "desc": "A 12-credit undergraduate minor within Naropa's BA: Introduction to Psychedelic Studies plus electives such as transpersonal psychology, theories of psychedelic-assisted therapies, and herbal medicine. Several courses have online versions.",
+  "flag": "Naropa's separate psychedelic therapy certificate moved to an independent center in 2024; the minor stays at Naropa.",
+  "id": "naropa-minor",
+  "lanes": [
+   "support",
+   "clinical",
+   "policy"
+  ],
+  "name": "Psychedelic Studies minor",
+  "org": "Naropa University",
+  "outcomes": [
+   "counselor",
+   "facilitator",
+   "philosophy"
+  ],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
   "stages": [
    1,
    2
   ],
+  "topics": [],
+  "trust": "Accredited university",
+  "type": "Degree program",
+  "url": "https://www.naropa.edu/academics/undergraduate-academics/psychedelic-studies-minor-at-naropa-university/"
+ },
+ {
+  "checked": "2026-10-19",
+  "cost": "Varies",
+  "country": "Amsterdam, Netherlands",
+  "desc": "Lectures, film screenings, music events, art classes, discussion groups, and picnics.",
+  "flag": "No events listed since 2024; confirm the group is active.",
+  "id": "nl-ps",
   "lanes": [
    "support",
    "policy"
   ],
+  "name": "Psychedelic Society of the Netherlands",
+  "org": "Psychedelic Society of the Netherlands",
+  "outcomes": [],
+  "perk": "",
   "regions": [
    "eu"
   ],
-  "country": "Amsterdam, Netherlands",
-  "cost": "Varies",
-  "desc": "Lectures, film screenings, music events, art classes, discussion groups, and picnics.",
-  "trust": "Community organization",
-  "outcomes": [],
+  "stages": [
+   1,
+   2
+  ],
   "topics": [
    "community"
   ],
-  "flag": "No events listed since 2024; confirm the group is active.",
-  "perk": "",
-  "checked": "2026-10-19"
+  "trust": "Community organization",
+  "type": "Local community",
+  "url": "https://thepsychedelicsociety.nl"
  },
  {
   "checked": "2026-10-23",
@@ -2040,34 +2417,34 @@
   "url": "https://cph.osu.edu/news/announcements/certificate-interdisciplinary-psychedelic-studies-cips"
  },
  {
+  "checked": "2026-10-19",
+  "cost": "Free",
+  "country": "Ottawa, Canada (online events)",
+  "desc": "Online integration circles and discussion circles for people new to the topic.",
+  "flag": "",
   "id": "ottawa-pen",
+  "lanes": [
+   "support"
+  ],
   "name": "Ottawa Psychedelic Education Network",
   "org": "Ottawa Psychedelic Education Network",
-  "url": "https://www.meetup.com/ottpsychedelic/",
-  "type": "Local community",
+  "outcomes": [
+   "harm"
+  ],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
   "stages": [
    1,
    2
   ],
-  "lanes": [
-   "support"
-  ],
-  "regions": [
-   "na"
-  ],
-  "country": "Ottawa, Canada (online events)",
-  "cost": "Free",
-  "desc": "Online integration circles and discussion circles for people new to the topic.",
-  "trust": "Community meetup group",
-  "outcomes": [
-   "harm"
-  ],
   "topics": [
    "community"
   ],
-  "flag": "",
-  "perk": "",
-  "checked": "2026-10-19"
+  "trust": "Community meetup group",
+  "type": "Local community",
+  "url": "https://www.meetup.com/ottpsychedelic/"
  },
  {
   "checked": "2026-10-14",
@@ -2177,37 +2554,37 @@
   "url": "https://petrieflom.law.harvard.edu"
  },
  {
+  "checked": "2026-10-19",
+  "cost": "Free and low-cost events",
+  "country": "Portland, Oregon, United States",
+  "desc": "Integration circles (including BIPOC, LGBTQ+, neurodiversity, and recovery-focused groups), an education series, community salons, and an advocacy forum on Oregon psilocybin policy.",
+  "flag": "",
   "id": "portland-ps",
+  "lanes": [
+   "support",
+   "policy"
+  ],
   "name": "Portland Psychedelic Society",
   "org": "Portland Psychedelic Society",
-  "url": "https://www.portlandpsychedelic.org",
-  "type": "Local community",
+  "outcomes": [
+   "harm",
+   "facilitator"
+  ],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
   "stages": [
    1,
    2,
    4
   ],
-  "lanes": [
-   "support",
-   "policy"
-  ],
-  "regions": [
-   "na"
-  ],
-  "country": "Portland, Oregon, United States",
-  "cost": "Free and low-cost events",
-  "desc": "Integration circles (including BIPOC, LGBTQ+, neurodiversity, and recovery-focused groups), an education series, community salons, and an advocacy forum on Oregon psilocybin policy.",
-  "trust": "Established community organization",
-  "outcomes": [
-   "harm",
-   "facilitator"
-  ],
   "topics": [
    "community"
   ],
-  "flag": "",
-  "perk": "",
-  "checked": "2026-10-19"
+  "trust": "Established community organization",
+  "type": "Local community",
+  "url": "https://www.portlandpsychedelic.org"
  },
  {
   "checked": "2026-10-14",
@@ -2262,32 +2639,32 @@
   "url": ""
  },
  {
+  "checked": "2026-10-19",
+  "cost": "Free",
+  "country": "Worldwide and online",
+  "desc": "Searchable directory of local and online groups focused on psychedelic experiences, safety, and harm reduction.",
+  "flag": "Listing is self-submitted; check each group before attending.",
   "id": "ps-directory",
+  "lanes": [
+   "support"
+  ],
   "name": "Psychedelic community group directory",
   "org": "Psychedelic Support",
-  "url": "https://psychedelic.support/community/",
-  "type": "Local community",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "global"
+  ],
   "stages": [
    1,
    2
   ],
-  "lanes": [
-   "support"
-  ],
-  "regions": [
-   "global"
-  ],
-  "country": "Worldwide and online",
-  "cost": "Free",
-  "desc": "Searchable directory of local and online groups focused on psychedelic experiences, safety, and harm reduction.",
-  "trust": "Directory with listing rules",
-  "outcomes": [],
   "topics": [
    "community"
   ],
-  "flag": "Listing is self-submitted; check each group before attending.",
-  "perk": "",
-  "checked": "2026-10-19"
+  "trust": "Directory with listing rules",
+  "type": "Local community",
+  "url": "https://psychedelic.support/community/"
  },
  {
   "checked": "2026-10-14",
@@ -2460,66 +2837,66 @@
   "url": "https://psychedelicstoday.com"
  },
  {
+  "checked": "2026-10-19",
+  "cost": "Free and ticketed events",
+  "country": "United Kingdom (London and local groups)",
+  "desc": "UK community running monthly socials with speed-friending and psychedelic storytelling, local groups in Brighton, Manchester, Exeter, and Hastings, symposia, and integration events. Recently marked ten years.",
+  "flag": "",
   "id": "psysoc-uk",
-  "name": "The Psychedelic Society",
-  "org": "The Psychedelic Society (UK)",
-  "url": "https://www.psychedelicsociety.org.uk",
-  "type": "Local community",
-  "stages": [
-   1,
-   2,
-   4
-  ],
   "lanes": [
    "support",
    "policy"
   ],
+  "name": "The Psychedelic Society",
+  "org": "The Psychedelic Society (UK)",
+  "outcomes": [],
+  "perk": "",
   "regions": [
    "eu"
   ],
-  "country": "United Kingdom (London and local groups)",
-  "cost": "Free and ticketed events",
-  "desc": "UK community running monthly socials with speed-friending and psychedelic storytelling, local groups in Brighton, Manchester, Exeter, and Hastings, symposia, and integration events. Recently marked ten years.",
-  "trust": "Established community organization",
-  "outcomes": [],
-  "topics": [
-   "community"
-  ],
-  "flag": "",
-  "perk": "",
-  "checked": "2026-10-19"
- },
- {
-  "id": "psytexas",
-  "name": "Psychedelic Society of Texas (PsyTexas)",
-  "org": "PsyTexas, including the Austin Psychedelic Society",
-  "url": "https://www.psytexas.com",
-  "type": "Local community",
   "stages": [
    1,
    2,
    4
   ],
+  "topics": [
+   "community"
+  ],
+  "trust": "Established community organization",
+  "type": "Local community",
+  "url": "https://www.psychedelicsociety.org.uk"
+ },
+ {
+  "checked": "2026-10-19",
+  "cost": "Free and ticketed events",
+  "country": "Austin and San Antonio, Texas, United States",
+  "desc": "Since 2017: integration circles in person and online, storytelling nights, talks with researchers and policymakers, screenings, and book discussions. States it is not a space to seek or procure substances.",
+  "flag": "",
+  "id": "psytexas",
   "lanes": [
    "support",
    "policy"
   ],
+  "name": "Psychedelic Society of Texas (PsyTexas)",
+  "org": "PsyTexas, including the Austin Psychedelic Society",
+  "outcomes": [
+   "harm"
+  ],
+  "perk": "",
   "regions": [
    "na"
   ],
-  "country": "Austin and San Antonio, Texas, United States",
-  "cost": "Free and ticketed events",
-  "desc": "Since 2017: integration circles in person and online, storytelling nights, talks with researchers and policymakers, screenings, and book discussions. States it is not a space to seek or procure substances.",
-  "trust": "Established community organization",
-  "outcomes": [
-   "harm"
+  "stages": [
+   1,
+   2,
+   4
   ],
   "topics": [
    "community"
   ],
-  "flag": "",
-  "perk": "",
-  "checked": "2026-10-19"
+  "trust": "Established community organization",
+  "type": "Local community",
+  "url": "https://www.psytexas.com"
  },
  {
   "checked": "2026-10-14",
@@ -2579,35 +2956,35 @@
   "url": "https://ripplesalliance.org"
  },
  {
+  "checked": "2026-10-19",
+  "cost": "Free and paid classes",
+  "country": "San Francisco, California, United States",
+  "desc": "501(c)(3) nonprofit running classes, speaker events, and regular integration and support groups. Groups do not offer substances or referrals.",
+  "flag": "",
   "id": "sf-ps",
+  "lanes": [
+   "support"
+  ],
   "name": "San Francisco Psychedelic Society",
   "org": "San Francisco Psychedelic Society",
-  "url": "https://psychedelicsocietysf.org",
-  "type": "Local community",
+  "outcomes": [
+   "harm"
+  ],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
   "stages": [
    1,
    2,
    4
   ],
-  "lanes": [
-   "support"
-  ],
-  "regions": [
-   "na"
-  ],
-  "country": "San Francisco, California, United States",
-  "cost": "Free and paid classes",
-  "desc": "501(c)(3) nonprofit running classes, speaker events, and regular integration and support groups. Groups do not offer substances or referrals.",
-  "trust": "Registered nonprofit",
-  "outcomes": [
-   "harm"
-  ],
   "topics": [
    "community"
   ],
-  "flag": "",
-  "perk": "",
-  "checked": "2026-10-19"
+  "trust": "Registered nonprofit",
+  "type": "Local community",
+  "url": "https://psychedelicsocietysf.org"
  },
  {
   "checked": "2026-10-14",
@@ -2639,6 +3016,36 @@
   "trust": "Academic medical center",
   "type": "Research center",
   "url": "https://www.mountsinai.org/about/newsroom/2021/mount-sinai-health-system-launches-center-for-psychedelic-research"
+ },
+ {
+  "checked": "2026-10-25",
+  "cost": "$375 per course",
+  "country": "United States (Santa Fe, New Mexico)",
+  "desc": "A 96-hour certificate of three required and three elective courses for clinical professionals and community members, with NBCC continuing education credit. Graduate students at the college can take the courses as electives.",
+  "flag": "",
+  "id": "southwestern-cert",
+  "lanes": [
+   "clinical",
+   "support"
+  ],
+  "name": "Psychedelic Studies Certificate Program",
+  "org": "Southwestern College / New Earth Institute",
+  "outcomes": [
+   "counselor",
+   "facilitator"
+  ],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
+  "stages": [
+   2,
+   3
+  ],
+  "topics": [],
+  "trust": "Accredited college",
+  "type": "Training",
+  "url": "https://www.swc.edu/applying-to-certificate-specialty-programs/applying-to-cpsychedelic-studies-certificate-program/"
  },
  {
   "checked": "2026-10-14",
@@ -2852,32 +3259,32 @@
   "url": "https://thepsychedelicassembly.com"
  },
  {
+  "checked": "2026-10-19",
+  "cost": "Free",
+  "country": "Toronto, Canada (online events)",
+  "desc": "Community of about 3,800 members hosting monthly online conversations about psychedelics and a men's connection circle.",
+  "flag": "",
   "id": "toronto-ps",
+  "lanes": [
+   "support"
+  ],
   "name": "Toronto Psychedelic Society",
   "org": "Toronto Psychedelic Society",
-  "url": "https://www.meetup.com/torontopsychedelic/",
-  "type": "Local community",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
   "stages": [
    1,
    2
   ],
-  "lanes": [
-   "support"
-  ],
-  "regions": [
-   "na"
-  ],
-  "country": "Toronto, Canada (online events)",
-  "cost": "Free",
-  "desc": "Community of about 3,800 members hosting monthly online conversations about psychedelics and a men's connection circle.",
-  "trust": "Community meetup group",
-  "outcomes": [],
   "topics": [
    "community"
   ],
-  "flag": "",
-  "perk": "",
-  "checked": "2026-10-19"
+  "trust": "Community meetup group",
+  "type": "Local community",
+  "url": "https://www.meetup.com/torontopsychedelic/"
  },
  {
   "checked": "2026-10-23",
@@ -2905,35 +3312,35 @@
   "url": "https://www.tricycleday.com"
  },
  {
+  "checked": "2026-10-19",
+  "cost": "Ticketed",
+  "country": "Berlin, Germany",
+  "desc": "Cultural expo with talks, panels, workshops, immersive experiences, and a cultural program (held May 2026 at Funkhaus Berlin).",
+  "flag": "",
   "id": "tryp",
-  "name": "TRYP Expo Berlin",
-  "org": "TRYP",
-  "url": "https://www.tryp.de",
-  "type": "Local community",
-  "stages": [
-   1,
-   2,
-   4
-  ],
   "lanes": [
    "support",
    "business",
    "policy"
   ],
+  "name": "TRYP Expo Berlin",
+  "org": "TRYP",
+  "outcomes": [],
+  "perk": "",
   "regions": [
    "eu"
   ],
-  "country": "Berlin, Germany",
-  "cost": "Ticketed",
-  "desc": "Cultural expo with talks, panels, workshops, immersive experiences, and a cultural program (held May 2026 at Funkhaus Berlin).",
-  "trust": "Established event",
-  "outcomes": [],
+  "stages": [
+   1,
+   2,
+   4
+  ],
   "topics": [
    "community"
   ],
-  "flag": "",
-  "perk": "",
-  "checked": "2026-10-19"
+  "trust": "Established event",
+  "type": "Local community",
+  "url": "https://www.tryp.de"
  },
  {
   "checked": "2026-10-14",
@@ -3128,6 +3535,72 @@
   "url": "https://psychedelics.ucsf.edu"
  },
  {
+  "checked": "2026-10-25",
+  "cost": "Paid (graduate tuition)",
+  "country": "Canada (Ottawa)",
+  "desc": "Interdisciplinary master's covering the therapeutic, spiritual, and ritual uses of psychedelics across cultures, with a research-paper or coursework option and formal training in psychedelic-assisted therapies for clinicians and spiritual care providers. A French-language version is also offered.",
+  "flag": "",
+  "id": "uottawa-ma",
+  "lanes": [
+   "clinical",
+   "research",
+   "policy"
+  ],
+  "name": "MA in Psychedelics and Consciousness Studies",
+  "org": "University of Ottawa, School of Psychology",
+  "outcomes": [
+   "counselor",
+   "psychologist",
+   "researcher",
+   "philosophy",
+   "anthro"
+  ],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
+  "stages": [
+   2,
+   3
+  ],
+  "topics": [],
+  "trust": "Accredited university",
+  "type": "Degree program",
+  "url": "https://catalogue.uottawa.ca/en/graduate/master-arts-psychedelics-consciousness-studies/"
+ },
+ {
+  "checked": "2026-10-25",
+  "cost": "Paid (graduate tuition)",
+  "country": "Canada (Ottawa)",
+  "desc": "Three graduate courses (9 units) on the science and therapeutic uses of psychedelics, from psychedelic psychotherapies to neuroscience and consciousness studies. Open to psychology graduate students and approved non-degree students, and stackable toward the MA.",
+  "flag": "",
+  "id": "uottawa-micro",
+  "lanes": [
+   "clinical",
+   "research"
+  ],
+  "name": "Graduate microprogram in Psychedelic Science",
+  "org": "University of Ottawa, School of Psychology",
+  "outcomes": [
+   "psychologist",
+   "counselor",
+   "neuro",
+   "researcher"
+  ],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
+  "stages": [
+   2,
+   3
+  ],
+  "topics": [],
+  "trust": "Accredited university",
+  "type": "Degree program",
+  "url": "https://catalogue.uottawa.ca/en/graduate/microprogram-psychedelic-science/"
+ },
+ {
   "checked": "2026-10-14",
   "cost": "n/a (faculty program)",
   "country": "United States",
@@ -3154,6 +3627,39 @@
   "trust": "Accredited university",
   "type": "Training",
   "url": "https://news.uci.edu/2025/07/21/uc-irvine-tapped-to-bring-psychedelic-therapy-education-to-nursing-students"
+ },
+ {
+  "checked": "2026-10-25",
+  "cost": "Free to explore",
+  "country": "United States (Utah)",
+  "desc": "Clinical trials of psilocybin, ketamine, and 5-MeO-DMT combined with mindfulness and group therapy, including state-funded work with veterans. Contact the team about research roles; the psychiatry department lists fellowships.",
+  "flag": "",
+  "id": "upsi",
+  "lanes": [
+   "clinical",
+   "research"
+  ],
+  "name": "Psychedelic Science Initiative (U-PSI)",
+  "org": "University of Utah, Huntsman Mental Health Institute",
+  "outcomes": [
+   "psychiatrist",
+   "psychologist",
+   "researcher",
+   "coordinator"
+  ],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
+  "stages": [
+   2,
+   3,
+   4
+  ],
+  "topics": [],
+  "trust": "Academic medical center",
+  "type": "Research center",
+  "url": "https://medicine.utah.edu/psychiatry/research/labs/upsi"
  },
  {
   "checked": "2026-10-23",
@@ -3251,6 +3757,71 @@
   "url": "https://pgsm.fmrp.usp.br/en/orientadores/rafael-guimaraes-dos-santos/"
  },
  {
+  "checked": "2026-10-25",
+  "cost": "Paid; fees announced each year",
+  "country": "Netherlands (Amsterdam)",
+  "desc": "Two-week, credit-bearing course on how psychedelics have shaped human history, religion, and culture. Open to advanced bachelor's and master's students, PhD students, and professionals. Next edition June 13 to 25, 2027; early deadline February 7, 2027.",
+  "flag": "",
+  "id": "uva-psy-universe",
+  "lanes": [
+   "research",
+   "policy",
+   "support"
+  ],
+  "name": "The Psychedelic Universe (summer course, 4 ECTS)",
+  "org": "University of Amsterdam Summer School",
+  "outcomes": [
+   "philosophy",
+   "anthro",
+   "researcher"
+  ],
+  "perk": "",
+  "regions": [
+   "eu"
+  ],
+  "stages": [
+   1,
+   2
+  ],
+  "topics": [],
+  "trust": "Accredited university",
+  "type": "Degree program",
+  "url": "https://www.uva.nl/en/programmes/summer-courses/the-psychedelic-universe/the-psychedelic-universe.html"
+ },
+ {
+  "checked": "2026-10-25",
+  "cost": "Free to explore",
+  "country": "United States (Washington)",
+  "desc": "Studies psilocybin and ibogaine for addiction and PTSD, alongside qualitative research on underground providers and spiritual communities. Runs a psychedelic education and harm reduction clinic and is building a clinical rotation for trainees.",
+  "flag": "",
+  "id": "uw-ntap",
+  "lanes": [
+   "clinical",
+   "research",
+   "support"
+  ],
+  "name": "Center for Novel Therapeutics in Addiction Psychiatry (NTAP)",
+  "org": "University of Washington, Department of Psychiatry",
+  "outcomes": [
+   "psychiatrist",
+   "researcher",
+   "harm"
+  ],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
+  "stages": [
+   2,
+   3,
+   4
+  ],
+  "topics": [],
+  "trust": "Academic medical center",
+  "type": "Research center",
+  "url": "https://ntap.psychiatry.uw.edu/"
+ },
+ {
   "checked": "2026-10-14",
   "cost": "Paid (graduate tuition)",
   "country": "United States",
@@ -3280,6 +3851,38 @@
   "trust": "Accredited university",
   "type": "Degree program",
   "url": "https://pharmacy.wisc.edu/psychoactive-pharmaceutical-investigation/about/"
+ },
+ {
+  "checked": "2026-10-25",
+  "cost": "Paid (graduate tuition)",
+  "country": "United States (online)",
+  "desc": "A shorter, online graduate certificate from the team behind UW–Madison's master's in Psychoactive Pharmaceutical Investigation. Covers how psychedelic and other psychoactive medicines are studied, regulated, and developed, for people who already hold a bachelor's degree.",
+  "flag": "",
+  "id": "uwm-capstone",
+  "lanes": [
+   "research",
+   "business"
+  ],
+  "name": "Capstone Certificate in Psychoactive Pharmaceutical Investigation",
+  "org": "University of Wisconsin–Madison, School of Pharmacy",
+  "outcomes": [
+   "drugdev",
+   "researcher",
+   "coordinator"
+  ],
+  "perk": "",
+  "regions": [
+   "na",
+   "global"
+  ],
+  "stages": [
+   2,
+   3
+  ],
+  "topics": [],
+  "trust": "Accredited university",
+  "type": "Degree program",
+  "url": "https://pdc.wisc.edu/degrees/psychoactive-pharmaceutical-investigation-capstone/"
  },
  {
   "checked": "2026-10-14",
@@ -3339,6 +3942,39 @@
   "trust": "Job board",
   "type": "Opportunities",
   "url": ""
+ },
+ {
+  "checked": "2026-10-25",
+  "cost": "Free to explore",
+  "country": "United States (Wisconsin)",
+  "desc": "Home of UW–Madison's psychedelic clinical research and its first-in-class master's and certificate in psychoactive pharmaceutical investigation. Funds UW students and staff for research, travel, and events, and trains treatment facilitators.",
+  "flag": "",
+  "id": "wisc-cpre",
+  "lanes": [
+   "research",
+   "clinical"
+  ],
+  "name": "Center for Psychedelic Research and Education",
+  "org": "University of Wisconsin–Madison, School of Pharmacy",
+  "outcomes": [
+   "drugdev",
+   "researcher",
+   "coordinator",
+   "neuro"
+  ],
+  "perk": "",
+  "regions": [
+   "na"
+  ],
+  "stages": [
+   2,
+   3,
+   4
+  ],
+  "topics": [],
+  "trust": "Accredited university",
+  "type": "Research center",
+  "url": "https://research.pharmacy.wisc.edu/cpre/"
  },
  {
   "checked": "2026-10-14",

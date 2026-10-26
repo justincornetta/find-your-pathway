@@ -62,6 +62,63 @@ a:hover{text-decoration-thickness:2px}
 .herocta .btn{height:52px;padding:0 28px;font-size:16px}
 .ver{font-size:13px;color:var(--on-night-muted);margin-top:22px}
 .heronet{min-width:0}
+/* hero network: three viewpoints (Calm, Lively, 3D) over one set of stages, branches and hubs */
+.hv-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin:0 0 6px}
+.hv-bar .hint{margin:0}
+.hv-views{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--night-rule);border-radius:10px}
+.hv-views button{font:600 13px var(--f-body);border:0;background:none;color:var(--on-night-muted);padding:6px 12px;border-radius:7px;cursor:pointer;min-height:36px}
+.hv-views button[aria-pressed="true"]{background:var(--sun);color:#2B1A40}
+.hv-views button:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
+.hv-cap{min-height:3.1em;margin:6px 0 0;font-size:14.5px;line-height:1.45;color:var(--on-night-muted)}
+.hv-cap b{color:var(--on-night);font-weight:600}
+.hv-acts{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px}
+.hv-chip{font:500 14px var(--f-body);color:var(--on-night);background:var(--night-panel);border:1px solid var(--night-rule);border-radius:999px;padding:7px 13px;cursor:pointer;min-height:36px}
+.hv-chip:hover,.hv-chip:focus-visible{background:var(--sun);border-color:var(--sun);color:#2B1A40}
+.hv-q{font-size:13.5px;margin-right:16px}
+.fnow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 0 10px;font-size:14px}
+.fnow .fx{font:500 14px var(--f-body);display:inline-flex;align-items:center;gap:6px;padding:5px 8px 5px 12px;border-radius:999px;border:1px solid var(--violet,#7040A0);background:var(--lav,#EFE6F8);color:#2B1A40;cursor:pointer;min-height:32px}
+.fnow .fx span{font-size:16px;line-height:1;opacity:.7}
+.fnow .fx:hover span,.fnow .fx:focus-visible span{opacity:1}
+.fclear{font:600 14px var(--f-body);height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--control);background:transparent;color:inherit;cursor:pointer}
+.fclear:hover,.fclear:focus-visible{background:var(--sun,#FFD23F);border-color:var(--sun,#FFD23F);color:#2B1A40}
+.qintro{margin:0 0 18px;max-width:60ch;color:var(--muted,inherit)}
+.hvbox{position:relative;width:100%;aspect-ratio:10/9;container-type:inline-size}
+.hvbox svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.hvbox line{stroke-linecap:round;vector-effect:non-scaling-stroke;transition:opacity .25s ease,stroke .25s ease}
+.hvbox .e-syn{stroke:var(--fiber);stroke-width:.9}
+.hvbox .e-bridge{stroke:#AF8BCD;stroke-width:1;opacity:.6;stroke-dasharray:2 4}
+.hvbox .e-den,.hvbox .e-hub{stroke:#AF8BCD;stroke-width:1.4;opacity:.9}
+.hvbox .e-hub{stroke-dasharray:3 3}
+.hvbox .e-axon{stroke:none}
+.hvbox .mn{fill:#CBB8E0;transition:opacity .25s ease}
+.hvbox .spark{fill:#FFE58A}
+.hv-leaf,.hv-knot{position:absolute;background:none;border:0;cursor:pointer;white-space:nowrap;transition:opacity .25s ease,color .2s}
+.hv-leaf{display:flex;align-items:center;gap:7px;transform:translate(5px,-50%);padding:4px 0 4px 8px;font:500 clamp(11px,2.7cqi,13px)/1.2 var(--f-body);color:var(--on-night-muted);border-radius:999px}
+.hv-leaf .ldot{flex:none;width:10px;height:10px;border-radius:50%;background:#CBB8E0;box-shadow:0 0 8px 1px rgba(203,184,224,.55)}
+.hv-leaf.lr{flex-direction:row-reverse;transform:translate(-5px,-50%);padding:4px 8px 4px 0}
+.hv-leaf.hub{color:var(--on-night);font-weight:600}
+.hv-leaf.hub .ldot{background:transparent;border:2px solid #CBB8E0;width:12px;height:12px}
+.hv-leaf:hover,.hv-leaf:focus-visible{color:var(--sun)} .hv-leaf:hover .ldot,.hv-leaf:focus-visible .ldot{background:var(--sun);border-color:var(--sun)}
+.hv-knot{display:flex;align-items:center;gap:10px;transform:translate(-13px,-50%);padding:6px 10px 6px 3px;color:var(--on-night);font:600 clamp(13px,3.3cqi,16px)/1.15 var(--f-display);text-align:left;border-radius:999px}
+.hv-knot .dot{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--night);box-shadow:0 0 0 2px #AF8BCD,0 0 14px 2px rgba(203,184,224,.45);transition:background-color .2s,box-shadow .2s}
+.hv-knot[data-s="1"] .dot{background:var(--n1)}.hv-knot[data-s="2"] .dot{background:var(--n2)}.hv-knot[data-s="3"] .dot{background:var(--n3)}.hv-knot[data-s="4"] .dot{background:var(--n4)}
+.hv-knot .kc{display:block;font:400 clamp(11px,2.6cqi,13px)/1.3 var(--f-body);color:var(--on-night-muted)}
+.hv-knot:hover,.hv-knot:focus-visible{color:var(--sun)}.hv-knot:hover .dot,.hv-knot:focus-visible .dot{background:var(--sun);box-shadow:0 0 0 2px var(--sun),0 0 18px 4px rgba(255,210,63,.45)}
+.hv-knot:focus-visible,.hv-leaf:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
+.hv-knot.k-left{flex-direction:row-reverse;transform:translate(calc(-100% + 13px),-50%);padding:6px 3px 6px 10px;text-align:right}
+.hv-knot.k-above{flex-direction:column-reverse;align-items:center;gap:4px;transform:translate(-50%,calc(-100% + 13px));padding:3px 8px;text-align:center}
+.hv-knot.k-right[data-s="4"]{white-space:normal;max-width:24cqi}
+/* calm: pointing at a stage fades the rest back */
+.hvbox[data-focus] line:not(.e-axon),.hvbox[data-focus] .mn{opacity:.12!important}
+.hvbox[data-focus] .hv-leaf,.hvbox[data-focus] .hv-knot{opacity:.35}
+.hvbox[data-focus="1"] [data-s="1"],.hvbox[data-focus="2"] [data-s="2"],.hvbox[data-focus="3"] [data-s="3"],.hvbox[data-focus="4"] [data-s="4"],.hvbox[data-focus="h"] [data-s="h"]{opacity:1!important}
+.hvbox[data-focus="1"] line[data-s="1"],.hvbox[data-focus="2"] line[data-s="2"],.hvbox[data-focus="3"] line[data-s="3"],.hvbox[data-focus="4"] line[data-s="4"],.hvbox[data-focus="h"] line[data-s="h"]{stroke:var(--sun);opacity:1!important}
+@container (max-width:460px){.hv-leaf{display:none}.hv-knot{font-size:12.5px;gap:7px}.hv-knot .dot{width:16px;height:16px}.hv-knot.k-right[data-s="4"]{flex-direction:row-reverse;transform:translate(calc(-100% + 11px),-50%);text-align:right;max-width:none;white-space:nowrap;padding:6px 3px 6px 10px}}
+@media (prefers-reduced-motion:no-preference){
+  .hvbox.draw .hv-line-g{opacity:0;animation:fade 1.2s .2s ease-out forwards}
+  .hvbox.draw .hv-leaf{opacity:0;animation:fade .8s 1s ease-out forwards}
+  .hvbox.draw .hv-knot{opacity:0;animation:fade .5s .3s ease-out forwards}
+}
 .hint{font-size:14px;color:var(--on-night-muted);margin:0 0 4px}
 
 /* the network (hero, live panel) */
@@ -360,17 +417,18 @@ html:active-view-transition-type(backward)::view-transition-new(qstep){animation
       <p class="lang-status notranslate" id="lang-status"></p>
       <div class="herogrid">
         <div>
-          <h1>So you want to work in psychedelics.</h1>
-          <p class="lede">Five questions show where you are on the path, what's in your way, and the first three things worth doing. Then explore the career map, education routes, and a library of programs and communities worldwide.</p>
+          <h1>Find Your Pathway</h1>
+          <p class="lede">So you want to work in psychedelics? Wherever you're starting from, there's a place for you here. Explore careers, programs, and communities at your own pace. If you'd like a nudge, a few quick questions can suggest where to start.</p>
           <div class="herocta">
-            <button class="btn" type="button" id="hero-start">Find where I am</button>
-            <button class="linkbtn" type="button" id="hero-lib">Browse the library<span id="hero-count"></span></button>
+            <button class="btn" type="button" id="hero-lib"><span id="hero-count">Browse the library</span></button>
+            <button class="linkbtn" type="button" id="hero-start">Want ideas picked for you? Tell us a little about yourself</button>
           </div>
           <p class="ver">Preview v0.3, dark plum brand draft, for IPN team testing</p>
         </div>
         <div class="heronet">
-          <p class="hint">Or tap the stage that sounds most like you.</p>
+          <div class="hv-bar"><p class="hint">Tap a stage to explore it, or a branch to go straight there.</p><div class="hv-views notranslate" id="hv-views" role="group" aria-label="Network view"><button type="button" data-v="calm" aria-pressed="true">Calm</button><button type="button" data-v="lively" aria-pressed="false">Lively</button></div></div>
           <div id="hero-net"></div>
+          <p class="hv-cap" id="hv-cap" aria-live="polite"></p>
         </div>
       </div>
     </div>
@@ -378,22 +436,23 @@ html:active-view-transition-type(backward)::view-transition-new(qstep){animation
 
   <main class="in">
   <nav class="tabs" role="tablist" aria-label="Find Your Pathway sections">
-    <button role="tab" id="tab-a" aria-controls="p-a" aria-selected="true">Where am I?</button>
+    <button role="tab" id="tab-c" aria-controls="p-c" aria-selected="true">Library &amp; member benefits</button>
     <button role="tab" id="tab-b" aria-controls="p-b" aria-selected="false">Career map &amp; education</button>
-    <button role="tab" id="tab-c" aria-controls="p-c" aria-selected="false">Library &amp; member benefits</button>
+    <button role="tab" id="tab-a" aria-controls="p-a" aria-selected="false">Find your fit</button>
     <button role="tab" id="tab-d" aria-controls="p-d" aria-selected="false">Help it grow</button>
   </nav>
 
   <section id="p-a" role="tabpanel" aria-labelledby="tab-a">
     <div id="quiz-view" class="qgrid">
       <div class="qmain">
+        <p class="qintro">Tell us a little about where you are and what you're after, and we'll point you to good places to start. It takes about a minute, and you can skip ahead whenever you like.</p>
         <div class="qprog"><div class="dots" id="qdots" aria-hidden="true"></div><span class="small muted" id="qcount"></span></div>
         <p class="qecho" id="qecho"></p>
         <form id="quiz" onsubmit="return false">
           <fieldset class="q" data-step="0"><legend tabindex="-1">Which sounds most like you?</legend><div class="opts" id="q-state"></div></fieldset>
           <fieldset class="q" data-step="1"><legend tabindex="-1">Which kind of work pulls at you most?</legend><div class="opts" id="q-lane"></div></fieldset>
           <fieldset class="q" data-step="2"><legend tabindex="-1">Where are you in your education or career?</legend><div class="opts" id="q-stage"></div></fieldset>
-          <fieldset class="q" data-step="3"><legend tabindex="-1">What's getting in the way most right now?</legend><div class="opts" id="q-barrier"></div></fieldset>
+          <fieldset class="q" data-step="3"><legend tabindex="-1">What would help you most right now?</legend><div class="opts" id="q-barrier"></div></fieldset>
           <fieldset class="q" data-step="4"><legend tabindex="-1">Where are you based?</legend><div class="opts two" id="q-region"></div></fieldset>
         </form>
         <div class="qnav">
@@ -454,12 +513,11 @@ html:active-view-transition-type(backward)::view-transition-new(qstep){animation
     </div>
     <div id="lib-view">
       <div class="panel-intro">
-        <span class="eyebrow">Resource library</span>
         <h2>Programs, degrees and communities</h2>
-        <p class="muted">Programs, degrees, licenses, research centers, and communities across the field. Each entry says who runs it, why we trust it, and when it was last checked. The library grows as members, partners, and the team add to it.</p>
+        <p class="muted">Places worth knowing about, from degree programs and trainings to research groups and local communities around the world. Each entry tells you who runs it and why it's here, and we check them regularly so the details stay current. Know a good one we're missing? Suggest it and help the library grow.</p>
       </div>
       <div class="filters">
-        <div class="searchrow"><input class="search" id="search" type="search" placeholder="Search programs, organizations, countries" aria-label="Search the library"></div>
+        <div class="searchrow"><input class="search" id="search" type="search" placeholder="Search programs, organizations, countries" aria-label="Search the library"><button type="button" class="fclear" id="f-clear" hidden>Clear all filters</button></div>
         <details class="filterbox" id="fbox">
           <summary>Filter by stage, field, and type <span class="badge" id="fcount" hidden></span></summary>
           <div class="fbody">
@@ -471,6 +529,7 @@ html:active-view-transition-type(backward)::view-transition-new(qstep){animation
         </details>
         <div class="grouprow" id="f-group"><span class="eyebrow">Group by</span></div>
       </div>
+      <div class="fnow" id="fnow" hidden></div>
       <div class="count"><span id="count"></span><span><span class="actions"><button class="linkbtn" id="go-suggest" type="button">Suggest a resource</button><button class="linkbtn" id="go-become" type="button">List your organization</button></span></span></div>
       <div class="groupnav" id="groupnav"></div>
       <div id="cards"></div>
@@ -495,7 +554,7 @@ html:active-view-transition-type(backward)::view-transition-new(qstep){animation
 
     <div class="box" id="insights" hidden style="margin-bottom:24px">
       <h3>Usage insights <span class="chip cx" id="ins-n">0 sessions</span></h3>
-      <p class="small muted">Visible to editors only. Anonymous counts per browser session: no names or accounts are stored. Use these to see which need-states, barriers, regions, routes, and resources members actually use.</p>
+      <p class="small muted">Visible to editors only. Anonymous counts per browser session: no names or accounts are stored. Use these to see which need-states, kinds of help, regions, routes, and resources members actually use.</p>
       <div class="insgrid" id="ins-grid"></div>
     </div>
 
@@ -551,7 +610,7 @@ html:active-view-transition-type(backward)::view-transition-new(qstep){animation
         <h3>Was this useful?</h3>
         <form class="f" id="fb">
           <div><label class="l" for="fb-part">Which part are you rating?</label>
-            <select id="fb-part"><option value="all">The whole resource</option><option value="A">Where am I?</option><option value="B">Career map &amp; education</option><option value="C">Library</option></select></div>
+            <select id="fb-part"><option value="all">The whole resource</option><option value="A">Find your fit</option><option value="B">Career map &amp; education</option><option value="C">Library</option></select></div>
           <div><span class="l">It showed me where I am (1 = not at all, 5 = clearly)</span><div class="scale" id="fb-where"></div></div>
           <div><span class="l">It gave me a next step I would actually take</span><div class="scale" id="fb-next"></div></div>
           <div><label class="l" for="fb-who">You are…</label>
@@ -592,7 +651,7 @@ html:active-view-transition-type(backward)::view-transition-new(qstep){animation
   <footer>
     <span>Design follows the IPN-Media brand guide draft (13 Oct 2026) and will change as Media revises it.</span>
     <span>Model and evidence: IPN Business Model 2026, Executive Summary and Personas tabs. Need-states are overlapping planning tools, not fixed identities.</span>
-    <span>Library checked October 19, 2026; education routes and regional notes checked October 14, 2026. Education routes are typical paths, not admissions or licensing advice; requirements vary by state, country, and institution. Nothing here is clinical or legal advice.</span>
+    <span>Library links rechecked October 23, 2026; education routes and regional notes checked October 14, 2026. Education routes are typical paths, not admissions or licensing advice; requirements vary by state, country, and institution. Nothing here is clinical or legal advice.</span>
   </footer>
   </main>
 </div>
@@ -632,31 +691,37 @@ const TYPE_ORDER=Object.fromEntries(["Degree program","Training","Licensure","Re
 const typeLabel=t=>(LIB_TYPES.find(x=>x.id===t)||{label:t==="IPN partner perk"?"Member benefit":t}).label;
 
 const BARRIERS=[
- {id:"opp",name:"I can't find the right opportunity",why:"The most common barrier in IPN's member data. Openings in this field are rarely posted publicly.",
+ {id:"explore",name:"Nothing specific, I'm just looking around",say:"You're here to look around, which is a good way to start.",why:"Browse at your own pace and come back to these questions whenever something comes up.",
+  moves:["Read one plain-language study summary and notice what catches your interest.",
+         "Open the career map and read the squares for two fields that interest you.",
+         "Skim the library for your field and save one program or community to look at later.",
+         "Browse what's new in the library and pass one resource on to someone earlier in their path."],
+  pick:r=>["Learn","Local community","IPN program"].includes(r.type)},
+ {id:"opp",name:"Finding opportunities",say:"You'd most like help finding opportunities.",why:"The most common need in IPN's member data. Openings in this field are rarely posted publicly.",
   moves:["Look for low-commitment ways in: open events, volunteer shifts, or a reading group. You're testing fit, not applying for jobs yet.",
          "List ten organizations in your field and region, then send two short notes a week asking how people there got started.",
          "Search active trials and programs in your field, and ask a supervisor or mentor to introduce you to one team.",
          "Post your own openings, projects, or placements through IPN so members can find them."],
   pick:r=>["Opportunities","Conference"].includes(r.type)},
- {id:"qual",name:"I feel underqualified",why:"Many people now in the field entered through adjacent roles: coordinator, research assistant, operations, harm-reduction volunteer.",
+ {id:"qual",name:"Building skills and credentials",say:"You'd most like help building skills and credentials.",why:"Many people now in the field entered through adjacent roles: coordinator, research assistant, operations, harm-reduction volunteer.",
   moves:["You don't need credentials to explore. Start with a free course or a harm-reduction training to build confidence.",
          "Pick one credential-free step that shows interest: a volunteer role, a short training, or a literature review you can share.",
          "Close one specific gap. Compare what roles ask for with what you have, then choose a certificate, skill, or project to fill it.",
          "Mentor someone earlier on; explaining your route often clarifies your own next credential."],
   pick:r=>["Training","Degree program","Learn"].includes(r.type)||r.id==="zendo",edu:true},
- {id:"unsure",name:"I'm not sure what to do",why:"That's what the Explorer and Seeker stages are for. Uncertainty is normal in a field this new.",
+ {id:"unsure",name:"Working out what to do next",say:"You'd most like help working out what to do next.",why:"That's what the Explorer and Seeker stages are for, and it's normal in a field this new.",
   moves:["Sample before you commit: one study summary, one talk, and one conversation with someone in the field.",
          "Compare two fields on the map, then do one small task in each before deciding.",
          "Write down the role you want in five years, then work backwards using the education routes.",
          "Talk with peers in other fields; adjacent roles in research, policy, or training may fit your next chapter."],
   pick:r=>["Learn","Research center"].includes(r.type),edu:true},
- {id:"people",name:"I don't know the right people",why:"Members consistently link community to their next step: a mentor, collaborator, or introduction.",
+ {id:"people",name:"Meeting people in the field",say:"You'd most like help meeting people in the field.",why:"Members consistently link community to their next step: a mentor, collaborator, or introduction.",
   moves:["Join one community space and introduce yourself with what you're curious about.",
          "Ask IPN for an introduction to a member one or two stages ahead of you in your field.",
          "Present your work, even informally. Talks and posters are the fastest way to be found.",
          "Join or start a specialized peer group across institutions."],
   pick:r=>["Local community","Community","Conference"].includes(r.type)||r.id==="mentor"||r.id==="pdx"},
- {id:"cost",name:"Cost, location, or legal access",why:"Under-measured in our data but serious for the members it affects, especially outside North America and Europe.",
+ {id:"cost",name:"Cost, location, or legal access",say:"You'd most like options that fit your budget and where you live.",why:"This matters a lot for the members it affects, especially outside North America and Europe.",
   moves:["Start with free education and member benefits before paying for anything.",
          "Ask every program about scholarships, sliding scales, and member discounts; compare total cost, not tuition alone.",
          "Look for funded roles (paid research posts, fellowships, employer-sponsored training) instead of self-funded certificates.",
@@ -830,7 +895,7 @@ const setLibView=seg([["l-lib","lib-view"],["l-ben","ben-view"]],"libview");
 const setContrib=seg([["c-suggest","suggest-box"],["c-become","become-box"]],"contrib");
 const hashMap={start:"tab-a",map:"tab-b",education:"tab-b",library:"tab-c",benefits:"tab-c",contribute:"tab-d",partner:"tab-d"};
 const h=location.hash.slice(1);
-showTab(hashMap[h]||store('tab')||'tab-a');
+showTab(hashMap[h]||store('tab')||'tab-c');
 setMapView(h==="education"?"v-edu":(store("mapview")||"v-map"));
 setLibView(h==="benefits"?"l-ben":(store("libview")||"l-lib"));
 setContrib(h==="partner"?"c-become":(store("contrib")||"c-suggest"));
@@ -844,7 +909,7 @@ const saved=store("answers")||{};
 radios(document.getElementById('q-state'),'state',STATES,s=>s.line,saved.state||2);
 radios(document.getElementById('q-lane'),'lane',LANE_OPTS,l=>l.name,saved.lane||'clinical',l=>LANE_DESC[l.id]);
 radios(document.getElementById('q-stage'),'career',CAREER,c=>c.name,saved.career||'grad');
-radios(document.getElementById('q-barrier'),'barrier',BARRIERS,b=>b.name,saved.barrier||'opp');
+radios(document.getElementById('q-barrier'),'barrier',BARRIERS,b=>b.name,saved.barrier||'explore');
 radios(document.getElementById('q-region'),'q-region',REGION_OPTS,r=>r.name,region);
 const val=n=>{const x=document.querySelector(`input[name="${n}"]:checked`);return x&&x.value};
 const QN=5;let qstep=store("qdone")?QN:0,advT=null;
@@ -857,7 +922,7 @@ function vt(update,type,after){
 }
 function focusStep(){const el=qstep<QN?document.querySelector(`.q[data-step="${qstep}"] legend`):document.getElementById('res-h');if(el)el.focus({preventScroll:true});}
 function goStep(n,dir){n=Math.max(0,Math.min(QN,n));if(n===qstep)return;if(n>qstep)QNAMES.slice(0,n).forEach(q=>ANS.add(q));FRESH=null;if(n===QN)track('quiz','done');vt(()=>{qstep=n;renderStep();},dir,focusStep);}
-function soFar(){const p=[];if(qstep>0)p.push(STATES[val('state')-1].name);if(qstep>1)p.push(val('lane')==='unsure'?"not sure of the field yet":laneName(val('lane')).toLowerCase());if(qstep>2)p.push((CAREER.find(c=>c.id===val('career'))||{}).name.toLowerCase());if(qstep>3)p.push("“"+(BARRIERS.find(b=>b.id===val('barrier'))||{}).name+"”");return p.length?"So far: "+p.join(", ")+".":"";}
+function soFar(){const p=[];if(qstep>0)p.push(STATES[val('state')-1].name);if(qstep>1)p.push(val('lane')==='unsure'?"not sure of the field yet":laneName(val('lane')).toLowerCase());if(qstep>2)p.push((CAREER.find(c=>c.id===val('career'))||{}).name.toLowerCase());if(qstep>3)p.push(((BARRIERS.find(b=>b.id===val('barrier'))||{}).name||"").toLowerCase());return p.length?"So far: "+p.join(", ")+".":"";}
 function renderStep(){
   const done=qstep>=QN;
   document.getElementById('quiz-view').hidden=done;document.getElementById('result-view').hidden=!done;
@@ -911,19 +976,153 @@ function renderLive(){
   const pts=LP.map(([x,y],i)=>{const n=i+1,c=lit===n?'lit':lit&&n<lit?'past':'',L=`left:${x/4}%`,T=(y/1.2).toFixed(1);
     return `<span class="ln ${c}" style="${L};top:${T}%" aria-hidden="true"></span><span class="lnl${lit===n?' lit':''}" style="${L};top:calc(${T}% + 16px)">${esc(STATES[i].name)}</span>${lit===n?`<span class="lyou" style="${L};top:calc(${T}% - 14px)">You</span>`:''}`;}).join('');
   document.getElementById('live-net').innerHTML=`<div class="lnet"><svg viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true"><path class="trunk" d="${LTRUNK.join(' ')}"/>${lit?`<path class="lit-path" d="${LTRUNK.slice(0,lit).join(' ')}"/>`:''}</svg>${pts}</div>`;
-  const rows=[["state","Where you are",()=>STATES[s-1].name],["lane","Field",()=>laneId==="unsure"?"Not sure yet":laneName(laneId)],["career","Background",()=>(CAREER.find(c=>c.id===val('career'))||{}).name],["barrier","In your way",()=>(BARRIERS.find(b=>b.id===val('barrier'))||{}).name],["q-region","Based in",()=>region==="all"?"Not specified":regionName(region)]];
+  const rows=[["state","Where you are",()=>STATES[s-1].name],["lane","Field",()=>laneId==="unsure"?"Not sure yet":laneName(laneId)],["career","Background",()=>(CAREER.find(c=>c.id===val('career'))||{}).name],["barrier","Looking for",()=>(BARRIERS.find(b=>b.id===val('barrier'))||{}).name],["q-region","Based in",()=>region==="all"?"Not specified":regionName(region)]];
   document.getElementById('live-trail').innerHTML=rows.map(([q,l,v],i)=>{const st=has(q)?'done':i===qstep?'now':'todo';return `<li class="${st}${FRESH===q?' fresh':''}"><span class="tn" aria-hidden="true"></span><span class="tl">${esc(l)}</span><span class="tv">${has(q)?esc(v()):st==='now'?'Answering now':'Not answered yet'}</span></li>`;}).join('');
   const left=QN-qstep,stg=has('state')?s:null,ln=has('lane')&&laneId!=="unsure"?laneId:null;
   const n=loaded?RES.filter(r=>inRegion(r)&&!isBen(r)&&(!stg||(r.stages||[]).includes(stg))&&(!ln||(r.lanes||[]).includes(ln))).length:null;
   document.getElementById('live-foot').innerHTML=`<span>${left} question${left===1?'':'s'} to go</span>${n!==null?`<span>${n} resource${n===1?'':'s'} match your answers</span>`:''}`;
   FRESH=null;
 }
-document.getElementById('hero-net').innerHTML=net({mode:"hero"});
+/* hero network with three viewpoints (Calm, Lively, 3D). Every stage starts the questions there; every branch and hub opens the matching part of Find Your Pathway. */
+const HV_ABOUT=["testing whether the field fits","wants in, still choosing how","building targeted experience","peers, collaboration, giving back"];
+/* [stage, label, dx, dy, target]. Explorer and Specialist branch below the line, Seeker and Professional above. */
+const HV_LEAVES=[
+ [1,"Free courses & reading",30,14,{lib:1,type:"Learn"}],[1,"Local communities",46,38,{lib:1,type:"Local community"}],[1,"Fields to explore",20,54,{map:1}],
+ [2,"Compare fields",-30,-12,{map:2}],[2,"Networks & mentors",-42,-38,{lib:2,type:"Community"}],[2,"Openings & volunteering",-12,-52,{lib:2,type:"Opportunities"}],
+ [3,"Training & degrees",30,14,{edu:1}],[3,"Research centers",46,38,{lib:3,type:"Research center"}],[3,"Conferences",20,54,{lib:3,type:"Conference"}],
+ [4,"Communities to lead",-30,-12,{lib:4,type:"Local community"}],[4,"Professional networks",-42,-38,{lib:4,type:"Community"}],[4,"Partner with IPN",-12,-52,{partner:1}]];
+const HV_HUBS=[["Member benefits",300,262,{ben:1}],["Suggest a resource",306,312,{suggest:1}]];
+const HV_TARGETS=[...HV_LEAVES.map(l=>({s:l[0],t:l[1],go:l[4]})),...HV_HUBS.map(h=>({s:'h',t:h[0],go:h[3]}))];
+const HV_HN=[[74,290],[160,236],[238,150],[344,86]],HV_KSIDE=["above","right","above","right"];
+function hrand(seed){let s=seed;return()=>((s=Math.imul(s^s>>>15,2246822519)+0x9e3779b9|0)>>>0)/4294967296;}
+function hvCount(go,s){if(go.lib)return RES.filter(r=>!isBen(r)&&inRegion(r)&&(r.stages||[]).includes(go.lib)&&r.type===go.type).length;if(go.ben)return RES.filter(isBen).length;return null;}
+const HV_PLURAL=["Curious Explorers","Pathway Seekers","Emerging Specialists","Professionals in Psychedelics"];
+const HV_TYPE={"Learn":"free courses and reading","Local community":"local and cultural communities","Community":"professional and academic networks","Opportunities":"openings and volunteer roles","Research center":"research centers","Conference":"conferences"};
+function hvWhere(k){const T=HV_TARGETS[k],g=T.go,stn=typeof T.s==='number'?STATES[T.s-1].name:'',pl=typeof T.s==='number'?HV_PLURAL[T.s-1]:'';
+  if(g.lib){const n=loaded?hvCount(g):null,tl=HV_TYPE[g.type]||typeLabel(g.type).toLowerCase();return `Opens ${tl} for ${pl} in the library${n!==null?` (${n} ${n===1?'entry':'entries'}${region!=="all"?' for '+regionName(region)+' and online':''})`:''}.`;}
+  if(g.map)return `Opens the career map at ${stn}: what this stage looks like in each field and the next credible step.`;
+  if(g.edu)return `Opens the education routes: undergraduate study through licensure for ${OUTCOMES.flatMap(o=>o.items).length} roles, with programs in the library.`;
+  if(g.partner)return `Opens the form for universities, nonprofits and companies to list a program or partner with IPN.`;
+  if(g.ben){const n=loaded?hvCount(g):null;return `Opens IPN programs and partner perks${n!==null?` (${n})`:''}. Codes live in the IPN member portal.`;}
+  if(g.suggest)return `Opens the form to suggest a program, community or opportunity for the library.`;
+  return '';}
+function heroGo(k){const T=HV_TARGETS[k];if(!T)return;const g=T.go;track('hero-branch',(T.s)+'-'+(g.type||Object.keys(g)[0]));
+  if(g.lib){['stage','lane','type','topic'].forEach(f=>setFilter(f,null));setFilter('stage',String(g.lib));setFilter('type',g.type);setLibView("l-lib");jump('tab-c');return;}
+  if(g.map){sel={lane:sel.lane||"clinical",stage:T.s};renderMap();setMapView("v-map");jump('tab-b');return;}
+  if(g.edu){setMapView("v-edu");jump('tab-b');return;}
+  if(g.partner){setContrib("c-become");jump('tab-d');return;}
+  if(g.ben){setLibView("l-ben");jump('tab-c');return;}
+  if(g.suggest){setContrib("c-suggest");jump('tab-d');}}
+const HV=(function(){
+  const host=document.getElementById('hero-net'),cap=document.getElementById('hv-cap'),bar=document.getElementById('hv-views');
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+  let view=store('netview')||'calm';if(!['calm','lively'].includes(view))view='calm';let pinned=null;
+  let visible=true;new IntersectionObserver(es=>{visible=es[0].isIntersecting;}).observe(host);
+  const knotHTML=(i,cls,n)=>`<button type="button" class="hv-knot ${cls}" data-stage="${i+1}" data-s="${i+1}"${n!=null?` data-n="${n}"`:''}><span class="dot"></span><span>${esc(STATES[i].name)}<small class="kc" data-s="${i+1}"></small></span></button>`;
+  const leafHTML=(k,cls,n)=>{const T=HV_TARGETS[k];return `<button type="button" class="hv-leaf ${cls}${T.s==='h'?' hub':''}" data-go="${k}" data-s="${T.s}"${n!=null?` data-n="${n}"`:''}><span>${esc(T.t)}</span><span class="ldot"></span></button>`;};
+  const stageCount=s=>loaded?RES.filter(r=>!isBen(r)&&inRegion(r)&&(r.stages||[]).includes(s)).length:null;
+  function setCap(b){if(pinned)return pinCap();if(!b){cap.textContent='Point at a stage to see what it covers, or tap a branch to go straight there.';return;}
+    if(b.dataset.stage){const s=+b.dataset.stage,n=stageCount(s);cap.innerHTML=`<b>${esc(STATES[s-1].name)}</b>: ${esc(HV_ABOUT[s-1])}.${n!==null?` ${n} resources in the library.`:''} Tap to explore this stage.`;}
+    else{const k=+b.dataset.go;cap.innerHTML=`<b>${esc(HV_TARGETS[k].t)}</b>. ${esc(hvWhere(k))}`;}}
+
+  /* ---------- 2D (Calm and Lively) ---------- */
+  function build2d(){
+    const nodes=[],edges=[],keep=new Set(),r=hrand(23);
+    const add=(x,y,kind,s)=>{nodes.push({x,y,kind,s,z:kind==='mesh'?0:1,ph:r()*6.283,ph2:r()*6.283,vx:0,vy:0,dx:0,dy:0});return nodes.length-1;};
+    const stage=HV_HN.map(([x,y],i)=>add(x,y,'stage',i+1));
+    const leaf=HV_LEAVES.map(([s,t,dx,dy],k)=>({k,i:add(HV_HN[s-1][0]+dx,HV_HN[s-1][1]+dy,'leaf',s),s,side:dx>0?'right':'left'}));
+    const hub=HV_HUBS.map(([t,x,y],j)=>({k:HV_LEAVES.length+j,i:add(x,y,'leaf','h'),s:'h',side:'right'}));
+    const ax=[stage[0]];
+    for(let i=0;i<3;i++){const [x0,y0]=HV_HN[i],[x1,y1]=HV_HN[i+1],dx=x1-x0,dy=y1-y0,L=Math.hypot(dx,dy),px=-dy/L,py=dx/L,bend=L*.3*(i%2?-1:1),c1=[x0+dx*.3+px*bend,y0+dy*.3+py*bend],c2=[x0+dx*.7+px*bend,y0+dy*.7+py*bend];
+      for(let k=1;k<8;k++){const t=k/8,u=1-t;ax.push(add(u*u*u*x0+3*u*u*t*c1[0]+3*u*t*t*c2[0]+t*t*t*x1,u*u*u*y0+3*u*u*t*c1[1]+3*u*t*t*c2[1]+t*t*t*y1,'way',0));}ax.push(stage[i+1]);}
+    const zones=[...HV_HN.map(([sx,sy],i)=>HV_KSIDE[i]==='above'?[sx-58,sx+58,sy-40,sy+8]:[sx-6,sx+122,sy-16,sy+22]),...[...leaf,...hub].map(l=>{const n=nodes[l.i];return l.side==='right'?[n.x-8,n.x+128,n.y-10,n.y+10]:[n.x-128,n.x+8,n.y-10,n.y+10];})];
+    const blocked=(x,y)=>zones.some(a=>x>a[0]&&x<a[1]&&y>a[2]&&y<a[3]);
+    let tries=0;while(nodes.length<92&&tries<5000){tries++;const x=6+r()*388,y=6+r()*348;if(blocked(x,y)||nodes.some(n=>Math.hypot(n.x-x,n.y-y)<26))continue;nodes[add(x,y,'mesh',0)].z=.15+r()*.85;}
+    const key=(a,b)=>a<b?a+'-'+b:b+'-'+a,par=nodes.map((_,i)=>i),find=i=>par[i]===i?i:(par[i]=find(par[i]));
+    const link=(a,b,kind,s)=>{const k=key(a,b);if(keep.has(k))return;keep.add(k);edges.push({a,b,kind,s});par[find(a)]=find(b);};
+    for(let k=0;k<ax.length-1;k++)link(ax[k],ax[k+1],'axon',0);
+    leaf.forEach(l=>link(stage[l.s-1],l.i,'den',l.s));
+    hub.forEach(h=>{let best=null;ax.forEach(a=>{const d=Math.hypot(nodes[a].x-nodes[h.i].x,nodes[a].y-nodes[h.i].y);if(!best||d<best[0])best=[d,a];});link(best[1],h.i,'hub','h');});
+    link(hub[0].i,hub[1].i,'hub','h');
+    for(let i=0;i<3;i++){const A=leaf.filter(l=>l.s===i+1),B=leaf.filter(l=>l.s===i+2);let best=null;A.forEach(a=>B.forEach(b=>{const d=Math.hypot(nodes[a.i].x-nodes[b.i].x,nodes[a.i].y-nodes[b.i].y);if(!best||d<best[2])best=[a.i,b.i,d];}));link(best[0],best[1],'bridge',0);}
+    const cand=[];for(let a=0;a<nodes.length;a++)for(let b=a+1;b<nodes.length;b++){if(nodes[a].kind!=='mesh'&&nodes[b].kind!=='mesh')continue;const d=Math.hypot(nodes[a].x-nodes[b].x,nodes[a].y-nodes[b].y);if(d<95)cand.push([d,a,b]);}
+    cand.sort((p,q)=>p[0]-q[0]);cand.forEach(([d,a,b])=>{if(find(a)!==find(b))link(a,b,'syn',0);});
+    for(let g=0;g<30;g++){if(new Set(nodes.map((_,i)=>find(i))).size<2)break;let best=null;for(let a=0;a<nodes.length;a++)for(let b=a+1;b<nodes.length;b++){if(find(a)===find(b))continue;const d=Math.hypot(nodes[a].x-nodes[b].x,nodes[a].y-nodes[b].y);if(!best||d<best[0])best=[d,a,b];}if(!best)break;link(best[1],best[2],'syn',0);}
+    const deg=nodes.map(()=>0);edges.forEach(e=>{deg[e.a]++;deg[e.b]++;});
+    cand.forEach(([d,a,b])=>{if(d<62&&(deg[a]<3||deg[b]<3)&&!keep.has(key(a,b))&&r()<.55){link(a,b,'syn',0);deg[a]++;deg[b]++;}});
+    return {nodes,edges,leaf,hub,stage,ax};
+  }
+  const N2=build2d();
+  const box2=document.createElement('div');box2.className='hvbox draw';
+  box2.innerHTML=`<svg viewBox="0 0 400 360" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="hv-axon" gradientUnits="userSpaceOnUse" x1="74" y1="290" x2="344" y2="86"><stop offset="0" stop-color="#9166B4"/><stop offset=".6" stop-color="#CBB8E0"/><stop offset="1" stop-color="#F8F4FC"/></linearGradient><filter id="hv-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation=".7"/></filter><filter id="hv-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g class="hv-line-g"><g id="hv-back" filter="url(#hv-blur)"></g><g id="hv-front"></g><polyline id="hv-axline" fill="none" stroke="url(#hv-axon)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" filter="url(#hv-glow)"/></g><g id="hv-sparks" filter="url(#hv-glow)"></g></svg>${[...N2.leaf,...N2.hub].map(l=>leafHTML(l.k,l.side==='right'?'lr':'',l.i)).join('')}${N2.stage.map((n,i)=>knotHTML(i,'k-'+HV_KSIDE[i],n)).join('')}`;
+  setTimeout(()=>box2.classList.remove('draw'),2600);
+  const NS="http://www.w3.org/2000/svg";
+  const back=box2.querySelector('#hv-back'),front=box2.querySelector('#hv-front'),sparksG=box2.querySelector('#hv-sparks'),axline=box2.querySelector('#hv-axline');
+  const {nodes,edges,stage,ax}=N2;
+  const eEls=edges.map(e=>{const el=document.createElementNS(NS,'line');el.setAttribute('class','e-'+e.kind);if(e.s)el.setAttribute('data-s',e.s);const z=Math.min(nodes[e.a].z,nodes[e.b].z);e.z=z;(e.kind==='syn'&&z<.45?back:front).appendChild(el);return el;});
+  const nEls=nodes.map(n=>{if(n.kind!=='mesh')return null;const c=document.createElementNS(NS,'circle');c.setAttribute('class','mn');(n.z<.45?back:front).appendChild(c);return c;});
+  const btn2=[...box2.querySelectorAll('[data-n]')];
+  const pos=nodes.map(n=>({x:n.x,y:n.y}));
+  let ptr=null,tiltT={x:0,y:0},tilt={x:0,y:0},hoverN=null,sparks=[],nextSpark=1.2,last=performance.now(),T=0;const rnd=hrand(5);
+  box2.addEventListener('pointermove',e=>{const r=box2.getBoundingClientRect();ptr={x:(e.clientX-r.left)/r.width*400,y:(e.clientY-r.top)/r.height*360};tiltT={x:(e.clientX-r.left)/r.width*2-1,y:(e.clientY-r.top)/r.height*2-1};});
+  box2.addEventListener('pointerleave',()=>{ptr=null;tiltT={x:0,y:0};});
+  const nbr=nodes.map(()=>[]);edges.forEach(e=>{nbr[e.a].push(e.b);nbr[e.b].push(e.a);});
+  function spawn(path){if(sparks.length>14)return;const c=document.createElementNS(NS,'circle');c.setAttribute('class','spark');sparksG.appendChild(c);sparks.push({path,seg:0,u:0,el:c});}
+  function fire2(s){if(reduced.matches)return;N2.leaf.filter(l=>l.s===s).forEach(l=>spawn([stage[s-1],l.i]));}
+  function fireMesh(){let at=Math.floor(rnd()*nodes.length);const p=[at];for(let k=0;k<4;k++){const nx=nbr[at].filter(x=>!p.includes(x));if(!nx.length)break;at=nx[Math.floor(rnd()*nx.length)];p.push(at);}if(p.length>2)spawn(p);}
+  const PRE={calm:{br:0,rr:72,ra:11,tilt:0,breathe:false,auto:false},lively:{br:1.6,rr:62,ra:9,tilt:7,breathe:true,auto:true}};
+  function frame2(now){
+    requestAnimationFrame(frame2);
+    if(view==='3d'||!visible){last=now;return;}
+    const dt=Math.min(.05,(now-last)/1000);last=now;T+=dt;const p=PRE[view],still=reduced.matches;
+    tilt.x+=(tiltT.x*(p.tilt?1:0)-tilt.x)*Math.min(1,dt*4);tilt.y+=(tiltT.y*(p.tilt?1:0)-tilt.y)*Math.min(1,dt*4);
+    nodes.forEach((n,i)=>{const labeled=n.kind==='stage'||n.kind==='leaf';let tx=0,ty=0;
+      if(!still&&!labeled){if(p.breathe){tx+=Math.sin(T*.6+n.ph)*p.br;ty+=Math.cos(T*.5+n.ph2)*p.br;}
+        if(ptr){const dx=n.x+n.dx-ptr.x,dy=n.y+n.dy-ptr.y,d=Math.hypot(dx,dy);if(d<p.rr&&d>.01){const f=Math.pow(1-d/p.rr,2)*p.ra;tx+=dx/d*f;ty+=dy/d*f;}}
+        if(p.tilt){const m=(n.z-.5)*2*.55;tx+=tilt.x*p.tilt*m;ty+=tilt.y*p.tilt*m*.7;}}
+      n.vx+=(tx-n.dx)*dt*38;n.vy+=(ty-n.dy)*dt*38;n.vx*=Math.pow(.02,dt);n.vy*=Math.pow(.02,dt);n.dx+=n.vx*dt;n.dy+=n.vy*dt;pos[i].x=n.x+n.dx;pos[i].y=n.y+n.dy;});
+    edges.forEach((e,i)=>{const a=pos[e.a],b=pos[e.b],el=eEls[i];el.setAttribute('x1',a.x.toFixed(2));el.setAttribute('y1',a.y.toFixed(2));el.setAttribute('x2',b.x.toFixed(2));el.setAttribute('y2',b.y.toFixed(2));if(e.kind==='syn')el.style.opacity=(view==='calm'?.16+e.z*.3:.18+e.z*.42).toFixed(2);});
+    axline.setAttribute('points',ax.map(i=>pos[i].x.toFixed(2)+','+pos[i].y.toFixed(2)).join(' '));
+    nodes.forEach((n,i)=>{const c=nEls[i];if(!c)return;c.setAttribute('cx',pos[i].x.toFixed(2));c.setAttribute('cy',pos[i].y.toFixed(2));c.setAttribute('r',(1.2+n.z*2.2).toFixed(2));c.style.opacity=(view==='calm'?.2+n.z*.4:.25+n.z*.55).toFixed(2);});
+    btn2.forEach(b=>{const q=pos[+b.dataset.n],L=b.classList.contains('hv-knot')||b.classList.contains('lr');b.style.left=L?(q.x/4)+'%':'';b.style.right=L?'':(100-q.x/4)+'%';b.style.top=(q.y/3.6)+'%';});
+    if(!still&&p.auto){nextSpark-=dt;if(nextSpark<=0){nextSpark=3.6*(.7+rnd()*.6);rnd()<.5?spawn(ax.slice()):fireMesh();}}
+    sparks=sparks.filter(sp=>{const a=pos[sp.path[sp.seg]],b=pos[sp.path[sp.seg+1]];const L=Math.hypot(b.x-a.x,b.y-a.y)||1;sp.u+=120*dt/L;while(sp.u>=1&&sp.seg<sp.path.length-2){sp.u-=1;sp.seg++;}
+      if(sp.u>=1){sp.el.remove();return false;}const A=pos[sp.path[sp.seg]],B=pos[sp.path[sp.seg+1]];sp.el.setAttribute('cx',(A.x+(B.x-A.x)*sp.u).toFixed(2));sp.el.setAttribute('cy',(A.y+(B.y-A.y)*sp.u).toFixed(2));sp.el.setAttribute('r','2.4');return true;});
+  }
+  requestAnimationFrame(frame2);
+
+  /* ---------- shared: hover, focus, captions, view switching ---------- */
+  /* tapping a stage pins it: its branches stay lit and the caption lists where to go next. The five questions are an optional extra. */
+  function pinCap(){const s=pinned,n=stageCount(s),br=HV_TARGETS.map((T,k)=>[T,k]).filter(([T])=>T.s===s);
+    cap.innerHTML=`<b>${esc(STATES[s-1].name)}</b>: ${esc(HV_ABOUT[s-1])}.<span class="hv-acts">${br.map(([T,k])=>`<button type="button" class="hv-chip" data-hvgo="${k}">${esc(T.t)}</button>`).join('')}<button type="button" class="hv-chip" data-hvall="${s}">All ${n!==null?n+' ':''}resources for this stage</button></span><button type="button" class="linkbtn hv-q" data-hvquiz="${s}">Want ideas picked for you? Tell us a little about yourself</button><button type="button" class="linkbtn hv-q" data-hvclose="1">Close</button>`;}
+  function pin(s){const was=pinned;pinned=pinned===s?null:s;HERO_PIN=pinned;box2.toggleAttribute('data-pinned',!!pinned);if(pinned){box2.dataset.focus=String(s);fire2(s);track('hero-stage',s);setContext(s);}else{box2.removeAttribute('data-focus');if(F.stage===String(was))setFilter('stage',null);}setCap(null);renderHeroCount();}
+  function unpin(){if(!pinned)return;const was=pinned;pinned=null;HERO_PIN=null;box2.removeAttribute('data-pinned');box2.removeAttribute('data-focus');if(F.stage===String(was))setFilter('stage',null);setCap(null);renderHeroCount();}
+  function wire(b){
+    const on=()=>{setCap(b);hoverN=+b.dataset.n;if(!pinned&&view==='calm')box2.dataset.focus=b.dataset.s;if(!pinned&&b.dataset.stage)fire2(+b.dataset.stage);};
+    const off=()=>{hoverN=null;if(!pinned){box2.removeAttribute('data-focus');setCap(null);}};
+    b.addEventListener('pointerenter',on);b.addEventListener('focus',on);b.addEventListener('pointerleave',off);b.addEventListener('blur',off);}
+  btn2.forEach(b=>wire(b));
+  host.append(box2);
+  box2.addEventListener('click',e=>{if(!e.target.closest('button'))unpin();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')unpin();});
+  cap.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
+    if(t.dataset.hvgo){heroGo(+t.dataset.hvgo);return;}
+    if(t.dataset.hvall){const s=t.dataset.hvall;track('hero-branch',s+'-all');['stage','lane','type','topic'].forEach(f=>setFilter(f,null));setFilter('stage',s);setLibView("l-lib");jump('tab-c');return;}
+    if(t.dataset.hvquiz){heroQuiz(+t.dataset.hvquiz);return;}
+    if(t.dataset.hvclose)unpin();});
+  function setView(v){view=v;store('netview',v);if(!pinned)box2.removeAttribute('data-focus');bar.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===v));setCap(null);}
+  bar.addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(!b)return;setView(b.dataset.v);track('netview',b.dataset.v);});
+  setView(view);
+  return {setView,pin,unpin,refresh:()=>setCap(null),get view(){return view;}};
+})();
 const toQuiz=()=>{showTab('tab-a');document.querySelector('nav.tabs').scrollIntoView({behavior:reduced()?'auto':'smooth',block:'start'});};
-document.getElementById('hero-net').addEventListener('click',e=>{const b=e.target.closest('[data-stage]');if(!b)return;const r=document.getElementById('state-'+b.dataset.stage);r.checked=true;ANS.add('state');FRESH='state';store("answers",{state:+val('state'),lane:val('lane'),career:val('career'),barrier:val('barrier')});track('hero',b.dataset.stage);qstep=1;renderStep();toQuiz();setTimeout(focusStep,350);});
+function heroQuiz(s){const r=document.getElementById('state-'+s);r.checked=true;ANS.add('state');FRESH='state';store("answers",{state:+val('state'),lane:val('lane'),career:val('career'),barrier:val('barrier')});track('hero-quiz',s);qstep=1;renderStep();toQuiz();setTimeout(focusStep,350);}
+document.getElementById('hero-net').addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g){heroGo(+g.dataset.go);return;}const b=e.target.closest('[data-stage]');if(!b)return;HV.pin(+b.dataset.stage);});
 document.getElementById('hero-start').onclick=()=>{track('hero','start');renderStep();toQuiz();setTimeout(focusStep,350);};
-document.getElementById('hero-lib').onclick=()=>{setLibView("l-lib");jump('tab-c');};
-function renderHeroCount(){const n=RES.filter(r=>!isBen(r)).length;st('hero-count',loaded&&n?`, ${n} resources`:"");}
+var HERO_PIN=null;
+document.getElementById('hero-lib').onclick=()=>{['stage','lane','type','topic'].forEach(f=>setFilter(f,null));if(HERO_PIN)setFilter('stage',String(HERO_PIN));setLibView("l-lib");jump('tab-c');};
+function renderHeroCount(){const n=RES.filter(r=>!isBen(r)).length;const pn=HERO_PIN?RES.filter(r=>!isBen(r)&&inRegion(r)&&(r.stages||[]).includes(HERO_PIN)).length:0;st('hero-count',HERO_PIN&&loaded?`Browse ${pn} resources for ${STATES[HERO_PIN-1].name}`:loaded&&n?`Browse all ${n} resources`:"Browse the library");
+  STATES.forEach(s=>{const k=RES.filter(r=>!isBen(r)&&inRegion(r)&&(r.stages||[]).includes(s.id)).length;document.querySelectorAll(`#hero-net .kc[data-s="${s.id}"]`).forEach(el=>{el.textContent=loaded&&k?`${k} resources`:"";});});}
 
 const EDU_FOR_LANE={research:"researcher",clinical:"counselor",support:"facilitator",business:"ops",policy:"law"};
 let lastResult={stage:2,lane:"clinical"};
@@ -953,10 +1152,10 @@ function renderResult(){
     <div class="rband">
       <p class="rk">Your pathway</p>
       <h2 id="res-h" tabindex="-1">${esc(title)}</h2>
-      <p class="why">What's in your way, in your words: “${esc(b.name)}.” ${esc(b.why)}</p>
+      <p class="why">${esc(b.say)} ${esc(b.why)}</p>
       <ol class="route">
         <li class="you"><span class="node"></span><b>You, now</b><span class="txt">${esc(c.name)}${region!=="all"?`, ${esc(regionName(region))}`:""}.</span></li>
-        <li><span class="node"></span><b>Start this week</b><span class="txt"><strong>${esc(b.moves[s-1])}</strong></span>${loaded?(forB.length?`<div class="reslist">${forB.map(miniRes).join('')}</div>`:''):loadingLine()}</li>
+        <li><span class="node"></span><b>A good first step</b><span class="txt"><strong>${esc(b.moves[s-1])}</strong></span>${loaded?(forB.length?`<div class="reslist">${forB.map(miniRes).join('')}</div>`:''):loadingLine()}</li>
         <li><span class="node"></span><b>Learn</b><span class="txt">${learn?`${resLink(learn)}: ${esc(learn.desc)}`:loaded?"Open the education routes for a structured way in.":""}</span></li>
         <li><span class="node"></span><b>Connect</b><span class="txt">${connect?`${resLink(connect)}: ${esc(connect.desc)}`:loaded?"Browse communities and conferences in the library.":""}</span>${connect&&connect.perk?`<div class="perkline">${esc(connect.perk)}</div>`:""}</li>
       </ol>
@@ -981,14 +1180,15 @@ function renderResult(){
   const eb=document.getElementById('to-edu-b');if(eb)eb.onclick=goEdu;
   document.getElementById('to-lib').onclick=()=>{setFilter('stage',String(s));setFilter('lane',unsure?null:laneId);setFilter('type',null);setLibView("l-lib");jump('tab-c');};
   document.getElementById('q-redo').onclick=()=>{store("qdone",0);goStep(0,'backward');};
+  const key=s+'|'+(unsure?'':laneId);if(store("qdone")&&qstep>=QN&&key!==CTX_KEY){CTX_KEY=key;queueMicrotask(()=>setContext(s,unsure?null:laneId));}
 }
 
 /* 2: map */
 let sel={lane:"clinical",stage:2};
-document.getElementById('map').addEventListener('click',e=>{const b=e.target.closest('.cell');if(!b)return;sel={lane:b.dataset.lane,stage:+b.dataset.stage};track('square',sel.lane+'-'+sel.stage);renderMap();});
+document.getElementById('map').addEventListener('click',e=>{const b=e.target.closest('.cell');if(!b)return;sel={lane:b.dataset.lane,stage:+b.dataset.stage};track('square',sel.lane+'-'+sel.stage);setContext(sel.stage,sel.lane);});
 function renderMap(){
   const head=`<thead><tr><th style="background:var(--lav)"><span class="eyebrow">Field, by stage</span></th>${STATES.map(s=>`<th><span class="chip c${s.id}">${esc(s.name)}</span><small>${esc({1:"Testing whether the field fits",2:"Wants in, still choosing how",3:"Building targeted experience",4:"Peers, collaboration, giving back"}[s.id])}</small></th>`).join('')}</tr></thead>`;
-  const body=LANES.map(l=>`<tr><th scope="row">${esc(l.name)}<small>${esc(l.sub)}</small></th>${MAP[l.id].map((c,i)=>{const n=loaded?match(i+1,l.id).length:null;return `<td><button class="cell" data-lane="${l.id}" data-stage="${i+1}" aria-pressed="${sel.lane===l.id&&sel.stage===i+1}">${esc(c.look)}<span class="n${n===0?' zero':''}">${n===null?'':n===0?'No resources here yet':n+' resource'+(n===1?'':'s')}</span></button></td>`}).join('')}</tr>`).join('');
+  const body=LANES.map(l=>`<tr><th scope="row">${esc(l.name)}<small>${esc(l.sub)}</small></th>${MAP[l.id].map((c,i)=>{const n=loaded?match(i+1,l.id).filter(r=>!isBen(r)).length:null;return `<td><button class="cell" data-lane="${l.id}" data-stage="${i+1}" aria-pressed="${sel.lane===l.id&&sel.stage===i+1}">${esc(c.look)}<span class="n${n===0?' zero':''}">${n===null?'':n===0?'No resources here yet':n+' resource'+(n===1?'':'s')}</span></button></td>`}).join('')}</tr>`).join('');
   document.getElementById('map').innerHTML=head+'<tbody>'+body+'</tbody>';
   const c=MAP[sel.lane][sel.stage-1],list=match(sel.stage,sel.lane);
   const eduIds=OUTCOMES.flatMap(g=>g.items).filter(o=>o.lane===sel.lane);
@@ -998,10 +1198,11 @@ function renderMap(){
     <div class="row"><span class="eyebrow">What it looks like</span><span>${esc(c.look)}</span></div>
     <div class="row"><span class="eyebrow">Next credible step</span><span><b>${esc(c.step)}</b></span></div>
     <div class="row"><span class="eyebrow">Education behind it</span><span class="actions">${eduIds.map(o=>`<button class="btn sm" type="button" data-edu="${o.id}">${esc(o.title)}</button>`).join('')}</span></div>
-    <div class="row"><span class="eyebrow">Where to go</span><div class="reslist">${!loaded?loadingLine():list.length?list.slice(0,6).map(r=>miniRes(r)+`<div class="small muted" style="margin-top:-4px">${esc(r.desc)}</div>`).join('')+(list.length>6?`<span class="small muted">+${list.length-6} more in the library</span>`:''):`<span class="small muted">Nothing for this square in your region yet. You can suggest one.</span>`}</div></div>
+    <div class="row"><span class="eyebrow">Where to go</span><div class="reslist">${!loaded?loadingLine():list.length?list.slice(0,6).map(r=>miniRes(r)+`<div class="small muted" style="margin-top:-4px">${esc(r.desc)}</div>`).join('')+(list.length>6?`<button class="linkbtn" type="button" id="map-more">See all ${list.filter(r=>!isBen(r)).length} together in the library</button>`:''):`<span class="small muted">Nothing for this square in your region yet. You can suggest one.</span>`}</div></div>
     ${sel.stage<4?`<div class="row"><span class="eyebrow">Moving forward</span><span class="muted">Next on this row: ${esc(MAP[sel.lane][sel.stage].look)}</span></div>`:''}
     <div class="actions"><button class="btn sm" id="map-lib" type="button">Open this square in the library</button><button class="btn sm" id="map-sg" type="button">Suggest a resource for it</button></div>`;
-  document.getElementById('map-lib').onclick=()=>{setFilter('stage',String(sel.stage));setFilter('lane',sel.lane);setFilter('type',null);setLibView("l-lib");jump('tab-c');};
+  const openSquare=()=>{['type','topic'].forEach(k=>setFilter(k,null));F.q='';const sx=document.getElementById('search');if(sx)sx.value='';setFilter('stage',String(sel.stage));setFilter('lane',sel.lane);setLibView("l-lib");jump('tab-c');track('map-lib',sel.lane+'-'+sel.stage);};
+  document.getElementById('map-lib').onclick=openSquare;const mm=document.getElementById('map-more');if(mm)mm.onclick=openSquare;
   document.getElementById('map-sg').onclick=()=>{prefillSuggest(sel.stage,sel.lane);setContrib("c-suggest");jump('tab-d');};
 }
 document.getElementById('detail').addEventListener('click',e=>{const b=e.target.closest('[data-edu]');if(!b)return;selOut=b.dataset.edu;renderEdu();setMapView("v-edu");});
@@ -1038,9 +1239,19 @@ fbtns('f-lane',LANES.map(l=>({v:l.id,l:l.name})),'lane');
 fbtns('f-type',LIB_TYPES.map(t=>({v:t.id,l:t.label})),'type');
 fbtns('f-topic',[{v:"neuroscience",l:"Neuroscience"}],'topic');
 fbtns('f-group',[{v:"type",l:"Type"},{v:"stage",l:"Stage"},{v:"lane",l:"Field"},{v:"region",l:"Region"}],'group',false);
-function setFilter(k,v){F[k]=v||null;if(k==="group"){F.group=v||"type";store("group",F.group);}document.querySelectorAll(`.fbtn[data-k=${k}]`).forEach(x=>x.setAttribute('aria-pressed',(x.dataset.v||null)===(F[k]||null)));const nf=['stage','lane','type','topic'].filter(x=>F[x]).length;const fc=document.getElementById('fcount');fc.hidden=!nf;fc.textContent=nf+' on';renderCards();}
-document.querySelector('.filters').addEventListener('click',e=>{const b=e.target.closest('.fbtn');if(b){setFilter(b.dataset.k,b.dataset.v);if(b.dataset.v)track('filter',b.dataset.k+'-'+b.dataset.v);}});
-document.getElementById('search').addEventListener('input',e=>{F.q=e.target.value.toLowerCase();renderCards();});
+var CTX_KEY=null;
+function setContext(stage,lane){['type','topic'].forEach(k=>setFilter(k,null));setFilter('stage',stage?String(stage):null);if(lane!==undefined)setFilter('lane',lane||null);
+  if(stage){sel={lane:lane||sel.lane,stage:+stage};renderMap();}}
+const F_LABEL={stage:v=>STATES[+v-1].name,lane:v=>laneName(v),type:v=>(LIB_TYPES.find(t=>t.id===v)||{label:v}).label,topic:v=>v==="neuroscience"?"Neuroscience":v};
+function clearFilters(){['stage','lane','type','topic'].forEach(k=>{F[k]=null;document.querySelectorAll(`.fbtn[data-k=${k}]`).forEach(x=>x.setAttribute('aria-pressed',!x.dataset.v));});F.q='';const sx=document.getElementById('search');if(sx)sx.value='';document.getElementById('fcount').hidden=true;renderFnow();renderCards();track('filter','clear');}
+function renderFnow(){const el=document.getElementById('fnow');if(!el)return;const on=['stage','lane','type','topic'].filter(k=>F[k]);const cb=document.getElementById('f-clear');if(cb)cb.hidden=!on.length&&!F.q;el.hidden=!on.length;
+  el.innerHTML=on.length?`<span class="muted">Showing</span>${on.map(k=>`<button type="button" class="fx" data-fx="${k}" aria-label="Remove ${esc(F_LABEL[k](F[k]))}">${esc(F_LABEL[k](F[k]))}<span aria-hidden="true">×</span></button>`).join('')}<button type="button" class="linkbtn" data-fx="all">Clear all</button>`:'';}
+document.getElementById('fnow').addEventListener('click',e=>{const b=e.target.closest('[data-fx]');if(!b)return;if(b.dataset.fx==='all')clearFilters();else setFilter(b.dataset.fx,null);});
+function setFilter(k,v){F[k]=v||null;if(k==="group"){F.group=v||"type";store("group",F.group);}document.querySelectorAll(`.fbtn[data-k=${k}]`).forEach(x=>x.setAttribute('aria-pressed',(x.dataset.v||null)===(F[k]||null)));const nf=['stage','lane','type','topic'].filter(x=>F[x]).length;const fc=document.getElementById('fcount');fc.hidden=!nf;fc.textContent=nf+' on';renderFnow();renderCards();}
+document.querySelector('.filters').addEventListener('click',e=>{const b=e.target.closest('.fbtn');if(b){setFilter(b.dataset.k,b.dataset.v);if(b.dataset.v)track('filter',b.dataset.k+'-'+b.dataset.v);if(b.dataset.v&&(b.dataset.k==='stage'||b.dataset.k==='lane')){if(b.dataset.k==='stage')sel.stage=+b.dataset.v;else sel.lane=b.dataset.v;renderMap();}}});
+document.getElementById('search').addEventListener('input',e=>{F.q=e.target.value.toLowerCase();renderFnow();renderCards();});
+document.getElementById('f-clear').onclick=clearFilters;
+document.getElementById('search').addEventListener('keydown',e=>{if(e.key==='Escape'&&e.target.value){e.stopPropagation();clearFilters();}});
 document.getElementById('go-suggest').onclick=()=>{prefillSuggest(F.stage?+F.stage:null,F.lane);setContrib("c-suggest");jump('tab-d');};
 document.getElementById('go-become').onclick=()=>{setContrib("c-become");jump('tab-d');};
 function card(r){return `<article class="card">
@@ -1177,7 +1388,7 @@ document.getElementById('review-list').addEventListener('click',async e=>{
 ['fb-where','fb-next'].forEach(id=>{document.getElementById(id).innerHTML=[1,2,3,4,5].map(n=>`<label><input type="radio" name="${id}" id="${id}-${n}" value="${n}">${n}</label>`).join('')});
 let FB=[];
 function renderFeedback(){
-  const parts=[["all","Whole resource"],["A","Where am I?"],["B","Pathways & education"],["C","Library"]];
+  const parts=[["all","Whole resource"],["A","Find your fit"],["B","Pathways & education"],["C","Library"]];
   document.getElementById('scores').innerHTML=parts.map(([k,l])=>{const rs=FB.filter(r=>(r.part||r.version)===k);const avg=f=>rs.length?(rs.reduce((a,r)=>a+(+r[f]||0),0)/rs.length).toFixed(1):"–";return `<div class="scorebox"><span class="eyebrow">${esc(l)}</span><b>${avg('where')} · ${avg('next')}</b><span class="small muted">${rs.length} response${rs.length===1?'':'s'} · where / next</span></div>`}).join('');
   const el=document.getElementById('comments');el.innerHTML='';
   FB.filter(r=>r.comment).sort((a,b)=>(b.at||0)-(a.at||0)).slice(0,30).forEach(r=>{const d=document.createElement('div');d.className='feeditem';const m=document.createElement('span');m.className='small muted';m.textContent=`${r.who||''} · ${r.where}/${r.next}`;const p=document.createElement('span');p.textContent=r.comment;d.append(m,p);el.append(d);});
@@ -1196,7 +1407,7 @@ document.getElementById('fb').addEventListener('submit',async e=>{
 
 /* ---------- Save my plan (private to each signed-in member) ---------- */
 let UID=null,PLANS=[],planMsg="";
-const PLAN_FIELDS=[["state","Need-state",v=>STATES[v-1]?.name||v],["lane","Field",v=>v==="unsure"?"Not sure yet":laneName(v)],["career","Education or career",v=>(CAREER.find(c=>c.id===v)||{name:v}).name],["barrier","Main obstacle",v=>(BARRIERS.find(b=>b.id===v)||{name:v}).name],["region","Region",v=>v==="all"?"Not specified":regionName(v)]];
+const PLAN_FIELDS=[["state","Need-state",v=>STATES[v-1]?.name||v],["lane","Field",v=>v==="unsure"?"Not sure yet":laneName(v)],["career","Education or career",v=>(CAREER.find(c=>c.id===v)||{name:v}).name],["barrier","Looking for help with",v=>(BARRIERS.find(b=>b.id===v)||{name:v}).name],["region","Region",v=>v==="all"?"Not specified":regionName(v)]];
 function currentAnswers(){return {state:+val('state'),lane:val('lane'),career:val('career'),barrier:val('barrier'),region};}
 function planHTML(){
   if(dbNull)return `<div class="planbox"><h3>Save my plan</h3><span class="small muted">Sign in to save this plan and see how it changes over time.</span></div>`;
@@ -1249,7 +1460,7 @@ function renderInsights(){
   const resName=k=>(RES.find(r=>r.id===k)||{name:k}).name;
   document.getElementById('ins-grid').innerHTML=[
     bars(`Need-state (${snap.length} completed self-checks)`,tally(r=>r.snapshot?.state),k=>STATES[k-1]?.name||k),
-    bars("Main obstacle",tally(r=>r.snapshot?.barrier),k=>(BARRIERS.find(b=>b.id===k)||{name:k}).name),
+    bars("What members want help with",tally(r=>r.snapshot?.barrier),k=>(BARRIERS.find(b=>b.id===k)||{name:k}).name),
     bars("Field",tally(r=>r.snapshot?.lane),k=>k==="unsure"?"Not sure yet":laneName(k)),
     bars("Education or career stage",tally(r=>r.snapshot?.career),k=>(CAREER.find(c=>c.id===k)||{name:k}).name),
     bars("Region (all sessions)",tally(r=>r.region),k=>k==="all"?"Not specified":regionName(k)),
@@ -1375,3 +1586,5 @@ renderAll();
   setLang(LANG);
 })();
 </script>
+
+</body></html>
