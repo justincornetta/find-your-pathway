@@ -32,11 +32,11 @@
   "url": "https://www.aleftrust.org/academic-learning/masters-degree/psychedelics-and-entheogens/"
  },
  {
-  "checked": "2026-10-14",
+  "checked": "2026-11-03",
   "cost": "Paid",
   "country": "Brazil (hybrid: online plus São Paulo)",
   "desc": "Hybrid 360-hour, 18-month program for psychologists, physicians, and other mental-health professionals, with live online classes and an in-person module in São Paulo.",
-  "flag": "No new start dates listed; confirm availability with the provider.",
+  "flag": "Link is the course's listing on Blossom; we could not reach a public course page from Instituto Alma Viva. No new start dates listed; confirm availability with the provider.",
   "id": "almaviva",
   "lanes": [
    "clinical"
@@ -270,10 +270,10 @@
   "url": "https://blessingsoftheforest.org"
  },
  {
-  "checked": "2026-10-14",
+  "checked": "2026-11-03",
   "cost": "Free",
   "country": "",
-  "desc": "Plain-language study summaries, a directory of university research groups, and country guides to psychedelic research and access worldwide.",
+  "desc": "Free database of psychedelic research: papers, clinical trials, compounds, research groups and country overviews, with a feed of new studies. No account needed to read.",
   "flag": "",
   "id": "blossom",
   "lanes": [
@@ -291,14 +291,15 @@
   "stages": [
    1,
    2,
-   3
+   3,
+   4
   ],
-  "trust": "Established research-summary service",
+  "trust": "Independent research database, free to read",
   "type": "Learn",
   "url": "https://www.moreblossom.com"
  },
  {
-  "checked": "2026-10-14",
+  "checked": "2026-11-03",
   "cost": "Free",
   "country": "Asia-Pacific",
   "desc": "Regular roundup of psychedelic research and access news across Asia and the Pacific, including country guides such as Japan.",
@@ -326,10 +327,10 @@
   "url": "https://www.moreblossom.com/regions/asia-pacific"
  },
  {
-  "checked": "2026-10-14",
+  "checked": "2026-11-03",
   "cost": "Free",
   "country": "Latin America",
-  "desc": "Regular roundup of research and regulation across Latin America, with country guides for Brazil, Argentina, Chile, Colombia, and Peru.",
+  "desc": "Regular roundup of research and regulation across Latin America, with country guides for Argentina, Brazil, Chile, Colombia, Mexico and Peru.",
   "flag": "",
   "id": "blossom-latam",
   "lanes": [
@@ -354,7 +355,7 @@
   "url": "https://www.moreblossom.com/regions/latin-america"
  },
  {
-  "checked": "2026-10-14",
+  "checked": "2026-11-03",
   "cost": "Free",
   "country": "Middle East & North Africa",
   "desc": "Overview of psychedelic research and access across the Middle East and North Africa.",
@@ -1831,11 +1832,11 @@
   "url": ""
  },
  {
-  "checked": "2026-10-14",
+  "checked": "2026-11-03",
   "cost": "Free to explore",
   "country": "United States (Massachusetts)",
   "desc": "Studies how psychedelics act on the brain to inform new treatments, and hosts the ATAI Fellowship Fund in Psychedelic Neuroscience. One of the clearest neuroscience-focused centers.",
-  "flag": "Mass General's own page for the center has moved; add the new link.",
+  "flag": "Link is the center's profile on Blossom: Mass General's own page for the center now redirects to its psychiatry department. Confirm the center is still active.",
   "id": "mgh",
   "lanes": [
    "research",
@@ -2168,11 +2169,11 @@
   "url": ""
  },
  {
-  "checked": "2026-10-14",
+  "checked": "2026-11-03",
   "cost": "Free to explore",
   "country": "Denmark",
-  "desc": "Brain-imaging research on psilocybin and the serotonin system.",
-  "flag": "Link is a Blossom profile; add the unit's own page.",
+  "desc": "Brain-imaging research on the serotonin system, including studies with psychedelics such as psilocybin and LSD.",
+  "flag": "",
   "id": "nru",
   "lanes": [
    "research"
@@ -2196,7 +2197,7 @@
   ],
   "trust": "Academic medical center",
   "type": "Research center",
-  "url": "https://moreblossom.com/stakeholders/the-neurobiology-research-unit-at-copenhagen-university-hospital-rigshospitalet"
+  "url": "https://nru.dk"
  },
  {
   "checked": "2026-10-14",
@@ -2754,6 +2755,33 @@
   "url": "https://chacruna.net/events/2027-03-12/"
  },
  {
+  "checked": "2026-11-03",
+  "cost": "Free to browse; courses vary",
+  "country": "Worldwide and online",
+  "desc": "Directory for comparing psychedelic therapy courses, facilitator trainings and certificates. Each listing shows format, duration, price and whether CE credit or a certificate is offered.",
+  "flag": "Confirm dates, price, accreditation and any licence requirement with each provider before enrolling.",
+  "id": "psychedelics-courses",
+  "lanes": [
+   "clinical",
+   "support"
+  ],
+  "name": "Psychedelics Courses directory",
+  "org": "Blossom",
+  "outcomes": [],
+  "perk": "",
+  "regions": [
+   "global"
+  ],
+  "stages": [
+   2,
+   3
+  ],
+  "topics": [],
+  "trust": "Course directory run by Blossom",
+  "type": "Training",
+  "url": "https://www.psychedelicscourses.com"
+ },
+ {
   "checked": "2026-10-23",
   "cost": "Free",
   "country": "New York City and online",
@@ -3139,11 +3167,11 @@
   "url": "https://ssdp.org"
  },
  {
-  "checked": "2026-10-14",
+  "checked": "2026-11-03",
   "cost": "Varies",
   "country": "Peru (Tarapoto)",
   "desc": "Long-running addiction treatment and research center combining Amazonian plant medicine, including ayahuasca, with psychotherapy. Publishes outcome research with international collaborators.",
-  "flag": "Link is a Blossom profile; add the center's own site.",
+  "flag": "",
   "id": "takiwasi",
   "lanes": [
    "support",
@@ -3169,7 +3197,7 @@
   "topics": [],
   "trust": "Established treatment and research center",
   "type": "Research center",
-  "url": "https://www.moreblossom.com/stakeholders/takiwasi-research-center"
+  "url": "https://www.takiwasi.com/indexen.php"
  },
  {
   "checked": "2026-10-14",
@@ -3343,11 +3371,11 @@
   "url": "https://www.tryp.de"
  },
  {
-  "checked": "2026-10-14",
+  "checked": "2026-11-03",
   "cost": "Free to explore",
   "country": "Argentina",
   "desc": "Neuroscience labs led by Enzo Tagliazucchi studying consciousness, with a sister lab dedicated to psychedelic research and advocacy for evidence-based drug policy.",
-  "flag": "Link is a Blossom profile; add the labs' own pages.",
+  "flag": "Link is the labs' profile on Blossom; we could not reach a public page for the labs themselves.",
   "id": "uba",
   "lanes": [
    "research",
