@@ -189,6 +189,9 @@ nav.tabs button[aria-selected="true"]{color:var(--ink);font-weight:700;border-bo
 @media (max-width:900px){.qgrid{grid-template-columns:1fr;gap:28px}}
 .qmain{view-transition-name:qstep;min-width:0}
 .qprog{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.qprog .linkbtn{margin-left:auto}
+[data-restart]{min-height:24px;touch-action:manipulation}
+@media (pointer:coarse){[data-restart]{min-height:44px}}
 .dots{display:flex;gap:6px}
 .dots span{width:28px;height:4px;border-radius:2px;background:var(--rule)}
 .dots span.on{background:var(--violet)}
@@ -446,7 +449,7 @@ html:active-view-transition-type(backward)::view-transition-new(qstep){animation
     <div id="quiz-view" class="qgrid">
       <div class="qmain">
         <p class="qintro">Tell us a little about where you are and what you're after, and we'll point you to good places to start. It takes about a minute, and you can skip ahead whenever you like.</p>
-        <div class="qprog"><div class="dots" id="qdots" aria-hidden="true"></div><span class="small muted" id="qcount"></span></div>
+        <div class="qprog"><div class="dots" id="qdots" aria-hidden="true"></div><span class="small muted" id="qcount"></span><button class="linkbtn" type="button" id="q-restart" data-restart aria-label="Start over and clear my answers">Start over</button></div>
         <p class="qecho" id="qecho"></p>
         <form id="quiz" onsubmit="return false">
           <fieldset class="q" data-step="0"><legend tabindex="-1">Which sounds most like you?</legend><div class="opts" id="q-state"></div></fieldset>
@@ -862,6 +865,14 @@ const resLink=r=>safeUrl(r.url)?`<a class="notranslate" data-rid="${esc(r.id)}" 
 const STALE_DAYS=180;
 const isStale=r=>{if(!r.checked)return true;const d=new Date(r.checked+"T12:00:00");return isNaN(d)||(Date.now()-d.getTime())/864e5>STALE_DAYS;};
 function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem("fyp-"+k));localStorage.setItem("fyp-"+k,JSON.stringify(v))}catch(e){return null}}
+/* start over: answers, the finished flag, region, language and view choices all persist in localStorage, so a reload reopens the last result.
+   Clearing every fyp- key (translation caches excepted) brings back a first visit. ?reset=1 does the same on load. */
+function clearSaved(){try{Object.keys(localStorage).filter(k=>k.startsWith("fyp-")&&!k.startsWith("fyp-tr-")).forEach(k=>localStorage.removeItem(k));}catch(e){}}
+let RESTARTED=false;
+try{const u=new URL(location.href);if(u.searchParams.has("reset")){clearSaved();u.searchParams.delete("reset");history.replaceState(null,"",u.pathname+u.search+u.hash);}}catch(e){}
+try{RESTARTED=sessionStorage.getItem("fyp-restart")==="1";sessionStorage.removeItem("fyp-restart");}catch(e){}
+function startOver(){clearSaved();try{sessionStorage.setItem("fyp-restart","1");}catch(e){}try{history.replaceState(null,"",location.pathname);}catch(e){}location.reload();}
+document.addEventListener("click",e=>{if(e.target.closest("[data-restart]")){track("quiz","start-over");startOver();}});
 const TODAY=new Date().toISOString().slice(0,10);
 const fmtDate=d=>{if(!d)return"";const x=new Date(d+"T12:00:00");return isNaN(x)?d:x.toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"})};
 const st=(id,t)=>document.getElementById(id).textContent=t;
@@ -895,7 +906,7 @@ const setLibView=seg([["l-lib","lib-view"],["l-ben","ben-view"]],"libview");
 const setContrib=seg([["c-suggest","suggest-box"],["c-become","become-box"]],"contrib");
 const hashMap={start:"tab-a",map:"tab-b",education:"tab-b",library:"tab-c",benefits:"tab-c",contribute:"tab-d",partner:"tab-d"};
 const h=location.hash.slice(1);
-showTab(hashMap[h]||store('tab')||'tab-c');
+showTab(RESTARTED?'tab-a':(hashMap[h]||store('tab')||'tab-c'));
 setMapView(h==="education"?"v-edu":(store("mapview")||"v-map"));
 setLibView(h==="benefits"?"l-ben":(store("libview")||"l-lib"));
 setContrib(h==="partner"?"c-become":(store("contrib")||"c-suggest"));
@@ -931,6 +942,7 @@ function renderStep(){
   document.getElementById('qdots').innerHTML=Array.from({length:QN},(_,i)=>`<span class="${i<=qstep?'on':''}"></span>`).join('');
   st('qcount',`Question ${qstep+1} of ${QN}`);st('qecho',soFar());
   document.getElementById('q-back').hidden=qstep===0;
+  document.getElementById('q-restart').hidden=qstep===0&&!store("answers");
   document.getElementById('q-next').textContent=qstep===QN-1?"See my pathway":"Next question";
   renderLive();
 }
@@ -1159,7 +1171,7 @@ function renderResult(){
         <li><span class="node"></span><b>Learn</b><span class="txt">${learn?`${resLink(learn)}: ${esc(learn.desc)}`:loaded?"Open the education routes for a structured way in.":""}</span></li>
         <li><span class="node"></span><b>Connect</b><span class="txt">${connect?`${resLink(connect)}: ${esc(connect.desc)}`:loaded?"Browse communities and conferences in the library.":""}</span>${connect&&connect.perk?`<div class="perkline">${esc(connect.perk)}</div>`:""}</li>
       </ol>
-      <div class="ractions"><button class="btn" id="to-map" type="button">See this on the map</button><button class="linkbtn" id="to-edu" type="button">Education routes</button><button class="linkbtn" id="to-lib" type="button">All matching resources</button><button class="linkbtn" id="q-redo" type="button">Change my answers</button></div>
+      <div class="ractions"><button class="btn" id="to-map" type="button">See this on the map</button><button class="linkbtn" id="to-edu" type="button">Education routes</button><button class="linkbtn" id="to-lib" type="button">All matching resources</button><button class="linkbtn" id="q-redo" type="button">Change my answers</button><button class="linkbtn" type="button" data-restart aria-label="Start over and clear my answers">Start over</button></div>
     </div>
     <div class="rmore">
       <div class="box">
@@ -1566,6 +1578,7 @@ langOther.addEventListener('keydown',e=>{if(e.key==="Enter"){e.preventDefault();
 function renderData(){renderStep();renderHeroCount();renderMap();renderEdu();renderCards();renderBenefits();renderReview();}
 function renderAll(){renderData();renderRules();renderReview();renderFeedback();renderInsights();}
 renderAll();
+if(RESTARTED){toQuiz();setTimeout(focusStep,350);}
 
 /* data */
 (async()=>{
