@@ -1,0 +1,19 @@
+[
+ {
+  "acceptedFor": [
+   "credential:zz-test:lc"
+  ],
+  "administrator": "organization:zz-test:exam-co",
+  "checked": "2026-12-01",
+  "id": "exam:zz-test:counselor-exam",
+  "name": "Counselor Exam",
+  "place": "place:zz-test",
+  "sources": [
+   {
+    "locator": "section 1",
+    "source": "source:zz-test:rules"
+   }
+  ],
+  "type": "exam"
+ }
+]

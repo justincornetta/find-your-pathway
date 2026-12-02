@@ -1,0 +1,34 @@
+[
+ {
+  "checked": "2026-12-01",
+  "credential": "credential:zz-test:lc",
+  "fees": [
+   "fee:zz-test:lc-application"
+  ],
+  "id": "route:zz-test:lc-original",
+  "kind": "original",
+  "name": "LC by original application",
+  "place": "place:zz-test",
+  "sources": [
+   {
+    "locator": "section 1",
+    "source": "source:zz-test:rules"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:zz-test:degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:zz-test:hours"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:zz-test:exam"
+   }
+  ],
+  "type": "route"
+ }
+]

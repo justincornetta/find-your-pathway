@@ -1,0 +1,21 @@
+[
+ {
+  "appliesTo": [
+   "credential:zz-test:lc"
+  ],
+  "binding": true,
+  "checked": "2026-12-01",
+  "id": "standard:zz-test:ethics",
+  "kind": "ethics_code",
+  "name": "Test Code of Ethics",
+  "place": "place:zz-test",
+  "publisher": "organization:zz-test:exam-co",
+  "sources": [
+   {
+    "locator": "section 1",
+    "source": "source:zz-test:rules"
+   }
+  ],
+  "type": "standard"
+ }
+]

@@ -1,0 +1,357 @@
+#!/usr/bin/env python3
+"""Check the Find Your Pathway knowledge base.
+
+Usage:
+  python3 library/kb/tools/validate_kb.py                 # check library/kb/records
+  python3 library/kb/tools/validate_kb.py --records DIR   # check another folder (tests use this)
+  python3 library/kb/tools/validate_kb.py --write-format  # rewrite files in the house format
+  python3 library/kb/tools/validate_kb.py --today 2027-01-15
+
+Standard library only (Python 3.9+), so anyone can run it without installing anything.
+
+What it checks:
+  1. Every record matches kb.schema.json (fields, types, allowed values, id patterns).
+  2. Ids are unique, start with the record's type, and carry the record's place.
+  3. Every reference points at a record that exists and is the right type.
+  4. Every fact cites at least one primary or official-copy source; aggregators and
+     mirrors can only be extra citations.
+  5. Files are JSON arrays sorted by id, written with indent=1 and sorted keys, so
+     pull request diffs stay small.
+  6. Upkeep: which records are past their re-check date, which are governed by a rule
+     change that has been proposed or adopted but is not in force yet, and which sample
+     openings have closed.
+
+Exit code 0 means no errors (warnings and due re-checks may still be listed).
+"""
+import argparse
+import datetime as dt
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+KB = os.path.dirname(HERE)
+SCHEMA_PATH = os.path.join(KB, "schema", "kb.schema.json")
+RECHECK_PATH = os.path.join(KB, "recheck.json")
+DEFAULT_RECORDS = os.path.join(KB, "records")
+
+CITABLE_TIERS = {"primary", "official_copy"}
+
+# Which record types each reference field may point at. None means any type.
+REF_TARGETS = {
+    ("issuer", "parent"): {"issuer"},
+    ("credential", "issuer"): {"issuer", "organization"},
+    ("credential", "rules"): {"rule"},
+    ("requirement", "refs"): None,
+    ("requirement", "anyOf"): None,
+    ("requirement", "sharedWith"): {"requirement"},
+    ("route", "credential"): {"credential"},
+    ("route", "from"): {"credential"},
+    ("route", "steps.requirement"): {"requirement"},
+    ("route", "fees"): {"fee"},
+    ("fee", "for"): {"credential", "exam", "route"},
+    ("exam", "administrator"): {"organization", "issuer"},
+    ("exam", "acceptedFor"): {"credential"},
+    ("rule", "governs"): None,
+    ("rule", "replaces"): {"rule"},
+    ("standard", "publisher"): {"organization", "issuer"},
+    ("standard", "appliesTo"): {"credential", "issuer", "organization"},
+    ("organization", "relatedTo"): None,
+    ("opening", "asks"): {"credential"},
+    ("question", "about"): None,
+}
+
+
+# ---------------------------------------------------------------- schema checks
+
+class SchemaChecker:
+    """Implements the slice of JSON Schema that kb.schema.json uses."""
+
+    def __init__(self, schema):
+        self.schema = schema
+        self.defs = schema["$defs"]
+
+    def resolve(self, node):
+        while "$ref" in node:
+            node = self.defs[node["$ref"].split("/")[-1]]
+        return node
+
+    def check(self, value, node, path, errors):
+        node = self.resolve(node)
+        if "allOf" in node:
+            for sub in node["allOf"]:
+                self.check(value, sub, path, errors)
+        if "const" in node and value != node["const"]:
+            errors.append(f"{path}: must be {node['const']!r}")
+        if "enum" in node and value not in node["enum"]:
+            errors.append(f"{path}: {value!r} is not one of {node['enum']}")
+        t = node.get("type")
+        if t and not _type_ok(value, t):
+            errors.append(f"{path}: should be {t}")
+            return
+        if isinstance(value, str):
+            if "pattern" in node and not re.search(node["pattern"], value):
+                errors.append(f"{path}: {value!r} does not match {node['pattern']}")
+            if len(value) < node.get("minLength", 0):
+                errors.append(f"{path}: is empty")
+        if isinstance(value, (int, float)) and not isinstance(value, bool):
+            if "minimum" in node and value < node["minimum"]:
+                errors.append(f"{path}: below minimum {node['minimum']}")
+        if isinstance(value, list):
+            if len(value) < node.get("minItems", 0):
+                errors.append(f"{path}: needs at least {node['minItems']} item(s)")
+            if "items" in node:
+                for i, item in enumerate(value):
+                    self.check(item, node["items"], f"{path}[{i}]", errors)
+        if isinstance(value, dict):
+            for key in node.get("required", []):
+                if key not in value:
+                    errors.append(f"{path}: missing '{key}'")
+            props = node.get("properties", {})
+            for key, sub in props.items():
+                if key in value:
+                    self.check(value[key], sub, f"{path}.{key}", errors)
+            if node.get("additionalProperties") is False:
+                for key in value:
+                    if key not in props:
+                        errors.append(f"{path}: unknown field '{key}'")
+
+    def check_record(self, rec, path):
+        errors = []
+        rtype = rec.get("type") if isinstance(rec, dict) else None
+        if rtype not in self.defs or rtype in ("base",):
+            return [f"{path}: unknown or missing type {rtype!r}"]
+        node = self.defs[rtype]
+        self.check(rec, node, path, errors)
+        # Records built on 'base' are strict too: only base fields plus their own.
+        if "allOf" in node:
+            allowed = set(self.defs["base"]["properties"]) | set(node.get("properties", {}))
+            for key in rec:
+                if key not in allowed:
+                    errors.append(f"{path}: unknown field '{key}'")
+        return errors
+
+
+def _type_ok(value, t):
+    return {
+        "string": isinstance(value, str),
+        "number": isinstance(value, (int, float)) and not isinstance(value, bool),
+        "integer": isinstance(value, int) and not isinstance(value, bool),
+        "boolean": isinstance(value, bool),
+        "array": isinstance(value, list),
+        "object": isinstance(value, dict),
+    }[t]
+
+
+# ---------------------------------------------------------------- loading
+
+def house_format(records):
+    ordered = sorted(records, key=lambda r: r.get("id", "") if isinstance(r, dict) else "")
+    return json.dumps(ordered, indent=1, sort_keys=True, ensure_ascii=False) + "\n"
+
+
+def load(records_dir, write_format=False):
+    records, problems = [], []
+    for root, _dirs, files in sorted(os.walk(records_dir)):
+        for name in sorted(files):
+            if not name.endswith(".json"):
+                continue
+            path = os.path.join(root, name)
+            rel = os.path.relpath(path, records_dir)
+            with open(path, encoding="utf-8") as fh:
+                text = fh.read()
+            try:
+                data = json.loads(text)
+            except json.JSONDecodeError as exc:
+                problems.append(f"{rel}: not valid JSON ({exc})")
+                continue
+            if not isinstance(data, list):
+                problems.append(f"{rel}: must be a JSON array of records")
+                continue
+            formatted = house_format(data)
+            if text != formatted:
+                if write_format:
+                    with open(path, "w", encoding="utf-8") as fh:
+                        fh.write(formatted)
+                else:
+                    problems.append(f"{rel}: not in house format (run with --write-format)")
+            for i, rec in enumerate(data):
+                records.append((f"{rel}[{i}]", rec))
+    return records, problems
+
+
+# ---------------------------------------------------------------- cross-record checks
+
+def iter_refs(rec):
+    rtype = rec.get("type")
+    for (t, field), allowed in REF_TARGETS.items():
+        if t != rtype:
+            continue
+        if field == "steps.requirement":
+            for i, step in enumerate(rec.get("steps", [])):
+                if isinstance(step, dict) and "requirement" in step:
+                    yield f"steps[{i}].requirement", step["requirement"], allowed
+            continue
+        val = rec.get(field)
+        if isinstance(val, str):
+            yield field, val, allowed
+        elif isinstance(val, list):
+            for i, v in enumerate(val):
+                yield f"{field}[{i}]", v, allowed
+
+
+def place_segment(place_id):
+    return place_id.split(":", 1)[1] if place_id else None
+
+
+def cross_check(records):
+    errors, by_id = [], {}
+    for where, rec in records:
+        rid = rec.get("id")
+        if rid in by_id:
+            errors.append(f"{where}: duplicate id {rid} (also at {by_id[rid][0]})")
+        else:
+            by_id[rid] = (where, rec)
+
+    for where, rec in records:
+        rtype, rid = rec.get("type"), rec.get("id", "")
+        parts = rid.split(":")
+        if rtype == "place":
+            parent = rec.get("parent")
+            if parent and parent not in by_id:
+                errors.append(f"{where}: parent {parent} has no place record")
+            continue
+        if parts[0] != rtype:
+            errors.append(f"{where}: id {rid} should start with '{rtype}:'")
+        place = rec.get("place")
+        if place:
+            if place not in by_id:
+                errors.append(f"{where}: place {place} has no place record")
+            if len(parts) == 3 and parts[1] != place_segment(place):
+                errors.append(f"{where}: id {rid} should carry its place '{place_segment(place)}'")
+        elif rtype != "source":
+            errors.append(f"{where}: missing place")
+
+        for field, ref, allowed in iter_refs(rec):
+            target = by_id.get(ref)
+            if not target:
+                errors.append(f"{where}.{field}: {ref} does not exist")
+            elif allowed and target[1].get("type") not in allowed:
+                errors.append(f"{where}.{field}: {ref} is a {target[1].get('type')}, expected {sorted(allowed)}")
+
+        if rtype == "source":
+            continue
+        cites = rec.get("sources", [])
+        tiers = []
+        for i, c in enumerate(cites):
+            src = by_id.get(c.get("source"))
+            if not src:
+                errors.append(f"{where}.sources[{i}]: {c.get('source')} does not exist")
+            elif src[1].get("type") != "source":
+                errors.append(f"{where}.sources[{i}]: {c.get('source')} is not a source")
+            else:
+                tiers.append(src[1].get("tier"))
+        if cites and tiers and not CITABLE_TIERS & set(tiers):
+            errors.append(f"{where}: cites only {sorted(set(tiers))} sources; add a primary or official copy")
+    return errors, by_id
+
+
+# ---------------------------------------------------------------- upkeep
+
+def cycle_days(rec, recheck):
+    if "recheckDays" in rec:
+        return rec["recheckDays"]
+    days = recheck["days"]
+    if rec.get("psychedelic"):
+        return days["psychedelic"]
+    if rec.get("type") == "requirement" and rec.get("kind") in recheck["applicationRuleKinds"]:
+        return days["fee"]
+    return days.get(rec.get("type"), 365)
+
+
+def parse_date(s):
+    return dt.date.fromisoformat(s) if s else None
+
+
+def upkeep(records, by_id, recheck, today):
+    due, warnings = [], []
+    pending_rules = {rid for rid, (_, r) in by_id.items()
+                     if r.get("type") == "rule" and r.get("status") in ("proposed", "adopted_pending")}
+    watched = {}
+    for rid in pending_rules:
+        for g in by_id[rid][1].get("governs", []):
+            watched.setdefault(g, []).append(rid)
+
+    for where, rec in records:
+        rtype, rid = rec.get("type"), rec.get("id")
+        if rtype == "place":
+            continue
+        stamp = rec.get("retrieved") if rtype == "source" else rec.get("checked")
+        checked = parse_date(stamp)
+        if checked and checked > today:
+            warnings.append(f"{rid}: checked date {checked} is in the future")
+        if rtype == "labor" and rec.get("nextRelease"):
+            when = parse_date(rec["nextRelease"])
+        elif checked:
+            when = checked + dt.timedelta(days=cycle_days(rec, recheck))
+        else:
+            when = None
+        if rtype == "opening":
+            closes = parse_date(rec.get("closes"))
+            if closes and closes < today and rec.get("status") == "open":
+                warnings.append(f"{rid}: posting closed {closes}; mark closed and replace it")
+            if closes and (when is None or closes < when):
+                when = closes
+        if when and when <= today:
+            due.append((when, rid, "re-check due"))
+        if rid in watched:
+            due.append((today, rid, "rule change pending: " + ", ".join(sorted(watched[rid]))))
+    for rid in sorted(pending_rules):
+        r = by_id[rid][1]
+        warnings.append(f"{rid}: {r.get('status')} {r.get('citation')}"
+                        + (f", effective {r['effective']}" if r.get("effective") else ""))
+    return sorted(due), warnings
+
+
+# ---------------------------------------------------------------- main
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--records", default=DEFAULT_RECORDS)
+    ap.add_argument("--today", help="YYYY-MM-DD, for testing")
+    ap.add_argument("--write-format", action="store_true")
+    ap.add_argument("--quiet", action="store_true", help="only print errors")
+    args = ap.parse_args(argv)
+
+    today = parse_date(args.today) if args.today else dt.date.today()
+    with open(SCHEMA_PATH, encoding="utf-8") as fh:
+        checker = SchemaChecker(json.load(fh))
+    with open(RECHECK_PATH, encoding="utf-8") as fh:
+        recheck = json.load(fh)
+
+    records, errors = load(args.records, args.write_format)
+    for where, rec in records:
+        errors.extend(checker.check_record(rec, where))
+    cross, by_id = cross_check(records)
+    errors.extend(cross)
+    due, warnings = upkeep(records, by_id, recheck, today)
+
+    counts = {}
+    for _, rec in records:
+        counts[rec.get("type")] = counts.get(rec.get("type"), 0) + 1
+    print(f"{len(records)} records in {os.path.relpath(args.records)}: "
+          + (", ".join(f"{n} {t}" for t, n in sorted(counts.items())) or "none"))
+    for e in errors:
+        print("ERROR  " + e)
+    if not args.quiet:
+        for w in warnings:
+            print("WARN   " + w)
+        for when, rid, why in due:
+            print(f"DUE    {rid}: {why} (since {when})")
+    print(f"{len(errors)} error(s), {len(warnings)} warning(s), {len(due)} due")
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

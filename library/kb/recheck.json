@@ -1,0 +1,21 @@
+{
+ "_about": "Default re-check cycles, in days, from the Sourcing and upkeep table in the Pathway Breakdown Engine concept doc. A record's own recheckDays overrides these. Labor records are due on their nextRelease date; openings are due on their closes date or after 'opening' days, whichever comes first.",
+ "announcedChange": "Any rule with status proposed or adopted_pending puts every record it governs on the watch list until the change lands.",
+ "days": {
+  "credential": 365,
+  "exam": 90,
+  "fee": 90,
+  "issuer": 365,
+  "labor": 365,
+  "opening": 30,
+  "organization": 180,
+  "psychedelic": 30,
+  "question": 90,
+  "requirement": 365,
+  "route": 365,
+  "rule": 365,
+  "source": 365,
+  "standard": 180
+ },
+ "applicationRuleKinds": ["application", "exam"]
+}

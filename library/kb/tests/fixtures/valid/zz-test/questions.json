@@ -1,0 +1,20 @@
+[
+ {
+  "about": [
+   "requirement:zz-test:hours"
+  ],
+  "askOf": "issuer:zz-test:board",
+  "checked": "2026-12-01",
+  "id": "question:zz-test:shared-hours",
+  "name": "Do the same hours count toward both licenses?",
+  "place": "place:zz-test",
+  "sources": [
+   {
+    "locator": "section 1",
+    "source": "source:zz-test:rules"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

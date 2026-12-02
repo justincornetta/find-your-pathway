@@ -1,0 +1,29 @@
+[
+ {
+  "id": "place:us",
+  "level": "country",
+  "name": "United States",
+  "type": "place"
+ },
+ {
+  "id": "place:us-co",
+  "level": "state",
+  "name": "Colorado",
+  "parent": "place:us",
+  "type": "place"
+ },
+ {
+  "id": "place:us-nj",
+  "level": "state",
+  "name": "New Jersey",
+  "parent": "place:us",
+  "type": "place"
+ },
+ {
+  "id": "place:us-or",
+  "level": "state",
+  "name": "Oregon",
+  "parent": "place:us",
+  "type": "place"
+ }
+]

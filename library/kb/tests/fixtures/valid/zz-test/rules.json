@@ -1,0 +1,41 @@
+[
+ {
+  "checked": "2026-12-01",
+  "citation": "T.A.C. 2:2",
+  "effective": "2027-06-01",
+  "governs": [
+   "credential:zz-test:lc"
+  ],
+  "id": "rule:zz-test:2027-amendments",
+  "kind": "regulation",
+  "name": "Proposed amendments",
+  "place": "place:zz-test",
+  "sources": [
+   {
+    "locator": "section 1",
+    "source": "source:zz-test:rules"
+   }
+  ],
+  "status": "proposed",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-01",
+  "citation": "T.S.A. 1:1",
+  "governs": [
+   "credential:zz-test:lc"
+  ],
+  "id": "rule:zz-test:counselor-act",
+  "kind": "statute",
+  "name": "Test Counselor Act",
+  "place": "place:zz-test",
+  "sources": [
+   {
+    "locator": "section 1",
+    "source": "source:zz-test:rules"
+   }
+  ],
+  "status": "in_force",
+  "type": "rule"
+ }
+]

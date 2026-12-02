@@ -1,0 +1,17 @@
+[
+ {
+  "checked": "2026-12-01",
+  "id": "organization:zz-test:exam-co",
+  "kind": "exam_vendor",
+  "name": "Exam Co",
+  "place": "place:zz-test",
+  "sources": [
+   {
+    "locator": "section 1",
+    "source": "source:zz-test:rules"
+   }
+  ],
+  "type": "organization",
+  "url": "https://example.org/exam"
+ }
+]

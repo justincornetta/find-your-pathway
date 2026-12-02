@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-01",
+  "id": "issuer:zz-test:board",
+  "kind": "board",
+  "name": "Test Counseling Board",
+  "place": "place:zz-test",
+  "sources": [
+   {
+    "locator": "section 1",
+    "source": "source:zz-test:rules"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://example.org/board"
+ },
+ {
+  "checked": "2026-12-01",
+  "id": "issuer:zz-test:committee",
+  "kind": "committee",
+  "name": "Test Addiction Committee",
+  "parent": "issuer:zz-test:board",
+  "place": "place:zz-test",
+  "sources": [
+   {
+    "locator": "section 1",
+    "source": "source:zz-test:rules"
+   }
+  ],
+  "type": "issuer"
+ }
+]

@@ -1,0 +1,31 @@
+[
+ {
+  "id": "source:zz-test:mirror",
+  "kind": "regulation",
+  "name": "Mirror of the rules (fixture)",
+  "retrieved": "2026-12-01",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://example.org/mirror"
+ },
+ {
+  "id": "source:zz-test:posting",
+  "kind": "posting",
+  "name": "Sample posting (fixture)",
+  "retrieved": "2026-12-01",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://example.org/job"
+ },
+ {
+  "id": "source:zz-test:rules",
+  "kind": "regulation",
+  "name": "Test State Counselor Rules (fixture)",
+  "place": "place:zz-test",
+  "retrieved": "2026-12-01",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://example.org/rules",
+  "watch": "https://example.org/rulemaking"
+ }
+]
