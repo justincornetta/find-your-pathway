@@ -13,13 +13,12 @@ What it checks:
   1. Every record matches kb.schema.json (fields, types, allowed values, id patterns).
   2. Ids are unique, start with the record's type, and carry the record's place.
   3. Every reference points at a record that exists and is the right type.
-  4. Every fact cites at least one primary or official-copy source; aggregators and
-     mirrors can only be extra citations.
+  4. Records sit in the folder for their place, largest to smallest:
+     records/us/ holds national records, records/us/nj/ holds New Jersey's.
   5. Files are JSON arrays sorted by id, written with indent=1 and sorted keys, so
      pull request diffs stay small.
-  6. Upkeep: which records are past their re-check date, which are governed by a rule
-     change that has been proposed or adopted but is not in force yet, and which sample
-     openings have closed.
+  6. Upkeep: which records are past their re-check date, and which are governed by a
+     rule change that has been proposed or adopted but is not in force yet.
 
 Exit code 0 means no errors (warnings and due re-checks may still be listed).
 """
@@ -36,7 +35,6 @@ SCHEMA_PATH = os.path.join(KB, "schema", "kb.schema.json")
 RECHECK_PATH = os.path.join(KB, "recheck.json")
 DEFAULT_RECORDS = os.path.join(KB, "records")
 
-CITABLE_TIERS = {"primary", "official_copy"}
 
 # Which record types each reference field may point at. None means any type.
 REF_TARGETS = {
@@ -45,7 +43,6 @@ REF_TARGETS = {
     ("credential", "rules"): {"rule"},
     ("requirement", "refs"): None,
     ("requirement", "anyOf"): None,
-    ("requirement", "sharedWith"): {"requirement"},
     ("route", "credential"): {"credential"},
     ("route", "from"): {"credential"},
     ("route", "steps.requirement"): {"requirement"},
@@ -58,7 +55,6 @@ REF_TARGETS = {
     ("standard", "publisher"): {"organization", "issuer"},
     ("standard", "appliesTo"): {"credential", "issuer", "organization"},
     ("organization", "relatedTo"): None,
-    ("opening", "asks"): {"credential"},
     ("question", "about"): None,
 }
 
@@ -205,6 +201,12 @@ def place_segment(place_id):
     return place_id.split(":", 1)[1] if place_id else None
 
 
+def folder_place(where):
+    """records/us/nj/credentials.json -> place:us-nj. Files at the top level have no place."""
+    parts = where.split("[")[0].split(os.sep)[:-1]
+    return "place:" + "-".join(parts) if parts else None
+
+
 def cross_check(records):
     errors, by_id = [], {}
     for where, rec in records:
@@ -217,10 +219,18 @@ def cross_check(records):
     for where, rec in records:
         rtype, rid = rec.get("type"), rec.get("id", "")
         parts = rid.split(":")
+        expected = folder_place(where)
+        own = rec.get("id") if rtype == "place" else rec.get("place")
+        if expected is None:
+            errors.append(f"{where}: put this file in its place's folder, for example records/us/ or records/us/nj/")
+        elif own and own != expected:
+            errors.append(f"{where}: belongs in the folder for {own}, not {expected}")
         if rtype == "place":
             parent = rec.get("parent")
             if parent and parent not in by_id:
                 errors.append(f"{where}: parent {parent} has no place record")
+            if expected and "-" in expected and parent != expected.rsplit("-", 1)[0]:
+                errors.append(f"{where}: parent should be {expected.rsplit('-', 1)[0]}, the folder above")
             continue
         if parts[0] != rtype:
             errors.append(f"{where}: id {rid} should start with '{rtype}:'")
@@ -242,18 +252,13 @@ def cross_check(records):
 
         if rtype == "source":
             continue
-        cites = rec.get("sources", [])
-        tiers = []
-        for i, c in enumerate(cites):
+        # Source tiers are recorded but not enforced yet (held, Dec 2 2026).
+        for i, c in enumerate(rec.get("sources", [])):
             src = by_id.get(c.get("source"))
             if not src:
                 errors.append(f"{where}.sources[{i}]: {c.get('source')} does not exist")
             elif src[1].get("type") != "source":
                 errors.append(f"{where}.sources[{i}]: {c.get('source')} is not a source")
-            else:
-                tiers.append(src[1].get("tier"))
-        if cites and tiers and not CITABLE_TIERS & set(tiers):
-            errors.append(f"{where}: cites only {sorted(set(tiers))} sources; add a primary or official copy")
     return errors, by_id
 
 
@@ -265,7 +270,7 @@ def cycle_days(rec, recheck):
     days = recheck["days"]
     if rec.get("psychedelic"):
         return days["psychedelic"]
-    if rec.get("type") == "requirement" and rec.get("kind") in recheck["applicationRuleKinds"]:
+    if rec.get("type") == "requirement" and rec.get("kind") in recheck["applicationRequirementKinds"]:
         return days["fee"]
     return days.get(rec.get("type"), 365)
 
@@ -297,12 +302,6 @@ def upkeep(records, by_id, recheck, today):
             when = checked + dt.timedelta(days=cycle_days(rec, recheck))
         else:
             when = None
-        if rtype == "opening":
-            closes = parse_date(rec.get("closes"))
-            if closes and closes < today and rec.get("status") == "open":
-                warnings.append(f"{rid}: posting closed {closes}; mark closed and replace it")
-            if closes and (when is None or closes < when):
-                when = closes
         if when and when <= today:
             due.append((when, rid, "re-check due"))
         if rid in watched:

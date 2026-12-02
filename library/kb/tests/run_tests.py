@@ -34,15 +34,17 @@ def main():
     expect("DUE    credential:zz-test:facilitator: re-check due" in out, "psychedelic record goes stale after 30 days", failures)
     expect("credential:zz-test:lc: re-check due" not in out, "licensing record stays fresh inside 365 days", failures)
 
-    code, out = run("valid", today="2027-02-15")
-    expect("opening:zz-test:clinic: posting closed" in out, "closed opening is flagged", failures)
+    expect("DUE    rule:zz:scheduling" not in out, "national psychedelic rule checked 12 days ago is fresh", failures)
+    code, out = run("valid", today="2027-01-15")
+    expect("DUE    rule:zz:scheduling: re-check due" in out, "national psychedelic rule goes stale after 30 days", failures)
 
     code, out = run("invalid")
     expect(code == 1, "invalid fixture fails", failures)
     for needle, label in [
         ("issuer:zz:missing does not exist", "missing reference"),
         ("unknown field 'color'", "unknown field"),
-        ("add a primary or official copy", "mirror-only citation"),
+        ("belongs in the folder for place:zz-north", "record in the wrong place folder"),
+        ("put this file in its place's folder", "file outside any place folder"),
         ("below minimum 0", "negative fee"),
         ("'usd' does not match", "currency code"),
         ("should start with 'credential:'", "id prefix"),

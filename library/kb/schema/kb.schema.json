@@ -2,65 +2,168 @@
  "$schema": "https://json-schema.org/draft/2020-12/schema",
  "$id": "https://github.com/jvenerecoyle-eng/find-your-pathway/library/kb/schema/kb.schema.json",
  "title": "Find Your Pathway knowledge base record",
- "description": "One record in the breakdown engine's knowledge base. Every file under library/kb/records holds a JSON array of these. The 'type' field picks which definition applies.",
+ "description": "One record in the breakdown engine's knowledge base. Files under library/kb/records are JSON arrays of these, nested from largest place to smallest (records/us/ for national, records/us/nj/ for New Jersey). The 'type' field picks which definition applies.",
  "oneOf": [
-  {"$ref": "#/$defs/place"},
-  {"$ref": "#/$defs/source"},
-  {"$ref": "#/$defs/issuer"},
-  {"$ref": "#/$defs/credential"},
-  {"$ref": "#/$defs/requirement"},
-  {"$ref": "#/$defs/route"},
-  {"$ref": "#/$defs/fee"},
-  {"$ref": "#/$defs/exam"},
-  {"$ref": "#/$defs/rule"},
-  {"$ref": "#/$defs/standard"},
-  {"$ref": "#/$defs/organization"},
-  {"$ref": "#/$defs/labor"},
-  {"$ref": "#/$defs/opening"},
-  {"$ref": "#/$defs/question"}
+  {
+   "$ref": "#/$defs/place"
+  },
+  {
+   "$ref": "#/$defs/source"
+  },
+  {
+   "$ref": "#/$defs/issuer"
+  },
+  {
+   "$ref": "#/$defs/credential"
+  },
+  {
+   "$ref": "#/$defs/requirement"
+  },
+  {
+   "$ref": "#/$defs/route"
+  },
+  {
+   "$ref": "#/$defs/fee"
+  },
+  {
+   "$ref": "#/$defs/exam"
+  },
+  {
+   "$ref": "#/$defs/rule"
+  },
+  {
+   "$ref": "#/$defs/standard"
+  },
+  {
+   "$ref": "#/$defs/organization"
+  },
+  {
+   "$ref": "#/$defs/labor"
+  },
+  {
+   "$ref": "#/$defs/question"
+  }
  ],
  "$defs": {
-  "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
-  "url": {"type": "string", "pattern": "^https?://"},
-  "placeId": {"type": "string", "pattern": "^place:[a-z]{2}(-[a-z0-9]{1,12})*$", "description": "ISO 3166-1 alpha-2, then ISO 3166-2 subdivision, then optional local slug, all lowercase. place:us, place:us-nj, place:us-co-denver, place:au, place:gb-eng. place:zz-* is reserved for test fixtures."},
-  "ref": {"type": "string", "pattern": "^[a-z]+:[a-z0-9-]+(:[a-z0-9-]+)?$"},
+  "date": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "url": {
+   "type": "string",
+   "pattern": "^https?://"
+  },
+  "placeId": {
+   "type": "string",
+   "pattern": "^place:[a-z]{2}(-[a-z0-9]{1,12})*$",
+   "description": "ISO 3166-1 alpha-2, then ISO 3166-2 subdivision, then optional local slug, all lowercase. place:us, place:us-nj, place:us-co-denver, place:au, place:gb-eng. place:zz-* is reserved for test fixtures."
+  },
+  "ref": {
+   "type": "string",
+   "pattern": "^[a-z]+:[a-z0-9-]+(:[a-z0-9-]+)?$"
+  },
   "citation": {
    "type": "object",
    "description": "Where a fact comes from. 'locator' is the section, page or table so a checker can find it in seconds.",
-   "required": ["source"],
+   "required": [
+    "source"
+   ],
    "additionalProperties": false,
    "properties": {
-    "source": {"$ref": "#/$defs/ref"},
-    "locator": {"type": "string"},
-    "quote": {"type": "string", "description": "Short exact wording from the source, when the number or rule could be misread."}
+    "source": {
+     "$ref": "#/$defs/ref"
+    },
+    "locator": {
+     "type": "string"
+    },
+    "quote": {
+     "type": "string",
+     "description": "Short exact wording from the source, when the number or rule could be misread."
+    }
    }
   },
   "verification": {
    "type": "object",
-   "required": ["date", "method"],
+   "required": [
+    "date",
+    "method"
+   ],
    "additionalProperties": false,
    "properties": {
-    "date": {"$ref": "#/$defs/date"},
-    "method": {"enum": ["walkthrough", "team_review", "independent_agent", "practitioner", "issuer_confirmed"]},
-    "by": {"type": "string"},
-    "note": {"type": "string"}
+    "date": {
+     "$ref": "#/$defs/date"
+    },
+    "method": {
+     "enum": [
+      "walkthrough",
+      "team_review",
+      "independent_agent",
+      "practitioner",
+      "issuer_confirmed"
+     ]
+    },
+    "by": {
+     "type": "string"
+    },
+    "note": {
+     "type": "string"
+    }
    }
   },
   "base": {
    "description": "Fields every record except place and source carries.",
    "type": "object",
-   "required": ["id", "type", "name", "place", "sources", "checked"],
+   "required": [
+    "id",
+    "type",
+    "name",
+    "place",
+    "sources",
+    "checked"
+   ],
    "properties": {
-    "id": {"$ref": "#/$defs/ref"},
-    "type": {"type": "string"},
-    "name": {"type": "string", "minLength": 1},
-    "place": {"$ref": "#/$defs/placeId"},
-    "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/citation"}},
-    "checked": {"$ref": "#/$defs/date", "description": "Last date someone compared this record against its sources."},
-    "psychedelic": {"type": "boolean", "description": "True puts the record on the 30-day re-check cycle."},
-    "recheckDays": {"type": "integer", "minimum": 1, "description": "Overrides the default cycle in recheck.json."},
-    "verified": {"type": "array", "items": {"$ref": "#/$defs/verification"}},
-    "notes": {"type": "string"}
+    "id": {
+     "$ref": "#/$defs/ref"
+    },
+    "type": {
+     "type": "string"
+    },
+    "name": {
+     "type": "string",
+     "minLength": 1
+    },
+    "place": {
+     "$ref": "#/$defs/placeId"
+    },
+    "sources": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/citation"
+     }
+    },
+    "checked": {
+     "$ref": "#/$defs/date",
+     "description": "Last date someone compared this record against its sources."
+    },
+    "psychedelic": {
+     "type": "boolean",
+     "description": "True puts the record on the 30-day re-check cycle."
+    },
+    "recheckDays": {
+     "type": "integer",
+     "minimum": 1,
+     "description": "Overrides the default cycle in recheck.json."
+    },
+    "verified": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/verification"
+     }
+    },
+    "notes": {
+     "type": "string"
+    }
    }
   },
   "codes": {
@@ -68,257 +171,798 @@
    "description": "Occupation codes that tie a credential or labor figure to national and international classifications.",
    "additionalProperties": false,
    "properties": {
-    "soc": {"type": "string", "pattern": "^\\d{2}-\\d{4}$"},
-    "onet": {"type": "string", "pattern": "^\\d{2}-\\d{4}\\.\\d{2}$"},
-    "isco": {"type": "string", "pattern": "^\\d{1,4}$"},
-    "esco": {"$ref": "#/$defs/url"},
-    "noc": {"type": "string", "pattern": "^\\d{5}$"},
-    "anzsco": {"type": "string", "pattern": "^\\d{6}$"}
+    "soc": {
+     "type": "string",
+     "pattern": "^\\d{2}-\\d{4}$"
+    },
+    "onet": {
+     "type": "string",
+     "pattern": "^\\d{2}-\\d{4}\\.\\d{2}$"
+    },
+    "isco": {
+     "type": "string",
+     "pattern": "^\\d{1,4}$"
+    },
+    "esco": {
+     "$ref": "#/$defs/url"
+    },
+    "noc": {
+     "type": "string",
+     "pattern": "^\\d{5}$"
+    },
+    "anzsco": {
+     "type": "string",
+     "pattern": "^\\d{6}$"
+    }
    }
   },
   "quantity": {
    "type": "object",
-   "required": ["value", "unit"],
+   "required": [
+    "value",
+    "unit"
+   ],
    "additionalProperties": false,
    "properties": {
-    "value": {"type": "number", "minimum": 0},
-    "unit": {"enum": ["hours", "credits", "semester_hours", "courses", "months", "years", "sessions", "count", "score", "age"]},
+    "value": {
+     "type": "number",
+     "minimum": 0
+    },
+    "unit": {
+     "enum": [
+      "hours",
+      "credits",
+      "semester_hours",
+      "courses",
+      "months",
+      "years",
+      "sessions",
+      "count",
+      "score",
+      "age"
+     ]
+    },
     "cap": {
      "type": "object",
-     "required": ["value", "per"],
+     "required": [
+      "value",
+      "per"
+     ],
      "additionalProperties": false,
-     "properties": {"value": {"type": "number"}, "per": {"enum": ["week", "month", "year"]}}
+     "properties": {
+      "value": {
+       "type": "number"
+      },
+      "per": {
+       "enum": [
+        "week",
+        "month",
+        "year"
+       ]
+      }
+     }
     },
-    "minimumSpan": {"type": "object", "required": ["value", "unit"], "additionalProperties": false, "properties": {"value": {"type": "number"}, "unit": {"enum": ["months", "years"]}}}
+    "minimumSpan": {
+     "type": "object",
+     "required": [
+      "value",
+      "unit"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "value": {
+       "type": "number"
+      },
+      "unit": {
+       "enum": [
+        "months",
+        "years"
+       ]
+      }
+     }
+    }
    }
   },
-
   "place": {
    "type": "object",
-   "required": ["id", "type", "name", "level"],
+   "required": [
+    "id",
+    "type",
+    "name",
+    "level"
+   ],
    "additionalProperties": false,
    "properties": {
-    "id": {"$ref": "#/$defs/placeId"},
-    "type": {"const": "place"},
-    "name": {"type": "string"},
-    "level": {"enum": ["supranational", "country", "state", "province", "territory", "region", "county", "city", "tribal_nation"]},
-    "parent": {"$ref": "#/$defs/placeId"},
-    "members": {"type": "array", "items": {"$ref": "#/$defs/placeId"}, "description": "For supranational places such as the EU."},
-    "notes": {"type": "string"}
+    "id": {
+     "$ref": "#/$defs/placeId"
+    },
+    "type": {
+     "const": "place"
+    },
+    "name": {
+     "type": "string"
+    },
+    "level": {
+     "enum": [
+      "supranational",
+      "country",
+      "state",
+      "province",
+      "territory",
+      "region",
+      "county",
+      "city",
+      "tribal_nation"
+     ]
+    },
+    "parent": {
+     "$ref": "#/$defs/placeId"
+    },
+    "members": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/placeId"
+     },
+     "description": "For supranational places such as the EU."
+    },
+    "notes": {
+     "type": "string"
+    }
    }
   },
-
   "source": {
    "type": "object",
-   "required": ["id", "type", "name", "url", "tier", "kind", "retrieved"],
+   "required": [
+    "id",
+    "type",
+    "name",
+    "url",
+    "tier",
+    "kind",
+    "retrieved"
+   ],
    "additionalProperties": false,
    "properties": {
-    "id": {"$ref": "#/$defs/ref"},
-    "type": {"const": "source"},
-    "name": {"type": "string"},
-    "url": {"$ref": "#/$defs/url"},
-    "publisher": {"type": "string", "description": "An issuer or organization id, or plain text when the publisher has no record."},
-    "place": {"$ref": "#/$defs/placeId"},
-    "tier": {"enum": ["primary", "official_copy", "official_aggregator", "secondary"], "description": "primary: the issuer, legislature or official register itself. official_copy: a government-run copy such as a state library scan. official_aggregator: a government compilation such as CareerOneStop, good for finding sources but not for citing a requirement. secondary: anything else, such as Justia or Cornell LII mirrors."},
-    "kind": {"enum": ["statute", "regulation", "proposed_regulation", "register_notice", "agency_page", "form", "fee_schedule", "handbook", "exam_bulletin", "dataset", "posting", "standard_doc", "court_decision", "ballot_measure", "meeting_record"]},
-    "retrieved": {"$ref": "#/$defs/date"},
-    "effective": {"$ref": "#/$defs/date"},
-    "version": {"type": "string"},
-    "archived": {"$ref": "#/$defs/url", "description": "A saved copy, so a later check can see what the page said on the retrieved date."},
-    "watch": {"$ref": "#/$defs/url", "description": "Rulemaking or news page to check for announced changes."},
-    "notes": {"type": "string"}
+    "id": {
+     "$ref": "#/$defs/ref"
+    },
+    "type": {
+     "const": "source"
+    },
+    "name": {
+     "type": "string"
+    },
+    "url": {
+     "$ref": "#/$defs/url"
+    },
+    "publisher": {
+     "type": "string",
+     "description": "An issuer or organization id, or plain text when the publisher has no record."
+    },
+    "place": {
+     "$ref": "#/$defs/placeId"
+    },
+    "tier": {
+     "enum": [
+      "primary",
+      "official_copy",
+      "official_aggregator",
+      "secondary"
+     ],
+     "description": "primary: the issuer, legislature or official register itself. official_copy: a government-run copy such as a state library scan. official_aggregator: a government compilation such as CareerOneStop, good for finding sources but not for citing a requirement. secondary: anything else, such as Justia or Cornell LII mirrors. Recorded on every source; whether a fact may cite only aggregator or secondary sources is not enforced yet."
+    },
+    "kind": {
+     "enum": [
+      "statute",
+      "regulation",
+      "proposed_regulation",
+      "register_notice",
+      "agency_page",
+      "form",
+      "fee_schedule",
+      "handbook",
+      "exam_bulletin",
+      "dataset",
+      "standard_doc",
+      "court_decision",
+      "ballot_measure",
+      "meeting_record"
+     ]
+    },
+    "retrieved": {
+     "$ref": "#/$defs/date"
+    },
+    "effective": {
+     "$ref": "#/$defs/date"
+    },
+    "version": {
+     "type": "string"
+    },
+    "archived": {
+     "$ref": "#/$defs/url",
+     "description": "A saved copy, so a later check can see what the page said on the retrieved date."
+    },
+    "watch": {
+     "$ref": "#/$defs/url",
+     "description": "Rulemaking or news page to check for announced changes."
+    },
+    "notes": {
+     "type": "string"
+    }
    }
   },
-
   "issuer": {
-   "allOf": [{"$ref": "#/$defs/base"}],
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
    "properties": {
-    "type": {"const": "issuer"},
-    "kind": {"enum": ["board", "committee", "agency", "division", "ministry", "regulator", "certifying_body", "accreditor", "ethics_committee"]},
-    "parent": {"$ref": "#/$defs/ref", "description": "Issuer this one sits under, for example a committee under a board."},
-    "url": {"$ref": "#/$defs/url"},
-    "lookup": {"$ref": "#/$defs/url", "description": "Public license verification page."}
+    "type": {
+     "const": "issuer"
+    },
+    "kind": {
+     "enum": [
+      "board",
+      "committee",
+      "agency",
+      "division",
+      "ministry",
+      "regulator",
+      "certifying_body",
+      "accreditor",
+      "ethics_committee"
+     ]
+    },
+    "parent": {
+     "$ref": "#/$defs/ref",
+     "description": "Issuer this one sits under, for example a committee under a board."
+    },
+    "url": {
+     "$ref": "#/$defs/url"
+    },
+    "lookup": {
+     "$ref": "#/$defs/url",
+     "description": "Public license verification page."
+    }
    },
-   "required": ["kind"]
+   "required": [
+    "kind"
+   ]
   },
-
   "credential": {
-   "allOf": [{"$ref": "#/$defs/base"}],
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
    "properties": {
-    "type": {"const": "credential"},
-    "abbrev": {"type": "string"},
-    "kind": {"enum": ["license", "certification", "registration", "authorisation", "permit", "degree", "training_certificate"]},
-    "issuer": {"$ref": "#/$defs/ref"},
-    "scope": {"type": "string", "description": "What the credential lets someone do, in one or two plain sentences."},
-    "independent": {"type": "boolean", "description": "True when the holder may practice without supervision."},
+    "type": {
+     "const": "credential"
+    },
+    "abbrev": {
+     "type": "string"
+    },
+    "kind": {
+     "enum": [
+      "license",
+      "certification",
+      "registration",
+      "authorisation",
+      "permit",
+      "degree",
+      "training_certificate"
+     ]
+    },
+    "issuer": {
+     "$ref": "#/$defs/ref"
+    },
+    "scope": {
+     "type": "string",
+     "description": "What the credential lets someone do, in one or two plain sentences."
+    },
+    "independent": {
+     "type": "boolean",
+     "description": "True when the holder may practice without supervision."
+    },
     "renewal": {
      "type": "object",
      "additionalProperties": false,
      "properties": {
-      "periodMonths": {"type": "integer", "minimum": 1},
-      "ce": {"$ref": "#/$defs/quantity"},
-      "notes": {"type": "string"}
+      "periodMonths": {
+       "type": "integer",
+       "minimum": 1
+      },
+      "ce": {
+       "$ref": "#/$defs/quantity"
+      },
+      "notes": {
+       "type": "string"
+      }
      }
     },
-    "codes": {"$ref": "#/$defs/codes"},
-    "rules": {"type": "array", "items": {"$ref": "#/$defs/ref"}, "description": "Statutes and regulations that create or govern it."}
+    "codes": {
+     "$ref": "#/$defs/codes"
+    },
+    "rules": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Statutes and regulations that create or govern it."
+    }
    },
-   "required": ["kind", "issuer"]
+   "required": [
+    "kind",
+    "issuer"
+   ]
   },
-
   "requirement": {
-   "allOf": [{"$ref": "#/$defs/base"}],
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
    "properties": {
-    "type": {"const": "requirement"},
-    "kind": {"enum": ["degree", "coursework", "training_program", "supervised_hours", "experience_hours", "practicum", "exam", "holds_credential", "supervision", "age", "background_check", "first_aid", "application", "continuing_education", "affiliation", "other"]},
-    "summary": {"type": "string"},
-    "quantity": {"$ref": "#/$defs/quantity"},
-    "refs": {"type": "array", "items": {"$ref": "#/$defs/ref"}, "description": "Exams, credentials, standards or organizations this requirement points to."},
-    "anyOf": {"type": "array", "items": {"$ref": "#/$defs/ref"}, "description": "Any one of these satisfies it, for example any of several qualifying secondary licenses."},
-    "conditions": {"type": "string", "description": "When it applies or how it can be met differently."},
-    "sharedWith": {"type": "array", "items": {"$ref": "#/$defs/ref"}, "description": "Requirements in other routes that the same hours or coursework may also count toward, when a source says so."}
+    "type": {
+     "const": "requirement"
+    },
+    "kind": {
+     "enum": [
+      "degree",
+      "coursework",
+      "training_program",
+      "supervised_hours",
+      "experience_hours",
+      "practicum",
+      "exam",
+      "holds_credential",
+      "supervision",
+      "age",
+      "background_check",
+      "first_aid",
+      "application",
+      "continuing_education",
+      "affiliation",
+      "other"
+     ]
+    },
+    "summary": {
+     "type": "string"
+    },
+    "quantity": {
+     "$ref": "#/$defs/quantity"
+    },
+    "refs": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Exams, credentials, standards or organizations this requirement points to."
+    },
+    "anyOf": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Any one of these satisfies it, for example any of several qualifying secondary licenses."
+    },
+    "conditions": {
+     "type": "string",
+     "description": "When it applies or how it can be met differently."
+    }
    },
-   "required": ["kind", "summary"]
+   "required": [
+    "kind",
+    "summary"
+   ]
   },
-
   "route": {
-   "allOf": [{"$ref": "#/$defs/base"}],
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
    "properties": {
-    "type": {"const": "route"},
-    "credential": {"$ref": "#/$defs/ref"},
-    "kind": {"enum": ["original", "endorsement", "reciprocity", "grandfather", "upgrade", "provisional", "waiver", "military"]},
-    "from": {"type": "array", "items": {"$ref": "#/$defs/ref"}, "description": "Credentials someone must already hold to use this route."},
+    "type": {
+     "const": "route"
+    },
+    "credential": {
+     "$ref": "#/$defs/ref"
+    },
+    "kind": {
+     "enum": [
+      "original",
+      "endorsement",
+      "reciprocity",
+      "grandfather",
+      "upgrade",
+      "provisional",
+      "waiver",
+      "military"
+     ]
+    },
+    "from": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Credentials someone must already hold to use this route."
+    },
     "steps": {
      "type": "array",
      "minItems": 1,
      "description": "Requirements in the order a person usually meets them. Steps sharing an order number can happen at the same time.",
      "items": {
       "type": "object",
-      "required": ["requirement", "order"],
+      "required": [
+       "requirement",
+       "order"
+      ],
       "additionalProperties": false,
       "properties": {
-       "requirement": {"$ref": "#/$defs/ref"},
-       "order": {"type": "integer", "minimum": 1},
-       "optional": {"type": "boolean"}
+       "requirement": {
+        "$ref": "#/$defs/ref"
+       },
+       "order": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "optional": {
+        "type": "boolean"
+       }
       }
      }
     },
-    "fees": {"type": "array", "items": {"$ref": "#/$defs/ref"}}
+    "fees": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    }
    },
-   "required": ["credential", "kind", "steps"]
+   "required": [
+    "credential",
+    "kind",
+    "steps"
+   ]
   },
-
   "fee": {
-   "allOf": [{"$ref": "#/$defs/base"}],
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
    "properties": {
-    "type": {"const": "fee"},
-    "for": {"$ref": "#/$defs/ref", "description": "The credential, exam or route the fee belongs to."},
-    "stage": {"enum": ["application", "exam", "initial_license", "renewal", "late", "reinstatement", "verification", "training", "other"]},
-    "amount": {"type": "number", "minimum": 0},
-    "currency": {"type": "string", "pattern": "^[A-Z]{3}$"},
-    "per": {"enum": ["once", "attempt", "year", "period"]},
-    "waivedIf": {"type": "string"},
-    "effective": {"$ref": "#/$defs/date"}
+    "type": {
+     "const": "fee"
+    },
+    "for": {
+     "$ref": "#/$defs/ref",
+     "description": "The credential, exam or route the fee belongs to."
+    },
+    "stage": {
+     "enum": [
+      "application",
+      "exam",
+      "initial_license",
+      "renewal",
+      "late",
+      "reinstatement",
+      "verification",
+      "training",
+      "other"
+     ]
+    },
+    "amount": {
+     "type": "number",
+     "minimum": 0
+    },
+    "currency": {
+     "type": "string",
+     "pattern": "^[A-Z]{3}$"
+    },
+    "per": {
+     "enum": [
+      "once",
+      "attempt",
+      "year",
+      "period"
+     ]
+    },
+    "waivedIf": {
+     "type": "string"
+    },
+    "effective": {
+     "$ref": "#/$defs/date"
+    }
    },
-   "required": ["for", "stage", "amount", "currency"]
+   "required": [
+    "for",
+    "stage",
+    "amount",
+    "currency"
+   ]
   },
-
   "exam": {
-   "allOf": [{"$ref": "#/$defs/base"}],
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
    "properties": {
-    "type": {"const": "exam"},
-    "abbrev": {"type": "string"},
-    "administrator": {"$ref": "#/$defs/ref"},
-    "format": {"type": "string"},
-    "passing": {"type": "string"},
-    "retake": {"type": "string"},
-    "acceptedFor": {"type": "array", "items": {"$ref": "#/$defs/ref"}}
+    "type": {
+     "const": "exam"
+    },
+    "abbrev": {
+     "type": "string"
+    },
+    "administrator": {
+     "$ref": "#/$defs/ref"
+    },
+    "format": {
+     "type": "string"
+    },
+    "passing": {
+     "type": "string"
+    },
+    "retake": {
+     "type": "string"
+    },
+    "acceptedFor": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    }
    },
-   "required": ["administrator"]
+   "required": [
+    "administrator"
+   ]
   },
-
   "rule": {
-   "allOf": [{"$ref": "#/$defs/base"}],
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
    "properties": {
-    "type": {"const": "rule"},
-    "citation": {"type": "string", "description": "Official cite, for example N.J.A.C. 13:34C or OAR 333-333."},
-    "kind": {"enum": ["statute", "regulation", "guidance", "policy", "court_decision", "ballot_measure", "scheduling", "local_ordinance", "treaty"]},
-    "status": {"enum": ["in_force", "adopted_pending", "proposed", "expired", "repealed", "struck_down", "unimplemented"]},
-    "effective": {"$ref": "#/$defs/date"},
-    "expires": {"$ref": "#/$defs/date"},
-    "governs": {"type": "array", "items": {"$ref": "#/$defs/ref"}},
-    "replaces": {"$ref": "#/$defs/ref"},
-    "summary": {"type": "string"}
+    "type": {
+     "const": "rule"
+    },
+    "citation": {
+     "type": "string",
+     "description": "Official cite, for example N.J.A.C. 13:34C or OAR 333-333."
+    },
+    "kind": {
+     "enum": [
+      "statute",
+      "regulation",
+      "guidance",
+      "policy",
+      "court_decision",
+      "ballot_measure",
+      "scheduling",
+      "local_ordinance",
+      "treaty"
+     ]
+    },
+    "status": {
+     "enum": [
+      "in_force",
+      "adopted_pending",
+      "proposed",
+      "expired",
+      "repealed",
+      "struck_down",
+      "unimplemented"
+     ]
+    },
+    "effective": {
+     "$ref": "#/$defs/date"
+    },
+    "expires": {
+     "$ref": "#/$defs/date"
+    },
+    "governs": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "replaces": {
+     "$ref": "#/$defs/ref"
+    },
+    "summary": {
+     "type": "string"
+    }
    },
-   "required": ["citation", "kind", "status"]
+   "required": [
+    "citation",
+    "kind",
+    "status"
+   ]
   },
-
   "standard": {
-   "allOf": [{"$ref": "#/$defs/base"}],
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
    "properties": {
-    "type": {"const": "standard"},
-    "kind": {"enum": ["ethics_code", "competency_framework", "practice_guideline", "curriculum_standard", "accreditation_standard", "scope_statement"]},
-    "publisher": {"$ref": "#/$defs/ref"},
-    "edition": {"type": "string"},
-    "binding": {"type": "boolean", "description": "True when a rule makes it enforceable for a credential."},
-    "appliesTo": {"type": "array", "items": {"$ref": "#/$defs/ref"}}
+    "type": {
+     "const": "standard"
+    },
+    "kind": {
+     "enum": [
+      "ethics_code",
+      "competency_framework",
+      "practice_guideline",
+      "curriculum_standard",
+      "accreditation_standard",
+      "scope_statement"
+     ]
+    },
+    "publisher": {
+     "$ref": "#/$defs/ref"
+    },
+    "edition": {
+     "type": "string"
+    },
+    "binding": {
+     "type": "boolean",
+     "description": "True when a rule makes it enforceable for a credential."
+    },
+    "appliesTo": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    }
    },
-   "required": ["kind", "publisher"]
+   "required": [
+    "kind",
+    "publisher"
+   ]
   },
-
   "organization": {
-   "allOf": [{"$ref": "#/$defs/base"}],
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
    "properties": {
-    "type": {"const": "organization"},
-    "kind": {"enum": ["professional_association", "certifying_body", "exam_vendor", "accreditor", "training_program", "school", "employer", "network", "advocacy", "research"]},
-    "url": {"$ref": "#/$defs/url"},
-    "role": {"type": "string", "description": "What it does on a road, in one sentence."},
-    "relatedTo": {"type": "array", "items": {"$ref": "#/$defs/ref"}}
+    "type": {
+     "const": "organization"
+    },
+    "kind": {
+     "enum": [
+      "professional_association",
+      "certifying_body",
+      "exam_vendor",
+      "accreditor",
+      "training_program",
+      "school",
+      "employer",
+      "network",
+      "advocacy",
+      "research"
+     ]
+    },
+    "url": {
+     "$ref": "#/$defs/url"
+    },
+    "role": {
+     "type": "string",
+     "description": "What it does on a road, in one sentence."
+    },
+    "relatedTo": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    }
    },
-   "required": ["kind", "url"]
+   "required": [
+    "kind",
+    "url"
+   ]
   },
-
   "labor": {
-   "allOf": [{"$ref": "#/$defs/base"}],
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
    "properties": {
-    "type": {"const": "labor"},
-    "codes": {"$ref": "#/$defs/codes"},
-    "measure": {"enum": ["median_wage", "mean_wage", "wage_p10", "wage_p90", "employment", "projected_growth_pct", "annual_openings"]},
-    "value": {"type": "number"},
-    "unit": {"enum": ["per_year", "per_hour", "jobs", "percent"]},
-    "currency": {"type": "string", "pattern": "^[A-Z]{3}$"},
-    "period": {"type": "string", "description": "Reference period as the agency states it, for example May 2025 or 2024-2034."},
-    "nextRelease": {"$ref": "#/$defs/date", "description": "When the agency is due to publish the next figures. The record is due for re-check on this date."}
+    "type": {
+     "const": "labor"
+    },
+    "codes": {
+     "$ref": "#/$defs/codes"
+    },
+    "measure": {
+     "enum": [
+      "median_wage",
+      "mean_wage",
+      "wage_p10",
+      "wage_p90",
+      "employment",
+      "projected_growth_pct",
+      "annual_openings"
+     ]
+    },
+    "value": {
+     "type": "number"
+    },
+    "unit": {
+     "enum": [
+      "per_year",
+      "per_hour",
+      "jobs",
+      "percent"
+     ]
+    },
+    "currency": {
+     "type": "string",
+     "pattern": "^[A-Z]{3}$"
+    },
+    "period": {
+     "type": "string",
+     "description": "Reference period as the agency states it, for example May 2025 or 2024-2034."
+    },
+    "nextRelease": {
+     "$ref": "#/$defs/date",
+     "description": "When the agency is due to publish the next figures. The record is due for re-check on this date."
+    }
    },
-   "required": ["codes", "measure", "value", "unit", "period"]
+   "required": [
+    "codes",
+    "measure",
+    "value",
+    "unit",
+    "period"
+   ]
   },
-
-  "opening": {
-   "allOf": [{"$ref": "#/$defs/base"}],
-   "properties": {
-    "type": {"const": "opening"},
-    "employer": {"type": "string"},
-    "url": {"$ref": "#/$defs/url"},
-    "posted": {"$ref": "#/$defs/date"},
-    "closes": {"$ref": "#/$defs/date"},
-    "status": {"enum": ["open", "closed", "unverified"]},
-    "asks": {"type": "array", "items": {"$ref": "#/$defs/ref"}, "description": "Credentials the posting asks for."},
-    "pay": {"type": "string"}
-   },
-   "required": ["employer", "url", "status"]
-  },
-
   "question": {
-   "allOf": [{"$ref": "#/$defs/base"}],
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
    "properties": {
-    "type": {"const": "question"},
-    "about": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/ref"}},
-    "status": {"enum": ["open", "answered", "parked"]},
-    "askOf": {"type": "string", "description": "Who can answer it, usually an issuer id."},
-    "answer": {"type": "string"},
-    "answered": {"$ref": "#/$defs/date"}
+    "type": {
+     "const": "question"
+    },
+    "about": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "status": {
+     "enum": [
+      "open",
+      "answered",
+      "parked"
+     ]
+    },
+    "askOf": {
+     "type": "string",
+     "description": "Who can answer it, usually an issuer id."
+    },
+    "answer": {
+     "type": "string"
+    },
+    "answered": {
+     "$ref": "#/$defs/date"
+    }
    },
-   "required": ["about", "status"]
+   "required": [
+    "about",
+    "status"
+   ]
   }
  }
 }

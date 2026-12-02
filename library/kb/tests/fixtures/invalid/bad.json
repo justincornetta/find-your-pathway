@@ -1,62 +1,8 @@
 [
  {
-  "checked": "2026-12-01",
-  "color": "blue",
-  "id": "credential:zz:x",
-  "issuer": "issuer:zz:missing",
-  "kind": "license",
-  "name": "X",
-  "place": "place:zz",
-  "sources": [
-   {
-    "source": "source:zz:mirror"
-   }
-  ],
-  "type": "credential"
- },
- {
-  "amount": -5,
-  "checked": "2026-12-01",
-  "currency": "usd",
-  "for": "credential:zz:x",
-  "id": "fee:zz:x",
-  "name": "X fee",
-  "place": "place:zz",
-  "sources": [
-   {
-    "source": "source:zz:mirror"
-   }
-  ],
-  "stage": "application",
-  "type": "fee"
- },
- {
-  "id": "place:zz",
+  "id": "place:yy",
   "level": "country",
-  "name": "Testland",
+  "name": "Stray",
   "type": "place"
- },
- {
-  "checked": "2026-12-01",
-  "id": "route:zz:y",
-  "issuer": "credential:zz:x",
-  "kind": "license",
-  "name": "Wrong prefix",
-  "place": "place:zz",
-  "sources": [
-   {
-    "source": "source:zz:mirror"
-   }
-  ],
-  "type": "credential"
- },
- {
-  "id": "source:zz:mirror",
-  "kind": "regulation",
-  "name": "Mirror",
-  "retrieved": "2026-12-01",
-  "tier": "secondary",
-  "type": "source",
-  "url": "https://example.org/m"
  }
 ]

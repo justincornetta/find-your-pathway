@@ -1,75 +1,71 @@
 # Knowledge base for the Pathway Breakdown Engine
 
-Step 1 of the buildout plan in the concept doc *Find Your Pathway: Pathway Breakdown Engine (Concept & Buildout Plan)*. This folder holds the data structure only. The reference cases (New Jersey, then Oregon or Colorado) are Step 2 and are not here yet.
+Step 1 of the buildout plan in the concept doc *Find Your Pathway: Pathway Breakdown Engine (Concept & Buildout Plan)*. This folder is the skeleton only: the structure every fact will be filed in, and the checks that keep it clean. Regions get filled in one at a time after this, starting with the two reference cases (New Jersey, then Oregon or Colorado).
 
 Information in this knowledge base is not legal or licensing advice. Psychedelic law changes fast, so those records are re-checked every 30 days.
 
-## Layout
+## Layout: largest place to smallest
 
 ```
 library/kb/
   schema/kb.schema.json   the contract every record must meet (JSON Schema 2020-12)
   recheck.json            default re-check cycles, from the concept doc's upkeep table
-  records/                the data: JSON arrays of records, one folder per place
-    places.json
-    us-nj/  sources.json  issuers.json  credentials.json  requirements.json  routes.json ...
-  tools/validate_kb.py    checks everything below; standard library only
-  tests/                  invented fixtures (place:zz-test) and the test runner
+  records/
+    us/                   United States, federal level
+      place.json  rules.json  issuers.json  ...
+      nj/                 New Jersey, inside the US
+        place.json  rules.json  credentials.json  ...
+      or/                 Oregon
+      co/                 Colorado
+  tools/validate_kb.py    checks everything; standard library only
+  tests/                  invented fixtures (place:zz) and the test runner
 ```
 
-Any file name works inside `records/`; the validator reads every `.json` file. One folder per place and one file per record type keeps pull requests readable and lets a reviewer check a whole place at once.
+Each folder holds what is true at that level, and the folders nest the way the law does. Federal rules sit in `records/us/`; New Jersey's own rules sit in `records/us/nj/`; a city would sit one level further down. A breakdown for someone in New Jersey reads down the chain, federal first, then state, so each level only holds what it adds. Other countries follow the same pattern (`records/au/`, `records/gb/eng/`), and the checker refuses a record filed in the wrong folder.
 
-## The 14 record types
+## The 13 record types
 
 | Type | What it is | Example id |
 |---|---|---|
-| place | A country, state, province, region or city, nested with `parent` | `place:us-nj` |
-| source | A primary document a fact comes from, with its tier and retrieval date | `source:us-nj:njac-13-34c` |
-| issuer | Board, committee, agency or regulator that grants a credential | `issuer:us-nj:adc-committee` |
-| credential | License, certification, registration, authorisation, permit or degree | `credential:us-nj:lcadc` |
-| requirement | One thing a person must do: degree, hours, exam, training, an existing license | `requirement:us-nj:lcadc-supervised-hours` |
-| route | An ordered set of requirements that earns a credential (original, endorsement, reciprocity, grandfather, upgrade) | `route:us-co:clinical-facilitator-original` |
-| fee | An amount, currency, stage and any waiver | `fee:us-nj:lcadc-exam` |
+| place | A country, state, province, region or city; one per folder | `place:us-nj` |
+| source | A primary document a fact comes from, with its tier and retrieval date | `source:us-or:oar-333-333` |
+| issuer | Board, committee, agency or regulator that grants a credential | `issuer:us-or:ops` |
+| credential | License, certification, registration, authorisation, permit or degree | `credential:us-or:psilocybin-facilitator` |
+| requirement | One thing a person must do: degree, hours, exam, training, an existing license | `requirement:us-or:approved-training` |
+| route | An ordered set of requirements that earns a credential (original, endorsement, reciprocity, grandfather, upgrade) | `route:us-co:facilitator-endorsement` |
+| fee | An amount, currency, stage and any waiver | `fee:us-or:facilitator-license` |
 | exam | The exam, who runs it and which credentials accept it | `exam:us:nce` |
-| rule | Statute, regulation, guidance or court decision, with status (in force, proposed, adopted pending, repealed) | `rule:us-or:oar-333-333` |
+| rule | Statute, regulation, guidance, scheduling decision or court decision, with status (in force, proposed, adopted pending, repealed) | `rule:us:csa-schedule-i` |
 | standard | Ethics code, competency framework or curriculum standard | `standard:us:naadac-ethics` |
-| organization | Professional association, certifying body, exam vendor, training program, employer | `organization:us:naadac` |
-| labor | One labor-market figure for an occupation code and place | `labor:us-nj:sa-counselor-median` |
-| opening | A sample job posting, kept only while it is open | `opening:us-nj:ymca-counselor` |
-| question | Something the sources leave unclear, and who can answer it | `question:us-nj:shared-hours` |
+| organization | Professional association, certifying body, exam vendor, training program | `organization:us:naadac` |
+| labor | One labor-market figure for an occupation code and place | `labor:us-nj:counselor-median-wage` |
+| question | Something the sources leave unclear, and who can answer it | `question:us-co:training-reciprocity` |
 
-Ids are `type:place:slug`, where the place part is the place id without `place:`. Places use ISO 3166 codes in lowercase (`us`, `us-nj`, `au`, `gb-eng`), with a local slug for cities and counties (`us-co-denver`). National records such as an exam used in every state sit under the country (`exam:us:nce`).
+Ids are `type:place:slug`. Places use ISO 3166 codes in lowercase, and the place part of an id matches the folder path joined with hyphens (`records/us/nj/` holds `...:us-nj:...`).
 
 Every record except places and sources carries `name`, `place`, `sources` (each citation names a source record and a locator such as a section or page), and `checked`, the last date someone compared it with its sources. Records may also carry `psychedelic: true`, which moves them to the 30-day cycle, and `verified`, a log of the review passes (walkthrough, team review, independent agent, practitioner).
 
-## Source rules
+## Sources
 
-Every fact has to cite at least one `primary` or `official_copy` source. The validator refuses a record that cites only aggregators or mirrors.
-
-| Tier | Means | Examples |
-|---|---|---|
-| primary | The issuer, legislature or official register itself | njconsumeraffairs.gov rule PDFs, oregon.gov OHA pages, Oregon Secretary of State OARD, TGA guidance |
-| official_copy | A government-run copy | New Jersey State Library scans of N.J.A.C. |
-| official_aggregator | A government compilation; use it to find sources, not to cite requirements | CareerOneStop License Finder (states report on their own schedule and not all report) |
-| secondary | Anything else | Justia and Cornell LII copies of state codes |
+Every source record is tagged with a tier: `primary` (the issuer, legislature or official register), `official_copy` (a government-run copy), `official_aggregator` (a government compilation such as CareerOneStop) or `secondary` (anything else, such as Justia or Cornell copies). The tier is recorded now; whether a fact may rest on aggregator or secondary sources alone is on hold and not enforced yet.
 
 ## Where primary sources live
 
-This is the map for building records place by place. Research done Dec 2, 2026; Step 2 confirms each one as the reference cases are built.
+The map for filling regions in. Research done Dec 2, 2026; each entry is confirmed when its region is built.
 
-**United States, state level.** Each licensed role usually needs: the statute (legislature site), the administrative code chapter (the agency's own PDF or the state register), recent register notices for amendments and readoptions, the board or committee page, the fee schedule, the application forms, and the public license lookup. New Jersey's alcohol and drug counselor rules, N.J.A.C. 13:34C, come from a committee under the Board of Marriage and Family Therapy Examiners, which is why issuers can nest with `parent`. The current readoption took effect Dec 28, 2023 and expires Dec 28, 2030, so `expires` dates on rules matter.
+**United States, federal.** The Controlled Substances Act and DEA scheduling, which every state layer sits under (each compound's current schedule is confirmed when the US layer is built); FDA for research and approvals; BLS (Occupational Employment and Wage Statistics, Employment Projections) for labor figures by SOC code; O\*NET for occupation codes; CareerOneStop's License Finder for finding which state agency issues what.
 
-**United States, federal.** BLS (Occupational Employment and Wage Statistics, Employment Projections) for labor figures, keyed by SOC code; O\*NET codes for occupation matching; CareerOneStop's License Finder and API for finding which agency issues what, updated about every four months.
+**United States, state level.** For each licensed role: the statute (legislature site), the administrative code chapter (the agency's own PDF or the state register), register notices for amendments and readoptions, the board or committee page, the fee schedule, the forms, and the public license lookup. Issuers can nest (a committee under a board), and rules carry expiry dates where the state readopts on a cycle.
 
 **Psychedelic programs.**
-- *Oregon.* ORS 475A and OAR 333-333, run by Oregon Health Authority's Oregon Psilocybin Services. Licenses run one year, and four hours of continuing education a year became a renewal condition on Jan 1, 2026. New rules implementing HB 4040 (Oregon Laws 2026, ch. 109) were proposed in 2026 and are expected to be adopted in early 2027. That is exactly the case `status: proposed` and the watch list are for.
-- *Colorado.* Two regulators. Facilitator licenses (Facilitator, Clinical Facilitator, Facilitator in Training) come from DORA's Office of Natural Medicine Licensure under 4 CCR 755-1. Healing centers and other businesses come from the Department of Revenue's Natural Medicine Division under 1 CCR 213-1. DORA's FAQ describes an endorsement path for people holding an Oregon facilitator license for a year plus a Colorado secondary license, so `route.kind: endorsement` and `route.from` are needed from the start.
-- *New Mexico.* The Medical Psilocybin Act (NMSA 26-2D, SB 219, 2025), run by the Department of Health, with implementation due by Dec 31, 2026. Its rules under 7.35 NMAC were still in draft and hearing stages in 2026, so records start as `proposed` or `unimplemented`.
+- *Oregon.* ORS 475A and OAR 333-333, run by Oregon Health Authority's Oregon Psilocybin Services. Licenses run one year, and four hours of continuing education a year became a renewal condition on Jan 1, 2026. New rules implementing HB 4040 (Oregon Laws 2026, ch. 109) were proposed in 2026 and are expected to be adopted in early 2027, the case `status: proposed` and the watch list exist for.
+- *Colorado.* Two regulators. Facilitator licenses (Facilitator, Clinical Facilitator, Facilitator in Training) come from DORA's Office of Natural Medicine Licensure under 4 CCR 755-1; healing centers and other businesses come from the Department of Revenue's Natural Medicine Division under 1 CCR 213-1. DORA describes an endorsement path for people holding an Oregon facilitator license for a year plus a Colorado secondary license, so routes other than the standard one are supported from the start.
+- *New Mexico.* The Medical Psilocybin Act (NMSA 26-2D), run by the Department of Health, due to launch by Dec 31, 2026, with its rules under 7.35 NMAC still in draft in 2026. A later region.
 
 **Outside the United States.**
-- *European Union.* The EU Regulated Professions Database says which professions are regulated in each member state. ESCO gives occupation URIs and has a public API, the EU counterpart to O\*NET (stored in `codes.esco`).
-- *Australia.* No license for psychedelic therapy as such. Specialist psychiatrists registered with Ahpra apply for TGA Authorised Prescriber approval, which needs Human Research Ethics Committee sign-off, to use MDMA (PTSD) or psilocybine (treatment-resistant depression). That is a `credential.kind: authorisation` built on top of an existing registration, which is the overlay pattern the concept doc describes.
-- *United Kingdom, Canada and other places.* To be mapped in Step 3, starting from each country's statutory regulator registers.
+- *European Union.* The EU Regulated Professions Database says which professions are regulated in each member state; ESCO gives occupation URIs and a public API (stored in `codes.esco`).
+- *Australia.* Specialist psychiatrists registered with Ahpra apply for TGA Authorised Prescriber approval, with ethics committee sign-off, to use MDMA (PTSD) or psilocybine (treatment-resistant depression): a `credential.kind: authorisation` on top of an existing registration.
+- *United Kingdom, Canada and other places.* Mapped when those regions are built.
 
 ## Re-check cycles
 
@@ -78,24 +74,23 @@ From the concept doc's upkeep table, encoded in `recheck.json`:
 | Records | Every |
 |---|---|
 | Anything marked `psychedelic` | 30 days |
-| Fees, exams, and application or exam requirements | 3 months |
-| Credentials, requirements, routes, rules, issuers | 12 months, and whenever a rule change is announced |
+| Fees, exams, and application requirements | 3 months |
+| Credentials, other requirements, routes, rules, issuers | 12 months, and whenever a rule change is announced |
 | Organizations and standards | 6 months |
 | Labor figures | on the agency's next release (`nextRelease`) |
-| Sample openings | when they close, or after 30 days |
 
 A rule with status `proposed` or `adopted_pending` puts every record it `governs` on the due list until the change lands.
 
 ## Running the checks
 
 ```
-python3 library/kb/tools/validate_kb.py           # check the real records
+python3 library/kb/tools/validate_kb.py                  # check the real records
 python3 library/kb/tools/validate_kb.py --write-format   # tidy formatting before a commit
-python3 library/kb/tests/run_tests.py             # prove the checker still catches what it should
+python3 library/kb/tests/run_tests.py                    # prove the checker still catches what it should
 ```
 
-Errors fail the run. Warnings (pending rule changes, closed postings) and due re-checks are listed so whoever does upkeep knows what to look at.
+Errors fail the run. Warnings (pending rule changes) and due re-checks are listed so whoever does upkeep knows what to look at.
 
-## Review before a case counts as done
+## Review before a region counts as done
 
-From the concept doc's decisions: Joseph walks Justin and Luke through it on a screen share, they review the pull request for structure and readability, then an independent check re-verifies every cited fact against its source. The independent check can run as many times as needed through a verifier agent or skill. Each pass is logged in the record's `verified` list.
+From the concept doc's decisions: Joseph walks Justin and Luke through it on a screen share, they review the pull request for structure and readability, then an independent check re-verifies every cited fact against its source, as many times as needed through a verifier agent or skill. Each pass is logged in the record's `verified` list.

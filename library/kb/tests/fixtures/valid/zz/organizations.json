@@ -1,14 +1,14 @@
 [
  {
   "checked": "2026-12-01",
-  "id": "organization:zz-test:exam-co",
+  "id": "organization:zz:exam-co",
   "kind": "exam_vendor",
   "name": "Exam Co",
-  "place": "place:zz-test",
+  "place": "place:zz",
   "sources": [
    {
-    "locator": "section 1",
-    "source": "source:zz-test:rules"
+    "locator": "section 2",
+    "source": "source:zz:act"
    }
   ],
   "type": "organization",

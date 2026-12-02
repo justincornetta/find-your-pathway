@@ -22,10 +22,10 @@
   "checked": "2026-12-01",
   "id": "requirement:zz-test:exam",
   "kind": "exam",
-  "name": "Pass the exam",
+  "name": "Pass the national exam",
   "place": "place:zz-test",
   "refs": [
-   "exam:zz-test:counselor-exam"
+   "exam:zz:counselor-exam"
   ],
   "sources": [
    {
@@ -33,7 +33,7 @@
     "source": "source:zz-test:rules"
    }
   ],
-  "summary": "Pass the counselor exam.",
+  "summary": "Pass the national counselor exam.",
   "type": "requirement"
  },
  {

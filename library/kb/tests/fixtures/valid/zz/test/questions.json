@@ -1,12 +1,12 @@
 [
  {
   "about": [
-   "requirement:zz-test:hours"
+   "credential:zz-test:facilitator"
   ],
-  "askOf": "issuer:zz-test:board",
+  "askOf": "issuer:zz-test:committee",
   "checked": "2026-12-01",
-  "id": "question:zz-test:shared-hours",
-  "name": "Do the same hours count toward both licenses?",
+  "id": "question:zz-test:training-out-of-state",
+  "name": "Is out-of-state facilitator training accepted?",
   "place": "place:zz-test",
   "sources": [
    {
