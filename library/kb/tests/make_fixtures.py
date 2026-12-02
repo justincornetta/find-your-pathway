@@ -43,7 +43,7 @@ VALID = {
         {"id": "source:zz:act", "type": "source", "name": "Testland Controlled Substances Act (fixture)", "url": "https://example.org/act",
          "tier": "primary", "kind": "statute", "retrieved": "2026-12-01", "place": NATIONAL},
         national("rule:zz:scheduling", name="National scheduling of test compound", citation="T.C. 21", kind="scheduling",
-                 status="in_force", psychedelic=True, checked="2026-11-20", governs=["credential:zz-test:facilitator"]),
+                 status="in_force", psychedelic=True, checked="2026-11-20", substances=["psilocybin"], governs=["credential:zz-test:facilitator"]),
         national("exam:zz:counselor-exam", name="National Counselor Exam", administrator="organization:zz:exam-co",
                  acceptedFor=["credential:zz-test:lc"]),
         national("organization:zz:exam-co", name="Exam Co", kind="exam_vendor", url="https://example.org/exam"),
@@ -96,6 +96,9 @@ INVALID = {
         # missing issuer, unknown field
         {"id": "credential:zz:x", "type": "credential", "name": "X", "place": "place:zz", "kind": "license", "issuer": "issuer:zz:missing",
          "checked": "2026-12-01", "sources": [{"source": "source:zz:act"}], "color": "blue"},
+        # substance not in the list
+        {"id": "rule:zz:bad-substance", "type": "rule", "name": "Bad", "place": "place:zz", "citation": "X", "kind": "statute",
+         "status": "in_force", "substances": ["coffee"], "checked": "2026-12-01", "sources": [{"source": "source:zz:act"}]},
         # negative amount, lowercase currency
         {"id": "fee:zz:x", "type": "fee", "name": "X fee", "place": "place:zz", "for": "credential:zz:x", "stage": "application",
          "amount": -5, "currency": "usd", "checked": "2026-12-01", "sources": [{"source": "source:zz:act"}]},

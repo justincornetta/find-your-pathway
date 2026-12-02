@@ -1,0 +1,103 @@
+[
+ {
+  "checked": "2026-12-02",
+  "credential": "credential:us:dea-practitioner",
+  "id": "route:us:dea-practitioner-original",
+  "kind": "original",
+  "name": "DEA practitioner registration",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:dea-registration"
+   },
+   {
+    "source": "source:us:dea-registration-2019"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:dea-state-authority-first"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:dea-form-224"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-02",
+  "credential": "credential:us:dea-schedule-i-researcher",
+  "id": "route:us:schedule-i-researcher-original",
+  "kind": "original",
+  "name": "DEA Schedule I researcher registration",
+  "place": "place:us",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us:dea-registration"
+   },
+   {
+    "source": "source:us:cfr-1301-18"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:schedule-i-protocol"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-02",
+  "credential": "credential:us:spravato-rems-setting",
+  "id": "route:us:spravato-rems-setting",
+  "kind": "original",
+  "name": "SPRAVATO REMS setting certification",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:va-esketamine-protocol"
+   },
+   {
+    "source": "source:us:spravato-rems"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:rems-setting-enrollment"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:rems-monitoring"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-02",
+  "credential": "credential:us:dea-telemedicine-registration",
+  "from": [
+   "credential:us:dea-practitioner"
+  ],
+  "id": "route:us:telemedicine-registration",
+  "kind": "original",
+  "name": "DEA special registration for telemedicine",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:fr-2026-24421"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:telemedicine-apply-by"
+   }
+  ],
+  "type": "route"
+ }
+]

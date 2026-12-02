@@ -58,6 +58,24 @@
   "type": "credential"
  },
  {
+  "checked": "2026-12-01",
+  "citation": "X",
+  "id": "rule:zz:bad-substance",
+  "kind": "statute",
+  "name": "Bad",
+  "place": "place:zz",
+  "sources": [
+   {
+    "source": "source:zz:act"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "coffee"
+  ],
+  "type": "rule"
+ },
+ {
   "id": "source:zz:act",
   "kind": "statute",
   "name": "Act",

@@ -43,7 +43,7 @@ Each folder holds what is true at that level, and the folders nest the way the l
 
 Ids are `type:place:slug`. Places use ISO 3166 codes in lowercase, and the place part of an id matches the folder path joined with hyphens (`records/us/nj/` holds `...:us-nj:...`).
 
-Every record except places and sources carries `name`, `place`, `sources` (each citation names a source record and a locator such as a section or page), and `checked`, the last date someone compared it with its sources. Records may also carry `psychedelic: true`, which moves them to the 30-day cycle, and `verified`, a log of the review passes (walkthrough, team review, independent agent, practitioner).
+Every record except places and sources carries `name`, `place`, `sources` (each citation names a source record and a locator such as a section or page), and `checked`, the last date someone compared it with its sources. Records may also carry `substances` (psilocybin, MDMA, ketamine, esketamine, DMT, ayahuasca, 5-MeO-DMT, LSD, mescaline, peyote, ibogaine), so a breakdown can say what a person may work with in each place since that varies by substance; `psychedelic: true`, which moves them to the 30-day cycle; and `verified`, a log of the review passes (walkthrough, team review, independent agent, practitioner).
 
 ## Sources
 

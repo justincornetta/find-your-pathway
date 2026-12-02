@@ -163,6 +163,14 @@
     },
     "notes": {
      "type": "string"
+    },
+    "substances": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/substance"
+     },
+     "description": "Which substances the record covers, so a breakdown can say what a person may work with in that place."
     }
    }
   },
@@ -963,6 +971,22 @@
     "about",
     "status"
    ]
+  },
+  "substance": {
+   "enum": [
+    "psilocybin",
+    "mdma",
+    "ketamine",
+    "esketamine",
+    "dmt",
+    "ayahuasca",
+    "5-meo-dmt",
+    "lsd",
+    "mescaline",
+    "peyote",
+    "ibogaine"
+   ],
+   "description": "Substances a record applies to. Ayahuasca is tracked separately from DMT because religious-use rules treat the brew differently from the compound. Add a value here when a region needs it."
   }
  }
 }

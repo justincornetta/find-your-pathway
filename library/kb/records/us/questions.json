@@ -1,0 +1,49 @@
+[
+ {
+  "about": [
+   "rule:us:schedule-i"
+  ],
+  "askOf": "issuer:us:fda",
+  "checked": "2026-12-02",
+  "id": "question:us:mdma-approval",
+  "name": "Will FDA approve MDMA-assisted therapy for PTSD?",
+  "notes": "FDA declined the first application in August 2024; a resubmission was reported in August 2026. Approval would be followed by a DEA scheduling decision for the approved product.",
+  "place": "place:us",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us:hcplive-mdma-nda"
+   }
+  ],
+  "status": "open",
+  "substances": [
+   "mdma"
+  ],
+  "type": "question"
+ },
+ {
+  "about": [
+   "rule:us:schedule-i"
+  ],
+  "askOf": "issuer:us:dea",
+  "checked": "2026-12-02",
+  "id": "question:us:psilocybin-rescheduling",
+  "name": "Will psilocybin move out of Schedule I?",
+  "notes": "DEA sent a rescheduling petition to HHS for review in August 2025. No rescheduling rule had been published as of this check.",
+  "place": "place:us",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us:natlaw-psilocybin-hhs"
+   },
+   {
+    "source": "source:us:eo-14401"
+   }
+  ],
+  "status": "open",
+  "substances": [
+   "psilocybin"
+  ],
+  "type": "question"
+ }
+]

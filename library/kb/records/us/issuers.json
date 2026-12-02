@@ -1,0 +1,46 @@
+[
+ {
+  "checked": "2026-12-02",
+  "id": "issuer:us:dea",
+  "kind": "agency",
+  "name": "Drug Enforcement Administration",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:dea-schedules"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.dea.gov"
+ },
+ {
+  "checked": "2026-12-02",
+  "id": "issuer:us:dea-diversion",
+  "kind": "division",
+  "lookup": "https://apps.deadiversion.usdoj.gov/webforms2/",
+  "name": "DEA Diversion Control Division",
+  "parent": "issuer:us:dea",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:dea-schedules"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.deadiversion.usdoj.gov"
+ },
+ {
+  "checked": "2026-12-02",
+  "id": "issuer:us:fda",
+  "kind": "agency",
+  "name": "Food and Drug Administration",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:fda-psychedelic-guidance"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.fda.gov"
+ }
+]
