@@ -1,0 +1,20 @@
+[
+ {
+  "checked": "2026-12-01",
+  "credentials": [
+   "credential:zz-test:lc"
+  ],
+  "field": "research",
+  "id": "role:world:researcher",
+  "name": "Researcher",
+  "place": "place:world",
+  "related": [],
+  "sources": [
+   {
+    "source": "source:world:onet"
+   }
+  ],
+  "summary": "Designs and runs studies.",
+  "type": "role"
+ }
+]

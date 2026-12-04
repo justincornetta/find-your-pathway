@@ -45,6 +45,30 @@
  },
  {
   "checked": "2026-12-01",
+  "id": "route:zz:nowhere",
+  "kind": "typical",
+  "name": "Nowhere",
+  "place": "place:zz",
+  "sources": [
+   {
+    "source": "source:zz:act"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:zz:none"
+   }
+  ],
+  "supports": [
+   {
+    "label": "empty"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-01",
   "id": "route:zz:y",
   "issuer": "credential:zz:x",
   "kind": "license",

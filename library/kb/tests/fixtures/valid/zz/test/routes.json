@@ -30,5 +30,33 @@
    }
   ],
   "type": "route"
+ },
+ {
+  "checked": "2026-12-01",
+  "id": "route:zz-test:researcher-typical",
+  "kind": "typical",
+  "name": "Typical road into research",
+  "place": "place:zz-test",
+  "role": "role:world:researcher",
+  "sources": [
+   {
+    "locator": "section 1",
+    "source": "source:zz-test:rules"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:zz-test:degree"
+   }
+  ],
+  "supports": [
+   {
+    "label": "A fellowship",
+    "url": "https://example.org/fellowship",
+    "why": "Funds the first research year"
+   }
+  ],
+  "type": "route"
  }
 ]

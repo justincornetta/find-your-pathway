@@ -42,6 +42,9 @@
   },
   {
    "$ref": "#/$defs/question"
+  },
+  {
+   "$ref": "#/$defs/role"
   }
  ],
  "$defs": {
@@ -55,8 +58,8 @@
   },
   "placeId": {
    "type": "string",
-   "pattern": "^place:[a-z]{2}(-[a-z0-9]{1,12})*$",
-   "description": "ISO 3166-1 alpha-2, then ISO 3166-2 subdivision, then optional local slug, all lowercase. place:us, place:us-nj, place:us-co-denver, place:au, place:gb-eng. place:zz-* is reserved for test fixtures."
+   "pattern": "^place:(world|[a-z]{2}(-[a-z0-9]{1,12})*)$",
+   "description": "ISO 3166-1 alpha-2, then ISO 3166-2 subdivision, then optional local slug, all lowercase. place:us, place:us-nj, place:us-co-denver, place:au, place:gb-eng. place:zz-* is reserved for test fixtures. place:world holds things true everywhere, such as roles."
   },
   "ref": {
    "type": "string",
@@ -171,6 +174,13 @@
       "$ref": "#/$defs/substance"
      },
      "description": "Which substances the record covers, so a breakdown can say what a person may work with in that place."
+    },
+    "supports": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/support"
+     },
+     "description": "Where to send a member for help with this record."
     }
    }
   },
@@ -292,6 +302,7 @@
     },
     "level": {
      "enum": [
+      "world",
       "supranational",
       "country",
       "state",
@@ -532,7 +543,14 @@
       "application",
       "continuing_education",
       "affiliation",
-      "other"
+      "other",
+      "position",
+      "fellowship",
+      "research_experience",
+      "publication",
+      "skill",
+      "volunteer",
+      "networking"
      ]
     },
     "summary": {
@@ -576,7 +594,8 @@
      "const": "route"
     },
     "credential": {
-     "$ref": "#/$defs/ref"
+     "$ref": "#/$defs/ref",
+     "description": "The credential this route earns. Every route names a credential, a role, or both."
     },
     "kind": {
      "enum": [
@@ -587,7 +606,10 @@
       "upgrade",
       "provisional",
       "waiver",
-      "military"
+      "military",
+      "typical",
+      "alternative",
+      "career_change"
      ]
     },
     "from": {
@@ -627,10 +649,16 @@
      "items": {
       "$ref": "#/$defs/ref"
      }
+    },
+    "role": {
+     "$ref": "#/$defs/ref",
+     "description": "The role this route leads to, when it ends at a role rather than a credential."
+    },
+    "summary": {
+     "type": "string"
     }
    },
    "required": [
-    "credential",
     "kind",
     "steps"
    ]
@@ -854,7 +882,12 @@
       "employer",
       "network",
       "advocacy",
-      "research"
+      "research",
+      "research_center",
+      "funder",
+      "government",
+      "clinic",
+      "company"
      ]
     },
     "url": {
@@ -976,6 +1009,101 @@
    "type": "string",
    "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
    "description": "Any substance, as a lowercase slug. Not a closed list: add whatever a region needs. In use so far: psilocybin, mdma, ketamine, esketamine, dmt, ayahuasca, 5-meo-dmt, lsd, mescaline, peyote, ibogaine, cannabis. Each substance tends to bring its own credentials and roles, which is why records carry it."
+  },
+  "field": {
+   "enum": [
+    "clinical",
+    "research",
+    "pharmacology",
+    "law-policy",
+    "facilitation",
+    "harm-reduction",
+    "industry",
+    "education",
+    "advocacy",
+    "media"
+   ],
+   "description": "The field a role sits in. Add a value here to open a new field."
+  },
+  "support": {
+   "type": "object",
+   "additionalProperties": false,
+   "description": "Something that helps a member with a step: a library entry, an organization, or an outside page to go to.",
+   "properties": {
+    "library": {
+     "type": "string",
+     "pattern": "^[a-z0-9-]+$",
+     "description": "An id from library/resources.json."
+    },
+    "ref": {
+     "$ref": "#/$defs/ref",
+     "description": "An organization or other record."
+    },
+    "url": {
+     "$ref": "#/$defs/url"
+    },
+    "label": {
+     "type": "string"
+    },
+    "why": {
+     "type": "string"
+    }
+   }
+  },
+  "role": {
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "required": [
+    "field",
+    "summary"
+   ],
+   "properties": {
+    "type": {
+     "const": "role"
+    },
+    "field": {
+     "$ref": "#/$defs/field"
+    },
+    "alsoIn": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/field"
+     },
+     "description": "Other fields this role overlaps."
+    },
+    "summary": {
+     "type": "string",
+     "description": "What the work is, in two or three plain sentences."
+    },
+    "licensed": {
+     "type": "boolean",
+     "description": "True when practicing the role needs a license somewhere; its place layers then supply those steps."
+    },
+    "credentials": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Credentials that lead to or are needed for this role, in any place."
+    },
+    "related": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Neighbouring roles a member might also consider."
+    },
+    "libraryOutcome": {
+     "type": "string",
+     "description": "The matching 'outcomes' id in library/resources.json, so library entries link up automatically."
+    },
+    "codes": {
+     "$ref": "#/$defs/codes"
+    }
+   }
   }
  }
 }

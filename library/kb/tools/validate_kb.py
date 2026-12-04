@@ -44,6 +44,9 @@ REF_TARGETS = {
     ("requirement", "refs"): None,
     ("requirement", "anyOf"): None,
     ("route", "credential"): {"credential"},
+    ("route", "role"): {"role"},
+    ("role", "credentials"): {"credential"},
+    ("role", "related"): {"role"},
     ("route", "from"): {"credential"},
     ("route", "steps.requirement"): {"requirement"},
     ("route", "fees"): {"fee"},
@@ -207,8 +210,20 @@ def folder_place(where):
     return "place:" + "-".join(parts) if parts else None
 
 
+LIBRARY_PATH = os.path.join(os.path.dirname(KB), "resources.json")
+
+
+def library_ids():
+    try:
+        with open(LIBRARY_PATH, encoding="utf-8") as fh:
+            return {r.get("id") for r in json.load(fh)}
+    except (OSError, ValueError):
+        return None
+
+
 def cross_check(records):
     errors, by_id = [], {}
+    library = library_ids()
     for where, rec in records:
         rid = rec.get("id")
         if rid in by_id:
@@ -250,6 +265,16 @@ def cross_check(records):
             elif allowed and target[1].get("type") not in allowed:
                 errors.append(f"{where}.{field}: {ref} is a {target[1].get('type')}, expected {sorted(allowed)}")
 
+        if rtype == "route" and not rec.get("credential") and not rec.get("role"):
+            errors.append(f"{where}: a route must name a credential, a role, or both")
+        for i, sup in enumerate(rec.get("supports", [])):
+            if not isinstance(sup, dict) or not ({"library", "ref", "url"} & set(sup)):
+                errors.append(f"{where}.supports[{i}]: needs a library id, a ref or a url")
+                continue
+            if "ref" in sup and sup["ref"] not in by_id:
+                errors.append(f"{where}.supports[{i}]: {sup['ref']} does not exist")
+            if "library" in sup and library is not None and sup["library"] not in library:
+                errors.append(f"{where}.supports[{i}]: library entry '{sup['library']}' is not in library/resources.json")
         if rtype == "source":
             continue
         # Source tiers are recorded but not enforced yet (held, Dec 2 2026).

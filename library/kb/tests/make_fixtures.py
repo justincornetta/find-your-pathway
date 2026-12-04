@@ -82,10 +82,22 @@ VALID = {
             binding=True, appliesTo=["credential:zz-test:lc"]),
         rec("labor:zz-test:lc-median", name="Counselor median wage", codes={"soc": "21-1018"}, measure="median_wage", value=60000,
             unit="per_year", currency="USD", period="May 2025", nextRelease="2027-04-01"),
+        rec("route:zz-test:researcher-typical", name="Typical road into research", role="role:world:researcher", kind="typical",
+            steps=[{"requirement": "requirement:zz-test:degree", "order": 1}],
+            supports=[{"url": "https://example.org/fellowship", "label": "A fellowship", "why": "Funds the first research year"}]),
         rec("question:zz-test:training-out-of-state", name="Is out-of-state facilitator training accepted?",
             about=["credential:zz-test:facilitator"], status="open", askOf="issuer:zz-test:committee"),
     ],
 }
+
+VALID["world"] = [
+    {"id": "place:world", "type": "place", "name": "World", "level": "world"},
+    {"id": "source:world:onet", "type": "source", "name": "O*NET (fixture)", "url": "https://example.org/onet", "tier": "primary",
+     "kind": "dataset", "retrieved": "2026-12-01", "place": "place:world"},
+    {"id": "role:world:researcher", "type": "role", "name": "Researcher", "place": "place:world", "field": "research",
+     "summary": "Designs and runs studies.", "checked": "2026-12-01", "sources": [{"source": "source:world:onet"}],
+     "related": [], "credentials": ["credential:zz-test:lc"]},
+]
 
 # Each record breaks one rule; tests/run_tests.py expects every one to be caught.
 INVALID = {
@@ -105,6 +117,10 @@ INVALID = {
         # id prefix does not match type; issuer points at a credential
         {"id": "route:zz:y", "type": "credential", "name": "Wrong prefix", "place": "place:zz", "kind": "license",
          "issuer": "credential:zz:x", "checked": "2026-12-01", "sources": [{"source": "source:zz:act"}]},
+        # a route that names neither a credential nor a role; a support with nothing to point at
+        {"id": "route:zz:nowhere", "type": "route", "name": "Nowhere", "place": "place:zz", "kind": "typical",
+         "steps": [{"requirement": "requirement:zz:none", "order": 1}], "checked": "2026-12-01", "sources": [{"source": "source:zz:act"}],
+         "supports": [{"label": "empty"}]},
         # a state's record filed in the national folder
         {"id": "place:zz-north", "type": "place", "name": "North", "level": "state", "parent": "place:zz"},
     ],

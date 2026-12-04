@@ -23,7 +23,7 @@ library/kb/
 
 Each folder holds what is true at that level, and the folders nest the way the law does. Federal rules sit in `records/us/`; New Jersey's own rules sit in `records/us/nj/`; a city would sit one level further down. A breakdown for someone in New Jersey reads down the chain, federal first, then state, so each level only holds what it adds. Other countries follow the same pattern (`records/au/`, `records/gb/eng/`), and the checker refuses a record filed in the wrong folder.
 
-## The 13 record types
+## The 14 record types
 
 | Type | What it is | Example id |
 |---|---|---|
@@ -40,10 +40,17 @@ Each folder holds what is true at that level, and the folders nest the way the l
 | organization | Professional association, certifying body, exam vendor, training program | `organization:us:naadac` |
 | labor | One labor-market figure for an occupation code and place | `labor:us-nj:counselor-median-wage` |
 | question | Something the sources leave unclear, and who can answer it | `question:us-co:training-reciprocity` |
+| role | A destination a member is working toward, licensed or not (researcher, coordinator, attorney, facilitator), tagged by field | `role:world:clinical-research-coordinator` |
 
 Ids are `type:place:slug`. Places use ISO 3166 codes in lowercase, and the place part of an id matches the folder path joined with hyphens (`records/us/nj/` holds `...:us-nj:...`).
 
 Every record except places and sources carries `name`, `place`, `sources` (each citation names a source record and a locator such as a section or page), and `checked`, the last date someone compared it with its sources. Records may also carry `substances`, an open list of lowercase names (psilocybin, mdma, ketamine, cannabis and any other a region needs). Each substance tends to bring its own credentials and roles, and what is allowed varies by substance and by place; `psychedelic: true`, which moves them to the 30-day cycle; and `verified`, a log of the review passes (walkthrough, team review, independent agent, practitioner).
+
+## Roles, fields and support links
+
+Not every road ends in a license. A **role** is the destination (psychedelic clinical researcher, clinical research coordinator, drug-policy attorney), and a **route** can end at a role, a credential, or both, mixing degrees, positions, fellowships, experience and credentials as steps. Roles sit in `records/world/` with the steps that are the same everywhere; place layers add what differs (a state license, a national registration). Fields are built one at a time: research first.
+
+Any record can carry `supports`: where to send a member for help with that step, as a library id from `library/resources.json`, a record such as an organization, or an outside link, each with a line on why it helps. The checker refuses a library id that isn't in the library.
 
 ## Sources
 

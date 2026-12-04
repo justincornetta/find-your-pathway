@@ -14,7 +14,11 @@
   "route": 365,
   "rule": 365,
   "source": 365,
-  "standard": 180
+  "standard": 180,
+  "role": 180
  },
- "applicationRequirementKinds": ["application", "exam"]
+ "applicationRequirementKinds": [
+  "application",
+  "exam"
+ ]
 }

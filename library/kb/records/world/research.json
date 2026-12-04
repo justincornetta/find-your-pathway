@@ -1,0 +1,1067 @@
+[
+ {
+  "abbrev": "CCRC",
+  "checked": "2026-12-03",
+  "id": "credential:world:acrp-ccrc",
+  "issuer": "organization:world:acrp",
+  "kind": "certification",
+  "name": "Certified Clinical Research Coordinator (CCRC)",
+  "place": "place:world",
+  "renewal": {
+   "notes": "Renew every two years with continuing education points.",
+   "periodMonths": 24
+  },
+  "scope": "Shows a coordinator has the experience and knowledge to run a trial at a study site. Not legally required anywhere, but many employers list it.",
+  "sources": [
+   {
+    "source": "source:world:acrp-crc"
+   },
+   {
+    "source": "source:world:acrp-handbook"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "CCRP",
+  "checked": "2026-12-03",
+  "id": "credential:world:socra-ccrp",
+  "issuer": "organization:world:socra",
+  "kind": "certification",
+  "name": "Certified Clinical Research Professional (CCRP)",
+  "place": "place:world",
+  "renewal": {
+   "notes": "Three-year certification period, renewed with continuing education.",
+   "periodMonths": 36
+  },
+  "scope": "A generalist certification for anyone working in clinical research: coordinators, monitors, nurses, investigators.",
+  "sources": [
+   {
+    "source": "source:world:socra-eligibility"
+   },
+   {
+    "source": "source:world:socra-quick-facts"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "organization:world:acrp",
+  "kind": "certifying_body",
+  "name": "Association of Clinical Research Professionals (ACRP)",
+  "place": "place:world",
+  "role": "Certifies clinical research coordinators, associates and investigators; offers training and a professional network.",
+  "sources": [
+   {
+    "source": "source:world:acrp-crc"
+   }
+  ],
+  "type": "organization",
+  "url": "https://acrpnet.org"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "organization:world:socra",
+  "kind": "certifying_body",
+  "name": "Society of Clinical Research Associates (SOCRA)",
+  "place": "place:world",
+  "role": "Certifies clinical research professionals (CCRP) and runs education and a career center.",
+  "sources": [
+   {
+    "source": "source:world:socra-eligibility"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.socra.org"
+ },
+ {
+  "about": [
+   "credential:world:acrp-ccrc",
+   "credential:world:socra-ccrp"
+  ],
+  "askOf": "ACRP and SOCRA",
+  "checked": "2026-12-03",
+  "id": "question:world:certification-fees",
+  "name": "What do the ACRP and SOCRA exams cost now?",
+  "notes": "Fees vary by membership and registration window; read them off each body's application page before recording amounts.",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:casrai-acrp-socra"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "role:world:clinical-research-coordinator"
+  ],
+  "askOf": "U.S. Bureau of Labor Statistics",
+  "checked": "2026-12-03",
+  "id": "question:world:crc-pay",
+  "name": "What do clinical research coordinators actually earn?",
+  "notes": "BLS publishes no wage for coordinators alone. O*NET borrows the figure for Natural Sciences Managers ($161,180 median), which overstates what entry-level coordinators earn, so it is not recorded as their pay.",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:onet-crc-wages"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:crc-exam",
+  "kind": "exam",
+  "name": "Pass a coordinator certification exam",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:acrp-handbook"
+   },
+   {
+    "source": "source:world:socra-handbook-2026"
+   }
+  ],
+  "summary": "ACRP and SOCRA each run their own exam, taken at a test center or proctored at home.",
+  "supports": [
+   {
+    "label": "ACRP CCRC",
+    "url": "https://acrpnet.org/certification/crc-certification"
+   },
+   {
+    "label": "SOCRA CCRP",
+    "url": "https://www.socra.org/certification/ccrp-certification/"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "conditions": "ACRP can waive up to 1,500 hours for some applicants; unpaid internships and degree coursework don't count toward ACRP hours.",
+  "id": "requirement:world:crc-experience",
+  "kind": "experience_hours",
+  "name": "Paid clinical research experience for certification",
+  "place": "place:world",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:world:acrp-crc"
+   },
+   {
+    "source": "source:world:socra-eligibility"
+   }
+  ],
+  "summary": "ACRP's CCRC needs 3,000 hours of verifiable work experience. SOCRA's CCRP needs two years full time (or 3,500 hours part time) in the last five years, or one year with a qualifying degree or certificate.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:gcp-training",
+  "kind": "training_program",
+  "name": "Good Clinical Practice and human-subjects training",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:nih-gcp-policy"
+   },
+   {
+    "source": "source:world:nih-gcp-page"
+   }
+  ],
+  "summary": "Training in Good Clinical Practice and in protecting research participants. NIH expects it of everyone working on NIH-funded clinical trials, refreshed at least every three years, and nearly every research site requires it before you can work on a study.",
+  "supports": [
+   {
+    "label": "NIH's list of free GCP courses",
+    "url": "https://www.grants.nih.gov/node/386",
+    "why": "Free and accepted for the NIH requirement"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "conditions": "Medical scientists typically need a doctoral or professional degree.",
+  "id": "requirement:world:graduate-research-degree",
+  "kind": "degree",
+  "name": "Graduate research degree",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "summary": "Leading research usually takes a PhD (neuroscience, pharmacology, psychology, or a related science) or an MD, sometimes both. A master's can lead to research staff roles and is a common step toward a PhD.",
+  "supports": [
+   {
+    "library": "exeter",
+    "why": "Graduate programs with a psychedelic focus"
+   },
+   {
+    "library": "uottawa-ma",
+    "why": "Graduate programs with a psychedelic focus"
+   },
+   {
+    "library": "uottawa-micro",
+    "why": "Graduate programs with a psychedelic focus"
+   },
+   {
+    "library": "usp",
+    "why": "Graduate programs with a psychedelic focus"
+   },
+   {
+    "library": "alef-msc",
+    "why": "Graduate programs with a psychedelic focus"
+   },
+   {
+    "library": "uwm",
+    "why": "Graduate training in psychoactive drug investigation"
+   },
+   {
+    "library": "uwm-capstone",
+    "why": "Graduate training in psychoactive drug investigation"
+   },
+   {
+    "library": "cihs-ma",
+    "why": "Psychedelics-focused MA; check its licensure note before choosing it for a clinical path"
+   },
+   {
+    "library": "lisbon-fmul",
+    "why": "Postgraduate certificates in psychedelic research and clinic"
+   },
+   {
+    "library": "usach",
+    "why": "Postgraduate certificates in psychedelic research and clinic"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:neuroscience-phd",
+  "kind": "degree",
+  "name": "PhD in neuroscience or a related field",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "summary": "Most psychedelic neuroscience is done by people with a PhD in neuroscience, pharmacology or psychology, often after lab experience as an undergraduate.",
+  "supports": [
+   {
+    "library": "imperial",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "ucsf",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "ucsd",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "mgh",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "nru",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "auckland",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "uba",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "tau",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "hadassah",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "ucdavis",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "ecnp",
+    "why": "Research networks for early-career scientists"
+   },
+   {
+    "library": "stanford",
+    "why": "Research networks for early-career scientists"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:research-assistant-position",
+  "kind": "position",
+  "name": "Research assistant or lab position",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:onet-crc"
+   }
+  ],
+  "summary": "Paid or student work in a lab or clinical research team. It is how most people get the experience every later step asks for, and it is where hours toward coordinator certification start.",
+  "supports": [
+   {
+    "library": "nudz-intern",
+    "why": "Programs set up for students to join psychedelic research teams"
+   },
+   {
+    "library": "prisma",
+    "why": "Programs set up for students to join psychedelic research teams"
+   },
+   {
+    "library": "hopkins",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "nyu",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "ucsf",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "ucsd",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "ucdavis",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "mpsyc",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "upsi",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "wisc-cpre",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "dell",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "yale",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "sinai",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "ucla",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "uw-ntap",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "imperial",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "kcl",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "uzh",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "basel-liechti",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "nudz",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "cimh-mannheim",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "monash-lab",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "hadassah",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "tau",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "champalimaud",
+    "why": "Research centers outside the US"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:research-fellowship",
+  "kind": "fellowship",
+  "name": "Postdoctoral or research training fellowship",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "summary": "A funded period of mentored research after the PhD or MD, where most investigators build their own line of work and publications.",
+  "supports": [
+   {
+    "library": "hopkins-bpru-postdoc",
+    "why": "Psychedelic research training programs"
+   },
+   {
+    "library": "nyu-train",
+    "why": "Psychedelic research training programs"
+   },
+   {
+    "label": "NIH individual fellowships (F31, F32)",
+    "url": "https://researchtraining.nih.gov/programs/fellowships",
+    "why": "US funding for predoctoral and postdoctoral training"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "conditions": "Other countries have their own licences; those come in as each country's layer is built.",
+  "id": "requirement:world:schedule-i-authority",
+  "kind": "holds_credential",
+  "name": "Authority to handle the substance you study",
+  "place": "place:world",
+  "psychedelic": true,
+  "refs": [
+   "credential:us:dea-schedule-i-researcher"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "summary": "Running a study with a controlled psychedelic needs government permission where the work happens. In the US that is a DEA Schedule I researcher registration with an approved protocol.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:science-bachelors",
+  "kind": "degree",
+  "name": "Bachelor's degree in a related science",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:onet-crc"
+   },
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "summary": "A bachelor's in psychology, neuroscience, biology, chemistry, public health, anthropology or a related field. It is the usual starting point for every research role and enough on its own for coordinator jobs.",
+  "supports": [
+   {
+    "library": "ciis-bs",
+    "why": "An online degree-completion BS in psychedelic studies"
+   },
+   {
+    "library": "hopkins-course",
+    "why": "Short courses that build a psychedelic science foundation alongside a degree"
+   },
+   {
+    "library": "monash-course",
+    "why": "Short courses that build a psychedelic science foundation alongside a degree"
+   },
+   {
+    "library": "groningen-summer",
+    "why": "Summer schools that add research exposure"
+   },
+   {
+    "library": "uva-psy-universe",
+    "why": "Summer schools that add research exposure"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:social-science-degree",
+  "kind": "degree",
+  "name": "Degree in a social science or humanities field",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "summary": "Anthropology, religious studies, philosophy, sociology, history or public health, through to a master's or PhD for research careers. These fields study psychedelics' cultural, ethical and social sides.",
+  "supports": [
+   {
+    "library": "alef-msc",
+    "why": "Programs covering psychedelics in culture and consciousness"
+   },
+   {
+    "library": "exeter",
+    "why": "Programs covering psychedelics in culture and consciousness"
+   },
+   {
+    "library": "uottawa-ma",
+    "why": "Programs covering psychedelics in culture and consciousness"
+   },
+   {
+    "library": "uva-psy-universe",
+    "why": "Programs covering psychedelics in culture and consciousness"
+   },
+   {
+    "library": "ciis-bs",
+    "why": "Programs covering psychedelics in culture and consciousness"
+   },
+   {
+    "library": "harvard-psc",
+    "why": "Centers and certificates in the social and spiritual study of psychedelics"
+   },
+   {
+    "library": "emory",
+    "why": "Centers and certificates in the social and spiritual study of psychedelics"
+   },
+   {
+    "library": "osu",
+    "why": "Centers and certificates in the social and spiritual study of psychedelics"
+   },
+   {
+    "library": "takiwasi",
+    "why": "Field research settings"
+   },
+   {
+    "library": "brazil",
+    "why": "Field research settings"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "alsoIn": [
+   "clinical"
+  ],
+  "checked": "2026-12-03",
+  "codes": {
+   "onet": "11-9121.01"
+  },
+  "credentials": [
+   "credential:world:acrp-ccrc",
+   "credential:world:socra-ccrp"
+  ],
+  "field": "research",
+  "id": "role:world:clinical-research-coordinator",
+  "libraryOutcome": "coordinator",
+  "name": "Clinical research coordinator",
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-researcher"
+  ],
+  "sources": [
+   {
+    "source": "source:world:onet-crc"
+   }
+  ],
+  "summary": "Runs the day-to-day of a study at a site: screening and scheduling participants, keeping records, and making sure the protocol and regulations are followed. One of the most common ways into psychedelic research with a bachelor's degree.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "pharmacology"
+  ],
+  "checked": "2026-12-03",
+  "codes": {
+   "soc": "19-1042"
+  },
+  "field": "research",
+  "id": "role:world:psychedelic-neuroscientist",
+  "libraryOutcome": "neuro",
+  "name": "Psychedelic neuroscientist",
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:psychedelic-researcher"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "dmt",
+   "5-meo-dmt",
+   "mdma",
+   "ketamine"
+  ],
+  "summary": "Studies how psychedelics act on the brain, through imaging, animal and cellular work, or pharmacology, usually in a university or research institute lab.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical",
+   "pharmacology"
+  ],
+  "checked": "2026-12-03",
+  "codes": {
+   "soc": "19-1042"
+  },
+  "credentials": [
+   "credential:us:dea-schedule-i-researcher"
+  ],
+  "field": "research",
+  "id": "role:world:psychedelic-researcher",
+  "libraryOutcome": "researcher",
+  "name": "Psychedelic clinical researcher",
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:clinical-research-coordinator",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:psychedelic-social-scientist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd",
+   "dmt",
+   "5-meo-dmt",
+   "ibogaine",
+   "ketamine"
+  ],
+  "summary": "Designs and leads studies of psychedelic treatments, usually as a principal investigator at a university or medical center: writing protocols, getting approvals and funding, running trials and publishing results.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "law-policy",
+   "education"
+  ],
+  "checked": "2026-12-03",
+  "field": "research",
+  "id": "role:world:psychedelic-social-scientist",
+  "libraryOutcome": "anthro",
+  "name": "Social science and humanities researcher",
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-researcher"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "summary": "Studies psychedelics' history, culture, ethics, religious and Indigenous use, and social impact, through fieldwork, interviews, texts and policy analysis.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:world:acrp-ccrc",
+  "id": "route:world:acrp-ccrc",
+  "kind": "original",
+  "name": "ACRP CCRC certification",
+  "place": "place:world",
+  "role": "role:world:clinical-research-coordinator",
+  "sources": [
+   {
+    "source": "source:world:acrp-crc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:crc-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:coordinator-typical",
+  "kind": "typical",
+  "name": "Typical road to clinical research coordinator",
+  "place": "place:world",
+  "role": "role:world:clinical-research-coordinator",
+  "sources": [
+   {
+    "source": "source:world:onet-crc"
+   },
+   {
+    "source": "source:world:acrp-crc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:gcp-training"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:crc-experience"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:neuroscientist-typical",
+  "kind": "typical",
+  "name": "Typical road to psychedelic neuroscience",
+  "place": "place:world",
+  "psychedelic": true,
+  "role": "role:world:psychedelic-neuroscientist",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:neuroscience-phd"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:research-fellowship"
+   },
+   {
+    "optional": true,
+    "order": 5,
+    "requirement": "requirement:world:schedule-i-authority"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:researcher-typical",
+  "kind": "typical",
+  "name": "Typical road to leading psychedelic research",
+  "place": "place:world",
+  "psychedelic": true,
+  "role": "role:world:psychedelic-researcher",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:gcp-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:graduate-research-degree"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:research-fellowship"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:world:schedule-i-authority"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:researcher-via-coordinator",
+  "kind": "alternative",
+  "name": "Into research through coordinating trials",
+  "place": "place:world",
+  "psychedelic": true,
+  "role": "role:world:psychedelic-researcher",
+  "sources": [
+   {
+    "source": "source:world:onet-crc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:gcp-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:crc-experience"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:graduate-research-degree"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:world:research-fellowship"
+   }
+  ],
+  "summary": "Work as a coordinator first, then go to graduate school with trial experience behind you.",
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:social-scientist-typical",
+  "kind": "typical",
+  "name": "Typical road to social science research on psychedelics",
+  "place": "place:world",
+  "role": "role:world:psychedelic-social-scientist",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:social-science-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:research-fellowship"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:world:socra-ccrp",
+  "id": "route:world:socra-ccrp",
+  "kind": "original",
+  "name": "SOCRA CCRP certification",
+  "place": "place:world",
+  "role": "role:world:clinical-research-coordinator",
+  "sources": [
+   {
+    "source": "source:world:socra-eligibility"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:crc-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:world:acrp-cp",
+  "kind": "agency_page",
+  "name": "ACRP: ACRP-CP certification",
+  "place": "place:world",
+  "publisher": "organization:world:acrp",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://acrpnet.org/certification/acrp-cp-certification/"
+ },
+ {
+  "id": "source:world:acrp-crc",
+  "kind": "agency_page",
+  "name": "ACRP: Clinical Research Coordinator Certification (CCRC)",
+  "place": "place:world",
+  "publisher": "organization:world:acrp",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://acrpnet.org/certification/crc-certification"
+ },
+ {
+  "id": "source:world:acrp-handbook",
+  "kind": "handbook",
+  "name": "ACRP Certification Handbook (2024)",
+  "place": "place:world",
+  "publisher": "organization:world:acrp",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://acrpnet.org/wp-content/uploads/2024/06/ACRP_Cert_Handbook_r2.pdf",
+  "version": "2024"
+ },
+ {
+  "id": "source:world:bls-ooh-medsci",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Medical Scientists",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm"
+ },
+ {
+  "id": "source:world:casrai-acrp-socra",
+  "kind": "agency_page",
+  "name": "CASRAI: ACRP or SOCRA Certification, eligibility and fees",
+  "notes": "Used only for renewal details and 2026 fees; confirm on ACRP and SOCRA pages.",
+  "place": "place:world",
+  "publisher": "CASRAI",
+  "retrieved": "2026-12-03",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://casrai.org/compare/acrp-vs-socra-certification"
+ },
+ {
+  "id": "source:world:nih-gcp-page",
+  "kind": "agency_page",
+  "name": "NIH Grants: Good Clinical Practice Training (free courses)",
+  "place": "place:world",
+  "publisher": "National Institutes of Health",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.grants.nih.gov/node/386"
+ },
+ {
+  "id": "source:world:nih-gcp-policy",
+  "kind": "agency_page",
+  "name": "NIH NOT-OD-16-148: Policy on Good Clinical Practice Training for NIH Awardees",
+  "place": "place:world",
+  "publisher": "National Institutes of Health",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-16-148.html"
+ },
+ {
+  "id": "source:world:onet-crc",
+  "kind": "dataset",
+  "name": "O*NET OnLine: 11-9121.01 Clinical Research Coordinators",
+  "place": "place:world",
+  "publisher": "U.S. Department of Labor, O*NET",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.onetonline.org/link/details/11-9121.01"
+ },
+ {
+  "id": "source:world:onet-crc-wages",
+  "kind": "dataset",
+  "name": "O*NET OnLine: National wages for 11-9121.01 (borrowed from Natural Sciences Managers)",
+  "place": "place:world",
+  "publisher": "U.S. Department of Labor, O*NET",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.onetonline.org/link/localwages/11-9121.01"
+ },
+ {
+  "id": "source:world:socra-eligibility",
+  "kind": "agency_page",
+  "name": "SOCRA: CCRP Candidate Eligibility",
+  "place": "place:world",
+  "publisher": "organization:world:socra",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://socra.org/certification/ccrp-certification-exam/candidate-eligibility/"
+ },
+ {
+  "id": "source:world:socra-handbook-2026",
+  "kind": "handbook",
+  "name": "SOCRA CCRP Candidate Handbook 2026",
+  "place": "place:world",
+  "publisher": "organization:world:socra",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.socra.org/assets/Uploads/SOCRA-CCRP-Candidate-Handbook-2026.pdf",
+  "version": "2026"
+ },
+ {
+  "id": "source:world:socra-quick-facts",
+  "kind": "agency_page",
+  "name": "SOCRA: CCRP Certification Quick Facts",
+  "place": "place:world",
+  "publisher": "organization:world:socra",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.socra.org/certification/certification-program/CCRP-certification-quick-facts/"
+ }
+]

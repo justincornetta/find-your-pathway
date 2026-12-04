@@ -1,0 +1,12 @@
+[
+ {
+  "id": "source:world:onet",
+  "kind": "dataset",
+  "name": "O*NET (fixture)",
+  "place": "place:world",
+  "retrieved": "2026-12-01",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://example.org/onet"
+ }
+]
