@@ -1,0 +1,1115 @@
+[
+ {
+  "abbrev": "ATR-BC",
+  "checked": "2026-12-04",
+  "id": "credential:us:atr-bc",
+  "issuer": "organization:us:atcb",
+  "kind": "certification",
+  "name": "Board Certified Registered Art Therapist (ATR-BC)",
+  "place": "place:us",
+  "renewal": {
+   "periodMonths": 60
+  },
+  "scope": "The highest art therapy credential; builds on the registered credential (ATR).",
+  "sources": [
+   {
+    "source": "source:us:atcb-bc"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "MT-BC",
+  "checked": "2026-12-04",
+  "id": "credential:us:mt-bc",
+  "issuer": "organization:us:cbmt",
+  "kind": "certification",
+  "name": "Music Therapist-Board Certified (MT-BC)",
+  "place": "place:us",
+  "renewal": {
+   "periodMonths": 60
+  },
+  "scope": "Board certification for music therapists, valid for five years; some states license music therapists on the basis of it.",
+  "sources": [
+   {
+    "source": "source:us:cbmt-exam"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "NCAC",
+  "checked": "2026-12-04",
+  "id": "credential:us:ncac",
+  "issuer": "organization:us:ncc-ap",
+  "kind": "certification",
+  "name": "National Certified Addiction Counselor (NCAC I or II)",
+  "place": "place:us",
+  "renewal": {
+   "periodMonths": 24
+  },
+  "scope": "National addiction counselor certification; NCAC II requires a bachelor's.",
+  "sources": [
+   {
+    "source": "source:us:ncac-fee-guide"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "NCPRSS",
+  "checked": "2026-12-04",
+  "id": "credential:us:ncprss",
+  "issuer": "organization:us:ncc-ap",
+  "kind": "certification",
+  "name": "National Certified Peer Recovery Support Specialist (NCPRSS)",
+  "place": "place:us",
+  "scope": "National credential for peer recovery support specialists.",
+  "sources": [
+   {
+    "source": "source:world:ncprss-guide"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "OTR",
+  "checked": "2026-12-04",
+  "id": "credential:us:otr",
+  "issuer": "organization:us:nbcot",
+  "kind": "certification",
+  "name": "Occupational Therapist Registered (OTR)",
+  "place": "place:us",
+  "scope": "National certification every state requires for occupational therapy licensure.",
+  "sources": [
+   {
+    "source": "source:us:nbcot-eligibility"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "PA-C",
+  "checked": "2026-12-04",
+  "id": "credential:us:pa-c",
+  "issuer": "organization:us:nccpa",
+  "kind": "certification",
+  "name": "PA-C certification",
+  "place": "place:us",
+  "scope": "National certification that states require for physician assistant licensure.",
+  "sources": [
+   {
+    "source": "source:us:nccpa-key-dates"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "R-DMT",
+  "checked": "2026-12-04",
+  "id": "credential:us:r-dmt",
+  "issuer": "organization:us:adta",
+  "kind": "registration",
+  "name": "Registered Dance/Movement Therapist (R-DMT)",
+  "place": "place:us",
+  "scope": "Entry-level dance/movement therapy credential; the BC-DMT is needed for private practice and supervision.",
+  "sources": [
+   {
+    "source": "source:us:adta-rdmt"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "RDT",
+  "checked": "2026-12-04",
+  "id": "credential:us:rdt",
+  "issuer": "organization:us:nadta",
+  "kind": "registration",
+  "name": "Registered Drama Therapist (RDT)",
+  "place": "place:us",
+  "scope": "Drama therapy credential requiring a qualifying degree, 500 hours of drama or theatre experience and 1,500 professional hours.",
+  "sources": [
+   {
+    "source": "source:us:nadta-rdt"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "administrator": "organization:us:amftrb",
+  "checked": "2026-12-04",
+  "id": "exam:us:amftrb",
+  "name": "MFT National Examination",
+  "notes": "California is adopting it as its clinical exam, with a transition deadline of January 1, 2027.",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:amftrb-roadmap"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "administrator": "organization:us:atcb",
+  "checked": "2026-12-04",
+  "id": "exam:us:atcbe",
+  "name": "Art Therapy Credentials Board Examination (ATCBE)",
+  "notes": "Used for board certification and by several states for licensure.",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:atcb-bc"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "administrator": "organization:us:cbmt",
+  "checked": "2026-12-04",
+  "id": "exam:us:cbmt",
+  "name": "CBMT Board Certification Examination",
+  "notes": "Given at PSI centers in the US and abroad.",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:cbmt-exam"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "administrator": "organization:us:nbcot",
+  "checked": "2026-12-04",
+  "id": "exam:us:nbcot-otr",
+  "name": "NBCOT OTR exam",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nbcot-eligibility"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "administrator": "organization:us:ncc-ap",
+  "checked": "2026-12-04",
+  "id": "exam:us:ncac",
+  "name": "NCAC I and II examinations",
+  "notes": "Many states use NCC AP or IC&RC exams for their addiction counselor credentials.",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ncac-fee-guide"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "abbrev": "PANCE",
+  "administrator": "organization:us:nccpa",
+  "checked": "2026-12-04",
+  "id": "exam:us:pance",
+  "name": "Physician Assistant National Certifying Exam (PANCE)",
+  "notes": "Given Jan 2 to Dec 18 each year at Pearson VUE centers.",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nccpa-key-dates"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "amount": 1945,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:abpn-psychiatry",
+  "id": "fee:us:abpn",
+  "name": "ABPN initial certification exam",
+  "notes": "Unchanged in 2026. Subspecialty exams: $1,900.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:abpn-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 370,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:amftrb",
+  "id": "fee:us:amftrb",
+  "name": "MFT National Examination fee",
+  "notes": "Paid to the exam vendor; your state board's own application fee is separate. Confirm in the candidate handbook.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:amftrb-fee-guide"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 275,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:atcbe",
+  "id": "fee:us:atcbe-bc",
+  "name": "ATCBE for board certification",
+  "notes": "$325 when taken for state licensure. Confirm on atcb.org/fees.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:atcb-fee-guide"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:cbmt",
+  "id": "fee:us:cbmt",
+  "name": "CBMT exam, first attempt",
+  "notes": "$275 exam fee plus $50 processing fee; retakes pay $275.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:cbmt-exam"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 555,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:nbcot-otr",
+  "id": "fee:us:nbcot",
+  "name": "NBCOT OTR exam fee",
+  "notes": "Confirm on NBCOT.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nbcot-fee-guide"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 235,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:ncac",
+  "id": "fee:us:ncac",
+  "name": "NCAC credential application",
+  "notes": "Per exam; test-center and state fees can be separate. Renewal $200 every two years.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ncac-fee-guide"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 550,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:pance",
+  "id": "fee:us:pance",
+  "name": "PANCE exam fee",
+  "notes": "Confirm on NCCPA's application.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:pance-fee-guide"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 190,
+  "audience": "member",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:r-dmt",
+  "id": "fee:us:r-dmt-member",
+  "name": "R-DMT yearly credential fee, ADTA member",
+  "per": "year",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:adta-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 240,
+  "audience": "nonmember",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:r-dmt",
+  "id": "fee:us:r-dmt-nonmember",
+  "name": "R-DMT yearly credential fee, nonmember",
+  "per": "year",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:adta-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:adta",
+  "kind": "professional_association",
+  "name": "American Dance Therapy Association (ADTA)",
+  "place": "place:us",
+  "role": "Its certification board awards the R-DMT and BC-DMT.",
+  "sources": [
+   {
+    "source": "source:us:adta-rdmt"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.adta.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:amftrb",
+  "kind": "exam_vendor",
+  "name": "Association of Marital and Family Therapy Regulatory Boards (AMFTRB)",
+  "place": "place:us",
+  "role": "Runs the MFT National Examination used for licensure in every state except California.",
+  "sources": [
+   {
+    "source": "source:us:amftrb-roadmap"
+   }
+  ],
+  "type": "organization",
+  "url": "https://amftrb.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:atcb",
+  "kind": "certifying_body",
+  "name": "Art Therapy Credentials Board (ATCB)",
+  "place": "place:us",
+  "role": "Awards ATR-P, ATR and ATR-BC and runs the ATCBE.",
+  "sources": [
+   {
+    "source": "source:us:atcb-bc"
+   }
+  ],
+  "type": "organization",
+  "url": "https://atcb.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:cbmt",
+  "kind": "certifying_body",
+  "name": "Certification Board for Music Therapists (CBMT)",
+  "place": "place:us",
+  "role": "Awards the MT-BC credential.",
+  "sources": [
+   {
+    "source": "source:us:cbmt-exam"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.cbmt.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:nadta",
+  "kind": "professional_association",
+  "name": "North American Drama Therapy Association (NADTA)",
+  "place": "place:us",
+  "role": "Awards the RDT credential.",
+  "sources": [
+   {
+    "source": "source:us:nadta-rdt"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.nadta.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:nbcot",
+  "kind": "certifying_body",
+  "name": "National Board for Certification in Occupational Therapy (NBCOT)",
+  "place": "place:us",
+  "role": "Certifies occupational therapists (OTR); every state requires it for licensure.",
+  "sources": [
+   {
+    "source": "source:us:nbcot-eligibility"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.nbcot.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:ncc-ap",
+  "kind": "certifying_body",
+  "name": "National Certification Commission for Addiction Professionals (NCC AP, NAADAC)",
+  "place": "place:us",
+  "role": "Awards the NCAC I, NCAC II and MAC addiction counselor credentials and the NCPRSS peer credential.",
+  "sources": [
+   {
+    "source": "source:us:ncac-fee-guide"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.naadac.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:nccpa",
+  "kind": "certifying_body",
+  "name": "National Commission on Certification of Physician Assistants (NCCPA)",
+  "place": "place:us",
+  "role": "Runs the PANCE and the PA-C certification.",
+  "sources": [
+   {
+    "source": "source:us:nccpa-key-dates"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.nccpa.net"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:amftrb",
+  "kind": "exam",
+  "name": "Pass the MFT National Examination",
+  "place": "place:us",
+  "refs": [
+   "exam:us:amftrb"
+  ],
+  "sources": [
+   {
+    "source": "source:us:amftrb-roadmap"
+   }
+  ],
+  "summary": "Required for MFT licensure in nearly every state; taken after your state board approves you.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:atcbe",
+  "kind": "exam",
+  "name": "Pass the ATCBE",
+  "place": "place:us",
+  "refs": [
+   "exam:us:atcbe"
+  ],
+  "sources": [
+   {
+    "source": "source:us:atcb-bc"
+   }
+  ],
+  "summary": "Leads to ATR-BC and meets licensure exam needs in several states.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:cbmt",
+  "kind": "exam",
+  "name": "Pass the CBMT exam",
+  "place": "place:us",
+  "refs": [
+   "exam:us:cbmt"
+  ],
+  "sources": [
+   {
+    "source": "source:us:cbmt-exam"
+   }
+  ],
+  "summary": "Earns the MT-BC.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:nbcot",
+  "kind": "exam",
+  "name": "Pass the NBCOT OTR exam",
+  "place": "place:us",
+  "refs": [
+   "exam:us:nbcot-otr"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nbcot-eligibility"
+   }
+  ],
+  "summary": "After graduating from an ACOTE-accredited program (or OTED review for degrees from outside the US).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:ncac",
+  "kind": "exam",
+  "name": "Earn NCAC I or II",
+  "place": "place:us",
+  "quantity": {
+   "unit": "hours",
+   "value": 6000
+  },
+  "refs": [
+   "exam:us:ncac",
+   "credential:us:ncac"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ncac-fee-guide"
+   }
+  ],
+  "summary": "NCAC I: high school diploma, three years (6,000 hours) of supervised addiction counseling and 270 hours of education. NCAC II: a bachelor's, 10,000 hours and 450 hours of education. Check which exam your state uses.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:ncprss",
+  "kind": "exam",
+  "name": "Earn the NCPRSS",
+  "place": "place:us",
+  "refs": [
+   "credential:us:ncprss"
+  ],
+  "sources": [
+   {
+    "source": "source:world:ncprss-guide"
+   }
+  ],
+  "summary": "NCC AP's national peer recovery credential: a high school diploma or GED, supervised peer support work (NJ's guide lists 200 hours), references, a signed code of ethics, and a passing peer exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:pance",
+  "kind": "exam",
+  "name": "Pass the PANCE",
+  "place": "place:us",
+  "refs": [
+   "exam:us:pance"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nccpa-key-dates"
+   }
+  ],
+  "summary": "Earns the PA-C that states require for licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:r-dmt",
+  "kind": "application",
+  "name": "Apply for the R-DMT",
+  "place": "place:us",
+  "refs": [
+   "credential:us:r-dmt"
+  ],
+  "sources": [
+   {
+    "source": "source:us:adta-rdmt"
+   }
+  ],
+  "summary": "Graduates of approved programs apply on graduation; alternate-route applicants file a letter of intent when they start coursework.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:rdt",
+  "kind": "application",
+  "name": "Apply for the RDT",
+  "place": "place:us",
+  "refs": [
+   "credential:us:rdt"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nadta-rdt"
+   }
+  ],
+  "summary": "Applications are due March 15 and August 15; needs 500 hours of drama or theatre experience and 1,500 professional hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "fees": [
+   "fee:us:ncac"
+  ],
+  "id": "route:us:addiction-counselor",
+  "kind": "typical",
+  "name": "Addiction counselor in the US",
+  "place": "place:us",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us:ncac-fee-guide"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:addiction-counseling-education"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:supervised-clinical-practice"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:ncac"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:professional-license"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "fees": [
+   "fee:us:atcbe-bc"
+  ],
+  "id": "route:us:art-therapist",
+  "kind": "typical",
+  "name": "Art therapist in the US",
+  "place": "place:us",
+  "role": "role:world:art-therapist",
+  "sources": [
+   {
+    "source": "source:us:atcb-bc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:art-therapy-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:supervised-clinical-practice"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:atcbe"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:professional-license"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "fees": [
+   "fee:us:r-dmt-member",
+   "fee:us:r-dmt-nonmember"
+  ],
+  "id": "route:us:dmt",
+  "kind": "typical",
+  "name": "Dance/movement therapist in the US",
+  "place": "place:us",
+  "role": "role:world:dance-movement-therapist",
+  "sources": [
+   {
+    "source": "source:us:adta-rdmt"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:dmt-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:r-dmt"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:us:drama-therapist",
+  "kind": "typical",
+  "name": "Drama therapist in the US",
+  "place": "place:us",
+  "role": "role:world:drama-therapist",
+  "sources": [
+   {
+    "source": "source:us:nadta-rdt"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:drama-therapy-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:rdt"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "fees": [
+   "fee:us:amftrb"
+  ],
+  "id": "route:us:mft",
+  "kind": "typical",
+  "name": "Marriage and family therapist in the US",
+  "place": "place:us",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us:amftrb-roadmap"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:supervised-clinical-practice"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:professional-license"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "fees": [
+   "fee:us:cbmt"
+  ],
+  "id": "route:us:music-therapist",
+  "kind": "typical",
+  "name": "Music therapist in the US",
+  "place": "place:us",
+  "role": "role:world:music-therapist",
+  "sources": [
+   {
+    "source": "source:us:cbmt-exam"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:music-therapy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:cbmt"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:professional-license"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "fees": [
+   "fee:us:nbcot"
+  ],
+  "id": "route:us:ot",
+  "kind": "typical",
+  "name": "Occupational therapist in the US",
+  "place": "place:us",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:us:nbcot-eligibility"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:nbcot"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:professional-license"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "fees": [
+   "fee:us:pance"
+  ],
+  "id": "route:us:pa",
+  "kind": "typical",
+  "name": "Physician assistant in psychiatry in the US",
+  "place": "place:us",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us:nccpa-key-dates"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 5,
+    "requirement": "requirement:us:dea-for-ketamine"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:us:peer-support",
+  "kind": "typical",
+  "name": "Peer support specialist in the US",
+  "place": "place:us",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:world:ncprss-guide"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:us:ncprss"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:us:abpn-fees",
+  "kind": "fee_schedule",
+  "name": "ABPN: Fee schedule (posted 1/5/26)",
+  "place": "place:us",
+  "publisher": "organization:us:abpn",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://abpn.org/quick-links/abpn-fee-schedule/"
+ },
+ {
+  "id": "source:us:adta-fees",
+  "kind": "fee_schedule",
+  "name": "ADTA: Professional credential status options (fees)",
+  "place": "place:us",
+  "publisher": "organization:us:adta",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://adta.memberclicks.net/professional-credential-status-options"
+ },
+ {
+  "id": "source:us:adta-rdmt",
+  "kind": "agency_page",
+  "name": "ADTA: Registered Dance/Movement Therapist (R-DMT) application materials",
+  "place": "place:us",
+  "publisher": "organization:us:adta",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.adta.org/r-dmt-application"
+ },
+ {
+  "id": "source:us:amftrb-fee-guide",
+  "kind": "agency_page",
+  "name": "Open Exam Prep: AMFTRB MFT National Exam guide 2026 (fee)",
+  "notes": "Fee figure only; confirm in the 2026 PTC candidate handbook (ptcny.com/pdf/AMFTRB.pdf).",
+  "place": "place:us",
+  "publisher": "Open Exam Prep",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://open-exam-prep.com/blog/amftrb-mft-national-exam-guide-2026"
+ },
+ {
+  "id": "source:us:amftrb-roadmap",
+  "kind": "agency_page",
+  "name": "AMFTRB: Your National Exam Roadmap",
+  "place": "place:us",
+  "publisher": "organization:us:amftrb",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://amftrb.org/your-exam-roadmap"
+ },
+ {
+  "id": "source:us:atcb-bc",
+  "kind": "agency_page",
+  "name": "ATCB: About Board Certification",
+  "place": "place:us",
+  "publisher": "organization:us:atcb",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://atcb.org/board-certified-registered-art-therapist-atr-bc"
+ },
+ {
+  "id": "source:us:atcb-fee-guide",
+  "kind": "agency_page",
+  "name": "Open Exam Prep: ATR-BC exam facts",
+  "notes": "Fee figure only; confirm on atcb.org/fees.",
+  "place": "place:us",
+  "publisher": "Open Exam Prep",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://open-exam-prep.com/practice/atr-bc"
+ },
+ {
+  "id": "source:us:cbmt-exam",
+  "kind": "fee_schedule",
+  "name": "CBMT: Board Certification Examination",
+  "place": "place:us",
+  "publisher": "organization:us:cbmt",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cbmt.org/?p=614"
+ },
+ {
+  "id": "source:us:nadta-rdt",
+  "kind": "form",
+  "name": "NADTA: RDT application (requirements)",
+  "place": "place:us",
+  "publisher": "organization:us:nadta",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nadta.org/assets/Credentialing/rdt-application2023-revised.pdf"
+ },
+ {
+  "id": "source:us:nbcot-eligibility",
+  "kind": "agency_page",
+  "name": "NBCOT: Am I eligible to take the NBCOT exam?",
+  "place": "place:us",
+  "publisher": "organization:us:nbcot",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nbcot.org/get-certified/eligibility"
+ },
+ {
+  "id": "source:us:nbcot-fee-guide",
+  "kind": "agency_page",
+  "name": "PracticeTestGeeks: NBCOT exam cost 2026",
+  "notes": "Fee figure only; confirm on NBCOT.",
+  "place": "place:us",
+  "publisher": "PracticeTestGeeks",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://practicetestgeeks.com/nbcot/nbcot-exam-cost"
+ },
+ {
+  "id": "source:us:ncac-fee-guide",
+  "kind": "agency_page",
+  "name": "Open Exam Prep: NCAC exam structure and fees (summarizing NCC AP)",
+  "notes": "Fee and eligibility summary; confirm on NAADAC's NCC AP pages.",
+  "place": "place:us",
+  "publisher": "Open Exam Prep",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://open-exam-prep.com/study-guides/ncac/introduction-overview/exam-structure"
+ },
+ {
+  "id": "source:us:nccpa-key-dates",
+  "kind": "agency_page",
+  "name": "NCCPA: Key dates",
+  "place": "place:us",
+  "publisher": "organization:us:nccpa",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nccpa.net/key-dates/"
+ },
+ {
+  "id": "source:us:pance-fee-guide",
+  "kind": "agency_page",
+  "name": "Mometrix: PANCE practice test (fee)",
+  "notes": "Fee figure only; confirm on NCCPA's application.",
+  "place": "place:us",
+  "publisher": "Mometrix",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.mometrix.com/academy/pance-practice-test/"
+ }
+]

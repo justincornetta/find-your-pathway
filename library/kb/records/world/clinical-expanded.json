@@ -1,0 +1,646 @@
+[
+ {
+  "abbrev": "BCC",
+  "checked": "2026-12-04",
+  "id": "credential:world:bcc",
+  "issuer": "organization:world:bcci",
+  "kind": "certification",
+  "name": "Board Certified Chaplain (BCC)",
+  "place": "place:world",
+  "scope": "Professional chaplaincy board certification; associate certification needs less education and two CPE units.",
+  "sources": [
+   {
+    "source": "source:world:bcci-requirements"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:world:bcci",
+  "kind": "certifying_body",
+  "name": "Board of Chaplaincy Certification Inc. (BCCI, APC)",
+  "place": "place:world",
+  "role": "Board-certifies chaplains for the Association of Professional Chaplains.",
+  "sources": [
+   {
+    "source": "source:world:bcci-requirements"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.apchaplains.org/bcci-site/"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:art-therapy-masters",
+  "kind": "degree",
+  "name": "Master's in art therapy",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:nccata-requirements"
+   }
+  ],
+  "summary": "A master's in art therapy from an accredited program, with supervised practicum and internship hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:chaplain-education",
+  "kind": "degree",
+  "name": "Graduate theological or spiritual care education",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bcci-requirements"
+   },
+   {
+    "source": "source:world:bcci-manual"
+   }
+  ],
+  "summary": "A qualifying master's degree (often a Master of Divinity or a master's in spiritual care); degrees and coursework together must total at least 72 semester credits for board certification.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:chaplain-hours",
+  "kind": "experience_hours",
+  "name": "Work hours as a chaplain",
+  "place": "place:world",
+  "quantity": {
+   "unit": "hours",
+   "value": 2000
+  },
+  "sources": [
+   {
+    "source": "source:world:bcci-manual"
+   }
+  ],
+  "summary": "2,000 hours of work as a chaplain after the fourth CPE unit, before board certification.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:cpe",
+  "kind": "supervised_hours",
+  "name": "Clinical Pastoral Education",
+  "place": "place:world",
+  "quantity": {
+   "unit": "hours",
+   "value": 1600
+  },
+  "sources": [
+   {
+    "source": "source:world:bcci-manual"
+   }
+  ],
+  "summary": "Four units (1,600 hours) of supervised clinical spiritual care training from an approved program for board certification; two units for associate certification.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:dmt-masters",
+  "kind": "degree",
+  "name": "Master's in dance/movement therapy",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:nccata-requirements"
+   }
+  ],
+  "summary": "A master's from an approved dance/movement therapy program, or a related master's plus alternate-route coursework and internship.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:drama-therapy-masters",
+  "kind": "degree",
+  "name": "Master's in drama therapy",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:nccata-requirements"
+   }
+  ],
+  "summary": "A master's or PhD in drama therapy from an approved program, or a related degree plus alternative-track education.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:faith-endorsement",
+  "kind": "affiliation",
+  "name": "Endorsement from a faith or spiritual community",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bcci-requirements"
+   }
+  ],
+  "summary": "Current endorsement, or equivalent recognition, from your faith or spiritual tradition, renewed within the last 12 months.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:music-therapy-degree",
+  "kind": "degree",
+  "name": "Music therapy degree and internship",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:nccata-requirements"
+   }
+  ],
+  "summary": "A bachelor's (or equivalency) in music therapy from an approved program, including a supervised clinical internship.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:ot-degree",
+  "kind": "degree",
+  "name": "Entry-level occupational therapy degree",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-ot"
+   }
+  ],
+  "summary": "A master's or doctorate in occupational therapy from an accredited program, with supervised fieldwork.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:peer-lived-experience",
+  "kind": "training_program",
+  "name": "Lived experience and peer training",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:ncprss-guide"
+   }
+  ],
+  "summary": "Personal lived experience of recovery, plus peer recovery support training and supervised peer work; exact hours depend on the credential and place.",
+  "type": "requirement"
+ },
+ {
+  "alsoIn": [
+   "facilitation"
+  ],
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:art-therapist",
+  "libraryOutcome": "counselor",
+  "licensed": true,
+  "name": "Art therapist",
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-assisted-therapist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:nccata-requirements"
+   }
+  ],
+  "summary": "Uses art-making within therapy; well suited to preparation and integration work around psychedelic experiences.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "facilitation"
+  ],
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:chaplain",
+  "libraryOutcome": "philosophy",
+  "name": "Chaplain or spiritual care provider",
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:psychedelic-social-scientist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bcci-requirements"
+   }
+  ],
+  "summary": "Provides spiritual care in hospitals, hospices and other settings. Psychedelic experiences often carry spiritual meaning, and chaplains have served on trial teams and in end-of-life care.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "facilitation"
+  ],
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:dance-movement-therapist",
+  "libraryOutcome": "counselor",
+  "licensed": true,
+  "name": "Dance/movement therapist",
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:art-therapist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:nccata-requirements"
+   }
+  ],
+  "summary": "Uses movement and body awareness therapeutically; brings somatic skill to preparation and integration.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "facilitation"
+  ],
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:drama-therapist",
+  "libraryOutcome": "counselor",
+  "licensed": true,
+  "name": "Drama therapist",
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-assisted-therapist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:nccata-requirements"
+   }
+  ],
+  "summary": "Uses role, story and enactment therapeutically; useful in integration and group work.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "facilitation"
+  ],
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:music-therapist",
+  "libraryOutcome": "counselor",
+  "licensed": true,
+  "name": "Music therapist",
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:art-therapist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:nccata-requirements"
+   }
+  ],
+  "summary": "Uses music clinically to meet therapeutic goals. Music is central to psychedelic sessions, and music therapists bring trained skill in shaping it.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:occupational-therapist",
+  "libraryOutcome": "counselor",
+  "licensed": true,
+  "name": "Occupational therapist",
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-assisted-therapist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ot"
+   }
+  ],
+  "summary": "Helps people rebuild daily living and work through therapeutic activity. Oregon's 2026 law added occupational therapists to its dual-licensure provisions for health professionals who also facilitate psilocybin services.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical"
+  ],
+  "checked": "2026-12-04",
+  "field": "harm-reduction",
+  "id": "role:world:peer-support-specialist",
+  "libraryOutcome": "harm",
+  "name": "Peer support specialist",
+  "place": "place:world",
+  "related": [
+   "role:world:addiction-counselor"
+  ],
+  "sources": [
+   {
+    "source": "source:world:ncprss-guide"
+   }
+  ],
+  "summary": "Uses their own lived experience of recovery to support others. A growing role in psychedelic integration circles and harm reduction services.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:art-therapy-typical",
+  "kind": "typical",
+  "name": "Typical road to art therapy",
+  "place": "place:world",
+  "role": "role:world:art-therapist",
+  "sources": [
+   {
+    "source": "source:world:nccata-requirements"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:art-therapy-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:supervised-clinical-practice"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:psychedelic-therapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:world:bcc",
+  "id": "route:world:bcc",
+  "kind": "original",
+  "name": "Board Certified Chaplain",
+  "place": "place:world",
+  "role": "role:world:chaplain",
+  "sources": [
+   {
+    "source": "source:world:bcci-manual"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:chaplain-education"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:cpe"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:faith-endorsement"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:chaplain-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:chaplain-typical",
+  "kind": "typical",
+  "name": "Typical road to chaplaincy",
+  "place": "place:world",
+  "role": "role:world:chaplain",
+  "sources": [
+   {
+    "source": "source:world:bcci-requirements"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:chaplain-education"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:cpe"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:faith-endorsement"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:chaplain-hours"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:psychedelic-therapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:dmt-typical",
+  "kind": "typical",
+  "name": "Typical road to dance/movement therapy",
+  "place": "place:world",
+  "role": "role:world:dance-movement-therapist",
+  "sources": [
+   {
+    "source": "source:world:nccata-requirements"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:dmt-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:supervised-clinical-practice"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:professional-license"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:drama-therapy-typical",
+  "kind": "typical",
+  "name": "Typical road to drama therapy",
+  "place": "place:world",
+  "role": "role:world:drama-therapist",
+  "sources": [
+   {
+    "source": "source:world:nccata-requirements"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:drama-therapy-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:supervised-clinical-practice"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:professional-license"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:music-therapy-typical",
+  "kind": "typical",
+  "name": "Typical road to music therapy",
+  "place": "place:world",
+  "role": "role:world:music-therapist",
+  "sources": [
+   {
+    "source": "source:world:nccata-requirements"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:music-therapy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:psychedelic-therapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:ot-typical",
+  "kind": "typical",
+  "name": "Typical road to occupational therapy",
+  "place": "place:world",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:world:bls-ot"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:ot-degree"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:psychedelic-therapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:peer-support-typical",
+  "kind": "typical",
+  "name": "Typical road to peer support",
+  "place": "place:world",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:world:ncprss-guide"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:professional-license"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:world:bcci-manual",
+  "kind": "handbook",
+  "name": "BCCI Certification Manual",
+  "place": "place:world",
+  "publisher": "Board of Chaplaincy Certification Inc.",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.apchaplains.org/bcci-site/about-bcci/bcci-certification-manual/"
+ },
+ {
+  "id": "source:world:bcci-requirements",
+  "kind": "agency_page",
+  "name": "BCCI: Requirements and Definitions for Board Certified and Associate Certified Chaplains",
+  "place": "place:world",
+  "publisher": "Board of Chaplaincy Certification Inc.",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.apchaplains.org/bcci-site/?p=1454"
+ },
+ {
+  "id": "source:world:bls-ot",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Occupational Therapists",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm"
+ },
+ {
+  "id": "source:world:nccata-requirements",
+  "kind": "standard_doc",
+  "name": "NCCATA: Creative Arts Therapies Training and Certification Requirements Overview",
+  "place": "place:world",
+  "publisher": "National Coalition of Creative Arts Therapies Associations",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nccata.org/wp-content/uploads/2025/03/table-of-requirements.pdf"
+ },
+ {
+  "id": "source:world:ncprss-guide",
+  "kind": "form",
+  "name": "NCC AP: NCPRSS Credential Application",
+  "place": "place:world",
+  "publisher": "National Certification Commission for Addiction Professionals",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.naadac.org/assets/2416/nccap_ncprss_application_8_2024.pdf"
+ }
+]
