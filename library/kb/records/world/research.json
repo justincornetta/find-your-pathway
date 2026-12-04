@@ -1,5 +1,27 @@
 [
  {
+  "abbrev": "CCRA",
+  "checked": "2026-12-03",
+  "id": "credential:world:acrp-ccra",
+  "issuer": "organization:world:acrp",
+  "kind": "certification",
+  "name": "Certified Clinical Research Associate (CCRA)",
+  "place": "place:world",
+  "renewal": {
+   "periodMonths": 24
+  },
+  "scope": "For monitors who oversee trials for sponsors and contract research organizations.",
+  "sources": [
+   {
+    "source": "source:world:acrp-fees-2026"
+   },
+   {
+    "source": "source:world:acrp-handbook"
+   }
+  ],
+  "type": "credential"
+ },
+ {
   "abbrev": "CCRC",
   "checked": "2026-12-03",
   "id": "credential:world:acrp-ccrc",
@@ -18,6 +40,129 @@
    },
    {
     "source": "source:world:acrp-handbook"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "ACRP-CP",
+  "checked": "2026-12-03",
+  "id": "credential:world:acrp-cp",
+  "issuer": "organization:world:acrp",
+  "kind": "certification",
+  "name": "ACRP Certified Professional (ACRP-CP)",
+  "place": "place:world",
+  "renewal": {
+   "periodMonths": 24
+  },
+  "scope": "ACRP's role-neutral certification for anyone working in clinical research.",
+  "sources": [
+   {
+    "source": "source:world:acrp-cp-2026"
+   },
+   {
+    "source": "source:world:acrp-cp"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "CPI",
+  "checked": "2026-12-03",
+  "id": "credential:world:acrp-cpi",
+  "issuer": "organization:world:acrp",
+  "kind": "certification",
+  "name": "Certified Principal Investigator (CPI)",
+  "place": "place:world",
+  "renewal": {
+   "periodMonths": 24
+  },
+  "scope": "For investigators who lead trials at a site. ACRP can waive 1,500 of the experience hours for applicants with a doctorate.",
+  "sources": [
+   {
+    "source": "source:world:acrp-cpi"
+   },
+   {
+    "source": "source:world:acrp-fees-2026"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "CIP",
+  "checked": "2026-12-03",
+  "id": "credential:world:primr-cip",
+  "issuer": "organization:world:primr",
+  "kind": "certification",
+  "name": "Certified IRB Professional (CIP)",
+  "place": "place:world",
+  "renewal": {
+   "periodMonths": 36
+  },
+  "scope": "For people who run or staff the review boards that approve and oversee research with human participants.",
+  "sources": [
+   {
+    "source": "source:world:primr-cip-eligibility"
+   },
+   {
+    "source": "source:world:primr-cip"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "RAC-Drugs",
+  "checked": "2026-12-03",
+  "id": "credential:world:raps-rac-drugs",
+  "issuer": "organization:world:raps",
+  "kind": "certification",
+  "name": "Regulatory Affairs Certification, Pharmaceuticals (RAC-Drugs)",
+  "place": "place:world",
+  "scope": "For people who manage how drugs move through regulators to approval, at companies, agencies and consultancies. A RAC-Devices version exists for medical devices.",
+  "sources": [
+   {
+    "source": "source:world:raps-eligibility"
+   },
+   {
+    "source": "source:world:raps-rac"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "CCDA",
+  "checked": "2026-12-03",
+  "id": "credential:world:scdm-ccda",
+  "issuer": "organization:world:scdm",
+  "kind": "certification",
+  "name": "Certified Clinical Data Associate (CCDA)",
+  "place": "place:world",
+  "scope": "SCDM's entry-level certification for people starting in clinical data management.",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccda"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "CCDM",
+  "checked": "2026-12-03",
+  "id": "credential:world:scdm-ccdm",
+  "issuer": "organization:world:scdm",
+  "kind": "certification",
+  "name": "Certified Clinical Data Manager (CCDM)",
+  "place": "place:world",
+  "renewal": {
+   "periodMonths": 36
+  },
+  "scope": "Shows experience and knowledge in managing clinical trial data.",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccdm-handbook"
+   },
+   {
+    "source": "source:world:scdm-ccdm-fees"
    }
   ],
   "type": "credential"
@@ -46,6 +191,219 @@
   "type": "credential"
  },
  {
+  "amount": 460,
+  "audience": "member",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:acrp-ccrc",
+  "id": "fee:world:acrp-exam-member",
+  "name": "ACRP certification exam, member",
+  "notes": "Regular registration. Early-bird: $435. Same table for CCRC, CCRA, CPI and ACRP-CP; includes the non-refundable application fee.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:acrp-fees-2026"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 600,
+  "audience": "nonmember",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:acrp-ccrc",
+  "id": "fee:world:acrp-exam-nonmember",
+  "name": "ACRP certification exam, nonmember",
+  "notes": "Regular registration. Early-bird: $485. ACRP membership is not required to certify.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:acrp-fees-2026"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 425,
+  "audience": "everyone",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:primr-cip",
+  "id": "fee:world:primr-cip",
+  "name": "PRIM&R CIP exam",
+  "notes": "One price for members and nonmembers since January 2025; paid when scheduling the exam.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:primr-faq"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 620,
+  "audience": "member",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:raps-rac-drugs",
+  "id": "fee:world:raps-rac-member",
+  "name": "RAPS RAC exam, member",
+  "notes": "2027 pricing ($605 in 2026). Same fee for RAC-Devices. Member rate needs membership confirmed before applying.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "locator": "Exam Fees",
+    "source": "source:world:raps-rac"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 780,
+  "audience": "nonmember",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:raps-rac-drugs",
+  "id": "fee:world:raps-rac-nonmember",
+  "name": "RAPS RAC exam, nonmember",
+  "notes": "2027 pricing ($760 in 2026).",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "locator": "Exam Fees",
+    "source": "source:world:raps-rac"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "member",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:scdm-ccda",
+  "id": "fee:world:scdm-ccda-member",
+  "name": "SCDM CCDA exam, member",
+  "notes": "High-income countries. Upper-middle income: $100; low and lower-middle income: $60.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccda"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "nonmember",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:scdm-ccda",
+  "id": "fee:world:scdm-ccda-nonmember",
+  "name": "SCDM CCDA exam, nonmember",
+  "notes": "High-income countries. Upper-middle income: $125; low and lower-middle income: $100.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccda"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "member",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:scdm-ccdm",
+  "id": "fee:world:scdm-ccdm-member",
+  "name": "SCDM CCDM exam, member",
+  "notes": "High-income countries. Upper-middle income: $200; low and lower-middle income: $125.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccdm-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "nonmember",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:scdm-ccdm",
+  "id": "fee:world:scdm-ccdm-nonmember",
+  "name": "SCDM CCDM exam, nonmember",
+  "notes": "High-income countries. Upper-middle income: $250; low and lower-middle income: $200.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccdm-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 510,
+  "audience": "member",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:socra-ccrp",
+  "id": "fee:world:socra-exam-member",
+  "name": "SOCRA CCRP exam, member",
+  "notes": "$395 exam plus the $115 computer-based testing fee in the US, Canada and Mexico ($175 elsewhere). Includes three years of SOCRA membership after passing. A three-year installment plan is available.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "locator": "Application Fee",
+    "source": "source:world:socra-handbook-dec-2026"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 565,
+  "audience": "nonmember",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:socra-ccrp",
+  "id": "fee:world:socra-exam-nonmember",
+  "name": "SOCRA CCRP exam, nonmember",
+  "notes": "$450 exam plus the $115 computer-based testing fee in the US, Canada and Mexico ($175 elsewhere). Retest: $275 plus testing fee.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "locator": "Application Fee",
+    "source": "source:world:socra-handbook-dec-2026"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
   "checked": "2026-12-03",
   "id": "organization:world:acrp",
   "kind": "certifying_body",
@@ -59,6 +417,51 @@
   ],
   "type": "organization",
   "url": "https://acrpnet.org"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "organization:world:primr",
+  "kind": "certifying_body",
+  "name": "PRIM&R (Public Responsibility in Medicine and Research)",
+  "place": "place:world",
+  "role": "Certifies IRB and human research protection professionals and runs research ethics education.",
+  "sources": [
+   {
+    "source": "source:world:primr-cip"
+   }
+  ],
+  "type": "organization",
+  "url": "https://primr.org"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "organization:world:raps",
+  "kind": "certifying_body",
+  "name": "Regulatory Affairs Professionals Society (RAPS)",
+  "place": "place:world",
+  "role": "Runs the Regulatory Affairs Certification and training for people who get drugs and devices approved.",
+  "sources": [
+   {
+    "source": "source:world:raps-rac"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.raps.org"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "organization:world:scdm",
+  "kind": "certifying_body",
+  "name": "Society for Clinical Data Management (SCDM)",
+  "place": "place:world",
+  "role": "Certifies clinical data managers and publishes the Good Clinical Data Management Practices.",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccdm-handbook"
+   }
+  ],
+  "type": "organization",
+  "url": "https://scdm.org"
  },
  {
   "checked": "2026-12-03",
@@ -76,41 +479,95 @@
   "url": "https://www.socra.org"
  },
  {
-  "about": [
-   "credential:world:acrp-ccrc",
-   "credential:world:socra-ccrp"
-  ],
-  "askOf": "ACRP and SOCRA",
   "checked": "2026-12-03",
-  "id": "question:world:certification-fees",
-  "name": "What do the ACRP and SOCRA exams cost now?",
-  "notes": "Fees vary by membership and registration window; read them off each body's application page before recording amounts.",
+  "conditions": "ACRP can grant one waiver of 1,500 hours, for example to applicants who hold an active ACRP certification; the CPI waiver also covers a doctorate. Internships and experience older than ten years don't count.",
+  "id": "requirement:world:acrp-experience",
+  "kind": "experience_hours",
+  "name": "3,000 hours of paid clinical research work (ACRP)",
   "place": "place:world",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
-    "source": "source:world:casrai-acrp-socra"
+    "source": "source:world:acrp-crc"
+   },
+   {
+    "source": "source:world:acrp-cp"
    }
   ],
-  "status": "open",
-  "type": "question"
+  "summary": "ACRP's CCRC, CCRA, CPI and ACRP-CP all need 3,000 hours of verifiable, paid work in human-subject research.",
+  "type": "requirement"
  },
  {
-  "about": [
-   "role:world:clinical-research-coordinator"
-  ],
-  "askOf": "U.S. Bureau of Labor Statistics",
   "checked": "2026-12-03",
-  "id": "question:world:crc-pay",
-  "name": "What do clinical research coordinators actually earn?",
-  "notes": "BLS publishes no wage for coordinators alone. O*NET borrows the figure for Natural Sciences Managers ($161,180 median), which overstates what entry-level coordinators earn, so it is not recorded as their pay.",
+  "id": "requirement:world:biostat-graduate",
+  "kind": "degree",
+  "name": "Master's or PhD in biostatistics or statistics",
   "place": "place:world",
   "sources": [
    {
-    "source": "source:world:onet-crc-wages"
+    "source": "source:world:bls-ooh-statisticians"
    }
   ],
-  "status": "open",
-  "type": "question"
+  "summary": "Statisticians typically need a master's degree; leading trial design and analysis usually takes a PhD.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:cdm-experience",
+  "kind": "experience_hours",
+  "name": "Clinical data management experience (SCDM)",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccdm-handbook"
+   }
+  ],
+  "summary": "For the CCDM: a bachelor's or higher plus two years full-time clinical data management work, an associate's degree plus three years, or four years with no degree. Part-time work counts at its full-time equivalent. The entry-level CCDA has no such experience bar.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:cert-exam-other",
+  "kind": "exam",
+  "name": "Pass the certification exam",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:raps-rac"
+   },
+   {
+    "source": "source:world:primr-faq"
+   },
+   {
+    "source": "source:world:scdm-ccdm-handbook"
+   }
+  ],
+  "summary": "Each certifying body runs its own exam, at a test center or remotely proctored.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:cra-path",
+  "kind": "position",
+  "name": "Move into monitoring",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:acrp-fees-2026"
+   }
+  ],
+  "summary": "Monitors usually start as coordinators or research nurses at a site, then join a sponsor or contract research organization as a clinical research associate.",
+  "supports": [
+   {
+    "label": "ACRP certifications",
+    "url": "https://acrpnet.org/certification/crc-certification",
+    "why": "The CCRA is the monitor certification"
+   }
+  ],
+  "type": "requirement"
  },
  {
   "checked": "2026-12-03",
@@ -244,6 +701,38 @@
  },
  {
   "checked": "2026-12-03",
+  "id": "requirement:world:irb-experience",
+  "kind": "experience_hours",
+  "name": "Two years of IRB or research protection work (PRIM&R)",
+  "place": "place:world",
+  "quantity": {
+   "unit": "months",
+   "value": 24
+  },
+  "sources": [
+   {
+    "source": "source:world:primr-cip-eligibility"
+   }
+  ],
+  "summary": "At least 24 months of full-time work running or staffing an IRB or human research protection program within the past seven years. Part-time work counts by percentage of effort; serving as an IRB member or as study staff dealing with an IRB does not count.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:lab-degree",
+  "kind": "degree",
+  "name": "Associate's or bachelor's in a lab science",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-biotech"
+   }
+  ],
+  "summary": "Biological technicians typically need a bachelor's in biology or a related field, with hands-on lab coursework.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
   "id": "requirement:world:neuroscience-phd",
   "kind": "degree",
   "name": "PhD in neuroscience or a related field",
@@ -304,6 +793,66 @@
     "why": "Research networks for early-career scientists"
    }
   ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:nursing-degree",
+  "kind": "degree",
+  "name": "Nursing degree and registered nurse license",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:nih-gcp-policy"
+   }
+  ],
+  "summary": "A nursing degree and a registered nurse license where you work. The license steps come from each place's nursing board as places are built.",
+  "supports": [
+   {
+    "library": "upep",
+    "why": "Psychedelic education program for nurses"
+   },
+   {
+    "library": "ciis",
+    "why": "Psychedelic therapy trainings open to nurses"
+   },
+   {
+    "library": "mma",
+    "why": "Psychedelic therapy trainings open to nurses"
+   },
+   {
+    "library": "mind",
+    "why": "Psychedelic therapy trainings open to nurses"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:public-health-graduate",
+  "kind": "degree",
+  "name": "Master's or PhD in public health or epidemiology",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-epidemiologists"
+   }
+  ],
+  "summary": "Epidemiologists typically need at least a master's, usually an MPH; leading studies usually takes a PhD.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:regulatory-experience",
+  "kind": "experience_hours",
+  "name": "Regulatory affairs experience (RAPS)",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:raps-eligibility"
+   }
+  ],
+  "summary": "A bachelor's degree plus three years of regulatory or regulatory-related work, a master's plus two, a doctorate plus one, or ten years without a degree. Quality assurance, quality control, approval-related clinical research and product project management count.",
   "type": "requirement"
  },
  {
@@ -453,6 +1002,20 @@
  },
  {
   "checked": "2026-12-03",
+  "id": "requirement:world:research-leadership",
+  "kind": "position",
+  "name": "Several years of research work, then leading teams",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:onet-nsm"
+   }
+  ],
+  "summary": "Program managers and center directors usually come up through research or coordinating roles and take on budgets, staff and operations.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
   "conditions": "Other countries have their own licences; those come in as each country's layer is built.",
   "id": "requirement:world:schedule-i-authority",
   "kind": "holds_credential",
@@ -566,6 +1129,115 @@
   "type": "requirement"
  },
  {
+  "checked": "2026-12-03",
+  "id": "requirement:world:socra-experience",
+  "kind": "experience_hours",
+  "name": "Clinical research experience (SOCRA)",
+  "place": "place:world",
+  "quantity": {
+   "unit": "hours",
+   "value": 3500
+  },
+  "sources": [
+   {
+    "source": "source:world:socra-eligibility"
+   },
+   {
+    "source": "source:world:socra-handbook-dec-2026"
+   }
+  ],
+  "summary": "Two years full time (or 3,500 hours part time) as a clinical research professional within the last five years, or one year full time (1,750 hours) in the last two years with a qualifying clinical research degree or certificate.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:stats-degree",
+  "kind": "degree",
+  "name": "Bachelor's in statistics, mathematics or a quantitative field",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-statisticians"
+   }
+  ],
+  "summary": "Statistics, mathematics, computer science or another quantitative degree, ideally with biology or health coursework.",
+  "type": "requirement"
+ },
+ {
+  "alsoIn": [
+   "pharmacology",
+   "industry"
+  ],
+  "checked": "2026-12-03",
+  "field": "research",
+  "id": "role:world:biostatistician",
+  "libraryOutcome": "researcher",
+  "name": "Biostatistician",
+  "place": "place:world",
+  "related": [
+   "role:world:clinical-data-manager",
+   "role:world:psychedelic-researcher"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-statisticians"
+   }
+  ],
+  "summary": "Designs how trials are measured and analyzes the results: sample sizes, randomization, statistical plans, and what the data can and can't show.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry"
+  ],
+  "checked": "2026-12-03",
+  "credentials": [
+   "credential:world:scdm-ccda",
+   "credential:world:scdm-ccdm"
+  ],
+  "field": "research",
+  "id": "role:world:clinical-data-manager",
+  "libraryOutcome": "coordinator",
+  "name": "Clinical data manager",
+  "place": "place:world",
+  "related": [
+   "role:world:biostatistician"
+  ],
+  "sources": [
+   {
+    "source": "source:world:scdm-ccdm-handbook"
+   }
+  ],
+  "summary": "Builds and runs the systems that capture trial data, cleans and checks it, and gets it ready for analysis and regulators.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry",
+   "pharmacology"
+  ],
+  "checked": "2026-12-03",
+  "credentials": [
+   "credential:world:acrp-ccra",
+   "credential:world:socra-ccrp"
+  ],
+  "field": "research",
+  "id": "role:world:clinical-research-associate",
+  "libraryOutcome": "coordinator",
+  "name": "Clinical research associate (monitor)",
+  "place": "place:world",
+  "related": [
+   "role:world:clinical-research-coordinator"
+  ],
+  "sources": [
+   {
+    "source": "source:world:acrp-fees-2026"
+   }
+  ],
+  "summary": "Travels to or remotely checks trial sites for a sponsor or contract research organization, making sure data and procedures meet the protocol and regulations.",
+  "type": "role"
+ },
+ {
   "alsoIn": [
    "clinical"
   ],
@@ -575,7 +1247,8 @@
   },
   "credentials": [
    "credential:world:acrp-ccrc",
-   "credential:world:socra-ccrp"
+   "credential:world:socra-ccrp",
+   "credential:world:acrp-cp"
   ],
   "field": "research",
   "id": "role:world:clinical-research-coordinator",
@@ -583,7 +1256,11 @@
   "name": "Clinical research coordinator",
   "place": "place:world",
   "related": [
-   "role:world:psychedelic-researcher"
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-associate",
+   "role:world:clinical-data-manager",
+   "role:world:clinical-research-nurse",
+   "role:world:irb-professional"
   ],
   "sources": [
    {
@@ -591,6 +1268,56 @@
    }
   ],
   "summary": "Runs the day-to-day of a study at a site: screening and scheduling participants, keeping records, and making sure the protocol and regulations are followed. One of the most common ways into psychedelic research with a bachelor's degree.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical"
+  ],
+  "checked": "2026-12-03",
+  "credentials": [
+   "credential:world:socra-ccrp",
+   "credential:world:acrp-ccrc"
+  ],
+  "field": "research",
+  "id": "role:world:clinical-research-nurse",
+  "libraryOutcome": "nurse",
+  "licensed": true,
+  "name": "Clinical research nurse",
+  "place": "place:world",
+  "related": [
+   "role:world:clinical-research-coordinator"
+  ],
+  "sources": [
+   {
+    "source": "source:world:nih-gcp-policy"
+   }
+  ],
+  "summary": "A registered nurse on a study team: screening and caring for participants, giving study drugs, monitoring safety. In psychedelic trials, nurses often sit with participants during dosing sessions.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "law-policy"
+  ],
+  "checked": "2026-12-03",
+  "credentials": [
+   "credential:world:primr-cip"
+  ],
+  "field": "research",
+  "id": "role:world:irb-professional",
+  "libraryOutcome": "researcher",
+  "name": "Research ethics and IRB professional",
+  "place": "place:world",
+  "related": [
+   "role:world:clinical-research-coordinator"
+  ],
+  "sources": [
+   {
+    "source": "source:world:primr-cip-eligibility"
+   }
+  ],
+  "summary": "Runs or staffs the boards that review and oversee research with people, checking consent, risk and participant protections. Psychedelic studies bring particular questions on consent, vulnerability and session conduct.",
   "type": "role"
  },
  {
@@ -636,7 +1363,8 @@
    "soc": "19-1042"
   },
   "credentials": [
-   "credential:us:dea-schedule-i-researcher"
+   "credential:us:dea-schedule-i-researcher",
+   "credential:world:acrp-cpi"
   ],
   "field": "research",
   "id": "role:world:psychedelic-researcher",
@@ -647,7 +1375,10 @@
   "related": [
    "role:world:clinical-research-coordinator",
    "role:world:psychedelic-neuroscientist",
-   "role:world:psychedelic-social-scientist"
+   "role:world:psychedelic-social-scientist",
+   "role:world:clinical-research-associate",
+   "role:world:research-program-manager",
+   "role:world:regulatory-affairs-specialist"
   ],
   "sources": [
    {
@@ -689,8 +1420,138 @@
   "type": "role"
  },
  {
+  "alsoIn": [
+   "harm-reduction",
+   "law-policy"
+  ],
+  "checked": "2026-12-03",
+  "codes": {
+   "soc": "19-1041"
+  },
+  "field": "research",
+  "id": "role:world:public-health-researcher",
+  "libraryOutcome": "harm",
+  "name": "Public health and epidemiology researcher",
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-social-scientist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-epidemiologists"
+   }
+  ],
+  "summary": "Studies psychedelic use across populations: who uses what, harms and benefits, and the effects of laws such as Oregon's and Colorado's programs.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "pharmacology",
+   "law-policy",
+   "industry"
+  ],
+  "checked": "2026-12-03",
+  "credentials": [
+   "credential:world:raps-rac-drugs"
+  ],
+  "field": "research",
+  "id": "role:world:regulatory-affairs-specialist",
+  "libraryOutcome": "drugdev",
+  "name": "Regulatory affairs specialist",
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-researcher"
+  ],
+  "sources": [
+   {
+    "source": "source:world:raps-eligibility"
+   }
+  ],
+  "summary": "Guides a drug through regulators: planning submissions, writing applications, and keeping studies and products compliant. Central to getting any psychedelic medicine approved.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry"
+  ],
+  "checked": "2026-12-03",
+  "codes": {
+   "onet": "11-9121.00"
+  },
+  "field": "research",
+  "id": "role:world:research-program-manager",
+  "libraryOutcome": "coordinator",
+  "name": "Research program manager or center director",
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-coordinator"
+  ],
+  "sources": [
+   {
+    "source": "source:world:onet-nsm"
+   }
+  ],
+  "summary": "Runs the operations of a research center or program: staff, budgets, studies, partnerships and compliance.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "pharmacology"
+  ],
+  "checked": "2026-12-03",
+  "field": "research",
+  "id": "role:world:research-technician",
+  "libraryOutcome": "neuro",
+  "name": "Research technician",
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-neuroscientist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-biotech"
+   }
+  ],
+  "summary": "Runs experiments and keeps a lab going: preparing samples, running assays and imaging, recording data. A common first job in psychedelic neuroscience and pharmacology labs.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:world:acrp-ccra",
+  "fees": [
+   "fee:world:acrp-exam-member",
+   "fee:world:acrp-exam-nonmember"
+  ],
+  "id": "route:world:acrp-ccra",
+  "kind": "original",
+  "name": "ACRP CCRA certification",
+  "place": "place:world",
+  "role": "role:world:clinical-research-associate",
+  "sources": [
+   {
+    "source": "source:world:acrp-fees-2026"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:acrp-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-03",
   "credential": "credential:world:acrp-ccrc",
+  "fees": [
+   "fee:world:acrp-exam-member",
+   "fee:world:acrp-exam-nonmember"
+  ],
   "id": "route:world:acrp-ccrc",
   "kind": "original",
   "name": "ACRP CCRC certification",
@@ -704,11 +1565,97 @@
   "steps": [
    {
     "order": 1,
-    "requirement": "requirement:world:crc-experience"
+    "requirement": "requirement:world:acrp-experience"
    },
    {
     "order": 2,
     "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:world:acrp-cp",
+  "fees": [
+   "fee:world:acrp-exam-member",
+   "fee:world:acrp-exam-nonmember"
+  ],
+  "id": "route:world:acrp-cp",
+  "kind": "original",
+  "name": "ACRP-CP certification",
+  "place": "place:world",
+  "role": "role:world:clinical-research-coordinator",
+  "sources": [
+   {
+    "source": "source:world:acrp-cp-2026"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:acrp-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:world:acrp-cpi",
+  "fees": [
+   "fee:world:acrp-exam-member",
+   "fee:world:acrp-exam-nonmember"
+  ],
+  "id": "route:world:acrp-cpi",
+  "kind": "original",
+  "name": "ACRP CPI certification",
+  "place": "place:world",
+  "role": "role:world:psychedelic-researcher",
+  "sources": [
+   {
+    "source": "source:world:acrp-cpi"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:acrp-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:biostatistician-typical",
+  "kind": "typical",
+  "name": "Typical road to biostatistics",
+  "place": "place:world",
+  "role": "role:world:biostatistician",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-statisticians"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:stats-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:biostat-graduate"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:gcp-training"
    }
   ],
   "type": "route"
@@ -756,6 +1703,117 @@
  },
  {
   "checked": "2026-12-03",
+  "id": "route:world:cra-typical",
+  "kind": "typical",
+  "name": "Typical road to monitoring",
+  "place": "place:world",
+  "role": "role:world:clinical-research-associate",
+  "sources": [
+   {
+    "source": "source:world:acrp-fees-2026"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:gcp-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:cra-path"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:acrp-experience"
+   },
+   {
+    "optional": true,
+    "order": 5,
+    "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:data-manager-typical",
+  "kind": "typical",
+  "name": "Typical road to clinical data management",
+  "place": "place:world",
+  "role": "role:world:clinical-data-manager",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccdm-handbook"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:cdm-experience"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:cert-exam-other"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "fees": [
+   "fee:world:primr-cip"
+  ],
+  "id": "route:world:irb-typical",
+  "kind": "typical",
+  "name": "Typical road to research ethics and IRB work",
+  "place": "place:world",
+  "role": "role:world:irb-professional",
+  "sources": [
+   {
+    "source": "source:world:primr-cip-eligibility"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:gcp-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:irb-experience"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:cert-exam-other"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
   "id": "route:world:neuroscientist-typical",
   "kind": "typical",
   "name": "Typical road to psychedelic neuroscience",
@@ -788,6 +1846,227 @@
     "optional": true,
     "order": 5,
     "requirement": "requirement:world:schedule-i-authority"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:world:primr-cip",
+  "fees": [
+   "fee:world:primr-cip"
+  ],
+  "id": "route:world:primr-cip",
+  "kind": "original",
+  "name": "PRIM&R CIP certification",
+  "place": "place:world",
+  "role": "role:world:irb-professional",
+  "sources": [
+   {
+    "source": "source:world:primr-cip-eligibility"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:irb-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:cert-exam-other"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:program-manager-typical",
+  "kind": "typical",
+  "name": "Typical road to running a research program",
+  "place": "place:world",
+  "role": "role:world:research-program-manager",
+  "sources": [
+   {
+    "source": "source:world:onet-nsm"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:crc-experience"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:research-leadership"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:public-health-typical",
+  "kind": "typical",
+  "name": "Typical road to public health research on psychedelics",
+  "place": "place:world",
+  "role": "role:world:public-health-researcher",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-epidemiologists"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:public-health-graduate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:research-fellowship"
+   }
+  ],
+  "supports": [
+   {
+    "library": "uw-ntap",
+    "why": "Addiction research and harm reduction settings that work with population data"
+   },
+   {
+    "library": "dancesafe",
+    "why": "Addiction research and harm reduction settings that work with population data"
+   },
+   {
+    "library": "fireside",
+    "why": "Addiction research and harm reduction settings that work with population data"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:world:raps-rac-drugs",
+  "fees": [
+   "fee:world:raps-rac-member",
+   "fee:world:raps-rac-nonmember"
+  ],
+  "id": "route:world:raps-rac",
+  "kind": "original",
+  "name": "RAPS RAC certification",
+  "place": "place:world",
+  "role": "role:world:regulatory-affairs-specialist",
+  "sources": [
+   {
+    "source": "source:world:raps-eligibility"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:regulatory-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:cert-exam-other"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:regulatory-typical",
+  "kind": "typical",
+  "name": "Typical road to regulatory affairs",
+  "place": "place:world",
+  "role": "role:world:regulatory-affairs-specialist",
+  "sources": [
+   {
+    "source": "source:world:raps-eligibility"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:regulatory-experience"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:cert-exam-other"
+   }
+  ],
+  "supports": [
+   {
+    "library": "uwm",
+    "why": "Graduate training in psychoactive pharmaceutical investigation, including regulatory science"
+   },
+   {
+    "library": "uwm-capstone",
+    "why": "Graduate training in psychoactive pharmaceutical investigation, including regulatory science"
+   },
+   {
+    "library": "poplar",
+    "why": "Psychedelics law and regulation research"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:research-nurse-typical",
+  "kind": "typical",
+  "name": "Typical road to clinical research nursing",
+  "place": "place:world",
+  "role": "role:world:clinical-research-nurse",
+  "sources": [
+   {
+    "source": "source:world:nih-gcp-policy"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:gcp-training"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:socra-experience"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:crc-exam"
    }
   ],
   "type": "route"
@@ -877,6 +2156,60 @@
  },
  {
   "checked": "2026-12-03",
+  "credential": "credential:world:scdm-ccda",
+  "fees": [
+   "fee:world:scdm-ccda-member",
+   "fee:world:scdm-ccda-nonmember"
+  ],
+  "id": "route:world:scdm-ccda",
+  "kind": "original",
+  "name": "SCDM CCDA certification",
+  "place": "place:world",
+  "role": "role:world:clinical-data-manager",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccda"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:cert-exam-other"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:world:scdm-ccdm",
+  "fees": [
+   "fee:world:scdm-ccdm-member",
+   "fee:world:scdm-ccdm-nonmember"
+  ],
+  "id": "route:world:scdm-ccdm",
+  "kind": "original",
+  "name": "SCDM CCDM certification",
+  "place": "place:world",
+  "role": "role:world:clinical-data-manager",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccdm-handbook"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:cdm-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:cert-exam-other"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
   "id": "route:world:social-scientist-typical",
   "kind": "typical",
   "name": "Typical road to social science research on psychedelics",
@@ -907,6 +2240,10 @@
  {
   "checked": "2026-12-03",
   "credential": "credential:world:socra-ccrp",
+  "fees": [
+   "fee:world:socra-exam-member",
+   "fee:world:socra-exam-nonmember"
+  ],
   "id": "route:world:socra-ccrp",
   "kind": "original",
   "name": "SOCRA CCRP certification",
@@ -920,11 +2257,35 @@
   "steps": [
    {
     "order": 1,
-    "requirement": "requirement:world:crc-experience"
+    "requirement": "requirement:world:socra-experience"
    },
    {
     "order": 2,
     "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:technician-typical",
+  "kind": "typical",
+  "name": "Typical road to research technician",
+  "place": "place:world",
+  "role": "role:world:research-technician",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-biotech"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:lab-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
    }
   ],
   "type": "route"
@@ -941,6 +2302,28 @@
   "url": "https://acrpnet.org/certification/acrp-cp-certification/"
  },
  {
+  "id": "source:world:acrp-cp-2026",
+  "kind": "fee_schedule",
+  "name": "ACRP: The ACRP Certified Professional (ACRP-CP), Requirements, Cost and Renewal 2026",
+  "place": "place:world",
+  "publisher": "organization:world:acrp",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://careers.acrpnet.org/career-resources/on-the-job-3/the-acrp-certified-professional-acrp-cp-requirements-cost-and-renewal-2026-92"
+ },
+ {
+  "id": "source:world:acrp-cpi",
+  "kind": "agency_page",
+  "name": "ACRP: Principal Investigator Certification (CPI)",
+  "place": "place:world",
+  "publisher": "organization:world:acrp",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://acrpnet.org/certification/pi-certification"
+ },
+ {
   "id": "source:world:acrp-crc",
   "kind": "agency_page",
   "name": "ACRP: Clinical Research Coordinator Certification (CCRC)",
@@ -950,6 +2333,18 @@
   "tier": "primary",
   "type": "source",
   "url": "https://acrpnet.org/certification/crc-certification"
+ },
+ {
+  "id": "source:world:acrp-fees-2026",
+  "kind": "fee_schedule",
+  "name": "ACRP: The Certified Clinical Research Coordinator (CCRC), Requirements and Cost 2026",
+  "notes": "ACRP states the same fee table applies to CCRC, CCRA, CPI and ACRP-CP.",
+  "place": "place:world",
+  "publisher": "organization:world:acrp",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://careers.acrpnet.org/career-resources/on-the-job-3/the-certified-clinical-research-coordinator-ccrc-requirements-cost-and-renewal-2026-89"
  },
  {
   "id": "source:world:acrp-handbook",
@@ -964,6 +2359,28 @@
   "version": "2024"
  },
  {
+  "id": "source:world:bls-ooh-biotech",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Biological Technicians",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/life-physical-and-social-science/biological-technicians.htm"
+ },
+ {
+  "id": "source:world:bls-ooh-epidemiologists",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Epidemiologists",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/life-physical-and-social-science/epidemiologists.htm"
+ },
+ {
   "id": "source:world:bls-ooh-medsci",
   "kind": "dataset",
   "name": "BLS Occupational Outlook Handbook: Medical Scientists",
@@ -973,6 +2390,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm"
+ },
+ {
+  "id": "source:world:bls-ooh-statisticians",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Mathematicians and Statisticians",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm"
  },
  {
   "id": "source:world:casrai-acrp-socra",
@@ -1020,15 +2448,104 @@
   "url": "https://www.onetonline.org/link/details/11-9121.01"
  },
  {
-  "id": "source:world:onet-crc-wages",
+  "id": "source:world:onet-nsm",
   "kind": "dataset",
-  "name": "O*NET OnLine: National wages for 11-9121.01 (borrowed from Natural Sciences Managers)",
+  "name": "O*NET OnLine: 11-9121.00 Natural Sciences Managers",
   "place": "place:world",
   "publisher": "U.S. Department of Labor, O*NET",
   "retrieved": "2026-12-03",
   "tier": "primary",
   "type": "source",
-  "url": "https://www.onetonline.org/link/localwages/11-9121.01"
+  "url": "https://www.onetonline.org/link/details/11-9121.00"
+ },
+ {
+  "id": "source:world:primr-cip",
+  "kind": "agency_page",
+  "name": "PRIM&R: CIP credential",
+  "place": "place:world",
+  "publisher": "organization:world:primr",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://primr.org/cip/"
+ },
+ {
+  "id": "source:world:primr-cip-eligibility",
+  "kind": "agency_page",
+  "name": "PRIM&R: Certified IRB Professional eligibility",
+  "place": "place:world",
+  "publisher": "organization:world:primr",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://primr.org/cip/cip-eligibility"
+ },
+ {
+  "id": "source:world:primr-faq",
+  "kind": "agency_page",
+  "name": "PRIM&R: CIP and CPIA Exam FAQs",
+  "place": "place:world",
+  "publisher": "organization:world:primr",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://primr.org/cip-cpia-exam-faqs/"
+ },
+ {
+  "id": "source:world:raps-eligibility",
+  "kind": "agency_page",
+  "name": "RAPS: RAC eligibility",
+  "place": "place:world",
+  "publisher": "organization:world:raps",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.raps.org/rac/rac-eligibility"
+ },
+ {
+  "id": "source:world:raps-rac",
+  "kind": "fee_schedule",
+  "name": "RAPS: Regulatory Affairs Certification (RAC), fees",
+  "place": "place:world",
+  "publisher": "organization:world:raps",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.raps.org/rac/apply-for-the-rac.aspx"
+ },
+ {
+  "id": "source:world:scdm-ccda",
+  "kind": "fee_schedule",
+  "name": "SCDM: Certified Clinical Data Associate (CCDA) program",
+  "place": "place:world",
+  "publisher": "organization:world:scdm",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://scdm.org/?p=2917"
+ },
+ {
+  "id": "source:world:scdm-ccdm-fees",
+  "kind": "fee_schedule",
+  "name": "SCDM: CCDM certification (fee table)",
+  "place": "place:world",
+  "publisher": "organization:world:scdm",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://scdm.org/?p=539"
+ },
+ {
+  "id": "source:world:scdm-ccdm-handbook",
+  "kind": "handbook",
+  "name": "SCDM CCDM Certification Handbook 2026",
+  "place": "place:world",
+  "publisher": "organization:world:scdm",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://scdm.org/wp-content/uploads/2026/07/SCDM-CCDM-certification-handbook-26.pdf",
+  "version": "2026"
  },
  {
   "id": "source:world:socra-eligibility",
@@ -1052,6 +2569,18 @@
   "type": "source",
   "url": "https://www.socra.org/assets/Uploads/SOCRA-CCRP-Candidate-Handbook-2026.pdf",
   "version": "2026"
+ },
+ {
+  "id": "source:world:socra-handbook-dec-2026",
+  "kind": "handbook",
+  "name": "SOCRA CCRP Candidate Handbook (December 2026)",
+  "place": "place:world",
+  "publisher": "organization:world:socra",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://socra.org/wp-content/uploads/2026/12/CCRP-Candidate-Handbook-2026-dec.pdf",
+  "version": "December 2026"
  },
  {
   "id": "source:world:socra-quick-facts",

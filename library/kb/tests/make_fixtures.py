@@ -80,8 +80,6 @@ VALID = {
         fee,
         rec("standard:zz-test:ethics", name="Test Code of Ethics", kind="ethics_code", publisher="organization:zz:exam-co",
             binding=True, appliesTo=["credential:zz-test:lc"]),
-        rec("labor:zz-test:lc-median", name="Counselor median wage", codes={"soc": "21-1018"}, measure="median_wage", value=60000,
-            unit="per_year", currency="USD", period="May 2025", nextRelease="2027-04-01"),
         rec("route:zz-test:researcher-typical", name="Typical road into research", role="role:world:researcher", kind="typical",
             steps=[{"requirement": "requirement:zz-test:degree", "order": 1}],
             supports=[{"url": "https://example.org/fellowship", "label": "A fellowship", "why": "Funds the first research year"}]),

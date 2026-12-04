@@ -321,9 +321,7 @@ def upkeep(records, by_id, recheck, today):
         checked = parse_date(stamp)
         if checked and checked > today:
             warnings.append(f"{rid}: checked date {checked} is in the future")
-        if rtype == "labor" and rec.get("nextRelease"):
-            when = parse_date(rec["nextRelease"])
-        elif checked:
+        if checked:
             when = checked + dt.timedelta(days=cycle_days(rec, recheck))
         else:
             when = None

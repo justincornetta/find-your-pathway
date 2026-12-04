@@ -23,7 +23,7 @@ library/kb/
 
 Each folder holds what is true at that level, and the folders nest the way the law does. Federal rules sit in `records/us/`; New Jersey's own rules sit in `records/us/nj/`; a city would sit one level further down. A breakdown for someone in New Jersey reads down the chain, federal first, then state, so each level only holds what it adds. Other countries follow the same pattern (`records/au/`, `records/gb/eng/`), and the checker refuses a record filed in the wrong folder.
 
-## The 14 record types
+## The 13 record types
 
 | Type | What it is | Example id |
 |---|---|---|
@@ -38,7 +38,6 @@ Each folder holds what is true at that level, and the folders nest the way the l
 | rule | Statute, regulation, guidance, scheduling decision or court decision, with status (in force, proposed, adopted pending, repealed) | `rule:us:csa-schedule-i` |
 | standard | Ethics code, competency framework or curriculum standard | `standard:us:naadac-ethics` |
 | organization | Professional association, certifying body, exam vendor, training program | `organization:us:naadac` |
-| labor | One labor-market figure for an occupation code and place | `labor:us-nj:counselor-median-wage` |
 | question | Something the sources leave unclear, and who can answer it | `question:us-co:training-reciprocity` |
 | role | A destination a member is working toward, licensed or not (researcher, coordinator, attorney, facilitator), tagged by field | `role:world:clinical-research-coordinator` |
 
@@ -60,7 +59,7 @@ Every source record is tagged with a tier: `primary` (the issuer, legislature or
 
 The map for filling regions in. Research done Dec 2, 2026; each entry is confirmed when its region is built.
 
-**United States, federal.** The Controlled Substances Act and DEA scheduling, which every state layer sits under (each compound's current schedule is confirmed when the US layer is built); FDA for research and approvals; BLS (Occupational Employment and Wage Statistics, Employment Projections) for labor figures by SOC code; O\*NET for occupation codes; CareerOneStop's License Finder for finding which state agency issues what.
+**United States, federal.** The Controlled Substances Act and DEA scheduling, which every state layer sits under (each compound's current schedule is confirmed when the US layer is built); FDA for research and approvals; O\*NET and BLS occupation descriptions for what each role involves (pay and job-market figures are deliberately left out: breakdowns show the road, not job listings or wages); CareerOneStop's License Finder for finding which state agency issues what.
 
 **United States, state level.** For each licensed role: the statute (legislature site), the administrative code chapter (the agency's own PDF or the state register), register notices for amendments and readoptions, the board or committee page, the fee schedule, the forms, and the public license lookup. Issuers can nest (a committee under a board), and rules carry expiry dates where the state readopts on a cycle.
 
@@ -84,7 +83,6 @@ From the concept doc's upkeep table, encoded in `recheck.json`:
 | Fees, exams, and application requirements | 3 months |
 | Credentials, other requirements, routes, rules, issuers | 12 months, and whenever a rule change is announced |
 | Organizations and standards | 6 months |
-| Labor figures | on the agency's next release (`nextRelease`) |
 
 A rule with status `proposed` or `adopted_pending` puts every record it `governs` on the due list until the change lands.
 

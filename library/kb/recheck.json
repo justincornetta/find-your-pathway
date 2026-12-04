@@ -1,12 +1,11 @@
 {
- "_about": "Default re-check cycles, in days, from the Sourcing and upkeep table in the Pathway Breakdown Engine concept doc. A record's own recheckDays overrides these. Labor records are due on their nextRelease date.",
+ "_about": "Default re-check cycles, in days, from the Sourcing and upkeep table in the Pathway Breakdown Engine concept doc. A record's own recheckDays overrides these.",
  "announcedChange": "Any rule with status proposed or adopted_pending puts every record it governs on the watch list until the change lands.",
  "days": {
   "credential": 365,
   "exam": 90,
   "fee": 90,
   "issuer": 365,
-  "labor": 365,
   "organization": 180,
   "psychedelic": 30,
   "question": 90,

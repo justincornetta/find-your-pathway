@@ -38,9 +38,6 @@
    "$ref": "#/$defs/organization"
   },
   {
-   "$ref": "#/$defs/labor"
-  },
-  {
    "$ref": "#/$defs/question"
   },
   {
@@ -186,7 +183,7 @@
   },
   "codes": {
    "type": "object",
-   "description": "Occupation codes that tie a credential or labor figure to national and international classifications.",
+   "description": "Occupation codes that tie a credential or role to national and international classifications.",
    "additionalProperties": false,
    "properties": {
     "soc": {
@@ -711,6 +708,15 @@
     },
     "effective": {
      "$ref": "#/$defs/date"
+    },
+    "audience": {
+     "enum": [
+      "everyone",
+      "member",
+      "nonmember",
+      "reduced"
+     ],
+     "description": "Who pays this amount. Certifying bodies often charge members and nonmembers differently; record one fee per audience."
     }
    },
    "required": [
@@ -907,62 +913,6 @@
    "required": [
     "kind",
     "url"
-   ]
-  },
-  "labor": {
-   "allOf": [
-    {
-     "$ref": "#/$defs/base"
-    }
-   ],
-   "properties": {
-    "type": {
-     "const": "labor"
-    },
-    "codes": {
-     "$ref": "#/$defs/codes"
-    },
-    "measure": {
-     "enum": [
-      "median_wage",
-      "mean_wage",
-      "wage_p10",
-      "wage_p90",
-      "employment",
-      "projected_growth_pct",
-      "annual_openings"
-     ]
-    },
-    "value": {
-     "type": "number"
-    },
-    "unit": {
-     "enum": [
-      "per_year",
-      "per_hour",
-      "jobs",
-      "percent"
-     ]
-    },
-    "currency": {
-     "type": "string",
-     "pattern": "^[A-Z]{3}$"
-    },
-    "period": {
-     "type": "string",
-     "description": "Reference period as the agency states it, for example May 2025 or 2024-2034."
-    },
-    "nextRelease": {
-     "$ref": "#/$defs/date",
-     "description": "When the agency is due to publish the next figures. The record is due for re-check on this date."
-    }
-   },
-   "required": [
-    "codes",
-    "measure",
-    "value",
-    "unit",
-    "period"
    ]
   },
   "question": {
