@@ -1,0 +1,157 @@
+[
+ {
+  "id": "source:us-al:abec-lpc-app",
+  "kind": "form",
+  "name": "ABEC: LPC initial license application (from ALC), revised May 2026",
+  "place": "place:us-al",
+  "publisher": "Alabama Board of Examiners in Counseling",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://abec.alabama.gov/wp-content/uploads/2026/05/LPC-from-ALC-Initial-License-Application-2026.pdf"
+ },
+ {
+  "id": "source:us-al:abep-faq",
+  "kind": "agency_page",
+  "name": "Alabama Board of Examiners in Psychology: FAQ",
+  "place": "place:us-al",
+  "publisher": "Alabama Board of Examiners in Psychology",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychology.alabama.gov/resources/frequently-asked-questions/"
+ },
+ {
+  "id": "source:us-al:al-sb321",
+  "kind": "agency_page",
+  "name": "AL SB321 (2026), status",
+  "place": "place:us-al",
+  "publisher": "LegiScan",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://legiscan.com/AL/bill/SB321/2026"
+ },
+ {
+  "id": "source:us-al:ala-255-x-3",
+  "kind": "regulation",
+  "name": "Ala. Admin. Code ch. 255-X-3, Qualifications for LPC and ALC",
+  "place": "place:us-al",
+  "publisher": "Alabama Legislative Services Agency",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://admincode.legislature.state.al.us/api/chapter/255-X-3"
+ },
+ {
+  "id": "source:us-al:ala-536-x-2-02",
+  "kind": "regulation",
+  "name": "Ala. Admin. Code r. 536-X-2-.02, Requirements for licensure as an LMFT",
+  "place": "place:us-al",
+  "publisher": "Alabama Board of Examiners in Marriage and Family Therapy (via Cornell LII)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-536-X-2-.02"
+ },
+ {
+  "id": "source:us-al:ala-540-x-8-06",
+  "kind": "regulation",
+  "name": "Ala. Admin. Code r. 540-X-8-.06, Authorization for practice as a CRNP",
+  "place": "place:us-al",
+  "publisher": "Alabama Board of Medical Examiners (via Cornell LII)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-540-X-8-.06"
+ },
+ {
+  "id": "source:us-al:ala-580-2-20-03",
+  "kind": "regulation",
+  "name": "Ala. Admin. Code r. 580-2-20-.03, ADMH provider personnel (counselor credentials)",
+  "place": "place:us-al",
+  "publisher": "Alabama Department of Mental Health (via Cornell LII)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-580-2-20-.03"
+ },
+ {
+  "id": "source:us-al:ala-850-x-2-02",
+  "kind": "regulation",
+  "name": "Ala. Admin. Code r. 850-X-2-.02, Classification of social workers",
+  "place": "place:us-al",
+  "publisher": "Alabama Legislative Services Agency",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://admincode.legislature.state.al.us/api/rule/850-X-2-.02"
+ },
+ {
+  "id": "source:us-al:ala-850-x-3",
+  "kind": "regulation",
+  "name": "Ala. Admin. Code ch. 850-X-3, Social work supervision",
+  "place": "place:us-al",
+  "publisher": "Alabama Legislative Services Agency",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://admincode.legislature.state.al.us/api/chapter/850-X-3"
+ },
+ {
+  "id": "source:us-al:albme-annual-2023",
+  "kind": "agency_page",
+  "name": "ALBME and Medical Licensure Commission 2023 annual report",
+  "place": "place:us-al",
+  "publisher": "Alabama Board of Medical Examiners",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.albme.gov/uploads/pdfs/ANNUAL_REPORT_Booklet.pdf"
+ },
+ {
+  "id": "source:us-al:albme-commencement",
+  "kind": "form",
+  "name": "ALBME: Commencement of Collaborative Practice form",
+  "place": "place:us-al",
+  "publisher": "Alabama Board of Medical Examiners",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.albme.gov/uploads/forms/collpraccommform.pdf"
+ },
+ {
+  "id": "source:us-al:albme-crnp",
+  "kind": "agency_page",
+  "name": "ALBME: CRNP and CNM collaborative practice",
+  "place": "place:us-al",
+  "publisher": "Alabama Board of Medical Examiners",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://albme.gov/licensing/crnp-cnm"
+ },
+ {
+  "id": "source:us-al:copeland-al",
+  "kind": "agency_page",
+  "name": "Copeland Center: Alabama peer certification",
+  "place": "place:us-al",
+  "publisher": "Copeland Center",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://copelandcenter.com/content/alabama"
+ },
+ {
+  "id": "source:us-al:triad-al",
+  "kind": "agency_page",
+  "name": "Triad: Alabama licensure pathways",
+  "notes": "Summary noting Alabama's oral psychology exam and that addiction counseling is a private-association certification.",
+  "place": "place:us-al",
+  "publisher": "Triad",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.triadhq.com/path-to-licensure/alabama-pathways"
+ }
+]

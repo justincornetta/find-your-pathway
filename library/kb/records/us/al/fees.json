@@ -1,0 +1,40 @@
+[
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:crnp",
+  "id": "fee:us-al:collab-commencement",
+  "name": "Commencement of Collaborative Practice (paid by the physician)",
+  "notes": "Paid to the Board of Medical Examiners by the collaborating physician.",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:albme-commencement"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:lpc",
+  "id": "fee:us-al:lpc-application",
+  "name": "LPC application",
+  "notes": "Non-refundable; license fee billed after board approval.",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:abec-lpc-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]
