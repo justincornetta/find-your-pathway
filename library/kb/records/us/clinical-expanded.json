@@ -240,19 +240,19 @@
   "type": "fee"
  },
  {
-  "amount": 370,
+  "amount": 389,
   "audience": "everyone",
   "checked": "2026-12-04",
   "currency": "USD",
   "for": "exam:us:amftrb",
   "id": "fee:us:amftrb",
   "name": "MFT National Examination fee",
-  "notes": "Paid to the exam vendor; your state board's own application fee is separate. Confirm in the candidate handbook.",
+  "notes": "Non-refundable; includes a $75 administrative fee. Rescheduling within the window $60 (paid to Prometric); moving to a new window $199. Your state board's own application fee is separate.",
   "per": "attempt",
   "place": "place:us",
   "sources": [
    {
-    "source": "source:us:amftrb-fee-guide"
+    "source": "source:us:amftrb-handbook"
    }
   ],
   "stage": "exam",
@@ -265,13 +265,32 @@
   "currency": "USD",
   "for": "exam:us:atcbe",
   "id": "fee:us:atcbe-bc",
-  "name": "ATCBE for board certification",
-  "notes": "$325 when taken for state licensure. Confirm on atcb.org/fees.",
+  "name": "ATR-BC application (includes the ATCBE)",
+  "notes": "ATR-BC then recertifies every five years for $100.",
   "per": "attempt",
   "place": "place:us",
   "sources": [
    {
-    "source": "source:us:atcb-fee-guide"
+    "source": "source:us:atcb-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 350,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:atcbe",
+  "id": "fee:us:atcbe-licensure",
+  "name": "ATCBE for state licensure",
+  "notes": "For licensure in Kentucky, Maryland, New Jersey, New Mexico, New York and Washington DC.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:atcb-fees"
    }
   ],
   "stage": "exam",
@@ -297,19 +316,19 @@
   "type": "fee"
  },
  {
-  "amount": 555,
+  "amount": 540,
   "audience": "everyone",
   "checked": "2026-12-04",
   "currency": "USD",
   "for": "exam:us:nbcot-otr",
   "id": "fee:us:nbcot",
-  "name": "NBCOT OTR exam fee",
-  "notes": "Confirm on NBCOT.",
+  "name": "NBCOT exam, online initial application",
+  "notes": "Paper application $595. Retakes: $430 online, $485 paper. Certification renewal $65 online, $75 paper.",
   "per": "attempt",
   "place": "place:us",
   "sources": [
    {
-    "source": "source:us:nbcot-fee-guide"
+    "source": "source:us:nbcot-fees"
    }
   ],
   "stage": "exam",
@@ -335,6 +354,25 @@
   "type": "fee"
  },
  {
+  "amount": 235,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:ncprss",
+  "id": "fee:us:ncprss",
+  "name": "NCPRSS credential application",
+  "notes": "Non-refundable; testing is a separate fee.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:world:ncprss-guide"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
   "amount": 550,
   "audience": "everyone",
   "checked": "2026-12-04",
@@ -342,12 +380,12 @@
   "for": "exam:us:pance",
   "id": "fee:us:pance",
   "name": "PANCE exam fee",
-  "notes": "Confirm on NCCPA's application.",
+  "notes": "Paid with the PANCE application.",
   "per": "attempt",
   "place": "place:us",
   "sources": [
    {
-    "source": "source:us:pance-fee-guide"
+    "source": "source:us:nccpa-become-certified"
    }
   ],
   "stage": "exam",
@@ -705,7 +743,8 @@
  {
   "checked": "2026-12-04",
   "fees": [
-   "fee:us:atcbe-bc"
+   "fee:us:atcbe-bc",
+   "fee:us:atcbe-licensure"
   ],
   "id": "route:us:art-therapist",
   "kind": "typical",
@@ -930,6 +969,9 @@
  },
  {
   "checked": "2026-12-04",
+  "fees": [
+   "fee:us:ncprss"
+  ],
   "id": "route:us:peer-support",
   "kind": "typical",
   "name": "Peer support specialist in the US",
@@ -987,16 +1029,15 @@
   "url": "https://www.adta.org/r-dmt-application"
  },
  {
-  "id": "source:us:amftrb-fee-guide",
-  "kind": "agency_page",
-  "name": "Open Exam Prep: AMFTRB MFT National Exam guide 2026 (fee)",
-  "notes": "Fee figure only; confirm in the 2026 PTC candidate handbook (ptcny.com/pdf/AMFTRB.pdf).",
+  "id": "source:us:amftrb-handbook",
+  "kind": "handbook",
+  "name": "PTC: 2026 Handbook for Candidates, AMFTRB MFT National Examination (rev. Apr 30, 2026)",
   "place": "place:us",
-  "publisher": "Open Exam Prep",
+  "publisher": "organization:us:amftrb",
   "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "tier": "primary",
   "type": "source",
-  "url": "https://open-exam-prep.com/blog/amftrb-mft-national-exam-guide-2026"
+  "url": "https://ptcny.com/pdf/AMFTRB.pdf"
  },
  {
   "id": "source:us:amftrb-roadmap",
@@ -1021,16 +1062,15 @@
   "url": "https://atcb.org/board-certified-registered-art-therapist-atr-bc"
  },
  {
-  "id": "source:us:atcb-fee-guide",
-  "kind": "agency_page",
-  "name": "Open Exam Prep: ATR-BC exam facts",
-  "notes": "Fee figure only; confirm on atcb.org/fees.",
+  "id": "source:us:atcb-fees",
+  "kind": "fee_schedule",
+  "name": "ATCB: Fees",
   "place": "place:us",
-  "publisher": "Open Exam Prep",
+  "publisher": "organization:us:atcb",
   "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "tier": "primary",
   "type": "source",
-  "url": "https://open-exam-prep.com/practice/atr-bc"
+  "url": "https://atcb.org/fees/"
  },
  {
   "id": "source:us:cbmt-exam",
@@ -1066,28 +1106,38 @@
   "url": "https://nbcot.org/get-certified/eligibility"
  },
  {
-  "id": "source:us:nbcot-fee-guide",
-  "kind": "agency_page",
-  "name": "PracticeTestGeeks: NBCOT exam cost 2026",
-  "notes": "Fee figure only; confirm on NBCOT.",
+  "id": "source:us:nbcot-fees",
+  "kind": "fee_schedule",
+  "name": "NBCOT: Fees",
   "place": "place:us",
-  "publisher": "PracticeTestGeeks",
+  "publisher": "organization:us:nbcot",
   "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "tier": "primary",
   "type": "source",
-  "url": "https://practicetestgeeks.com/nbcot/nbcot-exam-cost"
+  "url": "https://www.nbcot.org/fees"
  },
  {
   "id": "source:us:ncac-fee-guide",
   "kind": "agency_page",
   "name": "Open Exam Prep: NCAC exam structure and fees (summarizing NCC AP)",
-  "notes": "Fee and eligibility summary; confirm on NAADAC's NCC AP pages.",
+  "notes": "NAADAC's NCAC pages blocked automated reading on 2026-12-04. The $235 matches NCC AP's own NCPRSS application; the $200 renewal still needs confirming on naadac.org.",
   "place": "place:us",
   "publisher": "Open Exam Prep",
   "retrieved": "2026-12-04",
   "tier": "secondary",
   "type": "source",
   "url": "https://open-exam-prep.com/study-guides/ncac/introduction-overview/exam-structure"
+ },
+ {
+  "id": "source:us:nccpa-become-certified",
+  "kind": "agency_page",
+  "name": "NCCPA: Become certified",
+  "place": "place:us",
+  "publisher": "organization:us:nccpa",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nccpa.net/become-certified/"
  },
  {
   "id": "source:us:nccpa-key-dates",
@@ -1099,17 +1149,5 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.nccpa.net/key-dates/"
- },
- {
-  "id": "source:us:pance-fee-guide",
-  "kind": "agency_page",
-  "name": "Mometrix: PANCE practice test (fee)",
-  "notes": "Fee figure only; confirm on NCCPA's application.",
-  "place": "place:us",
-  "publisher": "Mometrix",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
-  "type": "source",
-  "url": "https://www.mometrix.com/academy/pance-practice-test/"
  }
 ]
