@@ -1,0 +1,203 @@
+[
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:lpcc",
+  "id": "fee:us-nm:ctpb-application",
+  "name": "Counseling and Therapy Practice Board application (per license level)",
+  "per": "once",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-17"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:ladac",
+  "id": "fee:us-nm:ladac-application",
+  "name": "Counseling and Therapy Practice Board application",
+  "per": "once",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-17"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:ladac",
+  "id": "fee:us-nm:ladac-initial",
+  "name": "LADAC initial license",
+  "per": "period",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-17"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:ladac",
+  "id": "fee:us-nm:ladac-renewal",
+  "name": "LADAC renewal",
+  "per": "period",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-17"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:lisw",
+  "id": "fee:us-nm:lisw-application",
+  "name": "LISW/LCSW application",
+  "notes": "Effective October 7, 2025.",
+  "per": "once",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-63-8"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:lisw",
+  "id": "fee:us-nm:lisw-renewal",
+  "name": "LISW renewal",
+  "notes": "Renewal deadline is July 1; $75 late penalty.",
+  "per": "period",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-63-8"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:lmft",
+  "id": "fee:us-nm:lmft-application",
+  "name": "Counseling and Therapy Practice Board application",
+  "per": "once",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-17"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 220,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:lmft",
+  "id": "fee:us-nm:lmft-initial",
+  "name": "LMFT initial license",
+  "per": "period",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-17"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 220,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:lmft",
+  "id": "fee:us-nm:lmft-renewal",
+  "name": "LMFT renewal",
+  "per": "period",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-17"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 220,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:lpcc",
+  "id": "fee:us-nm:lpcc-initial",
+  "name": "LPCC initial license",
+  "per": "period",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-17"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 220,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:lpcc",
+  "id": "fee:us-nm:lpcc-renewal",
+  "name": "LPCC renewal",
+  "notes": "Every two years, by September 30.",
+  "per": "period",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-17"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

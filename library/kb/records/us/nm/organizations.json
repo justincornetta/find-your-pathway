@@ -1,0 +1,20 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-nm:nmcbbhp",
+  "kind": "certifying_body",
+  "name": "New Mexico Credentialing Board for Behavioral Health Professionals (NMCBBHP)",
+  "place": "place:us-nm",
+  "role": "Certifies New Mexico's Certified Peer Support Workers (CPSW) and family peer support workers.",
+  "sources": [
+   {
+    "source": "source:us-nm:hca-cpsw"
+   },
+   {
+    "source": "source:us-nm:copeland-nm"
+   }
+  ],
+  "type": "organization",
+  "url": "http://www.nmcbbhp.org"
+ }
+]

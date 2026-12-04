@@ -1,0 +1,28 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Laws 2025, SB 219",
+  "governs": [
+   "credential:us-nm:psilocybin-clinician-permit"
+  ],
+  "id": "rule:us-nm:medical-psilocybin-act",
+  "kind": "statute",
+  "name": "Medical Psilocybin Act (SB 219, 2025)",
+  "place": "place:us-nm",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-nm:sb219"
+   },
+   {
+    "source": "source:us-nm:doh-mpp"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Signed April 2025, effective June 20, 2025. Creates the Medical Use of Psilocybin Program in the Department of Health, a nine-member Medical Psilocybin Advisory Board and a research fund, and removes psilocybin and psilocin from the state Controlled Substances Act for the program. Psilocybin is given to qualified patients in approved settings by licensed New Mexico health care providers who hold a department permit. The program must be running by December 31, 2027; the department has said it aims to start about a year early.",
+  "type": "rule"
+ }
+]

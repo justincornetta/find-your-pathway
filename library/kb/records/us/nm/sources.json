@@ -1,0 +1,222 @@
+[
+ {
+  "id": "source:us-nm:bop-rph",
+  "kind": "handbook",
+  "name": "New Mexico Board of Pharmacy: pharmacist licensure by exam",
+  "place": "place:us-nm",
+  "publisher": "issuer:us-nm:rld",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://rld.nm.gov/uploads/FileLinks/2ba572b2d96e40efa2ec08b7186b1a5c/RPH_Licensing_procedure.pdf"
+ },
+ {
+  "id": "source:us-nm:copeland-nm",
+  "kind": "agency_page",
+  "name": "Copeland Center: New Mexico peer certification",
+  "place": "place:us-nm",
+  "publisher": "Copeland Center",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://copelandcenter.com/peer-specialists/new-mexico"
+ },
+ {
+  "id": "source:us-nm:doh-mpp",
+  "kind": "agency_page",
+  "name": "NMDOH: Medical Psilocybin Program",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Department of Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nmhealth.org/about/mcp/svcs/mpp"
+ },
+ {
+  "id": "source:us-nm:hca-cpsw",
+  "kind": "agency_page",
+  "name": "HCA: New Mexico trains peer support workers in prisons (CPSW overview)",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Health Care Authority",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.hca.nm.gov/?p=60041"
+ },
+ {
+  "id": "source:us-nm:nmac-16-10-2",
+  "kind": "regulation",
+  "name": "16.10.2 NMAC, Physicians: licensure requirements",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Medical Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nmmb.state.nm.us/wp-content/uploads/2026/04/16.010.0002.pdf"
+ },
+ {
+  "id": "source:us-nm:nmac-16-12-2-12",
+  "kind": "regulation",
+  "name": "16.12.2.12 NMAC, Certified nurse practitioner licensure",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Board of Nursing (via Cornell LII)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.law.cornell.edu/regulations/new-mexico/N-M-Admin-Code-SS-16.12.2.12"
+ },
+ {
+  "id": "source:us-nm:nmac-16-22-23",
+  "kind": "regulation",
+  "name": "16.22.23 NMAC, Conditional prescription certificate",
+  "place": "place:us-nm",
+  "publisher": "New Mexico State Records Center and Archives",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://srca.nm.gov/parts/title16/16.022.0023.html"
+ },
+ {
+  "id": "source:us-nm:nmac-16-22-5",
+  "kind": "regulation",
+  "name": "16.22.5 NMAC, Psychologist application procedures",
+  "place": "place:us-nm",
+  "publisher": "New Mexico State Records Center and Archives",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.srca.nm.gov/parts/title16/16.022.0005.html"
+ },
+ {
+  "id": "source:us-nm:nmac-16-27-11",
+  "kind": "regulation",
+  "name": "16.27.11 NMAC, Licensure as an Alcohol and Drug Abuse Counselor (LADAC)",
+  "place": "place:us-nm",
+  "publisher": "New Mexico State Records Center and Archives",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.srca.nm.gov/parts/title16/16.027.0011.html"
+ },
+ {
+  "id": "source:us-nm:nmac-16-27-17",
+  "kind": "fee_schedule",
+  "name": "16.27.17 NMAC, Counseling and Therapy Practice Board fees",
+  "place": "place:us-nm",
+  "publisher": "New Mexico State Records Center and Archives",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.srca.nm.gov/parts/title16/16.027.0017.html"
+ },
+ {
+  "id": "source:us-nm:nmac-16-27-4",
+  "kind": "regulation",
+  "name": "16.27.4 NMAC, Licensure as a Professional Clinical Mental Health Counselor (LPCC)",
+  "place": "place:us-nm",
+  "publisher": "New Mexico State Records Center and Archives",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://srca.nm.gov/parts/title16/16.027.0004.html"
+ },
+ {
+  "id": "source:us-nm:nmac-16-27-6",
+  "kind": "regulation",
+  "name": "16.27.6 NMAC, Licensure as a Marriage and Family Therapist (LMFT)",
+  "place": "place:us-nm",
+  "publisher": "New Mexico State Records Center and Archives",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.srca.nm.gov/parts/title16/16.027.0006.html"
+ },
+ {
+  "id": "source:us-nm:nmac-16-63-11",
+  "kind": "regulation",
+  "name": "16.63.11 NMAC, Clinical (independent) social worker",
+  "place": "place:us-nm",
+  "publisher": "New Mexico State Records Center and Archives",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.srca.nm.gov/parts/title16/16.063.0011.html"
+ },
+ {
+  "id": "source:us-nm:nmac-16-63-8",
+  "kind": "fee_schedule",
+  "name": "16.63.8 NMAC, Social work fees (effective Oct 7, 2025)",
+  "place": "place:us-nm",
+  "publisher": "issuer:us-nm:rld",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.rld.nm.gov/wp-content/uploads/2025/11/16.63.8-NMAC.pdf"
+ },
+ {
+  "id": "source:us-nm:nmac-8-321-2-42",
+  "kind": "regulation",
+  "name": "8.321.2.42 NMAC, Peer support services (Medicaid)",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Health Care Authority (via mirror)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://d1tvxue8o4w0fl.cloudfront.net/regulation/new-mexico-administrative-code/title-8-social-services/chapter-321-specialized-behavioral-health-services/part-2-specialized-behavioral-health-provider-enrollment-and-reimbursement/section-8321242-peer-support-services"
+ },
+ {
+  "id": "source:us-nm:nmmb-licensing",
+  "kind": "agency_page",
+  "name": "New Mexico Medical Board: licensing and renewal",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Medical Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nmmb.state.nm.us/?p=104"
+ },
+ {
+  "id": "source:us-nm:nmsu-rxp",
+  "kind": "handbook",
+  "name": "NMSU: Road map to becoming a conditionally licensed prescribing psychologist",
+  "place": "place:us-nm",
+  "publisher": "New Mexico State University",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://cep.nmsu.edu/academic-programs/clinical-psychopharmacology/academic-programsclinical-psychopharmacology.html"
+ },
+ {
+  "id": "source:us-nm:rld-sw-faq",
+  "kind": "agency_page",
+  "name": "RLD: Social Work Examiners FAQs",
+  "place": "place:us-nm",
+  "publisher": "issuer:us-nm:rld",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.rld.nm.gov/boards-and-commissions/individual-boards-and-commissions/social-work-examiners/faqs/"
+ },
+ {
+  "id": "source:us-nm:sb219",
+  "kind": "statute",
+  "name": "SB 219 (2025), Medical Psilocybin Act, final text",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nmlegis.gov/Sessions/25%20Regular/final/SB0219.PDF"
+ },
+ {
+  "id": "source:us-nm:sourcenm-early-start",
+  "kind": "agency_page",
+  "name": "Source NM: Health officials aim to start medical psilocybin program a year early (Dec 8, 2025)",
+  "place": "place:us-nm",
+  "publisher": "Source NM",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://sourcenm.com/2025/12/08/new-mexico-health-officials-plan-to-kick-off-medical-psilocybin-program-a-year-early/"
+ }
+]

@@ -1,0 +1,390 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nm:cnp",
+  "id": "route:us-nm:cnp",
+  "kind": "original",
+  "name": "Certified Nurse Practitioner (CNP) license",
+  "place": "place:us-nm",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-12-2-12"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nm:cnp-education"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nm:cpsw",
+  "id": "route:us-nm:cpsw",
+  "kind": "original",
+  "name": "Certified Peer Support Worker (CPSW)",
+  "place": "place:us-nm",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-nm:hca-cpsw"
+   },
+   {
+    "source": "source:us-nm:nmac-8-321-2-42"
+   },
+   {
+    "source": "source:us-nm:copeland-nm"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nm:opre-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nm:cpsw-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-nm:cpsw-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nm:ladac",
+  "fees": [
+   "fee:us-nm:ladac-application",
+   "fee:us-nm:ladac-initial",
+   "fee:us-nm:ladac-renewal"
+  ],
+  "id": "route:us-nm:ladac",
+  "kind": "original",
+  "name": "Licensed Alcohol and Drug Abuse Counselor (LADAC)",
+  "place": "place:us-nm",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-11"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-nm:ladac-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nm:ladac-education"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nm:ladac-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ncac"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nm:lisw",
+  "fees": [
+   "fee:us-nm:lisw-application",
+   "fee:us-nm:lisw-renewal"
+  ],
+  "id": "route:us-nm:lisw",
+  "kind": "original",
+  "name": "Licensed Independent Social Worker (LISW) or Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-nm",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-63-11"
+   },
+   {
+    "source": "source:us-nm:rld-sw-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nm:lmsw"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nm:lisw-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-nm:nm-cultures"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us:aswb-clinical"
+   },
+   {
+    "order": 6,
+    "requirement": "requirement:us-nm:sw-jurisprudence"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nm:lmft",
+  "fees": [
+   "fee:us-nm:lmft-application",
+   "fee:us-nm:lmft-initial",
+   "fee:us-nm:lmft-renewal"
+  ],
+  "id": "route:us-nm:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-nm",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nm:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nm:lpcc",
+  "fees": [
+   "fee:us-nm:ctpb-application",
+   "fee:us-nm:lpcc-initial",
+   "fee:us-nm:lpcc-renewal"
+  ],
+  "id": "route:us-nm:lpcc",
+  "kind": "original",
+  "name": "Licensed Professional Clinical Mental Health Counselor (LPCC)",
+  "place": "place:us-nm",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-4"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nm:lpcc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:nce"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-nm:ncmhce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nm:pharmacist",
+  "id": "route:us-nm:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license (by examination)",
+  "place": "place:us-nm",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-nm:bop-rph"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nm:intern-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nm:physician",
+  "id": "route:us-nm:physician",
+  "kind": "original",
+  "name": "Physician license (license by examination)",
+  "place": "place:us-nm",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-10-2"
+   },
+   {
+    "source": "source:us-nm:nmmb-licensing"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nm:two-years-postgrad"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nm:prescribing-psychologist",
+  "id": "route:us-nm:prescribing-psychologist",
+  "kind": "original",
+  "name": "Conditional prescription certificate (prescribing psychologist)",
+  "place": "place:us-nm",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-22-23"
+   },
+   {
+    "source": "source:us-nm:nmsu-rxp"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-nm:nm-psy-license"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nm:psychopharm-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nm:rxp-supervision"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nm:psilocybin-clinician-permit",
+  "id": "route:us-nm:psilocybin-clinician-permit",
+  "kind": "original",
+  "name": "Medical psilocybin clinician permit",
+  "place": "place:us-nm",
+  "role": "role:world:psychedelic-assisted-therapist",
+  "sources": [
+   {
+    "source": "source:us-nm:sb219"
+   },
+   {
+    "source": "source:us-nm:doh-mpp"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-nm:nm-health-license"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nm:doh-permit-application"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nm:psychologist",
+  "id": "route:us-nm:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-nm",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-22-5"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nm:psy-supervision"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-nm:psy-jurisprudence"
+   }
+  ],
+  "type": "route"
+ }
+]

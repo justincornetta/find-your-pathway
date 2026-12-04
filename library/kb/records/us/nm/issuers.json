@@ -1,0 +1,118 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nm:counseling-board",
+  "kind": "board",
+  "name": "New Mexico Counseling and Therapy Practice Board",
+  "parent": "issuer:us-nm:rld",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-4"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.rld.nm.gov/boards-and-commissions/individual-boards-and-commissions/counseling-and-therapy-practice/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nm:doh",
+  "kind": "agency",
+  "name": "New Mexico Department of Health (NMDOH)",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:doh-mpp"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.nmhealth.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nm:medical-board",
+  "kind": "board",
+  "name": "New Mexico Medical Board",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmmb-licensing"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.nmmb.state.nm.us"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nm:nursing-board",
+  "kind": "board",
+  "name": "New Mexico Board of Nursing",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-12-2-12"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://nmbon.sks.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nm:pharmacy-board",
+  "kind": "board",
+  "name": "New Mexico Board of Pharmacy",
+  "parent": "issuer:us-nm:rld",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:bop-rph"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.rld.nm.gov/boards-and-commissions/individual-boards-and-commissions/pharmacy/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nm:psychology-board",
+  "kind": "board",
+  "name": "New Mexico State Board of Psychologist Examiners",
+  "parent": "issuer:us-nm:rld",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-22-5"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.rld.nm.gov/boards-and-commissions/individual-boards-and-commissions/psychologist-examiners/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nm:rld",
+  "kind": "agency",
+  "name": "New Mexico Regulation and Licensing Department (RLD)",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:rld-sw-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.rld.nm.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nm:sw-board",
+  "kind": "board",
+  "name": "New Mexico Board of Social Work Examiners",
+  "parent": "issuer:us-nm:rld",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:rld-sw-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.rld.nm.gov/boards-and-commissions/individual-boards-and-commissions/social-work-examiners/"
+ }
+]
