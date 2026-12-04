@@ -372,6 +372,10 @@
    {
     "difference": "Lobbyists represent an outside organization and must register; legislative staffers work for a legislator or committee.",
     "role": "role:world:legislative-staffer"
+   },
+   {
+    "difference": "Policy advocates run campaigns and coalitions, often as nonprofit staff; lobbyists make direct contacts with lawmakers for a client and must register when they cross the legal threshold. Many people do both.",
+    "role": "role:world:policy-advocate"
    }
   ],
   "field": "law-policy",

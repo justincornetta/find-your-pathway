@@ -290,6 +290,12 @@
    "clinical"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Organizers build groups to change policy and conditions; outreach workers deliver services and supplies to individuals.",
+    "role": "role:world:community-organizer"
+   }
+  ],
   "field": "harm-reduction",
   "id": "role:world:outreach-worker",
   "libraryOutcome": "harm",
