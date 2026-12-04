@@ -1,0 +1,509 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:cultivation-skills",
+  "kind": "skill",
+  "name": "Plant cultivation skills",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:us-or:olcc-worker-permit"
+   }
+  ],
+  "summary": "Growing, harvesting and record keeping for a regulated crop, learned on the job at a licensed producer.",
+  "type": "requirement"
+ },
+ {
+  "alsoIn": [
+   "industry"
+  ],
+  "checked": "2026-12-04",
+  "field": "pharmacology",
+  "id": "role:world:cannabis-cultivator",
+  "libraryOutcome": "drugdev",
+  "name": "Cannabis cultivator",
+  "place": "place:world",
+  "related": [
+   "role:world:mycologist-cultivator",
+   "role:world:analytical-chemist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:olcc-worker-permit"
+   }
+  ],
+  "substances": [
+   "cannabis"
+  ],
+  "summary": "Grows cannabis for licensed producers where it is legal; an accessible entry into regulated plant medicine work.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research",
+   "clinical"
+  ],
+  "checked": "2026-12-04",
+  "field": "pharmacology",
+  "id": "role:world:clinical-pharmacologist",
+  "libraryOutcome": "drugdev",
+  "name": "Clinical pharmacologist",
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:pharmacologist",
+   "role:world:drug-development-scientist",
+   "role:world:pharmacometrician"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-medical-scientists"
+   }
+  ],
+  "summary": "Studies how drugs behave in people: first-in-human dosing, interactions and safety. Physicians, pharmacists and PhDs all reach this role.",
+  "supports": [
+   {
+    "library": "uwm",
+    "why": "Graduate training built for psychedelic drug development"
+   },
+   {
+    "library": "uwm-capstone",
+    "why": "Graduate training built for psychedelic drug development"
+   },
+   {
+    "library": "wisc-cpre",
+    "why": "Research centers doing psychedelic pharmacology and drug development"
+   },
+   {
+    "library": "ucdavis",
+    "why": "Research centers doing psychedelic pharmacology and drug development"
+   },
+   {
+    "library": "basel-liechti",
+    "why": "Research centers doing psychedelic pharmacology and drug development"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical"
+  ],
+  "checked": "2026-12-04",
+  "field": "pharmacology",
+  "id": "role:world:compounding-pharmacist",
+  "libraryOutcome": "drugdev",
+  "licensed": true,
+  "name": "Compounding pharmacist",
+  "place": "place:world",
+  "related": [
+   "role:world:pharmacist",
+   "role:world:pharmacy-technician"
+  ],
+  "sources": [
+   {
+    "source": "source:us:bps-fees"
+   }
+  ],
+  "substances": [
+   "ketamine"
+  ],
+  "summary": "Prepares custom medicines, including the compounded ketamine used by many clinics. Sterile compounding has its own board certification.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "law-policy",
+   "harm-reduction"
+  ],
+  "checked": "2026-12-04",
+  "field": "pharmacology",
+  "id": "role:world:forensic-chemist",
+  "libraryOutcome": "drugdev",
+  "name": "Forensic chemist",
+  "place": "place:world",
+  "related": [
+   "role:world:analytical-chemist",
+   "role:world:toxicologist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-forensic"
+   }
+  ],
+  "summary": "Identifies drugs in seized samples and casework for crime labs. Skills transfer directly to drug-checking and regulated testing labs.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry"
+  ],
+  "checked": "2026-12-04",
+  "field": "pharmacology",
+  "id": "role:world:formulation-scientist",
+  "libraryOutcome": "drugdev",
+  "name": "Formulation scientist",
+  "place": "place:world",
+  "related": [
+   "role:world:medicinal-chemist",
+   "role:world:gmp-quality-specialist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-chemists"
+   }
+  ],
+  "summary": "Turns a drug into a usable medicine: capsules, nasal sprays, films and dose strengths. Psychedelic companies need new formulations to control onset and duration.",
+  "supports": [
+   {
+    "library": "uwm",
+    "why": "Graduate training built for psychedelic drug development"
+   },
+   {
+    "library": "uwm-capstone",
+    "why": "Graduate training built for psychedelic drug development"
+   },
+   {
+    "library": "wisc-cpre",
+    "why": "Research centers doing psychedelic pharmacology and drug development"
+   },
+   {
+    "library": "ucdavis",
+    "why": "Research centers doing psychedelic pharmacology and drug development"
+   },
+   {
+    "library": "basel-liechti",
+    "why": "Research centers doing psychedelic pharmacology and drug development"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "field": "pharmacology",
+  "id": "role:world:natural-products-chemist",
+  "libraryOutcome": "drugdev",
+  "name": "Natural products chemist",
+  "place": "place:world",
+  "related": [
+   "role:world:ethnobotanist",
+   "role:world:medicinal-chemist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-chemists"
+   },
+   {
+    "source": "source:world:nagoya-protocol"
+   }
+  ],
+  "substances": [
+   "psilocybin",
+   "mescaline",
+   "ibogaine",
+   "dmt",
+   "ayahuasca"
+  ],
+  "summary": "Isolates and studies compounds from plants and fungi. Much of psychedelic chemistry starts with natural sources, so access and benefit-sharing rules apply.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "field": "pharmacology",
+  "id": "role:world:pharmacometrician",
+  "libraryOutcome": "drugdev",
+  "name": "Pharmacometrician",
+  "notes": "BLS has no separate profile; grouped with medical scientists.",
+  "place": "place:world",
+  "related": [
+   "role:world:clinical-pharmacologist",
+   "role:world:biostatistician"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-medical-scientists"
+   }
+  ],
+  "summary": "Builds mathematical models of how drug levels and effects change over time, to choose doses for trials. Draws on statistics as much as pharmacology.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry"
+  ],
+  "checked": "2026-12-04",
+  "field": "pharmacology",
+  "id": "role:world:process-chemist",
+  "libraryOutcome": "drugdev",
+  "name": "Process chemist",
+  "place": "place:world",
+  "related": [
+   "role:world:medicinal-chemist",
+   "role:world:gmp-quality-specialist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-chemists"
+   }
+  ],
+  "summary": "Develops the manufacturing route that makes a drug at scale, safely and to GMP. Needed for trial and commercial supply of psilocybin, MDMA and new compounds.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:cannabis-cultivator-typical",
+  "kind": "typical",
+  "name": "Typical road to cannabis cultivation",
+  "place": "place:world",
+  "role": "role:world:cannabis-cultivator",
+  "sources": [
+   {
+    "source": "source:us-or:olcc-worker-permit"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:cultivation-skills"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:legal-psychedelic-setting"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:clinical-pharmacologist-typical",
+  "kind": "typical",
+  "name": "Typical road to clinical pharmacology",
+  "place": "place:world",
+  "role": "role:world:clinical-pharmacologist",
+  "sources": [
+   {
+    "source": "source:world:bls-medical-scientists"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:pharmacology-phd"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-fellowship"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:gcp-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:compounding-pharmacist-typical",
+  "kind": "typical",
+  "name": "Typical road to compounding pharmacy",
+  "place": "place:world",
+  "role": "role:world:compounding-pharmacist",
+  "sources": [
+   {
+    "source": "source:world:bls-pharmacists"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:pharmacy-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:forensic-chemist-typical",
+  "kind": "typical",
+  "name": "Typical road to forensic chemistry",
+  "place": "place:world",
+  "role": "role:world:forensic-chemist",
+  "sources": [
+   {
+    "source": "source:world:bls-forensic"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:chemistry-degree"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:lab-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:formulation-typical",
+  "kind": "typical",
+  "name": "Typical road to formulation science",
+  "place": "place:world",
+  "role": "role:world:formulation-scientist",
+  "sources": [
+   {
+    "source": "source:world:bls-chemists"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:chemistry-degree"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:graduate-research-degree"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:gmp-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:natural-products-typical",
+  "kind": "typical",
+  "name": "Typical road to natural products chemistry",
+  "place": "place:world",
+  "role": "role:world:natural-products-chemist",
+  "sources": [
+   {
+    "source": "source:world:bls-chemists"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:chemistry-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:graduate-research-degree"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:access-benefit-sharing"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:schedule-i-authority"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:pharmacometrics-typical",
+  "kind": "typical",
+  "name": "Typical road to pharmacometrics",
+  "place": "place:world",
+  "role": "role:world:pharmacometrician",
+  "sources": [
+   {
+    "source": "source:world:bls-medical-scientists"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:stats-degree"
+   },
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:graduate-research-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:process-chemist-typical",
+  "kind": "typical",
+  "name": "Typical road to process chemistry",
+  "place": "place:world",
+  "role": "role:world:process-chemist",
+  "sources": [
+   {
+    "source": "source:world:bls-chemists"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:chemistry-degree"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:graduate-research-degree"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:gmp-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:world:bls-forensic",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Forensic Science Technicians",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/life-physical-and-social-science/forensic-science-technicians.htm"
+ }
+]
