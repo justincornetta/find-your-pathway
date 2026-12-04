@@ -1,0 +1,44 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-or:service-center-application",
+  "kind": "application",
+  "name": "Apply for an OPS service center license",
+  "place": "place:us-or",
+  "refs": [
+   "credential:us-or:psilocybin-service-center"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:ops-rules-guidance"
+   }
+  ],
+  "summary": "A business license for the premises where clients receive psilocybin services.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-or:psilocybin-service-center",
+  "fees": [
+   "fee:us-or:business-application",
+   "fee:us-or:business-annual"
+  ],
+  "id": "route:us-or:service-center-operator",
+  "kind": "typical",
+  "name": "Psilocybin service center in Oregon",
+  "place": "place:us-or",
+  "role": "role:world:retreat-center-operator",
+  "sources": [
+   {
+    "source": "source:us-or:ops-rules-guidance"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-or:service-center-application"
+   }
+  ],
+  "type": "route"
+ }
+]

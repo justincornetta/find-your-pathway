@@ -1,0 +1,1034 @@
+[
+ {
+  "abbrev": "ACC",
+  "checked": "2026-12-04",
+  "id": "credential:world:acc",
+  "issuer": "organization:world:icf",
+  "kind": "certification",
+  "name": "Associate Certified Coach (ACC)",
+  "place": "place:world",
+  "renewal": {
+   "periodMonths": 36
+  },
+  "scope": "Entry-level ICF coaching credential; renew every three years with 40 continuing coach education credits.",
+  "sources": [
+   {
+    "source": "source:world:icf-acc-requirements"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "credential:world:hb-facilitator",
+  "issuer": "organization:world:gtt",
+  "kind": "training_certificate",
+  "name": "Certified Holotropic Breathwork facilitator",
+  "place": "place:world",
+  "scope": "Certification to run Holotropic Breathwork; requires ongoing professional development.",
+  "sources": [
+   {
+    "source": "source:world:gtt-info-pack"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "SEP",
+  "checked": "2026-12-04",
+  "id": "credential:world:sep",
+  "issuer": "organization:world:sei",
+  "kind": "training_certificate",
+  "name": "Somatic Experiencing Practitioner (SEP)",
+  "place": "place:world",
+  "scope": "Certificate after the full professional training; a continuing education certificate, not a license.",
+  "sources": [
+   {
+    "source": "source:world:sei-graduation"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "amount": 175,
+  "audience": "member",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:world:acc",
+  "id": "fee:world:acc-member",
+  "name": "ICF ACC application (Level 1 path), member",
+  "notes": "Portfolio path (non-accredited education): $475.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:icf-acc"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "nonmember",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:world:acc",
+  "id": "fee:world:acc-nonmember",
+  "name": "ICF ACC application (Level 1 path), nonmember",
+  "notes": "Portfolio path (non-accredited education): $625.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:icf-acc"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:world:gtt",
+  "kind": "training_program",
+  "name": "Institute for Holotropics / Grof Transpersonal Training (GTT)",
+  "place": "place:world",
+  "role": "The only organization that certifies Holotropic Breathwork facilitators; modules run in the US, Europe, Latin America, Australia and India.",
+  "sources": [
+   {
+    "source": "source:world:gtt-info-pack"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.holotropic.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:world:icf",
+  "kind": "certifying_body",
+  "name": "International Coaching Federation (ICF)",
+  "place": "place:world",
+  "role": "Awards the ACC, PCC and MCC coaching credentials worldwide.",
+  "sources": [
+   {
+    "source": "source:world:icf-acc"
+   }
+  ],
+  "type": "organization",
+  "url": "https://coachingfederation.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:world:sei",
+  "kind": "training_program",
+  "name": "Somatic Experiencing International (SEI)",
+  "place": "place:world",
+  "role": "Runs the Somatic Experiencing professional training and awards the SEP certificate.",
+  "sources": [
+   {
+    "source": "source:world:sei-training"
+   }
+  ],
+  "type": "organization",
+  "url": "https://traumahealing.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:acc-exam",
+  "kind": "exam",
+  "name": "Pass the ICF ACC performance evaluation and exam",
+  "place": "place:world",
+  "refs": [
+   "credential:world:acc"
+  ],
+  "sources": [
+   {
+    "source": "source:world:icf-acc-requirements"
+   }
+  ],
+  "summary": "A recorded performance evaluation and a computer-based written exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:coaching-education",
+  "kind": "training_program",
+  "name": "Coach-specific education",
+  "place": "place:world",
+  "quantity": {
+   "unit": "hours",
+   "value": 60
+  },
+  "sources": [
+   {
+    "source": "source:world:icf-acc-requirements"
+   }
+  ],
+  "summary": "At least 60 hours of coach training for the ICF ACC.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:coaching-experience",
+  "kind": "experience_hours",
+  "name": "Coaching experience and mentor coaching",
+  "place": "place:world",
+  "quantity": {
+   "unit": "hours",
+   "value": 100
+  },
+  "sources": [
+   {
+    "source": "source:world:icf-acc-requirements"
+   }
+  ],
+  "summary": "100 hours of coaching clients plus 10 hours of mentor coaching for the ICF ACC.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:facilitator-training",
+  "kind": "training_program",
+  "name": "Psychedelic facilitator training",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "summary": "A facilitator training program covering preparation, safety, session support, ethics and integration. Regulated programs set the minimum (Oregon: 120 hours plus a 40-hour practicum).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:hb-training",
+  "kind": "training_program",
+  "name": "Holotropic Breathwork facilitator training",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:gtt-info-pack"
+   }
+  ],
+  "summary": "Seven six-day modules, an ethics module, at least 10 workshops with certified facilitators, over a minimum of two years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:own-practice-experience",
+  "kind": "supervision",
+  "name": "Personal practice and supervision",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:sdi-portrait"
+   }
+  ],
+  "summary": "Ongoing supervision and your own practice, such as receiving direction or sessions yourself, to keep your work grounded and ethical.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:se-training",
+  "kind": "training_program",
+  "name": "Somatic Experiencing professional training",
+  "place": "place:world",
+  "quantity": {
+   "unit": "hours",
+   "value": 216
+  },
+  "sources": [
+   {
+    "source": "source:world:sei-graduation"
+   },
+   {
+    "source": "source:world:sei-training"
+   }
+  ],
+  "summary": "216 contact hours in six to eight modules over about three years, plus personal sessions and case consultations.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:spiritual-direction-formation",
+  "kind": "training_program",
+  "name": "Spiritual direction formation program",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:sdi-portrait"
+   }
+  ],
+  "summary": "A formation and training program, usually nine months to three years; SDI sets guidelines but does not certify individuals.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:supervised-facilitation",
+  "kind": "practicum",
+  "name": "Supervised facilitation practice",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "summary": "Supervised sessions under an experienced facilitator in a legal setting before working on your own.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "facilitation",
+  "id": "role:world:breathwork-facilitator",
+  "libraryOutcome": "facilitator",
+  "name": "Breathwork facilitator",
+  "place": "place:world",
+  "related": [
+   "role:world:psilocybin-facilitator",
+   "role:world:somatic-practitioner"
+  ],
+  "sources": [
+   {
+    "source": "source:world:gtt-info-pack"
+   }
+  ],
+  "summary": "Leads breathwork that can produce non-ordinary states without a substance. Holotropic Breathwork grew from Stanislav Grof's psychedelic research.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "law-policy"
+  ],
+  "checked": "2026-12-04",
+  "field": "facilitation",
+  "id": "role:world:ceremony-facilitator",
+  "libraryOutcome": "facilitator",
+  "name": "Religious ceremony facilitator",
+  "place": "place:world",
+  "related": [
+   "role:world:religious-freedom-attorney",
+   "role:world:chaplain"
+  ],
+  "sources": [
+   {
+    "source": "source:us:dea-rfra-guidance"
+   }
+  ],
+  "substances": [
+   "ayahuasca",
+   "peyote",
+   "psilocybin"
+  ],
+  "summary": "Serves within a church or Indigenous tradition that uses a sacrament. Roles are set by the tradition and its lineage, not a license; in the US, legal protection may depend on RFRA exemptions.",
+  "supports": [
+   {
+    "library": "chacruna",
+    "why": "Work on traditional and religious use, reciprocity and safety"
+   },
+   {
+    "library": "iceers",
+    "why": "Work on traditional and religious use, reciprocity and safety"
+   },
+   {
+    "library": "indigenous-medicine-conservation-fund",
+    "why": "Work on traditional and religious use, reciprocity and safety"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "education"
+  ],
+  "checked": "2026-12-04",
+  "field": "facilitation",
+  "id": "role:world:facilitator-trainer",
+  "libraryOutcome": "facilitator",
+  "name": "Facilitator trainer or educator",
+  "place": "place:world",
+  "related": [
+   "role:world:psilocybin-facilitator",
+   "role:world:practicum-supervisor"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:ops-training-approval"
+   }
+  ],
+  "summary": "Teaches in facilitator training programs; regulated programs approve curricula and lead educators.",
+  "supports": [
+   {
+    "library": "naropa",
+    "why": "Facilitator and psychedelic studies training programs"
+   },
+   {
+    "library": "southwestern-cert",
+    "why": "Facilitator and psychedelic studies training programs"
+   },
+   {
+    "library": "bcsp",
+    "why": "Facilitator and psychedelic studies training programs"
+   },
+   {
+    "library": "ciis-bs",
+    "why": "Degree programs in psychedelic studies"
+   },
+   {
+    "library": "cihs-ma",
+    "why": "Degree programs in psychedelic studies"
+   },
+   {
+    "library": "naropa-minor",
+    "why": "Degree programs in psychedelic studies"
+   },
+   {
+    "library": "oregon",
+    "why": "State programs that license psilocybin facilitators"
+   },
+   {
+    "library": "colorado",
+    "why": "State programs that license psilocybin facilitators"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical"
+  ],
+  "checked": "2026-12-04",
+  "field": "facilitation",
+  "id": "role:world:integration-coach",
+  "libraryOutcome": "facilitator",
+  "name": "Integration coach",
+  "notes": "Kept in Facilitation for now. Integration may grow into a larger part of clinical work; if it does, this role may move to Clinical or be listed in both. Coaching around illegal use carries legal risk; coaches don't supply substances.",
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:psilocybin-facilitator",
+   "role:world:mental-health-counselor",
+   "role:world:peer-support-specialist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:icf-acc-requirements"
+   }
+  ],
+  "summary": "Helps people make sense of and apply psychedelic experiences before and after, without providing the substance or therapy. Many hold a coaching credential.",
+  "supports": [
+   {
+    "library": "naropa",
+    "why": "Facilitator and psychedelic studies training programs"
+   },
+   {
+    "library": "southwestern-cert",
+    "why": "Facilitator and psychedelic studies training programs"
+   },
+   {
+    "library": "bcsp",
+    "why": "Facilitator and psychedelic studies training programs"
+   },
+   {
+    "library": "ciis-bs",
+    "why": "Degree programs in psychedelic studies"
+   },
+   {
+    "library": "cihs-ma",
+    "why": "Degree programs in psychedelic studies"
+   },
+   {
+    "library": "naropa-minor",
+    "why": "Degree programs in psychedelic studies"
+   },
+   {
+    "library": "oregon",
+    "why": "State programs that license psilocybin facilitators"
+   },
+   {
+    "library": "colorado",
+    "why": "State programs that license psilocybin facilitators"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "facilitation",
+  "id": "role:world:practicum-supervisor",
+  "libraryOutcome": "facilitator",
+  "name": "Practicum supervisor or facilitator mentor",
+  "place": "place:world",
+  "related": [
+   "role:world:facilitator-trainer",
+   "role:world:psilocybin-facilitator"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "summary": "An experienced facilitator who supervises students' practicum sessions; in Oregon, practicums take place at licensed service centers.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "facilitation",
+  "id": "role:world:psilocybin-facilitator",
+  "libraryOutcome": "facilitator",
+  "licensed": true,
+  "name": "Psilocybin facilitator (regulated programs)",
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:integration-coach",
+   "role:world:facilitator-trainer"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Supports clients through preparation, the session and integration at a licensed service center. A state license; no clinical degree required in Oregon or Colorado.",
+  "supports": [
+   {
+    "library": "naropa",
+    "why": "Facilitator and psychedelic studies training programs"
+   },
+   {
+    "library": "southwestern-cert",
+    "why": "Facilitator and psychedelic studies training programs"
+   },
+   {
+    "library": "bcsp",
+    "why": "Facilitator and psychedelic studies training programs"
+   },
+   {
+    "library": "ciis-bs",
+    "why": "Degree programs in psychedelic studies"
+   },
+   {
+    "library": "cihs-ma",
+    "why": "Degree programs in psychedelic studies"
+   },
+   {
+    "library": "naropa-minor",
+    "why": "Degree programs in psychedelic studies"
+   },
+   {
+    "library": "oregon",
+    "why": "State programs that license psilocybin facilitators"
+   },
+   {
+    "library": "colorado",
+    "why": "State programs that license psilocybin facilitators"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "harm-reduction"
+  ],
+  "checked": "2026-12-04",
+  "field": "facilitation",
+  "id": "role:world:psychedelic-sitter",
+  "libraryOutcome": "harm",
+  "name": "Sitter or space holder",
+  "place": "place:world",
+  "related": [
+   "role:world:psilocybin-facilitator",
+   "role:world:peer-support-specialist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "summary": "Provides calm, sober support during a session, often as a volunteer at events or as an assistant to a facilitator. A common first step into the field.",
+  "supports": [
+   {
+    "library": "fireside",
+    "why": "Peer support and harm reduction organizations that train volunteers"
+   },
+   {
+    "library": "dancesafe",
+    "why": "Peer support and harm reduction organizations that train volunteers"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry"
+  ],
+  "checked": "2026-12-04",
+  "field": "facilitation",
+  "id": "role:world:retreat-center-operator",
+  "libraryOutcome": "facilitator",
+  "name": "Service center or retreat center operator",
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:compliance-officer",
+   "role:world:retreat-facilitator"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:ops-rules-guidance"
+   }
+  ],
+  "summary": "Runs the licensed premises where sessions happen: staffing, safety, compliance and client care. In Oregon this requires a service center license.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry"
+  ],
+  "checked": "2026-12-04",
+  "field": "facilitation",
+  "id": "role:world:retreat-facilitator",
+  "libraryOutcome": "facilitator",
+  "name": "Retreat facilitator or guide",
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:psilocybin-facilitator",
+   "role:world:retreat-center-operator"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "summary": "Leads group or individual sessions at retreats in places where it is legal. Training, safety screening and local law vary widely by country.",
+  "supports": [
+   {
+    "library": "naropa",
+    "why": "Facilitator and psychedelic studies training programs"
+   },
+   {
+    "library": "southwestern-cert",
+    "why": "Facilitator and psychedelic studies training programs"
+   },
+   {
+    "library": "bcsp",
+    "why": "Facilitator and psychedelic studies training programs"
+   },
+   {
+    "library": "ciis-bs",
+    "why": "Degree programs in psychedelic studies"
+   },
+   {
+    "library": "cihs-ma",
+    "why": "Degree programs in psychedelic studies"
+   },
+   {
+    "library": "naropa-minor",
+    "why": "Degree programs in psychedelic studies"
+   },
+   {
+    "library": "oregon",
+    "why": "State programs that license psilocybin facilitators"
+   },
+   {
+    "library": "colorado",
+    "why": "State programs that license psilocybin facilitators"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical"
+  ],
+  "checked": "2026-12-04",
+  "field": "facilitation",
+  "id": "role:world:somatic-practitioner",
+  "libraryOutcome": "facilitator",
+  "name": "Somatic practitioner",
+  "place": "place:world",
+  "related": [
+   "role:world:dance-movement-therapist",
+   "role:world:integration-coach"
+  ],
+  "sources": [
+   {
+    "source": "source:world:sei-training"
+   }
+  ],
+  "summary": "Works with body-based approaches to trauma and stress; many facilitators and therapists add somatic training for preparation and integration.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "facilitation",
+  "id": "role:world:spiritual-director",
+  "libraryOutcome": "philosophy",
+  "name": "Spiritual director or companion",
+  "place": "place:world",
+  "related": [
+   "role:world:chaplain",
+   "role:world:integration-coach"
+  ],
+  "sources": [
+   {
+    "source": "source:world:sdi-portrait"
+   }
+  ],
+  "summary": "Accompanies people in their spiritual lives across traditions. Many psychedelic experiences raise spiritual questions that a director helps hold.",
+  "supports": [
+   {
+    "library": "emory",
+    "why": "Center for Psychedelics and Spirituality"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:world:hb-facilitator",
+  "id": "route:world:breathwork-typical",
+  "kind": "typical",
+  "name": "Holotropic Breathwork certification",
+  "place": "place:world",
+  "role": "role:world:breathwork-facilitator",
+  "sources": [
+   {
+    "source": "source:world:gtt-info-pack"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:hb-training"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:own-practice-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:ceremony-facilitator-typical",
+  "kind": "typical",
+  "name": "Serving within a ceremonial tradition",
+  "place": "place:world",
+  "role": "role:world:ceremony-facilitator",
+  "sources": [
+   {
+    "source": "source:us:dea-rfra-guidance"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:own-practice-experience"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:access-benefit-sharing"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:facilitator-trainer-typical",
+  "kind": "typical",
+  "name": "Typical road to training facilitators",
+  "place": "place:world",
+  "role": "role:world:facilitator-trainer",
+  "sources": [
+   {
+    "source": "source:us-or:ops-training-approval"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:facilitator-training"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:supervised-facilitation"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:legal-psychedelic-setting"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:facilitator-typical",
+  "kind": "typical",
+  "name": "Typical road to psilocybin facilitation",
+  "place": "place:world",
+  "role": "role:world:psilocybin-facilitator",
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:facilitator-training"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:supervised-facilitation"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:legal-psychedelic-setting"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:world:acc",
+  "fees": [
+   "fee:world:acc-member",
+   "fee:world:acc-nonmember"
+  ],
+  "id": "route:world:integration-coach-typical",
+  "kind": "typical",
+  "name": "Typical road to integration coaching",
+  "place": "place:world",
+  "role": "role:world:integration-coach",
+  "sources": [
+   {
+    "source": "source:world:icf-acc-requirements"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:coaching-education"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:coaching-experience"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:acc-exam"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:facilitator-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:practicum-supervisor-typical",
+  "kind": "typical",
+  "name": "Typical road to practicum supervision",
+  "place": "place:world",
+  "role": "role:world:practicum-supervisor",
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:facilitator-training"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:supervised-facilitation"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:legal-psychedelic-setting"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:retreat-facilitator-typical",
+  "kind": "typical",
+  "name": "Typical road to retreat facilitation",
+  "place": "place:world",
+  "role": "role:world:retreat-facilitator",
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:facilitator-training"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:supervised-facilitation"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:legal-psychedelic-setting"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:sitter-typical",
+  "kind": "typical",
+  "name": "Typical road to sitting and space holding",
+  "place": "place:world",
+  "role": "role:world:psychedelic-sitter",
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:supervised-facilitation"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:facilitator-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:world:sep",
+  "id": "route:world:somatic-typical",
+  "kind": "typical",
+  "name": "Somatic Experiencing certification",
+  "place": "place:world",
+  "role": "role:world:somatic-practitioner",
+  "sources": [
+   {
+    "source": "source:world:sei-graduation"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:se-training"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:own-practice-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:spiritual-director-typical",
+  "kind": "typical",
+  "name": "Typical road to spiritual direction",
+  "place": "place:world",
+  "role": "role:world:spiritual-director",
+  "sources": [
+   {
+    "source": "source:world:sdi-portrait"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:spiritual-direction-formation"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:own-practice-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:world:gtt-info-pack",
+  "kind": "handbook",
+  "name": "Grof Transpersonal Training: Facilitator Training Information Pack (Nov 2024)",
+  "place": "place:world",
+  "publisher": "organization:world:gtt",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://holotropic.com/wp-content/uploads/2024/11/GTT-Facilitator-Training-Information-Pack-1-Nov-2024_Final.pdf"
+ },
+ {
+  "id": "source:world:icf-acc",
+  "kind": "fee_schedule",
+  "name": "ICF: ACC credential paths and fees",
+  "place": "place:world",
+  "publisher": "organization:world:icf",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://coachingfederation.org/credentials-and-standards/credentials-paths/acc-credential"
+ },
+ {
+  "id": "source:world:icf-acc-requirements",
+  "kind": "agency_page",
+  "name": "ICF: Associate Certified Coach (ACC) requirements",
+  "place": "place:world",
+  "publisher": "organization:world:icf",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://coachingfederation.org/icf-credential/acc-paths"
+ },
+ {
+  "id": "source:world:sdi-portrait",
+  "kind": "standard_doc",
+  "name": "Spiritual Directors International: Portrait of a Spiritual Director / Companion",
+  "place": "place:world",
+  "publisher": "Spiritual Directors International",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://sdicompanions.org/media/portrait-of-a-spiritual-director-companion"
+ },
+ {
+  "id": "source:world:sei-graduation",
+  "kind": "agency_page",
+  "name": "Somatic Experiencing International: SEP graduation requirements",
+  "place": "place:world",
+  "publisher": "organization:world:sei",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://traumahealing.org/graduation-requirements/"
+ },
+ {
+  "id": "source:world:sei-training",
+  "kind": "agency_page",
+  "name": "Somatic Experiencing International: Professional training",
+  "place": "place:world",
+  "publisher": "organization:world:sei",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://traumahealing.org/professional-training/"
+ }
+]

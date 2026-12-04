@@ -1,0 +1,250 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:clinical-ethics-experience",
+  "kind": "experience_hours",
+  "name": "Clinical ethics consultation experience",
+  "place": "place:world",
+  "quantity": {
+   "unit": "hours",
+   "value": 400
+  },
+  "sources": [
+   {
+    "source": "source:us:asbh-application-2021"
+   }
+  ],
+  "summary": "Supervised work on hospital ethics consultations, committees and policy. The HEC-C credential asks for at least 400 hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:philosophy-graduate",
+  "kind": "degree",
+  "name": "Graduate degree in philosophy, bioethics or religious studies",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-postsecondary"
+   }
+  ],
+  "summary": "A master's in bioethics for many applied roles; a PhD for university teaching and research posts.",
+  "type": "requirement"
+ },
+ {
+  "alsoIn": [
+   "law-policy",
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "field": "education",
+  "id": "role:world:bioethicist",
+  "libraryOutcome": "philosophy",
+  "name": "Bioethicist (psychedelic ethics)",
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:drug-policy-attorney",
+   "role:world:psychedelic-social-scientist",
+   "role:world:clinical-ethics-consultant"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-postsecondary"
+   }
+  ],
+  "summary": "Studies and teaches the ethics of psychedelic research, therapy and policy: consent, touch, equity, Indigenous reciprocity and commercialization. The road you take (law, philosophy or research) shapes the specialty.",
+  "supports": [
+   {
+    "library": "poplar",
+    "why": "Psychedelic law, regulation and ethics research"
+   },
+   {
+    "library": "harvard-psc",
+    "why": "Research centers on psychedelics in society, culture and spirituality"
+   },
+   {
+    "library": "emory",
+    "why": "Research centers on psychedelics in society, culture and spirituality"
+   },
+   {
+    "library": "exeter",
+    "why": "Graduate programs that include psychedelic ethics and philosophy"
+   },
+   {
+    "library": "uottawa-ma",
+    "why": "Graduate programs that include psychedelic ethics and philosophy"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "education",
+   "law-policy"
+  ],
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:clinical-ethics-consultant",
+  "libraryOutcome": "philosophy",
+  "name": "Clinical ethics consultant",
+  "place": "place:world",
+  "related": [
+   "role:world:bioethicist",
+   "role:world:chaplain"
+  ],
+  "sources": [
+   {
+    "source": "source:us:hec-c-application"
+   }
+  ],
+  "summary": "Advises hospital teams, patients and families on ethical questions in care; will shape how psychedelic treatments are offered inside health systems.",
+  "supports": [
+   {
+    "library": "poplar",
+    "why": "Psychedelic law, regulation and ethics research"
+   },
+   {
+    "library": "harvard-psc",
+    "why": "Research centers on psychedelics in society, culture and spirituality"
+   },
+   {
+    "library": "emory",
+    "why": "Research centers on psychedelics in society, culture and spirituality"
+   },
+   {
+    "library": "exeter",
+    "why": "Graduate programs that include psychedelic ethics and philosophy"
+   },
+   {
+    "library": "uottawa-ma",
+    "why": "Graduate programs that include psychedelic ethics and philosophy"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:bioethicist-law",
+  "kind": "alternative",
+  "name": "Bioethics through law and policy",
+  "place": "place:world",
+  "role": "role:world:bioethicist",
+  "sources": [
+   {
+    "source": "source:world:bls-lawyers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:bar-admission"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:drug-control-law"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:bioethicist-philosophy",
+  "kind": "typical",
+  "name": "Bioethics through philosophy",
+  "place": "place:world",
+  "role": "role:world:bioethicist",
+  "sources": [
+   {
+    "source": "source:world:bls-postsecondary"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:social-science-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:philosophy-graduate"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:bioethicist-research",
+  "kind": "alternative",
+  "name": "Bioethics through research",
+  "place": "place:world",
+  "role": "role:world:bioethicist",
+  "sources": [
+   {
+    "source": "source:world:bls-postsecondary"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:graduate-research-degree"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:research-fellowship"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:clinical-ethics-typical",
+  "kind": "typical",
+  "name": "Typical road to clinical ethics consultation",
+  "place": "place:world",
+  "role": "role:world:clinical-ethics-consultant",
+  "sources": [
+   {
+    "source": "source:us:hec-c-application"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:philosophy-graduate"
+   },
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:clinical-ethics-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:world:bls-postsecondary",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Postsecondary Teachers",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm"
+ }
+]
