@@ -146,12 +146,12 @@
   "for": "credential:us:dabt",
   "id": "fee:us:dabt-application",
   "name": "DABT application",
-  "notes": "Due April 30; confirm in the ABT Candidate Handbook.",
+  "notes": "Due April 30 (applications open March 1). $200 refunded on written withdrawal by June 3.",
   "per": "attempt",
   "place": "place:us",
   "sources": [
    {
-    "source": "source:us:dabt-guide"
+    "source": "source:us:abt-handbook"
    }
   ],
   "stage": "application",
@@ -165,12 +165,12 @@
   "for": "credential:us:dabt",
   "id": "fee:us:dabt-exam",
   "name": "DABT exam",
-  "notes": "Due August 31; non-refundable. Confirm in the ABT Candidate Handbook.",
+  "notes": "Due August 31 from eligible candidates, each year you test.",
   "per": "attempt",
   "place": "place:us",
   "sources": [
    {
-    "source": "source:us:dabt-guide"
+    "source": "source:us:abt-handbook"
    }
   ],
   "stage": "exam",
@@ -185,7 +185,7 @@
   "for": "exam:us:mpje",
   "id": "fee:us:mpje-2027",
   "name": "MPJE exam purchase (from Apr 1, 2027)",
-  "notes": "As listed in Oregon's rule filing; confirm the national figure with NABP.",
+  "notes": "Oregon's Board of Pharmacy filing says NABP requires the $350 fee from April 2027 with the move to the uniform exam. NABP's own bulletin still lists $170 for the current exam; recheck NABP before April 2027.",
   "per": "attempt",
   "place": "place:us",
   "sources": [
@@ -571,6 +571,17 @@
   "type": "route"
  },
  {
+  "id": "source:us:abt-handbook",
+  "kind": "handbook",
+  "name": "ABT Candidate Handbook 2026",
+  "place": "place:us",
+  "publisher": "organization:us:abt",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.abtox.org/wp-content/uploads/2026/02/ABT-Candidate-Handbook-2026.pdf"
+ },
+ {
   "id": "source:us:abt-pearson",
   "kind": "agency_page",
   "name": "Pearson VUE: American Board of Toxicology",
@@ -602,18 +613,6 @@
   "tier": "primary",
   "type": "source",
   "url": "https://bpsweb.org/?p=2218"
- },
- {
-  "id": "source:us:dabt-guide",
-  "kind": "agency_page",
-  "name": "Open Exam Prep: Current DABT exam facts",
-  "notes": "Fees, dates and eligibility summary; confirm in the ABT Candidate Handbook.",
-  "place": "place:us",
-  "publisher": "Open Exam Prep",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
-  "type": "source",
-  "url": "https://open-exam-prep.com/study-guides/dabt/exam-overview-study-design/exam-facts"
  },
  {
   "id": "source:us:nabp-bulletin-apply",

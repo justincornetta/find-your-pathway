@@ -240,7 +240,7 @@
   "place": "place:world",
   "sources": [
    {
-    "source": "source:us:dabt-guide"
+    "source": "source:us:abt-handbook"
    }
   ],
   "summary": "For DABT certification: a doctorate plus three years of toxicology work, a master's plus seven, or a bachelor's plus ten.",
@@ -619,7 +619,7 @@
   ],
   "sources": [
    {
-    "source": "source:us:dabt-guide"
+    "source": "source:us:abt-handbook"
    }
   ],
   "summary": "Studies how substances cause harm and at what doses. Needed for drug safety studies, poison centers and harm reduction evidence.",
@@ -966,7 +966,7 @@
   "role": "role:world:toxicologist",
   "sources": [
    {
-    "source": "source:us:dabt-guide"
+    "source": "source:us:abt-handbook"
    }
   ],
   "steps": [

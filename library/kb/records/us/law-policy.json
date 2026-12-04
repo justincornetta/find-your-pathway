@@ -26,7 +26,7 @@
   "scope": "Voluntary national paralegal certification (knowledge and skills exams).",
   "sources": [
    {
-    "source": "source:us:nala-fees-guide"
+    "source": "source:us:nala-fees"
    }
   ],
   "type": "credential"
@@ -168,12 +168,12 @@
   "for": "credential:us:cp",
   "id": "fee:us:cp-member",
   "name": "NALA CP exam, member",
-  "notes": "Student rate $150. Confirm on nala.org.",
+  "notes": "Student rate $150; military $240. Retakes $150 per exam. Prometric testing center fees are extra (remote: $63 knowledge, $53 skills). 3% card charge.",
   "per": "attempt",
   "place": "place:us",
   "sources": [
    {
-    "source": "source:us:nala-fees-guide"
+    "source": "source:us:nala-fees"
    }
   ],
   "stage": "exam",
@@ -187,12 +187,12 @@
   "for": "credential:us:cp",
   "id": "fee:us:cp-nonmember",
   "name": "NALA CP exam, nonmember",
-  "notes": "Student rate $175. Confirm on nala.org.",
+  "notes": "Student rate $175; military $280. Retakes $150 per exam. Prometric testing center fees are extra (remote: $63 knowledge, $53 skills). 3% card charge.",
   "per": "attempt",
   "place": "place:us",
   "sources": [
    {
-    "source": "source:us:nala-fees-guide"
+    "source": "source:us:nala-fees"
    }
   ],
   "stage": "exam",
@@ -312,7 +312,7 @@
   "role": "Awards the Certified Paralegal (CP) credential.",
   "sources": [
    {
-    "source": "source:us:nala-fees-guide"
+    "source": "source:us:nala-fees"
    }
   ],
   "type": "organization",
@@ -407,7 +407,7 @@
   ],
   "sources": [
    {
-    "source": "source:us:nala-fees-guide"
+    "source": "source:us:nala-fees"
    }
   ],
   "summary": "A knowledge exam and a skills exam, after meeting education or experience eligibility.",
@@ -596,7 +596,7 @@
   "role": "role:world:paralegal",
   "sources": [
    {
-    "source": "source:us:nala-fees-guide"
+    "source": "source:us:nala-fees"
    }
   ],
   "steps": [
@@ -754,16 +754,15 @@
   "url": "https://www.lsac.org/lsat/lsat-dates-deadlines-score-release-dates/lsat-cas-fees"
  },
  {
-  "id": "source:us:nala-fees-guide",
-  "kind": "agency_page",
-  "name": "Mometrix: CLA/CP exam (NALA fees)",
-  "notes": "Fee figures only; confirm on nala.org testing fees.",
+  "id": "source:us:nala-fees",
+  "kind": "fee_schedule",
+  "name": "NALA: Testing fees",
   "place": "place:us",
-  "publisher": "Mometrix",
+  "publisher": "organization:us:nala",
   "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.mometrix.com/academy/clacp-exam/"
+  "url": "https://nala.org/?p=313000"
  },
  {
   "id": "source:us:ncbe-mbe",
