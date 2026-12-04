@@ -1,6 +1,27 @@
 [
  {
   "checked": "2026-12-02",
+  "credential": "credential:us:dea-medical-marijuana-registration",
+  "id": "route:us:dea-medical-marijuana-registration",
+  "kind": "original",
+  "name": "DEA registration for state medical marijuana licensees",
+  "place": "place:us",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us:fr-2026-08176"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:state-medical-marijuana-license"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-02",
   "credential": "credential:us:dea-practitioner",
   "id": "route:us:dea-practitioner-original",
   "kind": "original",

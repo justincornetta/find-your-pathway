@@ -46,7 +46,7 @@ def main():
         ("belongs in the folder for place:zz-north", "record in the wrong place folder"),
         ("put this file in its place's folder", "file outside any place folder"),
         ("below minimum 0", "negative fee"),
-        ("'coffee' is not one of", "unknown substance"),
+        ("'Coffee Beans' does not match", "badly written substance"),
         ("'usd' does not match", "currency code"),
         ("should start with 'credential:'", "id prefix"),
         ("is a credential, expected", "wrong reference type"),

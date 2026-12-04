@@ -66,6 +66,59 @@
  },
  {
   "checked": "2026-12-02",
+  "citation": "DEA rulemaking on rescheduling marijuana (formal hearing began June 29, 2026)",
+  "governs": [
+   "rule:us:schedule-i"
+  ],
+  "id": "rule:us:marijuana-full-rescheduling",
+  "kind": "scheduling",
+  "name": "Proposed move of all marijuana to Schedule III",
+  "place": "place:us",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us:crs-lsb11424"
+   },
+   {
+    "source": "source:us:marijuana-hearing-paused"
+   }
+  ],
+  "status": "proposed",
+  "substances": [
+   "cannabis"
+  ],
+  "summary": "A separate rulemaking on moving all marijuana to Schedule III. The hearing began June 29, 2026; DEA's chief administrative law judge paused the proceeding in late September 2026. Until a final rule, adult-use marijuana remains Schedule I.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-02",
+  "citation": "91 FR 22714 (Apr 28, 2026), AG Order No. 6754-2026",
+  "effective": "2026-04-28",
+  "governs": [
+   "credential:us:dea-medical-marijuana-registration"
+  ],
+  "id": "rule:us:marijuana-medical-schedule-iii",
+  "kind": "scheduling",
+  "name": "Medical marijuana under a state license moved to Schedule III",
+  "place": "place:us",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us:fr-2026-08176"
+   },
+   {
+    "source": "source:us:crs-lsb11424"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "cannabis"
+  ],
+  "summary": "FDA-approved drug products containing marijuana, and marijuana covered by a state license to manufacture, distribute or dispense it for medical purposes, are now Schedule III, with an expedited DEA registration for those state licensees. All other marijuana, adult-use included, stays Schedule I.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-02",
   "citation": "21 CFR 1307.31",
   "id": "rule:us:nac-peyote",
   "kind": "regulation",
@@ -135,9 +188,10 @@
    "lsd",
    "mescaline",
    "peyote",
-   "ibogaine"
+   "ibogaine",
+   "cannabis"
   ],
-  "summary": "Psilocybin and psilocyn, DMT, 5-MeO-DMT, MDMA, LSD, mescaline, peyote and ibogaine are Schedule I: no accepted medical use under federal law, so outside approved research or a specific exemption they cannot be legally possessed or given. Ayahuasca is not listed by name; it is controlled through its DMT content.",
+  "summary": "Psilocybin and psilocyn, DMT, 5-MeO-DMT, MDMA, LSD, mescaline, peyote and ibogaine are Schedule I: no accepted medical use under federal law, so outside approved research or a specific exemption they cannot be legally possessed or given. Ayahuasca is not listed by name; it is controlled through its DMT content. Marijuana outside FDA-approved products and state medical licenses also remains Schedule I.",
   "type": "rule"
  },
  {

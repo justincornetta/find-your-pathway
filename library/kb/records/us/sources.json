@@ -25,6 +25,17 @@
   "version": "April 1, 2011 edition"
  },
  {
+  "id": "source:us:crs-lsb11424",
+  "kind": "agency_page",
+  "name": "Congressional Research Service: Department of Justice Eases Control of Medical Marijuana (LSB11424)",
+  "place": "place:us",
+  "publisher": "Congressional Research Service",
+  "retrieved": "2026-12-02",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://www.congress.gov/crs-product/LSB11424"
+ },
+ {
   "id": "source:us:dea-cs-alpha",
   "kind": "dataset",
   "name": "DEA Controlled Substances, Alphabetical Order (header dated 17-Nov-26)",
@@ -153,6 +164,18 @@
   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-31/html/2025-24123.htm"
  },
  {
+  "effective": "2026-04-28",
+  "id": "source:us:fr-2026-08176",
+  "kind": "register_notice",
+  "name": "Schedules of Controlled Substances: Rescheduling of FDA-Approved Products Containing Marijuana and Marijuana Subject to a State Medical Marijuana License, 91 FR 22714 (Apr 28, 2026)",
+  "place": "place:us",
+  "publisher": "issuer:us:dea",
+  "retrieved": "2026-12-02",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://govinfo.gov/content/pkg/FR-2026-04-28/html/2026-08176.htm"
+ },
+ {
   "effective": "2027-01-01",
   "id": "source:us:fr-2026-24421",
   "kind": "register_notice",
@@ -175,6 +198,17 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.hcplive.com/view/mdma-assisted-therapy-nda-resubmitted-fda-ptsd"
+ },
+ {
+  "id": "source:us:marijuana-hearing-paused",
+  "kind": "agency_page",
+  "name": "Regulatory Oversight: Pending Marijuana Rescheduling Put on Hold (Oct 2026)",
+  "place": "place:us",
+  "publisher": "Troutman Pepper",
+  "retrieved": "2026-12-02",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.regulatoryoversight.com/2026/10/pending-marijuana-rescheduling-put-on-hold/"
  },
  {
   "id": "source:us:natlaw-psilocybin-hhs",

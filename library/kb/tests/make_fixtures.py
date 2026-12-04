@@ -96,9 +96,9 @@ INVALID = {
         # missing issuer, unknown field
         {"id": "credential:zz:x", "type": "credential", "name": "X", "place": "place:zz", "kind": "license", "issuer": "issuer:zz:missing",
          "checked": "2026-12-01", "sources": [{"source": "source:zz:act"}], "color": "blue"},
-        # substance not in the list
+        # substance that is not a lowercase slug
         {"id": "rule:zz:bad-substance", "type": "rule", "name": "Bad", "place": "place:zz", "citation": "X", "kind": "statute",
-         "status": "in_force", "substances": ["coffee"], "checked": "2026-12-01", "sources": [{"source": "source:zz:act"}]},
+         "status": "in_force", "substances": ["Coffee Beans"], "checked": "2026-12-01", "sources": [{"source": "source:zz:act"}]},
         # negative amount, lowercase currency
         {"id": "fee:zz:x", "type": "fee", "name": "X fee", "place": "place:zz", "for": "credential:zz:x", "stage": "application",
          "amount": -5, "currency": "usd", "checked": "2026-12-01", "sources": [{"source": "source:zz:act"}]},

@@ -1,0 +1,61 @@
+[
+ {
+  "checked": "2026-12-03",
+  "id": "issuer:us-or:hecc",
+  "kind": "agency",
+  "name": "Higher Education Coordinating Commission",
+  "notes": "Licenses psilocybin facilitator training programs as private career schools; OPS approves only their curriculum.",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:ops-training-approval"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.oregon.gov/highered"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "issuer:us-or:oha",
+  "kind": "agency",
+  "name": "Oregon Health Authority",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:ors-475a"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.oregon.gov/oha"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "issuer:us-or:olcc",
+  "kind": "agency",
+  "name": "Oregon Liquor and Cannabis Commission",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:olcc-worker-permit"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.oregon.gov/olcc"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "issuer:us-or:ops",
+  "kind": "division",
+  "name": "Oregon Psilocybin Services",
+  "parent": "issuer:us-or:oha",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.oregon.gov/psilocybin"
+ }
+]

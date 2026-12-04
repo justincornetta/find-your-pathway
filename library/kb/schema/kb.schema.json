@@ -973,20 +973,9 @@
    ]
   },
   "substance": {
-   "enum": [
-    "psilocybin",
-    "mdma",
-    "ketamine",
-    "esketamine",
-    "dmt",
-    "ayahuasca",
-    "5-meo-dmt",
-    "lsd",
-    "mescaline",
-    "peyote",
-    "ibogaine"
-   ],
-   "description": "Substances a record applies to. Ayahuasca is tracked separately from DMT because religious-use rules treat the brew differently from the compound. Add a value here when a region needs it."
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+   "description": "Any substance, as a lowercase slug. Not a closed list: add whatever a region needs. In use so far: psilocybin, mdma, ketamine, esketamine, dmt, ayahuasca, 5-meo-dmt, lsd, mescaline, peyote, ibogaine, cannabis. Each substance tends to bring its own credentials and roles, which is why records carry it."
   }
  }
 }

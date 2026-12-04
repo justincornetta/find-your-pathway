@@ -1,0 +1,94 @@
+[
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:us-or:psilocybin-facilitator",
+  "fees": [
+   "fee:us-or:facilitator-application",
+   "fee:us-or:facilitator-annual"
+  ],
+  "id": "route:us-or:facilitator-original",
+  "kind": "original",
+  "name": "Psilocybin facilitator license",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   },
+   {
+    "source": "source:us-or:oar-333-333"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-or:facilitator-age"
+   },
+   {
+    "order": 1,
+    "requirement": "requirement:us-or:facilitator-diploma"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-or:approved-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-or:practicum"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-or:program-exam"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-or:ops-exam"
+   },
+   {
+    "order": 6,
+    "requirement": "requirement:us-or:facilitator-background"
+   },
+   {
+    "order": 6,
+    "requirement": "requirement:us-or:facilitator-application"
+   },
+   {
+    "order": 7,
+    "requirement": "requirement:us-or:facilitator-ce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:us-or:marijuana-worker-permit",
+  "fees": [
+   "fee:us-or:marijuana-worker-permit"
+  ],
+  "id": "route:us-or:marijuana-worker-permit",
+  "kind": "original",
+  "name": "Marijuana worker permit",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-or:olcc-worker-permit"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-or:mwp-age"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-or:mwp-course"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-or:mwp-application"
+   }
+  ],
+  "type": "route"
+ }
+]

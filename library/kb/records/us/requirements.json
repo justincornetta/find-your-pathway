@@ -106,6 +106,24 @@
  },
  {
   "checked": "2026-12-02",
+  "id": "requirement:us:state-medical-marijuana-license",
+  "kind": "holds_credential",
+  "name": "Hold a state medical marijuana license",
+  "place": "place:us",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us:fr-2026-08176"
+   }
+  ],
+  "substances": [
+   "cannabis"
+  ],
+  "summary": "The expedited DEA registration is open only to holders of a state license to manufacture, distribute or dispense marijuana for medical purposes. The state layer comes first.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-02",
   "id": "requirement:us:telemedicine-apply-by",
   "kind": "application",
   "name": "Apply for the special registration by Aug 15, 2027",

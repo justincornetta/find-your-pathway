@@ -1,0 +1,135 @@
+[
+ {
+  "amount": 10000,
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:us-or:psilocybin-service-center",
+  "id": "fee:us-or:business-annual",
+  "name": "Service center annual license fee",
+  "notes": "Manufacturer and laboratory licenses carry the same $10,000 annual fee.",
+  "per": "year",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-or:ops-rules-guidance"
+   },
+   {
+    "locator": "333-333-4060",
+    "source": "source:us-or:oar-333-333"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee",
+  "waivedIf": "Reduced to $5,000 for qualifying service centers and manufacturers under current rules; the 2026 proposed rules would end reduced fees."
+ },
+ {
+  "amount": 500,
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:us-or:psilocybin-service-center",
+  "id": "fee:us-or:business-application",
+  "name": "Service center application fee",
+  "notes": "The same $500 applies to manufacturer and laboratory applications.",
+  "per": "once",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "sources": [
+   {
+    "locator": "333-333-4060(1)(a)",
+    "source": "source:us-or:oar-333-333"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 2000,
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:us-or:psilocybin-facilitator",
+  "id": "fee:us-or:facilitator-annual",
+  "name": "Facilitator annual license fee",
+  "per": "year",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   },
+   {
+    "locator": "333-333-4060",
+    "source": "source:us-or:oar-333-333"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee",
+  "waivedIf": "Reduced to $1,000 for veterans and people receiving SSI or food stamp benefits or enrolled in the Oregon Health Plan. The 2026 proposed rules would raise fees and end reduced fees."
+ },
+ {
+  "amount": 150,
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:us-or:psilocybin-facilitator",
+  "id": "fee:us-or:facilitator-application",
+  "name": "Facilitator application fee",
+  "per": "once",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "sources": [
+   {
+    "locator": "333-333-4060(1)(b)",
+    "source": "source:us-or:oar-333-333"
+   },
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:us-or:marijuana-worker-permit",
+  "id": "fee:us-or:marijuana-worker-permit",
+  "name": "Marijuana worker permit fee",
+  "notes": "Covers the five-year term.",
+  "per": "period",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-or:olcc-fees"
+   },
+   {
+    "source": "source:us-or:or-license-directory-mwp"
+   }
+  ],
+  "stage": "application",
+  "substances": [
+   "cannabis"
+  ],
+  "type": "fee"
+ },
+ {
+  "amount": 25,
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:us-or:psilocybin-worker-permit",
+  "id": "fee:us-or:psilocybin-worker-permit",
+  "name": "Psilocybin worker permit fee",
+  "per": "period",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "sources": [
+   {
+    "locator": "Worker permits",
+    "source": "source:us-or:ops-rules-guidance"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

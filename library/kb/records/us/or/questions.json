@@ -1,0 +1,74 @@
+[
+ {
+  "about": [
+   "rule:us-or:oar-333-333-2026-proposed",
+   "fee:us-or:facilitator-annual"
+  ],
+  "askOf": "issuer:us-or:ops",
+  "checked": "2026-12-03",
+  "id": "question:us-or:final-2026-fees",
+  "name": "What will facilitator and business fees be after the 2026 rulemaking?",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-or:ops-2026-rac-message"
+   },
+   {
+    "source": "source:us-or:ops-rules-page"
+   }
+  ],
+  "status": "open",
+  "substances": [
+   "psilocybin"
+  ],
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-or:marijuana-worker-permit"
+  ],
+  "askOf": "issuer:us-or:olcc",
+  "checked": "2026-12-03",
+  "id": "question:us-or:medical-cannabis-schedule-iii",
+  "name": "Which Oregon cannabis licenses count as a state medical marijuana license under the April 2026 federal order?",
+  "notes": "OLCC retailers can sell to Oregon Medical Marijuana Program patients, but the federal order covers licenses issued for medical purposes; how Oregon's mixed system fits has not been confirmed from a primary source.",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-or:olcc-faq"
+   }
+  ],
+  "status": "open",
+  "substances": [
+   "cannabis"
+  ],
+  "type": "question"
+ },
+ {
+  "about": [
+   "requirement:us-or:approved-training",
+   "rule:us-or:hb4040"
+  ],
+  "askOf": "issuer:us-or:ops",
+  "checked": "2026-12-03",
+  "id": "question:us-or:out-of-state-training",
+  "name": "How will OPS decide whether another state's training program meets Oregon's?",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-or:hb4040"
+   },
+   {
+    "source": "source:us-or:ops-winter-2026"
+   }
+  ],
+  "status": "open",
+  "substances": [
+   "psilocybin"
+  ],
+  "type": "question"
+ }
+]

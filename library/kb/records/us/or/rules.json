@@ -1,0 +1,142 @@
+[
+ {
+  "checked": "2026-12-03",
+  "citation": "Oregon Laws 2026, chapter 109",
+  "governs": [
+   "credential:us-or:psilocybin-facilitator"
+  ],
+  "id": "rule:us-or:hb4040",
+  "kind": "statute",
+  "name": "HB 4040 (2026)",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-or:hb4040"
+   },
+   {
+    "source": "source:us-or:ops-winter-2026"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Lets people who completed a facilitator training program approved by another state, with curriculum that meets or exceeds Oregon's, apply for an Oregon facilitator license. Adds the occupational therapy and physical therapy boards to the dual-licensure provisions for licensed health professionals who also facilitate.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-03",
+  "citation": "OAR 333-333",
+  "governs": [
+   "credential:us-or:psilocybin-facilitator",
+   "credential:us-or:psilocybin-service-center",
+   "credential:us-or:psilocybin-manufacturer",
+   "credential:us-or:psilocybin-laboratory",
+   "credential:us-or:psilocybin-worker-permit"
+  ],
+  "id": "rule:us-or:oar-333-333",
+  "kind": "regulation",
+  "name": "Oregon psilocybin rules",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-or:oar-333-333"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "The operating rules: training program curriculum and practicum, the facilitator exam, licenses, worker permits, fees, continuing education and client safety.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-03",
+  "citation": "OAR 333-333 (2026 annual rulemaking)",
+  "governs": [
+   "credential:us-or:psilocybin-facilitator",
+   "fee:us-or:facilitator-annual",
+   "fee:us-or:business-annual",
+   "fee:us-or:facilitator-application",
+   "fee:us-or:business-application"
+  ],
+  "id": "rule:us-or:oar-333-333-2026-proposed",
+  "kind": "regulation",
+  "name": "2026 proposed amendments to OAR 333-333",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "replaces": "rule:us-or:oar-333-333",
+  "sources": [
+   {
+    "source": "source:us-or:ops-2026-nprm"
+   },
+   {
+    "source": "source:us-or:ops-2026-rac-message"
+   },
+   {
+    "source": "source:us-or:ops-rules-page"
+   }
+  ],
+  "status": "proposed",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Implements HB 4040 and raises license fees across the board, including eliminating reduced fees. A rules advisory committee met July 6 to 9, 2026, and the public comment period ran in September 2026. Until adopted, the current fees and rules apply.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-03",
+  "citation": "ORS 475A",
+  "governs": [
+   "credential:us-or:psilocybin-facilitator",
+   "credential:us-or:psilocybin-service-center",
+   "credential:us-or:psilocybin-manufacturer",
+   "credential:us-or:psilocybin-laboratory",
+   "credential:us-or:psilocybin-worker-permit"
+  ],
+  "id": "rule:us-or:ors-475a",
+  "kind": "statute",
+  "name": "Oregon Psilocybin Services Act",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-or:ors-475a"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Passed by voters as Measure 109 in 2020. Lets adults 21 and older receive psilocybin services at licensed service centers from licensed facilitators. Federal law still lists psilocybin in Schedule I; the state program operates alongside that.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-03",
+  "citation": "ORS 475C",
+  "governs": [
+   "credential:us-or:marijuana-worker-permit"
+  ],
+  "id": "rule:us-or:ors-475c",
+  "kind": "statute",
+  "name": "Oregon cannabis regulation statute",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-or:ors-475c"
+   },
+   {
+    "source": "source:us-or:olcc-worker-permit"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "cannabis"
+  ],
+  "summary": "Oregon's adult-use cannabis law, run by OLCC: licenses for producers, processors, wholesalers, retailers and labs, and a worker permit for everyone working at those businesses.",
+  "type": "rule"
+ }
+]
