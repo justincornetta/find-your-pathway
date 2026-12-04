@@ -196,6 +196,12 @@
    "education"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Health education specialists usually hold a health education degree (and may hold the CHES) and teach broad health programs; harm reduction educators come up through harm reduction work and focus on safer use.",
+    "role": "role:world:health-education-specialist"
+   }
+  ],
   "field": "harm-reduction",
   "id": "role:world:harm-reduction-educator",
   "libraryOutcome": "harm",

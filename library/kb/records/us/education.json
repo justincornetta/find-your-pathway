@@ -1,0 +1,237 @@
+[
+ {
+  "abbrev": "ACS",
+  "checked": "2026-12-04",
+  "id": "credential:us:acs",
+  "issuer": "organization:us:cce",
+  "kind": "certification",
+  "name": "Approved Clinical Supervisor (ACS)",
+  "place": "place:us",
+  "renewal": {
+   "periodMonths": 60
+  },
+  "scope": "Credential for mental health professionals who supervise; valid five years.",
+  "sources": [
+   {
+    "source": "source:us:cce-acs"
+   },
+   {
+    "source": "source:us:nbcc-acs"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "CHES",
+  "checked": "2026-12-04",
+  "id": "credential:us:ches",
+  "issuer": "organization:us:nchec",
+  "kind": "certification",
+  "name": "Certified Health Education Specialist (CHES)",
+  "place": "place:us",
+  "scope": "Entry-level health education credential; exams in April and October.",
+  "sources": [
+   {
+    "source": "source:us:ches-guide"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:acs",
+  "id": "fee:us:acs-application",
+  "name": "ACS application",
+  "notes": "Annual maintenance $50.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:cce-acs"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 280,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:ches",
+  "id": "fee:us:ches",
+  "name": "CHES exam, nonstudent (early)",
+  "notes": "October 2026: $280 early, $340 regular, $400 late; students $230, $290, $350. Includes a $100 nonrefundable processing fee. Confirm on nchec.org.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ches-guide"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:cce",
+  "kind": "certifying_body",
+  "name": "Center for Credentialing & Education (CCE)",
+  "place": "place:us",
+  "role": "Awards the Approved Clinical Supervisor (ACS) credential.",
+  "sources": [
+   {
+    "source": "source:us:cce-acs"
+   }
+  ],
+  "type": "organization",
+  "url": "https://cce-global.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:nchec",
+  "kind": "certifying_body",
+  "name": "National Commission for Health Education Credentialing (NCHEC)",
+  "place": "place:us",
+  "role": "Awards the CHES and MCHES health education credentials.",
+  "sources": [
+   {
+    "source": "source:us:ches-guide"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.nchec.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:acs-application",
+  "kind": "application",
+  "name": "Apply for the ACS",
+  "place": "place:us",
+  "refs": [
+   "credential:us:acs"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nbcc-acs"
+   }
+  ],
+  "summary": "Document education, clinical experience and 45 hours of supervision training.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:ches-exam",
+  "kind": "exam",
+  "name": "Pass the CHES exam",
+  "place": "place:us",
+  "refs": [
+   "credential:us:ches"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ches-guide"
+   }
+  ],
+  "summary": "After NCHEC confirms your degree and coursework qualify.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us:acs",
+  "fees": [
+   "fee:us:acs-application"
+  ],
+  "id": "route:us:clinical-supervisor",
+  "kind": "typical",
+  "name": "Approved Clinical Supervisor in the US",
+  "place": "place:us",
+  "role": "role:world:clinical-supervisor",
+  "sources": [
+   {
+    "source": "source:us:cce-acs"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:supervision-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:acs-application"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us:ches",
+  "fees": [
+   "fee:us:ches"
+  ],
+  "id": "route:us:health-educator",
+  "kind": "typical",
+  "name": "Certified health education specialist in the US",
+  "place": "place:us",
+  "role": "role:world:health-education-specialist",
+  "sources": [
+   {
+    "source": "source:us:ches-guide"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:health-education-degree"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:us:ches-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:us:cce-acs",
+  "kind": "fee_schedule",
+  "name": "CCE: Approved Clinical Supervisor (ACS) costs",
+  "place": "place:us",
+  "publisher": "organization:us:cce",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cce-global.org/Credentialing/ACS/Costs"
+ },
+ {
+  "id": "source:us:ches-guide",
+  "kind": "agency_page",
+  "name": "Open Exam Prep: CHES official checklist and PSI logistics (Oct 2026 fees)",
+  "notes": "Fee figures; confirm on nchec.org.",
+  "place": "place:us",
+  "publisher": "Open Exam Prep",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://open-exam-prep.com/study-guides/ches/final-review-recertification-career-paths-and-next-steps/official-checklist-and-psi-logistics"
+ },
+ {
+  "id": "source:us:nbcc-acs",
+  "kind": "agency_page",
+  "name": "NBCC: CCE Approved Clinical Supervisor (ACS) Program (2021)",
+  "place": "place:us",
+  "publisher": "organization:us:nbcc",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nbcc.org/resources/nccs/newsletter/cce-approved-clinical-supervisor-acs-program"
+ }
+]

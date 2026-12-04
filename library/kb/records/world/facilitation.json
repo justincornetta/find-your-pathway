@@ -349,6 +349,12 @@
    "education"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Curriculum developers design the course and materials; facilitator trainers teach it, drawing on their own facilitation experience.",
+    "role": "role:world:curriculum-developer"
+   }
+  ],
   "field": "facilitation",
   "id": "role:world:facilitator-trainer",
   "libraryOutcome": "facilitator",
@@ -467,6 +473,12 @@
  },
  {
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Clinical supervisors are licensed clinicians supervising clinicians toward licensure; practicum supervisors oversee facilitator students in a facilitation program.",
+    "role": "role:world:clinical-supervisor"
+   }
+  ],
   "field": "facilitation",
   "id": "role:world:practicum-supervisor",
   "libraryOutcome": "facilitator",
