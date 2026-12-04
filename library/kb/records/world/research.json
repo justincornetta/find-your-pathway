@@ -1210,6 +1210,12 @@
    "credential:world:acrp-ccra",
    "credential:world:socra-ccrp"
   ],
+  "distinctions": [
+   {
+    "difference": "Coordinators run the study day to day at a site; associates usually work for the sponsor or a CRO and monitor sites.",
+    "role": "role:world:clinical-research-coordinator"
+   }
+  ],
   "field": "research",
   "id": "role:world:clinical-research-associate",
   "libraryOutcome": "coordinator",
@@ -1238,6 +1244,12 @@
    "credential:world:acrp-ccrc",
    "credential:world:socra-ccrp",
    "credential:world:acrp-cp"
+  ],
+  "distinctions": [
+   {
+    "difference": "Coordinators run the study day to day at a site; associates usually work for the sponsor or a CRO and monitor sites.",
+    "role": "role:world:clinical-research-associate"
+   }
   ],
   "field": "research",
   "id": "role:world:clinical-research-coordinator",

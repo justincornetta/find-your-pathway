@@ -83,6 +83,12 @@
    "pharmacology"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Analytical chemists usually hold a chemistry degree and run accredited lab methods; drug checking technicians test at the point of care and explain results with harm reduction advice, often without a chemistry degree.",
+    "role": "role:world:analytical-chemist"
+   }
+  ],
   "field": "harm-reduction",
   "id": "role:world:drug-checking-technician",
   "libraryOutcome": "harm",
@@ -436,6 +442,16 @@
    "clinical"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Both draw on lived experience. Recovery coaches usually train through a recovery coach academy (CCAR's is 30 hours) and focus on substance use recovery; peer support specialists hold a state or national peer certification (such as NCPRSS) and often work across mental health and substance use.",
+    "role": "role:world:peer-support-specialist"
+   },
+   {
+    "difference": "Addiction counselors complete required education and thousands of supervised hours for a certification or license and provide counseling; recovery coaches are peers who mentor and support but don't counsel or treat.",
+    "role": "role:world:addiction-counselor"
+   }
+  ],
   "field": "harm-reduction",
   "id": "role:world:recovery-coach",
   "libraryOutcome": "harm",

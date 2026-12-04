@@ -1052,6 +1052,28 @@
     },
     "codes": {
      "$ref": "#/$defs/codes"
+    },
+    "distinctions": {
+     "type": "array",
+     "description": "Similar roles a member might confuse with this one, and how they differ (training, credential, scope, setting). Overlap is expected; this says where the paths split.",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "role",
+       "difference"
+      ],
+      "properties": {
+       "role": {
+        "$ref": "#/$defs/ref"
+       },
+       "difference": {
+        "type": "string",
+        "minLength": 1,
+        "description": "One or two plain sentences on how the roles differ."
+       }
+      }
+     }
     }
    }
   }

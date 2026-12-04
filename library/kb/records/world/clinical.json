@@ -370,6 +370,12 @@
    "harm-reduction"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Addiction counselors complete required education and thousands of supervised hours for a certification or license and provide counseling; recovery coaches are peers who mentor and support but don't counsel or treat.",
+    "role": "role:world:recovery-coach"
+   }
+  ],
   "field": "clinical",
   "id": "role:world:addiction-counselor",
   "libraryOutcome": "counselor",
@@ -398,6 +404,12 @@
    "harm-reduction"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Clinical social workers hold an MSW and pass the ASWB clinical exam, with training in social systems and resources as well as therapy; counselors hold a counseling master's and pass the NCE.",
+    "role": "role:world:mental-health-counselor"
+   }
+  ],
   "field": "clinical",
   "id": "role:world:clinical-social-worker",
   "libraryOutcome": "socialwork",
@@ -417,6 +429,12 @@
  },
  {
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Ketamine is legal to prescribe today, so ketamine-assisted work happens in ordinary clinics; other psychedelic-assisted therapy happens only in trials, expanded access or state programs.",
+    "role": "role:world:psychedelic-assisted-therapist"
+   }
+  ],
   "field": "clinical",
   "id": "role:world:ketamine-assisted-clinician",
   "libraryOutcome": "counselor",
@@ -441,6 +459,12 @@
  },
  {
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Both are licensed master's-level therapists. MFTs train in family and relationship systems and take the AMFTRB exam; counselors take the NCE and treat individuals more broadly.",
+    "role": "role:world:mental-health-counselor"
+   }
+  ],
   "field": "clinical",
   "id": "role:world:marriage-family-therapist",
   "libraryOutcome": "counselor",
@@ -461,6 +485,20 @@
  },
  {
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Integration coaches are unlicensed and don't diagnose or treat; counselors hold a state license after a master's, supervised hours and the NCE, and can treat mental health conditions.",
+    "role": "role:world:integration-coach"
+   },
+   {
+    "difference": "Both are licensed master's-level therapists. MFTs train in family and relationship systems and take the AMFTRB exam; counselors take the NCE and treat individuals more broadly.",
+    "role": "role:world:marriage-family-therapist"
+   },
+   {
+    "difference": "Clinical social workers hold an MSW and pass the ASWB clinical exam, with training in social systems and resources as well as therapy; counselors hold a counseling master's and pass the NCE.",
+    "role": "role:world:clinical-social-worker"
+   }
+  ],
   "field": "clinical",
   "id": "role:world:mental-health-counselor",
   "libraryOutcome": "counselor",
@@ -508,6 +546,16 @@
    "research"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Facilitators hold a state facilitator license that needs no clinical degree and may not diagnose or treat. Psychedelic-assisted therapists are licensed clinicians who add psychedelic training and treat conditions within their clinical scope.",
+    "role": "role:world:psilocybin-facilitator"
+   },
+   {
+    "difference": "Ketamine is legal to prescribe today, so ketamine-assisted work happens in ordinary clinics; other psychedelic-assisted therapy happens only in trials, expanded access or state programs.",
+    "role": "role:world:ketamine-assisted-clinician"
+   }
+  ],
   "field": "clinical",
   "id": "role:world:psychedelic-assisted-therapist",
   "libraryOutcome": "counselor",
@@ -541,6 +589,12 @@
    "research"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "PMHNPs hold a graduate degree and board certification and can diagnose and prescribe; psychiatric nurses are RNs who administer treatment and monitor patients.",
+    "role": "role:world:psychiatric-nurse-practitioner"
+   }
+  ],
   "field": "clinical",
   "id": "role:world:psychiatric-nurse",
   "libraryOutcome": "nurse",
@@ -565,6 +619,12 @@
  },
  {
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "PMHNPs hold a graduate degree and board certification and can diagnose and prescribe; psychiatric nurses are RNs who administer treatment and monitor patients.",
+    "role": "role:world:psychiatric-nurse"
+   }
+  ],
   "field": "clinical",
   "id": "role:world:psychiatric-nurse-practitioner",
   "libraryOutcome": "nurse",

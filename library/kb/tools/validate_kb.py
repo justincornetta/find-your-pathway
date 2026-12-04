@@ -47,6 +47,7 @@ REF_TARGETS = {
     ("route", "role"): {"role"},
     ("role", "credentials"): {"credential"},
     ("role", "related"): {"role"},
+    ("role", "distinctions.role"): {"role"},
     ("route", "from"): {"credential"},
     ("route", "steps.requirement"): {"requirement"},
     ("route", "fees"): {"fee"},
@@ -187,10 +188,11 @@ def iter_refs(rec):
     for (t, field), allowed in REF_TARGETS.items():
         if t != rtype:
             continue
-        if field == "steps.requirement":
-            for i, step in enumerate(rec.get("steps", [])):
-                if isinstance(step, dict) and "requirement" in step:
-                    yield f"steps[{i}].requirement", step["requirement"], allowed
+        if "." in field:
+            outer, inner = field.split(".", 1)
+            for i, item in enumerate(rec.get(outer, [])):
+                if isinstance(item, dict) and inner in item:
+                    yield f"{outer}[{i}].{inner}", item[inner], allowed
             continue
         val = rec.get(field)
         if isinstance(val, str):

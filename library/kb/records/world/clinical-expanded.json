@@ -214,6 +214,12 @@
    "facilitation"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Chaplains are usually board certified (graduate education, four CPE units, endorsement) and work in hospitals and other institutions; spiritual directors complete a formation program, are not certified, and meet people one to one.",
+    "role": "role:world:spiritual-director"
+   }
+  ],
   "field": "clinical",
   "id": "role:world:chaplain",
   "libraryOutcome": "philosophy",
@@ -237,6 +243,12 @@
    "facilitation"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Somatic practitioners hold a training certificate (such as the SEP), not a license; dance/movement therapists hold a master's and a professional credential, and are licensed where their state licenses creative arts therapists.",
+    "role": "role:world:somatic-practitioner"
+   }
+  ],
   "field": "clinical",
   "id": "role:world:dance-movement-therapist",
   "libraryOutcome": "counselor",
@@ -324,6 +336,12 @@
    "clinical"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Both draw on lived experience. Recovery coaches usually train through a recovery coach academy (CCAR's is 30 hours) and focus on substance use recovery; peer support specialists hold a state or national peer certification (such as NCPRSS) and often work across mental health and substance use.",
+    "role": "role:world:recovery-coach"
+   }
+  ],
   "field": "harm-reduction",
   "id": "role:world:peer-support-specialist",
   "libraryOutcome": "harm",

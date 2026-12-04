@@ -52,6 +52,7 @@ def main():
         ("'usd' does not match", "currency code"),
         ("should start with 'credential:'", "id prefix"),
         ("is a credential, expected", "wrong reference type"),
+        ("distinctions[0].role", "distinction pointing at a non-role"),
     ]:
         expect(needle in out, f"catches {label}", failures)
 

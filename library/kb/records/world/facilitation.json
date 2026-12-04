@@ -280,6 +280,12 @@
  },
  {
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Breathwork reaches non-ordinary states without a substance and needs no license; psilocybin facilitation involves a controlled substance and, where legal, a state license.",
+    "role": "role:world:psilocybin-facilitator"
+   }
+  ],
   "field": "facilitation",
   "id": "role:world:breathwork-facilitator",
   "libraryOutcome": "facilitator",
@@ -399,6 +405,12 @@
    "clinical"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Integration coaches are unlicensed and don't diagnose or treat; counselors hold a state license after a master's, supervised hours and the NCE, and can treat mental health conditions.",
+    "role": "role:world:mental-health-counselor"
+   }
+  ],
   "field": "facilitation",
   "id": "role:world:integration-coach",
   "libraryOutcome": "facilitator",
@@ -474,6 +486,24 @@
  },
  {
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Facilitators hold a state facilitator license that needs no clinical degree and may not diagnose or treat. Psychedelic-assisted therapists are licensed clinicians who add psychedelic training and treat conditions within their clinical scope.",
+    "role": "role:world:psychedelic-assisted-therapist"
+   },
+   {
+    "difference": "Sitting is informal, often volunteer support with no license. Facilitators complete required training and a license where a regulated program exists.",
+    "role": "role:world:psychedelic-sitter"
+   },
+   {
+    "difference": "Retreat facilitators work where retreats are legal, often abroad, under that country's rules and with varied training; licensed facilitators work inside a state program such as Oregon's or Colorado's.",
+    "role": "role:world:retreat-facilitator"
+   },
+   {
+    "difference": "Breathwork reaches non-ordinary states without a substance and needs no license; psilocybin facilitation involves a controlled substance and, where legal, a state license.",
+    "role": "role:world:breathwork-facilitator"
+   }
+  ],
   "field": "facilitation",
   "id": "role:world:psilocybin-facilitator",
   "libraryOutcome": "facilitator",
@@ -536,6 +566,12 @@
    "harm-reduction"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Sitting is informal, often volunteer support with no license. Facilitators complete required training and a license where a regulated program exists.",
+    "role": "role:world:psilocybin-facilitator"
+   }
+  ],
   "field": "facilitation",
   "id": "role:world:psychedelic-sitter",
   "libraryOutcome": "harm",
@@ -591,6 +627,12 @@
    "industry"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Retreat facilitators work where retreats are legal, often abroad, under that country's rules and with varied training; licensed facilitators work inside a state program such as Oregon's or Colorado's.",
+    "role": "role:world:psilocybin-facilitator"
+   }
+  ],
   "field": "facilitation",
   "id": "role:world:retreat-facilitator",
   "libraryOutcome": "facilitator",
@@ -648,6 +690,12 @@
    "clinical"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Somatic practitioners hold a training certificate (such as the SEP), not a license; dance/movement therapists hold a master's and a professional credential, and are licensed where their state licenses creative arts therapists.",
+    "role": "role:world:dance-movement-therapist"
+   }
+  ],
   "field": "facilitation",
   "id": "role:world:somatic-practitioner",
   "libraryOutcome": "facilitator",
@@ -667,6 +715,12 @@
  },
  {
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Chaplains are usually board certified (graduate education, four CPE units, endorsement) and work in hospitals and other institutions; spiritual directors complete a formation program, are not certified, and meet people one to one.",
+    "role": "role:world:chaplain"
+   }
+  ],
   "field": "facilitation",
   "id": "role:world:spiritual-director",
   "libraryOutcome": "philosophy",

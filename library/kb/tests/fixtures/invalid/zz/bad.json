@@ -45,6 +45,26 @@
  },
  {
   "checked": "2026-12-01",
+  "distinctions": [
+   {
+    "difference": "Not a role.",
+    "role": "credential:zz:x"
+   }
+  ],
+  "field": "research",
+  "id": "role:zz:mixed-up",
+  "name": "Mixed up",
+  "place": "place:zz",
+  "sources": [
+   {
+    "source": "source:zz:act"
+   }
+  ],
+  "summary": "X.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-01",
   "id": "route:zz:nowhere",
   "kind": "typical",
   "name": "Nowhere",

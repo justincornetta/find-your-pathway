@@ -1,6 +1,26 @@
 [
  {
   "checked": "2026-12-01",
+  "distinctions": [
+   {
+    "difference": "Coordinators run the protocol; researchers design and lead the study.",
+    "role": "role:world:researcher"
+   }
+  ],
+  "field": "research",
+  "id": "role:world:coordinator",
+  "name": "Coordinator",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:onet"
+   }
+  ],
+  "summary": "Runs studies day to day.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-01",
   "credentials": [
    "credential:zz-test:lc"
   ],

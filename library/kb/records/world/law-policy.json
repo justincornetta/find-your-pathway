@@ -105,6 +105,12 @@
    "industry"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Supply chain specialists physically move and document controlled substances under DEA rules; compliance officers oversee whether the whole organization follows the rules.",
+    "role": "role:world:supply-chain-specialist"
+   }
+  ],
   "field": "law-policy",
   "id": "role:world:compliance-officer",
   "libraryOutcome": "law",
@@ -150,6 +156,12 @@
    "advocacy"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Attorneys hold a law license and can litigate and give legal advice; analysts research and write without one.",
+    "role": "role:world:policy-analyst"
+   }
+  ],
   "field": "law-policy",
   "id": "role:world:drug-policy-attorney",
   "libraryOutcome": "law",
@@ -184,6 +196,12 @@
    "research"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Analysts write for decision makers about current proposals; researchers run studies that evaluate laws and publish in journals.",
+    "role": "role:world:policy-analyst"
+   }
+  ],
   "field": "law-policy",
   "id": "role:world:drug-policy-researcher",
   "libraryOutcome": "law",
@@ -296,6 +314,12 @@
  },
  {
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Lobbyists represent an outside organization and must register; legislative staffers work for a legislator or committee.",
+    "role": "role:world:lobbyist"
+   }
+  ],
   "field": "law-policy",
   "id": "role:world:legislative-staffer",
   "libraryOutcome": "law",
@@ -344,6 +368,12 @@
    "advocacy"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Lobbyists represent an outside organization and must register; legislative staffers work for a legislator or committee.",
+    "role": "role:world:legislative-staffer"
+   }
+  ],
   "field": "law-policy",
   "id": "role:world:lobbyist",
   "libraryOutcome": "law",
@@ -435,6 +465,16 @@
    "advocacy"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Analysts write for decision makers about current proposals; researchers run studies that evaluate laws and publish in journals.",
+    "role": "role:world:drug-policy-researcher"
+   },
+   {
+    "difference": "Attorneys hold a law license and can litigate and give legal advice; analysts research and write without one.",
+    "role": "role:world:drug-policy-attorney"
+   }
+  ],
   "field": "law-policy",
   "id": "role:world:policy-analyst",
   "libraryOutcome": "law",

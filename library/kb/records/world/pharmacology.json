@@ -252,6 +252,16 @@
    "harm-reduction"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Analytical chemists usually hold a chemistry degree and run accredited lab methods; drug checking technicians test at the point of care and explain results with harm reduction advice, often without a chemistry degree.",
+    "role": "role:world:drug-checking-technician"
+   },
+   {
+    "difference": "Forensic chemists analyze casework evidence for courts in crime labs; analytical chemists test products and quality in pharmaceutical or regulated testing labs.",
+    "role": "role:world:forensic-chemist"
+   }
+  ],
   "field": "pharmacology",
   "id": "role:world:analytical-chemist",
   "libraryOutcome": "drugdev",
@@ -473,6 +483,16 @@
    "clinical"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Psychiatric pharmacists are licensed pharmacists who add psychiatric practice experience and the BCPP board certification.",
+    "role": "role:world:psychiatric-pharmacist"
+   },
+   {
+    "difference": "Compounding pharmacists are licensed pharmacists who prepare custom medicines; sterile compounding has its own board certification (BCSCP).",
+    "role": "role:world:compounding-pharmacist"
+   }
+  ],
   "field": "pharmacology",
   "id": "role:world:pharmacist",
   "libraryOutcome": "drugdev",
@@ -496,6 +516,12 @@
    "research"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Pharmacologists mostly study drugs in the lab and in models; clinical pharmacologists study how drugs act in people, during trials and in care.",
+    "role": "role:world:clinical-pharmacologist"
+   }
+  ],
   "field": "pharmacology",
   "id": "role:world:pharmacologist",
   "libraryOutcome": "drugdev",
@@ -582,6 +608,12 @@
    "clinical"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Psychiatric pharmacists are licensed pharmacists who add psychiatric practice experience and the BCPP board certification.",
+    "role": "role:world:pharmacist"
+   }
+  ],
   "field": "pharmacology",
   "id": "role:world:psychiatric-pharmacist",
   "libraryOutcome": "drugdev",

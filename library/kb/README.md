@@ -47,7 +47,7 @@ Every record except places and sources carries `name`, `place`, `sources` (each 
 
 ## Roles, fields and support links
 
-Not every road ends in a license. A **role** is the destination (psychedelic clinical researcher, clinical research coordinator, drug-policy attorney), and a **route** can end at a role, a credential, or both, mixing degrees, positions, fellowships, experience and credentials as steps. Roles sit in `records/world/` with the steps that are the same everywhere; place layers add what differs (a state license, a national registration). Fields are built one at a time: research first.
+Not every road ends in a license. A **role** is the destination (psychedelic clinical researcher, clinical research coordinator, drug-policy attorney), and a **route** can end at a role, a credential, or both, mixing degrees, positions, fellowships, experience and credentials as steps. Roles sit in `records/world/` with the steps that are the same everywhere; place layers add what differs (a state license, a national registration). Fields are built one at a time: research first. A role's `alsoIn` lists the other fields it overlaps; `distinctions` names similar roles a member might confuse with it and says, in a sentence or two, where the paths split (training, credential, scope or setting), so overlap is explained rather than hidden.
 
 Any record can carry `supports`: where to send a member for help with that step, as a library id from `library/resources.json`, a record such as an organization, or an outside link, each with a line on why it helps. The checker refuses a library id that isn't in the library.
 

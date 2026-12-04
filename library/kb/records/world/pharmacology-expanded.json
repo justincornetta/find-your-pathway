@@ -44,6 +44,12 @@
    "clinical"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Pharmacologists mostly study drugs in the lab and in models; clinical pharmacologists study how drugs act in people, during trials and in care.",
+    "role": "role:world:pharmacologist"
+   }
+  ],
   "field": "pharmacology",
   "id": "role:world:clinical-pharmacologist",
   "libraryOutcome": "drugdev",
@@ -90,6 +96,12 @@
    "clinical"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Compounding pharmacists are licensed pharmacists who prepare custom medicines; sterile compounding has its own board certification (BCSCP).",
+    "role": "role:world:pharmacist"
+   }
+  ],
   "field": "pharmacology",
   "id": "role:world:compounding-pharmacist",
   "libraryOutcome": "drugdev",
@@ -117,6 +129,12 @@
    "harm-reduction"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Forensic chemists analyze casework evidence for courts in crime labs; analytical chemists test products and quality in pharmaceutical or regulated testing labs.",
+    "role": "role:world:analytical-chemist"
+   }
+  ],
   "field": "pharmacology",
   "id": "role:world:forensic-chemist",
   "libraryOutcome": "drugdev",

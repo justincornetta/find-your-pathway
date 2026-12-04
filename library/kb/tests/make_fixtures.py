@@ -95,6 +95,9 @@ VALID["world"] = [
     {"id": "role:world:researcher", "type": "role", "name": "Researcher", "place": "place:world", "field": "research",
      "summary": "Designs and runs studies.", "checked": "2026-12-01", "sources": [{"source": "source:world:onet"}],
      "related": [], "credentials": ["credential:zz-test:lc"]},
+    {"id": "role:world:coordinator", "type": "role", "name": "Coordinator", "place": "place:world", "field": "research",
+     "summary": "Runs studies day to day.", "checked": "2026-12-01", "sources": [{"source": "source:world:onet"}],
+     "distinctions": [{"role": "role:world:researcher", "difference": "Coordinators run the protocol; researchers design and lead the study."}]},
 ]
 
 # Each record breaks one rule; tests/run_tests.py expects every one to be caught.
@@ -119,6 +122,10 @@ INVALID = {
         {"id": "route:zz:nowhere", "type": "route", "name": "Nowhere", "place": "place:zz", "kind": "typical",
          "steps": [{"requirement": "requirement:zz:none", "order": 1}], "checked": "2026-12-01", "sources": [{"source": "source:zz:act"}],
          "supports": [{"label": "empty"}]},
+        # a distinction that points at a credential instead of a role
+        {"id": "role:zz:mixed-up", "type": "role", "name": "Mixed up", "place": "place:zz", "field": "research", "summary": "X.",
+         "checked": "2026-12-01", "sources": [{"source": "source:zz:act"}],
+         "distinctions": [{"role": "credential:zz:x", "difference": "Not a role."}]},
         # a state's record filed in the national folder
         {"id": "place:zz-north", "type": "place", "name": "North", "level": "state", "parent": "place:zz"},
     ],
