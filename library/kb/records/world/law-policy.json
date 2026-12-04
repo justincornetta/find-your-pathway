@@ -1,0 +1,1035 @@
+[
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:bar-admission",
+  "kind": "exam",
+  "name": "Admission to practice law",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-lawyers"
+   }
+  ],
+  "summary": "Pass the bar exam or equivalent for the place where you will practice, plus character and fitness review.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:compliance-experience",
+  "kind": "experience_hours",
+  "name": "Compliance work experience",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:us:ccb-fees"
+   }
+  ],
+  "summary": "Work in compliance or ethics, often in a regulated industry such as pharmaceuticals, cannabis or psilocybin.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:drug-control-law",
+  "kind": "skill",
+  "name": "Knowledge of drug control law",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:un-1971-convention"
+   }
+  ],
+  "summary": "How international treaties, national scheduling and local reforms fit together, and where medical, research and religious exemptions apply.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:law-degree",
+  "kind": "degree",
+  "name": "Law degree",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-lawyers"
+   }
+  ],
+  "summary": "A professional law degree (a JD in the US after a bachelor's; an undergraduate LLB in many other countries).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:paralegal-training",
+  "kind": "training_program",
+  "name": "Paralegal training",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-paralegals"
+   }
+  ],
+  "summary": "Usually an associate degree or certificate in paralegal studies, or a bachelor's plus a paralegal certificate.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:policy-degree",
+  "kind": "degree",
+  "name": "Degree in public policy, political science or a related field",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-political-scientists"
+   }
+  ],
+  "summary": "A bachelor's for entry roles; a master's (such as an MPP or MPA) or PhD for analyst and research roles.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:policy-experience",
+  "kind": "experience_hours",
+  "name": "Policy experience",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-political-scientists"
+   }
+  ],
+  "summary": "Internships or fellowships with legislators, agencies, think tanks or advocacy groups.",
+  "type": "requirement"
+ },
+ {
+  "alsoIn": [
+   "industry"
+  ],
+  "checked": "2026-12-04",
+  "field": "law-policy",
+  "id": "role:world:compliance-officer",
+  "libraryOutcome": "law",
+  "name": "Compliance officer",
+  "place": "place:world",
+  "related": [
+   "role:world:government-regulator",
+   "role:world:gmp-quality-specialist"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ccb-fees"
+   }
+  ],
+  "summary": "Keeps a licensed business or research program within the rules: record keeping, inspections, training and reporting.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "harm-reduction",
+   "advocacy"
+  ],
+  "checked": "2026-12-04",
+  "field": "law-policy",
+  "id": "role:world:criminal-defense-attorney",
+  "libraryOutcome": "law",
+  "licensed": true,
+  "name": "Criminal defense attorney (drug cases)",
+  "place": "place:world",
+  "related": [
+   "role:world:drug-policy-attorney"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-lawyers"
+   }
+  ],
+  "summary": "Defends people charged with drug offenses, including public defenders; often involved in expungement and diversion as laws change.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "advocacy"
+  ],
+  "checked": "2026-12-04",
+  "field": "law-policy",
+  "id": "role:world:drug-policy-attorney",
+  "libraryOutcome": "law",
+  "licensed": true,
+  "name": "Drug policy attorney",
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:policy-analyst",
+   "role:world:regulatory-attorney"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-lawyers"
+   }
+  ],
+  "summary": "Works on the laws that govern psychedelics: drafting reforms, litigating, advising governments and nonprofits.",
+  "supports": [
+   {
+    "library": "poplar",
+    "why": "Harvard's Project on Psychedelics Law and Regulation: research, events and student opportunities"
+   },
+   {
+    "library": "osu",
+    "why": "Ohio State's psychedelic studies certificate, which includes law and policy"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "field": "law-policy",
+  "id": "role:world:drug-policy-researcher",
+  "libraryOutcome": "law",
+  "name": "Drug policy researcher",
+  "place": "place:world",
+  "related": [
+   "role:world:policy-analyst",
+   "role:world:public-health-researcher"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-political-scientists"
+   }
+  ],
+  "summary": "Studies the effects of drug laws and reforms, such as decriminalization, regulated access and treatment programs, in universities and research institutes.",
+  "supports": [
+   {
+    "library": "poplar",
+    "why": "Psychedelic law and policy research and study"
+   },
+   {
+    "library": "osu",
+    "why": "Psychedelic law and policy research and study"
+   },
+   {
+    "library": "students-for-sensible-drug-policy",
+    "why": "Student drug policy organizing and the psychedelic career pipeline"
+   },
+   {
+    "library": "ssdp",
+    "why": "Student drug policy organizing and the psychedelic career pipeline"
+   },
+   {
+    "library": "drugscience",
+    "why": "Independent drug policy evidence and advocacy organizations"
+   },
+   {
+    "library": "iceers",
+    "why": "Independent drug policy evidence and advocacy organizations"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "law-policy",
+  "id": "role:world:government-regulator",
+  "libraryOutcome": "law",
+  "name": "Government regulator or program staff",
+  "place": "place:world",
+  "related": [
+   "role:world:compliance-officer",
+   "role:world:policy-analyst"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:ors-475a"
+   }
+  ],
+  "summary": "Runs a regulated program: licensing, rulemaking, inspections and compliance, such as Oregon Psilocybin Services or a drug agency.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "advocacy"
+  ],
+  "checked": "2026-12-04",
+  "field": "law-policy",
+  "id": "role:world:international-drug-policy-specialist",
+  "libraryOutcome": "law",
+  "name": "International drug policy specialist",
+  "place": "place:world",
+  "related": [
+   "role:world:policy-analyst",
+   "role:world:drug-policy-attorney"
+  ],
+  "sources": [
+   {
+    "source": "source:world:un-1971-convention"
+   }
+  ],
+  "summary": "Works on the UN drug control treaties, Commission on Narcotic Drugs scheduling, and how countries reform within them.",
+  "supports": [
+   {
+    "library": "poplar",
+    "why": "Psychedelic law and policy research and study"
+   },
+   {
+    "library": "osu",
+    "why": "Psychedelic law and policy research and study"
+   },
+   {
+    "library": "students-for-sensible-drug-policy",
+    "why": "Student drug policy organizing and the psychedelic career pipeline"
+   },
+   {
+    "library": "ssdp",
+    "why": "Student drug policy organizing and the psychedelic career pipeline"
+   },
+   {
+    "library": "drugscience",
+    "why": "Independent drug policy evidence and advocacy organizations"
+   },
+   {
+    "library": "iceers",
+    "why": "Independent drug policy evidence and advocacy organizations"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "law-policy",
+  "id": "role:world:legislative-staffer",
+  "libraryOutcome": "law",
+  "name": "Legislative staffer",
+  "place": "place:world",
+  "related": [
+   "role:world:policy-analyst",
+   "role:world:lobbyist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-political-scientists"
+   }
+  ],
+  "summary": "Works for a legislator or committee drafting bills and briefing members; psychedelic reform bills are drafted and negotiated by staff.",
+  "supports": [
+   {
+    "library": "poplar",
+    "why": "Psychedelic law and policy research and study"
+   },
+   {
+    "library": "osu",
+    "why": "Psychedelic law and policy research and study"
+   },
+   {
+    "library": "students-for-sensible-drug-policy",
+    "why": "Student drug policy organizing and the psychedelic career pipeline"
+   },
+   {
+    "library": "ssdp",
+    "why": "Student drug policy organizing and the psychedelic career pipeline"
+   },
+   {
+    "library": "drugscience",
+    "why": "Independent drug policy evidence and advocacy organizations"
+   },
+   {
+    "library": "iceers",
+    "why": "Independent drug policy evidence and advocacy organizations"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "advocacy"
+  ],
+  "checked": "2026-12-04",
+  "field": "law-policy",
+  "id": "role:world:lobbyist",
+  "libraryOutcome": "law",
+  "name": "Lobbyist or government relations specialist",
+  "place": "place:world",
+  "related": [
+   "role:world:legislative-staffer",
+   "role:world:policy-analyst"
+  ],
+  "sources": [
+   {
+    "source": "source:us:lda-guidance"
+   }
+  ],
+  "summary": "Represents an organization's interests to lawmakers and agencies. Federal and most state lobbyists must register and report.",
+  "supports": [
+   {
+    "library": "poplar",
+    "why": "Psychedelic law and policy research and study"
+   },
+   {
+    "library": "osu",
+    "why": "Psychedelic law and policy research and study"
+   },
+   {
+    "library": "students-for-sensible-drug-policy",
+    "why": "Student drug policy organizing and the psychedelic career pipeline"
+   },
+   {
+    "library": "ssdp",
+    "why": "Student drug policy organizing and the psychedelic career pipeline"
+   },
+   {
+    "library": "drugscience",
+    "why": "Independent drug policy evidence and advocacy organizations"
+   },
+   {
+    "library": "iceers",
+    "why": "Independent drug policy evidence and advocacy organizations"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "law-policy",
+  "id": "role:world:paralegal",
+  "libraryOutcome": "law",
+  "name": "Paralegal",
+  "place": "place:world",
+  "related": [
+   "role:world:drug-policy-attorney",
+   "role:world:compliance-officer"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-paralegals"
+   }
+  ],
+  "summary": "Supports lawyers with research, drafting and case work; an entry point into drug policy, regulatory and cannabis law practices.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "pharmacology",
+   "industry"
+  ],
+  "checked": "2026-12-04",
+  "field": "law-policy",
+  "id": "role:world:patent-attorney",
+  "libraryOutcome": "law",
+  "name": "Patent attorney or agent",
+  "place": "place:world",
+  "related": [
+   "role:world:medicinal-chemist",
+   "role:world:regulatory-attorney"
+  ],
+  "sources": [
+   {
+    "source": "source:us:uspto-fees"
+   }
+  ],
+  "summary": "Protects inventions such as new compounds, formulations and treatment methods. Agents need a science degree and the patent bar; attorneys also need a law license.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research",
+   "advocacy"
+  ],
+  "checked": "2026-12-04",
+  "field": "law-policy",
+  "id": "role:world:policy-analyst",
+  "libraryOutcome": "law",
+  "name": "Drug policy analyst",
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:drug-policy-researcher",
+   "role:world:legislative-staffer"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-political-scientists"
+   }
+  ],
+  "summary": "Researches and writes about how drug laws work and what reforms would do, for think tanks, nonprofits and governments.",
+  "supports": [
+   {
+    "library": "poplar",
+    "why": "Psychedelic law and policy research and study"
+   },
+   {
+    "library": "osu",
+    "why": "Psychedelic law and policy research and study"
+   },
+   {
+    "library": "students-for-sensible-drug-policy",
+    "why": "Student drug policy organizing and the psychedelic career pipeline"
+   },
+   {
+    "library": "ssdp",
+    "why": "Student drug policy organizing and the psychedelic career pipeline"
+   },
+   {
+    "library": "drugscience",
+    "why": "Independent drug policy evidence and advocacy organizations"
+   },
+   {
+    "library": "iceers",
+    "why": "Independent drug policy evidence and advocacy organizations"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry"
+  ],
+  "checked": "2026-12-04",
+  "field": "law-policy",
+  "id": "role:world:psychedelic-business-attorney",
+  "libraryOutcome": "law",
+  "licensed": true,
+  "name": "Cannabis and psychedelic business attorney",
+  "place": "place:world",
+  "related": [
+   "role:world:compliance-officer",
+   "role:world:government-regulator"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-lawyers"
+   }
+  ],
+  "substances": [
+   "psilocybin",
+   "cannabis",
+   "ketamine"
+  ],
+  "summary": "Advises licensed service centers, manufacturers, clinics and cannabis businesses on licensing, contracts and compliance.",
+  "supports": [
+   {
+    "library": "poplar",
+    "why": "Harvard's Project on Psychedelics Law and Regulation: research, events and student opportunities"
+   },
+   {
+    "library": "osu",
+    "why": "Ohio State's psychedelic studies certificate, which includes law and policy"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry",
+   "pharmacology"
+  ],
+  "checked": "2026-12-04",
+  "field": "law-policy",
+  "id": "role:world:regulatory-attorney",
+  "libraryOutcome": "law",
+  "licensed": true,
+  "name": "FDA and DEA regulatory attorney",
+  "place": "place:world",
+  "related": [
+   "role:world:regulatory-affairs-specialist",
+   "role:world:drug-development-scientist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-lawyers"
+   }
+  ],
+  "summary": "Guides drug developers and researchers through FDA approval, DEA registration and scheduling.",
+  "supports": [
+   {
+    "library": "poplar",
+    "why": "Harvard's Project on Psychedelics Law and Regulation: research, events and student opportunities"
+   },
+   {
+    "library": "osu",
+    "why": "Ohio State's psychedelic studies certificate, which includes law and policy"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "advocacy"
+  ],
+  "checked": "2026-12-04",
+  "field": "law-policy",
+  "id": "role:world:religious-freedom-attorney",
+  "libraryOutcome": "law",
+  "licensed": true,
+  "name": "Religious freedom and Indigenous rights attorney",
+  "place": "place:world",
+  "related": [
+   "role:world:ethnobotanist",
+   "role:world:drug-policy-attorney"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-lawyers"
+   },
+   {
+    "source": "source:us:dea-rfra-guidance"
+   }
+  ],
+  "substances": [
+   "peyote",
+   "ayahuasca",
+   "psilocybin"
+  ],
+  "summary": "Represents churches and Indigenous communities seeking legal protection for sacramental use, such as RFRA exemptions and the peyote exemption.",
+  "supports": [
+   {
+    "library": "poplar",
+    "why": "Harvard's Project on Psychedelics Law and Regulation: research, events and student opportunities"
+   },
+   {
+    "library": "osu",
+    "why": "Ohio State's psychedelic studies certificate, which includes law and policy"
+   },
+   {
+    "library": "chacruna",
+    "why": "Work on religious use, Indigenous reciprocity and policy"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:attorney-typical",
+  "kind": "typical",
+  "name": "Typical road to practicing law",
+  "place": "place:world",
+  "role": "role:world:drug-policy-attorney",
+  "sources": [
+   {
+    "source": "source:world:bls-lawyers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:bar-admission"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:drug-control-law"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:business-attorney-typical",
+  "kind": "typical",
+  "name": "Typical road to cannabis and psychedelic business law",
+  "place": "place:world",
+  "role": "role:world:psychedelic-business-attorney",
+  "sources": [
+   {
+    "source": "source:world:bls-lawyers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:bar-admission"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:drug-control-law"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:compliance-typical",
+  "kind": "typical",
+  "name": "Typical road to compliance",
+  "place": "place:world",
+  "role": "role:world:compliance-officer",
+  "sources": [
+   {
+    "source": "source:us:ccb-fees"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:policy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:compliance-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:defense-attorney-typical",
+  "kind": "typical",
+  "name": "Typical road to criminal defense",
+  "place": "place:world",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:world:bls-lawyers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:bar-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:international-policy-typical",
+  "kind": "typical",
+  "name": "Typical road to international drug policy",
+  "place": "place:world",
+  "role": "role:world:international-drug-policy-specialist",
+  "sources": [
+   {
+    "source": "source:world:un-1971-convention"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:policy-degree"
+   },
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:policy-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:drug-control-law"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:legislative-staffer-typical",
+  "kind": "typical",
+  "name": "Typical road to legislative staff",
+  "place": "place:world",
+  "role": "role:world:legislative-staffer",
+  "sources": [
+   {
+    "source": "source:world:bls-political-scientists"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:policy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:policy-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:lobbyist-typical",
+  "kind": "typical",
+  "name": "Typical road to government relations",
+  "place": "place:world",
+  "role": "role:world:lobbyist",
+  "sources": [
+   {
+    "source": "source:us:lda-guidance"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:policy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:policy-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:paralegal-typical",
+  "kind": "typical",
+  "name": "Typical road to paralegal work",
+  "place": "place:world",
+  "role": "role:world:paralegal",
+  "sources": [
+   {
+    "source": "source:world:bls-paralegals"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:paralegal-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:policy-analyst-typical",
+  "kind": "typical",
+  "name": "Typical road to policy analysis",
+  "place": "place:world",
+  "role": "role:world:policy-analyst",
+  "sources": [
+   {
+    "source": "source:world:bls-political-scientists"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:policy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:policy-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:drug-control-law"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:policy-researcher-typical",
+  "kind": "typical",
+  "name": "Typical road to drug policy research",
+  "place": "place:world",
+  "role": "role:world:drug-policy-researcher",
+  "sources": [
+   {
+    "source": "source:world:bls-political-scientists"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:policy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:graduate-research-degree"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:drug-control-law"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:regulator-typical",
+  "kind": "typical",
+  "name": "Typical road to regulatory agency work",
+  "place": "place:world",
+  "role": "role:world:government-regulator",
+  "sources": [
+   {
+    "source": "source:us-or:ors-475a"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:policy-degree"
+   },
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:policy-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:drug-control-law"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:regulatory-attorney-typical",
+  "kind": "typical",
+  "name": "Typical road to regulatory law",
+  "place": "place:world",
+  "role": "role:world:regulatory-attorney",
+  "sources": [
+   {
+    "source": "source:world:bls-lawyers"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:bar-admission"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:regulatory-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:religious-freedom-attorney-typical",
+  "kind": "typical",
+  "name": "Typical road to religious freedom law",
+  "place": "place:world",
+  "role": "role:world:religious-freedom-attorney",
+  "sources": [
+   {
+    "source": "source:world:bls-lawyers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:bar-admission"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:drug-control-law"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:access-benefit-sharing"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Convention on Psychotropic Substances, Vienna, 21 Feb 1971 (in force 16 Aug 1976)",
+  "id": "rule:world:1971-convention",
+  "kind": "treaty",
+  "name": "UN Convention on Psychotropic Substances (1971)",
+  "place": "place:world",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:world:un-1971-convention"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "The treaty most countries' psychedelic scheduling rests on. It limits listed substances to medical and scientific use; the Commission on Narcotic Drugs decides scheduling on WHO advice.",
+  "type": "rule"
+ },
+ {
+  "id": "source:world:bls-lawyers",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Lawyers",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/legal/lawyers.htm"
+ },
+ {
+  "id": "source:world:bls-paralegals",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Paralegals and Legal Assistants",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm"
+ },
+ {
+  "id": "source:world:bls-political-scientists",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Political Scientists",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/life-physical-and-social-science/political-scientists.htm"
+ },
+ {
+  "id": "source:world:un-1971-convention",
+  "kind": "statute",
+  "name": "UN Convention on Psychotropic Substances, 1971 (UNODC text)",
+  "place": "place:world",
+  "publisher": "United Nations Office on Drugs and Crime",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.unodc.org/pdf/convention_1971_en.pdf"
+ }
+]

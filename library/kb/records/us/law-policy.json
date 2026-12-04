@@ -1,0 +1,801 @@
+[
+ {
+  "abbrev": "CCEP",
+  "checked": "2026-12-04",
+  "id": "credential:us:ccep",
+  "issuer": "organization:us:ccb",
+  "kind": "certification",
+  "name": "Certified Compliance & Ethics Professional (CCEP)",
+  "place": "place:us",
+  "scope": "General compliance credential; an international version (CCEP-I) also exists.",
+  "sources": [
+   {
+    "source": "source:us:ccb-fees"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "CP",
+  "checked": "2026-12-04",
+  "id": "credential:us:cp",
+  "issuer": "organization:us:nala",
+  "kind": "certification",
+  "name": "Certified Paralegal (CP)",
+  "place": "place:us",
+  "scope": "Voluntary national paralegal certification (knowledge and skills exams).",
+  "sources": [
+   {
+    "source": "source:us:nala-fees-guide"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "credential:us:uspto-registration",
+  "issuer": "organization:us:uspto",
+  "kind": "registration",
+  "name": "Registered patent attorney or agent",
+  "place": "place:us",
+  "scope": "Authorizes practice before the USPTO in patent matters.",
+  "sources": [
+   {
+    "source": "source:us:uspto-fees"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "administrator": "organization:us:ncbe",
+  "checked": "2026-12-04",
+  "id": "exam:us:bar",
+  "name": "Bar examination (NextGen UBE or state exam)",
+  "notes": "Most jurisdictions move to the NextGen UBE between July 2026 and July 2028. Each state sets its own application fee, so fees come with each state's layer.",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ncbe-mbe"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "abbrev": "LSAT",
+  "administrator": "organization:us:lsac",
+  "checked": "2026-12-04",
+  "id": "exam:us:lsat",
+  "name": "Law School Admission Test (LSAT)",
+  "notes": "In-person testing for nearly everyone from the 2026-27 cycle.",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:lsac-fees"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "abbrev": "MPRE",
+  "administrator": "organization:us:ncbe",
+  "checked": "2026-12-04",
+  "id": "exam:us:mpre",
+  "name": "Multistate Professional Responsibility Examination (MPRE)",
+  "notes": "Required for bar admission in almost every US jurisdiction.",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ncbe-mpre"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "administrator": "organization:us:uspto",
+  "checked": "2026-12-04",
+  "id": "exam:us:patent-bar",
+  "name": "USPTO registration examination (patent bar)",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:uspto-fees"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "amount": 219,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:lsat",
+  "id": "fee:us:cas",
+  "name": "LSAC Credential Assembly Service",
+  "notes": "Plus $45 per law school report.",
+  "per": "once",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:lsac-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 350,
+  "audience": "member",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:ccep",
+  "id": "fee:us:ccep-member",
+  "name": "CCEP exam, SCCE or HCCA member",
+  "notes": "Renewal $125.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ccb-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 450,
+  "audience": "nonmember",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:ccep",
+  "id": "fee:us:ccep-nonmember",
+  "name": "CCEP exam, nonmember",
+  "notes": "Renewal $245.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ccb-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "member",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:cp",
+  "id": "fee:us:cp-member",
+  "name": "NALA CP exam, member",
+  "notes": "Student rate $150. Confirm on nala.org.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nala-fees-guide"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 375,
+  "audience": "nonmember",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:cp",
+  "id": "fee:us:cp-nonmember",
+  "name": "NALA CP exam, nonmember",
+  "notes": "Student rate $175. Confirm on nala.org.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nala-fees-guide"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 253,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:lsat",
+  "id": "fee:us:lsat",
+  "name": "LSAT registration",
+  "notes": "Includes LSAT Argumentative Writing. Fee waivers available.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:lsac-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 185,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:mpre",
+  "id": "fee:us:mpre",
+  "name": "MPRE test fee",
+  "notes": "For all 2026 and 2027 administrations.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ncbe-mpre"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 118,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:patent-bar",
+  "id": "fee:us:patent-bar-application",
+  "name": "USPTO registration exam application",
+  "notes": "Non-refundable.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:uspto-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 226,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:patent-bar",
+  "id": "fee:us:patent-bar-exam",
+  "name": "USPTO registration exam (commercial test center)",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:uspto-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:ccb",
+  "kind": "certifying_body",
+  "name": "Compliance Certification Board (CCB, with SCCE and HCCA)",
+  "place": "place:us",
+  "role": "Awards the CCEP and related compliance credentials.",
+  "sources": [
+   {
+    "source": "source:us:ccb-fees"
+   }
+  ],
+  "type": "organization",
+  "url": "https://corporatecompliance.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:lsac",
+  "kind": "exam_vendor",
+  "name": "Law School Admission Council (LSAC)",
+  "place": "place:us",
+  "role": "Runs the LSAT and the Credential Assembly Service for law school applications.",
+  "sources": [
+   {
+    "source": "source:us:lsac-fees"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.lsac.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:nala",
+  "kind": "certifying_body",
+  "name": "NALA, The Paralegal Association",
+  "place": "place:us",
+  "role": "Awards the Certified Paralegal (CP) credential.",
+  "sources": [
+   {
+    "source": "source:us:nala-fees-guide"
+   }
+  ],
+  "type": "organization",
+  "url": "https://nala.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:ncbe",
+  "kind": "exam_vendor",
+  "name": "National Conference of Bar Examiners (NCBE)",
+  "place": "place:us",
+  "role": "Writes the MPRE and the NextGen bar exam that states administer.",
+  "sources": [
+   {
+    "source": "source:us:ncbe-mpre"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.ncbex.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:uspto",
+  "kind": "government",
+  "name": "U.S. Patent and Trademark Office (USPTO)",
+  "place": "place:us",
+  "role": "Registers patent attorneys and agents through its registration exam.",
+  "sources": [
+   {
+    "source": "source:us:uspto-fees"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.uspto.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:aba-jd",
+  "kind": "degree",
+  "name": "JD from an ABA-approved law school",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:aba-accreditation"
+   }
+  ],
+  "summary": "Every state accepts it for the bar exam; 46 states limit bar eligibility to graduates of ABA-approved schools.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:bar-exam",
+  "kind": "exam",
+  "name": "Pass a state bar exam",
+  "place": "place:us",
+  "refs": [
+   "exam:us:bar"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ncbe-mbe"
+   }
+  ],
+  "summary": "Taken in the state where you seek admission, with a character and fitness review.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:ccep-exam",
+  "kind": "exam",
+  "name": "Pass the CCEP exam",
+  "place": "place:us",
+  "refs": [
+   "credential:us:ccep"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ccb-fees"
+   }
+  ],
+  "summary": "After meeting the board's continuing education and experience requirements.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:cp-exam",
+  "kind": "exam",
+  "name": "Pass the NALA CP exams",
+  "place": "place:us",
+  "refs": [
+   "credential:us:cp"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nala-fees-guide"
+   }
+  ],
+  "summary": "A knowledge exam and a skills exam, after meeting education or experience eligibility.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:lda-registration",
+  "kind": "application",
+  "name": "Register as a federal lobbyist when required",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:lda-guidance"
+   }
+  ],
+  "summary": "Required when you make more than one lobbying contact for a client and lobbying is 20% or more of your time for that client. Most states have their own lobbyist registration.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:lsat",
+  "kind": "exam",
+  "name": "Take the LSAT",
+  "place": "place:us",
+  "refs": [
+   "exam:us:lsat"
+  ],
+  "sources": [
+   {
+    "source": "source:us:lsac-fees"
+   }
+  ],
+  "summary": "Required or accepted by nearly all ABA-approved law schools.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:mpre",
+  "kind": "exam",
+  "name": "Pass the MPRE",
+  "place": "place:us",
+  "refs": [
+   "exam:us:mpre"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ncbe-mpre"
+   }
+  ],
+  "summary": "The professional responsibility exam; can be taken during law school.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:patent-bar",
+  "kind": "exam",
+  "name": "Pass the USPTO registration exam",
+  "place": "place:us",
+  "refs": [
+   "exam:us:patent-bar"
+  ],
+  "sources": [
+   {
+    "source": "source:us:uspto-fees"
+   }
+  ],
+  "summary": "Open to applicants with the required scientific or technical background.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us:mpre"
+  ],
+  "id": "route:us:attorney",
+  "kind": "typical",
+  "name": "Attorney in the US",
+  "place": "place:us",
+  "role": "role:world:drug-policy-attorney",
+  "sources": [
+   {
+    "source": "source:us:aba-accreditation"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:policy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us:bar-exam"
+   },
+   {
+    "order": 6,
+    "requirement": "requirement:world:drug-control-law"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us:ccep",
+  "fees": [
+   "fee:us:ccep-member",
+   "fee:us:ccep-nonmember"
+  ],
+  "id": "route:us:compliance",
+  "kind": "typical",
+  "name": "Compliance professional in the US",
+  "place": "place:us",
+  "role": "role:world:compliance-officer",
+  "sources": [
+   {
+    "source": "source:us:ccb-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:compliance-experience"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:us:ccep-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:us:lobbyist",
+  "kind": "typical",
+  "name": "Federal lobbyist in the US",
+  "place": "place:us",
+  "role": "role:world:lobbyist",
+  "sources": [
+   {
+    "source": "source:us:lda-guidance"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:policy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:policy-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:lda-registration"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us:cp",
+  "fees": [
+   "fee:us:cp-member",
+   "fee:us:cp-nonmember"
+  ],
+  "id": "route:us:paralegal",
+  "kind": "typical",
+  "name": "Certified paralegal in the US",
+  "place": "place:us",
+  "role": "role:world:paralegal",
+  "sources": [
+   {
+    "source": "source:us:nala-fees-guide"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:paralegal-training"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:us:cp-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us:uspto-registration",
+  "fees": [
+   "fee:us:patent-bar-application",
+   "fee:us:patent-bar-exam"
+  ],
+  "id": "route:us:patent-practitioner",
+  "kind": "typical",
+  "name": "Patent agent or attorney in the US",
+  "place": "place:us",
+  "role": "role:world:patent-attorney",
+  "sources": [
+   {
+    "source": "source:us:uspto-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:patent-bar"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:us:bar-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us:mpre"
+  ],
+  "id": "route:us:regulatory-attorney",
+  "kind": "typical",
+  "name": "FDA and DEA regulatory attorney in the US",
+  "place": "place:us",
+  "role": "role:world:regulatory-attorney",
+  "sources": [
+   {
+    "source": "source:us:aba-accreditation"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us:bar-exam"
+   },
+   {
+    "optional": true,
+    "order": 6,
+    "requirement": "requirement:world:regulatory-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:us:aba-accreditation",
+  "kind": "agency_page",
+  "name": "ABA Section of Legal Education: Accreditation",
+  "place": "place:us",
+  "publisher": "American Bar Association",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.americanbar.org/groups/legal_education/about_us/accreditation/"
+ },
+ {
+  "id": "source:us:ccb-fees",
+  "kind": "fee_schedule",
+  "name": "Compliance Certification Board: certification fees",
+  "place": "place:us",
+  "publisher": "organization:us:ccb",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://hcca-info.org/certification/about-certification/fees"
+ },
+ {
+  "id": "source:us:ccb-renewal",
+  "kind": "fee_schedule",
+  "name": "Compliance Certification Board: fees (renewal)",
+  "place": "place:us",
+  "publisher": "organization:us:ccb",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://corporatecompliance.org/certification/about-certification/fees"
+ },
+ {
+  "id": "source:us:lda-guidance",
+  "kind": "handbook",
+  "name": "Lobbying Disclosure Act Guidance (rev. Feb 28, 2025)",
+  "place": "place:us",
+  "publisher": "Clerk of the House and Secretary of the Senate",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://lobbyingdisclosure.house.gov/ldaguidance.pdf"
+ },
+ {
+  "id": "source:us:lsac-fees",
+  "kind": "fee_schedule",
+  "name": "LSAC: LSAT and CAS fees",
+  "place": "place:us",
+  "publisher": "organization:us:lsac",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.lsac.org/lsat/lsat-dates-deadlines-score-release-dates/lsat-cas-fees"
+ },
+ {
+  "id": "source:us:nala-fees-guide",
+  "kind": "agency_page",
+  "name": "Mometrix: CLA/CP exam (NALA fees)",
+  "notes": "Fee figures only; confirm on nala.org testing fees.",
+  "place": "place:us",
+  "publisher": "Mometrix",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.mometrix.com/academy/clacp-exam/"
+ },
+ {
+  "id": "source:us:ncbe-mbe",
+  "kind": "agency_page",
+  "name": "NCBE: Registering for the MBE (NextGen transition)",
+  "place": "place:us",
+  "publisher": "organization:us:ncbe",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ncbex.org/exams/mbe/registering-mbe"
+ },
+ {
+  "id": "source:us:ncbe-mpre",
+  "kind": "agency_page",
+  "name": "NCBE: Registering for the MPRE",
+  "place": "place:us",
+  "publisher": "organization:us:ncbe",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ncbex.org/EXAMS/MPRE/REGISTRATION"
+ },
+ {
+  "id": "source:us:uspto-fees",
+  "kind": "regulation",
+  "name": "37 CFR 1.21: Miscellaneous fees (registration of patent attorneys and agents)",
+  "place": "place:us",
+  "publisher": "organization:us:uspto",
+  "retrieved": "2026-12-04",
+  "tier": "official_copy",
+  "type": "source",
+  "url": "https://www.law.cornell.edu/cfr/text/37/1.21"
+ }
+]
