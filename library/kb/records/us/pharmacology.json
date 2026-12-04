@@ -1,0 +1,674 @@
+[
+ {
+  "abbrev": "BCPP",
+  "checked": "2026-12-04",
+  "id": "credential:us:bcpp",
+  "issuer": "organization:us:bps",
+  "kind": "certification",
+  "name": "Board Certified Psychiatric Pharmacist (BCPP)",
+  "place": "place:us",
+  "renewal": {
+   "periodMonths": 84
+  },
+  "scope": "Specialty board certification in psychiatric pharmacy; recertify every seven years.",
+  "sources": [
+   {
+    "source": "source:us:bps-bcpp-eligibility"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "CPhT",
+  "checked": "2026-12-04",
+  "id": "credential:us:cpht",
+  "issuer": "organization:us:ptcb",
+  "kind": "certification",
+  "name": "Certified Pharmacy Technician (CPhT)",
+  "place": "place:us",
+  "renewal": {
+   "periodMonths": 24
+  },
+  "scope": "National technician certification; many states and employers require it.",
+  "sources": [
+   {
+    "source": "source:us:ptcb-cpht"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "DABT",
+  "checked": "2026-12-04",
+  "id": "credential:us:dabt",
+  "issuer": "organization:us:abt",
+  "kind": "certification",
+  "name": "Diplomate of the American Board of Toxicology (DABT)",
+  "place": "place:us",
+  "renewal": {
+   "periodMonths": 60
+  },
+  "scope": "Board certification in general toxicology; exams are given at Pearson VUE centers worldwide.",
+  "sources": [
+   {
+    "source": "source:us:abt-pearson"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "MPJE",
+  "administrator": "organization:us:nabp",
+  "checked": "2026-12-04",
+  "id": "exam:us:mpje",
+  "name": "Multistate Pharmacy Jurisprudence Examination (MPJE / UMPJE)",
+  "notes": "State pharmacy law exam; a uniform version (UMPJE) is being adopted state by state from 2026.",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nabp-bulletin-apply"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "abbrev": "NAPLEX",
+  "administrator": "organization:us:nabp",
+  "checked": "2026-12-04",
+  "id": "exam:us:naplex",
+  "name": "North American Pharmacist Licensure Examination (NAPLEX)",
+  "notes": "Required for pharmacist licensure in every US state.",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nabp-bulletin-apply"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "abbrev": "PTCE",
+  "administrator": "organization:us:ptcb",
+  "checked": "2026-12-04",
+  "id": "exam:us:ptce",
+  "name": "Pharmacy Technician Certification Exam (PTCE)",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ptcb-cpht"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "amount": 600,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:bcpp",
+  "id": "fee:us:bcpp",
+  "name": "BCPP certification exam, first attempt",
+  "notes": "Retake within a year $300. Annual maintenance $125; recertification application $400.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:bps-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 55,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:cpht",
+  "id": "fee:us:cpht-renewal",
+  "name": "CPhT recertification",
+  "notes": "Every two years.",
+  "per": "period",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ptcb-billing-terms"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:dabt",
+  "id": "fee:us:dabt-application",
+  "name": "DABT application",
+  "notes": "Due April 30; confirm in the ABT Candidate Handbook.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:dabt-guide"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:dabt",
+  "id": "fee:us:dabt-exam",
+  "name": "DABT exam",
+  "notes": "Due August 31; non-refundable. Confirm in the ABT Candidate Handbook.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:dabt-guide"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 350,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "effective": "2027-04-01",
+  "for": "exam:us:mpje",
+  "id": "fee:us:mpje-2027",
+  "name": "MPJE exam purchase (from Apr 1, 2027)",
+  "notes": "As listed in Oregon's rule filing; confirm the national figure with NABP.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:or-pharmacy-exam-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 170,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:mpje",
+  "id": "fee:us:mpje-current",
+  "name": "MPJE exam purchase (until Mar 31, 2027)",
+  "notes": "Plus a $100 eligibility application per state.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:or-pharmacy-exam-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 520,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:naplex",
+  "id": "fee:us:naplex",
+  "name": "NAPLEX exam purchase",
+  "notes": "Retakes also $520.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:or-pharmacy-exam-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:naplex",
+  "id": "fee:us:naplex-application",
+  "name": "NAPLEX eligibility application",
+  "notes": "Non-refundable. Some states add an $85 NABP processing fee.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nabp-bulletin-apply"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 129,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:ptce",
+  "id": "fee:us:ptce",
+  "name": "PTCE application and exam",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ptcb-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:abt",
+  "kind": "certifying_body",
+  "name": "American Board of Toxicology (ABT)",
+  "place": "place:us",
+  "role": "Awards the Diplomate of the American Board of Toxicology (DABT).",
+  "sources": [
+   {
+    "source": "source:us:abt-pearson"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.abtox.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:bps",
+  "kind": "certifying_body",
+  "name": "Board of Pharmacy Specialties (BPS)",
+  "place": "place:us",
+  "role": "Awards pharmacy specialty board certifications, including the BCPP.",
+  "sources": [
+   {
+    "source": "source:us:bps-fees"
+   }
+  ],
+  "type": "organization",
+  "url": "https://bpsweb.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:nabp",
+  "kind": "exam_vendor",
+  "name": "National Association of Boards of Pharmacy (NABP)",
+  "place": "place:us",
+  "role": "Runs the NAPLEX and the MPJE/UMPJE pharmacy law exam.",
+  "sources": [
+   {
+    "source": "source:us:nabp-bulletin-apply"
+   }
+  ],
+  "type": "organization",
+  "url": "https://nabp.pharmacy"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:ptcb",
+  "kind": "certifying_body",
+  "name": "Pharmacy Technician Certification Board (PTCB)",
+  "place": "place:us",
+  "role": "Awards the CPhT and advanced technician credentials.",
+  "sources": [
+   {
+    "source": "source:us:ptcb-cpht"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.ptcb.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:bcpp-exam",
+  "kind": "exam",
+  "name": "Pass the BCPP exam",
+  "place": "place:us",
+  "refs": [
+   "credential:us:bcpp"
+  ],
+  "sources": [
+   {
+    "source": "source:us:bps-fees"
+   }
+  ],
+  "summary": "Taken once the practice or residency requirement is met; a current pharmacist license is required.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:dabt-exam",
+  "kind": "exam",
+  "name": "Pass the DABT exam",
+  "place": "place:us",
+  "refs": [
+   "credential:us:dabt"
+  ],
+  "sources": [
+   {
+    "source": "source:us:abt-pearson"
+   }
+  ],
+  "summary": "Given once a year at Pearson VUE test centers.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:mpje",
+  "kind": "exam",
+  "name": "Pass the state law exam (MPJE or UMPJE)",
+  "place": "place:us",
+  "refs": [
+   "exam:us:mpje"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nabp-bulletin-apply"
+   }
+  ],
+  "summary": "Taken for each state where you seek a license; a few states use their own law exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:naplex",
+  "kind": "exam",
+  "name": "Pass the NAPLEX",
+  "place": "place:us",
+  "refs": [
+   "exam:us:naplex"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nabp-bulletin-apply"
+   }
+  ],
+  "summary": "Open to graduates of ACPE-accredited entry-level pharmacy programs, or those with FPGEC certification for degrees from outside the US.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:ptce",
+  "kind": "exam",
+  "name": "Pass the PTCE",
+  "place": "place:us",
+  "refs": [
+   "exam:us:ptce"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ptcb-cpht"
+   }
+  ],
+  "summary": "After a PTCB-recognized program or equivalent work experience; you must live in the US or its territories.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "fees": [
+   "fee:us:naplex-application",
+   "fee:us:naplex",
+   "fee:us:mpje-current",
+   "fee:us:mpje-2027"
+  ],
+  "id": "route:us:pharmacist",
+  "kind": "typical",
+  "name": "Pharmacist in the US",
+  "place": "place:us",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us:nabp-bulletin-apply"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:mpje"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:pharmacy-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us:cpht",
+  "fees": [
+   "fee:us:ptce",
+   "fee:us:cpht-renewal"
+  ],
+  "id": "route:us:pharmacy-technician",
+  "kind": "typical",
+  "name": "Pharmacy technician in the US",
+  "place": "place:us",
+  "role": "role:world:pharmacy-technician",
+  "sources": [
+   {
+    "source": "source:us:ptcb-cpht"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-tech-training"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:ptce"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:professional-license"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us:bcpp",
+  "fees": [
+   "fee:us:bcpp"
+  ],
+  "id": "route:us:psychiatric-pharmacist",
+  "kind": "typical",
+  "name": "Psychiatric pharmacist in the US",
+  "place": "place:us",
+  "role": "role:world:psychiatric-pharmacist",
+  "sources": [
+   {
+    "source": "source:us:bps-bcpp-eligibility"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:mpje"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:psychiatric-pharmacy-experience"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us:bcpp-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us:dabt",
+  "fees": [
+   "fee:us:dabt-application",
+   "fee:us:dabt-exam"
+  ],
+  "id": "route:us:toxicologist",
+  "kind": "typical",
+  "name": "Board-certified toxicologist (DABT)",
+  "place": "place:us",
+  "role": "role:world:toxicologist",
+  "sources": [
+   {
+    "source": "source:us:abt-pearson"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacology-phd"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:toxicology-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:dabt-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:us:abt-pearson",
+  "kind": "agency_page",
+  "name": "Pearson VUE: American Board of Toxicology",
+  "place": "place:us",
+  "publisher": "organization:us:abt",
+  "retrieved": "2026-12-04",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://www.pearsonvue.com/us/en/abt.html"
+ },
+ {
+  "id": "source:us:bps-bcpp-eligibility",
+  "kind": "agency_page",
+  "name": "BPS Board Certified Psychiatric Pharmacist badge criteria (Credly, issued by BPS)",
+  "place": "place:us",
+  "publisher": "organization:us:bps",
+  "retrieved": "2026-12-04",
+  "tier": "official_copy",
+  "type": "source",
+  "url": "https://www.credly.com/org/board-of-pharmacy-specialties/badge/board-certified-psychiatric-pharmacist"
+ },
+ {
+  "id": "source:us:bps-fees",
+  "kind": "fee_schedule",
+  "name": "BPS: Upcoming deadlines, dates and fees",
+  "place": "place:us",
+  "publisher": "organization:us:bps",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://bpsweb.org/?p=2218"
+ },
+ {
+  "id": "source:us:dabt-guide",
+  "kind": "agency_page",
+  "name": "Open Exam Prep: Current DABT exam facts",
+  "notes": "Fees, dates and eligibility summary; confirm in the ABT Candidate Handbook.",
+  "place": "place:us",
+  "publisher": "Open Exam Prep",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://open-exam-prep.com/study-guides/dabt/exam-overview-study-design/exam-facts"
+ },
+ {
+  "id": "source:us:nabp-bulletin-apply",
+  "kind": "exam_bulletin",
+  "name": "NABP: NAPLEX/MPJE Candidate Application Bulletin, How to apply",
+  "place": "place:us",
+  "publisher": "organization:us:nabp",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://read.nxtbook.com/nabp/bulletin/naplex_mpje_bulletin/how_to_apply.html"
+ },
+ {
+  "id": "source:us:or-pharmacy-exam-fees",
+  "kind": "proposed_regulation",
+  "name": "Oregon Board of Pharmacy: Div 110/115 UMPJE notice, NABP exam fees",
+  "notes": "States the NABP NAPLEX and MPJE purchase fees, including the April 2027 MPJE change.",
+  "place": "place:us",
+  "publisher": "Oregon Board of Pharmacy",
+  "retrieved": "2026-12-04",
+  "tier": "official_copy",
+  "type": "source",
+  "url": "https://www.oregon.gov/pharmacy/Documents/Div-110-115-UMPJE_NoticeFilingTrackedChanges.pdf"
+ },
+ {
+  "id": "source:us:ptcb-billing-terms",
+  "kind": "fee_schedule",
+  "name": "PTCB: Direct billing terms of use (fee table)",
+  "place": "place:us",
+  "publisher": "organization:us:ptcb",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ptcb.org/wp-content/uploads/2025/03/Direct-Billing-Terms-of-Use-Agreement.pdf"
+ },
+ {
+  "id": "source:us:ptcb-cpht",
+  "kind": "agency_page",
+  "name": "PTCB: Certified Pharmacy Technician (CPhT)",
+  "place": "place:us",
+  "publisher": "organization:us:ptcb",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://myaccount.ptcb.org/credentials/certified-pharmacy-technician"
+ },
+ {
+  "id": "source:us:ptcb-fees",
+  "kind": "fee_schedule",
+  "name": "PTCB: Certification and certificate program fees",
+  "place": "place:us",
+  "publisher": "organization:us:ptcb",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ptcb.org/get-certified/apply/special-accomodations"
+ }
+]

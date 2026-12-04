@@ -1,0 +1,175 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-or:lab-applicant",
+  "kind": "background_check",
+  "name": "Laboratory license applicant checks",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:ops-lab-fact-sheet"
+   }
+  ],
+  "summary": "Applicants must be 21 or older, pass a criminal background check and pass a site inspection.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-or:lab-application",
+  "kind": "application",
+  "name": "Apply for an OPS laboratory license",
+  "place": "place:us-or",
+  "refs": [
+   "credential:us-or:psilocybin-laboratory"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:ops-lab-license"
+   }
+  ],
+  "summary": "Once accredited, apply online to Oregon Psilocybin Services.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-or:manufacturer-application",
+  "kind": "application",
+  "name": "Apply for an OPS manufacturer license",
+  "place": "place:us-or",
+  "refs": [
+   "credential:us-or:psilocybin-manufacturer"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:ors-475a"
+   }
+  ],
+  "summary": "For owners: a business license to cultivate psilocybin mushrooms indoors and make products for licensed service centers.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-or:orelap-accreditation",
+  "kind": "holds_credential",
+  "name": "ORELAP accreditation for psilocybin testing",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:ops-lab-fact-sheet"
+   }
+  ],
+  "summary": "The laboratory must first be accredited by the Oregon Environmental Laboratory Accreditation Program, starting with an account in its ODIE system.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-or:psilocybin-worker-permit",
+  "kind": "holds_credential",
+  "name": "Get a psilocybin worker permit",
+  "place": "place:us-or",
+  "refs": [
+   "credential:us-or:psilocybin-worker-permit"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:oar-333-333"
+   }
+  ],
+  "summary": "Needed by employees of a licensed manufacturer who handle psilocybin products.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-or:psilocybin-laboratory",
+  "fees": [
+   "fee:us-or:business-application",
+   "fee:us-or:business-annual"
+  ],
+  "id": "route:us-or:analytical-chemist-lab",
+  "kind": "typical",
+  "name": "Psilocybin testing lab in Oregon",
+  "place": "place:us-or",
+  "role": "role:world:analytical-chemist",
+  "sources": [
+   {
+    "source": "source:us-or:ops-lab-fact-sheet"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:chemistry-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-or:orelap-accreditation"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-or:lab-applicant"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-or:lab-application"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-or:psilocybin-manufacturer",
+  "fees": [
+   "fee:us-or:business-application",
+   "fee:us-or:business-annual",
+   "fee:us-or:psilocybin-worker-permit"
+  ],
+  "id": "route:us-or:cultivator-manufacturer",
+  "kind": "typical",
+  "name": "Psilocybin cultivation in Oregon",
+  "place": "place:us-or",
+  "role": "role:world:mycologist-cultivator",
+  "sources": [
+   {
+    "source": "source:us-or:ors-475a"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mycology-skills"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-or:psilocybin-worker-permit"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:us-or:manufacturer-application"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:us-or:ops-lab-fact-sheet",
+  "kind": "agency_page",
+  "name": "OHA: Testing lab license fact sheet",
+  "place": "place:us-or",
+  "publisher": "issuer:us-or:ops",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/Testing-Lab-License-Fact-Sheet.pdf"
+ },
+ {
+  "id": "source:us-or:ops-lab-license",
+  "kind": "agency_page",
+  "name": "OHA: Oregon Psilocybin Services laboratory license",
+  "place": "place:us-or",
+  "publisher": "issuer:us-or:ops",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Pages/Psilocybin-License-Lab-Testing.aspx"
+ }
+]
