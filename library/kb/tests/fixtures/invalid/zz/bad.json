@@ -45,6 +45,20 @@
  },
  {
   "checked": "2026-12-01",
+  "field": "research",
+  "id": "role:zz:jargon",
+  "name": "Jargon",
+  "place": "place:zz",
+  "sources": [
+   {
+    "source": "source:zz:act"
+   }
+  ],
+  "summary": "Needs a QQX license.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-01",
   "distinctions": [
    {
     "difference": "Not a role.",

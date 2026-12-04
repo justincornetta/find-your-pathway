@@ -16,7 +16,8 @@
     "source": "source:us:atcb-bc"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://atcb.org/board-certified-registered-art-therapist-atr-bc"
  },
  {
   "abbrev": "MT-BC",
@@ -35,7 +36,8 @@
     "source": "source:us:cbmt-exam"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://www.cbmt.org/?p=614"
  },
  {
   "abbrev": "NCAC",
@@ -54,7 +56,8 @@
     "source": "source:us:ncac-fee-guide"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://www.naadac.org"
  },
  {
   "abbrev": "NCPRSS",
@@ -70,7 +73,8 @@
     "source": "source:world:ncprss-guide"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://www.naadac.org"
  },
  {
   "abbrev": "OTR",
@@ -86,7 +90,8 @@
     "source": "source:us:nbcot-eligibility"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://nbcot.org/get-certified/eligibility"
  },
  {
   "abbrev": "PA-C",
@@ -94,7 +99,7 @@
   "id": "credential:us:pa-c",
   "issuer": "organization:us:nccpa",
   "kind": "certification",
-  "name": "PA-C certification",
+  "name": "Physician Assistant-Certified (PA-C)",
   "place": "place:us",
   "scope": "National certification that states require for physician assistant licensure.",
   "sources": [
@@ -102,7 +107,8 @@
     "source": "source:us:nccpa-key-dates"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://www.nccpa.net/key-dates/"
  },
  {
   "abbrev": "R-DMT",
@@ -118,7 +124,8 @@
     "source": "source:us:adta-rdmt"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://www.adta.org/r-dmt-application"
  },
  {
   "abbrev": "RDT",
@@ -134,7 +141,8 @@
     "source": "source:us:nadta-rdt"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://www.nadta.org/assets/Credentialing/rdt-application2023-revised.pdf"
  },
  {
   "administrator": "organization:us:amftrb",

@@ -47,6 +47,8 @@ VALID = {
         national("exam:zz:counselor-exam", name="National Counselor Exam", administrator="organization:zz:exam-co",
                  acceptedFor=["credential:zz-test:lc"]),
         national("organization:zz:exam-co", name="Exam Co", kind="exam_vendor", url="https://example.org/exam"),
+        national("term:zz:lc", name="LC", stands="Licensed Counselor", definition="The fixture's counselor license.",
+                 url="https://example.org/board", refs=["credential:zz-test:lc"]),
     ],
     "zz/test": [
         {"id": P, "type": "place", "name": "Test State (fixture)", "level": "state", "parent": NATIONAL},
@@ -126,6 +128,9 @@ INVALID = {
         {"id": "role:zz:mixed-up", "type": "role", "name": "Mixed up", "place": "place:zz", "field": "research", "summary": "X.",
          "checked": "2026-12-01", "sources": [{"source": "source:zz:act"}],
          "distinctions": [{"role": "credential:zz:x", "difference": "Not a role."}]},
+        # an acronym with no term record behind it
+        {"id": "role:zz:jargon", "type": "role", "name": "Jargon", "place": "place:zz", "field": "research",
+         "summary": "Needs a QQX license.", "checked": "2026-12-01", "sources": [{"source": "source:zz:act"}]},
         # a state's record filed in the national folder
         {"id": "place:zz-north", "type": "place", "name": "North", "level": "state", "parent": "place:zz"},
     ],

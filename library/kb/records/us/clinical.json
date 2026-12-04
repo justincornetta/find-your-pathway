@@ -4,7 +4,7 @@
   "id": "credential:us:abpn-psychiatry",
   "issuer": "organization:us:abpn",
   "kind": "certification",
-  "name": "ABPN board certification in psychiatry",
+  "name": "Board certification in psychiatry, American Board of Psychiatry and Neurology (ABPN)",
   "place": "place:us",
   "scope": "Voluntary board certification after residency; most hospitals and many employers expect it.",
   "sources": [
@@ -12,7 +12,8 @@
     "source": "source:us:abpn"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://abpn.org"
  },
  {
   "abbrev": "PMHNP-BC",
@@ -20,7 +21,7 @@
   "id": "credential:us:pmhnp-bc",
   "issuer": "organization:us:ancc",
   "kind": "certification",
-  "name": "PMHNP-BC board certification",
+  "name": "Psychiatric-Mental Health Nurse Practitioner-Board Certified (PMHNP-BC)",
   "place": "place:us",
   "scope": "National board certification that states rely on to license psychiatric nurse practitioners.",
   "sources": [
@@ -28,7 +29,8 @@
     "source": "source:us:ancc-pmhnp"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://www.nursingworld.org/our-certifications/psychiatric-mental-health-nurse-practitioner/"
  },
  {
   "administrator": "organization:us:aswb",

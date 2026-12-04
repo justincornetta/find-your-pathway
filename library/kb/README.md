@@ -23,7 +23,7 @@ library/kb/
 
 Each folder holds what is true at that level, and the folders nest the way the law does. Federal rules sit in `records/us/`; New Jersey's own rules sit in `records/us/nj/`; a city would sit one level further down. A breakdown for someone in New Jersey reads down the chain, federal first, then state, so each level only holds what it adds. Other countries follow the same pattern (`records/au/`, `records/gb/eng/`), and the checker refuses a record filed in the wrong folder.
 
-## The 13 record types
+## The 14 record types
 
 | Type | What it is | Example id |
 |---|---|---|
@@ -40,6 +40,7 @@ Each folder holds what is true at that level, and the folders nest the way the l
 | organization | Professional association, certifying body, exam vendor, training program | `organization:us:naadac` |
 | question | Something the sources leave unclear, and who can answer it | `question:us-co:training-reciprocity` |
 | role | A destination a member is working toward, licensed or not (researcher, coordinator, attorney, facilitator), tagged by field | `role:world:clinical-research-coordinator` |
+| term | Glossary entry: an acronym, what it stands for, a plain definition, the official link and the records it belongs to | `term:us:dea` |
 
 Ids are `type:place:slug`. Places use ISO 3166 codes in lowercase, and the place part of an id matches the folder path joined with hyphens (`records/us/nj/` holds `...:us-nj:...`).
 
@@ -50,6 +51,10 @@ Every record except places and sources carries `name`, `place`, `sources` (each 
 Not every road ends in a license. A **role** is the destination (psychedelic clinical researcher, clinical research coordinator, drug-policy attorney), and a **route** can end at a role, a credential, or both, mixing degrees, positions, fellowships, experience and credentials as steps. Roles sit in `records/world/` with the steps that are the same everywhere; place layers add what differs (a state license, a national registration). Fields are built one at a time: research first. A role's `alsoIn` lists the other fields it overlaps; `distinctions` names similar roles a member might confuse with it and says, in a sentence or two, where the paths split (training, credential, scope or setting), so overlap is explained rather than hidden.
 
 Any record can carry `supports`: where to send a member for help with that step, as a library id from `library/resources.json`, a record such as an organization, or an outside link, each with a line on why it helps. The checker refuses a library id that isn't in the library.
+
+## Acronyms and links
+
+Members should never meet unexplained letters. The checker fails on any acronym in text a member reads (names, summaries, scopes, notes, conditions, distinctions) unless it is spelled out in a name as `Full Name (ACR)`, is a credential's `abbrev`, or has a **term** record in that place's `glossary.json`. Each term gives what it stands for, a plain definition, the official site and the records it belongs to. Every credential carries a `url` to its own page on the issuer's site (the issuer's homepage where no deeper official page was found), alongside the issuer record's own `url`. When a place is added, its agencies, laws and exams go into its glossary as the place is built.
 
 ## Sources
 

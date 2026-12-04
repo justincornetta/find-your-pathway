@@ -19,7 +19,8 @@
     "source": "source:world:acrp-handbook"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://acrpnet.org"
  },
  {
   "abbrev": "CCRC",
@@ -42,7 +43,8 @@
     "source": "source:world:acrp-handbook"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://acrpnet.org/certification/crc-certification"
  },
  {
   "abbrev": "ACRP-CP",
@@ -64,7 +66,8 @@
     "source": "source:world:acrp-cp"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://acrpnet.org"
  },
  {
   "abbrev": "CPI",
@@ -86,7 +89,8 @@
     "source": "source:world:acrp-fees-2026"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://acrpnet.org/certification/pi-certification"
  },
  {
   "abbrev": "CIP",
@@ -108,7 +112,8 @@
     "source": "source:world:primr-cip"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://primr.org/cip/cip-eligibility"
  },
  {
   "abbrev": "RAC-Drugs",
@@ -127,7 +132,8 @@
     "source": "source:world:raps-rac"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://www.raps.org/rac/rac-eligibility"
  },
  {
   "abbrev": "CCDA",
@@ -143,7 +149,8 @@
     "source": "source:world:scdm-ccda"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://scdm.org/?p=2917"
  },
  {
   "abbrev": "CCDM",
@@ -165,7 +172,8 @@
     "source": "source:world:scdm-ccdm-fees"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://scdm.org/wp-content/uploads/2026/07/SCDM-CCDM-certification-handbook-26.pdf"
  },
  {
   "abbrev": "CCRP",
@@ -188,7 +196,8 @@
     "source": "source:world:socra-quick-facts"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://socra.org/certification/ccrp-certification-exam/candidate-eligibility/"
  },
  {
   "amount": 460,

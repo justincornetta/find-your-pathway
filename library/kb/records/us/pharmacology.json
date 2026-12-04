@@ -16,7 +16,8 @@
     "source": "source:us:bps-bcpp-eligibility"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://bpsweb.org/?p=2283"
  },
  {
   "abbrev": "CPhT",
@@ -35,7 +36,8 @@
     "source": "source:us:ptcb-cpht"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://myaccount.ptcb.org/credentials/certified-pharmacy-technician"
  },
  {
   "abbrev": "DABT",
@@ -54,7 +56,8 @@
     "source": "source:us:abt-pearson"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://www.abtox.org"
  },
  {
   "abbrev": "MPJE",

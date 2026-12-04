@@ -1,0 +1,804 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Professional association for chaplains; its Board of Chaplaincy Certification Inc. (BCCI) certifies chaplains.",
+  "id": "term:world:apc",
+  "name": "APC",
+  "place": "place:world",
+  "refs": [
+   "organization:world:bcci"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bcci-requirements"
+   }
+  ],
+  "stands": "Association of Professional Chaplains",
+  "type": "term",
+  "url": "https://www.apchaplains.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Global quality-management association that awards the Certified Pharmaceutical GMP Professional (CPGP).",
+  "id": "term:world:asq",
+  "name": "ASQ",
+  "place": "place:world",
+  "refs": [
+   "organization:world:asq"
+  ],
+  "sources": [
+   {
+    "source": "source:world:asq-cpgp"
+   }
+  ],
+  "stands": "American Society for Quality",
+  "type": "term",
+  "url": "https://asq.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Certifies Board Certified Chaplains (BCC); an affiliate of the Association of Professional Chaplains.",
+  "id": "term:world:bcci",
+  "name": "BCCI",
+  "place": "place:world",
+  "refs": [
+   "organization:world:bcci"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bcci-requirements"
+   }
+  ],
+  "stands": "Board of Chaplaincy Certification Inc.",
+  "type": "term",
+  "url": "https://www.apchaplains.org/bcci-site/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Canadian provincial research and training centre that publishes drug-checking guidance.",
+  "id": "term:world:bccsu",
+  "name": "BCCSU",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bccsu-drug-checking"
+   }
+  ],
+  "stands": "British Columbia Centre on Substance Use",
+  "type": "term",
+  "url": "https://www.bccsu.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Federal agency whose Occupational Outlook Handbook describes what jobs involve and how people enter them. Find Your Pathway uses it for duties and entry routes, not pay.",
+  "id": "term:world:bls",
+  "name": "BLS",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-medical-scientists"
+   }
+  ],
+  "stands": "U.S. Bureau of Labor Statistics",
+  "type": "term",
+  "url": "https://www.bls.gov/ooh/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Publishes plain guides to research and professional credentials.",
+  "id": "term:world:casrai",
+  "name": "CASRAI",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:casrai-acrp-socra"
+   }
+  ],
+  "stands": "Consortia Advancing Standards in Research Administration Information",
+  "type": "term",
+  "url": "https://casrai.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "UN treaty on biodiversity; its Nagoya Protocol covers fair sharing of benefits from traditional knowledge and genetic resources. (Not cannabidiol.)",
+  "id": "term:world:cbd",
+  "name": "CBD",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:nagoya-protocol"
+   }
+  ],
+  "stands": "Convention on Biological Diversity",
+  "type": "term",
+  "url": "https://www.cbd.int"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Courses licensed and certified professionals take to keep their credentials active.",
+  "id": "term:world:ce",
+  "name": "CE",
+  "place": "place:world",
+  "refs": [
+   "role:world:continuing-education-director"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-instructional-coordinators"
+   }
+  ],
+  "stands": "Continuing Education",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "term:world:covid",
+  "name": "COVID",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:us:fr-2025-24123"
+   }
+  ],
+  "stands": "Coronavirus disease 2019",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Supervised clinical training for chaplains, measured in units; board certification usually needs four.",
+  "id": "term:world:cpe",
+  "name": "CPE",
+  "place": "place:world",
+  "refs": [
+   "credential:world:bcc"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bcci-requirements"
+   }
+  ],
+  "stands": "Clinical Pastoral Education",
+  "type": "term",
+  "url": "https://www.apchaplains.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Company a drug sponsor hires to run parts of a clinical trial, such as monitoring sites.",
+  "id": "term:world:cro",
+  "name": "CRO",
+  "place": "place:world",
+  "refs": [
+   "role:world:clinical-research-associate"
+  ],
+  "sources": [
+   {
+    "source": "source:world:acrp-fees-2026"
+   }
+  ],
+  "stands": "Contract research organization",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Classic psychedelic found in ayahuasca; Schedule I in the US. Also appears in R-DMT, a dance/movement therapy credential.",
+  "id": "term:world:dmt",
+  "name": "DMT",
+  "place": "place:world",
+  "refs": [
+   "rule:us:schedule-i"
+  ],
+  "sources": [
+   {
+    "locator": "Psilocybin 7437, Psilocyn 7438, Dimethyltryptamine 7435, 5-MeO-DMT 7431, MDMA 7405, LSD 7315, Mescaline 7381, Peyote 7415, Ibogaine 7260; all Schedule I",
+    "source": "source:us:dea-cs-alpha"
+   }
+  ],
+  "stands": "N,N-Dimethyltryptamine",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "US medical degree with the same practice rights as an MD.",
+  "id": "term:world:do",
+  "name": "DO",
+  "place": "place:world",
+  "refs": [
+   "requirement:world:medical-degree"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-physicians"
+   }
+  ],
+  "stands": "Doctor of Osteopathic Medicine",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The ICH guideline on pharmacovigilance planning (monitoring drug safety).",
+  "id": "term:world:e2e",
+  "name": "E2E",
+  "place": "place:world",
+  "refs": [
+   "requirement:world:pharmacovigilance-skills"
+  ],
+  "sources": [
+   {
+    "source": "source:world:ich-e2e"
+   }
+  ],
+  "stands": "ICH E2E",
+  "type": "term",
+  "url": "https://www.ich.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The ICH guideline on Good Clinical Practice; R3 is the current revision.",
+  "id": "term:world:e6",
+  "name": "E6",
+  "place": "place:world",
+  "refs": [
+   "requirement:world:gcp-training"
+  ],
+  "sources": [
+   {
+    "source": "source:world:ich-e6"
+   }
+  ],
+  "stands": "ICH E6",
+  "type": "term",
+  "url": "https://www.ich.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The European Union's medicines regulator.",
+  "id": "term:world:ema",
+  "name": "EMA",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:ich-e6"
+   }
+  ],
+  "stands": "European Medicines Agency",
+  "type": "term",
+  "url": "https://www.ema.europa.eu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Lab method drug-checking services use to identify what is in a sample.",
+  "id": "term:world:ftir",
+  "name": "FTIR",
+  "place": "place:world",
+  "refs": [
+   "requirement:world:drug-checking-training"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nyc-drug-checking-guide"
+   }
+  ],
+  "stands": "Fourier-transform infrared spectroscopy",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "International standard (ICH E6) for running clinical trials ethically and keeping data reliable.",
+  "id": "term:world:gcp",
+  "name": "GCP",
+  "place": "place:world",
+  "refs": [
+   "requirement:world:gcp-training"
+  ],
+  "sources": [
+   {
+    "source": "source:world:ich-e6"
+   }
+  ],
+  "stands": "Good Clinical Practice",
+  "type": "term",
+  "url": "https://www.ich.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Rules for making medicines consistently and safely, including psychedelic drug products.",
+  "id": "term:world:gmp",
+  "name": "GMP",
+  "place": "place:world",
+  "refs": [
+   "credential:world:cpgp"
+  ],
+  "sources": [
+   {
+    "source": "source:world:asq-cpgp"
+   }
+  ],
+  "stands": "Good Manufacturing Practice",
+  "type": "term",
+  "url": "https://www.fda.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Writes addiction and prevention credential exams that many US states and other countries use.",
+  "id": "term:world:ic-rc",
+  "name": "IC&RC",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:us:ncac-fee-guide"
+   }
+  ],
+  "stands": "International Certification & Reciprocity Consortium",
+  "type": "term",
+  "url": "https://internationalcredentialing.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Brings regulators and industry together to write shared standards for drug trials and safety, such as Good Clinical Practice.",
+  "id": "term:world:ich",
+  "name": "ICH",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:ich-e6"
+   }
+  ],
+  "stands": "International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use",
+  "type": "term",
+  "url": "https://www.ich.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Committee that reviews and approves research with people to protect participants (called a research ethics committee in many countries).",
+  "id": "term:world:irb",
+  "name": "IRB",
+  "place": "place:world",
+  "refs": [
+   "credential:world:primr-cip"
+  ],
+  "sources": [
+   {
+    "source": "source:world:primr-cip-eligibility"
+   }
+  ],
+  "stands": "Institutional Review Board",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "US law degree, required to sit most US bar exams.",
+  "id": "term:world:jd",
+  "name": "JD",
+  "place": "place:world",
+  "refs": [
+   "requirement:world:law-degree"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-lawyers"
+   }
+  ],
+  "stands": "Juris Doctor",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Undergraduate law degree used in the UK, Canada, Australia and many other countries.",
+  "id": "term:world:llb",
+  "name": "LLB",
+  "place": "place:world",
+  "refs": [
+   "requirement:world:law-degree"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-lawyers"
+   }
+  ],
+  "stands": "Bachelor of Laws",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Classic psychedelic; Schedule I in the US and controlled under the 1971 UN Convention.",
+  "id": "term:world:lsd",
+  "name": "LSD",
+  "place": "place:world",
+  "refs": [
+   "rule:us:schedule-i"
+  ],
+  "sources": [
+   {
+    "locator": "Psilocybin 7437, Psilocyn 7438, Dimethyltryptamine 7435, 5-MeO-DMT 7431, MDMA 7405, LSD 7315, Mescaline 7381, Peyote 7415, Ibogaine 7260; all Schedule I",
+    "source": "source:us:dea-cs-alpha"
+   }
+  ],
+  "stands": "Lysergic acid diethylamide",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Graduate business degree.",
+  "id": "term:world:mba",
+  "name": "MBA",
+  "place": "place:world",
+  "refs": [
+   "requirement:world:business-degree"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-financial-analysts"
+   }
+  ],
+  "stands": "Master of Business Administration",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Medical degree used in the UK, Australia, India and many other countries.",
+  "id": "term:world:mbbs",
+  "name": "MBBS",
+  "place": "place:world",
+  "refs": [
+   "requirement:world:medical-degree"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-physicians"
+   }
+  ],
+  "stands": "Bachelor of Medicine, Bachelor of Surgery",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The International Coaching Federation's highest credential level.",
+  "id": "term:world:mcc",
+  "name": "MCC",
+  "place": "place:world",
+  "refs": [
+   "organization:world:icf"
+  ],
+  "sources": [
+   {
+    "source": "source:world:icf-acc"
+   }
+  ],
+  "stands": "Master Certified Coach",
+  "type": "term",
+  "url": "https://coachingfederation.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Medical degree that leads, after residency and licensing exams, to practice as a physician.",
+  "id": "term:world:md",
+  "name": "MD",
+  "place": "place:world",
+  "refs": [
+   "requirement:world:medical-degree"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-physicians"
+   }
+  ],
+  "stands": "Doctor of Medicine",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Entactogen studied as a treatment for PTSD alongside therapy; Schedule I in the US.",
+  "id": "term:world:mdma",
+  "name": "MDMA",
+  "place": "place:world",
+  "refs": [
+   "question:us:mdma-approval"
+  ],
+  "sources": [
+   {
+    "source": "source:us:hcplive-mdma-nda"
+   }
+  ],
+  "stands": "3,4-methylenedioxymethamphetamine",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Graduate degree for government and nonprofit management.",
+  "id": "term:world:mpa",
+  "name": "MPA",
+  "place": "place:world",
+  "refs": [
+   "requirement:world:policy-degree"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-political-scientists"
+   }
+  ],
+  "stands": "Master of Public Administration",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Graduate degree in population health, prevention and health policy.",
+  "id": "term:world:mph",
+  "name": "MPH",
+  "place": "place:world",
+  "refs": [
+   "requirement:world:public-health-graduate"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-epidemiologists"
+   }
+  ],
+  "stands": "Master of Public Health",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Graduate degree in analyzing and designing public policy.",
+  "id": "term:world:mpp",
+  "name": "MPP",
+  "place": "place:world",
+  "refs": [
+   "requirement:world:policy-degree"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-political-scientists"
+   }
+  ],
+  "stands": "Master of Public Policy",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Graduate social work degree; clinical social work licensure requires it.",
+  "id": "term:world:msw",
+  "name": "MSW",
+  "place": "place:world",
+  "refs": [
+   "requirement:world:msw"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-social-workers"
+   }
+  ],
+  "stands": "Master of Social Work",
+  "type": "term",
+  "url": "https://www.cswe.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Umbrella group for the US creative arts therapy associations (art, music, drama, dance/movement, poetry, psychodrama).",
+  "id": "term:world:nccata",
+  "name": "NCCATA",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:nccata-requirements"
+   }
+  ],
+  "stands": "National Coalition of Creative Arts Therapies Associations",
+  "type": "term",
+  "url": "https://www.nccata.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The International Coaching Federation's middle credential level, above ACC.",
+  "id": "term:world:pcc",
+  "name": "PCC",
+  "place": "place:world",
+  "refs": [
+   "organization:world:icf"
+  ],
+  "sources": [
+   {
+    "source": "source:world:icf-acc"
+   }
+  ],
+  "stands": "Professional Certified Coach",
+  "type": "term",
+  "url": "https://coachingfederation.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "First year of residency training after a pharmacy degree.",
+  "id": "term:world:pgy1",
+  "name": "PGY1",
+  "place": "place:world",
+  "refs": [
+   "requirement:world:psychiatric-pharmacy-experience"
+  ],
+  "sources": [
+   {
+    "source": "source:us:bps-bcpp-eligibility"
+   }
+  ],
+  "stands": "Postgraduate Year 1 pharmacy residency",
+  "type": "term",
+  "url": "https://www.ashp.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Specialty residency year, such as psychiatric pharmacy, after PGY1.",
+  "id": "term:world:pgy2",
+  "name": "PGY2",
+  "place": "place:world",
+  "refs": [
+   "requirement:world:psychiatric-pharmacy-experience"
+  ],
+  "sources": [
+   {
+    "source": "source:us:bps-bcpp-eligibility"
+   }
+  ],
+  "stands": "Postgraduate Year 2 pharmacy residency",
+  "type": "term",
+  "url": "https://www.ashp.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Testing company whose centers deliver several certification exams, such as CBMT and CHES.",
+  "id": "term:world:psi",
+  "name": "PSI",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:us:cbmt-exam"
+   }
+  ],
+  "stands": "PSI Services",
+  "type": "term",
+  "url": "https://www.psiexams.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mental health condition after trauma; a main focus of MDMA-assisted therapy research.",
+  "id": "term:world:ptsd",
+  "name": "PTSD",
+  "place": "place:world",
+  "refs": [
+   "question:us:mdma-approval"
+  ],
+  "sources": [
+   {
+    "source": "source:us:hcplive-mdma-nda"
+   }
+  ],
+  "stands": "Post-traumatic stress disorder",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Current revision of ICH E6 Good Clinical Practice.",
+  "id": "term:world:r3",
+  "name": "R3",
+  "place": "place:world",
+  "refs": [
+   "requirement:world:gcp-training"
+  ],
+  "sources": [
+   {
+    "source": "source:world:ich-e6"
+   }
+  ],
+  "stands": "Revision 3",
+  "type": "term",
+  "url": "https://www.ich.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Global network for spiritual directors; it publishes guidelines but does not certify individuals.",
+  "id": "term:world:sdi",
+  "name": "SDI",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:sdi-portrait"
+   }
+  ],
+  "stands": "Spiritual Directors International",
+  "type": "term",
+  "url": "https://www.sdicompanions.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "term:world:uk",
+  "name": "UK",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-psychologists"
+   }
+  ],
+  "stands": "United Kingdom",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Its drug treaties, such as the 1971 Convention on Psychotropic Substances, shape national psychedelic law.",
+  "id": "term:world:un",
+  "name": "UN",
+  "place": "place:world",
+  "refs": [
+   "rule:world:1971-convention"
+  ],
+  "sources": [
+   {
+    "source": "source:world:un-1971-convention"
+   }
+  ],
+  "stands": "United Nations",
+  "type": "term",
+  "url": "https://www.unodc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "UN office that supports the international drug control treaties.",
+  "id": "term:world:unodc",
+  "name": "UNODC",
+  "place": "place:world",
+  "refs": [
+   "rule:world:1971-convention"
+  ],
+  "sources": [
+   {
+    "source": "source:world:un-1971-convention"
+   }
+  ],
+  "stands": "United Nations Office on Drugs and Crime",
+  "type": "term",
+  "url": "https://www.unodc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "term:world:us",
+  "name": "US",
+  "place": "place:world",
+  "sources": [
+   {
+    "locator": "Application Fee",
+    "source": "source:world:socra-handbook-dec-2026"
+   }
+  ],
+  "stands": "United States",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Testing company whose centers deliver many licensing and certification exams.",
+  "id": "term:world:vue",
+  "name": "VUE",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:us:nccpa-key-dates"
+   }
+  ],
+  "stands": "Pearson VUE",
+  "type": "term",
+  "url": "https://home.pearsonvue.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "UN health agency that reviews substances and recommends how the drug treaties should control them.",
+  "id": "term:world:who",
+  "name": "WHO",
+  "place": "place:world",
+  "refs": [
+   "rule:world:1971-convention"
+  ],
+  "sources": [
+   {
+    "source": "source:world:un-1971-convention"
+   }
+  ],
+  "stands": "World Health Organization",
+  "type": "term",
+  "url": "https://www.who.int"
+ }
+]

@@ -17,7 +17,9 @@ What it checks:
      records/us/ holds national records, records/us/nj/ holds New Jersey's.
   5. Files are JSON arrays sorted by id, written with indent=1 and sorted keys, so
      pull request diffs stay small.
-  6. Upkeep: which records are past their re-check date, and which are governed by a
+  6. Every acronym a member reads is explained (a term record, an abbrev, or spelled
+     out in a name), so nothing reaches a member as unexplained letters.
+  7. Upkeep: which records are past their re-check date, and which are governed by a
      rule change that has been proposed or adopted but is not in force yet.
 
 Exit code 0 means no errors (warnings and due re-checks may still be listed).
@@ -60,7 +62,40 @@ REF_TARGETS = {
     ("standard", "appliesTo"): {"credential", "issuer", "organization"},
     ("organization", "relatedTo"): None,
     ("question", "about"): None,
+    ("term", "refs"): None,
 }
+
+# Text a member reads. Every acronym in these fields must be explained somewhere:
+# a term record, a credential's abbrev, or spelled out in a name as "Full Name (ACR)".
+MEMBER_TEXT = ("name", "summary", "scope", "role", "notes", "definition", "difference", "conditions", "stands")
+ACRONYM = re.compile(r"(?<![A-Za-z0-9&-])([A-Z][A-Z0-9&]{1,9})(?:s)?(?![A-Za-z0-9&])")
+ROMAN = {"II", "III", "IV", "VI", "VII", "VIII", "IX", "XI", "XII"}
+
+
+def acronym_check(records):
+    known = set()
+    for _, rec in records:
+        if rec.get("type") == "term":
+            known.add(rec.get("name"))
+        if rec.get("abbrev"):
+            known.update(re.split(r"[ /]+", rec["abbrev"]))
+        for m in re.findall(r"\(([^()]+)\)", rec.get("name", "")):
+            known.update(x.strip() for x in re.split(r"[,/;]| or | and ", m))
+    errors = []
+    for where, rec in records:
+        if rec.get("type") in ("source", "place"):
+            continue
+        texts = [rec.get(k) for k in MEMBER_TEXT if isinstance(rec.get(k), str)]
+        texts += [d.get("difference", "") for d in rec.get("distinctions", []) if isinstance(d, dict)]
+        found = set()
+        for t in texts:
+            for a in ACRONYM.findall(t):
+                for part in a.split("-"):
+                    if part and part not in known and part not in ROMAN and not part.isdigit():
+                        found.add(part)
+        for a in sorted(found):
+            errors.append(f"{where}: acronym '{a}' is not explained; add a term record for it (records/<place>/glossary.json)")
+    return errors
 
 
 # ---------------------------------------------------------------- schema checks
@@ -359,6 +394,7 @@ def main(argv=None):
         errors.extend(checker.check_record(rec, where))
     cross, by_id = cross_check(records)
     errors.extend(cross)
+    errors.extend(acronym_check(records))
     due, warnings = upkeep(records, by_id, recheck, today)
 
     counts = {}

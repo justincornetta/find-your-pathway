@@ -16,7 +16,8 @@
     "source": "source:world:icf-acc-requirements"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://coachingfederation.org/icf-credential/acc-paths"
  },
  {
   "checked": "2026-12-04",
@@ -31,7 +32,8 @@
     "source": "source:world:gtt-info-pack"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://holotropic.com/wp-content/uploads/2024/11/GTT-Facilitator-Training-Information-Pack-1-Nov-2024_Final.pdf"
  },
  {
   "abbrev": "SEP",
@@ -47,7 +49,8 @@
     "source": "source:world:sei-graduation"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://traumahealing.org/graduation-requirements/"
  },
  {
   "amount": 175,

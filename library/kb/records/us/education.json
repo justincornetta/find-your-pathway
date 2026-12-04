@@ -19,7 +19,8 @@
     "source": "source:us:nbcc-acs"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://cce-global.org/Credentialing/ACS/Costs"
  },
  {
   "abbrev": "CHES",
@@ -35,7 +36,8 @@
     "source": "source:us:ches-guide"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://www.nchec.org/ches"
  },
  {
   "amount": 150,

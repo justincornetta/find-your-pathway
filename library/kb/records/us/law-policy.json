@@ -13,7 +13,8 @@
     "source": "source:us:ccb-fees"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://corporatecompliance.org/certification/become-certified/ccep"
  },
  {
   "abbrev": "CP",
@@ -29,7 +30,8 @@
     "source": "source:us:nala-fees"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://nala.org/?p=313000"
  },
  {
   "checked": "2026-12-04",
@@ -44,7 +46,8 @@
     "source": "source:us:uspto-fees"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://www.uspto.gov"
  },
  {
   "administrator": "organization:us:ncbe",

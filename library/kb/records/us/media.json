@@ -13,7 +13,8 @@
     "source": "source:us:apr-fees"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://www.prsa.org/apr"
  },
  {
   "abbrev": "CT",
@@ -21,7 +22,7 @@
   "id": "credential:us:ata-certified",
   "issuer": "organization:us:ata",
   "kind": "certification",
-  "name": "ATA certified translator",
+  "name": "Certified Translator (CT), American Translators Association (ATA)",
   "place": "place:us",
   "scope": "Certification in a specific language pair; the exam is open to ATA members only.",
   "sources": [
@@ -29,7 +30,8 @@
     "source": "source:us:ata-exam"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://www.atanet.org/certification/exam-schedule-and-registration/paged-3/4/"
  },
  {
   "amount": 495,

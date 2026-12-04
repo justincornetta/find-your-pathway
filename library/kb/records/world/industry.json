@@ -13,7 +13,8 @@
     "source": "source:world:acma-bcmas-fees"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://medicalaffairsspecialist.org/bcmas-with-free-book"
  },
  {
   "abbrev": "CFA",
@@ -21,7 +22,7 @@
   "id": "credential:world:cfa",
   "issuer": "organization:world:cfa",
   "kind": "certification",
-  "name": "CFA charter",
+  "name": "Chartered Financial Analyst (CFA) charter",
   "place": "place:world",
   "scope": "Three exam levels plus work experience; widely held by investment analysts, including at venture and life sciences funds.",
   "sources": [
@@ -29,7 +30,8 @@
     "source": "source:world:cfa-pricing"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://www.cfainstitute.org"
  },
  {
   "amount": 79,

@@ -53,6 +53,7 @@ def main():
         ("should start with 'credential:'", "id prefix"),
         ("is a credential, expected", "wrong reference type"),
         ("distinctions[0].role", "distinction pointing at a non-role"),
+        ("acronym 'QQX' is not explained", "unexplained acronym"),
     ]:
         expect(needle in out, f"catches {label}", failures)
 

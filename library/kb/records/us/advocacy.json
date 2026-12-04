@@ -13,7 +13,8 @@
     "source": "source:us:pacb"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://www.pacboard.org/get-certified/"
  },
  {
   "abbrev": "CFRE",
@@ -30,7 +31,8 @@
     "source": "source:us:cfre-pearson"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://www.cfre.org"
  },
  {
   "abbrev": "CVA",
@@ -46,7 +48,8 @@
     "source": "source:us:ccva"
    }
   ],
-  "type": "credential"
+  "type": "credential",
+  "url": "https://cvacert.org"
  },
  {
   "amount": 425,

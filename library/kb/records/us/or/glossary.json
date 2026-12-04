@@ -1,0 +1,168 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "OLCC's online system for marijuana worker permit applications.",
+  "id": "term:us-or:camp",
+  "name": "CAMP",
+  "place": "place:us-or",
+  "refs": [
+   "requirement:us-or:mwp-application"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:olcc-worker-permit"
+   }
+  ],
+  "stands": "Cannabis Account Management Portal",
+  "type": "term",
+  "url": "https://www.oregon.gov/olcc"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A bill introduced in a state House of Representatives, such as Oregon HB 4040.",
+  "id": "term:us-or:hb",
+  "name": "HB",
+  "place": "place:us-or",
+  "refs": [
+   "rule:us-or:hb4040"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:hb4040"
+   }
+  ],
+  "stands": "House Bill",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Oregon agency that licenses private career schools, including psilocybin facilitator training programs.",
+  "id": "term:us-or:hecc",
+  "name": "HECC",
+  "place": "place:us-or",
+  "refs": [
+   "issuer:us-or:hecc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:ops-training-approval"
+   }
+  ],
+  "stands": "Oregon Higher Education Coordinating Commission",
+  "type": "term",
+  "url": "https://www.oregon.gov/highered"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Oregon agency rules; psilocybin rules are in chapter 333, division 333.",
+  "id": "term:us-or:oar",
+  "name": "OAR",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:ops-2026-nprm"
+   }
+  ],
+  "stands": "Oregon Administrative Rules",
+  "type": "term",
+  "url": "https://secure.sos.state.or.us/oard/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Where Oregon labs start accreditation.",
+  "id": "term:us-or:odie",
+  "name": "ODIE",
+  "place": "place:us-or",
+  "refs": [
+   "requirement:us-or:orelap-accreditation"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:ops-lab-fact-sheet"
+   }
+  ],
+  "stands": "ORELAP's online application system",
+  "type": "term"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Oregon's health agency; Oregon Psilocybin Services sits inside it.",
+  "id": "term:us-or:oha",
+  "name": "OHA",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:ops-lab-fact-sheet"
+   }
+  ],
+  "stands": "Oregon Health Authority",
+  "type": "term",
+  "url": "https://www.oregon.gov/oha"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Oregon agency that licenses cannabis businesses and issues marijuana worker permits.",
+  "id": "term:us-or:olcc",
+  "name": "OLCC",
+  "place": "place:us-or",
+  "refs": [
+   "credential:us-or:marijuana-worker-permit"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:olcc-worker-permit"
+   }
+  ],
+  "stands": "Oregon Liquor and Cannabis Commission",
+  "type": "term",
+  "url": "https://www.oregon.gov/olcc"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The section of the Oregon Health Authority that licenses psilocybin facilitators, service centers, manufacturers and labs.",
+  "id": "term:us-or:ops",
+  "name": "OPS",
+  "place": "place:us-or",
+  "refs": [
+   "credential:us-or:psilocybin-facilitator"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "stands": "Oregon Psilocybin Services",
+  "type": "term",
+  "url": "https://www.oregon.gov/psilocybin"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Accredits Oregon testing labs, including psilocybin labs.",
+  "id": "term:us-or:orelap",
+  "name": "ORELAP",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:ops-lab-fact-sheet"
+   }
+  ],
+  "stands": "Oregon Environmental Laboratory Accreditation Program",
+  "type": "term",
+  "url": "https://www.oregon.gov/oha/ph/laboratoryservices/environmentallaboratoryaccreditation/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Oregon's written laws; the psilocybin program is in ORS chapter 475A.",
+  "id": "term:us-or:ors",
+  "name": "ORS",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:ors-475a"
+   }
+  ],
+  "stands": "Oregon Revised Statutes",
+  "type": "term",
+  "url": "https://www.oregonlegislature.gov/bills_laws"
+ }
+]
