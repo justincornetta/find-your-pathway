@@ -1,0 +1,831 @@
+[
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:drug-checking-training",
+  "kind": "training_program",
+  "name": "Drug checking technician training",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:us:nyc-drug-checking-guide"
+   },
+   {
+    "source": "source:world:substance-distributed-training"
+   }
+  ],
+  "summary": "Hands-on training on FTIR spectrometers and test strips, plus communicating results; programs range from a 7-hour distributed model to months of supervised practice before working alone.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:event-volunteer-training",
+  "kind": "volunteer",
+  "name": "Event harm reduction volunteer training",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:us:samhsa-harm-reduction"
+   }
+  ],
+  "summary": "Volunteer training with an event harm reduction or psychedelic support group, then shifts alongside experienced volunteers.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:harm-reduction-training",
+  "kind": "training_program",
+  "name": "Harm reduction training",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:us:samhsa-harm-reduction"
+   }
+  ],
+  "summary": "Training in harm reduction principles, overdose response and naloxone, safer use supplies and nonjudgmental engagement, usually from the employing program.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:lived-or-community-experience",
+  "kind": "other",
+  "name": "Lived experience or community connection",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:us:samhsa-harm-reduction"
+   }
+  ],
+  "summary": "Harm reduction is led by people who use drugs and people with lived experience; many roles value it as much as formal education.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:recovery-coach-training",
+  "kind": "training_program",
+  "name": "Recovery coach training",
+  "place": "place:world",
+  "quantity": {
+   "unit": "hours",
+   "value": 30
+  },
+  "sources": [
+   {
+    "source": "source:us:ccar-rca"
+   }
+  ],
+  "summary": "A recovery coach academy (the CCAR Recovery Coach Academy is 30 hours), often plus a 16-hour ethics course.",
+  "type": "requirement"
+ },
+ {
+  "alsoIn": [
+   "pharmacology"
+  ],
+  "checked": "2026-12-04",
+  "field": "harm-reduction",
+  "id": "role:world:drug-checking-technician",
+  "libraryOutcome": "harm",
+  "name": "Drug checking technician",
+  "place": "place:world",
+  "related": [
+   "role:world:analytical-chemist",
+   "role:world:outreach-worker"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bccsu-drug-checking"
+   }
+  ],
+  "summary": "Tests drug samples with spectrometers and test strips and explains the results with harm reduction advice. Part outreach, part technical; no chemistry degree required in many programs.",
+  "supports": [
+   {
+    "library": "dancesafe",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "fireside",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "kosmicare",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "students-for-sensible-drug-policy",
+    "why": "Student organizing and psychedelic harm reduction training"
+   },
+   {
+    "library": "bcsp",
+    "why": "Student organizing and psychedelic harm reduction training"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "field": "harm-reduction",
+  "id": "role:world:drug-supply-analyst",
+  "libraryOutcome": "harm",
+  "name": "Drug supply surveillance analyst",
+  "place": "place:world",
+  "related": [
+   "role:world:drug-checking-technician",
+   "role:world:public-health-researcher"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nyc-drug-checking-guide"
+   }
+  ],
+  "summary": "Tracks what is in the local drug supply from drug checking and lab data, and issues alerts on dangerous adulterants.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "facilitation"
+  ],
+  "checked": "2026-12-04",
+  "field": "harm-reduction",
+  "id": "role:world:event-harm-reduction-worker",
+  "libraryOutcome": "harm",
+  "name": "Event harm reduction and psychedelic support worker",
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:psychedelic-sitter",
+   "role:world:drug-checking-technician"
+  ],
+  "sources": [
+   {
+    "source": "source:us:samhsa-harm-reduction"
+   }
+  ],
+  "summary": "Staffs care spaces at festivals and events: supporting people in difficult psychedelic experiences, sharing safer use information and checking drugs where allowed.",
+  "supports": [
+   {
+    "library": "dancesafe",
+    "why": "Event harm reduction and community psychedelic support groups"
+   },
+   {
+    "library": "kosmicare",
+    "why": "Event harm reduction and community psychedelic support groups"
+   },
+   {
+    "library": "portland-ps",
+    "why": "Event harm reduction and community psychedelic support groups"
+   },
+   {
+    "library": "aps",
+    "why": "Event harm reduction and community psychedelic support groups"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "education"
+  ],
+  "checked": "2026-12-04",
+  "field": "harm-reduction",
+  "id": "role:world:harm-reduction-educator",
+  "libraryOutcome": "harm",
+  "name": "Harm reduction educator",
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:overdose-response-trainer"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-chw"
+   }
+  ],
+  "summary": "Teaches evidence-based drug education, including psychedelic safety, on campuses and in communities.",
+  "supports": [
+   {
+    "library": "dancesafe",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "fireside",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "kosmicare",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "students-for-sensible-drug-policy",
+    "why": "Student organizing and psychedelic harm reduction training"
+   },
+   {
+    "library": "bcsp",
+    "why": "Student organizing and psychedelic harm reduction training"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "advocacy"
+  ],
+  "checked": "2026-12-04",
+  "field": "harm-reduction",
+  "id": "role:world:harm-reduction-program-manager",
+  "libraryOutcome": "harm",
+  "name": "Harm reduction program manager",
+  "place": "place:world",
+  "related": [
+   "role:world:outreach-worker",
+   "role:world:policy-analyst"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-service-managers"
+   }
+  ],
+  "summary": "Runs harm reduction programs: staff, funding, data and partnerships with health departments and community groups.",
+  "supports": [
+   {
+    "library": "dancesafe",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "fireside",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "kosmicare",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "students-for-sensible-drug-policy",
+    "why": "Student organizing and psychedelic harm reduction training"
+   },
+   {
+    "library": "bcsp",
+    "why": "Student organizing and psychedelic harm reduction training"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical"
+  ],
+  "checked": "2026-12-04",
+  "field": "harm-reduction",
+  "id": "role:world:outreach-worker",
+  "libraryOutcome": "harm",
+  "name": "Harm reduction outreach worker or community health worker",
+  "place": "place:world",
+  "related": [
+   "role:world:peer-support-specialist",
+   "role:world:syringe-services-worker"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-chw"
+   }
+  ],
+  "summary": "Meets people where they are with supplies, naloxone and links to care. Some states certify community health workers.",
+  "supports": [
+   {
+    "library": "dancesafe",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "fireside",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "kosmicare",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "students-for-sensible-drug-policy",
+    "why": "Student organizing and psychedelic harm reduction training"
+   },
+   {
+    "library": "bcsp",
+    "why": "Student organizing and psychedelic harm reduction training"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical"
+  ],
+  "checked": "2026-12-04",
+  "field": "harm-reduction",
+  "id": "role:world:overdose-prevention-center-staff",
+  "libraryOutcome": "harm",
+  "name": "Overdose prevention center staff",
+  "place": "place:world",
+  "related": [
+   "role:world:outreach-worker",
+   "role:world:psychiatric-nurse"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nyc-drug-checking-guide"
+   }
+  ],
+  "summary": "Supervises people using pre-obtained drugs, responds to overdoses and connects people to services, where such sites are legal.",
+  "supports": [
+   {
+    "library": "dancesafe",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "fireside",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "kosmicare",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "students-for-sensible-drug-policy",
+    "why": "Student organizing and psychedelic harm reduction training"
+   },
+   {
+    "library": "bcsp",
+    "why": "Student organizing and psychedelic harm reduction training"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "education"
+  ],
+  "checked": "2026-12-04",
+  "field": "harm-reduction",
+  "id": "role:world:overdose-response-trainer",
+  "libraryOutcome": "harm",
+  "name": "Overdose response and naloxone trainer",
+  "place": "place:world",
+  "related": [
+   "role:world:outreach-worker",
+   "role:world:harm-reduction-educator"
+  ],
+  "sources": [
+   {
+    "source": "source:us:samhsa-harm-reduction"
+   }
+  ],
+  "summary": "Teaches communities, schools and workplaces to recognize and reverse overdoses and distributes naloxone.",
+  "supports": [
+   {
+    "library": "dancesafe",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "fireside",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "kosmicare",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "students-for-sensible-drug-policy",
+    "why": "Student organizing and psychedelic harm reduction training"
+   },
+   {
+    "library": "bcsp",
+    "why": "Student organizing and psychedelic harm reduction training"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "harm-reduction",
+  "id": "role:world:peer-support-line-volunteer",
+  "libraryOutcome": "harm",
+  "name": "Psychedelic peer support line volunteer",
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:psychedelic-sitter",
+   "role:world:integration-coach"
+  ],
+  "sources": [
+   {
+    "source": "source:us:samhsa-harm-reduction"
+   }
+  ],
+  "summary": "Answers calls and texts from people during or after psychedelic experiences, such as on Fireside Project's line.",
+  "supports": [
+   {
+    "library": "fireside",
+    "why": "Psychedelic peer support line that trains volunteers"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical"
+  ],
+  "checked": "2026-12-04",
+  "field": "harm-reduction",
+  "id": "role:world:recovery-coach",
+  "libraryOutcome": "harm",
+  "name": "Peer recovery coach",
+  "place": "place:world",
+  "related": [
+   "role:world:peer-support-specialist",
+   "role:world:addiction-counselor"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ccar-rca"
+   }
+  ],
+  "summary": "Guides and mentors people seeking or sustaining recovery, drawing on their own experience; works across recovery paths, including medication and harm reduction.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "harm-reduction",
+  "id": "role:world:syringe-services-worker",
+  "libraryOutcome": "harm",
+  "name": "Syringe services program staff",
+  "place": "place:world",
+  "related": [
+   "role:world:outreach-worker",
+   "role:world:drug-checking-technician"
+  ],
+  "sources": [
+   {
+    "source": "source:us:samhsa-harm-reduction"
+   }
+  ],
+  "summary": "Runs syringe exchange, safer use supplies and naloxone distribution, often the front door to testing and treatment.",
+  "supports": [
+   {
+    "library": "dancesafe",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "fireside",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "kosmicare",
+    "why": "Harm reduction and peer support organizations that train volunteers and staff"
+   },
+   {
+    "library": "students-for-sensible-drug-policy",
+    "why": "Student organizing and psychedelic harm reduction training"
+   },
+   {
+    "library": "bcsp",
+    "why": "Student organizing and psychedelic harm reduction training"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:drug-checking-typical",
+  "kind": "typical",
+  "name": "Typical road to drug checking",
+  "place": "place:world",
+  "role": "role:world:drug-checking-technician",
+  "sources": [
+   {
+    "source": "source:world:bccsu-drug-checking"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:lived-or-community-experience"
+   },
+   {
+    "order": 1,
+    "requirement": "requirement:world:harm-reduction-training"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:drug-checking-training"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:chemistry-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:drug-supply-typical",
+  "kind": "typical",
+  "name": "Typical road to drug supply surveillance",
+  "place": "place:world",
+  "role": "role:world:drug-supply-analyst",
+  "sources": [
+   {
+    "source": "source:us:nyc-drug-checking-guide"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:public-health-graduate"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:drug-checking-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:event-worker-typical",
+  "kind": "typical",
+  "name": "Typical road to event harm reduction",
+  "place": "place:world",
+  "role": "role:world:event-harm-reduction-worker",
+  "sources": [
+   {
+    "source": "source:us:samhsa-harm-reduction"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:event-volunteer-training"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:harm-reduction-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:hr-educator-typical",
+  "kind": "typical",
+  "name": "Typical road to harm reduction education",
+  "place": "place:world",
+  "role": "role:world:harm-reduction-educator",
+  "sources": [
+   {
+    "source": "source:world:bls-chw"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:public-health-graduate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:harm-reduction-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:hr-manager-typical",
+  "kind": "typical",
+  "name": "Typical road to harm reduction program management",
+  "place": "place:world",
+  "role": "role:world:harm-reduction-program-manager",
+  "sources": [
+   {
+    "source": "source:world:bls-service-managers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:harm-reduction-training"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:public-health-graduate"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:msw"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:line-volunteer-typical",
+  "kind": "typical",
+  "name": "Volunteering on a psychedelic support line",
+  "place": "place:world",
+  "role": "role:world:peer-support-line-volunteer",
+  "sources": [
+   {
+    "source": "source:us:samhsa-harm-reduction"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:event-volunteer-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:opc-typical",
+  "kind": "typical",
+  "name": "Typical road to overdose prevention center work",
+  "place": "place:world",
+  "role": "role:world:overdose-prevention-center-staff",
+  "sources": [
+   {
+    "source": "source:us:nyc-drug-checking-guide"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:harm-reduction-training"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:nursing-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:outreach-typical",
+  "kind": "typical",
+  "name": "Typical road to outreach work",
+  "place": "place:world",
+  "role": "role:world:outreach-worker",
+  "sources": [
+   {
+    "source": "source:world:bls-chw"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:lived-or-community-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:harm-reduction-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:overdose-trainer-typical",
+  "kind": "typical",
+  "name": "Typical road to overdose response training",
+  "place": "place:world",
+  "role": "role:world:overdose-response-trainer",
+  "sources": [
+   {
+    "source": "source:us:samhsa-harm-reduction"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:harm-reduction-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:recovery-coach-typical",
+  "kind": "typical",
+  "name": "Typical road to recovery coaching",
+  "place": "place:world",
+  "role": "role:world:recovery-coach",
+  "sources": [
+   {
+    "source": "source:us:ccar-rca"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:recovery-coach-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:ssp-typical",
+  "kind": "typical",
+  "name": "Typical road to syringe services work",
+  "place": "place:world",
+  "role": "role:world:syringe-services-worker",
+  "sources": [
+   {
+    "source": "source:us:samhsa-harm-reduction"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:lived-or-community-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:harm-reduction-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:world:bccsu-drug-checking",
+  "kind": "agency_page",
+  "name": "BCCSU: All About Drug Checking: The People Behind the Machines",
+  "place": "place:world",
+  "publisher": "British Columbia Centre on Substance Use",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bccsu.ca/?p=84227"
+ },
+ {
+  "id": "source:world:bls-chw",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Community Health Workers",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/community-and-social-service/community-health-workers.htm"
+ },
+ {
+  "id": "source:world:bls-human-service-assistants",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Social and Human Service Assistants",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/community-and-social-service/social-and-human-service-assistants.htm"
+ },
+ {
+  "id": "source:world:bls-service-managers",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Social and Community Service Managers",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/management/social-and-community-service-managers.htm"
+ },
+ {
+  "id": "source:world:substance-distributed-training",
+  "kind": "dataset",
+  "name": "Evaluation of a Drug Checking Training Program for Frontline Harm Reduction Workers (J Public Health Manag Pract, 2024)",
+  "notes": "Victoria's Substance project: 7-hour distributed drug checking training for harm reduction workers.",
+  "place": "place:world",
+  "publisher": "Journal of Public Health Management & Practice",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://ouci.dntb.gov.ua/works/4VjzyoX4"
+ }
+]
