@@ -620,31 +620,22 @@
  },
  {
   "checked": "2026-12-03",
+  "conditions": "Which courses count, and how often to refresh, is set by funders and countries; in the US, NIH requires it every three years for NIH-funded trials.",
   "id": "requirement:world:gcp-training",
   "kind": "training_program",
   "name": "Good Clinical Practice and human-subjects training",
   "place": "place:world",
   "sources": [
    {
-    "source": "source:world:nih-gcp-policy"
-   },
-   {
-    "source": "source:world:nih-gcp-page"
+    "source": "source:world:ich-e6"
    }
   ],
-  "summary": "Training in Good Clinical Practice and in protecting research participants. NIH expects it of everyone working on NIH-funded clinical trials, refreshed at least every three years, and nearly every research site requires it before you can work on a study.",
-  "supports": [
-   {
-    "label": "NIH's list of free GCP courses",
-    "url": "https://www.grants.nih.gov/node/386",
-    "why": "Free and accepted for the NIH requirement"
-   }
-  ],
+  "summary": "Training in Good Clinical Practice, the international standard for running trials with people (ICH E6), and in protecting research participants. Nearly every research site requires it before you can work on a study, and it is usually refreshed every few years.",
   "type": "requirement"
  },
  {
   "checked": "2026-12-03",
-  "conditions": "Medical scientists typically need a doctoral or professional degree.",
+  "conditions": "Medical scientists typically need a doctoral or professional degree. Training, funding, licensing and degree structures differ by country; the place layer for where you study or work adds the specifics.",
   "id": "requirement:world:graduate-research-degree",
   "kind": "degree",
   "name": "Graduate research degree",
@@ -701,6 +692,7 @@
  },
  {
   "checked": "2026-12-03",
+  "conditions": "The CIP tests US regulations; other countries' research ethics systems come in with their place layers.",
   "id": "requirement:world:irb-experience",
   "kind": "experience_hours",
   "name": "Two years of IRB or research protection work (PRIM&R)",
@@ -733,6 +725,7 @@
  },
  {
   "checked": "2026-12-03",
+  "conditions": "Training, funding, licensing and degree structures differ by country; the place layer for where you study or work adds the specifics.",
   "id": "requirement:world:neuroscience-phd",
   "kind": "degree",
   "name": "PhD in neuroscience or a related field",
@@ -803,7 +796,7 @@
   "place": "place:world",
   "sources": [
    {
-    "source": "source:world:nih-gcp-policy"
+    "source": "source:world:bls-ooh-rn"
    }
   ],
   "summary": "A nursing degree and a registered nurse license where you work. The license steps come from each place's nursing board as places are built.",
@@ -829,6 +822,7 @@
  },
  {
   "checked": "2026-12-03",
+  "conditions": "Training, funding, licensing and degree structures differ by country; the place layer for where you study or work adds the specifics.",
   "id": "requirement:world:public-health-graduate",
   "kind": "degree",
   "name": "Master's or PhD in public health or epidemiology",
@@ -973,6 +967,7 @@
  },
  {
   "checked": "2026-12-03",
+  "conditions": "Fellowship funders differ by country (in the US, NIH's F31 and F32); the place layer lists them.",
   "id": "requirement:world:research-fellowship",
   "kind": "fellowship",
   "name": "Postdoctoral or research training fellowship",
@@ -991,11 +986,6 @@
    {
     "library": "nyu-train",
     "why": "Psychedelic research training programs"
-   },
-   {
-    "label": "NIH individual fellowships (F31, F32)",
-    "url": "https://researchtraining.nih.gov/programs/fellowships",
-    "why": "US funding for predoctoral and postdoctoral training"
    }
   ],
   "type": "requirement"
@@ -1016,25 +1006,23 @@
  },
  {
   "checked": "2026-12-03",
-  "conditions": "Other countries have their own licences; those come in as each country's layer is built.",
+  "conditions": "Each country has its own licence for controlled-substance research (in the US, the DEA Schedule I researcher registration); the place layer adds it.",
   "id": "requirement:world:schedule-i-authority",
   "kind": "holds_credential",
   "name": "Authority to handle the substance you study",
   "place": "place:world",
   "psychedelic": true,
-  "refs": [
-   "credential:us:dea-schedule-i-researcher"
-  ],
   "sources": [
    {
     "source": "source:world:bls-ooh-medsci"
    }
   ],
-  "summary": "Running a study with a controlled psychedelic needs government permission where the work happens. In the US that is a DEA Schedule I researcher registration with an approved protocol.",
+  "summary": "Running a study with a controlled psychedelic needs government permission where the work happens, usually tied to an approved research protocol.",
   "type": "requirement"
  },
  {
   "checked": "2026-12-03",
+  "conditions": "Training, funding, licensing and degree structures differ by country; the place layer for where you study or work adds the specifics.",
   "id": "requirement:world:science-bachelors",
   "kind": "degree",
   "name": "Bachelor's degree in a related science",
@@ -1074,6 +1062,7 @@
  },
  {
   "checked": "2026-12-03",
+  "conditions": "Training, funding, licensing and degree structures differ by country; the place layer for where you study or work adds the specifics.",
   "id": "requirement:world:social-science-degree",
   "kind": "degree",
   "name": "Degree in a social science or humanities field",
@@ -1290,7 +1279,7 @@
   ],
   "sources": [
    {
-    "source": "source:world:nih-gcp-policy"
+    "source": "source:world:bls-ooh-rn"
    }
   ],
   "summary": "A registered nurse on a study team: screening and caring for participants, giving study drugs, monitoring safety. In psychedelic trials, nurses often sit with participants during dosing sessions.",
@@ -2042,7 +2031,7 @@
   "role": "role:world:clinical-research-nurse",
   "sources": [
    {
-    "source": "source:world:nih-gcp-policy"
+    "source": "source:world:bls-ooh-rn"
    }
   ],
   "steps": [
@@ -2392,6 +2381,17 @@
   "url": "https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm"
  },
  {
+  "id": "source:world:bls-ooh-rn",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Registered Nurses",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+ },
+ {
   "id": "source:world:bls-ooh-statisticians",
   "kind": "dataset",
   "name": "BLS Occupational Outlook Handbook: Mathematicians and Statisticians",
@@ -2415,26 +2415,17 @@
   "url": "https://casrai.org/compare/acrp-vs-socra-certification"
  },
  {
-  "id": "source:world:nih-gcp-page",
-  "kind": "agency_page",
-  "name": "NIH Grants: Good Clinical Practice Training (free courses)",
+  "effective": "2025-07-23",
+  "id": "source:world:ich-e6",
+  "kind": "standard_doc",
+  "name": "ICH E6(R3) Guideline for Good Clinical Practice (EMA page)",
+  "notes": "Principles and Annex 1 effective July 23, 2025; Annex 2 effective January 15, 2027.",
   "place": "place:world",
-  "publisher": "National Institutes of Health",
+  "publisher": "International Council for Harmonisation",
   "retrieved": "2026-12-03",
   "tier": "primary",
   "type": "source",
-  "url": "https://www.grants.nih.gov/node/386"
- },
- {
-  "id": "source:world:nih-gcp-policy",
-  "kind": "agency_page",
-  "name": "NIH NOT-OD-16-148: Policy on Good Clinical Practice Training for NIH Awardees",
-  "place": "place:world",
-  "publisher": "National Institutes of Health",
-  "retrieved": "2026-12-03",
-  "tier": "primary",
-  "type": "source",
-  "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-16-148.html"
+  "url": "https://www.ema.europa.eu/en/scientific-guidelines/ich-e6-good-clinical-practice"
  },
  {
   "id": "source:world:onet-crc",

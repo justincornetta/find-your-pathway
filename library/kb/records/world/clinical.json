@@ -1,0 +1,1189 @@
+[
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:addiction-counseling-education",
+  "kind": "coursework",
+  "name": "Addiction counseling education",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-counselors"
+   }
+  ],
+  "summary": "Coursework in substance use counseling, from a certificate to a master's depending on the credential level you aim for.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:counseling-masters",
+  "kind": "degree",
+  "name": "Master's in clinical mental health counseling",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-counselors"
+   }
+  ],
+  "summary": "A master's in clinical mental health counseling or a closely related field, with a supervised practicum and internship.",
+  "supports": [
+   {
+    "library": "naropa-minor",
+    "why": "Psychedelic studies alongside counseling training"
+   },
+   {
+    "library": "southwestern-cert",
+    "why": "Psychedelic studies alongside counseling training"
+   },
+   {
+    "library": "cihs-ma",
+    "why": "Psychedelics-focused MA; read its licensure note before choosing it for a counseling path"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "In the US this is the DEA practitioner registration in the federal layer, on top of state authority.",
+  "id": "requirement:world:ketamine-prescriber",
+  "kind": "holds_credential",
+  "name": "Authority to prescribe ketamine",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-physicians"
+   }
+  ],
+  "substances": [
+   "ketamine",
+   "esketamine"
+  ],
+  "summary": "Ketamine is prescribed or administered by a licensed prescriber (physician, nurse practitioner, or physician assistant where allowed) with controlled-substance authority.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Examples already in the records: Oregon's psilocybin program and its dual-licensure provisions; DEA-registered ketamine prescribing; SPRAVATO REMS settings.",
+  "id": "requirement:world:legal-psychedelic-setting",
+  "kind": "other",
+  "name": "Work where psychedelic therapy is legal",
+  "place": "place:world",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:world:bls-counselors"
+   }
+  ],
+  "summary": "Psychedelic-assisted therapy can only be practiced in a legal setting: a clinical trial, a state or national program, an approved access scheme, or, for ketamine, a clinic with a prescriber. Which settings exist depends on where you live.",
+  "supports": [
+   {
+    "library": "oregon",
+    "why": "US state psychedelic programs"
+   },
+   {
+    "library": "colorado",
+    "why": "US state psychedelic programs"
+   },
+   {
+    "library": "canada-sap",
+    "why": "National access schemes in Canada and Australia"
+   },
+   {
+    "library": "tga",
+    "why": "National access schemes in Canada and Australia"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:medical-degree",
+  "kind": "degree",
+  "name": "Medical degree",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-physicians"
+   }
+  ],
+  "summary": "A medical degree (MD or DO in the US; MBBS, MBChB or the national equivalent elsewhere), usually after an undergraduate degree with pre-medical science.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:mft-masters",
+  "kind": "degree",
+  "name": "Master's in marriage and family therapy",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-mft"
+   }
+  ],
+  "summary": "A master's in marriage and family therapy or a related field, with supervised clinical work with couples and families.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:msw",
+  "kind": "degree",
+  "name": "Master of Social Work",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-social-workers"
+   }
+  ],
+  "summary": "A master's in social work with supervised field placements; clinical practice builds on it.",
+  "supports": [
+   {
+    "library": "columbia-pttp",
+    "why": "A psychedelic therapy training program inside an MSW"
+   },
+   {
+    "library": "osu",
+    "why": "Interdisciplinary psychedelic studies certificate"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:pa-program",
+  "kind": "degree",
+  "name": "Physician assistant program",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-pa"
+   }
+  ],
+  "summary": "A master's-level physician assistant program; psychiatry experience comes through rotations and later practice.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:pmhnp-program",
+  "kind": "degree",
+  "name": "Graduate psychiatric nurse practitioner program",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-aprn"
+   }
+  ],
+  "summary": "A master's or doctoral nurse practitioner program in psychiatric-mental health, entered as a registered nurse.",
+  "supports": [
+   {
+    "library": "upep",
+    "why": "Psychedelic education program for nurses"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:professional-license",
+  "kind": "holds_credential",
+  "name": "Professional license where you practice",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-counselors"
+   }
+  ],
+  "summary": "A license from the board or regulator where you work. It is what lets you practice independently, and it is the base every psychedelic therapy role builds on.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:psychedelic-therapy-training",
+  "kind": "training_program",
+  "name": "Psychedelic-assisted therapy training",
+  "place": "place:world",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:world:bls-counselors"
+   }
+  ],
+  "summary": "Specialized training in preparing clients, supporting them through sessions and integration, ethics and safety. Trainings vary widely in length and depth; check who accredits them and whether they include supervised practice.",
+  "supports": [
+   {
+    "library": "ciis",
+    "why": "Psychedelic-assisted therapy trainings open to licensed clinicians"
+   },
+   {
+    "library": "mind",
+    "why": "Psychedelic-assisted therapy trainings open to licensed clinicians"
+   },
+   {
+    "library": "mma",
+    "why": "Psychedelic-assisted therapy trainings open to licensed clinicians"
+   },
+   {
+    "library": "lisbon-fmul",
+    "why": "Postgraduate psychedelic therapy courses outside the US"
+   },
+   {
+    "library": "almaviva",
+    "why": "Postgraduate psychedelic therapy courses outside the US"
+   },
+   {
+    "library": "usach",
+    "why": "Postgraduate psychedelic therapy courses outside the US"
+   },
+   {
+    "library": "hopkins-course",
+    "why": "Shorter foundations courses in psychedelic science and medicine"
+   },
+   {
+    "library": "monash-course",
+    "why": "Shorter foundations courses in psychedelic science and medicine"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:psychiatry-residency",
+  "kind": "supervised_hours",
+  "name": "Specialty training in psychiatry",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-physicians"
+   }
+  ],
+  "summary": "Several years of supervised residency or specialty training in psychiatry after medical school, where prescribing and psychotherapy skills are built.",
+  "supports": [
+   {
+    "library": "nyu-train",
+    "why": "Psychedelic research training open to psychiatry residents and fellows"
+   },
+   {
+    "library": "hopkins-bpru-postdoc",
+    "why": "Psychedelic research training open to psychiatry residents and fellows"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:psychology-doctorate",
+  "kind": "degree",
+  "name": "Doctorate in clinical or counseling psychology",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-psychologists"
+   }
+  ],
+  "summary": "A doctorate (PhD or PsyD in the US; a clinical doctorate such as the UK's DClinPsy elsewhere) including a supervised internship or placement.",
+  "supports": [
+   {
+    "library": "uottawa-ma",
+    "why": "Graduate psychedelic studies alongside psychology training"
+   },
+   {
+    "library": "uottawa-micro",
+    "why": "Graduate psychedelic studies alongside psychology training"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:supervised-clinical-practice",
+  "kind": "supervised_hours",
+  "name": "Supervised clinical practice after the degree",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-counselors"
+   }
+  ],
+  "summary": "A period of practice under a licensed supervisor before independent licensure; the hours and length are set where you practice.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:trial-therapist-training",
+  "kind": "training_program",
+  "name": "Sponsor training to work on a psychedelic trial",
+  "place": "place:world",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:world:bls-psychologists"
+   }
+  ],
+  "summary": "Trial teams train session therapists and monitors on the study's own protocol, often in pairs, before they can work with participants. It usually requires an existing clinical license and is tied to a specific study.",
+  "supports": [
+   {
+    "library": "hopkins",
+    "why": "Research centers that run psychedelic therapy trials"
+   },
+   {
+    "library": "nyu",
+    "why": "Research centers that run psychedelic therapy trials"
+   },
+   {
+    "library": "ucsf",
+    "why": "Research centers that run psychedelic therapy trials"
+   },
+   {
+    "library": "sinai",
+    "why": "Research centers that run psychedelic therapy trials"
+   },
+   {
+    "library": "yale",
+    "why": "Research centers that run psychedelic therapy trials"
+   },
+   {
+    "library": "dell",
+    "why": "Research centers that run psychedelic therapy trials"
+   },
+   {
+    "library": "kcl",
+    "why": "Research centers that run psychedelic therapy trials"
+   },
+   {
+    "library": "imperial",
+    "why": "Research centers that run psychedelic therapy trials"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "alsoIn": [
+   "harm-reduction"
+  ],
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:addiction-counselor",
+  "libraryOutcome": "counselor",
+  "licensed": true,
+  "name": "Addiction counselor",
+  "place": "place:world",
+  "related": [
+   "role:world:mental-health-counselor",
+   "role:world:psychedelic-assisted-therapist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-counselors"
+   }
+  ],
+  "substances": [
+   "ibogaine",
+   "ketamine",
+   "psilocybin"
+  ],
+  "summary": "Counsels people with substance use disorders. Psychedelic treatments for addiction (ketamine, psilocybin trials, ibogaine research) make this a natural bridge into the field.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "harm-reduction"
+  ],
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:clinical-social-worker",
+  "libraryOutcome": "socialwork",
+  "licensed": true,
+  "name": "Clinical social worker",
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-assisted-therapist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-social-workers"
+   }
+  ],
+  "summary": "Provides therapy and connects clients with services, with attention to families, communities and systems. A growing route into psychedelic therapy and integration work.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:ketamine-assisted-clinician",
+  "libraryOutcome": "counselor",
+  "licensed": true,
+  "name": "Ketamine-assisted psychotherapy clinician",
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:psychiatrist",
+   "role:world:psychiatric-nurse-practitioner"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-counselors"
+   }
+  ],
+  "substances": [
+   "ketamine"
+  ],
+  "summary": "Pairs ketamine treatment with psychotherapy, as the prescriber or as the therapist on a team with one. The most widely available legal psychedelic-assisted therapy today.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:marriage-family-therapist",
+  "libraryOutcome": "counselor",
+  "licensed": true,
+  "name": "Marriage and family therapist",
+  "place": "place:world",
+  "related": [
+   "role:world:mental-health-counselor",
+   "role:world:psychedelic-assisted-therapist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-mft"
+   }
+  ],
+  "summary": "Provides therapy within the context of relationships and families; can add psychedelic-assisted therapy training where legal.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:mental-health-counselor",
+  "libraryOutcome": "counselor",
+  "licensed": true,
+  "name": "Licensed professional counselor",
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:addiction-counselor",
+   "role:world:marriage-family-therapist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-counselors"
+   }
+  ],
+  "summary": "Provides counseling and psychotherapy for mental health concerns. Counselors can add psychedelic-assisted therapy training and work in legal settings such as ketamine-assisted psychotherapy, trials or state programs.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:physician-assistant-psychiatry",
+  "libraryOutcome": "psychiatrist",
+  "licensed": true,
+  "name": "Physician assistant in psychiatry",
+  "place": "place:world",
+  "related": [
+   "role:world:psychiatrist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-pa"
+   }
+  ],
+  "substances": [
+   "ketamine"
+  ],
+  "summary": "A licensed clinician who diagnoses and prescribes under physician collaboration, working in psychiatric and ketamine settings where the law allows.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "facilitation",
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:psychedelic-assisted-therapist",
+  "libraryOutcome": "counselor",
+  "licensed": true,
+  "name": "Psychedelic-assisted therapist",
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:psychiatrist",
+   "role:world:psychologist",
+   "role:world:mental-health-counselor",
+   "role:world:clinical-social-worker",
+   "role:world:trial-session-therapist",
+   "role:world:ketamine-assisted-clinician"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-counselors"
+   }
+  ],
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "ketamine"
+  ],
+  "summary": "A licensed clinician who prepares clients, supports them during psychedelic sessions and helps them integrate the experience. It is not its own license in most places: it is a clinical license plus specialized training plus a setting where the work is legal.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:psychiatric-nurse",
+  "libraryOutcome": "nurse",
+  "licensed": true,
+  "name": "Psychiatric or ketamine-clinic nurse",
+  "place": "place:world",
+  "related": [
+   "role:world:clinical-research-nurse",
+   "role:world:psychiatric-nurse-practitioner"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-rn"
+   }
+  ],
+  "substances": [
+   "ketamine",
+   "esketamine"
+  ],
+  "summary": "A registered nurse caring for people in mental health settings, including monitoring patients during ketamine and esketamine treatment and sitting with participants in psychedelic trials.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:psychiatric-nurse-practitioner",
+  "libraryOutcome": "nurse",
+  "licensed": true,
+  "name": "Psychiatric-mental health nurse practitioner",
+  "place": "place:world",
+  "related": [
+   "role:world:psychiatrist",
+   "role:world:psychiatric-nurse",
+   "role:world:ketamine-assisted-clinician"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-aprn"
+   }
+  ],
+  "substances": [
+   "ketamine",
+   "esketamine"
+  ],
+  "summary": "An advanced practice nurse who diagnoses, prescribes and provides therapy for mental health. Many ketamine and esketamine programs are run or staffed by psychiatric nurse practitioners.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research",
+   "pharmacology"
+  ],
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:psychiatrist",
+  "libraryOutcome": "psychiatrist",
+  "licensed": true,
+  "name": "Psychiatrist",
+  "place": "place:world",
+  "related": [
+   "role:world:psychiatric-nurse-practitioner",
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:psychedelic-researcher",
+   "role:world:ketamine-assisted-clinician"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-physicians"
+   }
+  ],
+  "substances": [
+   "ketamine",
+   "esketamine",
+   "psilocybin",
+   "mdma"
+  ],
+  "summary": "A physician specializing in mental health who diagnoses, prescribes and provides therapy. Psychiatrists prescribe ketamine and esketamine today and lead most psychedelic trials and access schemes.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:psychologist",
+  "libraryOutcome": "psychologist",
+  "licensed": true,
+  "name": "Clinical psychologist",
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:trial-session-therapist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-psychologists"
+   }
+  ],
+  "summary": "Assesses and treats mental health conditions through psychotherapy and testing. Psychologists often serve as session therapists in psychedelic trials and as ketamine-assisted psychotherapists.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "field": "clinical",
+  "id": "role:world:trial-session-therapist",
+  "libraryOutcome": "psychologist",
+  "licensed": true,
+  "name": "Psychedelic trial session therapist or monitor",
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:clinical-research-nurse",
+   "role:world:psychedelic-researcher"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-psychologists"
+   }
+  ],
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd"
+  ],
+  "summary": "Works on a clinical trial team, often in pairs, preparing participants, staying with them through dosing sessions and leading integration under the study protocol.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:addiction-counselor-typical",
+  "kind": "typical",
+  "name": "Typical road to addiction counseling",
+  "place": "place:world",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:world:bls-counselors"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:addiction-counseling-education"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:supervised-clinical-practice"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:psychedelic-therapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:counselor-typical",
+  "kind": "typical",
+  "name": "Typical road to professional counseling",
+  "place": "place:world",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:world:bls-counselors"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:supervised-clinical-practice"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 5,
+    "requirement": "requirement:world:psychedelic-therapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:kap-prescriber",
+  "kind": "alternative",
+  "name": "Ketamine-assisted psychotherapy, as the prescriber",
+  "place": "place:world",
+  "role": "role:world:ketamine-assisted-clinician",
+  "sources": [
+   {
+    "source": "source:world:bls-physicians"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:ketamine-prescriber"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:psychedelic-therapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:kap-therapist",
+  "kind": "typical",
+  "name": "Ketamine-assisted psychotherapy, as the therapist",
+  "place": "place:world",
+  "role": "role:world:ketamine-assisted-clinician",
+  "sources": [
+   {
+    "source": "source:world:bls-counselors"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychedelic-therapy-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:legal-psychedelic-setting"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:mft-typical",
+  "kind": "typical",
+  "name": "Typical road to marriage and family therapy",
+  "place": "place:world",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:world:bls-mft"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:supervised-clinical-practice"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:psychedelic-therapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:pa-typical",
+  "kind": "typical",
+  "name": "Typical road to physician assistant in psychiatry",
+  "place": "place:world",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:world:bls-pa"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:ketamine-prescriber"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:pmhnp-typical",
+  "kind": "typical",
+  "name": "Typical road to psychiatric nurse practitioner",
+  "place": "place:world",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:world:bls-aprn"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:ketamine-prescriber"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:psychedelic-therapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:psych-nurse-typical",
+  "kind": "typical",
+  "name": "Typical road to psychiatric and ketamine-clinic nursing",
+  "place": "place:world",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-rn"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:psychedelic-therapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:psychedelic-therapist-typical",
+  "kind": "typical",
+  "name": "Typical road to psychedelic-assisted therapy",
+  "place": "place:world",
+  "psychedelic": true,
+  "role": "role:world:psychedelic-assisted-therapist",
+  "sources": [
+   {
+    "source": "source:world:bls-counselors"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychedelic-therapy-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:legal-psychedelic-setting"
+   }
+  ],
+  "summary": "Become a licensed clinician first (any of the clinical roads), then add training and a legal setting.",
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:psychiatrist-typical",
+  "kind": "typical",
+  "name": "Typical road to psychiatry",
+  "place": "place:world",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:world:bls-physicians"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 5,
+    "requirement": "requirement:world:ketamine-prescriber"
+   },
+   {
+    "optional": true,
+    "order": 5,
+    "requirement": "requirement:world:psychedelic-therapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:psychologist-typical",
+  "kind": "typical",
+  "name": "Typical road to clinical psychology",
+  "place": "place:world",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:world:bls-psychologists"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:supervised-clinical-practice"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 5,
+    "requirement": "requirement:world:psychedelic-therapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:social-worker-typical",
+  "kind": "typical",
+  "name": "Typical road to clinical social work",
+  "place": "place:world",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:world:bls-social-workers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:supervised-clinical-practice"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:psychedelic-therapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:trial-therapist-typical",
+  "kind": "typical",
+  "name": "Typical road to trial session therapist",
+  "place": "place:world",
+  "psychedelic": true,
+  "role": "role:world:trial-session-therapist",
+  "sources": [
+   {
+    "source": "source:world:bls-psychologists"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:gcp-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:trial-therapist-training"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:psychedelic-therapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:world:bls-aprn",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Nurse Anesthetists, Nurse Midwives, and Nurse Practitioners",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/healthcare/nurse-anesthetists-nurse-midwives-and-nurse-practitioners.htm"
+ },
+ {
+  "id": "source:world:bls-counselors",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Substance Abuse, Behavioral Disorder, and Mental Health Counselors",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm"
+ },
+ {
+  "id": "source:world:bls-mft",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Marriage and Family Therapists",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/community-and-social-service/marriage-and-family-therapists.htm"
+ },
+ {
+  "id": "source:world:bls-pa",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Physician Assistants",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/healthcare/physician-assistants.htm"
+ },
+ {
+  "id": "source:world:bls-physicians",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Physicians and Surgeons",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm"
+ },
+ {
+  "id": "source:world:bls-psychologists",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Psychologists",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/life-physical-and-social-science/psychologists.htm"
+ },
+ {
+  "id": "source:world:bls-social-workers",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Social Workers",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/community-and-social-service/social-workers.htm"
+ }
+]

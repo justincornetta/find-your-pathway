@@ -1,0 +1,921 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "credential:us:abpn-psychiatry",
+  "issuer": "organization:us:abpn",
+  "kind": "certification",
+  "name": "ABPN board certification in psychiatry",
+  "place": "place:us",
+  "scope": "Voluntary board certification after residency; most hospitals and many employers expect it.",
+  "sources": [
+   {
+    "source": "source:us:abpn"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "PMHNP-BC",
+  "checked": "2026-12-04",
+  "id": "credential:us:pmhnp-bc",
+  "issuer": "organization:us:ancc",
+  "kind": "certification",
+  "name": "PMHNP-BC board certification",
+  "place": "place:us",
+  "scope": "National board certification that states rely on to license psychiatric nurse practitioners.",
+  "sources": [
+   {
+    "source": "source:us:ancc-pmhnp"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "administrator": "organization:us:aswb",
+  "checked": "2026-12-04",
+  "id": "exam:us:aswb-clinical",
+  "name": "ASWB Clinical exam",
+  "notes": "Taken after your state board approves you; Bachelors, Masters and Advanced Generalist exams also exist.",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:aswb-exam"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "abbrev": "EPPP",
+  "administrator": "organization:us:asppb",
+  "checked": "2026-12-04",
+  "id": "exam:us:eppp",
+  "name": "Examination for Professional Practice in Psychology (EPPP)",
+  "notes": "Part 1 (Knowledge) is required everywhere; Part 2 (Skills) only in some jurisdictions. From April 1, 2028 a single integrated EPPP replaces both.",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:asppb-fees"
+   },
+   {
+    "source": "source:us:asppb-integrated"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "abbrev": "NCE",
+  "administrator": "organization:us:nbcc",
+  "checked": "2026-12-04",
+  "format": "200 multiple-choice questions",
+  "id": "exam:us:nce",
+  "name": "National Counselor Examination (NCE)",
+  "notes": "Some states require the NCMHCE instead or as well; a new NCE version arrives in 2027.",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nbcc-nce"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "administrator": "organization:us:ncsbn",
+  "checked": "2026-12-04",
+  "id": "exam:us:nclex-rn",
+  "name": "NCLEX-RN",
+  "notes": "Also used for registered nurse licensure in Canada (outside Quebec) and Australia.",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nclex-fees"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "abbrev": "USMLE",
+  "administrator": "organization:us:fsmb",
+  "checked": "2026-12-04",
+  "format": "Step 1, Step 2 CK and Step 3, taken across medical school and residency",
+  "id": "exam:us:usmle",
+  "name": "United States Medical Licensing Examination (USMLE)",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:fsmb-usmle"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "amount": 260,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:aswb-clinical",
+  "id": "fee:us:aswb-clinical",
+  "name": "ASWB Clinical exam fee",
+  "notes": "Associate, Bachelors and Masters exams: $230.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:aswb-exam"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 600,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:eppp",
+  "id": "fee:us:eppp-part1",
+  "name": "EPPP Part 1 exam fee",
+  "notes": "Plus a $91.88 test-site appointment fee per sitting. Part 2, where required: $450 plus the appointment fee.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:asppb-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 275,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:nce",
+  "id": "fee:us:nce",
+  "name": "NCE exam fee",
+  "notes": "$195 for student members of NBCC's program. Confirm on NBCC's application page.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nce-fee-guide"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 350,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "effective": "2027-02-01",
+  "for": "exam:us:nclex-rn",
+  "id": "fee:us:nclex-2027",
+  "name": "NCLEX registration fee (from Feb 1, 2027)",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ncsbn-fee-change"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:nclex-rn",
+  "id": "fee:us:nclex-current",
+  "name": "NCLEX registration fee (until Jan 31, 2027)",
+  "notes": "Registrations completed before Feb 1, 2027 pay this fee, whatever the exam date.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nclex-fees"
+   },
+   {
+    "source": "source:us:ncsbn-fee-change"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 295,
+  "audience": "member",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:pmhnp-bc",
+  "id": "fee:us:pmhnp-member",
+  "name": "PMHNP-BC exam, ANA member",
+  "notes": "APNA members: $220. AANP members: $340. AANP student members: $290.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:registerednursing-pmhnp"
+   },
+   {
+    "source": "source:us:apna-discount"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 395,
+  "audience": "nonmember",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:pmhnp-bc",
+  "id": "fee:us:pmhnp-nonmember",
+  "name": "PMHNP-BC exam, nonmember",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:apna-discount"
+   },
+   {
+    "source": "source:us:registerednursing-pmhnp"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 695,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "exam:us:usmle",
+  "id": "fee:us:usmle-step1",
+  "name": "USMLE Step 1 fee",
+  "notes": "Step 2 CK: $695. Step 3: $955. 2026 and 2027 fees.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:fsmb-usmle"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:abpn",
+  "kind": "certifying_body",
+  "name": "American Board of Psychiatry and Neurology (ABPN)",
+  "place": "place:us",
+  "role": "Board-certifies psychiatrists after residency.",
+  "sources": [
+   {
+    "source": "source:us:abpn"
+   }
+  ],
+  "type": "organization",
+  "url": "https://abpn.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:ancc",
+  "kind": "certifying_body",
+  "name": "American Nurses Credentialing Center (ANCC)",
+  "place": "place:us",
+  "role": "Board-certifies nurse practitioners, including PMHNPs.",
+  "sources": [
+   {
+    "source": "source:us:ancc-pmhnp"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.nursingworld.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:asppb",
+  "kind": "exam_vendor",
+  "name": "Association of State and Provincial Psychology Boards (ASPPB)",
+  "place": "place:us",
+  "role": "Runs the EPPP, the psychology licensing exam used across the US and Canada.",
+  "sources": [
+   {
+    "source": "source:us:asppb-fees"
+   }
+  ],
+  "type": "organization",
+  "url": "https://asppb.net"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:aswb",
+  "kind": "exam_vendor",
+  "name": "Association of Social Work Boards (ASWB)",
+  "place": "place:us",
+  "role": "Runs the social work licensing exams.",
+  "sources": [
+   {
+    "source": "source:us:aswb-exam"
+   }
+  ],
+  "type": "organization",
+  "url": "https://aswb.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:fsmb",
+  "kind": "exam_vendor",
+  "name": "Federation of State Medical Boards (FSMB)",
+  "place": "place:us",
+  "role": "Co-sponsors the USMLE with NBME.",
+  "sources": [
+   {
+    "source": "source:us:fsmb-usmle"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.fsmb.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:nbcc",
+  "kind": "certifying_body",
+  "name": "National Board for Certified Counselors (NBCC)",
+  "place": "place:us",
+  "role": "Owns the NCE and NCMHCE used for counselor licensure in every state, and runs the National Certified Counselor credential.",
+  "sources": [
+   {
+    "source": "source:us:nbcc-nce"
+   }
+  ],
+  "type": "organization",
+  "url": "https://nbcc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:ncsbn",
+  "kind": "exam_vendor",
+  "name": "National Council of State Boards of Nursing (NCSBN)",
+  "place": "place:us",
+  "role": "Runs the NCLEX nursing licensure exams.",
+  "sources": [
+   {
+    "source": "source:us:ncsbn-fee-change"
+   }
+  ],
+  "type": "organization",
+  "url": "https://ncsbn.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:abpn-board",
+  "kind": "holds_credential",
+  "name": "ABPN board certification (optional)",
+  "place": "place:us",
+  "refs": [
+   "credential:us:abpn-psychiatry"
+  ],
+  "sources": [
+   {
+    "source": "source:us:abpn"
+   }
+  ],
+  "summary": "Voluntary but widely expected certification after residency.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:aswb-clinical",
+  "kind": "exam",
+  "name": "Pass the ASWB Clinical exam",
+  "place": "place:us",
+  "refs": [
+   "exam:us:aswb-clinical"
+  ],
+  "sources": [
+   {
+    "source": "source:us:aswb-exam"
+   }
+  ],
+  "summary": "Register with ASWB after your state social work board approves you.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:dea-for-ketamine",
+  "kind": "holds_credential",
+  "name": "DEA registration to prescribe ketamine",
+  "place": "place:us",
+  "refs": [
+   "credential:us:dea-practitioner"
+  ],
+  "sources": [
+   {
+    "source": "source:us:dea-registration"
+   }
+  ],
+  "substances": [
+   "ketamine",
+   "esketamine"
+  ],
+  "summary": "Prescribing ketamine in the US needs a DEA practitioner registration, on top of state controlled-substance authority; see the federal layer.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:eppp",
+  "kind": "exam",
+  "name": "Pass the EPPP",
+  "place": "place:us",
+  "refs": [
+   "exam:us:eppp"
+  ],
+  "sources": [
+   {
+    "source": "source:us:asppb-integrated"
+   }
+  ],
+  "summary": "The psychology licensing exam. Part 1 everywhere; Part 2 only where your board requires it, until the integrated exam takes over in April 2028.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:nce",
+  "kind": "exam",
+  "name": "Pass the NCE (or the NCMHCE where your state requires it)",
+  "place": "place:us",
+  "refs": [
+   "exam:us:nce"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nbcc-licensure"
+   }
+  ],
+  "summary": "NBCC's exams are used for counselor licensure in all 50 states; your state board decides which one and when you register.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:nclex",
+  "kind": "exam",
+  "name": "Pass the NCLEX-RN",
+  "place": "place:us",
+  "refs": [
+   "exam:us:nclex-rn"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nclex-fees"
+   }
+  ],
+  "summary": "The registered nurse licensing exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:pmhnp-board",
+  "kind": "holds_credential",
+  "name": "PMHNP board certification",
+  "place": "place:us",
+  "refs": [
+   "credential:us:pmhnp-bc"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ancc-pmhnp"
+   }
+  ],
+  "summary": "ANCC certification, which state boards rely on to license psychiatric nurse practitioners.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:usmle-1-2",
+  "kind": "exam",
+  "name": "Pass USMLE Step 1 and Step 2 CK",
+  "place": "place:us",
+  "refs": [
+   "exam:us:usmle"
+  ],
+  "sources": [
+   {
+    "source": "source:us:fsmb-usmle"
+   }
+  ],
+  "summary": "Taken during medical school (DO students may take COMLEX instead).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:usmle-3",
+  "kind": "exam",
+  "name": "Pass USMLE Step 3",
+  "place": "place:us",
+  "refs": [
+   "exam:us:usmle"
+  ],
+  "sources": [
+   {
+    "source": "source:us:fsmb-usmle"
+   }
+  ],
+  "summary": "Usually taken during residency, before full licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "fees": [
+   "fee:us:nce"
+  ],
+  "id": "route:us:counselor",
+  "kind": "typical",
+  "name": "Licensed professional counselor in the US",
+  "place": "place:us",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us:nbcc-licensure"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:nce"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:supervised-clinical-practice"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:professional-license"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "fees": [
+   "fee:us:nclex-current",
+   "fee:us:pmhnp-member",
+   "fee:us:pmhnp-nonmember"
+  ],
+  "id": "route:us:pmhnp",
+  "kind": "typical",
+  "name": "Psychiatric nurse practitioner in the US",
+  "place": "place:us",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us:ancc-pmhnp"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 5,
+    "requirement": "requirement:us:dea-for-ketamine"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "fees": [
+   "fee:us:nclex-current",
+   "fee:us:nclex-2027"
+  ],
+  "id": "route:us:psych-nurse",
+  "kind": "typical",
+  "name": "Psychiatric or ketamine-clinic nurse in the US",
+  "place": "place:us",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:us:nclex-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:professional-license"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "fees": [
+   "fee:us:usmle-step1"
+  ],
+  "id": "route:us:psychiatrist",
+  "kind": "typical",
+  "name": "Psychiatrist in the US",
+  "place": "place:us",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us:fsmb-usmle"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 5,
+    "requirement": "requirement:us:abpn-board"
+   },
+   {
+    "optional": true,
+    "order": 5,
+    "requirement": "requirement:us:dea-for-ketamine"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "fees": [
+   "fee:us:eppp-part1"
+  ],
+  "id": "route:us:psychologist",
+  "kind": "typical",
+  "name": "Clinical psychologist in the US",
+  "place": "place:us",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us:asppb-integrated"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:supervised-clinical-practice"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:world:professional-license"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "fees": [
+   "fee:us:aswb-clinical"
+  ],
+  "id": "route:us:social-worker",
+  "kind": "typical",
+  "name": "Clinical social worker in the US",
+  "place": "place:us",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us:aswb-exam"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:supervised-clinical-practice"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:professional-license"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:us:abpn",
+  "kind": "agency_page",
+  "name": "American Board of Psychiatry and Neurology",
+  "place": "place:us",
+  "publisher": "organization:us:abpn",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://abpn.org"
+ },
+ {
+  "id": "source:us:ancc-pmhnp",
+  "kind": "agency_page",
+  "name": "ANCC: Psychiatric-Mental Health Nurse Practitioner (Across the Lifespan) Certification",
+  "place": "place:us",
+  "publisher": "organization:us:ancc",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nursingworld.org/our-certifications/psychiatric-mental-health-nurse-practitioner/"
+ },
+ {
+  "id": "source:us:apna-discount",
+  "kind": "fee_schedule",
+  "name": "APNA: ANCC certification discounts",
+  "place": "place:us",
+  "publisher": "American Psychiatric Nurses Association",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.apna.org/ancc-certification-discounts/"
+ },
+ {
+  "id": "source:us:asppb-fees",
+  "kind": "fee_schedule",
+  "name": "ASPPB: EPPP registration and fees",
+  "place": "place:us",
+  "publisher": "organization:us:asppb",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://asppb.net/?p=57"
+ },
+ {
+  "id": "source:us:asppb-integrated",
+  "kind": "agency_page",
+  "name": "ASPPB: Preparing for the EPPP (integrated exam from April 2028)",
+  "place": "place:us",
+  "publisher": "organization:us:asppb",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://asppb.net/exams/asppb-examination-for-professional-psychology-eppp/eppp-sample-exams/"
+ },
+ {
+  "id": "source:us:aswb-exam",
+  "kind": "fee_schedule",
+  "name": "ASWB: Social work licensing exam",
+  "place": "place:us",
+  "publisher": "organization:us:aswb",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://aswb.org/exam"
+ },
+ {
+  "id": "source:us:fsmb-usmle",
+  "kind": "fee_schedule",
+  "name": "FSMB: United States Medical Licensing Examination",
+  "place": "place:us",
+  "publisher": "organization:us:fsmb",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.fsmb.org/usmle/"
+ },
+ {
+  "id": "source:us:nbcc-licensure",
+  "kind": "agency_page",
+  "name": "NBCC: Exam registration for state licensure",
+  "place": "place:us",
+  "publisher": "organization:us:nbcc",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nbcc.org/licensure/registration"
+ },
+ {
+  "id": "source:us:nbcc-nce",
+  "kind": "exam_bulletin",
+  "name": "NBCC: About the National Counselor Examination (NCE)",
+  "place": "place:us",
+  "publisher": "organization:us:nbcc",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nbcc.org/exams/nce"
+ },
+ {
+  "id": "source:us:nce-fee-guide",
+  "kind": "agency_page",
+  "name": "PracticeTestGeeks: NCE registration timeline 2026 (fee)",
+  "notes": "Fee figure only; confirm on NBCC's application page.",
+  "place": "place:us",
+  "publisher": "PracticeTestGeeks",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://practicetestgeeks.com/nce/nce-test-dates/amp"
+ },
+ {
+  "id": "source:us:nclex-fees",
+  "kind": "fee_schedule",
+  "name": "NCLEX: Fees and payment",
+  "place": "place:us",
+  "publisher": "organization:us:ncsbn",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nclex.com/fees-payment.htm"
+ },
+ {
+  "id": "source:us:ncsbn-fee-change",
+  "kind": "register_notice",
+  "name": "NCSBN: NCLEX fee changes Feb. 1, 2027",
+  "place": "place:us",
+  "publisher": "organization:us:ncsbn",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ncsbn.org/news/nclex-fee-changes-feb1"
+ },
+ {
+  "id": "source:us:registerednursing-pmhnp",
+  "kind": "agency_page",
+  "name": "RegisteredNursing.org: PMHNP-BC costs",
+  "notes": "Membership price breakdown; confirm on ANCC's application.",
+  "place": "place:us",
+  "publisher": "RegisteredNursing.org",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.registerednursing.org/certification/psychiatric-mental-health-nurse/"
+ }
+]

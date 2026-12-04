@@ -1,6 +1,24 @@
 [
  {
   "checked": "2026-12-03",
+  "id": "requirement:us:dea-schedule-i-step",
+  "kind": "holds_credential",
+  "name": "DEA Schedule I researcher registration",
+  "place": "place:us",
+  "psychedelic": true,
+  "refs": [
+   "credential:us:dea-schedule-i-researcher"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nih-fellowships"
+   }
+  ],
+  "summary": "In the US, handling psilocybin, MDMA or another Schedule I substance for research needs a DEA Schedule I researcher registration with an approved protocol; see the federal layer for the route.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
   "id": "requirement:us:nih-f31",
   "kind": "fellowship",
   "name": "NIH predoctoral fellowship (F31)",
@@ -49,6 +67,30 @@
  },
  {
   "checked": "2026-12-03",
+  "id": "requirement:us:nih-gcp-training",
+  "kind": "training_program",
+  "name": "GCP training for NIH-funded trials",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nih-gcp-policy"
+   },
+   {
+    "source": "source:us:nih-gcp-page"
+   }
+  ],
+  "summary": "NIH expects everyone working on an NIH-funded clinical trial to be trained in Good Clinical Practice and to refresh it at least every three years. NIH lists free courses that count.",
+  "supports": [
+   {
+    "label": "NIH's list of free GCP courses",
+    "url": "https://www.grants.nih.gov/node/386",
+    "why": "Free and accepted for the NIH requirement"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
   "id": "route:us:researcher-nih-funded",
   "kind": "alternative",
   "name": "Psychedelic researcher, with NIH training funding",
@@ -71,7 +113,7 @@
    },
    {
     "order": 2,
-    "requirement": "requirement:world:gcp-training"
+    "requirement": "requirement:us:nih-gcp-training"
    },
    {
     "order": 3,
@@ -93,7 +135,7 @@
    },
    {
     "order": 5,
-    "requirement": "requirement:world:schedule-i-authority"
+    "requirement": "requirement:us:dea-schedule-i-step"
    }
   ],
   "summary": "The typical road, with NIH fellowships funding the PhD and postdoc years.",
@@ -120,6 +162,28 @@
   "tier": "primary",
   "type": "source",
   "url": "https://researchtraining.nih.gov/programs/fellowships"
+ },
+ {
+  "id": "source:us:nih-gcp-page",
+  "kind": "agency_page",
+  "name": "NIH Grants: Good Clinical Practice Training (free courses)",
+  "place": "place:us",
+  "publisher": "National Institutes of Health",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.grants.nih.gov/node/386"
+ },
+ {
+  "id": "source:us:nih-gcp-policy",
+  "kind": "agency_page",
+  "name": "NIH NOT-OD-16-148: Policy on Good Clinical Practice Training for NIH Awardees",
+  "place": "place:us",
+  "publisher": "National Institutes of Health",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-16-148.html"
  },
  {
   "id": "source:us:nih-gps-nrsa",
