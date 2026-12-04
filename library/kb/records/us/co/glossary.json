@@ -1,6 +1,78 @@
 [
  {
   "checked": "2026-12-04",
+  "definition": "Colorado candidate registration on the way to the Licensed Addiction Counselor license.",
+  "id": "term:us-co:addc",
+  "name": "ADDC",
+  "place": "place:us-co",
+  "refs": [
+   "credential:us-co:lac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:bha-cac-handbook"
+   }
+  ],
+  "stands": "Addiction Counselor Candidate",
+  "type": "term",
+  "url": "https://dpo.colorado.gov/AddictionCounselor"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A registered nurse with graduate education and national certification in a role such as nurse practitioner.",
+  "id": "term:us-co:aprn",
+  "name": "APRN",
+  "place": "place:us-co",
+  "refs": [
+   "credential:us-co:aprn-rx"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:dpo-nursing"
+   }
+  ],
+  "stands": "Advanced Practice Registered Nurse",
+  "type": "term",
+  "url": "https://www.ncsbn.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "State agency that sets addiction counselor training standards and peer support rules and runs the ibogaine pilot.",
+  "id": "term:us-co:bha",
+  "name": "BHA",
+  "place": "place:us-co",
+  "refs": [
+   "issuer:us-co:bha"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:hb26-1325"
+   }
+  ],
+  "stands": "Colorado Behavioral Health Administration",
+  "type": "term",
+  "url": "https://bha.colorado.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Title Colorado's CAT and CAS holders may use.",
+  "id": "term:us-co:cac",
+  "name": "CAC",
+  "place": "place:us-co",
+  "refs": [
+   "credential:us-co:cat"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:bha-cac-handbook"
+   }
+  ],
+  "stands": "Certified Addiction Counselor",
+  "type": "term",
+  "url": "https://dpo.colorado.gov/AddictionCounselor"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Colorado's collected agency rules; natural medicine rules are 4 CCR 755-1 (DORA) and 1 CCR 213-1 (Department of Revenue).",
   "id": "term:us-co:ccr",
   "name": "CCR",
@@ -19,6 +91,42 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "Colorado's public health agency; it tracks the state's harm reduction laws.",
+  "id": "term:us-co:cdphe",
+  "name": "CDPHE",
+  "place": "place:us-co",
+  "refs": [
+   "rule:us-co:harm-reduction"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:cdphe-harm-reduction"
+   }
+  ],
+  "stands": "Colorado Department of Public Health and Environment",
+  "type": "term",
+  "url": "https://cdphe.colorado.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Statewide certifying body for Colorado's Certified Peer and Family Specialist credential.",
+  "id": "term:us-co:copa",
+  "name": "COPA",
+  "place": "place:us-co",
+  "refs": [
+   "organization:us-co:copa"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:copa-cpfs"
+   }
+  ],
+  "stands": "Colorado Providers Association",
+  "type": "term",
+  "url": "https://coprovidersassociation.org"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "The part of Colorado's Department of Regulatory Agencies (DORA) that licenses professionals, including natural medicine facilitators.",
   "id": "term:us-co:dpo",
   "name": "DPO",
@@ -34,5 +142,149 @@
   "stands": "Division of Professions and Occupations",
   "type": "term",
   "url": "https://dpo.colorado.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Runs Colorado's Medicaid program, including peer services billing.",
+  "id": "term:us-co:hcpf",
+  "name": "HCPF",
+  "place": "place:us-co",
+  "refs": [
+   "credential:us-co:cpfs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:copa-cpfs"
+   }
+  ],
+  "stands": "Colorado Department of Health Care Policy and Financing",
+  "type": "term",
+  "url": "https://hcpf.colorado.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Colorado candidate registration for counselors gaining supervised hours.",
+  "id": "term:us-co:lpcc",
+  "name": "LPCC",
+  "place": "place:us-co",
+  "refs": [
+   "credential:us-co:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:mycoloradojourney-lpc"
+   }
+  ],
+  "stands": "Licensed Professional Counselor Candidate",
+  "type": "term",
+  "url": "https://dpo.colorado.gov/ProfessionalCounselor"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Colorado's master's-level social work license.",
+  "id": "term:us-co:lsw",
+  "name": "LSW",
+  "place": "place:us-co",
+  "refs": [
+   "credential:us-co:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:ccr-726-1-14"
+   }
+  ],
+  "stands": "Licensed Social Worker",
+  "type": "term",
+  "url": "https://dpo.colorado.gov/SocialWork"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Colorado candidate registration for MFTs gaining supervised hours.",
+  "id": "term:us-co:mftc",
+  "name": "MFTC",
+  "place": "place:us-co",
+  "refs": [
+   "credential:us-co:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:aamft-co"
+   }
+  ],
+  "stands": "Marriage and Family Therapist Candidate",
+  "type": "term",
+  "url": "https://dpo.colorado.gov/MarriageFamilyTherapy"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "An APRN role that can diagnose, treat and, with prescriptive authority, prescribe.",
+  "id": "term:us-co:np",
+  "name": "NP",
+  "place": "place:us-co",
+  "refs": [
+   "credential:us-co:aprn-rx"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:dpo-nursing"
+   }
+  ],
+  "stands": "Nurse Practitioner",
+  "type": "term",
+  "url": "https://www.aanp.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Colorado candidate registration for psychologists gaining postdoctoral hours.",
+  "id": "term:us-co:psyc",
+  "name": "PSYC",
+  "place": "place:us-co",
+  "refs": [
+   "credential:us-co:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:crs-12-245-304"
+   }
+  ],
+  "stands": "Psychologist Candidate",
+  "type": "term",
+  "url": "https://dpo.colorado.gov/Psychology"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "First stage of APRN prescriptive authority in Colorado, before the 750-hour mentorship.",
+  "id": "term:us-co:rxn-p",
+  "name": "RXN-P",
+  "place": "place:us-co",
+  "refs": [
+   "credential:us-co:aprn-rx"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:dpo-nursing"
+   }
+  ],
+  "stands": "Provisional prescriptive authority",
+  "type": "term",
+  "url": "https://dpo.colorado.gov/Nursing"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Colorado candidate registration for social workers gaining supervised clinical hours.",
+  "id": "term:us-co:swc",
+  "name": "SWC",
+  "place": "place:us-co",
+  "refs": [
+   "credential:us-co:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:ccr-726-1-14"
+   }
+  ],
+  "stands": "Clinical Social Worker Candidate",
+  "type": "term",
+  "url": "https://dpo.colorado.gov/SocialWork"
  }
 ]

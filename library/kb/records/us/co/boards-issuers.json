@@ -1,0 +1,122 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-co:addiction-board",
+  "kind": "board",
+  "name": "State Board of Addiction Counselor Examiners",
+  "parent": "issuer:us-co:dora",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-addiction"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dpo.colorado.gov/AddictionCounselor"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-co:lpc-board",
+  "kind": "board",
+  "name": "State Board of Licensed Professional Counselor Examiners",
+  "parent": "issuer:us-co:dora",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-lpc"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dpo.colorado.gov/ProfessionalCounselor"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-co:medical-board",
+  "kind": "board",
+  "name": "Colorado Medical Board",
+  "parent": "issuer:us-co:dora",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-physician"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dpo.colorado.gov/Medical"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-co:mft-board",
+  "kind": "board",
+  "name": "State Board of Marriage and Family Therapist Examiners",
+  "parent": "issuer:us-co:dora",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:ccr-736-1-14"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dpo.colorado.gov/MarriageFamilyTherapy"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-co:nursing-board",
+  "kind": "board",
+  "name": "Colorado State Board of Nursing",
+  "parent": "issuer:us-co:dora",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-nursing"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dpo.colorado.gov/Nursing"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-co:pharmacy-board",
+  "kind": "board",
+  "name": "Colorado State Board of Pharmacy",
+  "parent": "issuer:us-co:dora",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-pharmacy"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dpo.colorado.gov/Pharmacy"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-co:psychology-board",
+  "kind": "board",
+  "name": "State Board of Psychologist Examiners",
+  "parent": "issuer:us-co:dora",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-psychology"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dpo.colorado.gov/Psychology"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-co:sw-board",
+  "kind": "board",
+  "name": "State Board of Social Work Examiners",
+  "parent": "issuer:us-co:dora",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:ccr-726-1-14"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dpo.colorado.gov/SocialWork"
+ }
+]

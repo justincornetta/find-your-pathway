@@ -1,0 +1,59 @@
+[
+ {
+  "amount": 84,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:lcsw",
+  "id": "fee:us-co:lcsw-application",
+  "name": "LCSW application",
+  "notes": "As of April 2025, from a university summary of DORA fees.",
+  "per": "once",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:msud-sw-flowchart"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 20,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:lcsw",
+  "id": "fee:us-co:mh-jurisprudence",
+  "name": "Colorado Mental Health Jurisprudence Examination",
+  "notes": "As of April 2025, from a university summary; the same exam applies to every mental health license.",
+  "per": "attempt",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:msud-sw-flowchart"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 47,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:lcsw",
+  "id": "fee:us-co:swc-application",
+  "name": "Clinical Social Worker Candidate (SWC) application",
+  "notes": "As of April 2025, from a university summary of DORA fees.",
+  "per": "once",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:msud-sw-flowchart"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

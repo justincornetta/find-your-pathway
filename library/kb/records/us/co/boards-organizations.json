@@ -1,0 +1,17 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-co:copa",
+  "kind": "certifying_body",
+  "name": "Colorado Providers Association (COPA)",
+  "place": "place:us-co",
+  "role": "Statewide certifying body for the Certified Peer and Family Specialist (CPFS) credential; its CPFS Committee sets standards and approves applicants.",
+  "sources": [
+   {
+    "source": "source:us-co:copa-cpfs"
+   }
+  ],
+  "type": "organization",
+  "url": "https://coprovidersassociation.org"
+ }
+]

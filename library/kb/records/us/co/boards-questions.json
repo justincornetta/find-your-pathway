@@ -1,0 +1,289 @@
+[
+ {
+  "about": [
+   "credential:us-co:aprn-rx"
+  ],
+  "askOf": "issuer:us-co:nursing-board",
+  "checked": "2026-12-04",
+  "id": "question:us-co:aprn-rx-fees",
+  "name": "What does the Advanced Practice Registered Nurse with prescriptive authority (RXN) cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-nursing"
+   },
+   {
+    "source": "source:us-co:crs-12-255-112"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-co:cas"
+  ],
+  "askOf": "issuer:us-co:addiction-board",
+  "checked": "2026-12-04",
+  "id": "question:us-co:cas-fees",
+  "name": "What does the Certified Addiction Specialist (CAS) cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:bha-cac-handbook"
+   },
+   {
+    "source": "source:us-co:crs-12-245-804"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-co:cat"
+  ],
+  "askOf": "issuer:us-co:addiction-board",
+  "checked": "2026-12-04",
+  "id": "question:us-co:cat-fees",
+  "name": "What does the Certified Addiction Technician (CAT) cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:bha-cac-handbook"
+   },
+   {
+    "source": "source:us-co:crs-12-245-804"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-co:cpfs"
+  ],
+  "askOf": "organization:us-co:copa",
+  "checked": "2026-12-04",
+  "id": "question:us-co:cpfs-fees",
+  "name": "What does the Certified Peer and Family Specialist (CPFS) cost to apply for and renew?",
+  "notes": "COPA publishes CPFS fees on its own site, which was not reachable for this check.",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:copa-cpfs"
+   },
+   {
+    "source": "source:us-co:hcpf-peer"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "rule:us-co:harm-reduction"
+  ],
+  "askOf": "issuer:us-co:dora",
+  "checked": "2026-12-04",
+  "id": "question:us-co:drug-checking-equipment",
+  "name": "Is all drug-checking equipment, such as fentanyl test strips, legal to possess and distribute in Colorado?",
+  "notes": "CDPHE lists a drug additive detection test statute; the current scope of the paraphernalia exemption should be confirmed in C.R.S. 18-18-426.",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:cdphe-harm-reduction"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-co:lac"
+  ],
+  "askOf": "issuer:us-co:addiction-board",
+  "checked": "2026-12-04",
+  "id": "question:us-co:lac-fees",
+  "name": "What does the Licensed Addiction Counselor (LAC) cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:bha-cac-handbook"
+   },
+   {
+    "source": "source:us-co:crs-12-245-804"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-co:lmft"
+  ],
+  "askOf": "issuer:us-co:mft-board",
+  "checked": "2026-12-04",
+  "id": "question:us-co:lmft-fees",
+  "name": "What does the Licensed Marriage and Family Therapist (LMFT) cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:aamft-co"
+   },
+   {
+    "source": "source:us-co:ccr-736-1-14"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-co:lmft"
+  ],
+  "askOf": "issuer:us-co:mft-board",
+  "checked": "2026-12-04",
+  "id": "question:us-co:lmft-hb26-1228",
+  "name": "Did HB26-1228 change the supervised hours for Colorado LMFT licensure, and from when?",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:hb26-1228"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-co:lpc"
+  ],
+  "askOf": "issuer:us-co:lpc-board",
+  "checked": "2026-12-04",
+  "id": "question:us-co:lpc-fees",
+  "name": "What does the Licensed Professional Counselor (LPC) cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:mycoloradojourney-lpc"
+   },
+   {
+    "source": "source:us-co:ccr-737-1-14"
+   },
+   {
+    "source": "source:us-co:dpo-lpc"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-co:pa"
+  ],
+  "askOf": "issuer:us-co:medical-board",
+  "checked": "2026-12-04",
+  "id": "question:us-co:pa-fees",
+  "name": "What does the Physician Assistant (PA) license cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-pa"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-co:pharmacist"
+  ],
+  "askOf": "issuer:us-co:pharmacy-board",
+  "checked": "2026-12-04",
+  "id": "question:us-co:pharmacist-fees",
+  "name": "What does the Pharmacist license cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-pharmacy"
+   },
+   {
+    "source": "source:us-co:dpo-pharmacy-vocal"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-co:physician"
+  ],
+  "askOf": "issuer:us-co:medical-board",
+  "checked": "2026-12-04",
+  "id": "question:us-co:physician-fees",
+  "name": "What does the Physician license (MD or DO) cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-physician"
+   },
+   {
+    "source": "source:us-co:crs-12-240-110"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-co:psychologist"
+  ],
+  "askOf": "issuer:us-co:psychology-board",
+  "checked": "2026-12-04",
+  "id": "question:us-co:psychologist-fees",
+  "name": "What does the Licensed Psychologist cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:crs-12-245-304"
+   },
+   {
+    "source": "source:us-co:dpo-psychology"
+   },
+   {
+    "source": "source:us-co:odu-psy-disclosure"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-co:rn"
+  ],
+  "askOf": "issuer:us-co:nursing-board",
+  "checked": "2026-12-04",
+  "id": "question:us-co:rn-fees",
+  "name": "What does the Registered Nurse (RN) license cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-nursing"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

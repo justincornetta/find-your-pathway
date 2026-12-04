@@ -56,6 +56,23 @@ Any record can carry `supports`: where to send a member for help with that step,
 
 Members should never meet unexplained letters. The checker fails on any acronym in text a member reads (names, summaries, scopes, notes, conditions, distinctions) unless it is spelled out in a name as `Full Name (ACR)`, is a credential's `abbrev`, or has a **term** record in that place's `glossary.json`. Each term gives what it stands for, a plain definition, the official site and the records it belongs to. Every credential carries a `url` to its own page on the issuer's site (the issuer's homepage where no deeper official page was found), alongside the issuer record's own `url`. When a place is added, its agencies, laws and exams go into its glossary as the place is built.
 
+## How a US state is built
+
+Every state follows the same checklist, so states can be built in batches and reviewed together.
+
+1. **Psychedelic law** for the state: programs, decriminalization, task forces and pending bills, as rules with a status. States with a program also get their facilitator and business licenses.
+2. **Licensing boards** for the core licenses members ask about: professional counselor, clinical social worker, marriage and family therapist, psychologist, addiction counselor levels, peer specialist, registered nurse, nurse practitioner prescriptive authority, physician, physician assistant and pharmacist. Each license gets its issuer, a direct link, a route (degree, candidate registration, supervised hours, exams) and fees. National exams and degrees are reused from `records/us/` and `records/world/`, so a state adds only what differs.
+3. **Harm reduction law**: syringe services, paraphernalia exemptions and drug-checking equipment.
+4. **Glossary** entries for the state's agencies, candidate titles and laws.
+5. **Questions** for anything the sources leave unclear.
+
+Source rules:
+- Requirements come from the board's own pages, the statute or the regulation, using a mirror such as Cornell LII or public.law (flagged as secondary) when the official copy cannot be read.
+- Fees come only from a primary source (fee rule, fee schedule or the board's form), or from a dated secondary source flagged in `notes`. If neither exists, or secondary sources disagree, no fee is recorded and the license gets an open question instead of a guess.
+- Each state is checked as it is built: the validator, the tests, and a review guide for the batch.
+
+States are built with `build_state.py`; each state's data lives in its own module.
+
 ## Sources
 
 Every source record is tagged with a tier: `primary` (the issuer, legislature or official register), `official_copy` (a government-run copy), `official_aggregator` (a government compilation such as CareerOneStop) or `secondary` (anything else, such as Justia or Cornell copies). The tier is recorded now; whether a fact may rest on aggregator or secondary sources alone is on hold and not enforced yet.
