@@ -64,6 +64,21 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "The US Attorney General signs orders that schedule or reschedule controlled substances.",
+  "id": "term:us:ag",
+  "name": "AG",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:fr-2026-08176"
+   }
+  ],
+  "stands": "Attorney General",
+  "type": "term",
+  "url": "https://www.justice.gov/ag"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "National nursing association; its members get a discount on ANCC certification exams.",
   "id": "term:us:ana",
   "name": "ANA",
@@ -300,6 +315,21 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "Part of the number DEA's Diversion Control Division gives its guidance documents, as in EO-DEA-007.",
+  "id": "term:us:eo",
+  "name": "EO",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:dea-rfra-guidance"
+   }
+  ],
+  "stands": "Prefix of a DEA guidance document number",
+  "type": "term",
+  "url": "https://www.deadiversion.usdoj.gov"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "NRSA fellowship for PhD students.",
   "id": "term:us:f31",
   "name": "F31",
@@ -377,7 +407,7 @@
   "place": "place:us",
   "sources": [
    {
-    "source": "source:us:fr-2025-24123"
+    "source": "source:us:fr-2026-08176"
    }
   ],
   "stands": "Federal Register",
@@ -707,8 +737,7 @@
   "place": "place:us",
   "sources": [
    {
-    "locator": "11.2.1",
-    "source": "source:us:nih-gps-nrsa"
+    "source": "source:world:ich-e6"
    }
   ],
   "stands": "U.S. National Institutes of Health",
@@ -917,6 +946,24 @@
   "stands": "Substance Abuse and Mental Health Services Administration",
   "type": "term",
   "url": "https://www.samhsa.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A bill introduced in a state Senate, such as Colorado SB23-290.",
+  "id": "term:us:sb",
+  "name": "SB",
+  "place": "place:us",
+  "refs": [
+   "rule:us-co:nmha"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:prop-122-packet"
+   }
+  ],
+  "stands": "Senate Bill",
+  "type": "term",
+  "url": "https://www.ncsl.org"
  },
  {
   "checked": "2026-12-04",

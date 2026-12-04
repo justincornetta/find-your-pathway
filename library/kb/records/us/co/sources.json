@@ -1,0 +1,173 @@
+[
+ {
+  "id": "source:us-co:ccr-755-1-2",
+  "kind": "regulation",
+  "name": "4 CCR 755-1, Rule 2: Licensure (Office of Natural Medicine Licensure)",
+  "notes": "Mirror of the Code of Colorado Regulations; swap for coloradosos.gov when next checked.",
+  "place": "place:us-co",
+  "publisher": "DORA (via Cornell LII)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.law.cornell.edu/regulations/colorado/4-CCR-755-1-2"
+ },
+ {
+  "id": "source:us-co:ccr-755-1-3",
+  "kind": "regulation",
+  "name": "4 CCR 755-1, Rule 3: Experience and education requirements",
+  "notes": "Mirror of the Code of Colorado Regulations; swap for coloradosos.gov when next checked.",
+  "place": "place:us-co",
+  "publisher": "DORA (via Cornell LII)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.law.cornell.edu/regulations/colorado/4-CCR-755-1-3"
+ },
+ {
+  "id": "source:us-co:crs-18-18-434",
+  "kind": "statute",
+  "name": "C.R.S. 18-18-434, Offenses relating to natural medicine and natural medicine product",
+  "notes": "Swap for the official C.R.S. text when next checked.",
+  "place": "place:us-co",
+  "publisher": "Colorado General Assembly (via public.law)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://colorado.public.law/statutes/crs_18-18-434"
+ },
+ {
+  "id": "source:us-co:dnm-healing-centers",
+  "kind": "agency_page",
+  "name": "Natural Medicine Division: Healing Centers",
+  "place": "place:us-co",
+  "publisher": "issuer:us-co:nmd",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dnm.colorado.gov/healing-centers"
+ },
+ {
+  "id": "source:us-co:dnm-home",
+  "kind": "agency_page",
+  "name": "Natural Medicine Division home",
+  "place": "place:us-co",
+  "publisher": "issuer:us-co:nmd",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dnm.colorado.gov/"
+ },
+ {
+  "id": "source:us-co:dor-fee-rule",
+  "kind": "fee_schedule",
+  "name": "1 CCR 213-1, Natural Medicine Division fee schedule (Rule 2005)",
+  "notes": "Two fee tables appear in the rule: the lower one is effective until December 31, 2026, the higher one after. Confirm the current table at dnm.colorado.gov/applications.",
+  "place": "place:us-co",
+  "publisher": "issuer:us-co:nmd",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.coloradosos.gov/CCR/GenerateRulePdf.do?ruleVersionId=11721"
+ },
+ {
+  "id": "source:us-co:dora-training-program-release",
+  "kind": "agency_page",
+  "name": "DORA press release: Natural Medicine Facilitator Training Program applications now open",
+  "place": "place:us-co",
+  "publisher": "issuer:us-co:dora",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dora.colorado.gov/press-release/natural-medicine-facilitator-training-program-applications-now-open"
+ },
+ {
+  "id": "source:us-co:dpo-nm-applications",
+  "kind": "form",
+  "name": "DORA: Colorado Natural Medicine applications and forms",
+  "notes": "Fees appear on each application form and in DPO Online Services, not on this page.",
+  "place": "place:us-co",
+  "publisher": "issuer:us-co:dora",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dpo.colorado.gov/NaturalMedicine/Applications"
+ },
+ {
+  "id": "source:us-co:dpo-nm-ce",
+  "kind": "agency_page",
+  "name": "DORA: Colorado Natural Medicine continuing education",
+  "place": "place:us-co",
+  "publisher": "issuer:us-co:dora",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dpo.colorado.gov/NaturalMedicine/CE"
+ },
+ {
+  "id": "source:us-co:dpo-nmha-faq",
+  "kind": "agency_page",
+  "name": "DORA: Natural Medicine Health Act FAQs",
+  "place": "place:us-co",
+  "publisher": "issuer:us-co:dora",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dpo.colorado.gov/dpo-home/natural-medicine-health-act-home/natural-medicine-health-act-faqs"
+ },
+ {
+  "id": "source:us-co:dpo-nmha-home",
+  "kind": "agency_page",
+  "name": "DORA: Natural Medicine Health Act home",
+  "place": "place:us-co",
+  "publisher": "issuer:us-co:dora",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dpo.colorado.gov/dpo-home/natural-medicine-health-act-home"
+ },
+ {
+  "id": "source:us-co:hb26-1325",
+  "kind": "statute",
+  "name": "HB26-1325, Natural Medicine (ibogaine research pilot program)",
+  "place": "place:us-co",
+  "publisher": "Colorado General Assembly",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://leg.colorado.gov/bills/HB26-1325"
+ },
+ {
+  "id": "source:us-co:hb26-1325-fiscal",
+  "kind": "statute",
+  "name": "HB26-1325 final fiscal note (July 9, 2026)",
+  "place": "place:us-co",
+  "publisher": "Colorado Legislative Council Staff",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.leg.colorado.gov/bill_files/117336/download"
+ },
+ {
+  "id": "source:us-co:prop-122-packet",
+  "kind": "ballot_measure",
+  "name": "Proposition 122 (Natural Medicine Health Act), Legislative Council ballot analysis",
+  "place": "place:us-co",
+  "publisher": "Colorado Legislative Council",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://leg.colorado.gov/sites/default/files/initiative%2520referendum_proposition%20122%20final%20lc%20packet.pdf"
+ },
+ {
+  "id": "source:us-co:vicente-bulletin-15",
+  "kind": "agency_page",
+  "name": "Vicente LLP: Natural Medicine Advisory Bulletin 15 (facilitator license fees)",
+  "notes": "Law-firm summary of DORA's initial 2024 facilitator fees; confirm on the DORA application forms. Renewal fees changed for 2026.",
+  "place": "place:us-co",
+  "publisher": "Vicente LLP",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://vicentellp.com/insights/colorado-psychedelics-program-natural-medicine-advisory-bulletin-15/"
+ }
+]

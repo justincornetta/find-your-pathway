@@ -67,7 +67,7 @@ REF_TARGETS = {
 
 # Text a member reads. Every acronym in these fields must be explained somewhere:
 # a term record, a credential's abbrev, or spelled out in a name as "Full Name (ACR)".
-MEMBER_TEXT = ("name", "summary", "scope", "role", "notes", "definition", "difference", "conditions", "stands")
+MEMBER_TEXT = ("name", "summary", "scope", "role", "notes", "definition", "difference", "conditions", "stands", "citation")
 ACRONYM = re.compile(r"(?<![A-Za-z0-9&-])([A-Z][A-Z0-9&]{1,9})(?:s)?(?![A-Za-z0-9&])")
 ROMAN = {"II", "III", "IV", "VI", "VII", "VIII", "IX", "XI", "XII"}
 
@@ -91,7 +91,7 @@ def acronym_check(records):
         for t in texts:
             for a in ACRONYM.findall(t):
                 for part in a.split("-"):
-                    if part and part not in known and part not in ROMAN and not part.isdigit():
+                    if part and part not in known and re.sub(r"\d+$", "", part) not in known and part not in ROMAN and not part.isdigit():
                         found.add(part)
         for a in sorted(found):
             errors.append(f"{where}: acronym '{a}' is not explained; add a term record for it (records/<place>/glossary.json)")

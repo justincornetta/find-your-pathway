@@ -1,0 +1,331 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:clinical-facilitator",
+  "fees": [
+   "fee:us-co:clinical-facilitator"
+  ],
+  "id": "route:us-co:clinical-facilitator-endorsement",
+  "kind": "endorsement",
+  "name": "Clinical Facilitator license by endorsement",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "role": "role:world:psilocybin-facilitator",
+  "sources": [
+   {
+    "source": "source:us-co:ccr-755-1-2"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-co:secondary-license"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-co:out-of-state-credential"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-co:dora-application"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:clinical-facilitator",
+  "fees": [
+   "fee:us-co:facilitator-training",
+   "fee:us-co:clinical-facilitator"
+  ],
+  "id": "route:us-co:clinical-facilitator-original",
+  "kind": "original",
+  "name": "Natural Medicine Clinical Facilitator license",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "role": "role:world:psilocybin-facilitator",
+  "sources": [
+   {
+    "source": "source:us-co:ccr-755-1-2"
+   },
+   {
+    "source": "source:us-co:ccr-755-1-3"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-co:secondary-license"
+   },
+   {
+    "order": 1,
+    "requirement": "requirement:us-co:age-21"
+   },
+   {
+    "order": 1,
+    "requirement": "requirement:us-co:basic-life-support"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-co:approved-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-co:practicum"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-co:consultation"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-co:dora-application"
+   },
+   {
+    "order": 6,
+    "requirement": "requirement:us-co:ce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:distinguished-educator",
+  "fees": [
+   "fee:us-co:distinguished-educator"
+  ],
+  "id": "route:us-co:distinguished-educator",
+  "kind": "original",
+  "name": "Distinguished Educator license",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "role": "role:world:facilitator-trainer",
+  "sources": [
+   {
+    "source": "source:us-co:ccr-755-1-2"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-co:program-invitation"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-co:dora-application"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:facilitator",
+  "fees": [
+   "fee:us-co:facilitator"
+  ],
+  "id": "route:us-co:facilitator-endorsement",
+  "kind": "endorsement",
+  "name": "Facilitator license by endorsement",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "role": "role:world:psilocybin-facilitator",
+  "sources": [
+   {
+    "source": "source:us-co:ccr-755-1-2"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-co:age-21"
+   },
+   {
+    "order": 1,
+    "requirement": "requirement:us-co:basic-life-support"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-co:out-of-state-credential"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-co:dora-application"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:facilitator",
+  "fees": [
+   "fee:us-co:facilitator-training",
+   "fee:us-co:facilitator"
+  ],
+  "id": "route:us-co:facilitator-original",
+  "kind": "original",
+  "name": "Natural Medicine Facilitator license",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "role": "role:world:psilocybin-facilitator",
+  "sources": [
+   {
+    "source": "source:us-co:ccr-755-1-2"
+   },
+   {
+    "source": "source:us-co:ccr-755-1-3"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-co:age-21"
+   },
+   {
+    "order": 1,
+    "requirement": "requirement:us-co:basic-life-support"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-co:approved-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-co:practicum"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-co:consultation"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-co:dora-application"
+   },
+   {
+    "order": 6,
+    "requirement": "requirement:us-co:ce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:facilitator-training",
+  "fees": [
+   "fee:us-co:facilitator-training"
+  ],
+  "id": "route:us-co:facilitator-training",
+  "kind": "original",
+  "name": "Facilitator Training license",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "role": "role:world:psilocybin-facilitator",
+  "sources": [
+   {
+    "source": "source:us-co:ccr-755-1-2"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-co:age-21"
+   },
+   {
+    "order": 1,
+    "requirement": "requirement:us-co:basic-life-support"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-co:approved-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-co:dora-application"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:healing-center",
+  "fees": [
+   "fee:us-co:healing-center-application",
+   "fee:us-co:healing-center-compliance"
+  ],
+  "id": "route:us-co:healing-center",
+  "kind": "original",
+  "name": "Open a healing center",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "role": "role:world:retreat-center-operator",
+  "sources": [
+   {
+    "source": "source:us-co:dnm-healing-centers"
+   },
+   {
+    "source": "source:us-co:dor-fee-rule"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-co:dor-application"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:micro-healing-center",
+  "fees": [
+   "fee:us-co:micro-healing-center-application",
+   "fee:us-co:micro-healing-center-compliance"
+  ],
+  "id": "route:us-co:micro-healing-center",
+  "kind": "original",
+  "name": "Open a micro healing center",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "role": "role:world:retreat-center-operator",
+  "sources": [
+   {
+    "source": "source:us-co:dnm-healing-centers"
+   },
+   {
+    "source": "source:us-co:dor-fee-rule"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-co:dor-application"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:training-program",
+  "fees": [
+   "fee:us-co:training-program"
+  ],
+  "id": "route:us-co:training-program",
+  "kind": "original",
+  "name": "Certify a facilitator training program",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "role": "role:world:facilitator-trainer",
+  "sources": [
+   {
+    "source": "source:us-co:dora-training-program-release"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-co:dora-application"
+   }
+  ],
+  "type": "route"
+ }
+]

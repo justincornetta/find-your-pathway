@@ -1,0 +1,80 @@
+[
+ {
+  "about": [
+   "fee:us-co:facilitator",
+   "fee:us-co:clinical-facilitator"
+  ],
+  "askOf": "issuer:us-co:dpo-natural-medicine",
+  "checked": "2026-12-04",
+  "id": "question:us-co:2026-facilitator-fees",
+  "name": "What do DORA's facilitator licenses cost now, at first licensure and at renewal?",
+  "notes": "DORA resets fees every year and lists them only on the application forms; the record holds the 2024 initial figures.",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-co:dpo-nm-applications"
+   },
+   {
+    "source": "source:us-co:vicente-bulletin-15"
+   }
+  ],
+  "status": "open",
+  "substances": [
+   "psilocybin"
+  ],
+  "type": "question"
+ },
+ {
+  "about": [
+   "rule:us-co:nmha"
+  ],
+  "askOf": "issuer:us-co:nmd",
+  "checked": "2026-12-04",
+  "id": "question:us-co:added-substances",
+  "name": "Has Colorado added DMT, ibogaine or mescaline to the healing center program?",
+  "notes": "Regulators could add them after June 1, 2026 on the advisory board's recommendation.",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-co:prop-122-packet"
+   },
+   {
+    "source": "source:us-co:dpo-nmha-home"
+   }
+  ],
+  "status": "open",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "ibogaine",
+   "mescaline"
+  ],
+  "type": "question"
+ },
+ {
+  "about": [
+   "rule:us-co:hb26-1325"
+  ],
+  "askOf": "issuer:us-co:bha",
+  "checked": "2026-12-04",
+  "id": "question:us-co:ibogaine-pilot-start",
+  "name": "Has the ibogaine pilot program received its funding and federal approval, and when do pilot sites open?",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-co:hb26-1325"
+   },
+   {
+    "source": "source:us-co:hb26-1325-fiscal"
+   }
+  ],
+  "status": "open",
+  "substances": [
+   "ibogaine"
+  ],
+  "type": "question"
+ }
+]

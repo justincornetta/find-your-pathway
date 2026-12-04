@@ -1,0 +1,38 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Colorado's collected agency rules; natural medicine rules are 4 CCR 755-1 (DORA) and 1 CCR 213-1 (Department of Revenue).",
+  "id": "term:us-co:ccr",
+  "name": "CCR",
+  "place": "place:us-co",
+  "refs": [
+   "rule:us-co:ccr-755-1"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:ccr-755-1-2"
+   }
+  ],
+  "stands": "Code of Colorado Regulations",
+  "type": "term",
+  "url": "https://www.coloradosos.gov/CCR/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The part of Colorado's Department of Regulatory Agencies (DORA) that licenses professionals, including natural medicine facilitators.",
+  "id": "term:us-co:dpo",
+  "name": "DPO",
+  "place": "place:us-co",
+  "refs": [
+   "issuer:us-co:dpo-natural-medicine"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:dpo-nmha-home"
+   }
+  ],
+  "stands": "Division of Professions and Occupations",
+  "type": "term",
+  "url": "https://dpo.colorado.gov"
+ }
+]
