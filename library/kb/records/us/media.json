@@ -1,0 +1,220 @@
+[
+ {
+  "abbrev": "APR",
+  "checked": "2026-12-04",
+  "id": "credential:us:apr",
+  "issuer": "organization:us:uab",
+  "kind": "certification",
+  "name": "Accreditation in Public Relations (APR)",
+  "place": "place:us",
+  "scope": "Voluntary credential for experienced public relations and communications professionals.",
+  "sources": [
+   {
+    "source": "source:us:apr-fees"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "abbrev": "CT",
+  "checked": "2026-12-04",
+  "id": "credential:us:ata-certified",
+  "issuer": "organization:us:ata",
+  "kind": "certification",
+  "name": "ATA certified translator",
+  "place": "place:us",
+  "scope": "Certification in a specific language pair; the exam is open to ATA members only.",
+  "sources": [
+   {
+    "source": "source:us:ata-exam"
+   }
+  ],
+  "type": "credential"
+ },
+ {
+  "amount": 495,
+  "audience": "member",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:apr",
+  "id": "fee:us:apr-member",
+  "name": "APR application, member of a participating organization",
+  "notes": "From July 1, 2026; renewal $150. Nonmember fee was $745 before July 2026. Confirm on prsa.org.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:apr-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 525,
+  "audience": "member",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:ata-certified",
+  "id": "fee:us:ata-exam",
+  "name": "ATA certification exam",
+  "notes": "ATA membership required to register.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ata-exam"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:ata",
+  "kind": "certifying_body",
+  "name": "American Translators Association (ATA)",
+  "place": "place:us",
+  "role": "Awards ATA certification for translators, by language pair.",
+  "sources": [
+   {
+    "source": "source:us:ata-exam"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.atanet.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:uab",
+  "kind": "certifying_body",
+  "name": "Universal Accreditation Board (PRSA and partners)",
+  "place": "place:us",
+  "role": "Awards the Accreditation in Public Relations (APR).",
+  "sources": [
+   {
+    "source": "source:us:apr-fees"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.prsa.org/apr"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:apr-exam",
+  "kind": "exam",
+  "name": "Earn the APR",
+  "place": "place:us",
+  "refs": [
+   "credential:us:apr"
+  ],
+  "sources": [
+   {
+    "source": "source:us:apr-fees"
+   }
+  ],
+  "summary": "Application, a panel presentation, then the computer-based exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:ata-exam",
+  "kind": "exam",
+  "name": "Pass the ATA certification exam",
+  "place": "place:us",
+  "refs": [
+   "credential:us:ata-certified"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ata-exam"
+   }
+  ],
+  "summary": "Taken online or in person, in your language pair; requires ATA membership.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us:apr",
+  "fees": [
+   "fee:us:apr-member"
+  ],
+  "id": "route:us:marketing-apr",
+  "kind": "typical",
+  "name": "Accredited communications professional in the US",
+  "place": "place:us",
+  "role": "role:world:marketing-communications",
+  "sources": [
+   {
+    "source": "source:us:apr-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:communications-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:portfolio"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:us:apr-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us:ata-certified",
+  "fees": [
+   "fee:us:ata-exam"
+  ],
+  "id": "route:us:translator-ata",
+  "kind": "typical",
+  "name": "ATA certified translator",
+  "place": "place:us",
+  "role": "role:world:translator-interpreter",
+  "sources": [
+   {
+    "source": "source:us:ata-exam"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:language-fluency"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:ata-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:us:apr-fees",
+  "kind": "agency_page",
+  "name": "PRSA Chicago: APR fee updates effective July 1, 2026",
+  "notes": "Chapter announcement of Universal Accreditation Board fees; confirm on prsa.org.",
+  "place": "place:us",
+  "publisher": "PRSA Chicago",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://prsachicago.starchapter.com/blog/id/102"
+ },
+ {
+  "id": "source:us:ata-exam",
+  "kind": "fee_schedule",
+  "name": "ATA: Certification exam schedule and registration",
+  "place": "place:us",
+  "publisher": "organization:us:ata",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.atanet.org/certification/exam-schedule-and-registration/paged-3/4/"
+ }
+]

@@ -416,6 +416,12 @@
    "harm-reduction"
   ],
   "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Event producers plan the whole event (venue, program, logistics); volunteer coordinators recruit and support the people who staff it.",
+    "role": "role:world:event-producer"
+   }
+  ],
   "field": "advocacy",
   "id": "role:world:volunteer-coordinator",
   "libraryOutcome": "coordinator",
