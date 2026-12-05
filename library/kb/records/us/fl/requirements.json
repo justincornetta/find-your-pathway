@@ -1,0 +1,316 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:aprn-autonomous",
+  "kind": "application",
+  "name": "Autonomous practice registration after 3,000 supervised hours",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-aprn-autonomous"
+   }
+  ],
+  "summary": "Within the past five years, with no discipline in five years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:aprn-protocol",
+  "kind": "position",
+  "name": "Practice under a supervising physician protocol",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-aprn-autonomous"
+   }
+  ],
+  "summary": "The default model in Florida.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:cap-degree",
+  "kind": "degree",
+  "name": "Bachelor's degree or higher in a related counseling or behavioral health field",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-cap"
+   }
+  ],
+  "summary": "The FCB sorts degrees into Tier I and Tier II, which sets the hours below.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:cap-exam",
+  "kind": "exam",
+  "name": "Pass the CAP exam (74% or higher)",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-cap"
+   }
+  ],
+  "summary": "A 100-question exam; the IC&RC exam is optional.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:cap-experience",
+  "kind": "supervised_hours",
+  "name": "2,000 hours of supervised work experience (4,000 with a Tier II degree)",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-cap"
+   }
+  ],
+  "summary": "With 100 hours of on-the-job supervision (250 for Tier II).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:cap-training",
+  "kind": "training_program",
+  "name": "150 hours of training (250 with a Tier II degree)",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-cap"
+   }
+  ],
+  "summary": "Content-specific training.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:crps-exam",
+  "kind": "exam",
+  "name": "Pass the CRPS exam (70% or higher)",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-crps"
+   }
+  ],
+  "summary": "100 multiple-choice questions.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:crps-experience",
+  "kind": "supervised_hours",
+  "name": "500 hours of relevant work with 16 hours of supervision",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-crps"
+   }
+  ],
+  "summary": "Within the last 10 years; at least 250 hours supporting people who share your primary lived experience.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:crps-training",
+  "kind": "training_program",
+  "name": "40 hours of content-specific training",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-crps"
+   }
+  ],
+  "summary": "Within the last five years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:fl-491-laws-rules",
+  "kind": "coursework",
+  "name": "Florida laws and rules course (8 hours)",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-491-005"
+   }
+  ],
+  "summary": "A board-approved course on the laws and rules for clinical social work, marriage and family therapy and mental health counseling.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:fl-psych-laws",
+  "kind": "exam",
+  "name": "Pass the Florida Laws and Rules examination",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-psych-board"
+   }
+  ],
+  "summary": "Required before licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "Two years post-master's: 1,500 client hours and 100 hours of supervision",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-lcsw"
+   },
+   {
+    "source": "source:us-fl:fl-491-005"
+   }
+  ],
+  "summary": "At least 100 hours of supervision over no less than 100 weeks, at least one hour every two weeks, alongside 1,500 hours of face-to-face psychotherapy.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "Two years post-master's: 1,500 client hours and 100 hours of supervision",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-491-005"
+   }
+  ],
+  "summary": "At least 100 hours of supervision over no less than 100 weeks, at least one hour every two weeks, alongside 1,500 hours of face-to-face psychotherapy.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:lmhc-hours",
+  "kind": "supervised_hours",
+  "name": "Two years post-master's: 1,500 client hours and 100 hours of supervision",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-lmhc"
+   },
+   {
+    "source": "source:us-fl:fl-491-005"
+   }
+  ],
+  "summary": "At least 100 hours of supervision over no less than 100 weeks, at least one hour every two weeks, alongside 1,500 hours of face-to-face psychotherapy.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:ncmhce",
+  "kind": "exam",
+  "name": "Pass the National Clinical Mental Health Counseling Examination (NCMHCE)",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-lmhc"
+   }
+  ],
+  "summary": "No board approval is needed to schedule it.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:pa-supervision",
+  "kind": "position",
+  "name": "Supervising physician",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-hb683-analysis"
+   }
+  ],
+  "summary": "Required for all PA practice.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:pharm-2080",
+  "kind": "supervised_hours",
+  "name": "2,080 hours of supervised experience",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-pharmacist"
+   }
+  ],
+  "summary": "A year or more as a licensed pharmacist in another state can satisfy it.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:psy-experience",
+  "kind": "supervised_hours",
+  "name": "4,000 hours of supervised experience, 2,000 postdoctoral",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-64b19-11-005"
+   }
+  ],
+  "summary": "The doctoral internship counts for the first 2,000 hours; the postdoctoral 2,000 need at least 900 hours of direct client contact.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:rcswi",
+  "kind": "holds_credential",
+  "name": "Registered Clinical Social Worker Intern",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-lcsw"
+   }
+  ],
+  "summary": "Hours are gained as a registered intern.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:residency-1-year",
+  "kind": "position",
+  "name": "Approved residency of at least one year",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-458-311"
+   }
+  ],
+  "summary": "For U.S. graduates.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:rmfti",
+  "kind": "holds_credential",
+  "name": "Registered Marriage and Family Therapist Intern",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-mft-intern"
+   }
+  ],
+  "summary": "Hours are gained as a registered intern.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-fl:rmhci",
+  "kind": "holds_credential",
+  "name": "Registered Mental Health Counselor Intern",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-lmhc"
+   }
+  ],
+  "summary": "Interns stay under supervision until fully licensed.",
+  "type": "requirement"
+ }
+]

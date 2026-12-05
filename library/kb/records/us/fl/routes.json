@@ -1,0 +1,395 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-fl:aprn",
+  "id": "route:us-fl:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-fl",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-aprn-autonomous"
+   },
+   {
+    "source": "source:us-fl:fl-doh23-0044"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-fl:aprn-protocol"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:us-fl:aprn-autonomous"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-fl:cap",
+  "fees": [
+   "fee:us-fl:cap-application",
+   "fee:us-fl:cap-exam-fee"
+  ],
+  "id": "route:us-fl:cap",
+  "kind": "original",
+  "name": "Certified Addiction Professional (CAP)",
+  "place": "place:us-fl",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-cap"
+   },
+   {
+    "source": "source:us-fl:fcb-fees"
+   },
+   {
+    "source": "source:us-fl:fl-65d-30-0031"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-fl:cap-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-fl:cap-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-fl:cap-training"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-fl:cap-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-fl:crps",
+  "fees": [
+   "fee:us-fl:crps-application"
+  ],
+  "id": "route:us-fl:crps",
+  "kind": "original",
+  "name": "Certified Recovery Peer Specialist (CRPS)",
+  "place": "place:us-fl",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-crps"
+   },
+   {
+    "source": "source:us-fl:fcb-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-fl:crps-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-fl:crps-experience"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-fl:crps-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-fl:lcsw",
+  "fees": [
+   "fee:us-fl:lcsw-intern-registration"
+  ],
+  "id": "route:us-fl:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-fl",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-lcsw"
+   },
+   {
+    "source": "source:us-fl:fl-491-005"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-fl:rcswi"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-fl:lcsw-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:aswb-clinical"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-fl:fl-491-laws-rules"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-fl:lmft",
+  "fees": [
+   "fee:us-fl:lmft-intern-registration"
+  ],
+  "id": "route:us-fl:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-fl",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-mft-intern"
+   },
+   {
+    "source": "source:us-fl:fl-491-005"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-fl:rmfti"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-fl:lmft-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:amftrb"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-fl:fl-491-laws-rules"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-fl:lmhc",
+  "fees": [
+   "fee:us-fl:lmhc-intern-registration"
+  ],
+  "id": "route:us-fl:lmhc",
+  "kind": "original",
+  "name": "Licensed Mental Health Counselor (LMHC)",
+  "place": "place:us-fl",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-lmhc"
+   },
+   {
+    "source": "source:us-fl:fl-491-005"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-fl:rmhci"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-fl:lmhc-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-fl:ncmhce"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-fl:fl-491-laws-rules"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-fl:pa",
+  "fees": [
+   "fee:us-fl:pa-application"
+  ],
+  "id": "route:us-fl:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-fl",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-pa"
+   },
+   {
+    "source": "source:us-fl:fl-hb683-analysis"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-fl:pa-supervision"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-fl:pharmacist",
+  "id": "route:us-fl:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-fl",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-pharmacist"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-fl:pharm-2080"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-fl:physician",
+  "id": "route:us-fl:physician",
+  "kind": "original",
+  "name": "Physician license (MD)",
+  "place": "place:us-fl",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-458-311"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-fl:residency-1-year"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-fl:psychologist",
+  "fees": [
+   "fee:us-fl:psy-application",
+   "fee:us-fl:psy-laws-exam",
+   "fee:us-fl:psy-initial"
+  ],
+  "id": "route:us-fl:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-fl",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-psych-board"
+   },
+   {
+    "source": "source:us-fl:fl-64b19-11-005"
+   },
+   {
+    "source": "source:us-fl:fl-psych-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-fl:psy-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-fl:fl-psych-laws"
+   }
+  ],
+  "type": "route"
+ }
+]

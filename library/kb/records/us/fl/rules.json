@@ -1,0 +1,61 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "s. 893.03(1)(c), F.S.; s. 893.13(6)(a), F.S.; s. 500.75, F.S.",
+  "id": "rule:us-fl:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-fl",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-fl:fl-893-03"
+   },
+   {
+    "source": "source:us-fl:fl-sb1360-text"
+   },
+   {
+    "source": "source:us-fl:mm-spore-ban"
+   },
+   {
+    "source": "source:us-fl:fl-500-75"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Florida's Schedule I (s. 893.03(1)(c), F.S.) names psilocybin and psilocyn, and simple possession is a third-degree felony. Since July 1, 2025, even spores and mycelium of psilocybin mushrooms are banned as a first-degree misdemeanor (s. 500.75, F.S.). Florida has no psychedelic program, decriminalization or trigger law. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "s. 500.75, F.S. (ch. 2025-22, SB 700)",
+  "id": "rule:us-fl:spore-ban",
+  "kind": "statute",
+  "name": "Ban on psilocybin mushroom spores and mycelium (s. 500.75, F.S.)",
+  "place": "place:us-fl",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-fl:fl-500-75"
+   },
+   {
+    "source": "source:us-fl:mm-spore-ban"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "From July 1, 2025, possessing, selling or delivering spores or mycelium of mushrooms that produce psilocybin or psilocyn is a first-degree misdemeanor, even though spores contain no psilocybin.",
+  "type": "rule"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Florida's main addiction counselor certification.",
+  "id": "term:us-fl:cap",
+  "name": "CAP",
+  "place": "place:us-fl",
+  "refs": [
+   "credential:us-fl:cap"
+  ],
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-cap"
+   }
+  ],
+  "stands": "Certified Addiction Professional",
+  "type": "term",
+  "url": "https://flcertificationboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Florida's peer certification.",
+  "id": "term:us-fl:crps",
+  "name": "CRPS",
+  "place": "place:us-fl",
+  "refs": [
+   "credential:us-fl:crps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-crps"
+   }
+  ],
+  "stands": "Certified Recovery Peer Specialist",
+  "type": "term",
+  "url": "https://flcertificationboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Florida's health department; its boards license health professions.",
+  "id": "term:us-fl:doh",
+  "name": "DOH",
+  "place": "place:us-fl",
+  "refs": [
+   "question:us-fl:autonomous-aprn-psychiatry"
+  ],
+  "sources": [
+   {
+    "source": "source:us-fl:fl-doh23-0044"
+   }
+  ],
+  "stands": "Department of Health",
+  "type": "term",
+  "url": "https://www.floridahealth.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Issues Florida's addiction and peer certifications.",
+  "id": "term:us-fl:fcb",
+  "name": "FCB",
+  "place": "place:us-fl",
+  "refs": [
+   "issuer:us-fl:fcb"
+  ],
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-fees"
+   }
+  ],
+  "stands": "Florida Certification Board",
+  "type": "term",
+  "url": "https://flcertificationboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Florida's counselor license.",
+  "id": "term:us-fl:lmhc",
+  "name": "LMHC",
+  "place": "place:us-fl",
+  "refs": [
+   "credential:us-fl:lmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-fl:fl-lmhc"
+   }
+  ],
+  "stands": "Licensed Mental Health Counselor",
+  "type": "term",
+  "url": "https://floridasmentalhealthprofessions.gov/licensed-mental-health-counselor/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Florida's master's-level addiction certification.",
+  "id": "term:us-fl:mcap",
+  "name": "MCAP",
+  "place": "place:us-fl",
+  "refs": [
+   "credential:us-fl:cap"
+  ],
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-cap"
+   }
+  ],
+  "stands": "Master's Certified Addiction Professional",
+  "type": "term",
+  "url": "https://flcertificationboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Florida's counselor intern registration.",
+  "id": "term:us-fl:rmhci",
+  "name": "RMHCI",
+  "place": "place:us-fl",
+  "refs": [
+   "credential:us-fl:lmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-fl:fl-lmhc"
+   }
+  ],
+  "stands": "Registered Mental Health Counselor Intern",
+  "type": "term",
+  "url": "https://floridasmentalhealthprofessions.gov/licensed-mental-health-counselor/"
+ }
+]

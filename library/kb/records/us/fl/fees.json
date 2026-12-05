@@ -1,0 +1,189 @@
+[
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:cap",
+  "id": "fee:us-fl:cap-application",
+  "name": "CAP application",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:cap",
+  "id": "fee:us-fl:cap-exam-fee",
+  "name": "Addiction Professional Exam",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:crps",
+  "id": "fee:us-fl:crps-application",
+  "name": "CRPS application",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:lcsw",
+  "id": "fee:us-fl:lcsw-intern-registration",
+  "name": "Registered clinical social worker intern application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-intern-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:lmft",
+  "id": "fee:us-fl:lmft-intern-registration",
+  "name": "Registered marriage and family therapist intern application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-intern-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:lmhc",
+  "id": "fee:us-fl:lmhc-intern-registration",
+  "name": "Registered mental health counselor intern application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-intern-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 305,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:pa",
+  "id": "fee:us-fl:pa-application",
+  "name": "PA application and license",
+  "notes": "$100 of it is nonrefundable.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-pa"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 375,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:psychologist",
+  "id": "fee:us-fl:psy-application",
+  "name": "Psychologist application processing fee",
+  "notes": "From the 2012 application form; confirm the current amount.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-psych-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:psychologist",
+  "id": "fee:us-fl:psy-initial",
+  "name": "Initial licensure fee",
+  "notes": "From the 2012 application form.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-psych-app"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:psychologist",
+  "id": "fee:us-fl:psy-laws-exam",
+  "name": "Florida laws and rules exam fee",
+  "notes": "From the 2012 application form.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-psych-app"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ }
+]

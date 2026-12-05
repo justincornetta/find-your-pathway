@@ -1,0 +1,77 @@
+[
+ {
+  "about": [
+   "credential:us-fl:aprn"
+  ],
+  "askOf": "issuer:us-fl:nursing-board",
+  "checked": "2026-12-04",
+  "id": "question:us-fl:aprn-fees",
+  "name": "What does the Advanced Practice Registered Nurse (APRN) cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-aprn-autonomous"
+   },
+   {
+    "source": "source:us-fl:fl-doh23-0044"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-fl:aprn"
+  ],
+  "askOf": "issuer:us-fl:nursing-board",
+  "checked": "2026-12-04",
+  "id": "question:us-fl:autonomous-aprn-psychiatry",
+  "name": "Can a Florida autonomous APRN provide psychiatric care and prescribe controlled substances without a physician protocol?",
+  "notes": "A psychiatric NP petitioned the department on this in a 2023 declaratory statement; read the order for how it was answered before relying on it.",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-doh23-0044"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-fl:pharmacist"
+  ],
+  "askOf": "issuer:us-fl:pharmacy-board",
+  "checked": "2026-12-04",
+  "id": "question:us-fl:pharmacist-fees",
+  "name": "What does the Pharmacist license cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-pharmacist"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-fl:physician"
+  ],
+  "askOf": "issuer:us-fl:medicine-board",
+  "checked": "2026-12-04",
+  "id": "question:us-fl:physician-fees",
+  "name": "What does the Physician license (MD) cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-458-311"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]
