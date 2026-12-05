@@ -1,0 +1,83 @@
+[
+ {
+  "about": [
+   "credential:us-az:physician"
+  ],
+  "askOf": "issuer:us-az:medical-board",
+  "checked": "2026-12-04",
+  "id": "question:us-az:physician-fees",
+  "name": "What does the Physician license (MD) cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:ars-32-1422"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-az:prss"
+  ],
+  "askOf": "issuer:us-az:ahcccs",
+  "checked": "2026-12-04",
+  "id": "question:us-az:prss-fees",
+  "name": "What does the Peer and Recovery Support Specialist (PRSS) credential cost to apply for and renew?",
+  "notes": "Training costs vary by program; AHCCCS sets no state fee.",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:ahcccs-prss"
+   },
+   {
+    "source": "source:us-az:ahcccs-963"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "rule:us-az:psilocybin-research-grants"
+  ],
+  "askOf": "issuer:us-az:dhs",
+  "checked": "2026-12-04",
+  "id": "question:us-az:psilocybin-grants-after-2026",
+  "name": "Was the psilocybin research grant program extended past July 1, 2026, and which trials were funded?",
+  "place": "place:us-az",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-az:sb1555-fact"
+   }
+  ],
+  "status": "open",
+  "substances": [
+   "psilocybin"
+  ],
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-az:rnp-pd"
+  ],
+  "askOf": "issuer:us-az:nursing-board",
+  "checked": "2026-12-04",
+  "id": "question:us-az:rnp-pd-fees",
+  "name": "What does the Registered Nurse Practitioner (RNP) with prescribing and dispensing authority cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:aanp-az"
+   },
+   {
+    "source": "source:us-az:r4-19-511"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

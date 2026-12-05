@@ -1,0 +1,102 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-az:ahcccs",
+  "kind": "agency",
+  "name": "Arizona Health Care Cost Containment System (AHCCCS)",
+  "notes": "Arizona's Medicaid agency; its Office of Individual and Family Affairs sets peer support credentialing standards.",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:ahcccs-prss"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.azahcccs.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-az:bbhe",
+  "kind": "board",
+  "name": "Arizona Board of Behavioral Health Examiners (AZBBHE)",
+  "notes": "Regulates professional counselors, social workers, marriage and family therapists and substance abuse counselors.",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:bbhe-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://bbhe.az.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-az:dhs",
+  "kind": "agency",
+  "name": "Arizona Department of Health Services (ADHS)",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:hb2871"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.azdhs.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-az:medical-board",
+  "kind": "board",
+  "name": "Arizona Medical Board",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:ars-32-1422"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.azmd.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-az:nursing-board",
+  "kind": "board",
+  "name": "Arizona State Board of Nursing",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:aanp-az"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://azbn.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-az:pharmacy-board",
+  "kind": "board",
+  "name": "Arizona State Board of Pharmacy",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:r4-23-202"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://pharmacy.az.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-az:psychology-board",
+  "kind": "board",
+  "name": "Arizona Board of Psychologist Examiners",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:psychboard-spe"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://psychboard.az.gov"
+ }
+]

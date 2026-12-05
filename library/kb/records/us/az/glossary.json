@@ -1,0 +1,254 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "National MFT association; its Approved Supervisor designation is recognized by several states.",
+  "id": "term:us-az:aamft",
+  "name": "AAMFT",
+  "place": "place:us-az",
+  "refs": [
+   "credential:us-az:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-az:bbhe-mft"
+   }
+  ],
+  "stands": "American Association for Marriage and Family Therapy",
+  "type": "term",
+  "url": "https://www.aamft.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Runs Arizona's psilocybin research grants and the ibogaine study grant.",
+  "id": "term:us-az:adhs",
+  "name": "ADHS",
+  "place": "place:us-az",
+  "refs": [
+   "issuer:us-az:dhs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-az:hb2871"
+   }
+  ],
+  "stands": "Arizona Department of Health Services",
+  "type": "term",
+  "url": "https://www.azdhs.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Arizona's Medicaid agency.",
+  "id": "term:us-az:ahcccs",
+  "name": "AHCCCS",
+  "place": "place:us-az",
+  "refs": [
+   "issuer:us-az:ahcccs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-az:ahcccs-prss"
+   }
+  ],
+  "stands": "Arizona Health Care Cost Containment System",
+  "type": "term",
+  "url": "https://www.azahcccs.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Arizona's written laws.",
+  "id": "term:us-az:ars",
+  "name": "ARS",
+  "place": "place:us-az",
+  "refs": [
+   "credential:us-az:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:us-az:ars-32-1422"
+   }
+  ],
+  "stands": "Arizona Revised Statutes",
+  "type": "term",
+  "url": "https://www.azleg.gov/arstitle/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses Arizona's counselors, social workers, MFTs and substance abuse counselors.",
+  "id": "term:us-az:azbbhe",
+  "name": "AZBBHE",
+  "place": "place:us-az",
+  "refs": [
+   "issuer:us-az:bbhe"
+  ],
+  "sources": [
+   {
+    "source": "source:us-az:bbhe-faq"
+   }
+  ],
+  "stands": "Arizona Board of Behavioral Health Examiners",
+  "type": "term",
+  "url": "https://bbhe.az.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Arizona's prescription monitoring database, run by the Board of Pharmacy.",
+  "id": "term:us-az:cspmp",
+  "name": "CSPMP",
+  "place": "place:us-az",
+  "refs": [
+   "credential:us-az:rnp-pd"
+  ],
+  "sources": [
+   {
+    "source": "source:us-az:aanp-az"
+   }
+  ],
+  "stands": "Controlled Substances Prescription Monitoring Program",
+  "type": "term",
+  "url": "https://pharmacypmp.az.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Arizona's associate counselor license.",
+  "id": "term:us-az:lac",
+  "name": "LAC",
+  "place": "place:us-az",
+  "refs": [
+   "credential:us-az:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-az:bbhe-counseling"
+   }
+  ],
+  "stands": "Licensed Associate Counselor",
+  "type": "term",
+  "url": "https://bbhe.az.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Arizona's associate MFT license.",
+  "id": "term:us-az:lamft",
+  "name": "LAMFT",
+  "place": "place:us-az",
+  "refs": [
+   "credential:us-az:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-az:bbhe-mft"
+   }
+  ],
+  "stands": "Licensed Associate Marriage and Family Therapist",
+  "type": "term",
+  "url": "https://bbhe.az.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Arizona's associate addiction counselor license.",
+  "id": "term:us-az:lasac",
+  "name": "LASAC",
+  "place": "place:us-az",
+  "refs": [
+   "credential:us-az:lisac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-az:bbhe-sa"
+   }
+  ],
+  "stands": "Licensed Associate Substance Abuse Counselor",
+  "type": "term",
+  "url": "https://bbhe.az.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Arizona's independent addiction counselor license.",
+  "id": "term:us-az:lisac",
+  "name": "LISAC",
+  "place": "place:us-az",
+  "refs": [
+   "credential:us-az:lisac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-az:bbhe-sa"
+   }
+  ],
+  "stands": "Licensed Independent Substance Abuse Counselor",
+  "type": "term",
+  "url": "https://bbhe.az.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "AHCCCS office that sets peer support credentialing standards.",
+  "id": "term:us-az:oifa",
+  "name": "OIFA",
+  "place": "place:us-az",
+  "refs": [
+   "credential:us-az:prss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-az:ahcccs-prss"
+   }
+  ],
+  "stands": "Office of Individual and Family Affairs",
+  "type": "term",
+  "url": "https://www.azahcccs.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Arizona's peer support credential.",
+  "id": "term:us-az:prss",
+  "name": "PRSS",
+  "place": "place:us-az",
+  "refs": [
+   "credential:us-az:prss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-az:ahcccs-prss"
+   }
+  ],
+  "stands": "Peer and Recovery Support Specialist",
+  "type": "term",
+  "url": "https://www.azahcccs.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "AHCCCS-recognized programs that train and credential peer specialists.",
+  "id": "term:us-az:psetp",
+  "name": "PSETP",
+  "place": "place:us-az",
+  "refs": [
+   "credential:us-az:prss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-az:ahcccs-prss"
+   }
+  ],
+  "stands": "Peer Support Employment Training Program",
+  "type": "term",
+  "url": "https://www.azahcccs.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Arizona's term for a nurse practitioner.",
+  "id": "term:us-az:rnp",
+  "name": "RNP",
+  "place": "place:us-az",
+  "refs": [
+   "credential:us-az:rnp-pd"
+  ],
+  "sources": [
+   {
+    "source": "source:us-az:aanp-az"
+   }
+  ],
+  "stands": "Registered Nurse Practitioner",
+  "type": "term",
+  "url": "https://azbn.gov"
+ }
+]

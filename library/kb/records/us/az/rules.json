@@ -1,0 +1,87 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "A.R.S. 13-3415 as amended by SB 1486",
+  "id": "rule:us-az:fentanyl-test-strips",
+  "kind": "statute",
+  "name": "SB 1486 (2021): drug-testing products excluded from paraphernalia",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:sb1486"
+   }
+  ],
+  "status": "in_force",
+  "summary": "Excludes narcotic drug testing products, such as fentanyl test strips, from Arizona's definition of drug paraphernalia.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "HB 2871 (2025), folded into the fiscal 2026 general appropriations act",
+  "id": "rule:us-az:ibogaine-study",
+  "kind": "statute",
+  "name": "Ibogaine clinical research appropriation (fiscal 2026)",
+  "place": "place:us-az",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-az:hb2871"
+   },
+   {
+    "source": "source:us-az:kjzz-ibogaine"
+   },
+   {
+    "source": "source:us-az:asu-ibogaine"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "ibogaine"
+  ],
+  "summary": "$5 million to the Department of Health Services for a certified clinical study of ibogaine for neurological conditions including traumatic brain injury and PTSD, with matching funds required. ADHS awarded the grant to Barrow Neurological Institute in August 2026; Barrow and Arizona State University plan a placebo-controlled trial in 40 people with traumatic brain injury, enrolling from 2027.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Laws 2023, ch. 133 and ch. 139",
+  "id": "rule:us-az:psilocybin-research-grants",
+  "kind": "statute",
+  "name": "Psilocybin research grant program (Laws 2023, ch. 139)",
+  "place": "place:us-az",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-az:sb1555-fact"
+   }
+  ],
+  "status": "expired",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Appropriated $5 million in fiscal 2024 for competitive grants for whole-mushroom psilocybin clinical trials, overseen by a Psilocybin Research Advisory Council. The program was set to repeal on July 1, 2026.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Laws 2025, ch. 231 (SB 1555)",
+  "id": "rule:us-az:sb1555",
+  "kind": "statute",
+  "name": "SB 1555 (2025): FDA-approved psilocybin trigger law",
+  "place": "place:us-az",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-az:sb1555-signed"
+   },
+   {
+    "source": "source:us-az:sb1555-law"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Signed June 27, 2025. Introduced as a regulated psilocybin services bill, it was amended so that it now lets an FDA-approved crystalline polymorph psilocybin medicine be prescribed in Arizona once the DEA reschedules it, if that happens by January 1, 2031. It does not create a state psilocybin program.",
+  "type": "rule"
+ }
+]
