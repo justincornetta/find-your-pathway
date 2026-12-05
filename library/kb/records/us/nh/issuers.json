@@ -1,0 +1,92 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nh:alc-board",
+  "kind": "board",
+  "name": "New Hampshire Board of Licensing for Alcohol and Other Drug Use Professionals",
+  "notes": "Licenses addiction counselors and certifies recovery support workers.",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-alc-fees"
+   },
+   {
+    "source": "source:us-nh:nh-alc-rules"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://oplc.nh.gov/find-board/board-alcohol-and-drug-use-professionals"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nh:medicine-board",
+  "kind": "board",
+  "name": "New Hampshire Board of Medicine",
+  "notes": "Licenses physicians and physician associates.",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-med-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://oplc.nh.gov/board-medicine"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nh:mhp-board",
+  "kind": "board",
+  "name": "New Hampshire Board of Mental Health Practice",
+  "notes": "Licenses clinical mental health counselors, clinical social workers and MFTs; administered by the Office of Professional Licensure and Certification.",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-mhp-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://oplc.nh.gov/board-mental-health-practice"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nh:nursing-board",
+  "kind": "board",
+  "name": "New Hampshire Board of Nursing",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-nursing-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://oplc.nh.gov/board-nursing"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nh:pharmacy-board",
+  "kind": "board",
+  "name": "New Hampshire Board of Pharmacy",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-pharm-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://oplc.nh.gov/board-pharmacy"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nh:psychology-board",
+  "kind": "board",
+  "name": "New Hampshire Board of Psychologists",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-psy-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://oplc.nh.gov/board-psychologists"
+ }
+]

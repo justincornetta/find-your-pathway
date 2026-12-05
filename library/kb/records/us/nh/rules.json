@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "N.H. Rev. Stat. §318-B:1-a; §318-B:26, II(a)",
+  "id": "rule:us-nh:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-nh",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nh:nh-psilocybin-summary"
+   },
+   {
+    "source": "source:us-nh:nh-hb528"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I in New Hampshire, and possessing any amount is a class B felony carrying up to 7 years in prison and a $25,000 fine (a class A felony after a prior drug offense). Bills to reduce the penalty (House Bill 528 and a Senate Bill 14 amendment, 2025) and to create a medical psilocybin program (House Bill 1809, 2026) did not pass. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

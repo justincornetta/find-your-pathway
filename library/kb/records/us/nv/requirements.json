@@ -1,0 +1,187 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nv:aprn-rx",
+  "kind": "position",
+  "name": "Prescribing privileges",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-aprn-rx"
+   }
+  ],
+  "summary": "Requires advanced pharmacotherapeutics coursework; controlled substances also need a pharmacy board registration.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nv:cprss-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Peer Recovery exam",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-prss-pamphlet"
+   }
+  ],
+  "summary": "Proctored exam; the fee is included in the application.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nv:cprss-hours",
+  "kind": "supervised_hours",
+  "name": "500 hours of peer work experience with 25 hours of supervision",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-prss-pamphlet"
+   }
+  ],
+  "summary": "Paid or volunteer, in the peer recovery domains.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nv:cprss-training",
+  "kind": "training_program",
+  "name": "Complete an approved peer training curriculum",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-prss-pamphlet"
+   }
+  ],
+  "summary": "A high school diploma or equivalent is required.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nv:lcadc-degree",
+  "kind": "degree",
+  "name": "Master's or doctorate in a social science with clinical mental health coursework",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nrs-641c-330"
+   }
+  ],
+  "summary": "Including coursework in diagnosing mental health disorders.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nv:lcadc-exam",
+  "kind": "exam",
+  "name": "Pass the board's exams",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641c-240"
+   }
+  ],
+  "summary": "Board fee of $150 plus the testing company's charge.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nv:lcadc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of postgraduate counseling",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nrs-641c-330"
+   }
+  ],
+  "summary": "At least 1,500 with clients who have co-occurring disorders and 1,000 with clients who have substance use disorders.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nv:lcpc-internship",
+  "kind": "supervised_hours",
+  "name": "3,000-hour internship, including 1,500 hours of direct client contact",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641a"
+   }
+  ],
+  "summary": "With at least 300 hours of supervision (160 from the primary supervisor), completed within three years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nv:lcsw-internship",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised postgraduate clinical social work",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641b-150"
+   },
+   {
+    "source": "source:us-nv:nv-sw-internship"
+   }
+  ],
+  "summary": "With 104 hours of supervision, through a board-approved internship.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nv:lmft-internship",
+  "kind": "supervised_hours",
+  "name": "Supervised MFT internship",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641a"
+   }
+  ],
+  "summary": "Under a primary and a secondary board-approved supervisor, completed within three years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nv:pgy",
+  "kind": "position",
+  "name": "Progressive postgraduate training",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-med-fees"
+   }
+  ],
+  "summary": "Accredited residency training before licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nv:psy-state-exam",
+  "kind": "exam",
+  "name": "Pass the Nevada jurisprudence and ethics exam",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-psy-faq"
+   }
+  ],
+  "summary": "Required of all applicants.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nv:psy-training",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised training",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-psy-faq"
+   }
+  ],
+  "summary": "2,000 predoctoral hours and 1,750 postdoctoral hours.",
+  "type": "requirement"
+ }
+]

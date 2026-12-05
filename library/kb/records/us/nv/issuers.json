@@ -1,0 +1,119 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nv:addiction-board",
+  "kind": "board",
+  "name": "Nevada Board of Examiners for Alcohol, Drug and Gambling Counselors",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641c-240"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://alcohol.nv.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nv:medical-board",
+  "kind": "board",
+  "name": "Nevada State Board of Medical Examiners",
+  "notes": "Licenses physicians (MD) and physician assistants; osteopathic physicians are licensed by a separate osteopathic board.",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-med-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://medboard.nv.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nv:mft-cpc-board",
+  "kind": "board",
+  "name": "Nevada Board of Examiners for Marriage and Family Therapists and Clinical Professional Counselors",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641a"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://marriage.nv.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nv:ncb",
+  "kind": "certifying_body",
+  "name": "Nevada Certification Board",
+  "notes": "An IC&RC member board that certifies peer recovery support specialists under Senate Bill 69 (2021).",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-prss-sab"
+   },
+   {
+    "source": "source:us-nv:nv-prss-pamphlet"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://nevadacertboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nv:nursing-board",
+  "kind": "board",
+  "name": "Nevada State Board of Nursing",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nursing-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://nevadanursingboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nv:pharmacy-board",
+  "kind": "board",
+  "name": "Nevada State Board of Pharmacy",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-pharm-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://bop.nv.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nv:psychology-board",
+  "kind": "board",
+  "name": "Nevada Board of Psychological Examiners",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-psy-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.psyexam.nv.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nv:social-work-board",
+  "kind": "board",
+  "name": "Nevada Board of Examiners for Social Workers",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641b-115"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://socwork.nv.gov"
+ }
+]

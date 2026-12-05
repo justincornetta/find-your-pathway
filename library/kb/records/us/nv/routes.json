@@ -1,0 +1,374 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nv:aprn",
+  "fees": [
+   "fee:us-nv:aprn-application",
+   "fee:us-nv:aprn-renewal"
+  ],
+  "id": "route:us-nv:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-nv",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-aprn-instructions"
+   },
+   {
+    "source": "source:us-nv:nv-aprn-rx"
+   },
+   {
+    "source": "source:us-nv:nv-nursing-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nv:aprn-rx"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nv:cprss",
+  "fees": [
+   "fee:us-nv:cprss-application",
+   "fee:us-nv:cprss-renewal"
+  ],
+  "id": "route:us-nv:cprss",
+  "kind": "original",
+  "name": "Certified Peer Recovery Support Specialist (CPRSS)",
+  "place": "place:us-nv",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-prss-pamphlet"
+   },
+   {
+    "source": "source:us-nv:nv-prss-sab"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nv:cprss-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nv:cprss-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-nv:cprss-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nv:lcadc",
+  "fees": [
+   "fee:us-nv:lcadc-application",
+   "fee:us-nv:lcadc-exam",
+   "fee:us-nv:lcadc-license",
+   "fee:us-nv:lcadc-renewal"
+  ],
+  "id": "route:us-nv:lcadc",
+  "kind": "original",
+  "name": "Licensed Clinical Alcohol and Drug Counselor (LCADC)",
+  "place": "place:us-nv",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nrs-641c-330"
+   },
+   {
+    "source": "source:us-nv:nv-nac-641c-240"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-nv:lcadc-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nv:lcadc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nv:lcadc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nv:lcpc",
+  "fees": [
+   "fee:us-nv:lcpc-application",
+   "fee:us-nv:lcpc-license",
+   "fee:us-nv:lcpc-renewal"
+  ],
+  "id": "route:us-nv:lcpc",
+  "kind": "original",
+  "name": "Licensed Clinical Professional Counselor (LCPC)",
+  "place": "place:us-nv",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641a"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nv:lcpc-internship"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:nce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nv:lcsw",
+  "fees": [
+   "fee:us-nv:lcsw-application",
+   "fee:us-nv:lcsw-license",
+   "fee:us-nv:lcsw-renewal"
+  ],
+  "id": "route:us-nv:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-nv",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641b-150"
+   },
+   {
+    "source": "source:us-nv:nv-sw-internship"
+   },
+   {
+    "source": "source:us-nv:nv-nac-641b-115"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nv:lcsw-internship"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nv:lmft",
+  "fees": [
+   "fee:us-nv:lmft-application",
+   "fee:us-nv:lmft-license",
+   "fee:us-nv:lmft-renewal"
+  ],
+  "id": "route:us-nv:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-nv",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641a"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nv:lmft-internship"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nv:pa",
+  "fees": [
+   "fee:us-nv:pa-application",
+   "fee:us-nv:pa-registration"
+  ],
+  "id": "route:us-nv:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-nv",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-med-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nv:pharmacist",
+  "fees": [
+   "fee:us-nv:pharm-registration",
+   "fee:us-nv:pharm-renewal"
+  ],
+  "id": "route:us-nv:pharmacist",
+  "kind": "original",
+  "name": "Registered Pharmacist",
+  "place": "place:us-nv",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-pharm-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nv:physician",
+  "fees": [
+   "fee:us-nv:md-application",
+   "fee:us-nv:md-registration"
+  ],
+  "id": "route:us-nv:physician",
+  "kind": "original",
+  "name": "Physician license (MD)",
+  "place": "place:us-nv",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-med-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nv:pgy"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nv:psychologist",
+  "fees": [
+   "fee:us-nv:psy-application",
+   "fee:us-nv:psy-state-exam",
+   "fee:us-nv:psy-license",
+   "fee:us-nv:psy-renewal"
+  ],
+  "id": "route:us-nv:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-nv",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-psy-faq"
+   },
+   {
+    "source": "source:us-nv:nv-psy-fees"
+   },
+   {
+    "source": "source:us-nv:nv-psy-r084-24"
+   },
+   {
+    "source": "source:us-nv:nv-psy-nac-019"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nv:psy-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-nv:psy-state-exam"
+   }
+  ],
+  "type": "route"
+ }
+]
