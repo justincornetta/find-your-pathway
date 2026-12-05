@@ -122,6 +122,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-co:cpfs",
+  "fees": [
+   "fee:us-co:cpfs-registration",
+   "fee:us-co:cpfs-application"
+  ],
   "id": "route:us-co:cpfs",
   "kind": "original",
   "name": "Certified Peer and Family Specialist (CPFS)",
@@ -423,6 +427,12 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-co:psychologist",
+  "fees": [
+   "fee:us-co:psy-application",
+   "fee:us-co:psy-license",
+   "fee:us-co:psy-jurisprudence",
+   "fee:us-co:psy-renewal"
+  ],
   "id": "route:us-co:psychologist",
   "kind": "original",
   "name": "Licensed Psychologist",

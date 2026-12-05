@@ -88,6 +88,17 @@
   "url": "https://www.nmmb.state.nm.us/wp-content/uploads/2026/04/16.010.0002.pdf"
  },
  {
+  "id": "source:us-nm:nmac-16-10-9",
+  "kind": "regulation",
+  "name": "16.10.9 NMAC, Medical Board fees",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Medical Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.srca.nm.gov/parts/title16/16.010.0009.html"
+ },
+ {
   "id": "source:us-nm:nmac-16-12-2-12",
   "kind": "regulation",
   "name": "16.12.2.12 NMAC, Certified nurse practitioner licensure",
@@ -97,6 +108,28 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.law.cornell.edu/regulations/new-mexico/N-M-Admin-Code-SS-16.12.2.12"
+ },
+ {
+  "id": "source:us-nm:nmac-16-19-12",
+  "kind": "regulation",
+  "name": "16.19.12 NMAC, Board of Pharmacy fees",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Board of Pharmacy",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.srca.nm.gov/parts/title16/16.019.0012.html"
+ },
+ {
+  "id": "source:us-nm:nmac-16-22-13",
+  "kind": "regulation",
+  "name": "16.22.13 NMAC, Psychologist fees",
+  "place": "place:us-nm",
+  "publisher": "New Mexico State Board of Psychologist Examiners",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://srca.nm.gov/parts/title16/16.022.0013.html"
  },
  {
   "id": "source:us-nm:nmac-16-22-23",
@@ -196,6 +229,39 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://d1tvxue8o4w0fl.cloudfront.net/regulation/new-mexico-administrative-code/title-8-social-services/chapter-321-specialized-behavioral-health-services/part-2-specialized-behavioral-health-provider-enrollment-and-reimbursement/section-8321242-peer-support-services"
+ },
+ {
+  "id": "source:us-nm:nmbon-fees",
+  "kind": "fee_schedule",
+  "name": "New Mexico Board of Nursing: fees",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Board of Nursing",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bon.nm.gov/fees/"
+ },
+ {
+  "id": "source:us-nm:nmcbbhp-cpsw",
+  "kind": "agency_page",
+  "name": "NMCBBHP: Certified Peer Support Worker",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Credentialing Board for Behavioral Health Professionals",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "http://www.nmcbbhp.org/cpsw.html"
+ },
+ {
+  "id": "source:us-nm:nmdoh-7-35-3-proposed",
+  "kind": "regulation",
+  "name": "Proposed 7.35.3 NMAC, Medical psilocybin: patients, clinicians, facilitators (August 2026)",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Department of Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nmhealth.org/publication/view/rules/9742/"
  },
  {
   "id": "source:us-nm:nmmb-licensing",

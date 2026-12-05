@@ -11,6 +11,17 @@
   "url": "https://www.aamft.org/Advocacy/State_Resources/Colorado.aspx"
  },
  {
+  "id": "source:us-co:asppb-fees",
+  "kind": "fee_schedule",
+  "name": "ASPPB: licensing fees by jurisdiction",
+  "place": "place:us-co",
+  "publisher": "Association of State and Provincial Psychology Boards",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://asppbcentre.org/spotlight/licensing-fees/"
+ },
+ {
   "id": "source:us-co:bha-cac-handbook",
   "kind": "handbook",
   "name": "BHA Certified Addiction Counselor Handbook (June 2024)",
@@ -77,6 +88,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://content.leg.colorado.gov/sites/default/files/COPA%20-%20Colorado%20Commission%20on%20Medicaid%20Packet.pdf"
+ },
+ {
+  "id": "source:us-co:copa-cpfs-scholarship",
+  "kind": "agency_page",
+  "name": "COPA: CPFS application fee scholarship form",
+  "place": "place:us-co",
+  "publisher": "Colorado Providers Association",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://form.jotform.com/262186029960058"
  },
  {
   "id": "source:us-co:crs-12-240-110",
@@ -154,6 +176,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://dpo.colorado.gov/ProfessionalCounselor"
+ },
+ {
+  "id": "source:us-co:dpo-medical-fees-tab",
+  "kind": "agency_page",
+  "name": "DORA: Colorado physician licensing requirements (Fees/Deadlines tab)",
+  "place": "place:us-co",
+  "publisher": "issuer:us-co:dora",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dpo.colorado.gov/Medical/DRLicenseRequirements"
  },
  {
   "id": "source:us-co:dpo-nursing",

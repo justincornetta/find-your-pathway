@@ -115,7 +115,9 @@
   "checked": "2026-12-04",
   "credential": "credential:us-ak:lpc",
   "fees": [
-   "fee:us-ak:lpc-application"
+   "fee:us-ak:lpc-application",
+   "fee:us-ak:lpc-license",
+   "fee:us-ak:lpc-renewal"
   ],
   "id": "route:us-ak:lpc",
   "kind": "original",

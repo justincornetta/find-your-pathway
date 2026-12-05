@@ -367,7 +367,9 @@
   "credential": "credential:us-ar:psychologist",
   "fees": [
    "fee:us-ar:psy-eppp-registration",
-   "fee:us-ar:psy-provisional"
+   "fee:us-ar:psy-provisional",
+   "fee:us-ar:psy-application",
+   "fee:us-ar:psy-certification"
   ],
   "id": "route:us-ar:psychologist",
   "kind": "original",

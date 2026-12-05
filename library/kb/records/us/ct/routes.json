@@ -147,7 +147,9 @@
   "checked": "2026-12-04",
   "credential": "credential:us-ct:lmft",
   "fees": [
-   "fee:us-ct:lmfta-application"
+   "fee:us-ct:lmfta-application",
+   "fee:us-ct:lmft-application",
+   "fee:us-ct:lmft-renewal"
   ],
   "id": "route:us-ct:lmft",
   "kind": "original",

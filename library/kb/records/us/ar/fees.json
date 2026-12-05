@@ -349,6 +349,44 @@
   "type": "fee"
  },
  {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:psychologist",
+  "id": "fee:us-ar:psy-application",
+  "name": "Psychologist application",
+  "notes": "May be paid as a $50 deposit plus $150 on submission.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-psych-licensure-steps"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:psychologist",
+  "id": "fee:us-ar:psy-certification",
+  "name": "Certification fee on licensure",
+  "notes": "Plus a prorated first license fee the board states on approval.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-psych-licensure-steps"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
   "amount": 50,
   "audience": "everyone",
   "checked": "2026-12-04",

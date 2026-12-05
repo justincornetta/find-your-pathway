@@ -2,6 +2,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-nm:cnp",
+  "fees": [
+   "fee:us-nm:cnp-license",
+   "fee:us-nm:cnp-renewal"
+  ],
   "id": "route:us-nm:cnp",
   "kind": "original",
   "name": "Certified Nurse Practitioner (CNP) license",
@@ -228,6 +232,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-nm:pa",
+  "fees": [
+   "fee:us-nm:pa-application",
+   "fee:us-nm:pa-renewal"
+  ],
   "id": "route:us-nm:pa",
   "kind": "original",
   "name": "Physician Assistant (PA) license",
@@ -257,6 +265,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-nm:pharmacist",
+  "fees": [
+   "fee:us-nm:pharm-registration",
+   "fee:us-nm:pharm-renewal"
+  ],
   "id": "route:us-nm:pharmacist",
   "kind": "original",
   "name": "Pharmacist license (by examination)",
@@ -290,6 +302,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-nm:physician",
+  "fees": [
+   "fee:us-nm:md-application",
+   "fee:us-nm:md-renewal"
+  ],
   "id": "route:us-nm:physician",
   "kind": "original",
   "name": "Physician license (license by examination)",
@@ -326,6 +342,11 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-nm:prescribing-psychologist",
+  "fees": [
+   "fee:us-nm:rxp-conditional",
+   "fee:us-nm:rxp-certificate",
+   "fee:us-nm:rxp-renewal"
+  ],
   "id": "route:us-nm:prescribing-psychologist",
   "kind": "original",
   "name": "Conditional prescription certificate (prescribing psychologist)",
@@ -386,6 +407,12 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-nm:psychologist",
+  "fees": [
+   "fee:us-nm:psy-application",
+   "fee:us-nm:psy-jurisprudence",
+   "fee:us-nm:psy-first-renewal",
+   "fee:us-nm:psy-renewal"
+  ],
   "id": "route:us-nm:psychologist",
   "kind": "original",
   "name": "Licensed Psychologist",

@@ -1,5 +1,41 @@
 [
  {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:cnp",
+  "id": "fee:us-nm:cnp-license",
+  "name": "Advanced practice initial licensure or endorsement",
+  "per": "once",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmbon-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 110,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:cnp",
+  "id": "fee:us-nm:cnp-renewal",
+  "name": "Advanced practice renewal (single-state)",
+  "per": "period",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmbon-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 75,
   "audience": "everyone",
   "checked": "2026-12-04",
@@ -195,6 +231,247 @@
   "sources": [
    {
     "source": "source:us-nm:nmac-16-27-17"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:physician",
+  "id": "fee:us-nm:md-application",
+  "name": "Physician application",
+  "per": "once",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-10-9"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 450,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:physician",
+  "id": "fee:us-nm:md-renewal",
+  "name": "Triennial renewal",
+  "notes": "Plus $150 every three years for the impaired physicians program.",
+  "per": "period",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-10-9"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:pa",
+  "id": "fee:us-nm:pa-application",
+  "name": "PA application",
+  "per": "once",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-10-9"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:pa",
+  "id": "fee:us-nm:pa-renewal",
+  "name": "PA biennial renewal",
+  "per": "period",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-10-9"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:pharmacist",
+  "id": "fee:us-nm:pharm-registration",
+  "name": "Pharmacist registration by examination",
+  "notes": "Same fee by reciprocity; NAPLEX and MPJE are paid to NABP.",
+  "per": "once",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-19-12"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:pharmacist",
+  "id": "fee:us-nm:pharm-renewal",
+  "name": "Pharmacist biennial renewal (active)",
+  "per": "period",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-19-12"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:psychologist",
+  "id": "fee:us-nm:psy-application",
+  "name": "Psychologist initial application",
+  "notes": "Valid 24 months from receipt.",
+  "per": "once",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-22-13"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:psychologist",
+  "id": "fee:us-nm:psy-first-renewal",
+  "name": "First-year annual renewal",
+  "notes": "One-time, for new licensees meeting first-year requirements.",
+  "per": "once",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-22-13"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:psychologist",
+  "id": "fee:us-nm:psy-jurisprudence",
+  "name": "Jurisprudence exam",
+  "notes": "$75 to retake.",
+  "per": "once",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-22-13"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:psychologist",
+  "id": "fee:us-nm:psy-renewal",
+  "name": "Biennial renewal (active)",
+  "per": "period",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-22-13"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:prescribing-psychologist",
+  "id": "fee:us-nm:rxp-certificate",
+  "name": "Prescription certificate",
+  "per": "once",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-22-13"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:prescribing-psychologist",
+  "id": "fee:us-nm:rxp-conditional",
+  "name": "Conditional prescription certificate",
+  "notes": "A 60-day extension is $100.",
+  "per": "once",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-22-13"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nm:prescribing-psychologist",
+  "id": "fee:us-nm:rxp-renewal",
+  "name": "Prescribing psychologist biennial renewal",
+  "notes": "In addition to the psychologist renewal.",
+  "per": "period",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-22-13"
    }
   ],
   "stage": "renewal",

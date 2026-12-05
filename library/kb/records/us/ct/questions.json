@@ -1,24 +1,6 @@
 [
  {
   "about": [
-   "credential:us-ct:lmft"
-  ],
-  "askOf": "issuer:us-ct:dph",
-  "checked": "2026-12-04",
-  "id": "question:us-ct:lmft-license-fee",
-  "name": "What is Connecticut's current LMFT application fee?",
-  "notes": "The requirements page refers to an application fee without stating it; the associate license fee is $125.",
-  "place": "place:us-ct",
-  "sources": [
-   {
-    "source": "source:us-ct:dph-lmft"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
    "place:us-ct"
   ],
   "checked": "2026-12-04",

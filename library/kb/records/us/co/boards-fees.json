@@ -1,5 +1,43 @@
 [
  {
+  "amount": 245,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:cpfs",
+  "id": "fee:us-co:cpfs-application",
+  "name": "CPFS initial application (includes the IC&RC exam)",
+  "notes": "COPA offers scholarships for this fee when funding allows.",
+  "per": "once",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:copa-cpfs-scholarship"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:cpfs",
+  "id": "fee:us-co:cpfs-registration",
+  "name": "CPFS application registration",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:copa-cpfs-scholarship"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
   "amount": 84,
   "audience": "everyone",
   "checked": "2026-12-04",
@@ -35,6 +73,80 @@
    }
   ],
   "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 45,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:psychologist",
+  "id": "fee:us-co:psy-application",
+  "name": "Psychologist application",
+  "notes": "Reported by ASPPB; DPO itself does not publish the amount.",
+  "per": "once",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:asppb-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 20,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:psychologist",
+  "id": "fee:us-co:psy-jurisprudence",
+  "name": "Jurisprudence exam",
+  "per": "once",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:asppb-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 45,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:psychologist",
+  "id": "fee:us-co:psy-license",
+  "name": "Psychologist initial license",
+  "per": "once",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:asppb-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 208,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:psychologist",
+  "id": "fee:us-co:psy-renewal",
+  "name": "Psychologist renewal",
+  "notes": "Two-year cycle.",
+  "per": "period",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:asppb-fees"
+   }
+  ],
+  "stage": "renewal",
   "type": "fee"
  },
  {

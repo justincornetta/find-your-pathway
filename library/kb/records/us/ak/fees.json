@@ -113,6 +113,43 @@
   "type": "fee"
  },
  {
+  "amount": 270,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:lpc",
+  "id": "fee:us-ak:lpc-license",
+  "name": "Initial biennial license",
+  "notes": "Raised from $250 effective August 21, 2026.",
+  "per": "once",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:ak-pco-fee-regs-2026"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 270,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:lpc",
+  "id": "fee:us-ak:lpc-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:ak-pco-fee-regs-2026"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 350,
   "audience": "everyone",
   "checked": "2026-12-04",

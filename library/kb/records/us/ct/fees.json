@@ -92,6 +92,44 @@
   "type": "fee"
  },
  {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ct:lmft",
+  "id": "fee:us-ct:lmft-application",
+  "name": "LMFT application",
+  "notes": "P.A. 25-168 removed the application fee.",
+  "per": "once",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:ct-cgs-383a-2026"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ct:lmft",
+  "id": "fee:us-ct:lmft-renewal",
+  "name": "LMFT annual renewal",
+  "notes": "Associate renewal is $125.",
+  "per": "period",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:ct-cgs-383a-2026"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 125,
   "audience": "everyone",
   "checked": "2026-12-04",

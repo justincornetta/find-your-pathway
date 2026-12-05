@@ -1,31 +1,13 @@
 [
  {
   "about": [
-   "credential:us-nm:cnp"
-  ],
-  "askOf": "issuer:us-nm:nursing-board",
-  "checked": "2026-12-04",
-  "id": "question:us-nm:cnp-fees",
-  "name": "What does the Certified Nurse Practitioner (CNP) license cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-nm",
-  "sources": [
-   {
-    "source": "source:us-nm:nmac-16-12-2-12"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
    "credential:us-nm:cpsw"
   ],
   "askOf": "organization:us-nm:nmcbbhp",
   "checked": "2026-12-04",
   "id": "question:us-nm:cpsw-fees",
   "name": "What does the Certified Peer Support Worker (CPSW) cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "notes": "NMCBBHP's CPSW page lists no registration, exam or certification fee (only $5 per credit to review non-approved CE) and refers fee questions to the Office of Peer Recovery and Engagement, which runs the training.",
   "place": "place:us-nm",
   "sources": [
    {
@@ -61,91 +43,13 @@
  },
  {
   "about": [
-   "credential:us-nm:pa"
-  ],
-  "askOf": "issuer:us-nm:medical-board",
-  "checked": "2026-12-04",
-  "id": "question:us-nm:pa-fees",
-  "name": "What does the Physician Assistant (PA) license cost to apply for and renew?",
-  "notes": "PA fees are set in 16.10.9 NMAC; the amounts were not confirmed in this pass.",
-  "place": "place:us-nm",
-  "sources": [
-   {
-    "source": "source:us-nm:nmac-16-10-15"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-nm:pharmacist"
-  ],
-  "askOf": "issuer:us-nm:pharmacy-board",
-  "checked": "2026-12-04",
-  "id": "question:us-nm:pharmacist-fees",
-  "name": "What does the Pharmacist license (by examination) cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-nm",
-  "sources": [
-   {
-    "source": "source:us-nm:bop-rph"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-nm:physician"
-  ],
-  "askOf": "issuer:us-nm:medical-board",
-  "checked": "2026-12-04",
-  "id": "question:us-nm:physician-fees",
-  "name": "What does the Physician license (license by examination) cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-nm",
-  "sources": [
-   {
-    "source": "source:us-nm:nmac-16-10-2"
-   },
-   {
-    "source": "source:us-nm:nmmb-licensing"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-nm:prescribing-psychologist"
-  ],
-  "askOf": "issuer:us-nm:psychology-board",
-  "checked": "2026-12-04",
-  "id": "question:us-nm:prescribing-psychologist-fees",
-  "name": "What does the Conditional prescription certificate (prescribing psychologist) cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-nm",
-  "sources": [
-   {
-    "source": "source:us-nm:nmac-16-22-23"
-   },
-   {
-    "source": "source:us-nm:nmsu-rxp"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
    "credential:us-nm:psilocybin-clinician-permit"
   ],
   "askOf": "issuer:us-nm:doh",
   "checked": "2026-12-04",
   "id": "question:us-nm:psilocybin-clinician-permit-fees",
   "name": "What does the Medical psilocybin clinician permit cost to apply for and renew?",
-  "notes": "Permit fees will be set in the Department of Health's program rules.",
+  "notes": "The Department of Health's proposed clinician rule (7.35.3 NMAC, heard August 28, 2026) lists application documents but no permit fee; check the final rule.",
   "place": "place:us-nm",
   "sources": [
    {
@@ -180,24 +84,6 @@
   "substances": [
    "psilocybin"
   ],
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-nm:psychologist"
-  ],
-  "askOf": "issuer:us-nm:psychology-board",
-  "checked": "2026-12-04",
-  "id": "question:us-nm:psychologist-fees",
-  "name": "What does the Licensed Psychologist cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-nm",
-  "sources": [
-   {
-    "source": "source:us-nm:nmac-16-22-5"
-   }
-  ],
-  "status": "open",
   "type": "question"
  }
 ]
