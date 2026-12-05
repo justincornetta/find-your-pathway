@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "M.G.L. c. 94C, §31 (Class C); §34",
+  "id": "rule:us-ma:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-ma",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ma:ma-psilocybin-summary"
+   },
+   {
+    "source": "source:us-ma:ma-h4986"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Class C controlled substances in Massachusetts, and possessing them carries up to 1 year or a $1,000 fine for a first offense, up to 2 years and $2,000 after a prior conviction. Voters rejected Question 4, which would have legalized personal use of some natural psychedelics, in November 2024 (56.8% to 43.2%). Psilocybin treatment-center and pilot-program bills are pending in the 2025-2026 session but none is law. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

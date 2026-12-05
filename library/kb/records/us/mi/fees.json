@@ -1,0 +1,363 @@
+[
+ {
+  "amount": 24,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:aprn",
+  "id": "fee:us-mi:aprn-application",
+  "name": "Specialty certification application processing",
+  "notes": "The statutory base amount; LARA may adjust it.",
+  "per": "once",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-mcl-16327"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 30.4,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:aprn",
+  "id": "fee:us-mi:aprn-renewal",
+  "name": "RN specialty renewal (every two years)",
+  "notes": "In addition to the RN renewal.",
+  "per": "period",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:caadc",
+  "id": "fee:us-mi:caadc-cert",
+  "name": "Initial two-year certification",
+  "notes": "A three-year certification is $225; exam fees are separate.",
+  "per": "once",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-mcbap-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 145,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:caadc",
+  "id": "fee:us-mi:caadc-renewal",
+  "name": "Two-year renewal",
+  "notes": "Three-year renewal is $200.",
+  "per": "period",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-mcbap-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:cpss",
+  "id": "fee:us-mi:cpss-training",
+  "name": "Certification training",
+  "notes": "Paid by the employing agency; scholarships exist for veterans not yet working as peers.",
+  "per": "once",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-cpss-copeland"
+   },
+   {
+    "source": "source:us-mi:mi-cpss-app"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 151.3,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:lmft",
+  "id": "fee:us-mi:lmft-application",
+  "name": "LMFT application",
+  "per": "once",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-mft-guide"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 181.8,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:lmft",
+  "id": "fee:us-mi:lmft-renewal",
+  "name": "Renewal (every three years)",
+  "per": "period",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 99,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:lmsw-clinical",
+  "id": "fee:us-mi:lmsw-application",
+  "name": "LMSW application (with three-year license)",
+  "notes": "The limited license renews yearly for $27.50.",
+  "per": "once",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-msw-guide"
+   },
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 82.5,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:lmsw-clinical",
+  "id": "fee:us-mi:lmsw-renewal",
+  "name": "Renewal (every three years)",
+  "per": "period",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   },
+   {
+    "source": "source:us-mi:mi-msw-guide"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 115,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:lpc",
+  "id": "fee:us-mi:lpc-application",
+  "name": "LPC application",
+  "notes": "The limited license (LLPC) application is $80 and renews yearly for $27.50.",
+  "per": "once",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-counselor-guide"
+   },
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 198.45,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:lpc",
+  "id": "fee:us-mi:lpc-renewal",
+  "name": "Renewal (every three years)",
+  "per": "period",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 375,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:physician",
+  "id": "fee:us-mi:md-application",
+  "name": "Application with three-year license",
+  "per": "once",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-md-guide"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 314.4,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:physician",
+  "id": "fee:us-mi:md-renewal",
+  "name": "Renewal (every three years)",
+  "per": "period",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 220.35,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:pa",
+  "id": "fee:us-mi:pa-application",
+  "name": "Application with three-year license",
+  "per": "once",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-pa-guide"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 181.8,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:pa",
+  "id": "fee:us-mi:pa-renewal",
+  "name": "Renewal (every three years)",
+  "per": "period",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 135,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:pharmacist",
+  "id": "fee:us-mi:pharm-application",
+  "name": "Application with two-year license",
+  "per": "once",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-pharmacist-guide"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 61.2,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:pharmacist",
+  "id": "fee:us-mi:pharm-renewal",
+  "name": "Renewal (every two years)",
+  "per": "period",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 159.05,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:psychologist",
+  "id": "fee:us-mi:psy-license",
+  "name": "Psychologist license",
+  "per": "once",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-psych-mynextmove"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 209.6,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mi:psychologist",
+  "id": "fee:us-mi:psy-renewal",
+  "name": "Renewal (every two years)",
+  "per": "period",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

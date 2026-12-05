@@ -1,0 +1,383 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mi:aprn",
+  "fees": [
+   "fee:us-mi:aprn-application",
+   "fee:us-mi:aprn-renewal"
+  ],
+  "id": "route:us-mi:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN) specialty certification",
+  "place": "place:us-mi",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-pa499-analysis"
+   },
+   {
+    "source": "source:us-mi:mi-mcl-16327"
+   },
+   {
+    "source": "source:us-mi:mi-r338-119"
+   },
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-mi:aprn-delegation"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mi:caadc",
+  "fees": [
+   "fee:us-mi:caadc-cert",
+   "fee:us-mi:caadc-renewal"
+  ],
+  "id": "route:us-mi:caadc",
+  "kind": "original",
+  "name": "Certified Advanced Alcohol and Drug Counselor (CAADC)",
+  "place": "place:us-mi",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-mcbap-req"
+   },
+   {
+    "source": "source:us-mi:mi-mcbap-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-mi:caadc-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-mi:caadc-education"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-mi:caadc-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-mi:icrc-aadc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mi:cpss",
+  "fees": [
+   "fee:us-mi:cpss-training"
+  ],
+  "id": "route:us-mi:cpss",
+  "kind": "original",
+  "name": "Certified Peer Support Specialist (CPSS)",
+  "place": "place:us-mi",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-cpss-app"
+   },
+   {
+    "source": "source:us-mi:mi-cpss-copeland"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-mi:cpss-eligibility"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-mi:cpss-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mi:lmft",
+  "fees": [
+   "fee:us-mi:lmft-application",
+   "fee:us-mi:lmft-renewal"
+  ],
+  "id": "route:us-mi:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-mi",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-mft-guide"
+   },
+   {
+    "source": "source:us-mi:mi-mft-tdc"
+   },
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-mi:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mi:lmsw-clinical",
+  "fees": [
+   "fee:us-mi:lmsw-application",
+   "fee:us-mi:lmsw-renewal"
+  ],
+  "id": "route:us-mi:lmsw-clinical",
+  "kind": "original",
+  "name": "Licensed Master's Social Worker, Clinical (LMSW-Clinical)",
+  "place": "place:us-mi",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-msw-guide"
+   },
+   {
+    "source": "source:us-mi:mi-sw-faq"
+   },
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-mi:lmsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mi:lpc",
+  "fees": [
+   "fee:us-mi:lpc-application",
+   "fee:us-mi:lpc-renewal"
+  ],
+  "id": "route:us-mi:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-mi",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-r338-1774"
+   },
+   {
+    "source": "source:us-mi:mi-counselor-guide"
+   },
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-mi:lpc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-mi:lpc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mi:pa",
+  "fees": [
+   "fee:us-mi:pa-application",
+   "fee:us-mi:pa-renewal"
+  ],
+  "id": "route:us-mi:pa",
+  "kind": "original",
+  "name": "Physician's Assistant (PA) license",
+  "place": "place:us-mi",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-pa-guide"
+   },
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mi:pharmacist",
+  "fees": [
+   "fee:us-mi:pharm-application",
+   "fee:us-mi:pharm-renewal"
+  ],
+  "id": "route:us-mi:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-mi",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-pharmacist-guide"
+   },
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mi:physician",
+  "fees": [
+   "fee:us-mi:md-application",
+   "fee:us-mi:md-renewal"
+  ],
+  "id": "route:us-mi:physician",
+  "kind": "original",
+  "name": "Physician license (MD)",
+  "place": "place:us-mi",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-md-guide"
+   },
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-mi:pgy"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mi:psychologist",
+  "fees": [
+   "fee:us-mi:psy-license",
+   "fee:us-mi:psy-renewal"
+  ],
+  "id": "route:us-mi:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-mi",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-psych-mynextmove"
+   },
+   {
+    "source": "source:us-mi:mi-psych-exam"
+   },
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-mi:psy-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-mi:psy-eppp"
+   }
+  ],
+  "type": "route"
+ }
+]

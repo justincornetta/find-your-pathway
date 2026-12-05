@@ -1,0 +1,200 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "MCBAP's master's-level addiction counselor certification.",
+  "id": "term:us-mi:caadc",
+  "name": "CAADC",
+  "place": "place:us-mi",
+  "refs": [
+   "credential:us-mi:caadc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mi:mi-mcbap-req"
+   }
+  ],
+  "stands": "Certified Advanced Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://mcbap.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Michigan's state substance use peer certification.",
+  "id": "term:us-mi:cprc",
+  "name": "CPRC",
+  "place": "place:us-mi",
+  "refs": [
+   "credential:us-mi:cpss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mi:mi-cpss-app"
+   }
+  ],
+  "stands": "Certified Peer Recovery Coach",
+  "type": "term",
+  "url": "https://www.michigan.gov/mdhhs/keep-mi-healthy/mentalhealth/drugcontrol/peer-recovery-information"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Michigan's state mental health peer certification.",
+  "id": "term:us-mi:cpss",
+  "name": "CPSS",
+  "place": "place:us-mi",
+  "refs": [
+   "credential:us-mi:cpss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mi:mi-cpss-app"
+   }
+  ],
+  "stands": "Certified Peer Support Specialist",
+  "type": "term",
+  "url": "https://www.michigan.gov/mdhhs/keep-mi-healthy/mentalhealth/drugcontrol/peer-recovery-information"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Michigan's professional licensing agency.",
+  "id": "term:us-mi:lara",
+  "name": "LARA",
+  "place": "place:us-mi",
+  "refs": [
+   "issuer:us-mi:lara"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "stands": "Department of Licensing and Regulatory Affairs",
+  "type": "term",
+  "url": "https://www.michigan.gov/lara/bureau-list/bpl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Michigan's pre-licensure master's social work license.",
+  "id": "term:us-mi:llmsw",
+  "name": "LLMSW",
+  "place": "place:us-mi",
+  "refs": [
+   "credential:us-mi:lmsw-clinical"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mi:mi-msw-guide"
+   }
+  ],
+  "stands": "Limited Licensed Master's Social Worker",
+  "type": "term",
+  "url": "https://www.michigan.gov/lara/bureau-list/bpl/health/hp-lic-health-prof/social/masters-social-work-licensing-guide-and-faqs"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Michigan's master's-level psychologist license.",
+  "id": "term:us-mi:llp",
+  "name": "LLP",
+  "place": "place:us-mi",
+  "refs": [
+   "credential:us-mi:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mi:mi-psych-mynextmove"
+   }
+  ],
+  "stands": "Limited Licensed Psychologist",
+  "type": "term",
+  "url": "https://www.michigan.gov/lara/bureau-list/bpl/health/hp-lic-health-prof/psychology"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Michigan's pre-licensure counselor license.",
+  "id": "term:us-mi:llpc",
+  "name": "LLPC",
+  "place": "place:us-mi",
+  "refs": [
+   "credential:us-mi:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mi:mi-r338-1774"
+   }
+  ],
+  "stands": "Limited Licensed Professional Counselor",
+  "type": "term",
+  "url": "https://www.michigan.gov/lara/bureau-list/bpl/health/hp-lic-health-prof/counseling"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Michigan's master's social work license, with clinical or macro designation.",
+  "id": "term:us-mi:lmsw",
+  "name": "LMSW",
+  "place": "place:us-mi",
+  "refs": [
+   "credential:us-mi:lmsw-clinical"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mi:mi-msw-guide"
+   }
+  ],
+  "stands": "Licensed Master's Social Worker",
+  "type": "term",
+  "url": "https://www.michigan.gov/lara/bureau-list/bpl/health/hp-lic-health-prof/social/masters-social-work-licensing-guide-and-faqs"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Michigan's IC&RC addiction credentialing board.",
+  "id": "term:us-mi:mcbap",
+  "name": "MCBAP",
+  "place": "place:us-mi",
+  "refs": [
+   "issuer:us-mi:mcbap"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mi:mi-mcbap-req"
+   }
+  ],
+  "stands": "Michigan Certification Board for Addiction Professionals",
+  "type": "term",
+  "url": "https://mcbap.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Citation prefix for Michigan statutes.",
+  "id": "term:us-mi:mcl",
+  "name": "MCL",
+  "place": "place:us-mi",
+  "refs": [
+   "rule:us-mi:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mi:mi-psilocybin-summary"
+   }
+  ],
+  "stands": "Michigan Compiled Laws",
+  "type": "term",
+  "url": "https://legislature.mi.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Certifies Michigan peer workers.",
+  "id": "term:us-mi:mdhhs",
+  "name": "MDHHS",
+  "place": "place:us-mi",
+  "refs": [
+   "issuer:us-mi:mdhhs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mi:mi-cpss-app"
+   }
+  ],
+  "stands": "Michigan Department of Health and Human Services",
+  "type": "term",
+  "url": "https://www.michigan.gov/mdhhs"
+ }
+]

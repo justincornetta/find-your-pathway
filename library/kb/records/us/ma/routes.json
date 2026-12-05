@@ -1,0 +1,372 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ma:aprn",
+  "fees": [
+   "fee:us-ma:aprn-auth",
+   "fee:us-ma:aprn-renewal"
+  ],
+  "id": "route:us-ma:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN) authorization",
+  "place": "place:us-ma",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-aprn-auth"
+   },
+   {
+    "source": "source:us-ma:ma-nursing-renew"
+   },
+   {
+    "source": "source:us-ma:ma-244-4-07"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ma:aprn-supervised"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ma:cps",
+  "id": "route:us-ma:cps",
+  "kind": "original",
+  "name": "Certified Peer Specialist (CPS)",
+  "place": "place:us-ma",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-dmh-cps"
+   },
+   {
+    "source": "source:us-ma:ma-cps-copeland"
+   },
+   {
+    "source": "source:us-ma:ma-cps-copeland-2"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ma:cps-eligibility"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ma:cps-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ma:ladc-i",
+  "fees": [
+   "fee:us-ma:ladc-application"
+  ],
+  "id": "route:us-ma:ladc-i",
+  "kind": "original",
+  "name": "Licensed Alcohol and Drug Counselor I (LADC I)",
+  "place": "place:us-ma",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-ladc-info"
+   },
+   {
+    "source": "source:us-ma:ma-ladc-fee-waiver"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-ma:ladc-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ma:ladc-education"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ma:ladc-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ma:ladc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ma:licsw",
+  "fees": [
+   "fee:us-ma:licsw-application",
+   "fee:us-ma:licsw-license",
+   "fee:us-ma:licsw-renewal"
+  ],
+  "id": "route:us-ma:licsw",
+  "kind": "original",
+  "name": "Licensed Independent Clinical Social Worker (LICSW)",
+  "place": "place:us-ma",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-258-9-03"
+   },
+   {
+    "source": "source:us-ma:ma-sw-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ma:licsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ma:lmft",
+  "fees": [
+   "fee:us-ma:lmft-application",
+   "fee:us-ma:lmft-license",
+   "fee:us-ma:lmft-renewal"
+  ],
+  "id": "route:us-ma:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-ma",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-262-3-03"
+   },
+   {
+    "source": "source:us-ma:ma-amh-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ma:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ma:lmhc",
+  "fees": [
+   "fee:us-ma:lmhc-application",
+   "fee:us-ma:lmhc-license",
+   "fee:us-ma:lmhc-renewal"
+  ],
+  "id": "route:us-ma:lmhc",
+  "kind": "original",
+  "name": "Licensed Mental Health Counselor (LMHC)",
+  "place": "place:us-ma",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-lmhc-guide"
+   },
+   {
+    "source": "source:us-ma:ma-lmhc-lesley"
+   },
+   {
+    "source": "source:us-ma:ma-amh-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ma:lmhc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ma:lmhc-ncmhce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ma:pa",
+  "fees": [
+   "fee:us-ma:pa-application",
+   "fee:us-ma:pa-license",
+   "fee:us-ma:pa-renewal"
+  ],
+  "id": "route:us-ma:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-ma",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-pa-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ma:pharmacist",
+  "fees": [
+   "fee:us-ma:pharm-application",
+   "fee:us-ma:pharm-license",
+   "fee:us-ma:pharm-renewal"
+  ],
+  "id": "route:us-ma:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-ma",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-801-4"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ma:physician",
+  "fees": [
+   "fee:us-ma:md-license",
+   "fee:us-ma:md-renewal"
+  ],
+  "id": "route:us-ma:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-ma",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-borim-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ma:pgy"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ma:psychologist",
+  "fees": [
+   "fee:us-ma:psy-application",
+   "fee:us-ma:psy-exam",
+   "fee:us-ma:psy-license",
+   "fee:us-ma:psy-renewal"
+  ],
+  "id": "route:us-ma:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-ma",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-251-3"
+   },
+   {
+    "source": "source:us-ma:ma-psy-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ma:psy-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ma:psy-jurisprudence"
+   }
+  ],
+  "type": "route"
+ }
+]

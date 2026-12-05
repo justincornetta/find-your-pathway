@@ -1,0 +1,35 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "MCL 333.7212(1)(c); MCL 333.7403(2)(c)",
+  "id": "rule:us-mi:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-mi",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mi:mi-psilocybin-summary"
+   },
+   {
+    "source": "source:us-mi:mi-detroit-prop-e"
+   },
+   {
+    "source": "source:us-mi:mi-hb4686"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal under state law. Psilocybin and psilocyn are schedule 1 in Michigan, and possessing any amount is a misdemeanor punishable by up to 1 year in jail, a $2,000 fine, or both; growing or selling is a felony. Several cities, including Ann Arbor (2020) and Detroit (Proposal E, 2021), have made enforcement against entheogenic plants and fungi their lowest priority, which does not change state law. A 2025 bill to exempt adults with PTSD (House Bill 4686) has not passed. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

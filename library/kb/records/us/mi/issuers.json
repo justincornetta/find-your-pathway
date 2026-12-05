@@ -1,0 +1,47 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mi:lara",
+  "kind": "agency",
+  "name": "Michigan Department of Licensing and Regulatory Affairs (LARA), Bureau of Professional Licensing",
+  "notes": "Issues health profession licenses on behalf of Michigan's boards, including counseling, social work, MFT, psychology, nursing, medicine and pharmacy.",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-renewal-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.michigan.gov/lara/bureau-list/bpl"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mi:mcbap",
+  "kind": "certifying_body",
+  "name": "Michigan Certification Board for Addiction Professionals (MCBAP)",
+  "notes": "IC&RC member board for addiction counselors and peer recovery mentors.",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-mcbap-req"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mcbap.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mi:mdhhs",
+  "kind": "agency",
+  "name": "Michigan Department of Health and Human Services (MDHHS)",
+  "notes": "Certifies peer support specialists and peer recovery coaches for Medicaid-funded services.",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-cpss-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.michigan.gov/mdhhs"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Massachusetts public health bureau that licenses addiction counselors.",
+  "id": "term:us-ma:bsas",
+  "name": "BSAS",
+  "place": "place:us-ma",
+  "refs": [
+   "issuer:us-ma:bsas"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ma:ma-ladc-info"
+   }
+  ],
+  "stands": "Bureau of Substance Addiction Services",
+  "type": "term",
+  "url": "https://www.mass.gov/orgs/bureau-of-substance-addiction-services"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Massachusetts' IC&RC recovery coach credential.",
+  "id": "term:us-ma:carc",
+  "name": "CARC",
+  "place": "place:us-ma",
+  "refs": [
+   "credential:us-ma:cps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ma:ma-dmh-cps"
+   }
+  ],
+  "stands": "Certified Addiction Recovery Coach",
+  "type": "term",
+  "url": "https://www.mass.gov/info-details/dmh-peer-support-training-and-certification-program"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Citation prefix for Massachusetts regulations.",
+  "id": "term:us-ma:cmr",
+  "name": "CMR",
+  "place": "place:us-ma",
+  "refs": [
+   "credential:us-ma:licsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ma:ma-258-9-03"
+   }
+  ],
+  "stands": "Code of Massachusetts Regulations",
+  "type": "term",
+  "url": "https://www.mass.gov/regulations"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Massachusetts' mental health peer certification.",
+  "id": "term:us-ma:cps",
+  "name": "CPS",
+  "place": "place:us-ma",
+  "refs": [
+   "credential:us-ma:cps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ma:ma-dmh-cps"
+   }
+  ],
+  "stands": "Certified Peer Specialist",
+  "type": "term",
+  "url": "https://www.mass.gov/info-details/dmh-peer-support-training-and-certification-program"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Massachusetts agency that funds peer specialist certification.",
+  "id": "term:us-ma:dmh",
+  "name": "DMH",
+  "place": "place:us-ma",
+  "refs": [
+   "issuer:us-ma:dmh"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ma:ma-dmh-cps"
+   }
+  ],
+  "stands": "Department of Mental Health",
+  "type": "term",
+  "url": "https://www.mass.gov/orgs/massachusetts-department-of-mental-health"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Massachusetts' addiction counselor license (levels I, II and Assistant).",
+  "id": "term:us-ma:ladc",
+  "name": "LADC",
+  "place": "place:us-ma",
+  "refs": [
+   "credential:us-ma:ladc-i"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ma:ma-ladc-info"
+   }
+  ],
+  "stands": "Licensed Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://www.mass.gov/info-details/information-for-licensed-alcohol-and-drug-counselors"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Massachusetts' independent clinical social work license.",
+  "id": "term:us-ma:licsw",
+  "name": "LICSW",
+  "place": "place:us-ma",
+  "refs": [
+   "credential:us-ma:licsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ma:ma-258-9-03"
+   }
+  ],
+  "stands": "Licensed Independent Clinical Social Worker",
+  "type": "term",
+  "url": "https://www.mass.gov/orgs/board-of-registration-of-social-workers"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Massachusetts' independent counselor license.",
+  "id": "term:us-ma:lmhc",
+  "name": "LMHC",
+  "place": "place:us-ma",
+  "refs": [
+   "credential:us-ma:lmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ma:ma-lmhc-guide"
+   }
+  ],
+  "stands": "Licensed Mental Health Counselor",
+  "type": "term",
+  "url": "https://www.mass.gov/orgs/board-of-registration-of-allied-mental-health-and-human-services-professions"
+ }
+]

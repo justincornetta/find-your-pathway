@@ -1,0 +1,207 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mi:aprn-delegation",
+  "kind": "position",
+  "name": "Physician delegation for controlled substance prescribing",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-r338-119"
+   },
+   {
+    "source": "source:us-mi:mi-pa499-analysis"
+   }
+  ],
+  "summary": "A written delegation naming any limits; APRNs are not eligible for their own Michigan controlled substance license.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mi:caadc-degree",
+  "kind": "degree",
+  "name": "Master's degree in counseling, psychology, social work, addiction studies, art therapy or MFT",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-mcbap-req"
+   }
+  ],
+  "summary": "Or another approved discipline.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mi:caadc-education",
+  "kind": "coursework",
+  "name": "186 hours of education, 180 specific to substance use disorders",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-mcbap-req"
+   }
+  ],
+  "summary": "Plus 6 hours of ethics.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mi:caadc-hours",
+  "kind": "supervised_hours",
+  "name": "2,000 hours of post-master's counseling with people with substance use disorders",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-mcbap-req"
+   }
+  ],
+  "summary": "With 100 hours of supervision, at least 10 in each IC&RC domain.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mi:cpss-eligibility",
+  "kind": "position",
+  "name": "Employment with a community mental health provider and a year of mental health services",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-cpss-app"
+   }
+  ],
+  "summary": "Plus a supervisor acknowledgment, two references and a peer-to-peer interview.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mi:cpss-training",
+  "kind": "training_program",
+  "name": "Five-day online certification training and written exam",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-cpss-app"
+   }
+  ],
+  "summary": "Applicants must attend all five days and pass the certification exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mi:icrc-aadc",
+  "kind": "exam",
+  "name": "Pass the IC&RC Advanced Alcohol and Drug Counselor (AADC) exam",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-mcbap-req"
+   }
+  ],
+  "summary": "Registered through MCBAP.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mi:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised MFT experience",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-mft-tdc"
+   }
+  ],
+  "summary": "Half in direct client contact with couples and families, with at least 200 hours of supervision (100 individual).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mi:lmsw-hours",
+  "kind": "supervised_hours",
+  "name": "4,000 hours of supervised clinical social work on a limited license",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-sw-faq"
+   },
+   {
+    "source": "source:us-mi:mi-msw-guide"
+   }
+  ],
+  "summary": "Supervised by an LMSW with the same (clinical) designation.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mi:lpc-exam",
+  "kind": "exam",
+  "name": "Pass the board's counselor exam",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-counselor-guide"
+   }
+  ],
+  "summary": "As listed in the licensing guide.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mi:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours over at least two years under an LPC",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-r338-1774"
+   },
+   {
+    "source": "source:us-mi:mi-counselor-guide"
+   }
+  ],
+  "summary": "With at least 100 hours of supervision in the supervisor's immediate physical presence.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mi:pgy",
+  "kind": "position",
+  "name": "Postgraduate training",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-md-guide"
+   }
+  ],
+  "summary": "Accredited residency training before full licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mi:psy-eppp",
+  "kind": "exam",
+  "name": "Pass the EPPP (score of 500)",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-psych-exam"
+   }
+  ],
+  "summary": "Required for the full license.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mi:psy-experience",
+  "kind": "supervised_hours",
+  "name": "2,000-hour internship plus 2,000 hours of supervised post-degree experience",
+  "place": "place:us-mi",
+  "sources": [
+   {
+    "source": "source:us-mi:mi-psych-mynextmove"
+   }
+  ],
+  "summary": "Postdoctoral hours are earned on the doctoral educational limited license.",
+  "type": "requirement"
+ }
+]
