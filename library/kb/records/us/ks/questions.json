@@ -1,0 +1,23 @@
+[
+ {
+  "about": [
+   "credential:us-ks:kcps"
+  ],
+  "askOf": "issuer:us-ks:kdads",
+  "checked": "2026-12-04",
+  "id": "question:us-ks:kcps-fees",
+  "name": "What does the Kansas Certified Peer Specialist (KCPS) cost to apply for and renew?",
+  "notes": "The KDADS certification application (revised 2024) and certifications page list no application or certification fee. Ask KDADS Behavioral Health Services.",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-kcps-app"
+   },
+   {
+    "source": "source:us-ks:ks-kdads-certs"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

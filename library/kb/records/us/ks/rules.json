@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "K.S.A. 65-4105(d); K.S.A. 21-5706",
+  "id": "rule:us-ks:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-ks",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ks:ks-psilocybin-summary"
+   },
+   {
+    "source": "source:us-ks:ks-hb2218"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin is a Schedule I hallucinogen under K.S.A. 65-4105(d). A first possession offense is a class A nonperson misdemeanor (up to one year and $2,500) under K.S.A. 21-5706, and a repeat offense can be a level 5 drug felony. HB 2218, which would have moved an FDA-approved crystalline polymorph psilocybin drug to Schedule IV, was stricken from the House calendar in February 2026, so Kansas has no trigger law, therapy program or decriminalization. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

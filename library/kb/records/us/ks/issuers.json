@@ -1,0 +1,78 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ks:bsrb",
+  "kind": "board",
+  "name": "Kansas Behavioral Sciences Regulatory Board (BSRB)",
+  "notes": "One board licenses psychologists, social workers, counselors, MFTs, master's-level psychologists and addiction counselors.",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-3-2"
+   },
+   {
+    "source": "source:us-ks:ks-ac-page"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ksbsrb.ks.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ks:healing-arts",
+  "kind": "board",
+  "name": "Kansas State Board of Healing Arts (KSBHA)",
+  "notes": "Licenses physicians and physician assistants.",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ksbha-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ksbha.ks.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ks:kdads",
+  "kind": "agency",
+  "name": "Kansas Department for Aging and Disability Services (KDADS)",
+  "notes": "Certifies peer specialists, peer mentors and parent peer support specialists.",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-kdads-certs"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://kdads.ks.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ks:nursing-board",
+  "kind": "board",
+  "name": "Kansas State Board of Nursing (KSBN)",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ksbn-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ksbn.kansas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ks:pharmacy-board",
+  "kind": "board",
+  "name": "Kansas State Board of Pharmacy",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-68-11-1"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://pharmacy.ks.gov"
+ }
+]

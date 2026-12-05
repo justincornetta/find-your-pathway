@@ -1,0 +1,212 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ky:aprn-capa",
+  "kind": "position",
+  "name": "Four years of prescribing under CAPA-NS and CAPA-CS agreements",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-kbn-rx"
+   }
+  ],
+  "summary": "With a Kentucky physician in a same or similar specialty, before exemption.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ky:cpss-exam",
+  "kind": "exam",
+  "name": "Score 80% on the certification test",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-908-2-220"
+   }
+  ],
+  "summary": "Three failures require retaking the training.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ky:cpss-training",
+  "kind": "training_program",
+  "name": "60 hours of face-to-face training",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-908-2-220"
+   }
+  ],
+  "summary": "50 hours in recovery, advocacy, mentoring and ethics plus 10 on the population served, from an approved provider.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ky:icrc-aadc",
+  "kind": "exam",
+  "name": "Pass the IC&RC Advanced Alcohol and Drug Counselor (AADC) exam",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lcadc-instr"
+   }
+  ],
+  "summary": "A remediation plan follows two failures.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ky:lcadc-degree",
+  "kind": "degree",
+  "name": "Master's or doctoral degree in a behavioral science with clinical application",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lcadc-instr"
+   }
+  ],
+  "summary": "60 hours, or 30 with advanced placement.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ky:lcadc-education",
+  "kind": "coursework",
+  "name": "180 classroom hours of board-approved curriculum",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lcadc-instr"
+   }
+  ],
+  "summary": "Including 6 hours of ethics, 3 of domestic violence and 2 on human immunodeficiency virus.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ky:lcadc-hours",
+  "kind": "supervised_hours",
+  "name": "2,000 hours with people who have substance use disorders, with 100 hours of supervision",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lcadc-instr"
+   }
+  ],
+  "summary": "Under a board-approved LCADC supervisor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ky:lcsw-supervision",
+  "kind": "supervised_hours",
+  "name": "Two years of post-master's practice with 150 hours of supervision",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-bsw-licensure"
+   }
+  ],
+  "summary": "Supervised by an approved LCSW licensed for at least two years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ky:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "1,000 client hours over at least two years as an associate",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-32-030"
+   }
+  ],
+  "summary": "With clinical supervision under 201 KAR 32:035.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ky:lpcc-exams",
+  "kind": "exam",
+  "name": "Pass the board's national exams",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lpcc-app"
+   }
+  ],
+  "summary": "As listed on the LPCC application.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ky:lpcc-hours",
+  "kind": "supervised_hours",
+  "name": "4,000 hours of supervised experience, 1,600 in direct counseling",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lpcc-app"
+   }
+  ],
+  "summary": "Including at least 100 hours of individual, face-to-face supervision with an approved supervisor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ky:pa-supervising",
+  "kind": "position",
+  "name": "Board-approved supervising physician",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-9-084"
+   }
+  ],
+  "summary": "The physician applies for approval to employ the PA ($100).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ky:pgy",
+  "kind": "position",
+  "name": "Postgraduate training",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-9-041"
+   }
+  ],
+  "summary": "Accredited residency training before full licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ky:psy-experience",
+  "kind": "supervised_hours",
+  "name": "3,600 hours of supervised experience, including an 1,800-hour internship",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-26-190"
+   }
+  ],
+  "summary": "The other 1,800 hours may be pre- or postdoctoral.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ky:psy-ky-exams",
+  "kind": "exam",
+  "name": "Pass the Kentucky jurisprudence and competency exams",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-26-230"
+   }
+  ],
+  "summary": "80% on jurisprudence; the competency exam is given by two licensed psychologists.",
+  "type": "requirement"
+ }
+]

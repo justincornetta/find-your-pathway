@@ -1,0 +1,424 @@
+[
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:aprn",
+  "id": "fee:us-ks:aprn-application",
+  "name": "APRN initial application",
+  "per": "once",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ksbn-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 55,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:aprn",
+  "id": "fee:us-ks:aprn-renewal",
+  "name": "APRN biennial renewal",
+  "per": "period",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ksbn-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:lcac",
+  "id": "fee:us-ks:lcac-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ac-page"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:lcac",
+  "id": "fee:us-ks:lcac-exam",
+  "name": "Examination",
+  "per": "once",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ac-page"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:lcac",
+  "id": "fee:us-ks:lcac-license",
+  "name": "Original LCAC license",
+  "notes": "$100 for the LAC.",
+  "per": "once",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ac-page"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:lcac",
+  "id": "fee:us-ks:lcac-renewal",
+  "name": "LCAC renewal",
+  "notes": "$50 for the LAC, $75 for the LMAC.",
+  "per": "period",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ac-page"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:lcmft",
+  "id": "fee:us-ks:lcmft-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-mft-page"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:lcmft",
+  "id": "fee:us-ks:lcmft-license",
+  "name": "Original license",
+  "per": "once",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-mft-page"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:lcmft",
+  "id": "fee:us-ks:lcmft-renewal",
+  "name": "LCMFT renewal",
+  "notes": "LMFT renewal is $100.",
+  "per": "period",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-mft-page"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:lcpc",
+  "id": "fee:us-ks:lcpc-application",
+  "name": "LCPC application",
+  "per": "once",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-3-2"
+   },
+   {
+    "source": "source:us-ks:ks-lcpc-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:lcpc",
+  "id": "fee:us-ks:lcpc-license",
+  "name": "Original LCPC license",
+  "per": "once",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-3-2"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:lcpc",
+  "id": "fee:us-ks:lcpc-renewal",
+  "name": "LCPC renewal",
+  "notes": "LPC renewal is $100.",
+  "per": "period",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-3-2"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:lscsw",
+  "id": "fee:us-ks:lscsw-application",
+  "name": "LSCSW application",
+  "per": "once",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-2-3"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:lscsw",
+  "id": "fee:us-ks:lscsw-license",
+  "name": "Original LSCSW license",
+  "per": "once",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-2-3"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:lscsw",
+  "id": "fee:us-ks:lscsw-renewal",
+  "name": "LSCSW renewal",
+  "per": "period",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-sw-fees-2023"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:physician",
+  "id": "fee:us-ks:md-application",
+  "name": "Application for active license",
+  "notes": "Renewed annually.",
+  "per": "once",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-100-11-1"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:pa",
+  "id": "fee:us-ks:pa-application",
+  "name": "PA license application",
+  "per": "once",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ksbha-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:pa",
+  "id": "fee:us-ks:pa-renewal",
+  "name": "PA annual renewal",
+  "per": "year",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ksbha-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:pharmacist",
+  "id": "fee:us-ks:pharm-exam-application",
+  "name": "Application for examination",
+  "per": "once",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-68-11-1"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:pharmacist",
+  "id": "fee:us-ks:pharm-renewal",
+  "name": "Pharmacist renewal",
+  "per": "period",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-68-11-1"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:psychologist",
+  "id": "fee:us-ks:psy-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-1-13"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:psychologist",
+  "id": "fee:us-ks:psy-license",
+  "name": "Original license",
+  "per": "once",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-1-13"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ks:psychologist",
+  "id": "fee:us-ks:psy-renewal",
+  "name": "Renewal",
+  "per": "period",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-1-13"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

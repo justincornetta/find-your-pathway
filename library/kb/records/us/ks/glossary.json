@@ -1,0 +1,236 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Kansas board for psychologists, social workers, counselors, MFTs and addiction counselors.",
+  "id": "term:us-ks:bsrb",
+  "name": "BSRB",
+  "place": "place:us-ks",
+  "refs": [
+   "issuer:us-ks:bsrb"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-3-2"
+   }
+  ],
+  "stands": "Behavioral Sciences Regulatory Board",
+  "type": "term",
+  "url": "https://ksbsrb.ks.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Citation prefix for Kansas regulations.",
+  "id": "term:us-ks:kar",
+  "name": "KAR",
+  "place": "place:us-ks",
+  "refs": [
+   "credential:us-ks:lcpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-3-7a"
+   }
+  ],
+  "stands": "Kansas Administrative Regulations",
+  "type": "term",
+  "url": "https://sos.ks.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Kansas's state peer certification.",
+  "id": "term:us-ks:kcps",
+  "name": "KCPS",
+  "place": "place:us-ks",
+  "refs": [
+   "credential:us-ks:kcps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ks:ks-kcps-app"
+   }
+  ],
+  "stands": "Kansas Certified Peer Specialist",
+  "type": "term",
+  "url": "https://kdads.ks.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Kansas agency for behavioral health services.",
+  "id": "term:us-ks:kdads",
+  "name": "KDADS",
+  "place": "place:us-ks",
+  "refs": [
+   "issuer:us-ks:kdads"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ks:ks-kdads-certs"
+   }
+  ],
+  "stands": "Kansas Department for Aging and Disability Services",
+  "type": "term",
+  "url": "https://kdads.ks.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Citation prefix for Kansas statutes.",
+  "id": "term:us-ks:ksa",
+  "name": "KSA",
+  "place": "place:us-ks",
+  "refs": [
+   "rule:us-ks:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ks:ks-psilocybin-summary"
+   }
+  ],
+  "stands": "Kansas Statutes Annotated",
+  "type": "term",
+  "url": "https://kslegislature.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses Kansas physicians and PAs.",
+  "id": "term:us-ks:ksbha",
+  "name": "KSBHA",
+  "place": "place:us-ks",
+  "refs": [
+   "issuer:us-ks:healing-arts"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ksbha-fees"
+   }
+  ],
+  "stands": "Kansas State Board of Healing Arts",
+  "type": "term",
+  "url": "https://ksbha.ks.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses Kansas nurses and APRNs.",
+  "id": "term:us-ks:ksbn",
+  "name": "KSBN",
+  "place": "place:us-ks",
+  "refs": [
+   "issuer:us-ks:nursing-board"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ksbn-fees"
+   }
+  ],
+  "stands": "Kansas State Board of Nursing",
+  "type": "term",
+  "url": "https://ksbn.kansas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Kansas's bachelor's-level addiction counselor license.",
+  "id": "term:us-ks:lac",
+  "name": "LAC",
+  "place": "place:us-ks",
+  "refs": [
+   "credential:us-ks:lcac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ac-page"
+   }
+  ],
+  "stands": "Licensed Addiction Counselor",
+  "type": "term",
+  "url": "https://ksbsrb.ks.gov/professions/addiction-counselors"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Kansas's clinical addiction counselor license.",
+  "id": "term:us-ks:lcac",
+  "name": "LCAC",
+  "place": "place:us-ks",
+  "refs": [
+   "credential:us-ks:lcac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ac-page"
+   }
+  ],
+  "stands": "Licensed Clinical Addiction Counselor",
+  "type": "term",
+  "url": "https://ksbsrb.ks.gov/professions/addiction-counselors"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Kansas's clinical MFT license.",
+  "id": "term:us-ks:lcmft",
+  "name": "LCMFT",
+  "place": "place:us-ks",
+  "refs": [
+   "credential:us-ks:lcmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ks:ks-65-6404"
+   }
+  ],
+  "stands": "Licensed Clinical Marriage and Family Therapist",
+  "type": "term",
+  "url": "https://ksbsrb.ks.gov/professions/marriage-family-therapists/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Kansas's master's-level addiction counselor license.",
+  "id": "term:us-ks:lmac",
+  "name": "LMAC",
+  "place": "place:us-ks",
+  "refs": [
+   "credential:us-ks:lcac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ac-page"
+   }
+  ],
+  "stands": "Licensed Master's Addiction Counselor",
+  "type": "term",
+  "url": "https://ksbsrb.ks.gov/professions/addiction-counselors"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Kansas's master's-level social work license.",
+  "id": "term:us-ks:lmsw",
+  "name": "LMSW",
+  "place": "place:us-ks",
+  "refs": [
+   "credential:us-ks:lscsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-2-12"
+   }
+  ],
+  "stands": "Licensed Master Social Worker",
+  "type": "term",
+  "url": "https://ksbsrb.ks.gov/professions/social-workers"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Kansas's clinical social work license.",
+  "id": "term:us-ks:lscsw",
+  "name": "LSCSW",
+  "place": "place:us-ks",
+  "refs": [
+   "credential:us-ks:lscsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-2-12"
+   }
+  ],
+  "stands": "Licensed Specialist Clinical Social Worker",
+  "type": "term",
+  "url": "https://ksbsrb.ks.gov/professions/social-workers"
+ }
+]
