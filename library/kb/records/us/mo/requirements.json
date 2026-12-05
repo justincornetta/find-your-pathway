@@ -1,0 +1,162 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mo:aprn-collab",
+  "kind": "position",
+  "name": "Written collaborative practice arrangement with a physician",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-aanp-np"
+   },
+   {
+    "source": "source:us-mo:mo-335-019"
+   }
+  ],
+  "summary": "Controlled substance prescribing also needs 1,000 hours of advanced practice and 300 hours of prescribing preceptorship.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mo:cps-training",
+  "kind": "training_program",
+  "name": "Complete the basic peer specialist training and pass the exam",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-dmh-peer"
+   }
+  ],
+  "summary": "Then apply to the Missouri Credentialing Board.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mo:cradc-education",
+  "kind": "training_program",
+  "name": "300 contact hours of education, including 6 in ethics",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-mcb-cradc"
+   }
+  ],
+  "summary": "Twenty of the hours must fall within the 12 months before applying.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mo:cradc-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Alcohol and Drug Counselor exam",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-mcb-cradc"
+   }
+  ],
+  "summary": "Not needed when upgrading from the CADC.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mo:cradc-experience",
+  "kind": "supervised_hours",
+  "name": "Work experience and a 300-hour supervised practicum",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-mcb-cradc"
+   }
+  ],
+  "summary": "2,000 hours of applicable work for master's holders (up to 6,000 with a high school diploma) within the last 10 years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mo:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised experience over 24 to 48 months",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-lcsw-app"
+   }
+  ],
+  "summary": "Registered with the committee; the exam may be taken after 2,250 hours and 18 months.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mo:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised MFT experience, 1,500 in direct client contact",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2233-2-020"
+   },
+   {
+    "source": "source:us-mo:mo-aamft"
+   }
+  ],
+  "summary": "With at least 200 hours of supervision, half of it individual and face to face.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mo:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised counseling experience, 1,200 in direct client contact",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2095-2-020"
+   }
+  ],
+  "summary": "Under a registered supervisor; candidates with a specialist or doctoral degree need 1,500 hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mo:pgy",
+  "kind": "position",
+  "name": "Postgraduate training",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2150-2"
+   }
+  ],
+  "summary": "Accredited postgraduate training before permanent licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mo:psy-experience",
+  "kind": "supervised_hours",
+  "name": "Supervised professional experience after the internship",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-337-025"
+   }
+  ],
+  "summary": "Predoctoral post-internship or postdoctoral hours, attested by the training director or supervisor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mo:psy-state-exams",
+  "kind": "exam",
+  "name": "Pass the jurisprudence and oral exams",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-psy-instructions"
+   }
+  ],
+  "summary": "Taken after notice of eligibility.",
+  "type": "requirement"
+ }
+]

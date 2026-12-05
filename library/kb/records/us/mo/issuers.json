@@ -1,0 +1,123 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mo:counselors-committee",
+  "kind": "committee",
+  "name": "Missouri Committee for Professional Counselors",
+  "notes": "Part of the Division of Professional Registration.",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2095-1"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://pr.mo.gov/counselors.asp"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mo:healing-arts-board",
+  "kind": "board",
+  "name": "Missouri State Board of Registration for the Healing Arts",
+  "notes": "Licenses physicians and physician assistants.",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2150-2"
+   },
+   {
+    "source": "source:us-mo:mo-2150-7"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://pr.mo.gov/healarts.asp"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mo:mcb",
+  "kind": "certifying_body",
+  "name": "Missouri Credentialing Board (MCB)",
+  "notes": "Credentials addiction counselors and peer specialists for the state Department of Mental Health system.",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-mcb-cradc"
+   },
+   {
+    "source": "source:us-mo:mo-dmh-peer"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://missouricb.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mo:mft-committee",
+  "kind": "committee",
+  "name": "Missouri State Committee of Marital and Family Therapists",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2233-1"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://pr.mo.gov/marital.asp"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mo:nursing-board",
+  "kind": "board",
+  "name": "Missouri State Board of Nursing",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2200-4"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://pr.mo.gov/nursing.asp"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mo:pharmacy-board",
+  "kind": "board",
+  "name": "Missouri Board of Pharmacy",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2220-4"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://pr.mo.gov/pharmacists.asp"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mo:psychology-committee",
+  "kind": "committee",
+  "name": "Missouri State Committee of Psychologists",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2235-1"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://pr.mo.gov/psychologists.asp"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mo:social-work-committee",
+  "kind": "committee",
+  "name": "Missouri State Committee for Social Workers",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2263-1"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://pr.mo.gov/socialworkers.asp"
+ }
+]
