@@ -1,0 +1,377 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ia:arnp",
+  "fees": [
+   "fee:us-ia:arnp-license"
+  ],
+  "id": "route:us-ia:arnp",
+  "kind": "original",
+  "name": "Advanced Registered Nurse Practitioner (ARNP)",
+  "place": "place:us-ia",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-bon-fees"
+   },
+   {
+    "source": "source:us-ia:ia-617-2"
+   },
+   {
+    "source": "source:us-ia:ia-aanp"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ia:cadc",
+  "id": "route:us-ia:cadc",
+  "kind": "original",
+  "name": "Certified Alcohol and Drug Counselor (CADC)",
+  "place": "place:us-ia",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-ibc-counselor-handbook"
+   },
+   {
+    "source": "source:us-ia:ia-ibc-cadc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-ia:cadc-training"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ia:cadc-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ia:icrc-adc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ia:lisw",
+  "fees": [
+   "fee:us-ia:lisw-application",
+   "fee:us-ia:lisw-renewal"
+  ],
+  "id": "route:us-ia:lisw",
+  "kind": "original",
+  "name": "Licensed Independent Social Worker (LISW)",
+  "place": "place:us-ia",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-dial-sw"
+   },
+   {
+    "source": "source:us-ia:ia-sw-regan"
+   },
+   {
+    "source": "source:us-ia:ia-lisw-guide"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ia:lisw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ia:lmft",
+  "fees": [
+   "fee:us-ia:lmft-license",
+   "fee:us-ia:lmft-renewal"
+  ],
+  "id": "route:us-ia:lmft",
+  "kind": "original",
+  "name": "Licensed Marital and Family Therapist (LMFT)",
+  "place": "place:us-ia",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-891-7"
+   },
+   {
+    "source": "source:us-ia:ia-aamft"
+   },
+   {
+    "source": "source:us-ia:ia-5-3"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:amftrb"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ia:lmft-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ia:lmhc",
+  "fees": [
+   "fee:us-ia:lmhc-license",
+   "fee:us-ia:lmhc-renewal"
+  ],
+  "id": "route:us-ia:lmhc",
+  "kind": "original",
+  "name": "Licensed Mental Health Counselor (LMHC)",
+  "place": "place:us-ia",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-891-7"
+   },
+   {
+    "source": "source:us-ia:ia-31-7-2024"
+   },
+   {
+    "source": "source:us-ia:ia-31-3-2024"
+   },
+   {
+    "source": "source:us-ia:ia-5-3"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ia:lmhc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ia:ncmhce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ia:pa",
+  "fees": [
+   "fee:us-ia:pa-application",
+   "fee:us-ia:pa-renewal"
+  ],
+  "id": "route:us-ia:pa",
+  "kind": "original",
+  "name": "Physician Associate (PA) license",
+  "place": "place:us-ia",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-507-14"
+   },
+   {
+    "source": "source:us-ia:ia-780-4"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ia:pa-supervised"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ia:pharmacist",
+  "fees": [
+   "fee:us-ia:pharm-license"
+  ],
+  "id": "route:us-ia:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-ia",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-551-4"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ia:pharm-jurisprudence"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ia:physician",
+  "fees": [
+   "fee:us-ia:md-license"
+  ],
+  "id": "route:us-ia:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-ia",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-653-8"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ia:pgy"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ia:prs",
+  "fees": [
+   "fee:us-ia:prs-application",
+   "fee:us-ia:prs-renewal"
+  ],
+  "id": "route:us-ia:prs",
+  "kind": "original",
+  "name": "Certified Peer Recovery Specialist (PRS)",
+  "place": "place:us-ia",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-ibc-prs-handbook"
+   },
+   {
+    "source": "source:us-ia:ia-ibc-prs-fees"
+   },
+   {
+    "source": "source:us-ia:ia-ipwc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ia:prs-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ia:prs-experience"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ia:prs-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ia:psychologist",
+  "fees": [
+   "fee:us-ia:psy-license",
+   "fee:us-ia:psy-renewal"
+  ],
+  "id": "route:us-ia:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-ia",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-885-2025"
+   },
+   {
+    "source": "source:us-ia:ia-240-2021"
+   },
+   {
+    "source": "source:us-ia:ia-883"
+   },
+   {
+    "source": "source:us-ia:ia-5-16"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ia:psy-experience"
+   }
+  ],
+  "type": "route"
+ }
+]

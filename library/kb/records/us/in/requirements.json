@@ -1,0 +1,207 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-in:aprn-cpa",
+  "kind": "position",
+  "name": "Written collaborative practice agreement",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-cpa-sample"
+   }
+  ],
+  "summary": "Filed with the board; it sets any limits and the practitioner's review of prescribing.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-in:aprn-pharm",
+  "kind": "coursework",
+  "name": "Graduate pharmacology coursework",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-np-guide"
+   }
+  ],
+  "summary": "At least two semester hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-in:cpsp-exam",
+  "kind": "exam",
+  "name": "Pass the proctored CPSP exam",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-cpsp"
+   }
+  ],
+  "summary": "Also given at Ivy Tech campuses.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-in:cpsp-training",
+  "kind": "training_program",
+  "name": "48 hours of state training",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-cpsp"
+   }
+  ],
+  "summary": "Held at Ivy Tech campuses statewide.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-in:hspp-experience",
+  "kind": "supervised_hours",
+  "name": "Two years of health service experience, including 1,600 post-internship hours",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-iu-psych"
+   },
+   {
+    "source": "source:us-in:in-hspp"
+   }
+  ],
+  "summary": "One year in an organized health service program; 900 of the post-internship hours in client contact.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-in:lcac-degree",
+  "kind": "degree",
+  "name": "Master's or doctoral degree with addiction counseling coursework",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-lac-app"
+   }
+  ],
+  "summary": "In addiction counseling or a related field, meeting the board's course list.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-in:lcac-exam",
+  "kind": "exam",
+  "name": "Pass the national clinical addiction exam and the Indiana jurisprudence exam",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-lac-app"
+   }
+  ],
+  "summary": "Board-approved national exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-in:lcac-hours",
+  "kind": "supervised_hours",
+  "name": "Two years of clinical addiction counseling with 200 hours of supervision",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-iu-licensure"
+   }
+  ],
+  "summary": "At least 100 hours individual and 100 group, under an Indiana LCSW, LCAC, health service provider in psychology (HSPP), LMHC, LMFT or psychiatrist.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-in:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "Two years (3,000 hours) of supervised clinical social work after the MSW",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-sw-app"
+   },
+   {
+    "source": "source:us-in:in-lcsw-reqs"
+   }
+  ],
+  "summary": "Over at least 24 months, half in direct client contact, supervised by an LCSW.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-in:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "Two years and 1,000 hours of post-degree client contact with 200 hours of supervision",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-aamft"
+   },
+   {
+    "source": "source:us-in:in-iu-licensure"
+   }
+  ],
+  "summary": "Half the clients in marriage and family therapy; at least 100 supervision hours individual, with a board-approved supervisor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-in:lmhc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-graduate clinical experience with 100 hours of face-to-face supervision",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-lmhc-exp-form"
+   }
+  ],
+  "summary": "Over at least two years, under an LMHC or another approved supervisor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-in:ncmhce",
+  "kind": "exam",
+  "name": "Pass the National Clinical Mental Health Counselor Examination (NCMHCE)",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-lmhc-faq"
+   }
+  ],
+  "summary": "Indiana does not accept the NCE in its place; a state jurisprudence exam is also required.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-in:pa-cpa",
+  "kind": "position",
+  "name": "Collaborative practice agreement with an Indiana physician",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-pa-licensing"
+   }
+  ],
+  "summary": "Required to hold an active license.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-in:pgy",
+  "kind": "position",
+  "name": "Postgraduate training",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-md-licensing"
+   }
+  ],
+  "summary": "Accredited residency training before full licensure.",
+  "type": "requirement"
+ }
+]

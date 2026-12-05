@@ -1,0 +1,207 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ia:cadc-experience",
+  "kind": "supervised_hours",
+  "name": "1,000 hours of supervised experience with 24 college credits (3,000 hours without)",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-ibc-counselor-handbook"
+   }
+  ],
+  "summary": "Within three years, including 500 hours in the four domains and 36 hours of direct supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ia:cadc-training",
+  "kind": "coursework",
+  "name": "150 clock hours of training",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-ibc-counselor-handbook"
+   }
+  ],
+  "summary": "45 in counseling theories, 45 alcohol and drug specific, 6 special populations, 6 ethics, 3 racial and ethnic topics.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ia:icrc-adc",
+  "kind": "exam",
+  "name": "Pass the IC&RC Alcohol and Drug Counselor (ADC) exam",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-ibc-counselor-handbook"
+   }
+  ],
+  "summary": "150 questions; 500 of 800 to pass.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ia:lisw-hours",
+  "kind": "supervised_hours",
+  "name": "4,000 hours of supervised practice over two to six years",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-lisw-guide"
+   }
+  ],
+  "summary": "At least 1,500 hours of direct client contact and 110 hours of face-to-face supervision (60 at most in groups), under an approved plan.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ia:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "Two years and 3,000 hours of supervised practice, 1,500 with clients",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-891-7"
+   },
+   {
+    "source": "source:us-ia:ia-aamft"
+   }
+  ],
+  "summary": "The same supervised clinical experience rule as mental health counselors.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ia:lmhc-hours",
+  "kind": "supervised_hours",
+  "name": "Two years and 3,000 hours of supervised practice, 1,500 with clients",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-891-7"
+   },
+   {
+    "source": "source:us-ia:ia-31-7-2024"
+   }
+  ],
+  "summary": "At least 110 hours of direct supervision, no more than 50 in groups; begins after graduate coursework.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ia:ncmhce",
+  "kind": "exam",
+  "name": "Pass the National Clinical Mental Health Counselor Examination (NCMHCE)",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-31-3-2024"
+   }
+  ],
+  "summary": "The temporary license accepts the NCE or NCMHCE; the full license requires the NCMHCE.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ia:pa-supervised",
+  "kind": "position",
+  "name": "Two years of supervised or collaborative practice",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-780-4"
+   }
+  ],
+  "summary": "Before practicing without physician supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ia:pgy",
+  "kind": "position",
+  "name": "Postgraduate training",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-653-8"
+   }
+  ],
+  "summary": "Accredited residency before permanent licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ia:pharm-jurisprudence",
+  "kind": "exam",
+  "name": "Pass the board-approved jurisprudence exam",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-551-4"
+   }
+  ],
+  "summary": "Iowa's law exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ia:prs-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC peer recovery exam",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-ibc-prs-handbook"
+   }
+  ],
+  "summary": "75 questions in two hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ia:prs-experience",
+  "kind": "supervised_hours",
+  "name": "500 hours of peer work or volunteering with 25 hours of supervision",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-ibc-prs-handbook"
+   }
+  ],
+  "summary": "Within the last three years, in the peer recovery domains.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ia:prs-training",
+  "kind": "training_program",
+  "name": "46 hours of approved training",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-ibc-prs-handbook"
+   }
+  ],
+  "summary": "Peer support specialist training (40) plus ethics (6), or Recovery Coach Academy (30) plus recovery coach ethics (16).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ia:psy-experience",
+  "kind": "supervised_hours",
+  "name": "Supervised professional experience under a licensed psychologist",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-240-2021"
+   },
+   {
+    "source": "source:us-ia:ia-885-2025"
+   }
+  ],
+  "summary": "The 2021 rule set at least 1,500 hours over 10 months or more; the 2025 rule requires 45 hours of individual supervision.",
+  "type": "requirement"
+ }
+]

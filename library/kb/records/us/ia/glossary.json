@@ -1,0 +1,128 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Iowa's title for advanced practice nurses.",
+  "id": "term:us-ia:arnp",
+  "name": "ARNP",
+  "place": "place:us-ia",
+  "refs": [
+   "credential:us-ia:arnp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ia:ia-bon-fees"
+   }
+  ],
+  "stands": "Advanced Registered Nurse Practitioner",
+  "type": "term",
+  "url": "https://dial.iowa.gov/licenses/medical/nursing-professional-midwifery"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Iowa agency that houses the health licensing boards.",
+  "id": "term:us-ia:dial",
+  "name": "DIAL",
+  "place": "place:us-ia",
+  "refs": [
+   "issuer:us-ia:bbs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ia:ia-891-7"
+   }
+  ],
+  "stands": "Department of Inspections, Appeals, and Licensing",
+  "type": "term",
+  "url": "https://dial.iowa.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "IBC credential with IC&RC reciprocity.",
+  "id": "term:us-ia:iadc",
+  "name": "IADC",
+  "place": "place:us-ia",
+  "refs": [
+   "credential:us-ia:cadc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ia:ia-ibc-counselor-handbook"
+   }
+  ],
+  "stands": "International Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://iowabc.org/cadc/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Certifies Iowa addiction counselors and peer recovery specialists.",
+  "id": "term:us-ia:ibc",
+  "name": "IBC",
+  "place": "place:us-ia",
+  "refs": [
+   "issuer:us-ia:ibc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ia:ia-ibc-cadc"
+   }
+  ],
+  "stands": "Iowa Board of Certification",
+  "type": "term",
+  "url": "https://iowabc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Iowa's independent clinical social work license.",
+  "id": "term:us-ia:lisw",
+  "name": "LISW",
+  "place": "place:us-ia",
+  "refs": [
+   "credential:us-ia:lisw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ia:ia-dial-sw"
+   }
+  ],
+  "stands": "Licensed Independent Social Worker",
+  "type": "term",
+  "url": "https://dial.iowa.gov/licenses/other-professional-licensure/social-work"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Iowa's master's-level social work license.",
+  "id": "term:us-ia:lmsw",
+  "name": "LMSW",
+  "place": "place:us-ia",
+  "refs": [
+   "credential:us-ia:lisw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ia:ia-dial-sw"
+   }
+  ],
+  "stands": "Licensed Master Social Worker",
+  "type": "term",
+  "url": "https://dial.iowa.gov/licenses/other-professional-licensure/social-work"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Iowa's IBC peer credential.",
+  "id": "term:us-ia:prs",
+  "name": "PRS",
+  "place": "place:us-ia",
+  "refs": [
+   "credential:us-ia:prs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ia:ia-ibc-prs-handbook"
+   }
+  ],
+  "stands": "Peer Recovery Specialist",
+  "type": "term",
+  "url": "https://iowabc.org/prs/"
+ }
+]

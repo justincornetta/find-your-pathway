@@ -1,0 +1,95 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-in:bhhslb",
+  "kind": "board",
+  "name": "Indiana Behavioral Health and Human Services Licensing Board",
+  "notes": "Licenses social workers, MFTs, mental health counselors and addiction counselors within the Professional Licensing Agency (PLA).",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-839-1-2-5"
+   },
+   {
+    "source": "source:us-in:in-lmhc-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.in.gov/pla/professions/behavioral-health-and-human-services/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-in:dmha",
+  "kind": "agency",
+  "name": "Indiana Division of Mental Health and Addiction (DMHA)",
+  "notes": "Issues the state Certified Peer Support Professional certification and approves addiction credentials for funded programs.",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-cpsp"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.in.gov/fssa/dmha/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-in:medical-board",
+  "kind": "board",
+  "name": "Medical Licensing Board of Indiana",
+  "notes": "Licenses physicians; its Physician Assistant Committee reviews PA applications.",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-md-licensing"
+   },
+   {
+    "source": "source:us-in:in-pa-licensing"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.in.gov/pla/professions/physicians-home/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-in:nursing-board",
+  "kind": "board",
+  "name": "Indiana State Board of Nursing",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-aprn-rx-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.in.gov/pla/professions/nursing-home"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-in:pharmacy-board",
+  "kind": "board",
+  "name": "Indiana Board of Pharmacy",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-pharm-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.in.gov/pla/professions/pharmacy-home"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-in:psychology-board",
+  "kind": "board",
+  "name": "Indiana State Psychology Board",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-psy-licensing"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.in.gov/pla/professions/psychology-home/"
+ }
+]

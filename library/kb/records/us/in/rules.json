@@ -1,0 +1,59 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "IC 35-48-2-4; IC 35-48-4-7",
+  "id": "rule:us-in:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-in",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-in:in-psilocybin-summary"
+   },
+   {
+    "source": "source:us-in:in-ic-12-21-9"
+   },
+   {
+    "source": "source:us-in:in-axios-2026"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Indiana lists psilocybin and psilocyn in Schedule I (IC 35-48-2-4). Possessing them is a Class A misdemeanor under IC 35-48-4-7, raised to a Level 6 felony with an enhancing circumstance, and growing mushrooms can be charged as dealing. Since 2024 a state fund has paid for psilocybin research (later ibogaine too), but use outside approved research remains illegal. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "IC 12-21-9 (House Enrolled Act 1259, 2024)",
+  "id": "rule:us-in:psilocybin-research-fund",
+  "kind": "statute",
+  "name": "Therapeutic psilocybin and ibogaine research fund",
+  "place": "place:us-in",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-in:in-ic-12-21-9"
+   },
+   {
+    "source": "source:us-in:in-axios-2026"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "ibogaine"
+  ],
+  "summary": "Created in 2024 and expanded to ibogaine, the fund gives Indiana research institutions money to study psilocybin for mental health and other conditions, with trials that include veterans and first responders. It does not allow use outside research.",
+  "type": "rule"
+ }
+]

@@ -1,0 +1,280 @@
+[
+ {
+  "amount": 81,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ia:arnp",
+  "id": "fee:us-ia:arnp-license",
+  "name": "ARNP license (initial or renewal)",
+  "notes": "Covers any licensure period up to three years.",
+  "per": "once",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-617-2"
+   },
+   {
+    "source": "source:us-ia:ia-bon-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 123,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ia:lisw",
+  "id": "fee:us-ia:lisw-application",
+  "name": "Social work license application",
+  "per": "once",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-dial-sw"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 144,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ia:lisw",
+  "id": "fee:us-ia:lisw-renewal",
+  "name": "LISW renewal",
+  "per": "period",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-sw-regan"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ia:lmft",
+  "id": "fee:us-ia:lmft-license",
+  "name": "Marital and family therapist license",
+  "per": "once",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-5-3"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ia:lmft",
+  "id": "fee:us-ia:lmft-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-5-3"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ia:lmhc",
+  "id": "fee:us-ia:lmhc-license",
+  "name": "Mental health counselor license",
+  "notes": "The temporary license is also $120.",
+  "per": "once",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-5-3"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ia:lmhc",
+  "id": "fee:us-ia:lmhc-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-5-3"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 450,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ia:physician",
+  "id": "fee:us-ia:md-license",
+  "name": "Permanent physician licensure",
+  "notes": "Plus $45 for the fingerprint background check (2025 rule).",
+  "per": "once",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-653-8"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ia:pa",
+  "id": "fee:us-ia:pa-application",
+  "name": "PA license application",
+  "per": "once",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-507-14"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ia:pa",
+  "id": "fee:us-ia:pa-renewal",
+  "name": "PA renewal",
+  "per": "period",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-507-14"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 180,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ia:pharmacist",
+  "id": "fee:us-ia:pharm-license",
+  "name": "Pharmacist license",
+  "notes": "Expires June 30 two years after issue.",
+  "per": "once",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-551-4"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 165,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ia:prs",
+  "id": "fee:us-ia:prs-application",
+  "name": "Application review, exam and two years of certification",
+  "notes": "A retest is $105.",
+  "per": "once",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-ibc-prs-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ia:prs",
+  "id": "fee:us-ia:prs-renewal",
+  "name": "Recertification (two years)",
+  "per": "period",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-ibc-prs-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ia:psychologist",
+  "id": "fee:us-ia:psy-license",
+  "name": "Psychology license",
+  "per": "once",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-5-16"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 170,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ia:psychologist",
+  "id": "fee:us-ia:psy-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-5-16"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

@@ -368,6 +368,24 @@
   "type": "fee"
  },
  {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:pharmacist",
+  "id": "fee:us-il:pharm-renewal",
+  "name": "Pharmacist renewal",
+  "per": "year",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1330-200"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 50,
   "audience": "everyone",
   "checked": "2026-12-04",

@@ -1,0 +1,218 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Indiana's state peer certification.",
+  "id": "term:us-in:cpsp",
+  "name": "CPSP",
+  "place": "place:us-in",
+  "refs": [
+   "credential:us-in:cpsp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-in:in-cpsp"
+   }
+  ],
+  "stands": "Certified Peer Support Professional",
+  "type": "term",
+  "url": "https://secure.in.gov/fssa/dmha/Recovery/peer-support"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Indiana's behavioral health agency.",
+  "id": "term:us-in:dmha",
+  "name": "DMHA",
+  "place": "place:us-in",
+  "refs": [
+   "issuer:us-in:dmha"
+  ],
+  "sources": [
+   {
+    "source": "source:us-in:in-cpsp"
+   }
+  ],
+  "stands": "Division of Mental Health and Addiction",
+  "type": "term",
+  "url": "https://www.in.gov/fssa/dmha/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Indiana endorsement needed for independent clinical psychology practice.",
+  "id": "term:us-in:hspp",
+  "name": "HSPP",
+  "place": "place:us-in",
+  "refs": [
+   "credential:us-in:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-in:in-psy-licensing"
+   }
+  ],
+  "stands": "Health service provider in psychology",
+  "type": "term",
+  "url": "https://www.in.gov/pla/files/HSPP-info-2017.pdf"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Indiana's administrative rules.",
+  "id": "term:us-in:iac",
+  "name": "IAC",
+  "place": "place:us-in",
+  "refs": [
+   "credential:us-in:lmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-in:in-lmhc-app"
+   }
+  ],
+  "stands": "Indiana Administrative Code",
+  "type": "term",
+  "url": "https://iar.iga.in.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Indiana's statutes.",
+  "id": "term:us-in:ic",
+  "name": "IC",
+  "place": "place:us-in",
+  "refs": [
+   "rule:us-in:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:us-in:in-psilocybin-summary"
+   }
+  ],
+  "stands": "Indiana Code",
+  "type": "term",
+  "url": "https://iga.in.gov/laws"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Issues Indiana's peer recovery coach and addiction counselor certifications.",
+  "id": "term:us-in:icaada",
+  "name": "ICAADA",
+  "place": "place:us-in",
+  "refs": [
+   "credential:us-in:cpsp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-in:in-cpsp"
+   }
+  ],
+  "stands": "Indiana Counselors Association on Alcohol and Drug Abuse",
+  "type": "term",
+  "url": "https://icaada.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Indiana's bachelor's-level addiction counselor license.",
+  "id": "term:us-in:lac",
+  "name": "LAC",
+  "place": "place:us-in",
+  "refs": [
+   "credential:us-in:lcac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-in:in-lac-app"
+   }
+  ],
+  "stands": "Licensed Addiction Counselor",
+  "type": "term",
+  "url": "https://www.in.gov/pla/professions/behavioral-health-and-human-services/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Indiana's master's-level addiction counselor license.",
+  "id": "term:us-in:lcac",
+  "name": "LCAC",
+  "place": "place:us-in",
+  "refs": [
+   "credential:us-in:lcac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-in:in-lac-app"
+   }
+  ],
+  "stands": "Licensed Clinical Addiction Counselor",
+  "type": "term",
+  "url": "https://www.in.gov/pla/professions/behavioral-health-and-human-services/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Indiana's associate MFT license.",
+  "id": "term:us-in:lmfta",
+  "name": "LMFTA",
+  "place": "place:us-in",
+  "refs": [
+   "credential:us-in:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-in:in-aamft"
+   }
+  ],
+  "stands": "Licensed Marriage and Family Therapist Associate",
+  "type": "term",
+  "url": "https://www.in.gov/pla/professions/behavioral-health-and-human-services/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Indiana's associate counselor license.",
+  "id": "term:us-in:lmhca",
+  "name": "LMHCA",
+  "place": "place:us-in",
+  "refs": [
+   "credential:us-in:lmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-in:in-lmhc-app"
+   }
+  ],
+  "stands": "Licensed Mental Health Counselor Associate",
+  "type": "term",
+  "url": "https://www.in.gov/pla/professions/behavioral-health-and-human-services/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Indiana's master's-level social work license.",
+  "id": "term:us-in:lsw",
+  "name": "LSW",
+  "place": "place:us-in",
+  "refs": [
+   "credential:us-in:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-in:in-sw-app"
+   }
+  ],
+  "stands": "Licensed Social Worker",
+  "type": "term",
+  "url": "https://www.in.gov/pla/professions/behavioral-health-and-human-services/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Indiana agency that houses most licensing boards.",
+  "id": "term:us-in:pla",
+  "name": "PLA",
+  "place": "place:us-in",
+  "refs": [
+   "issuer:us-in:bhhslb"
+  ],
+  "sources": [
+   {
+    "source": "source:us-in:in-839-1-2-5"
+   }
+  ],
+  "stands": "Professional Licensing Agency",
+  "type": "term",
+  "url": "https://www.in.gov/pla"
+ }
+]

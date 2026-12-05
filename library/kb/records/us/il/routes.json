@@ -283,7 +283,8 @@
   "checked": "2026-12-04",
   "credential": "credential:us-il:pharmacist",
   "fees": [
-   "fee:us-il:pharm-application"
+   "fee:us-il:pharm-application",
+   "fee:us-il:pharm-renewal"
   ],
   "id": "route:us-il:pharmacist",
   "kind": "original",

@@ -1,0 +1,23 @@
+[
+ {
+  "about": [
+   "credential:us-ia:cadc"
+  ],
+  "askOf": "issuer:us-ia:ibc",
+  "checked": "2026-12-04",
+  "id": "question:us-ia:cadc-fees",
+  "name": "What does the Certified Alcohol and Drug Counselor (CADC) cost to apply for and renew?",
+  "notes": "IBC's CADC page links a fee schedule document that returns 404 (checked in a browser, Dec 2026), the online payment page lists no amounts, and the May 2026 handbook gives none. Ask IBC, (515) 965-5509.",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-ibc-counselor-handbook"
+   },
+   {
+    "source": "source:us-ia:ia-ibc-cadc"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]
