@@ -1,0 +1,106 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-md:bopc",
+  "kind": "board",
+  "name": "Maryland Board of Professional Counselors and Therapists",
+  "notes": "Licenses professional counselors, marriage and family therapists, addiction counselors, art therapists and behavior analysts.",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-lcpc-app"
+   },
+   {
+    "source": "source:us-md:md-bopc-renewal"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://health.maryland.gov/bopc"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-md:mabpcb",
+  "kind": "certifying_body",
+  "name": "Maryland Addiction and Behavioral-health Professionals Certification Board (MABPCB)",
+  "notes": "IC&RC member board that issues Maryland's peer recovery specialist credential.",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-cprs"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.mabpcb.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-md:medical-board",
+  "kind": "board",
+  "name": "Maryland Board of Physicians",
+  "notes": "Licenses physicians and physician assistants.",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-10-32-01-12"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.mbp.state.md.us"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-md:nursing-board",
+  "kind": "board",
+  "name": "Maryland Board of Nursing (MBON)",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-mbon-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://health.maryland.gov/mbon"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-md:pharmacy-board",
+  "kind": "board",
+  "name": "Maryland Board of Pharmacy",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-10-34-09"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://health.maryland.gov/pharmacy"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-md:psychology-board",
+  "kind": "board",
+  "name": "Maryland Board of Examiners of Psychologists",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-10-36-06-02"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://health.maryland.gov/psych"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-md:sw-board",
+  "kind": "board",
+  "name": "Maryland Board of Social Work Examiners",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-10-42-05-02"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://health.maryland.gov/bswe"
+ }
+]

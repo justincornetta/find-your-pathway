@@ -1,0 +1,63 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Md. Code, Criminal Law §5-402(a)(3); §5-601",
+  "id": "rule:us-md:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-md",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:md-psilocybin-summary"
+   },
+   {
+    "source": "source:us-md:md-cr-5-601"
+   },
+   {
+    "source": "source:us-md:md-ch207-2026"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I in Maryland, which adopts the federal Schedule I designations, and possessing them is a misdemeanor: up to 1 year or a $5,000 fine for a first conviction, up to 18 months for a second or third. Maryland has no psilocybin program or decriminalization; a legislative task force studying access to natural psychedelics runs through 2027 but changes no penalty. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Chapters 792 and 793 of 2024; Chapter 207 of 2026 (HB 427)",
+  "id": "rule:us-md:natural-psychedelics-task-force",
+  "kind": "statute",
+  "name": "Task Force on Responsible Use of Natural Psychedelic Substances",
+  "place": "place:us-md",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-md:md-ch207-2026"
+   },
+   {
+    "source": "source:us-md:md-hb427-fn"
+   },
+   {
+    "source": "source:us-md:md-mca-taskforce"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Created in 2024 and staffed by the Maryland Cannabis Administration, the task force studies naturally derived psilocybin, psilocin, DMT and mescaline (not peyote) and recommends how Maryland could provide broad, equitable access. Chapter 207 of 2026, effective July 1, 2026, extends it to December 31, 2027 and adds members. It changes no penalties.",
+  "type": "rule"
+ }
+]

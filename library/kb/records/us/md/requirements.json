@@ -1,0 +1,193 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-md:cprs-hours",
+  "kind": "supervised_hours",
+  "name": "500 hours of supervised peer work with 30 hours of supervision",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-cprs"
+   }
+  ],
+  "summary": "Paid or volunteer, within two years, supervised by a Registered Peer Supervisor (RPS).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-md:cprs-training",
+  "kind": "training_program",
+  "name": "50 hours of approved peer training",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-cprs"
+   }
+  ],
+  "summary": "10 each in advocacy, mentoring and education, and recovery and wellness, 16 in ethical responsibility and 4 in harm reduction, completed within 10 years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-md:crnp-mentor",
+  "kind": "position",
+  "name": "Declare an 18-month mentorship",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-aanp-np"
+   }
+  ],
+  "summary": "With a certified NP or physician.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-md:lcadc-degree",
+  "kind": "degree",
+  "name": "Master's degree of at least 60 semester credits",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-lcadc-app"
+   }
+  ],
+  "summary": "From a regionally accredited school.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-md:lcadc-hours",
+  "kind": "supervised_hours",
+  "name": "2,000 hours over two years of supervised alcohol and drug counseling",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-lcadc-app"
+   }
+  ],
+  "summary": "Including 1,500 hours of face-to-face client contact and 100 hours of face-to-face supervision (50 individual), earned in Maryland after the master's degree.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-md:lcadc-mac",
+  "kind": "exam",
+  "name": "Pass the NAADAC Master Addiction Counselor (MAC) exam and the Maryland Law Assessment",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-lcadc-app"
+   }
+  ],
+  "summary": "The law assessment certificate is valid for one year.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-md:lcmft-hours",
+  "kind": "supervised_hours",
+  "name": "2,000 hours over two years of supervised MFT experience after the master's degree",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-lcmft-req"
+   }
+  ],
+  "summary": "Under an approved MFT supervisor, with 100 hours of face-to-face supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-md:lcpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours over three years of supervised clinical experience",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-lcpc-app"
+   },
+   {
+    "source": "source:us-md:md-lcpc-supervision"
+   }
+  ],
+  "summary": "At least 2,000 hours and two years after the master's degree, with 100 hours of face-to-face supervision (at least 50 individual); up to 1,000 practicum and internship hours count.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-md:lcswc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours over at least two years (104 weeks) of supervised clinical social work",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-sw-paper-app"
+   },
+   {
+    "source": "source:us-md:md-sw-svf"
+   }
+  ],
+  "summary": "Half in face-to-face client contact, with 100 hours of face-to-face supervision from a board-approved clinical supervisor under a written contract.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-md:md-mla",
+  "kind": "exam",
+  "name": "Complete the Maryland Law Assessment",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-lcpc-app"
+   }
+  ],
+  "summary": "A no-fail, 36-question assessment of Maryland law and ethics.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-md:pgy",
+  "kind": "position",
+  "name": "Postgraduate training",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-mbp-physician"
+   }
+  ],
+  "summary": "Accredited residency training before full licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-md:psy-experience",
+  "kind": "supervised_hours",
+  "name": "3,250 hours (two years) of supervised professional experience",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-10-36-01-04"
+   },
+   {
+    "source": "source:us-md:md-psych-geninfo"
+   }
+  ],
+  "summary": "At least 75% supervised by a psychologist; a 1,750-hour internship counts, and up to 1,500 hours may be postdoctoral.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-md:psy-jurisprudence",
+  "kind": "exam",
+  "name": "Pass the Maryland jurisprudence exam",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-psych-geninfo"
+   }
+  ],
+  "summary": "Passing score 75%.",
+  "type": "requirement"
+ }
+]

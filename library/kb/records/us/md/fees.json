@@ -1,0 +1,461 @@
+[
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:cprs",
+  "id": "fee:us-md:cprs-application",
+  "name": "Application and exam",
+  "notes": "Some providers, such as the University of Maryland Training Center, offer the training free.",
+  "per": "once",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-cprs-copeland"
+   },
+   {
+    "source": "source:us-md:md-umd-prs-training"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:cprs",
+  "id": "fee:us-md:cprs-renewal",
+  "name": "Recertification (every two years)",
+  "notes": "Plus 20 approved training hours, 6 in ethics.",
+  "per": "period",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-cprs"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:crnp",
+  "id": "fee:us-md:crnp-cert",
+  "name": "Initial advanced practice certification",
+  "notes": "Each additional certification is $25.",
+  "per": "once",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-10-27-01-02"
+   },
+   {
+    "source": "source:us-md:md-mbon-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 216,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:crnp",
+  "id": "fee:us-md:crnp-renewal",
+  "name": "Biennial NP renewal (with the RN license)",
+  "notes": "The board's total, including the RN renewal, $10 for the certification, a $15 preceptorship surcharge and the $26 Maryland Health Care Commission fee.",
+  "per": "period",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-mbon-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:lcadc",
+  "id": "fee:us-md:lcadc-application",
+  "name": "LCADC application",
+  "per": "once",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-lcadc-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 275,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:lcadc",
+  "id": "fee:us-md:lcadc-renewal",
+  "name": "Biennial renewal",
+  "notes": "Plus a $26 Maryland Health Care Commission fee.",
+  "per": "period",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-bopc-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:lcmft",
+  "id": "fee:us-md:lcmft-application",
+  "name": "LCMFT application",
+  "notes": "From the out-of-state application form.",
+  "per": "once",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-lcmft-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 275,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:lcmft",
+  "id": "fee:us-md:lcmft-renewal",
+  "name": "Biennial renewal",
+  "notes": "Plus a $26 Maryland Health Care Commission fee.",
+  "per": "period",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-bopc-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:lcpc",
+  "id": "fee:us-md:lcpc-application",
+  "name": "LCPC application",
+  "per": "once",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-lcpc-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:lcpc",
+  "id": "fee:us-md:lcpc-license",
+  "name": "License fee (due once eligible)",
+  "per": "once",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-lcpc-app"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 275,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:lcpc",
+  "id": "fee:us-md:lcpc-renewal",
+  "name": "Biennial renewal",
+  "notes": "Plus a $26 Maryland Health Care Commission fee.",
+  "per": "period",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-bopc-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:lcsw-c",
+  "id": "fee:us-md:lcswc-application",
+  "name": "Application processing",
+  "per": "once",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-10-42-05-02"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:lcsw-c",
+  "id": "fee:us-md:lcswc-license",
+  "name": "Initial license",
+  "per": "once",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-10-42-05-02"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:lcsw-c",
+  "id": "fee:us-md:lcswc-renewal",
+  "name": "Renewal (certified-clinical level)",
+  "notes": "Plus a $26 Maryland Health Care Commission fee.",
+  "per": "period",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-10-42-05-02"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 310,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:physician",
+  "id": "fee:us-md:md-application",
+  "name": "Application processing",
+  "per": "once",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-mbp-physician"
+   },
+   {
+    "source": "source:us-md:md-10-32-01-12"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 20,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:physician",
+  "id": "fee:us-md:md-license",
+  "name": "Prorated license fee",
+  "notes": "$20 a month to the license expiration, capped at $480.",
+  "per": "once",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-mbp-physician"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 486,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:physician",
+  "id": "fee:us-md:md-renewal",
+  "name": "Biennial renewal",
+  "notes": "Includes a $50 rehabilitation and peer review fee; plus the $26 Maryland Health Care Commission fee.",
+  "per": "period",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-10-32-01-12"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 310,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:pa",
+  "id": "fee:us-md:pa-application",
+  "name": "Initial application",
+  "notes": "Plus $10 a month to the license expiration.",
+  "per": "once",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-10-32-03-17"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 360,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:pa",
+  "id": "fee:us-md:pa-renewal",
+  "name": "License renewal",
+  "per": "period",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-10-32-03-17"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:pharmacist",
+  "id": "fee:us-md:pharm-exam",
+  "name": "Pharmacist examination fee (board)",
+  "notes": "$300 by reciprocity.",
+  "per": "once",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-10-34-09"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 225,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:pharmacist",
+  "id": "fee:us-md:pharm-renewal",
+  "name": "Pharmacist renewal",
+  "per": "period",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-10-34-09"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:psychologist",
+  "id": "fee:us-md:psy-application",
+  "name": "Licensure application",
+  "per": "once",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-10-36-06-02"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:psychologist",
+  "id": "fee:us-md:psy-renewal",
+  "name": "Biennial renewal",
+  "notes": "Plus a $26 Maryland Health Care Commission fee.",
+  "per": "period",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-10-36-06-02"
+   },
+   {
+    "source": "source:us-md:md-psych-geninfo"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-md:psychologist",
+  "id": "fee:us-md:psy-state-exam",
+  "name": "State (jurisprudence) exam",
+  "notes": "The board lists the national exam at $650.",
+  "per": "attempt",
+  "place": "place:us-md",
+  "sources": [
+   {
+    "source": "source:us-md:md-10-36-06-02"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ }
+]
