@@ -1,0 +1,274 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:abec-jurisprudence",
+  "kind": "exam",
+  "name": "Pass the Arkansas Jurisprudence Exam",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "summary": "Given through NBCC for counselor and MFT applicants unless an exemption applies.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:aprn-license",
+  "kind": "application",
+  "name": "Arkansas APRN license",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:asbn-aprn-checklist"
+   }
+  ],
+  "summary": "Requires an Arkansas or multistate RN license, a graduate APRN program and national certification.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:ar-pharm-jurisprudence",
+  "kind": "exam",
+  "name": "Pass the Arkansas jurisprudence exam",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:asbp-foreign"
+   }
+  ],
+  "summary": "Taken with the NAPLEX.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:cpa-qa",
+  "kind": "application",
+  "name": "Collaborative practice agreement and quality assurance plan",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:asbn-aprn-checklist"
+   }
+  ],
+  "summary": "The agreement must be with a physician licensed by the Arkansas State Medical Board whose training fits the APRN's specialty.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:cprs-exam",
+  "kind": "exam",
+  "name": "Pass the Peer Recovery Specialist credentialing exam",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:dhs-peer-certified"
+   }
+  ],
+  "summary": "Given through the DHS-approved certifying entity.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:cprs-pit",
+  "kind": "supervised_hours",
+  "name": "Peer-in-training requirements",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:dhs-peer-certified"
+   }
+  ],
+  "summary": "Includes 16 more education hours and 25 hours of domain-specific peer supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:cprs-training",
+  "kind": "training_program",
+  "name": "Complete the DHS core peer training",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:dhs-peer-certified"
+   }
+  ],
+  "summary": "Apply to the Arkansas Peer Specialist Program for the core training.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:full-independent-practice",
+  "kind": "application",
+  "name": "Full independent practice authority after 6,240 hours",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:fipcc"
+   },
+   {
+    "source": "source:us-ar:fipcc-rule"
+   }
+  ],
+  "summary": "Approved by the Full Independent Practice Credentialing Committee; removes the collaborative practice agreement.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:lac",
+  "kind": "holds_credential",
+  "name": "Hold a Licensed Associate Counselor (LAC) license",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "summary": "Supervised hours are gained as an associate under a board-approved supervision plan.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:ladac-education",
+  "kind": "coursework",
+  "name": "270 clock hours of approved alcohol and drug counseling education",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:aca-17-27-408"
+   }
+  ],
+  "summary": "Education must relate directly to alcoholism or drug abuse counseling.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:ladac-exam",
+  "kind": "exam",
+  "name": "Pass a national written exam the board prescribes",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:aca-17-27-408"
+   }
+  ],
+  "summary": "Plus three references and a signed ethics agreement.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:ladac-experience",
+  "kind": "supervised_hours",
+  "name": "Three years or 6,000 hours of supervised experience",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:aca-17-27-408"
+   }
+  ],
+  "summary": "Approved and documented by a registered clinical supervisor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:lamft",
+  "kind": "holds_credential",
+  "name": "Hold a Licensed Associate Marriage and Family Therapist (LAMFT) license",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "summary": "Supervised hours are gained as an associate.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:lcsw-supervision",
+  "kind": "supervised_hours",
+  "name": "24 months and 4,000 hours in a clinical LMSW position under LCSW supervision",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:swlb-checklist"
+   }
+  ],
+  "summary": "Includes 100 hours of direct supervision, following a supervision plan filed with the board. Supervisors must have held the LCSW for at least three years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 client contact hours, 1,000 relational, with 175 hours of supervision",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "summary": "At least 2,000 direct hours, 1,000 of them in family, relational or group therapy, with the same supervision ratio as counselors.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 client contact hours with 175 hours of supervision",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "summary": "At least 2,000 direct client contact hours. Supervision runs one hour per 10 client hours for the first 500 direct hours, then one per 20; group supervision can be at most half.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:pharm-intern-hours",
+  "kind": "supervised_hours",
+  "name": "2,000 hours of internship training",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:asbp-intern"
+   }
+  ],
+  "summary": "Interns must be licensed by the board before any hours count.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:postgrad-1-year",
+  "kind": "position",
+  "name": "One year of U.S. internship or residency",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:asmb-faq"
+   }
+  ],
+  "summary": "The minimum for U.S. graduates.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:psy-experience",
+  "kind": "supervised_hours",
+  "name": "Two years of qualifying experience, at least one postdoctoral",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:aca-17-97-302"
+   },
+   {
+    "source": "source:us-ar:psych-applicants"
+   }
+  ],
+  "summary": "Postdoctoral work is done on a provisional license, which can last up to 18 months.",
+  "type": "requirement"
+ }
+]

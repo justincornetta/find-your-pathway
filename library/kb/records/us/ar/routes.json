@@ -1,0 +1,340 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ar:aprn-prescriptive",
+  "id": "route:us-ar:aprn-prescriptive",
+  "kind": "original",
+  "name": "APRN prescriptive authority",
+  "place": "place:us-ar",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-ar:asbn-aprn"
+   },
+   {
+    "source": "source:us-ar:asbn-aprn-checklist"
+   },
+   {
+    "source": "source:us-ar:fipcc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ar:aprn-license"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ar:cpa-qa"
+   },
+   {
+    "optional": true,
+    "order": 5,
+    "requirement": "requirement:us-ar:full-independent-practice"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ar:cprs",
+  "id": "route:us-ar:cprs",
+  "kind": "original",
+  "name": "Core Peer Recovery Specialist (CPRS)",
+  "place": "place:us-ar",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-ar:dhs-peer-certified"
+   },
+   {
+    "source": "source:us-ar:dhs-peer-naadac"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ar:cprs-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ar:cprs-pit"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ar:cprs-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ar:ladac",
+  "fees": [
+   "fee:us-ar:ladac-new",
+   "fee:us-ar:ladac-renewal"
+  ],
+  "id": "route:us-ar:ladac",
+  "kind": "original",
+  "name": "Licensed Alcoholism and Drug Abuse Counselor (LADAC)",
+  "place": "place:us-ar",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-ar:aca-17-27-408"
+   },
+   {
+    "source": "source:us-ar:sbeadac-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ar:ladac-education"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ar:ladac-experience"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ar:ladac-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ar:lcsw",
+  "id": "route:us-ar:lcsw",
+  "kind": "original",
+  "name": "Licensed Certified Social Worker (LCSW)",
+  "place": "place:us-ar",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-ar:swlb-checklist"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ar:lcsw-supervision"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ar:lmft",
+  "fees": [
+   "fee:us-ar:lmft-application",
+   "fee:us-ar:lmft-license",
+   "fee:us-ar:lmft-renewal"
+  ],
+  "id": "route:us-ar:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-ar",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ar:lamft"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ar:lmft-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:amftrb"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-ar:abec-jurisprudence"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ar:lpc",
+  "fees": [
+   "fee:us-ar:lpc-application",
+   "fee:us-ar:lpc-license",
+   "fee:us-ar:lpc-renewal"
+  ],
+  "id": "route:us-ar:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-ar",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ar:lac"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ar:lpc-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:nce"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-ar:abec-jurisprudence"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ar:pharmacist",
+  "id": "route:us-ar:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-ar",
+  "role": "role:world:psychiatric-pharmacist",
+  "sources": [
+   {
+    "source": "source:us-ar:asbp-intern"
+   },
+   {
+    "source": "source:us-ar:asbp-foreign"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ar:pharm-intern-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ar:ar-pharm-jurisprudence"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ar:physician",
+  "id": "route:us-ar:physician",
+  "kind": "original",
+  "name": "Physician license",
+  "place": "place:us-ar",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-ar:asmb-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ar:postgrad-1-year"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ar:psychologist",
+  "fees": [
+   "fee:us-ar:psy-eppp-registration",
+   "fee:us-ar:psy-provisional"
+  ],
+  "id": "route:us-ar:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-ar",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-ar:psych-applicants"
+   },
+   {
+    "source": "source:us-ar:aca-17-97-302"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ar:psy-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ }
+]

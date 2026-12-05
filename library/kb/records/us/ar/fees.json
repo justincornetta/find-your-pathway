@@ -1,0 +1,189 @@
+[
+ {
+  "amount": 265,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:ladac",
+  "id": "fee:us-ar:ladac-new",
+  "name": "LADAC new licensure fee",
+  "notes": "LAADAC is $215.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:sbeadac-faq"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:ladac",
+  "id": "fee:us-ar:ladac-renewal",
+  "name": "LADAC renewal",
+  "notes": "LAADAC renewal is $200.",
+  "per": "period",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:sbeadac-faq"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:lmft",
+  "id": "fee:us-ar:lmft-application",
+  "name": "LMFT initial application",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:lmft",
+  "id": "fee:us-ar:lmft-license",
+  "name": "LMFT license fee",
+  "notes": "LAMFT is $200.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:lmft",
+  "id": "fee:us-ar:lmft-renewal",
+  "name": "LMFT biennial renewal",
+  "per": "period",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:lpc",
+  "id": "fee:us-ar:lpc-application",
+  "name": "LPC initial application",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:lpc",
+  "id": "fee:us-ar:lpc-license",
+  "name": "LPC license fee",
+  "notes": "Associate licenses (LAC, LAMFT) are $200; a dual LPC and LMFT license is $400.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:lpc",
+  "id": "fee:us-ar:lpc-renewal",
+  "name": "LPC biennial renewal",
+  "notes": "Licenses expire May 31 of the renewal year; late renewal is $100 a month.",
+  "per": "period",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:psychologist",
+  "id": "fee:us-ar:psy-eppp-registration",
+  "name": "EPPP registration (board administrative cost)",
+  "notes": "ASPPB's own exam fee is separate.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:psych-applicants"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:psychologist",
+  "id": "fee:us-ar:psy-provisional",
+  "name": "Provisional license",
+  "notes": "$100 per six months, up to 18 months.",
+  "per": "period",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:psych-applicants"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]
