@@ -1,0 +1,384 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ga:aprn",
+  "id": "route:us-ga:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-ga",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-410-11-14"
+   },
+   {
+    "source": "source:us-ga:ga-aprn-summary"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ga:nurse-protocol"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ga:cadc-ii",
+  "fees": [
+   "fee:us-ga:cadc-ii-application",
+   "fee:us-ga:cadc-ii-exam"
+  ],
+  "id": "route:us-ga:cadc-ii",
+  "kind": "original",
+  "name": "Certified Alcohol and Drug Counselor II (CADC-II)",
+  "place": "place:us-ga",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-cadc-secondary"
+   },
+   {
+    "source": "source:us-ga:ga-cacj-practitioners"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-ga:cadc-ii-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ga:cadc-ii-education"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ga:cadc-ii-experience"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ga:icrc-adc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ga:cps-mh",
+  "fees": [
+   "fee:us-ga:cps-application-fee",
+   "fee:us-ga:cps-training-fee"
+  ],
+  "id": "route:us-ga:cps-mh",
+  "kind": "original",
+  "name": "Certified Peer Specialist - Mental Health (CPS-MH)",
+  "place": "place:us-ga",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-dbhdd-cps"
+   },
+   {
+    "source": "source:us-ga:ga-cps-application"
+   },
+   {
+    "source": "source:us-ga:ga-cps-copeland"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ga:cps-application"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ga:cps-training"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ga:cps-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ga:lcsw",
+  "id": "route:us-ga:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-ga",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-135-5-04"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ga:lcsw-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ga:lmft",
+  "id": "route:us-ga:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-ga",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-135-5-06"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ga:lmft-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ga:lpc",
+  "fees": [
+   "fee:us-ga:apc-application",
+   "fee:us-ga:lpc-application"
+  ],
+  "id": "route:us-ga:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-ga",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-135-5-02"
+   },
+   {
+    "source": "source:us-ga:ga-135-3-03"
+   },
+   {
+    "source": "source:us-ga:ga-nbcc-supplement"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ga:apc"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:nce"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ga:lpc-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ga:pa",
+  "fees": [
+   "fee:us-ga:pa-application",
+   "fee:us-ga:pa-renewal"
+  ],
+  "id": "route:us-ga:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-ga",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-43-34-103"
+   },
+   {
+    "source": "source:us-ga:ga-pa-faq"
+   },
+   {
+    "source": "source:us-ga:ga-gcmb-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ga:pa-job-description"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ga:pharmacist",
+  "fees": [
+   "fee:us-ga:pharm-intern-license",
+   "fee:us-ga:pharm-application",
+   "fee:us-ga:pharm-renewal"
+  ],
+  "id": "route:us-ga:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-ga",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-pharmacy-faq"
+   },
+   {
+    "source": "source:us-ga:ga-pharmacist-app"
+   },
+   {
+    "source": "source:us-ga:ga-pharmacy-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ga:pharm-intern"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ga:physician",
+  "fees": [
+   "fee:us-ga:md-application",
+   "fee:us-ga:md-renewal"
+  ],
+  "id": "route:us-ga:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-ga",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-physician"
+   },
+   {
+    "source": "source:us-ga:ga-360-2-01"
+   },
+   {
+    "source": "source:us-ga:ga-gcmb-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ga:pgy1"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ga:psychologist",
+  "id": "route:us-ga:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-ga",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-510-2"
+   },
+   {
+    "source": "source:us-ga:ga-psych-instructions"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ga:psy-pdswe"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ga:ga-psych-jurisprudence"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-ga:ga-psych-oral"
+   }
+  ],
+  "type": "route"
+ }
+]

@@ -1,0 +1,246 @@
+[
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:lpc",
+  "id": "fee:us-ga:apc-application",
+  "name": "APC application",
+  "notes": "From a secondary source; confirm on the board's fee schedule.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-counseling-fees-secondary"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:cadc-ii",
+  "id": "fee:us-ga:cadc-ii-application",
+  "name": "CADC-II application",
+  "notes": "From a secondary source.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-cadc-secondary"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 180,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:cadc-ii",
+  "id": "fee:us-ga:cadc-ii-exam",
+  "name": "IC&RC ADC exam registration",
+  "notes": "From a secondary source.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-cadc-secondary"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 20,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:cps-mh",
+  "id": "fee:us-ga:cps-application-fee",
+  "name": "CPS-MH application fee",
+  "notes": "From a secondary source.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-cps-copeland"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:cps-mh",
+  "id": "fee:us-ga:cps-training-fee",
+  "name": "CPS-MH training",
+  "notes": "From a secondary source.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-cps-copeland"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:lpc",
+  "id": "fee:us-ga:lpc-application",
+  "name": "LPC application",
+  "notes": "From a secondary source; confirm on the board's fee schedule.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-counseling-fees-secondary"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:physician",
+  "id": "fee:us-ga:md-application",
+  "name": "Physician initial application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-gcmb-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 230,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:physician",
+  "id": "fee:us-ga:md-renewal",
+  "name": "Physician renewal",
+  "per": "period",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-gcmb-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:pa",
+  "id": "fee:us-ga:pa-application",
+  "name": "PA initial application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-gcmb-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 105,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:pa",
+  "id": "fee:us-ga:pa-renewal",
+  "name": "PA renewal",
+  "per": "period",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-gcmb-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:pharmacist",
+  "id": "fee:us-ga:pharm-application",
+  "name": "Pharmacist application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-pharmacist-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 25,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:pharmacist",
+  "id": "fee:us-ga:pharm-intern-license",
+  "name": "Pharmacy intern license",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-pharmacy-fees"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:pharmacist",
+  "id": "fee:us-ga:pharm-renewal",
+  "name": "Pharmacist renewal",
+  "notes": "Due in even years.",
+  "per": "period",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-pharmacy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]
