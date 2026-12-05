@@ -1,0 +1,340 @@
+[
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:aprn",
+  "id": "fee:us-me:aprn-license",
+  "name": "APRN licensure",
+  "notes": "Registering the supervisory relationship is $50.",
+  "per": "once",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-nursing-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:aprn",
+  "id": "fee:us-me:aprn-renewal",
+  "name": "APRN renewal",
+  "per": "period",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-nursing-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:ladc",
+  "id": "fee:us-me:ladc-license",
+  "name": "License fee",
+  "notes": "Plus a $21 criminal history check.",
+  "per": "once",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-adc-forms"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:ladc",
+  "id": "fee:us-me:ladc-renewal",
+  "name": "Annual renewal (November 30)",
+  "per": "year",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-adc-forms"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:lcpc",
+  "id": "fee:us-me:lcpc-license",
+  "name": "License fee",
+  "notes": "Plus a $21 criminal history check.",
+  "per": "once",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-counsel-forms"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:lcpc",
+  "id": "fee:us-me:lcpc-renewal",
+  "name": "Renewal",
+  "per": "period",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-counsel-forms"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 70,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:lcsw",
+  "id": "fee:us-me:lcsw-license",
+  "name": "License fee",
+  "notes": "Plus a $21 criminal history check.",
+  "per": "once",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-sw-forms"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 70,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:lcsw",
+  "id": "fee:us-me:lcsw-renewal",
+  "name": "Renewal",
+  "per": "period",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-sw-forms"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:lmft",
+  "id": "fee:us-me:lmft-license",
+  "name": "License fee",
+  "notes": "Plus a $21 criminal history check.",
+  "per": "once",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-counsel-forms"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:lmft",
+  "id": "fee:us-me:lmft-renewal",
+  "name": "Renewal",
+  "per": "period",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-counsel-forms"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 600,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:physician",
+  "id": "fee:us-me:md-application",
+  "name": "Initial license application",
+  "per": "once",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-pfr-fee-report"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:physician",
+  "id": "fee:us-me:md-renewal",
+  "name": "Biennial renewal",
+  "notes": "From 2027 the law caps renewal at $600.",
+  "per": "period",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-pfr-fee-report"
+   },
+   {
+    "source": "source:us-me:me-20131"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:pa",
+  "id": "fee:us-me:pa-application",
+  "name": "Initial license application",
+  "per": "once",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-pfr-fee-report"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:pa",
+  "id": "fee:us-me:pa-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-pfr-fee-report"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:pharmacist",
+  "id": "fee:us-me:pharm-license",
+  "name": "Original pharmacist license",
+  "notes": "Plus a $21 criminal background check.",
+  "per": "once",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-pharmacy-licenses"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:pharmacist",
+  "id": "fee:us-me:pharm-renewal",
+  "name": "Annual renewal (December 31)",
+  "per": "year",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-pharmacy-licenses"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 271,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:psychologist",
+  "id": "fee:us-me:psy-application",
+  "name": "Application (license, jurisprudence exam and criminal records check)",
+  "notes": "Of this, the license fee is $200.",
+  "per": "once",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-psy-nr-app"
+   },
+   {
+    "source": "source:us-me:me-pfr-fee-report"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-me:psychologist",
+  "id": "fee:us-me:psy-renewal",
+  "name": "License renewal",
+  "per": "period",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-pfr-fee-report"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

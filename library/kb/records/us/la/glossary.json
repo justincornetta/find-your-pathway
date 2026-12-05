@@ -1,0 +1,272 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Louisiana's addiction counselor and peer support credentialing board.",
+  "id": "term:us-la:adra",
+  "name": "ADRA",
+  "place": "place:us-la",
+  "refs": [
+   "issuer:us-la:adra"
+  ],
+  "sources": [
+   {
+    "source": "source:us-la:la-adra-fees"
+   }
+  ],
+  "stands": "Addictive Disorder Regulatory Authority",
+  "type": "term",
+  "url": "https://la-adra.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Louisiana's bachelor's-level addiction counselor credential.",
+  "id": "term:us-la:cac",
+  "name": "CAC",
+  "place": "place:us-la",
+  "refs": [
+   "credential:us-la:lac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-la:la-lxxx-701"
+   }
+  ],
+  "stands": "Certified Addiction Counselor",
+  "type": "term",
+  "url": "https://la-adra.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "ADRA status for people working toward an addiction counselor credential.",
+  "id": "term:us-la:cit",
+  "name": "CIT",
+  "place": "place:us-la",
+  "refs": [
+   "credential:us-la:lac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-la:la-lxxx-701"
+   }
+  ],
+  "stands": "Counselor in Training",
+  "type": "term",
+  "url": "https://la-adra.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Louisiana's master's-level addiction counselor license.",
+  "id": "term:us-la:lac",
+  "name": "LAC",
+  "place": "place:us-la",
+  "refs": [
+   "credential:us-la:lac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-la:la-lxxx-701"
+   }
+  ],
+  "stands": "Licensed Addiction Counselor",
+  "type": "term",
+  "url": "https://la-adra.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Louisiana's master's-level social work license.",
+  "id": "term:us-la:lmsw",
+  "name": "LMSW",
+  "place": "place:us-la",
+  "refs": [
+   "credential:us-la:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-la:la-xxv-503"
+   }
+  ],
+  "stands": "Licensed Master Social Worker",
+  "type": "term",
+  "url": "https://www.labswe.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Louisiana's independent counselor license.",
+  "id": "term:us-la:lpc",
+  "name": "LPC",
+  "place": "place:us-la",
+  "refs": [
+   "credential:us-la:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-la:la-lpc-application"
+   }
+  ],
+  "stands": "Licensed Professional Counselor",
+  "type": "term",
+  "url": "https://www.lpcboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses Louisiana physicians, PAs and medical psychologists.",
+  "id": "term:us-la:lsbme",
+  "name": "LSBME",
+  "place": "place:us-la",
+  "refs": [
+   "issuer:us-la:medical-board"
+  ],
+  "sources": [
+   {
+    "source": "source:us-la:la-xlv-physician-fees"
+   }
+  ],
+  "stands": "Louisiana State Board of Medical Examiners",
+  "type": "term",
+  "url": "https://www.lsbme.la.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses Louisiana nurses and APRNs.",
+  "id": "term:us-la:lsbn",
+  "name": "LSBN",
+  "place": "place:us-la",
+  "refs": [
+   "issuer:us-la:nursing-board"
+  ],
+  "sources": [
+   {
+    "source": "source:us-la:la-xlvii-3341"
+   }
+  ],
+  "stands": "Louisiana State Board of Nursing",
+  "type": "term",
+  "url": "https://www.lsbn.state.la.us"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Louisiana's prescribing psychologist license.",
+  "id": "term:us-la:mp",
+  "name": "MP",
+  "place": "place:us-la",
+  "refs": [
+   "credential:us-la:medical-psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-la:la-lsbme-mp"
+   }
+  ],
+  "stands": "Medical Psychologist",
+  "type": "term",
+  "url": "https://lsbme.la.gov/content/application-instructions-initial-licensure-medical-psychology"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Louisiana Department of Health office that runs peer training.",
+  "id": "term:us-la:obh",
+  "name": "OBH",
+  "place": "place:us-la",
+  "refs": [
+   "issuer:us-la:obh"
+  ],
+  "sources": [
+   {
+    "source": "source:us-la:la-ldh-pss"
+   }
+  ],
+  "stands": "Office of Behavioral Health",
+  "type": "term",
+  "url": "https://ldh.la.gov/office-of-behavioral-health"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "National exam for prescribing psychologists.",
+  "id": "term:us-la:pep",
+  "name": "PEP",
+  "place": "place:us-la",
+  "refs": [
+   "credential:us-la:medical-psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-la:la-lsbme-mp"
+   }
+  ],
+  "stands": "Psychopharmacology Examination for Psychologists",
+  "type": "term",
+  "url": "https://lsbme.la.gov/content/application-instructions-initial-licensure-medical-psychology"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Louisiana's pre-licensure MFT license.",
+  "id": "term:us-la:plmft",
+  "name": "PLMFT",
+  "place": "place:us-la",
+  "refs": [
+   "credential:us-la:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-la:la-lpc-application"
+   }
+  ],
+  "stands": "Provisional Licensed Marriage and Family Therapist",
+  "type": "term",
+  "url": "https://www.lpcboard.org/page/lmft"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Louisiana's pre-licensure counselor license.",
+  "id": "term:us-la:plpc",
+  "name": "PLPC",
+  "place": "place:us-la",
+  "refs": [
+   "credential:us-la:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-la:la-lpc-application"
+   }
+  ],
+  "stands": "Provisional Licensed Professional Counselor",
+  "type": "term",
+  "url": "https://www.lpcboard.org/page/plpc"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Louisiana's state-recognized peer role.",
+  "id": "term:us-la:pss",
+  "name": "PSS",
+  "place": "place:us-la",
+  "refs": [
+   "credential:us-la:pss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-la:la-ldh-pss"
+   }
+  ],
+  "stands": "Peer Support Specialist",
+  "type": "term",
+  "url": "https://ldh.la.gov/page/2578"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Louisiana's entry-level addiction counselor credential.",
+  "id": "term:us-la:rac",
+  "name": "RAC",
+  "place": "place:us-la",
+  "refs": [
+   "credential:us-la:lac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-la:la-lxxx-701"
+   }
+  ],
+  "stands": "Registered Addiction Counselor",
+  "type": "term",
+  "url": "https://la-adra.org"
+ }
+]

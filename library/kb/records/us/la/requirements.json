@@ -1,0 +1,254 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:aprn-collab",
+  "kind": "position",
+  "name": "Collaborative practice agreement with a physician for prescriptive authority",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-aanp-np"
+   }
+  ],
+  "summary": "Required for at least one element of practice under Louisiana law.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:lac-degree",
+  "kind": "degree",
+  "name": "Master's degree in human services or a behavioral science",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lxxx-701"
+   }
+  ],
+  "summary": "Other degrees may request a waiver.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:lac-education",
+  "kind": "coursework",
+  "name": "270 clock hours of education, 180 specific to substance use",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lxxx-701"
+   }
+  ],
+  "summary": "Including at least 6 hours of professional ethics.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:lac-exams",
+  "kind": "exam",
+  "name": "Pass ADRA's written and oral exams",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lxxx-701"
+   }
+  ],
+  "summary": "Plus three letters of recommendation.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:lac-hours",
+  "kind": "supervised_hours",
+  "name": "2,000 hours of supervised counseling work with people with addictive disorders",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lxxx-701"
+   }
+  ],
+  "summary": "Under a certified clinical supervisor, at least one contact hour a week.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:lac-practicum",
+  "kind": "supervised_hours",
+  "name": "300 hours of supervised practical training in the 12 core functions",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lxxx-701"
+   }
+  ],
+  "summary": "At least 10 hours in each core function.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "5,760 hours of post-master's practice, 3,840 under a board-approved clinical supervisor",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-xxv-503"
+   }
+  ],
+  "summary": "Including 96 hours of face-to-face supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised post-master's experience, 2,000 in direct client contact",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lpc-application"
+   }
+  ],
+  "summary": "With 200 hours of face-to-face supervision, over two to six years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:lpc-exam",
+  "kind": "exam",
+  "name": "Pass the NCE or the NCMHCE",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lpc-app-form"
+   }
+  ],
+  "summary": "The board receives scores directly from NBCC.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised post-master's experience over two to six years",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lpc-application"
+   }
+  ],
+  "summary": "At least 1,900 hours of direct client contact and 100 hours of face-to-face supervision with a board-approved supervisor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:mp-masters",
+  "kind": "degree",
+  "name": "Postdoctoral master's degree in clinical psychopharmacology",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lsbme-mp"
+   }
+  ],
+  "summary": "Or board-approved equivalent training covering physiology, neuroscience, pharmacology, clinical medicine and health assessment.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:mp-pep",
+  "kind": "exam",
+  "name": "Pass the Psychopharmacology Examination for Psychologists (PEP)",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lsbme-mp"
+   }
+  ],
+  "summary": "Taken within three years of applying.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:mp-psych-license",
+  "kind": "position",
+  "name": "Hold an unrestricted Louisiana psychologist license",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lsbme-mp"
+   }
+  ],
+  "summary": "Verified by the psychology board.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:pgy",
+  "kind": "position",
+  "name": "Postgraduate training",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-xlv-physician-fees"
+   }
+  ],
+  "summary": "Accredited residency training before full licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:pss-eligibility",
+  "kind": "position",
+  "name": "High school diploma or equivalent, age 18 and 12 months of continuous recovery",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-ldh-pss"
+   }
+  ],
+  "summary": "As set by the Office of Behavioral Health.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:pss-training",
+  "kind": "training_program",
+  "name": "Complete an OBH-approved peer support training",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-ldh-pss"
+   }
+  ],
+  "summary": "At least 10 statewide trainings a year, virtual or in person; seats are limited and admission is competitive. Recognized peers then need 10 continuing education units a year, 3 in ethics.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:psy-experience",
+  "kind": "supervised_hours",
+  "name": "4,000 hours (two years) of supervised experience",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lxiii-703"
+   }
+  ],
+  "summary": "Up to 2,000 hours may come from an internship; the rest must be postdoctoral.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-la:psy-oral",
+  "kind": "exam",
+  "name": "Pass the board's oral exam",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lxiii-601"
+   }
+  ],
+  "summary": "Scheduled after the written exam.",
+  "type": "requirement"
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "about": [
+   "credential:us-la:pss"
+  ],
+  "askOf": "issuer:us-la:obh",
+  "checked": "2026-12-04",
+  "id": "question:us-la:pss-fees",
+  "name": "What does the Peer Support Specialist (PSS) cost to apply for and renew?",
+  "notes": "The Department of Health's page lists no fee for the state training or recognition. Act 767 lets ADRA charge peer support specialists an application fee of $50 to $300, an exam fee of $100 to $300 and a renewal fee of $100 to $300, but ADRA's current fee schedule does not yet include peer support amounts.",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-ldh-pss"
+   },
+   {
+    "source": "source:us-la:la-act-767-digest"
+   },
+   {
+    "source": "source:us-la:la-sb426-digest"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

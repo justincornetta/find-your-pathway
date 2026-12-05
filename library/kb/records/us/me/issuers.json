@@ -1,0 +1,120 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-me:adc-board",
+  "kind": "board",
+  "name": "Maine Board of Alcohol and Drug Counselors",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-adc-forms"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.maine.gov/pfr/professionallicensing/professions/adc"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-me:counseling-board",
+  "kind": "board",
+  "name": "Maine Board of Counseling Professionals Licensure",
+  "notes": "Licenses professional counselors, marriage and family therapists and pastoral counselors.",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-counsel-forms"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.maine.gov/pfr/professionallicensing/professions/board-of-counseling-professionals-licensure"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-me:medical-board",
+  "kind": "board",
+  "name": "Maine Board of Licensure in Medicine",
+  "notes": "Licenses allopathic physicians and physician associates; osteopathic physicians are licensed by the Board of Osteopathic Licensure. A 2025 law (Public Law 2025, chapter 738) folds both into a single Maine Board of Medicine from January 1, 2027.",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-pfr-fee-report"
+   },
+   {
+    "source": "source:us-me:me-20131"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.maine.gov/md"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-me:nursing-board",
+  "kind": "board",
+  "name": "Maine State Board of Nursing",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-nursing-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.maine.gov/boardofnursing"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-me:obh",
+  "kind": "agency",
+  "name": "Maine Department of Health and Human Services, Office of Behavioral Health (OBH)",
+  "notes": "Runs the Certified Intentional Peer Support Specialist program and keeps its certification records.",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-obh-ips"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.maine.gov/dhhs/obh"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-me:pharmacy-board",
+  "kind": "board",
+  "name": "Maine Board of Pharmacy",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-pharmacy-licenses"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.maine.gov/pfr/professionallicensing/professions/board-pharmacy"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-me:psychology-board",
+  "kind": "board",
+  "name": "Maine Board of Examiners of Psychologists",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-psy-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.maine.gov/pfr/professionallicensing/professions/board-examiners-psychologists"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-me:sw-board",
+  "kind": "board",
+  "name": "Maine Board of Social Worker Licensure",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-sw-forms"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.maine.gov/pfr/professionallicensing/professions/state-board-social-worker-licensure"
+ }
+]

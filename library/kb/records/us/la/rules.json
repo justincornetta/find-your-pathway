@@ -1,0 +1,64 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "La. R.S. 40:964; La. R.S. 40:966(C); La. R.S. 40:989.1",
+  "id": "rule:us-la:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-la",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-la:la-psilocybin-summary"
+   },
+   {
+    "source": "source:us-la:la-rs-40-989-1"
+   },
+   {
+    "source": "source:us-la:la-act-956-digest"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "ibogaine"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I in Louisiana, and Psilocybe mushrooms are also listed as prohibited hallucinogenic plants. Possessing under 2 grams carries up to 2 years with or without hard labor and a fine up to $5,000; 2 to 28 grams carries 1 to 10 years. Because hard labor is possible, each tier is treated as a felony. Act 956 of 2026 supports clinical studies of ibogaine, psilocybin and MDMA but leaves these penalties unchanged. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "La. R.S. 28:211 and 212 (Acts 2026, No. 956)",
+  "id": "rule:us-la:psychedelic-assisted-therapy-initiative",
+  "kind": "statute",
+  "name": "Psychedelic-Assisted Therapy Initiative (Act 956 of 2026)",
+  "place": "place:us-la",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-la:la-rs-28-211"
+   },
+   {
+    "source": "source:us-la:la-rs-28-212"
+   },
+   {
+    "source": "source:us-la:la-act-956-digest"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "ibogaine",
+   "psilocybin",
+   "mdma"
+  ],
+  "summary": "Effective August 1, 2026, the law sets up an initiative in the Louisiana Department of Health's Office of Behavioral Health to support clinical studies of psychedelic-assisted therapy at academic health centers, using ibogaine, psilocybin, MDMA and related compounds. Studies need federal Schedule I research registration and institutional review board approval, and the law provides for a consortium with a drug developer to pursue FDA approval of ibogaine. It creates no medical or personal-use program.",
+  "type": "rule"
+ }
+]
