@@ -60,16 +60,18 @@ Members should never meet unexplained letters. The checker fails on any acronym 
 
 Every state follows the same checklist, so states can be built in batches and reviewed together.
 
-1. **Psychedelic law** for the state: programs, decriminalization, task forces and pending bills, as rules with a status. States with a program also get their facilitator and business licenses.
-2. **Licensing boards** for the core licenses members ask about: professional counselor, clinical social worker, marriage and family therapist, psychologist, addiction counselor levels, peer specialist, registered nurse, nurse practitioner prescriptive authority, physician, physician assistant and pharmacist. Each license gets its issuer, a direct link, a route (degree, candidate registration, supervised hours, exams) and fees. National exams and degrees are reused from `records/us/` and `records/world/`, so a state adds only what differs.
-3. **Harm reduction law**: syringe services, paraphernalia exemptions and drug-checking equipment.
-4. **Glossary** entries for the state's agencies, candidate titles and laws.
-5. **Questions** for anything the sources leave unclear.
+1. **Baseline legal status** (`rule:<state>:baseline-legal-status`): where the state's own law lists psilocybin, MDMA and the other psychedelics, what possession is classed as, any decriminalization or trigger law, and the legal paths that exist anyway (FDA trials, prescribed ketamine, the federal peyote exemption), linked to the federal rules through `related`. Every state gets one, including states with no psychedelic law: no law means illegal under both state and federal law, and members in those states need that stated plainly.
+2. **Psychedelic law** for the state: programs, decriminalization, task forces and pending bills, as rules with a status. States with a program also get their facilitator and business licenses.
+3. **Licensing boards** for the core licenses members ask about: professional counselor, clinical social worker, marriage and family therapist, psychologist, addiction counselor levels, peer specialist, registered nurse, nurse practitioner prescriptive authority, physician, physician assistant and pharmacist. Each license gets its issuer, a direct link, a route (degree, candidate registration, supervised hours, exams) and fees. National exams and degrees are reused from `records/us/` and `records/world/`, so a state adds only what differs.
+4. **Harm reduction law**: syringe services, paraphernalia exemptions and drug-checking equipment.
+5. **Glossary** entries for the state's agencies, candidate titles and laws.
+6. **Questions** only for genuine gaps the sources leave, such as a fee no primary source lists. A question never stands in for a core license: research the board's rules, forms and fee schedule first.
 
 Source rules:
 - Requirements come from the board's own pages, the statute or the regulation, using a mirror such as Cornell LII or public.law (flagged as secondary) when the official copy cannot be read.
 - Fees come only from a primary source (fee rule, fee schedule or the board's form), or from a dated secondary source flagged in `notes`. If neither exists, or secondary sources disagree, no fee is recorded and the license gets an open question instead of a guess.
-- Each state is checked as it is built: the validator, the tests, and a review guide for the batch.
+- Each state is checked as it is built: the validator and the tests.
+- When a state is finished, add it to `complete` in `tools/coverage.json`. The validator then fails if the state lacks any core license or the baseline rule. A state that genuinely has no license for a role (Alabama has no state addiction counselor license) gets an exception in that file pointing to the record that explains it.
 
 States are built with `build_state.py`; each state's data lives in its own module.
 

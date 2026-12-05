@@ -22,5 +22,41 @@
   ],
   "summary": "Signed October 10, 2025. Lets a smaller group of the Research Advisory Panel of California approve FDA-authorized Schedule I and II studies that already comply with state law, within days instead of weeks. In effect January 1, 2026 until January 1, 2028.",
   "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Health and Safety Code 11054(d), 11377, 11150.3",
+  "id": "rule:us-ca:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-ca",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:sb58-analysis"
+   },
+   {
+    "source": "source:us-ca:hsc-11377"
+   },
+   {
+    "source": "source:us-ca:hsc-11150-3"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "ibogaine",
+   "mescaline"
+  ],
+  "summary": "Illegal. California lists DMT, ibogaine, mescaline, psilocybin and psilocyn in Schedule I, and simple possession is a misdemeanor under Health and Safety Code 11377 since Proposition 47. A 2023 law (AB 1021) lets a Schedule I substance be prescribed in California once it is federally rescheduled or approved. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
  }
 ]

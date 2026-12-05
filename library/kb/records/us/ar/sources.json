@@ -44,6 +44,28 @@
   "url": "https://codes.findlaw.com/ar/title-17-professions-occupations-and-businesses/ar-code-sect-17-97-302/"
  },
  {
+  "id": "source:us-ar:aca-5-64-419",
+  "kind": "statute",
+  "name": "Ark. Code 5-64-419, Possession of a controlled substance",
+  "place": "place:us-ar",
+  "publisher": "Arkansas General Assembly (via Justia)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://law.justia.com/codes/arkansas/2018/title-5/subtitle-6/chapter-64/subchapter-4/section-5-64-419/"
+ },
+ {
+  "id": "source:us-ar:adh-csl",
+  "kind": "regulation",
+  "name": "Arkansas Department of Health: Controlled Substances List (2025)",
+  "place": "place:us-ar",
+  "publisher": "Arkansas Department of Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://healthy.arkansas.gov/wp-content/uploads/Controlled-Substances-List-2025-markup.pdf"
+ },
+ {
   "id": "source:us-ar:asbn-aprn",
   "kind": "agency_page",
   "name": "Arkansas State Board of Nursing: advanced practice and prescriptive authority",

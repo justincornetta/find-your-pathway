@@ -127,6 +127,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "Alaska's name for its second controlled-substance schedule, which includes psilocybin, psilocyn and MDMA.",
+  "id": "term:us-ak:iia",
+  "name": "IIA",
+  "place": "place:us-ak",
+  "refs": [
+   "rule:us-ak:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ak:as-11-71-150"
+   }
+  ],
+  "stands": "Alaska Schedule IIA",
+  "type": "term",
+  "url": "https://law.justia.com/codes/alaska/2018/title-11/chapter-71/article-2/section-11.71.150/"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "The laws passed in each legislative session.",
   "id": "term:us-ak:sla",
   "name": "SLA",

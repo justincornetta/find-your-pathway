@@ -1,6 +1,43 @@
 [
  {
   "checked": "2026-12-04",
+  "citation": "A.R.S. 13-3401(6); 13-3407",
+  "id": "rule:us-az:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-az",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-az:ars-13-3401"
+   },
+   {
+    "source": "source:us-az:ars-13-3401-list"
+   },
+   {
+    "source": "source:us-az:ars-13-3407"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd",
+   "mescaline",
+   "ibogaine"
+  ],
+  "summary": "Illegal. Arizona classes psilocybin, psilocyn, MDMA, LSD, mescaline and ibogaine as dangerous drugs, and knowingly possessing or using one is a class 4 felony. SB 1555 (2025) only lets an FDA-approved psilocybin medicine be prescribed if it is federally rescheduled. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
   "citation": "A.R.S. 13-3415 as amended by SB 1486",
   "id": "rule:us-az:fentanyl-test-strips",
   "kind": "statute",

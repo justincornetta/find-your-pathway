@@ -33,6 +33,17 @@
   "url": "https://www.nmhealth.org/about/mcp/svcs/mpp"
  },
  {
+  "id": "source:us-nm:hb336-2026",
+  "kind": "statute",
+  "name": "HB 336 (2026) text showing NMSA 30-31-6 Schedule I with the medical psilocybin exception",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nmlegis.gov/Sessions/26%20Regular/bills/house/HB0336.HTML"
+ },
+ {
   "id": "source:us-nm:hca-cpsw",
   "kind": "agency_page",
   "name": "HCA: New Mexico trains peer support workers in prisons (CPSW overview)",
@@ -42,6 +53,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.hca.nm.gov/?p=60041"
+ },
+ {
+  "id": "source:us-nm:nm-psilocybin-law",
+  "kind": "statute",
+  "name": "Recording Law: New Mexico psilocybin laws (NMSA 30-31-6, 30-31-23)",
+  "place": "place:us-nm",
+  "publisher": "Recording Law",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.recordinglaw.com/us-laws/psilocybin-mushroom-laws/new-mexico-psilocybin-mushroom-laws/"
  },
  {
   "id": "source:us-nm:nmac-16-10-15",
@@ -210,6 +232,17 @@
  },
  {
   "id": "source:us-nm:sb219",
+  "kind": "statute",
+  "name": "SB 219 (2025), Medical Psilocybin Act, final text",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nmlegis.gov/Sessions/25%20Regular/final/SB0219.PDF"
+ },
+ {
+  "id": "source:us-nm:sb219-final",
   "kind": "statute",
   "name": "SB 219 (2025), Medical Psilocybin Act, final text",
   "place": "place:us-nm",

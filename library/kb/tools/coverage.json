@@ -1,0 +1,54 @@
+{
+  "_doc": "States whose layer is marked complete must cover every core role and carry a baseline legal-status rule. A gap fails validation unless an exception names a record that explains it (for example, a state with no such license).",
+  "complete": [
+    "us-co",
+    "us-nm",
+    "us-al",
+    "us-ak",
+    "us-az",
+    "us-ar",
+    "us-ca",
+    "us-ct"
+  ],
+  "core_roles": {
+    "professional counselor": [
+      "role:world:mental-health-counselor"
+    ],
+    "clinical social worker": [
+      "role:world:clinical-social-worker"
+    ],
+    "marriage and family therapist": [
+      "role:world:marriage-family-therapist"
+    ],
+    "psychologist": [
+      "role:world:psychologist"
+    ],
+    "addiction counselor": [
+      "role:world:addiction-counselor"
+    ],
+    "peer specialist": [
+      "role:world:peer-support-specialist"
+    ],
+    "nurse practitioner": [
+      "role:world:psychiatric-nurse-practitioner"
+    ],
+    "physician": [
+      "role:world:psychiatrist"
+    ],
+    "physician assistant": [
+      "role:world:physician-assistant-psychiatry"
+    ],
+    "pharmacist": [
+      "role:world:pharmacist",
+      "role:world:psychiatric-pharmacist"
+    ]
+  },
+  "required_rules": [
+    "baseline-legal-status"
+  ],
+  "exceptions": {
+    "us-al": {
+      "addiction counselor": "question:us-al:addiction-counselor-credential"
+    }
+  }
+}

@@ -824,6 +824,13 @@
         },
         "summary": {
           "type": "string"
+        },
+        "related": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "description": "Other rules this one sits on or works alongside, for example the federal scheduling a state baseline points to."
         }
       },
       "required": [

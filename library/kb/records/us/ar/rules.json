@@ -17,5 +17,35 @@
   "status": "in_force",
   "summary": "Certified nurse practitioners and clinical nurse specialists can apply to the Full Independent Practice Credentialing Committee to prescribe without a collaborative practice agreement after 6,240 hours of practice under a physician agreement.",
   "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Arkansas Controlled Substances List (Schedule I); Ark. Code 5-64-419",
+  "id": "rule:us-ar:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-ar",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ar:adh-csl"
+   },
+   {
+    "source": "source:us-ar:aca-5-64-419"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. The Department of Health's Controlled Substances List places psilocybin in Schedule I, and possessing under 2 grams of a Schedule I substance is a Class D felony, rising with weight. Arkansas has no psychedelic program, decriminalization or trigger law. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
  }
 ]

@@ -1,6 +1,39 @@
 [
  {
   "checked": "2026-12-04",
+  "citation": "NMSA 30-31-6; 30-31-23(D); Medical Psilocybin Act (NMSA 26-2D)",
+  "id": "rule:us-nm:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-nm",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nm:hb336-2026"
+   },
+   {
+    "source": "source:us-nm:sb219-final"
+   },
+   {
+    "source": "source:us-nm:nm-psilocybin-law"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal outside the medical program. Psilocybin and psilocin stay in New Mexico's Schedule I except for the Medical Psilocybin Act program, and possessing any amount of a Schedule I substance outside it is a misdemeanor (a felony in a posted drug-free school zone). New Mexico has no general decriminalization of personal possession. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
   "citation": "Laws 2025, SB 219",
   "governs": [
    "credential:us-nm:psilocybin-clinician-permit"

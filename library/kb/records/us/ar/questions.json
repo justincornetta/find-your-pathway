@@ -127,24 +127,6 @@
  },
  {
   "about": [
-   "place:us-ar"
-  ],
-  "checked": "2026-12-04",
-  "id": "question:us-ar:psychedelic-law",
-  "name": "Has Arkansas passed any psychedelic law?",
-  "notes": "No Arkansas psychedelic bill or study was found in this pass; LAPPA's state-law summary covers how Arkansas treats psilocybin today.",
-  "place": "place:us-ar",
-  "psychedelic": true,
-  "sources": [
-   {
-    "source": "source:us-ar:lappa-psilocybin"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
    "credential:us-ar:psychologist"
   ],
   "askOf": "issuer:us-ar:psychology-board",

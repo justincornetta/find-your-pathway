@@ -143,6 +143,28 @@
   "url": "https://www.dhcs.ca.gov/Pages/Medi-Cal-Peer-Support-Services-Specialist-Program-Frequently-Asked-Questions.aspx"
  },
  {
+  "id": "source:us-ca:hsc-11150-3",
+  "kind": "statute",
+  "name": "Stats. 2023, ch. 274 (AB 1021): Health and Safety Code 11150.3, prescribing after federal rescheduling",
+  "place": "place:us-ca",
+  "publisher": "California Legislature (via the Naturopathic Medicine Committee)",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.naturopathic.ca.gov/meetings/materials/20231214_8e.pdf"
+ },
+ {
+  "id": "source:us-ca:hsc-11377",
+  "kind": "statute",
+  "name": "Health and Safety Code 11377, Possession of controlled substances (as amended by Prop. 47)",
+  "place": "place:us-ca",
+  "publisher": "California Legislature (via Justia)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://law.justia.com/codes/california/code-hsc/division-10/chapter-6/article-5/section-11377"
+ },
+ {
   "id": "source:us-ca:lac-peer",
   "kind": "agency_page",
   "name": "LA County SAPC: Certified Medi-Cal Peer Support Specialist",
@@ -251,6 +273,17 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://reason.org/commentary/state-psychedelics-legalization-and-policy-roundup-december-2025"
+ },
+ {
+  "id": "source:us-ca:sb58-analysis",
+  "kind": "statute",
+  "name": "Senate Public Safety analysis of SB 58 (2023), describing Health and Safety Code 11054(d)",
+  "place": "place:us-ca",
+  "publisher": "California State Senate",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://spsf.senate.ca.gov/sites/spsf.senate.ca.gov/files/sb_58_analysis.pdf"
  },
  {
   "id": "source:us-ca:sb751-status",

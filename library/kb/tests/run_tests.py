@@ -57,6 +57,19 @@ def main():
     ]:
         expect(needle in out, f"catches {label}", failures)
 
+    # coverage: a complete place missing a core role or the baseline rule fails; an exception must point to a real record
+    import json, tempfile
+    records, _ = validate_kb.load(os.path.join(HERE, "fixtures", "valid"))
+    _, by_id = validate_kb.cross_check(records)
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as fh:
+        json.dump({"complete": ["zz-test"], "core_roles": {"peer specialist": ["role:zz:nonexistent-peer"]},
+                   "required_rules": ["baseline-legal-status"], "exceptions": {"zz-test": {"pharmacist": "question:zz-test:missing"}}}, fh)
+    errs = validate_kb.coverage_check(records, by_id, fh.name)
+    os.unlink(fh.name)
+    expect(any("no peer specialist license" in e for e in errs), "coverage catches a missing core license", failures)
+    expect(any("missing rule:zz-test:baseline-legal-status" in e for e in errs), "coverage catches a missing baseline rule", failures)
+    expect(any("question:zz-test:missing, which does not exist" in e for e in errs), "coverage rejects an exception with no record", failures)
+
     print(f"\n{len(failures)} failure(s)")
     return 1 if failures else 0
 

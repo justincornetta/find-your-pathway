@@ -1,6 +1,43 @@
 [
  {
   "checked": "2026-12-04",
+  "citation": "C.R.S. 18-18-203; 18-18-434 (Proposition 122, SB23-290)",
+  "id": "rule:us-co:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:crs-18-18-203"
+   },
+   {
+    "source": "source:us-co:crs-18-18-434"
+   },
+   {
+    "source": "source:us-co:prop-122-packet"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "ibogaine",
+   "mescaline",
+   "mdma"
+  ],
+  "summary": "Partly decriminalized. Psilocybin, psilocyn and MDMA stay in Colorado's Schedule I, but since Proposition 122 adults 21 and over may possess, grow, use and share without payment five natural medicines: psilocybin, psilocin, DMT, ibogaine and mescaline (not peyote). Selling them outside the licensed healing-center program is still a crime, and MDMA and LSD remain illegal. An FDA-approved MDMA medicine moved off federal Schedule I would be legal to prescribe. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
   "citation": "C.R.S. 18-18-430.5; C.R.S. 18-18-428; C.R.S. 25-1-520",
   "id": "rule:us-co:harm-reduction",
   "kind": "statute",

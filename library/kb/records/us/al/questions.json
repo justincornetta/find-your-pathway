@@ -118,22 +118,6 @@
  },
  {
   "about": [
-   "issuer:us-al:albme"
-  ],
-  "checked": "2026-12-04",
-  "id": "question:us-al:psychedelic-law",
-  "name": "Has Alabama passed any psychedelic law? (SB321, introduced in 2026, died in committee.)",
-  "place": "place:us-al",
-  "sources": [
-   {
-    "source": "source:us-al:al-sb321"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
    "credential:us-al:psychologist"
   ],
   "askOf": "issuer:us-al:psychology-board",

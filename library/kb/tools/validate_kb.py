@@ -40,6 +40,7 @@ DEFAULT_RECORDS = os.path.join(KB, "records")
 
 # Which record types each reference field may point at. None means any type.
 REF_TARGETS = {
+    ("rule", "related"): {"rule"},
     ("issuer", "parent"): {"issuer"},
     ("credential", "issuer"): {"issuer", "organization"},
     ("credential", "rules"): {"rule"},
@@ -373,6 +374,43 @@ def upkeep(records, by_id, recheck, today):
     return sorted(due), warnings
 
 
+# ---------------------------------------------------------------- coverage
+
+COVERAGE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "coverage.json")
+
+
+def coverage_check(records, by_id, path=COVERAGE_PATH):
+    """Every place marked complete must cover each core role and carry the required rules.
+
+    A gap is allowed only when tools/coverage.json names an existing record that explains it.
+    Open questions cannot stand in for a core license: research the board first."""
+    errors = []
+    if not os.path.exists(path):
+        return errors
+    with open(path, encoding="utf-8") as fh:
+        cov = json.load(fh)
+    roles_by_place = {}
+    for _, rec in records:
+        if rec.get("type") == "route" and rec.get("credential") and rec.get("role"):
+            cred = by_id.get(rec["credential"])
+            if cred:
+                roles_by_place.setdefault(place_segment(cred[1].get("place", "")), set()).add(rec["role"])
+    rule_ids = {rid for rid, (_, r) in by_id.items() if r.get("type") == "rule"}
+    for seg in cov.get("complete", []):
+        exceptions = cov.get("exceptions", {}).get(seg, {})
+        for name, ref in exceptions.items():
+            if ref not in by_id:
+                errors.append(f"coverage {seg}: exception for {name} points to {ref}, which does not exist")
+        have = roles_by_place.get(seg, set())
+        for name, roles in cov.get("core_roles", {}).items():
+            if not have & set(roles) and name not in exceptions:
+                errors.append(f"coverage {seg}: no {name} license; research the board and add it, or record why the state has none")
+        for slug in cov.get("required_rules", []):
+            if f"rule:{seg}:{slug}" not in rule_ids:
+                errors.append(f"coverage {seg}: missing rule:{seg}:{slug}")
+    return errors
+
+
 # ---------------------------------------------------------------- main
 
 def main(argv=None):
@@ -395,6 +433,8 @@ def main(argv=None):
     cross, by_id = cross_check(records)
     errors.extend(cross)
     errors.extend(acronym_check(records))
+    if os.path.abspath(args.records) == os.path.abspath(DEFAULT_RECORDS):
+        errors.extend(coverage_check(records, by_id))
     due, warnings = upkeep(records, by_id, recheck, today)
 
     counts = {}
