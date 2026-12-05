@@ -7,12 +7,11 @@
   "for": "credential:us-id:adc",
   "id": "fee:us-id:adc-application",
   "name": "ADC application",
-  "notes": "From a secondary source; verify at ibadcc.org.",
   "per": "once",
   "place": "place:us-id",
   "sources": [
    {
-    "source": "source:us-id:id-adc-fees-secondary"
+    "source": "source:us-id:id-ibadcc-adc"
    }
   ],
   "stage": "application",
@@ -26,15 +25,73 @@
   "for": "credential:us-id:adc",
   "id": "fee:us-id:adc-exam",
   "name": "IC&RC ADC exam",
-  "notes": "From a secondary source; verify at ibadcc.org.",
   "per": "once",
   "place": "place:us-id",
   "sources": [
    {
-    "source": "source:us-id:id-adc-fees-secondary"
+    "source": "source:us-id:id-ibadcc-adc"
    }
   ],
   "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 102,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:aprn",
+  "id": "fee:us-id:aprn-application",
+  "name": "APRN initial application",
+  "notes": "Includes the $37 fingerprint fee.",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-bon-board"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 70,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:aprn",
+  "id": "fee:us-id:aprn-renewal",
+  "name": "APRN renewal",
+  "per": "period",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-bon-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:cpss",
+  "id": "fee:us-id:cpss-training",
+  "name": "CPSS training (typical cost, exam included)",
+  "notes": "Approximate, from a secondary source; trainers set their own prices. IDAPA 16.07.19 sets no certification or renewal fee.",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-cpss-copeland"
+   },
+   {
+    "source": "source:us-id:id-16-07-19"
+   }
+  ],
+  "stage": "other",
   "type": "fee"
  },
  {
@@ -148,6 +205,60 @@
   "type": "fee"
  },
  {
+  "amount": 160,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:physician",
+  "id": "fee:us-id:md-application",
+  "name": "MD or DO application",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-bom-board"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 160,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:physician",
+  "id": "fee:us-id:md-initial",
+  "name": "MD or DO initial license",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-bom-board"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 160,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:physician",
+  "id": "fee:us-id:md-renewal",
+  "name": "MD or DO renewal",
+  "per": "period",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-bom-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 84,
   "audience": "everyone",
   "checked": "2026-12-04",
@@ -204,18 +315,56 @@
   "type": "fee"
  },
  {
-  "amount": 250,
+  "amount": 300,
   "audience": "everyone",
   "checked": "2026-12-04",
   "currency": "USD",
-  "for": "credential:us-id:prescribing-psychologist",
-  "id": "fee:us-id:rxp-certification-fee",
-  "name": "Certification of prescriptive authority application",
+  "for": "credential:us-id:psychologist",
+  "id": "fee:us-id:psy-application",
+  "name": "Psychologist application (exam)",
   "per": "once",
   "place": "place:us-id",
   "sources": [
    {
-    "source": "source:us-id:id-rxp-cert-app"
+    "source": "source:us-id:id-psy-board"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:psychologist",
+  "id": "fee:us-id:psy-renewal",
+  "name": "Psychologist renewal",
+  "notes": "$500 if renewing biennially.",
+  "per": "year",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-psy-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:prescribing-psychologist",
+  "id": "fee:us-id:rxp-application",
+  "name": "Prescribing psychologist application",
+  "notes": "Current board fee table; the 2023 application forms listed $250.",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-psy-board"
    }
   ],
   "stage": "application",
@@ -227,16 +376,17 @@
   "checked": "2026-12-04",
   "currency": "USD",
   "for": "credential:us-id:prescribing-psychologist",
-  "id": "fee:us-id:rxp-provisional-fee",
-  "name": "Provisional prescriptive authority application",
-  "per": "once",
+  "id": "fee:us-id:rxp-renewal",
+  "name": "Prescribing psychologist renewal",
+  "notes": "$500 if renewing biennially.",
+  "per": "year",
   "place": "place:us-id",
   "sources": [
    {
-    "source": "source:us-id:id-rxp-prov-app"
+    "source": "source:us-id:id-psy-board"
    }
   ],
-  "stage": "application",
+  "stage": "renewal",
   "type": "fee"
  }
 ]

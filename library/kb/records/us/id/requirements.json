@@ -7,24 +7,27 @@
   "place": "place:us-id",
   "sources": [
    {
-    "source": "source:us-id:id-adc-secondary"
+    "source": "source:us-id:icrc-adc"
    }
   ],
-  "summary": "At least 30 hours in each of the five IC&RC domains.",
+  "summary": "The IC&RC ADC education standard.",
   "type": "requirement"
  },
  {
   "checked": "2026-12-04",
   "id": "requirement:us-id:adc-experience",
   "kind": "supervised_hours",
-  "name": "6,000 hours of supervised work (4,000 with a bachelor's) and 300 hours of supervision",
+  "name": "4,000 hours of supervised work with a bachelor's (6,000 with a high school diploma)",
   "place": "place:us-id",
   "sources": [
    {
-    "source": "source:us-id:id-adc-secondary"
+    "source": "source:us-id:icrc-adc"
+   },
+   {
+    "source": "source:us-id:id-ibadcc-supervision"
    }
   ],
-  "summary": "At least 10 supervision hours in each of the 12 core functions; 5,000 hours with an associate degree.",
+  "summary": "5,000 with an associate degree. Supervision runs 200 hours with a related bachelor's, 250 with an associate, 300 with a diploma; half from an IBADCC supervisor.",
   "type": "requirement"
  },
  {
@@ -63,10 +66,10 @@
   "place": "place:us-id",
   "sources": [
    {
-    "source": "source:us-id:id-adc-secondary"
+    "source": "source:us-id:id-ibadcc-adc"
    }
   ],
-  "summary": "Plus a background check.",
+  "summary": "Within one year of approval.",
   "type": "requirement"
  },
  {

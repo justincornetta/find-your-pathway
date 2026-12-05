@@ -2,6 +2,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-fl:aprn",
+  "fees": [
+   "fee:us-fl:aprn-application"
+  ],
   "id": "route:us-fl:aprn",
   "kind": "original",
   "name": "Advanced Practice Registered Nurse (APRN)",
@@ -285,6 +288,12 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-fl:pharmacist",
+  "fees": [
+   "fee:us-fl:pharm-application",
+   "fee:us-fl:pharm-initial",
+   "fee:us-fl:pharm-naplex",
+   "fee:us-fl:pharm-mpje"
+  ],
   "id": "route:us-fl:pharmacist",
   "kind": "original",
   "name": "Pharmacist license",
@@ -318,6 +327,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-fl:physician",
+  "fees": [
+   "fee:us-fl:md-application",
+   "fee:us-fl:md-initial"
+  ],
   "id": "route:us-fl:physician",
   "kind": "original",
   "name": "Physician license (MD)",

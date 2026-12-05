@@ -7,12 +7,31 @@
   "for": "credential:us-ga:lpc",
   "id": "fee:us-ga:apc-application",
   "name": "APC application",
-  "notes": "From a secondary source; confirm on the board's fee schedule.",
+  "notes": "$110 by mail (adds a $10 processing fee).",
   "per": "once",
   "place": "place:us-ga",
   "sources": [
    {
-    "source": "source:us-ga:ga-counseling-fees-secondary"
+    "source": "source:us-ga:ga-composite-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 90,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:aprn",
+  "id": "fee:us-ga:aprn-authorization",
+  "name": "APRN authorization application",
+  "notes": "The board's fee schedule lists $90; some older application forms show $75 plus a processing fee.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-gbon-fees"
    }
   ],
   "stage": "application",
@@ -26,12 +45,11 @@
   "for": "credential:us-ga:cadc-ii",
   "id": "fee:us-ga:cadc-ii-application",
   "name": "CADC-II application",
-  "notes": "From a secondary source.",
   "per": "once",
   "place": "place:us-ga",
   "sources": [
    {
-    "source": "source:us-ga:ga-cadc-secondary"
+    "source": "source:us-ga:ga-adacbga-cadc-ii-fees"
    }
   ],
   "stage": "application",
@@ -44,13 +62,12 @@
   "currency": "USD",
   "for": "credential:us-ga:cadc-ii",
   "id": "fee:us-ga:cadc-ii-exam",
-  "name": "IC&RC ADC exam registration",
-  "notes": "From a secondary source.",
+  "name": "IC&RC ADC exam",
   "per": "once",
   "place": "place:us-ga",
   "sources": [
    {
-    "source": "source:us-ga:ga-cadc-secondary"
+    "source": "source:us-ga:ga-adacbga-cadc-ii-fees"
    }
   ],
   "stage": "exam",
@@ -63,13 +80,13 @@
   "currency": "USD",
   "for": "credential:us-ga:cps-mh",
   "id": "fee:us-ga:cps-application-fee",
-  "name": "CPS-MH application fee",
-  "notes": "From a secondary source.",
+  "name": "CPS-MH training application",
+  "notes": "Charged for each training applied to.",
   "per": "once",
   "place": "place:us-ga",
   "sources": [
    {
-    "source": "source:us-ga:ga-cps-copeland"
+    "source": "source:us-ga:ga-gmhcn-faq"
    }
   ],
   "stage": "application",
@@ -82,13 +99,13 @@
   "currency": "USD",
   "for": "credential:us-ga:cps-mh",
   "id": "fee:us-ga:cps-training-fee",
-  "name": "CPS-MH training",
-  "notes": "From a secondary source.",
+  "name": "CPS-MH training fee",
+  "notes": "Covers registration and materials.",
   "per": "once",
   "place": "place:us-ga",
   "sources": [
    {
-    "source": "source:us-ga:ga-cps-copeland"
+    "source": "source:us-ga:ga-gmhcn-faq"
    }
   ],
   "stage": "other",
@@ -99,15 +116,53 @@
   "audience": "everyone",
   "checked": "2026-12-04",
   "currency": "USD",
-  "for": "credential:us-ga:lpc",
-  "id": "fee:us-ga:lpc-application",
-  "name": "LPC application",
-  "notes": "From a secondary source; confirm on the board's fee schedule.",
+  "for": "credential:us-ga:lcsw",
+  "id": "fee:us-ga:lcsw-application",
+  "name": "Clinical Social Worker application",
+  "notes": "$110 by mail (adds a $10 processing fee).",
   "per": "once",
   "place": "place:us-ga",
   "sources": [
    {
-    "source": "source:us-ga:ga-counseling-fees-secondary"
+    "source": "source:us-ga:ga-composite-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:lmft",
+  "id": "fee:us-ga:lmft-application",
+  "name": "Marriage and Family Therapist application",
+  "notes": "$110 by mail; the AMFT application is the same.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-composite-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:lpc",
+  "id": "fee:us-ga:lpc-application",
+  "name": "LPC application",
+  "notes": "$110 by mail.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-composite-fees"
    }
   ],
   "stage": "application",
@@ -238,6 +293,43 @@
   "sources": [
    {
     "source": "source:us-ga:ga-pharmacy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:psychologist",
+  "id": "fee:us-ga:psy-application",
+  "name": "Psychologist application",
+  "notes": "Nonrefundable; a provisional license is another $100.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-psych-guide"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:psychologist",
+  "id": "fee:us-ga:psy-renewal",
+  "name": "Psychologist renewal",
+  "per": "period",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-psych-guide"
    }
   ],
   "stage": "renewal",

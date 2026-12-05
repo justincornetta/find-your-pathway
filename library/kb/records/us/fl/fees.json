@@ -1,5 +1,24 @@
 [
  {
+  "amount": 110,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:aprn",
+  "id": "fee:us-fl:aprn-application",
+  "name": "APRN application and license",
+  "notes": "Plus Livescan fingerprinting; a dispensing license is $100 extra.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-aprn-board"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
   "amount": 150,
   "audience": "everyone",
   "checked": "2026-12-04",
@@ -111,6 +130,44 @@
   "type": "fee"
  },
  {
+  "amount": 350,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:physician",
+  "id": "fee:us-fl:md-application",
+  "name": "MD application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-md-board"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 355,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:physician",
+  "id": "fee:us-fl:md-initial",
+  "name": "MD initial license",
+  "notes": "Plus a birth-injury compensation fund fee of $250 (or $5,000 for some specialties).",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-md-board"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
   "amount": 305,
   "audience": "everyone",
   "checked": "2026-12-04",
@@ -127,6 +184,79 @@
    }
   ],
   "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:pharmacist",
+  "id": "fee:us-fl:pharm-application",
+  "name": "Pharmacist application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-pharmacist"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 195,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:pharmacist",
+  "id": "fee:us-fl:pharm-initial",
+  "name": "Pharmacist initial license (with $5 unlicensed activity fee)",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-pharmacist"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 350,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:pharmacist",
+  "id": "fee:us-fl:pharm-mpje",
+  "name": "Florida MPJE (paid to NABP)",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-pharmacist"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 620,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:pharmacist",
+  "id": "fee:us-fl:pharm-naplex",
+  "name": "NAPLEX (paid to NABP)",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-pharmacist"
+   }
+  ],
+  "stage": "exam",
   "type": "fee"
  },
  {

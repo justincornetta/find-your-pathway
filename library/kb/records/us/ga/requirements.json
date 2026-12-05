@@ -24,7 +24,7 @@
   "place": "place:us-ga",
   "sources": [
    {
-    "source": "source:us-ga:ga-cadc-secondary"
+    "source": "source:us-ga:ga-adacbga-cadc-ii"
    }
   ],
   "summary": "Regionally accredited.",
@@ -38,7 +38,7 @@
   "place": "place:us-ga",
   "sources": [
    {
-    "source": "source:us-ga:ga-cadc-secondary"
+    "source": "source:us-ga:ga-adacbga-cadc-ii"
    }
   ],
   "summary": "Covering the IC&RC counselor domains, including ethics and trauma-informed care.",
@@ -52,7 +52,7 @@
   "place": "place:us-ga",
   "sources": [
    {
-    "source": "source:us-ga:ga-cadc-secondary"
+    "source": "source:us-ga:ga-adacbga-cadc-ii"
    }
   ],
   "summary": "Work with direct client responsibility.",
@@ -90,14 +90,14 @@
   "checked": "2026-12-04",
   "id": "requirement:us-ga:cps-training",
   "kind": "training_program",
-  "name": "Two-week (nine-day) CPS training",
+  "name": "Five-day CPS training",
   "place": "place:us-ga",
   "sources": [
    {
-    "source": "source:us-ga:ga-cps-copeland"
+    "source": "source:us-ga:ga-gmhcn-faq"
    }
   ],
-  "summary": "Run by the Georgia Mental Health Consumer Network.",
+  "summary": "Run by the Georgia Mental Health Consumer Network; requires a high school diploma and at least a year in recovery.",
   "type": "requirement"
  },
  {
@@ -136,7 +136,7 @@
   "place": "place:us-ga",
   "sources": [
    {
-    "source": "source:us-ga:ga-cadc-secondary"
+    "source": "source:us-ga:ga-adacbga-cadc-ii"
    }
   ],
   "summary": "Within two years of applying.",

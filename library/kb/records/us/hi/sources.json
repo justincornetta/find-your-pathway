@@ -11,6 +11,28 @@
   "url": "https://www.law.cornell.edu/regulations/hawaii/Haw-Code-R-SS-11-177-1-16"
  },
  {
+  "id": "source:us-hi:hi-16-53-22-5",
+  "kind": "regulation",
+  "name": "Haw. Code R. 16-53-22.5, fees for marriage and family therapists",
+  "place": "place:us-hi",
+  "publisher": "Hawaii DCCA (via Cornell LII)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.law.cornell.edu/regulations/hawaii/Haw-Code-R-SS-16-53-22-5"
+ },
+ {
+  "id": "source:us-hi:hi-16-53-27",
+  "kind": "regulation",
+  "name": "Haw. Code R. 16-53-27, fees for the Board of Nursing",
+  "place": "place:us-hi",
+  "publisher": "Hawaii DCCA (via Cornell LII)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.law.cornell.edu/regulations/hawaii/Haw-Code-R-SS-16-53-27"
+ },
+ {
   "id": "source:us-hi:hi-16-89-119",
   "kind": "regulation",
   "name": "Haw. Code R. 16-89-119, Prescriptive authority eligibility requirements",
@@ -110,6 +132,17 @@
   "url": "https://cca.hawaii.gov/wp-content/uploads/2026/07/PVL_Resource_Associate_Psychologist_FAQs_v4_2026-07.pdf"
  },
  {
+  "id": "source:us-hi:hi-csac-instructions",
+  "kind": "fee_schedule",
+  "name": "Hawaii ADAD: CSAC application instructions (2024)",
+  "place": "place:us-hi",
+  "publisher": "Hawaii Department of Health, Alcohol and Drug Abuse Division",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://health.hawaii.gov/substance-abuse/files/2024/04/Application-Instruction-Code-of-Ethics-Core-Functions-2024.pdf"
+ },
+ {
   "id": "source:us-hi:hi-hcps",
   "kind": "agency_page",
   "name": "Hawaii DOH AMHD: Hawai'i Certified Peer Specialist (HCPS)",
@@ -130,6 +163,17 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://copelandcenter.com/content/hawaii"
+ },
+ {
+  "id": "source:us-hi:hi-hcps-packet",
+  "kind": "agency_page",
+  "name": "Hawaii AMHD: HCPS training application packet",
+  "place": "place:us-hi",
+  "publisher": "Hawaii Department of Health, Adult Mental Health Division",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://health.hawaii.gov/amhd/files/2024/08/HCPS-Training-Application-Packet-Enabled.pdf"
  },
  {
   "id": "source:us-hi:hi-lcsw-app",
@@ -165,6 +209,61 @@
   "url": "https://cca.hawaii.gov/pvl/boards/medical"
  },
  {
+  "id": "source:us-hi:hi-mft-app",
+  "kind": "fee_schedule",
+  "name": "Hawaii PVL: requirements and instructions, marriage and family therapist license (06.24)",
+  "place": "place:us-hi",
+  "publisher": "Hawaii DCCA Professional and Vocational Licensing",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cca.hawaii.gov/pvl/files/2024/06/Application-MFT_06.24.pdf"
+ },
+ {
+  "id": "source:us-hi:hi-mft-program",
+  "kind": "fee_schedule",
+  "name": "Hawaii PVL: Marriage and Family Therapist program (renewal fees)",
+  "place": "place:us-hi",
+  "publisher": "Hawaii DCCA Professional and Vocational Licensing",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cca.hawaii.gov/pvl/programs/marriage/"
+ },
+ {
+  "id": "source:us-hi:hi-mhc-app",
+  "kind": "fee_schedule",
+  "name": "Hawaii PVL: requirements and license application, mental health counselor (06.24R)",
+  "place": "place:us-hi",
+  "publisher": "Hawaii DCCA Professional and Vocational Licensing",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cca.hawaii.gov/wp-content/uploads/2026/01/Require-Instruct-App-for-Mental-Health-Counselor_06.24R.pdf"
+ },
+ {
+  "id": "source:us-hi:hi-mhc-program",
+  "kind": "fee_schedule",
+  "name": "Hawaii PVL: Mental Health Counselor program (renewal fees)",
+  "place": "place:us-hi",
+  "publisher": "Hawaii DCCA Professional and Vocational Licensing",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cca.hawaii.gov/pvl/programs/mental/"
+ },
+ {
+  "id": "source:us-hi:hi-nursing-board",
+  "kind": "fee_schedule",
+  "name": "Hawaii Board of Nursing (renewal fees)",
+  "place": "place:us-hi",
+  "publisher": "Hawaii Board of Nursing",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cca.hawaii.gov/pvl/boards/nursing/"
+ },
+ {
   "id": "source:us-hi:hi-pa-app",
   "kind": "fee_schedule",
   "name": "Hawaii PVL: requirements and instructions, physician assistant",
@@ -187,6 +286,17 @@
   "url": "https://cca.hawaii.gov/pvl/files/2022/01/Pharmacist_0122-tms.pdf"
  },
  {
+  "id": "source:us-hi:hi-pharmacy-board",
+  "kind": "fee_schedule",
+  "name": "Hawaii Board of Pharmacy (renewal fees)",
+  "place": "place:us-hi",
+  "publisher": "Hawaii Board of Pharmacy",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cca.hawaii.gov/pvl/boards/pharmacy/"
+ },
+ {
   "id": "source:us-hi:hi-psilocybin-summary",
   "kind": "agency_page",
   "name": "RecordingLaw: Hawaii psilocybin mushroom laws",
@@ -196,6 +306,17 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.recordinglaw.com/us-laws/psilocybin-mushroom-laws/hawaii-psilocybin-mushroom-laws/"
+ },
+ {
+  "id": "source:us-hi:hi-psych-board",
+  "kind": "fee_schedule",
+  "name": "Hawaii Board of Psychology (renewal fees)",
+  "place": "place:us-hi",
+  "publisher": "Hawaii Board of Psychology",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cca.hawaii.gov/pvl/boards/psychology/"
  },
  {
   "id": "source:us-hi:hi-psychologist-app",

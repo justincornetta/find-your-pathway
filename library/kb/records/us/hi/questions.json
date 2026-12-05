@@ -1,55 +1,13 @@
 [
  {
   "about": [
-   "credential:us-hi:aprn"
-  ],
-  "askOf": "issuer:us-hi:nursing-board",
-  "checked": "2026-12-04",
-  "id": "question:us-hi:aprn-fees",
-  "name": "What does the Advanced Practice Registered Nurse (APRN) with prescriptive authority cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-hi",
-  "sources": [
-   {
-    "source": "source:us-hi:hi-457-8-6"
-   },
-   {
-    "source": "source:us-hi:hi-16-89-119"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-hi:csac"
-  ],
-  "askOf": "issuer:us-hi:adad",
-  "checked": "2026-12-04",
-  "id": "question:us-hi:csac-fees",
-  "name": "What does the Certified Substance Abuse Counselor (CSAC) cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-hi",
-  "sources": [
-   {
-    "source": "source:us-hi:hi-11-177-1-16"
-   },
-   {
-    "source": "source:us-hi:hi-adad-cert"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
    "credential:us-hi:hcps"
   ],
   "askOf": "issuer:us-hi:amhd",
   "checked": "2026-12-04",
   "id": "question:us-hi:hcps-fees",
   "name": "What does the Hawai'i Certified Peer Specialist (HCPS) cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "notes": "No fee is published: the AMHD program page, the HCPS training application packet and the Copeland Center summary all list no fee. Ask the AMHD Office of Consumer Affairs, (808) 586-4688.",
   "place": "place:us-hi",
   "sources": [
    {
@@ -57,105 +15,6 @@
    },
    {
     "source": "source:us-hi:hi-hcps-copeland"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-hi:lcsw"
-  ],
-  "askOf": "issuer:us-hi:pvl",
-  "checked": "2026-12-04",
-  "id": "question:us-hi:lcsw-fees",
-  "name": "What does the Licensed Clinical Social Worker (LCSW) cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-hi",
-  "sources": [
-   {
-    "source": "source:us-hi:hi-lcsw-app"
-   },
-   {
-    "source": "source:us-hi:hi-467e-7"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-hi:lmft"
-  ],
-  "askOf": "issuer:us-hi:pvl",
-  "checked": "2026-12-04",
-  "id": "question:us-hi:lmft-fees",
-  "name": "What does the Licensed Marriage and Family Therapist (LMFT) cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-hi",
-  "sources": [
-   {
-    "source": "source:us-hi:hi-aamft"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-hi:lmhc"
-  ],
-  "askOf": "issuer:us-hi:pvl",
-  "checked": "2026-12-04",
-  "id": "question:us-hi:lmhc-fees",
-  "name": "What does the Licensed Mental Health Counselor (LMHC) cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-hi",
-  "sources": [
-   {
-    "source": "source:us-hi:hi-453d-7"
-   },
-   {
-    "source": "source:us-hi:hi-amhc-faq"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-hi:pharmacist"
-  ],
-  "askOf": "issuer:us-hi:pharmacy-board",
-  "checked": "2026-12-04",
-  "id": "question:us-hi:pharmacist-fees",
-  "name": "What does the Pharmacist license cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-hi",
-  "sources": [
-   {
-    "source": "source:us-hi:hi-pharmacist-app"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-hi:psychologist"
-  ],
-  "askOf": "issuer:us-hi:psychology-board",
-  "checked": "2026-12-04",
-  "id": "question:us-hi:psychologist-fees",
-  "name": "What does the Licensed Psychologist cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-hi",
-  "sources": [
-   {
-    "source": "source:us-hi:hi-psychologist-app"
-   },
-   {
-    "source": "source:us-hi:hi-assoc-psych-faq"
    }
   ],
   "status": "open",

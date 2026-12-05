@@ -22,9 +22,12 @@
   "sources": [
    {
     "source": "source:us-fl:fl-aprn-autonomous"
+   },
+   {
+    "source": "source:us-fl:fl-doh23-0044"
    }
   ],
-  "summary": "The default model in Florida.",
+  "summary": "Required for psychiatric practice; autonomous registration covers only primary care.",
   "type": "requirement"
  },
  {

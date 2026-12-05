@@ -110,6 +110,17 @@
   "url": "https://floridasnursing.gov/applying-requirements/"
  },
  {
+  "id": "source:us-fl:fl-aprn-board",
+  "kind": "fee_schedule",
+  "name": "Florida Board of Nursing: Advanced Practice Registered Nurse licensure",
+  "place": "place:us-fl",
+  "publisher": "Florida Board of Nursing",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://floridasnursing.gov/licensing/advanced-practice-registered-nurse/"
+ },
+ {
   "id": "source:us-fl:fl-doh23-0044",
   "kind": "regulation",
   "name": "Florida DOH declaratory statement DOH23-0044DS (autonomous psychiatric APRN scope)",
@@ -163,6 +174,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://floridasmentalhealthprofessions.gov/licensed-mental-health-counselor/"
+ },
+ {
+  "id": "source:us-fl:fl-md-board",
+  "kind": "fee_schedule",
+  "name": "Florida Board of Medicine: Medical Doctor (unrestricted) licensure",
+  "place": "place:us-fl",
+  "publisher": "Florida Board of Medicine",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://flboardofmedicine.gov/licensing/medical-doctor-unrestricted/"
  },
  {
   "id": "source:us-fl:fl-mft-intern",

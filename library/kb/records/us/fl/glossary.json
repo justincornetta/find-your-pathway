@@ -42,11 +42,11 @@
   "name": "DOH",
   "place": "place:us-fl",
   "refs": [
-   "question:us-fl:autonomous-aprn-psychiatry"
+   "credential:us-fl:aprn"
   ],
   "sources": [
    {
-    "source": "source:us-fl:fl-doh23-0044"
+    "source": "source:us-fl:fl-aprn-autonomous"
    }
   ],
   "stands": "Department of Health",

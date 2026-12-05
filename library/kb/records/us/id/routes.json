@@ -13,10 +13,10 @@
   "role": "role:world:addiction-counselor",
   "sources": [
    {
-    "source": "source:us-id:id-adc-secondary"
+    "source": "source:us-id:id-ibadcc-adc"
    },
    {
-    "source": "source:us-id:id-adc-fees-secondary"
+    "source": "source:us-id:icrc-adc"
    },
    {
     "source": "source:us-id:id-dhw-recovery"
@@ -41,6 +41,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-id:aprn",
+  "fees": [
+   "fee:us-id:aprn-application",
+   "fee:us-id:aprn-renewal"
+  ],
   "id": "route:us-id:aprn",
   "kind": "original",
   "name": "Advanced Practice Registered Nurse (APRN)",
@@ -69,6 +73,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-id:cpss",
+  "fees": [
+   "fee:us-id:cpss-training"
+  ],
   "id": "route:us-id:cpss",
   "kind": "original",
   "name": "Certified Peer Support Specialist (CPSS)",
@@ -293,6 +300,11 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-id:physician",
+  "fees": [
+   "fee:us-id:md-application",
+   "fee:us-id:md-initial",
+   "fee:us-id:md-renewal"
+  ],
   "id": "route:us-id:physician",
   "kind": "original",
   "name": "Physician license (MD or DO)",
@@ -327,8 +339,8 @@
   "checked": "2026-12-04",
   "credential": "credential:us-id:prescribing-psychologist",
   "fees": [
-   "fee:us-id:rxp-provisional-fee",
-   "fee:us-id:rxp-certification-fee"
+   "fee:us-id:rxp-application",
+   "fee:us-id:rxp-renewal"
   ],
   "id": "route:us-id:prescribing-psychologist",
   "kind": "original",
@@ -365,6 +377,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-id:psychologist",
+  "fees": [
+   "fee:us-id:psy-application",
+   "fee:us-id:psy-renewal"
+  ],
   "id": "route:us-id:psychologist",
   "kind": "original",
   "name": "Licensed Psychologist",

@@ -70,6 +70,7 @@ Every state follows the same checklist, so states can be built in batches and re
 Source rules:
 - Requirements come from the board's own pages, the statute or the regulation, using a mirror such as Cornell LII or public.law (flagged as secondary) when the official copy cannot be read.
 - Fees come only from a primary source (fee rule, fee schedule or the board's form), or from a dated secondary source flagged in `notes`. If neither exists, or secondary sources disagree, no fee is recorded and the license gets an open question instead of a guess.
+- Every license gets its own fee search, separate from the requirements search: the board's fee table, the renewal box on the program page, the application form PDF and the fee rule in the administrative code. The build stops on a license with no fees unless its `fee_note` says where those searches looked. Fees found on a later pass go in `fees.py` in the build scripts.
 - Each state is checked as it is built: the validator and the tests.
 - When a state is finished, add it to `complete` in `tools/coverage.json`. The validator then fails if the state lacks any core license or the baseline rule. A state that genuinely has no license for a role (Alabama has no state addiction counselor license) gets an exception in that file pointing to the record that explains it.
 

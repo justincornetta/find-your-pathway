@@ -1,5 +1,27 @@
 [
  {
+  "id": "source:us-id:icrc-adc",
+  "kind": "agency_page",
+  "name": "IC&RC: Alcohol and Drug Counselor (ADC) credential standard",
+  "place": "place:us-id",
+  "publisher": "International Certification & Reciprocity Consortium",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://internationalcredentialing.org/icrc-credentials/credentials/"
+ },
+ {
+  "id": "source:us-id:id-16-07-19",
+  "kind": "regulation",
+  "name": "IDAPA 16.07.19, Certification of Peer Support Specialists and Family Support Partners",
+  "place": "place:us-id",
+  "publisher": "Idaho Department of Health and Welfare",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://adminrules.idaho.gov/rules/current/16/160719.pdf"
+ },
+ {
   "id": "source:us-id:id-16-07-19-200",
   "kind": "regulation",
   "name": "IDAPA 16.07.19.200, Peer Support Specialist certification qualifications and requirements",
@@ -88,26 +110,15 @@
   "url": "https://storage.aanp.org/www/documents/no-index/state-fact-sheets/idaho.pdf"
  },
  {
-  "id": "source:us-id:id-adc-fees-secondary",
-  "kind": "agency_page",
-  "name": "HumanServicesEdu: Idaho ADC and AADC (fees)",
+  "id": "source:us-id:id-bom-board",
+  "kind": "fee_schedule",
+  "name": "Idaho Board of Medicine (DOPL): license fees",
   "place": "place:us-id",
-  "publisher": "HumanServicesEdu",
+  "publisher": "Idaho DOPL",
   "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.humanservicesedu.org/idaho-substance-abuse-counselor/"
- },
- {
-  "id": "source:us-id:id-adc-secondary",
-  "kind": "agency_page",
-  "name": "HumanServicesEdu: ADC certification in Idaho (IBADCC requirements)",
-  "place": "place:us-id",
-  "publisher": "HumanServicesEdu",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
-  "type": "source",
-  "url": "https://www.humanservicesedu.org/?p=1122"
+  "url": "https://dopl.idaho.gov/bom/"
  },
  {
   "id": "source:us-id:id-bom-rules",
@@ -119,6 +130,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://adminrules.idaho.gov/rules/2023%20Archive/24/243301.pdf"
+ },
+ {
+  "id": "source:us-id:id-bon-board",
+  "kind": "fee_schedule",
+  "name": "Idaho Board of Nursing (DOPL): license fees",
+  "place": "place:us-id",
+  "publisher": "Idaho DOPL",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dopl.idaho.gov/bon/"
  },
  {
   "id": "source:us-id:id-bon-rules",
@@ -187,6 +209,17 @@
   "url": "https://dopl.idaho.gov/wp-content/uploads/2024/01/COU-Pending-Rules-ZBR.pdf"
  },
  {
+  "id": "source:us-id:id-cpss-copeland",
+  "kind": "agency_page",
+  "name": "Copeland Center: Idaho peer specialist certification",
+  "place": "place:us-id",
+  "publisher": "Copeland Center",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://copelandcenter.com/peer-specialists/idaho"
+ },
+ {
   "id": "source:us-id:id-dhw-peer",
   "kind": "agency_page",
   "name": "Idaho DHW: peer and family support specialists",
@@ -207,6 +240,28 @@
   "tier": "primary",
   "type": "source",
   "url": "https://healthandwelfare.idaho.gov/providers/behavioral-health-providers/recovery-coaching"
+ },
+ {
+  "id": "source:us-id:id-ibadcc-adc",
+  "kind": "fee_schedule",
+  "name": "IBADCC: Alcohol/Drug Counselor (ADC)",
+  "place": "place:us-id",
+  "publisher": "Idaho Board of Alcohol/Drug Counselor Certification",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ibadcc.org/adc"
+ },
+ {
+  "id": "source:us-id:id-ibadcc-supervision",
+  "kind": "agency_page",
+  "name": "IBADCC: supervision requirements form",
+  "place": "place:us-id",
+  "publisher": "Idaho Board of Alcohol/Drug Counselor Certification",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://form.jotform.com/250576542031148"
  },
  {
   "id": "source:us-id:id-mft-app",
@@ -251,6 +306,17 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.recordinglaw.com/us-laws/psilocybin-mushroom-laws/idaho-psilocybin-mushroom-laws/"
+ },
+ {
+  "id": "source:us-id:id-psy-board",
+  "kind": "fee_schedule",
+  "name": "Idaho Board of Psychologist Examiners (DOPL): license fees",
+  "place": "place:us-id",
+  "publisher": "Idaho DOPL",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dopl.idaho.gov/psy/"
  },
  {
   "id": "source:us-id:id-rxp-cert-app",

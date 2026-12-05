@@ -2,6 +2,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ga:aprn",
+  "fees": [
+   "fee:us-ga:aprn-authorization"
+  ],
   "id": "route:us-ga:aprn",
   "kind": "original",
   "name": "Advanced Practice Registered Nurse (APRN)",
@@ -45,7 +48,7 @@
   "role": "role:world:addiction-counselor",
   "sources": [
    {
-    "source": "source:us-ga:ga-cadc-secondary"
+    "source": "source:us-ga:ga-adacbga-cadc-ii"
    },
    {
     "source": "source:us-ga:ga-cacj-practitioners"
@@ -91,7 +94,7 @@
     "source": "source:us-ga:ga-cps-application"
    },
    {
-    "source": "source:us-ga:ga-cps-copeland"
+    "source": "source:us-ga:ga-gmhcn-faq"
    }
   ],
   "steps": [
@@ -117,6 +120,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ga:lcsw",
+  "fees": [
+   "fee:us-ga:lcsw-application"
+  ],
   "id": "route:us-ga:lcsw",
   "kind": "original",
   "name": "Licensed Clinical Social Worker (LCSW)",
@@ -146,6 +152,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ga:lmft",
+  "fees": [
+   "fee:us-ga:lmft-application"
+  ],
   "id": "route:us-ga:lmft",
   "kind": "original",
   "name": "Licensed Marriage and Family Therapist (LMFT)",
@@ -344,6 +353,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ga:psychologist",
+  "fees": [
+   "fee:us-ga:psy-application",
+   "fee:us-ga:psy-renewal"
+  ],
   "id": "route:us-ga:psychologist",
   "kind": "original",
   "name": "Licensed Psychologist",

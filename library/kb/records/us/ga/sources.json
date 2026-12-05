@@ -110,6 +110,28 @@
   "url": "https://rules.sos.ga.gov/gac/510-2."
  },
  {
+  "id": "source:us-ga:ga-adacbga-cadc-ii",
+  "kind": "agency_page",
+  "name": "ADACBGA: CADC-II requirements (2025)",
+  "place": "place:us-ga",
+  "publisher": "Alcohol and Drug Abuse Certification Board of Georgia",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://adacbga.org/wp-content/uploads/2025/03/CADC-II-2025-updated.pdf"
+ },
+ {
+  "id": "source:us-ga:ga-adacbga-cadc-ii-fees",
+  "kind": "fee_schedule",
+  "name": "ADACBGA: CADC-II requirements and fees",
+  "place": "place:us-ga",
+  "publisher": "Alcohol and Drug Abuse Certification Board of Georgia",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://adacbga.org/wp-content/uploads/2022/01/CADC-II-2025.pdf"
+ },
+ {
   "id": "source:us-ga:ga-aprn-summary",
   "kind": "agency_page",
   "name": "Georgia Composite Medical Board: APRN information summary (June 2024)",
@@ -132,26 +154,15 @@
   "url": "https://cacj.georgia.gov/document/document/practitioner-table/download"
  },
  {
-  "id": "source:us-ga:ga-cadc-secondary",
-  "kind": "agency_page",
-  "name": "PublicHealthOnline: Georgia addiction counselor certification (ADACBGA requirements)",
+  "id": "source:us-ga:ga-composite-fees",
+  "kind": "fee_schedule",
+  "name": "Georgia Composite Board: fee schedule",
   "place": "place:us-ga",
-  "publisher": "PublicHealthOnline",
+  "publisher": "Georgia Secretary of State",
   "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.publichealthonline.org/?p=99196"
- },
- {
-  "id": "source:us-ga:ga-counseling-fees-secondary",
-  "kind": "agency_page",
-  "name": "PublicHealthOnline: Georgia counseling license requirements (APC and LPC fees)",
-  "place": "place:us-ga",
-  "publisher": "PublicHealthOnline",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
-  "type": "source",
-  "url": "https://www.publichealthonline.org/?p=100179"
+  "url": "https://sos.ga.gov/sites/default/files/forms/41%20Reference%20-%20Fee%20Schedule.pdf"
  },
  {
   "id": "source:us-ga:ga-cps-application",
@@ -165,17 +176,6 @@
   "url": "https://gmhcn.org/cps-application-process"
  },
  {
-  "id": "source:us-ga:ga-cps-copeland",
-  "kind": "agency_page",
-  "name": "Copeland Center: Georgia peer specialist certification",
-  "place": "place:us-ga",
-  "publisher": "Copeland Center",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
-  "type": "source",
-  "url": "https://copelandcenter.com/peer-specialists/georgia"
- },
- {
   "id": "source:us-ga:ga-dbhdd-cps",
   "kind": "agency_page",
   "name": "Georgia DBHDD: Certified Peer Specialists",
@@ -187,6 +187,17 @@
   "url": "https://dbhdd.georgia.gov/node/16751"
  },
  {
+  "id": "source:us-ga:ga-gbon-fees",
+  "kind": "fee_schedule",
+  "name": "Georgia Board of Nursing: fee schedule",
+  "place": "place:us-ga",
+  "publisher": "Georgia Board of Nursing",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://sos.ga.gov/sites/default/files/forms/38%20Reference%20-%20GBON%20Fee%20Schedule.pdf"
+ },
+ {
   "id": "source:us-ga:ga-gcmb-fees",
   "kind": "fee_schedule",
   "name": "Georgia Composite Medical Board: fee schedule",
@@ -196,6 +207,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://medicalboard.georgia.gov/licensure-information/fee-schedule"
+ },
+ {
+  "id": "source:us-ga:ga-gmhcn-faq",
+  "kind": "fee_schedule",
+  "name": "Georgia CPS Project (GMHCN): frequently asked questions",
+  "place": "place:us-ga",
+  "publisher": "Georgia Mental Health Consumer Network",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.gmhcn.org/cps-frequently-asked-questions"
  },
  {
   "id": "source:us-ga:ga-hb382",
@@ -295,6 +317,17 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.recordinglaw.com/us-laws/psilocybin-mushroom-laws/georgia-psilocybin-mushroom-laws/"
+ },
+ {
+  "id": "source:us-ga:ga-psych-guide",
+  "kind": "fee_schedule",
+  "name": "Georgia Secretary of State: How to Guide, Psychologist",
+  "place": "place:us-ga",
+  "publisher": "Georgia State Board of Examiners of Psychologists",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://sos.ga.gov/how-to-guide/how-guide-psychologist"
  },
  {
   "id": "source:us-ga:ga-psych-instructions",

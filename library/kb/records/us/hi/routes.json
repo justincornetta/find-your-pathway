@@ -2,6 +2,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-hi:aprn",
+  "fees": [
+   "fee:us-hi:aprn-application",
+   "fee:us-hi:aprn-renewal"
+  ],
   "id": "route:us-hi:aprn",
   "kind": "original",
   "name": "Advanced Practice Registered Nurse (APRN) with prescriptive authority",
@@ -34,6 +38,11 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-hi:csac",
+  "fees": [
+   "fee:us-hi:csac-application",
+   "fee:us-hi:csac-exam",
+   "fee:us-hi:csac-renewal"
+  ],
   "id": "route:us-hi:csac",
   "kind": "original",
   "name": "Certified Substance Abuse Counselor (CSAC)",
@@ -98,6 +107,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-hi:lcsw",
+  "fees": [
+   "fee:us-hi:lcsw-application",
+   "fee:us-hi:lcsw-license"
+  ],
   "id": "route:us-hi:lcsw",
   "kind": "original",
   "name": "Licensed Clinical Social Worker (LCSW)",
@@ -130,6 +143,11 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-hi:lmft",
+  "fees": [
+   "fee:us-hi:lmft-application",
+   "fee:us-hi:lmft-license",
+   "fee:us-hi:lmft-renewal"
+  ],
   "id": "route:us-hi:lmft",
   "kind": "original",
   "name": "Licensed Marriage and Family Therapist (LMFT)",
@@ -159,6 +177,11 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-hi:lmhc",
+  "fees": [
+   "fee:us-hi:lmhc-application",
+   "fee:us-hi:lmhc-license",
+   "fee:us-hi:lmhc-renewal"
+  ],
   "id": "route:us-hi:lmhc",
   "kind": "original",
   "name": "Licensed Mental Health Counselor (LMHC)",
@@ -235,6 +258,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-hi:pharmacist",
+  "fees": [
+   "fee:us-hi:pharm-application",
+   "fee:us-hi:pharm-renewal"
+  ],
   "id": "route:us-hi:pharmacist",
   "kind": "original",
   "name": "Pharmacist license",
@@ -307,6 +334,11 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-hi:psychologist",
+  "fees": [
+   "fee:us-hi:psy-application",
+   "fee:us-hi:psy-license",
+   "fee:us-hi:psy-renewal"
+  ],
   "id": "route:us-hi:psychologist",
   "kind": "original",
   "name": "Licensed Psychologist",
