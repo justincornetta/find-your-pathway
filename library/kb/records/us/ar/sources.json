@@ -99,15 +99,48 @@
   "url": "https://armedicalboard.adh.arkansas.gov/faq.aspx?type=1"
  },
  {
-  "id": "source:us-ar:asmb-pa",
+  "id": "source:us-ar:asmb-pa-delegation",
   "kind": "agency_page",
-  "name": "Arkansas State Medical Board: physician assistants (Ark. Code 17-105, Rule 24)",
+  "name": "Arkansas State Medical Board: PA delegation agreement form",
   "place": "place:us-ar",
   "publisher": "Arkansas State Medical Board",
   "retrieved": "2026-12-04",
   "tier": "primary",
   "type": "source",
-  "url": "https://armedicalboard.adh.arkansas.gov"
+  "url": "https://armedicalboard.adh.arkansas.gov/Professionals/pdf/PA_DelegationAgreement.pdf"
+ },
+ {
+  "id": "source:us-ar:asmb-pa-faq",
+  "kind": "agency_page",
+  "name": "Arkansas State Medical Board: physician assistant FAQs",
+  "place": "place:us-ar",
+  "publisher": "Arkansas State Medical Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://armedicalboard.adh.arkansas.gov/faq.aspx?type=2"
+ },
+ {
+  "id": "source:us-ar:asmb-rule-24",
+  "kind": "regulation",
+  "name": "Arkansas State Medical Board Rule 24, Rules governing physician assistants",
+  "place": "place:us-ar",
+  "publisher": "Arkansas State Medical Board (via Cornell LII)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://law.cornell.edu/regulations/arkansas/007-33-22-Ark-Code-R-SS-010"
+ },
+ {
+  "id": "source:us-ar:asmb-rule-24-2015",
+  "kind": "regulation",
+  "name": "Arkansas State Medical Board Regulation 24 (2015 text: jurisprudence exam, CME)",
+  "place": "place:us-ar",
+  "publisher": "Arkansas State Medical Board (via Justia)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://regulations.justia.com/states/arkansas/agency-060/rule-060-00-15-009/"
  },
  {
   "id": "source:us-ar:dhs-peer-certified",

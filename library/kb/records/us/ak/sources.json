@@ -121,6 +121,17 @@
   "url": "https://www.impactce.com/approvals/board/43/alaska-commission-for-behavioral-health-certification?brand_id=7"
  },
  {
+  "id": "source:us-ak:med-4105",
+  "kind": "fee_schedule",
+  "name": "Alaska State Medical Board: application for license to practice medicine or osteopathy (08-4105)",
+  "place": "place:us-ak",
+  "publisher": "Alaska State Medical Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://commerce.alaska.gov/web/Portals/5/pub/med4105.pdf"
+ },
+ {
   "id": "source:us-ak:med-4226",
   "kind": "fee_schedule",
   "name": "Alaska State Medical Board: physician assistant license application (08-4226)",
@@ -141,6 +152,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://commerce.alaska.gov/web/Portals/5/pub/med4892.pdf"
+ },
+ {
+  "id": "source:us-ak:med-faq",
+  "kind": "agency_page",
+  "name": "Alaska State Medical Board: frequently asked questions",
+  "place": "place:us-ak",
+  "publisher": "Alaska State Medical Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://commerce.alaska.gov/web/cbpl/ProfessionalLicensing/StateMedicalBoard/FrequentlyAskedQuestions"
  },
  {
   "id": "source:us-ak:mft-exams",

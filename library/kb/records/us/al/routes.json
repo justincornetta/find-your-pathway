@@ -1,6 +1,31 @@
 [
  {
   "checked": "2026-12-04",
+  "credential": "credential:us-al:cps",
+  "id": "route:us-al:cps",
+  "kind": "original",
+  "name": "Certified Peer Specialist (CPS)",
+  "place": "place:us-al",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-al:admh-cps-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-al:cps-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
   "credential": "credential:us-al:crnp",
   "fees": [
    "fee:us-al:collab-commencement"
@@ -34,6 +59,38 @@
    {
     "order": 4,
     "requirement": "requirement:us-al:rx-pharmacology"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-al:crss",
+  "id": "route:us-al:crss",
+  "kind": "original",
+  "name": "Certified Recovery Support Specialist (CRSS)",
+  "place": "place:us-al",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-al:admh-crss"
+   },
+   {
+    "source": "source:us-al:admh-crss-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-al:crss-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-al:crss-exam"
    }
   ],
   "type": "route"
@@ -145,6 +202,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-al:pa",
+  "fees": [
+   "fee:us-al:pa-application",
+   "fee:us-al:pa-renewal"
+  ],
   "id": "route:us-al:pa",
   "kind": "original",
   "name": "Physician Assistant (PA) license",
@@ -152,7 +213,16 @@
   "role": "role:world:physician-assistant-psychiatry",
   "sources": [
    {
-    "source": "source:us-al:albme-pa"
+    "source": "source:us-al:al-540-x-7-04"
+   },
+   {
+    "source": "source:us-al:al-540-x-7-06"
+   },
+   {
+    "source": "source:us-al:al-540-x-7-07"
+   },
+   {
+    "source": "source:us-al:al-540-x-7-15"
    }
   ],
   "steps": [
@@ -167,6 +237,50 @@
    {
     "order": 3,
     "requirement": "requirement:us-al:pa-registration"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-al:pharmacist",
+  "fees": [
+   "fee:us-al:pharm-exam",
+   "fee:us-al:pharm-initial"
+  ],
+  "id": "route:us-al:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-al",
+  "role": "role:world:psychiatric-pharmacist",
+  "sources": [
+   {
+    "source": "source:us-al:albop-pharmacist"
+   },
+   {
+    "source": "source:us-al:al-680-x-2-34"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-al:pharm-intern-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:mpje"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-al:pharm-interview"
    }
   ],
   "type": "route"

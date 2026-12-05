@@ -32,6 +32,48 @@
  },
  {
   "checked": "2026-12-04",
+  "id": "requirement:us-al:cps-training",
+  "kind": "training_program",
+  "name": "Complete ADMH Certified Peer Specialist training and exam",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:admh-cps-app"
+   }
+  ],
+  "summary": "Applicants need a high school diploma or GED and must be willing to share their experience of mental illness.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:crss-exam",
+  "kind": "exam",
+  "name": "Pass the CRSS exam with at least 70",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:admh-crss"
+   }
+  ],
+  "summary": "Given at the end of the training.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:crss-training",
+  "kind": "training_program",
+  "name": "40 hours of ADMH-approved CRSS training",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:admh-crss"
+   }
+  ],
+  "summary": "Applicants also need two written references.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
   "id": "requirement:us-al:lamfta",
   "kind": "holds_credential",
   "name": "Hold a Licensed Marriage and Family Therapy Associate (LAMFTA) license",
@@ -95,15 +137,43 @@
  {
   "checked": "2026-12-04",
   "id": "requirement:us-al:pa-registration",
-  "kind": "position",
-  "name": "Registration with a supervising physician",
+  "kind": "application",
+  "name": "Registration agreement with a board-approved supervising physician",
   "place": "place:us-al",
   "sources": [
    {
-    "source": "source:us-al:albme-pa"
+    "source": "source:us-al:al-540-x-7-15"
    }
   ],
-  "summary": "The PA and physician register their supervisory relationship with the board before practice.",
+  "summary": "Filed with the board, which may interview the physician and PA before approving it.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:pharm-intern-hours",
+  "kind": "supervised_hours",
+  "name": "1,500 internship hours",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:albop-pharmacist"
+   }
+  ],
+  "summary": "Certified by the school of pharmacy.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:pharm-interview",
+  "kind": "other",
+  "name": "Interview with the Board of Pharmacy",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:albop-pharmacist"
+   }
+  ],
+  "summary": "Required after the exams before the license is issued.",
   "type": "requirement"
  },
  {

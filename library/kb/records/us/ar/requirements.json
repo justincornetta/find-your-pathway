@@ -228,16 +228,33 @@
  },
  {
   "checked": "2026-12-04",
-  "id": "requirement:us-ar:pa-supervision",
-  "kind": "position",
-  "name": "Supervising physician",
+  "id": "requirement:us-ar:pa-delegation",
+  "kind": "application",
+  "name": "Board-accepted delegation agreement with a supervising physician",
   "place": "place:us-ar",
   "sources": [
    {
-    "source": "source:us-ar:asmb-pa"
+    "source": "source:us-ar:asmb-rule-24"
+   },
+   {
+    "source": "source:us-ar:asmb-pa-delegation"
    }
   ],
-  "summary": "Practice is delegated by an Arkansas-licensed supervising physician.",
+  "summary": "Written on the board's form and accepted before licensure; changes need board approval first.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ar:pa-jurisprudence",
+  "kind": "exam",
+  "name": "Pass the Arkansas State Medical Board jurisprudence exam",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:asmb-rule-24-2015"
+   }
+  ],
+  "summary": "Covers the Medical Practices Act, the Physician Assistant Act and the board's rules.",
   "type": "requirement"
  },
  {

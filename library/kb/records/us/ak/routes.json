@@ -296,6 +296,50 @@
  },
  {
   "checked": "2026-12-04",
+  "credential": "credential:us-ak:physician",
+  "fees": [
+   "fee:us-ak:physician-application",
+   "fee:us-ak:physician-license"
+  ],
+  "id": "route:us-ak:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-ak",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-ak:med-4105"
+   },
+   {
+    "source": "source:us-ak:med-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ak:postgrad-training"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-ak:pain-opioid-education"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
   "credential": "credential:us-ak:psychologist",
   "id": "route:us-ak:psychologist",
   "kind": "original",

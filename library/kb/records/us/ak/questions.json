@@ -106,24 +106,6 @@
  },
  {
   "about": [
-   "issuer:us-ak:medical-board"
-  ],
-  "askOf": "issuer:us-ak:medical-board",
-  "checked": "2026-12-04",
-  "id": "question:us-ak:physician",
-  "name": "What postgraduate training and exams does the Alaska State Medical Board require for a physician license?",
-  "notes": "Physician requirements were not checked in this pass.",
-  "place": "place:us-ak",
-  "sources": [
-   {
-    "source": "source:us-ak:pco-faq"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
    "credential:us-ak:psychologist"
   ],
   "askOf": "issuer:us-ak:psychology-board",

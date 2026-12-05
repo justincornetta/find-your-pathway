@@ -22,6 +22,45 @@
  },
  {
   "about": [
+   "credential:us-al:cps"
+  ],
+  "askOf": "issuer:us-al:admh",
+  "checked": "2026-12-04",
+  "id": "question:us-al:cps-fees",
+  "name": "What does the Certified Peer Specialist (CPS) cost to apply for and renew?",
+  "notes": "ADMH lists no fee for the training.",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:admh-cps-app"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-al:crss"
+  ],
+  "askOf": "issuer:us-al:admh",
+  "checked": "2026-12-04",
+  "id": "question:us-al:crss-fees",
+  "name": "What does the Certified Recovery Support Specialist (CRSS) cost to apply for and renew?",
+  "notes": "ADMH lists no fee for the training or exam.",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:admh-crss"
+   },
+   {
+    "source": "source:us-al:admh-crss-app"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
    "credential:us-al:licsw"
   ],
   "askOf": "issuer:us-al:sw-board",
@@ -54,59 +93,6 @@
   "sources": [
    {
     "source": "source:us-al:ala-536-x-2-02"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-al:pa"
-  ],
-  "askOf": "issuer:us-al:albme",
-  "checked": "2026-12-04",
-  "id": "question:us-al:pa-fees",
-  "name": "What does the Physician Assistant (PA) license cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-al",
-  "sources": [
-   {
-    "source": "source:us-al:albme-pa"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "issuer:us-al:admh"
-  ],
-  "askOf": "issuer:us-al:admh",
-  "checked": "2026-12-04",
-  "id": "question:us-al:peer-certification",
-  "name": "What are the current requirements for Alabama's Certified Peer Specialist and Certified Recovery Support Specialist?",
-  "notes": "Alabama has a state-endorsed peer certification, separating mental health (CPS) from substance use (CRSS); details need the ADMH source.",
-  "place": "place:us-al",
-  "sources": [
-   {
-    "source": "source:us-al:copeland-al"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "issuer:us-al:albme"
-  ],
-  "checked": "2026-12-04",
-  "id": "question:us-al:pharmacist",
-  "name": "What internship hours does the Alabama Board of Pharmacy require for licensure by exam?",
-  "notes": "Pharmacist requirements were not checked in this pass.",
-  "place": "place:us-al",
-  "sources": [
-   {
-    "source": "source:us-al:albme-annual-2023"
    }
   ],
   "status": "open",

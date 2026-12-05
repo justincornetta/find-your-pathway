@@ -70,11 +70,17 @@
   "checked": "2026-12-04",
   "id": "question:us-ar:pa-fees",
   "name": "What does the Physician Assistant (PA) license cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "notes": "Rule 24 refers to a licensure fee but the amount was not in the sources found.",
   "place": "place:us-ar",
   "sources": [
    {
-    "source": "source:us-ar:asmb-pa"
+    "source": "source:us-ar:asmb-rule-24"
+   },
+   {
+    "source": "source:us-ar:asmb-pa-faq"
+   },
+   {
+    "source": "source:us-ar:asmb-pa-delegation"
    }
   ],
   "status": "open",

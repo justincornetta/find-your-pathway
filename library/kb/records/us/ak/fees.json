@@ -165,5 +165,41 @@
   ],
   "stage": "initial_license",
   "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:physician",
+  "id": "fee:us-ak:physician-application",
+  "name": "Physician application (nonrefundable)",
+  "per": "once",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:med-4105"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 425,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:physician",
+  "id": "fee:us-ak:physician-license",
+  "name": "Physician license",
+  "per": "once",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:med-4105"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
  }
 ]

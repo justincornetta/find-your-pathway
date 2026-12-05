@@ -36,5 +36,78 @@
   ],
   "stage": "application",
   "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:pa",
+  "id": "fee:us-al:pa-application",
+  "name": "PA license application",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-540-x-7-06"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:pa",
+  "id": "fee:us-al:pa-renewal",
+  "name": "PA annual license renewal",
+  "per": "year",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-540-x-7-07"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:pharmacist",
+  "id": "fee:us-al:pharm-exam",
+  "name": "Pharmacist licensure examination fee (board)",
+  "notes": "NABP's own NAPLEX and MPJE fees are separate.",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-680-x-2-34"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:pharmacist",
+  "id": "fee:us-al:pharm-initial",
+  "name": "Pharmacist initial registration",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-680-x-2-34"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
  }
 ]

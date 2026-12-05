@@ -181,6 +181,20 @@
  },
  {
   "checked": "2026-12-04",
+  "id": "requirement:us-ak:pain-opioid-education",
+  "kind": "coursework",
+  "name": "Education in pain management and opioid use and addiction",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:med-4105"
+   }
+  ],
+  "summary": "Required with the application.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
   "id": "requirement:us-ak:peer-training",
   "kind": "training_program",
   "name": "Commission-approved peer support training",
@@ -194,6 +208,20 @@
    }
   ],
   "summary": "Training and an online manual guide each step; see the Commission for the hours at each level.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:postgrad-training",
+  "kind": "position",
+  "name": "Two years of accredited postgraduate training (three for international graduates)",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:med-4105"
+   }
+  ],
+  "summary": "U.S. graduates since 1995 need two years in accredited programs; graduates of schools outside the U.S. and Canada need three.",
   "type": "requirement"
  },
  {

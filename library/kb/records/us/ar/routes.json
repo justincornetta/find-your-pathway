@@ -242,7 +242,13 @@
   "role": "role:world:physician-assistant-psychiatry",
   "sources": [
    {
-    "source": "source:us-ar:asmb-pa"
+    "source": "source:us-ar:asmb-rule-24"
+   },
+   {
+    "source": "source:us-ar:asmb-pa-faq"
+   },
+   {
+    "source": "source:us-ar:asmb-pa-delegation"
    }
   ],
   "steps": [
@@ -256,7 +262,11 @@
    },
    {
     "order": 3,
-    "requirement": "requirement:us-ar:pa-supervision"
+    "requirement": "requirement:us-ar:pa-jurisprudence"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ar:pa-delegation"
    }
   ],
   "type": "route"

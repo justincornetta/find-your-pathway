@@ -72,6 +72,20 @@
  },
  {
   "checked": "2026-12-04",
+  "id": "issuer:us-al:pharmacy-board",
+  "kind": "board",
+  "name": "Alabama State Board of Pharmacy",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:albop-pharmacist"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://albop.com"
+ },
+ {
+  "checked": "2026-12-04",
   "id": "issuer:us-al:psychology-board",
   "kind": "board",
   "name": "Alabama Board of Examiners in Psychology",
