@@ -54,6 +54,31 @@
   "type": "fee"
  },
  {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:cpss",
+  "id": "fee:us-ky:cpss-training",
+  "name": "Adult peer support specialist course (example provider)",
+  "notes": "Training providers set their own prices; this is Maysville Community and Technical College's registration fee. The state rule sets no certification fee. The KBADC peer registration (RADPSS) is $50 to apply, $150 for the exam and $100 to issue.",
+  "per": "once",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-mctc-apss"
+   },
+   {
+    "source": "source:us-ky:ky-908-2-220"
+   },
+   {
+    "source": "source:us-ky:ky-radpss"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
   "amount": 50,
   "audience": "everyone",
   "checked": "2026-12-04",

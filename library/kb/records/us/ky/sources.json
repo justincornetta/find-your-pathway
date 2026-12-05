@@ -176,6 +176,17 @@
   "url": "https://bsw.ky.gov/Pages/Licensure.aspx"
  },
  {
+  "id": "source:us-ky:ky-dbhdid-cap",
+  "kind": "agency_page",
+  "name": "DBHDID: How to become a peer support specialist in Kentucky",
+  "place": "place:us-ky",
+  "publisher": "Kentucky Department for Behavioral Health, Developmental and Intellectual Disabilities",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dbhdid.ky.gov/dbh/cap.aspx"
+ },
+ {
   "id": "source:us-ky:ky-kbn-rx",
   "kind": "agency_page",
   "name": "Kentucky Board of Nursing: Prescriptive authority (CAPA-NS and CAPA-CS)",
@@ -207,6 +218,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://lpc.ky.gov/Documents/DPL-LPC-04-LPCC-Application--FINAL.pdf"
+ },
+ {
+  "id": "source:us-ky:ky-mctc-apss",
+  "kind": "fee_schedule",
+  "name": "Maysville Community and Technical College: Adult Peer Support Specialist course registration",
+  "place": "place:us-ky",
+  "publisher": "Maysville Community and Technical College (KCTCS)",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://maysville.kctcs.edu/landing/apss-csa-bridge.aspx"
  },
  {
   "id": "source:us-ky:ky-peer-faq",

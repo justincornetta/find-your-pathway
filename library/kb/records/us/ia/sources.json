@@ -220,6 +220,17 @@
   "url": "https://iowabc.org/cadc/"
  },
  {
+  "id": "source:us-ia:ia-ibc-cadc-app",
+  "kind": "fee_schedule",
+  "name": "Iowa Board of Certification: CADC application (2026)",
+  "place": "place:us-ia",
+  "publisher": "Iowa Board of Certification",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://iowabc.org/wp-content/uploads/2026/09/cadc-app-2026-1-1.pdf"
+ },
+ {
   "id": "source:us-ia:ia-ibc-counselor-handbook",
   "kind": "handbook",
   "name": "Iowa Board of Certification: Alcohol and drug counselors handbook (May 2026)",

@@ -22,6 +22,43 @@
   "type": "fee"
  },
  {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ia:cadc",
+  "id": "fee:us-ia:cadc-application",
+  "name": "Application review, exam and two years of certification",
+  "notes": "Nonrefundable; a retest is $140. The fee schedule linked from IBC's CADC page returns 404, but the application form lists the fees.",
+  "per": "once",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-ibc-cadc-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 220,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ia:cadc",
+  "id": "fee:us-ia:cadc-renewal",
+  "name": "Recertification (two years)",
+  "per": "period",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-ibc-cadc-app"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 123,
   "audience": "everyone",
   "checked": "2026-12-04",

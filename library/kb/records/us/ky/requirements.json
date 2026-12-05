@@ -31,14 +31,17 @@
   "checked": "2026-12-04",
   "id": "requirement:us-ky:cpss-training",
   "kind": "training_program",
-  "name": "60 hours of face-to-face training",
+  "name": "Approved peer support specialist training (30 hours now; 60 from July 2027)",
   "place": "place:us-ky",
   "sources": [
+   {
+    "source": "source:us-ky:ky-dbhdid-cap"
+   },
    {
     "source": "source:us-ky:ky-908-2-220"
    }
   ],
-  "summary": "50 hours in recovery, advocacy, mentoring and ethics plus 10 on the population served, from an approved provider.",
+  "summary": "The current adult course is 30 hours with an approved provider. Under the amended rule, applicants from July 1, 2027 need 60 face-to-face hours: 50 in recovery, advocacy, mentoring and ethics plus 10 on the population served.",
   "type": "requirement"
  },
  {

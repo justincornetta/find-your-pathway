@@ -39,6 +39,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ky:cpss",
+  "fees": [
+   "fee:us-ky:cpss-training"
+  ],
   "id": "route:us-ky:cpss",
   "kind": "original",
   "name": "Certified Peer Support Specialist (CPSS)",
@@ -53,6 +56,12 @@
    },
    {
     "source": "source:us-ky:ky-radpss"
+   },
+   {
+    "source": "source:us-ky:ky-dbhdid-cap"
+   },
+   {
+    "source": "source:us-ky:ky-mctc-apss"
    }
   ],
   "steps": [
