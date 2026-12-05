@@ -1,0 +1,397 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-id:adc",
+  "fees": [
+   "fee:us-id:adc-application",
+   "fee:us-id:adc-exam"
+  ],
+  "id": "route:us-id:adc",
+  "kind": "original",
+  "name": "Alcohol/Drug Counselor (ADC)",
+  "place": "place:us-id",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-id:id-adc-secondary"
+   },
+   {
+    "source": "source:us-id:id-adc-fees-secondary"
+   },
+   {
+    "source": "source:us-id:id-dhw-recovery"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-id:adc-education"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-id:adc-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-id:icrc-adc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-id:aprn",
+  "id": "route:us-id:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-id",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-id:id-aanp"
+   },
+   {
+    "source": "source:us-id:id-bon-rules"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-id:cpss",
+  "id": "route:us-id:cpss",
+  "kind": "original",
+  "name": "Certified Peer Support Specialist (CPSS)",
+  "place": "place:us-id",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-id:id-16-07-19-200"
+   },
+   {
+    "source": "source:us-id:id-dhw-peer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-id:cpss-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-id:cpss-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-id:lcpc",
+  "fees": [
+   "fee:us-id:lcpc-application",
+   "fee:us-id:lcpc-renewal"
+  ],
+  "id": "route:us-id:lcpc",
+  "kind": "original",
+  "name": "Licensed Clinical Professional Counselor (LCPC)",
+  "place": "place:us-id",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-id:id-cou-zbr"
+   },
+   {
+    "source": "source:us-id:id-cou-rules-2026"
+   },
+   {
+    "source": "source:us-id:id-cou-board"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-id:lpc"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:nce"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-id:lcpc-hours"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-id:ncmhce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-id:lcsw",
+  "fees": [
+   "fee:us-id:lcsw-upgrade",
+   "fee:us-id:lcsw-renewal"
+  ],
+  "id": "route:us-id:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-id",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-id:id-24-14-01-100"
+   },
+   {
+    "source": "source:us-id:id-swo-guidance"
+   },
+   {
+    "source": "source:us-id:id-swo-board"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-id:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-id:lmft",
+  "fees": [
+   "fee:us-id:lmft-application",
+   "fee:us-id:lmft-renewal"
+  ],
+  "id": "route:us-id:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-id",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-id:id-mft-app"
+   },
+   {
+    "source": "source:us-id:id-cou-board"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:amftrb"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-id:lmft-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-id:pa",
+  "fees": [
+   "fee:us-id:pa-license",
+   "fee:us-id:pa-renewal"
+  ],
+  "id": "route:us-id:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-id",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-id:id-pa-rules"
+   },
+   {
+    "source": "source:us-id:id-paac"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-id:pa-cpa"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-id:pharmacist",
+  "fees": [
+   "fee:us-id:pharm-license"
+  ],
+  "id": "route:us-id:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-id",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-id:id-54-1722"
+   },
+   {
+    "source": "source:us-id:id-bop-pharmacists"
+   },
+   {
+    "source": "source:us-id:id-bop-fees-2020"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-id:physician",
+  "id": "route:us-id:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-id",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-id:id-bom-rules"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-id:pgy1"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-id:prescribing-psychologist",
+  "fees": [
+   "fee:us-id:rxp-provisional-fee",
+   "fee:us-id:rxp-certification-fee"
+  ],
+  "id": "route:us-id:prescribing-psychologist",
+  "kind": "original",
+  "name": "Prescribing psychologist (certification of prescriptive authority)",
+  "place": "place:us-id",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-id:id-rxp-cert-app"
+   },
+   {
+    "source": "source:us-id:id-rxp-prov-app"
+   },
+   {
+    "source": "source:us-id:id-24-12-01-200"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-id:rxp-licensed"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-id:rxp-provisional"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-id:rxp-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-id:psychologist",
+  "id": "route:us-id:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-id",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-id:id-54-2307"
+   },
+   {
+    "source": "source:us-id:id-24-12-01-200"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-id:psy-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ }
+]

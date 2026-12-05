@@ -1,0 +1,241 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-id:adc-education",
+  "kind": "coursework",
+  "name": "270 hours of addiction education",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-adc-secondary"
+   }
+  ],
+  "summary": "At least 30 hours in each of the five IC&RC domains.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-id:adc-experience",
+  "kind": "supervised_hours",
+  "name": "6,000 hours of supervised work (4,000 with a bachelor's) and 300 hours of supervision",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-adc-secondary"
+   }
+  ],
+  "summary": "At least 10 supervision hours in each of the 12 core functions; 5,000 hours with an associate degree.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-id:cpss-experience",
+  "kind": "supervised_hours",
+  "name": "200 hours of peer support experience (100 with a human services bachelor's)",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-16-07-19-200"
+   }
+  ],
+  "summary": "Work or volunteer hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-id:cpss-training",
+  "kind": "training_program",
+  "name": "40 hours of peer support specialist training",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-16-07-19-200"
+   }
+  ],
+  "summary": "Covering the state competency areas.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-id:icrc-adc",
+  "kind": "exam",
+  "name": "Pass the IC&RC Alcohol and Drug Counselor (ADC) exam",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-adc-secondary"
+   }
+  ],
+  "summary": "Plus a background check.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-id:lcpc-hours",
+  "kind": "supervised_hours",
+  "name": "2,000 hours of supervised direct client contact over at least two years",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-cou-zbr"
+   },
+   {
+    "source": "source:us-id:id-cou-rules-2026"
+   }
+  ],
+  "summary": "1,000 hours supervised by an LCPC; one hour of supervision for every 30 client hours, at least half individual.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-id:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised clinical experience with 100 hours of face-to-face supervision",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-24-14-01-100"
+   },
+   {
+    "source": "source:us-id:id-swo-guidance"
+   }
+  ],
+  "summary": "Over two to five years; 1,750 hours direct with clients; no more than 50 supervision hours in groups; half the hours under an LCSW.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-id:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised MFT experience with 2,000 direct client hours",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-mft-app"
+   },
+   {
+    "source": "source:us-id:id-cou-board"
+   }
+  ],
+  "summary": "1,000 direct hours with couples, families or other systems, over at least two years; the 200 supervision hours count toward the total.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-id:lpc",
+  "kind": "holds_credential",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-cou-zbr"
+   }
+  ],
+  "summary": "1,000 hours of supervised counseling experience (400 direct client contact) and the NCE.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-id:ncmhce",
+  "kind": "exam",
+  "name": "Pass the National Clinical Mental Health Counselor Examination (NCMHCE)",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-cou-zbr"
+   }
+  ],
+  "summary": "Required for the LCPC.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-id:pa-cpa",
+  "kind": "position",
+  "name": "Collaborative practice agreement",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-pa-rules"
+   }
+  ],
+  "summary": "Sets the PA's scope and when to consult or refer to a physician.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-id:pgy1",
+  "kind": "position",
+  "name": "One year of residency or internship",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-bom-rules"
+   }
+  ],
+  "summary": "International graduates need two years of progressive ACGME training.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-id:psy-experience",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised experience, one of them postdoctoral",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-54-2307"
+   },
+   {
+    "source": "source:us-id:id-24-12-01-200"
+   }
+  ],
+  "summary": "Each year is at least 1,000 hours over 12 to 36 months; the other year may be a predoctoral internship.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-id:rxp-hours",
+  "kind": "supervised_hours",
+  "name": "Two years and 2,000 hours of supervised prescribing",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-24-12-01-200"
+   },
+   {
+    "source": "source:us-id:id-rxp-cert-app"
+   }
+  ],
+  "summary": "Under the supervision agreement, before applying for full certification.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-id:rxp-licensed",
+  "kind": "holds_credential",
+  "name": "Idaho psychologist license plus advanced psychopharmacology training",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-rxp-prov-app"
+   }
+  ],
+  "summary": "Prescribing authority is an add-on for licensed psychologists.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-id:rxp-provisional",
+  "kind": "holds_credential",
+  "name": "Provisional certification of prescriptive authority",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-rxp-prov-app"
+   }
+  ],
+  "summary": "Prescribe under a written supervision agreement with a licensed physician.",
+  "type": "requirement"
+ }
+]

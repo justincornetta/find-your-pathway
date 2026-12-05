@@ -1,0 +1,182 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Idaho's master's-level addiction certification.",
+  "id": "term:us-id:aadc",
+  "name": "AADC",
+  "place": "place:us-id",
+  "refs": [
+   "credential:us-id:adc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-id:id-adc-secondary"
+   }
+  ],
+  "stands": "Advanced Alcohol/Drug Counselor",
+  "type": "term",
+  "url": "https://www.ibadcc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Idaho's baseline addiction counselor certification.",
+  "id": "term:us-id:adc",
+  "name": "ADC",
+  "place": "place:us-id",
+  "refs": [
+   "credential:us-id:adc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-id:id-adc-secondary"
+   }
+  ],
+  "stands": "Alcohol/Drug Counselor",
+  "type": "term",
+  "url": "https://www.ibadcc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Idaho's mental health peer certification.",
+  "id": "term:us-id:cpss",
+  "name": "CPSS",
+  "place": "place:us-id",
+  "refs": [
+   "credential:us-id:cpss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-id:id-16-07-19-200"
+   }
+  ],
+  "stands": "Certified Peer Support Specialist",
+  "type": "term",
+  "url": "https://healthandwelfare.idaho.gov/providers/behavioral-health-providers/peer-and-family-support-specialists"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Idaho's health and social services agency.",
+  "id": "term:us-id:dhw",
+  "name": "DHW",
+  "place": "place:us-id",
+  "refs": [
+   "issuer:us-id:dhw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-id:id-dhw-peer"
+   }
+  ],
+  "stands": "Department of Health and Welfare",
+  "type": "term",
+  "url": "https://healthandwelfare.idaho.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Idaho agency that houses most licensing boards.",
+  "id": "term:us-id:dopl",
+  "name": "DOPL",
+  "place": "place:us-id",
+  "refs": [
+   "issuer:us-id:cou-board"
+  ],
+  "sources": [
+   {
+    "source": "source:us-id:id-cou-board"
+   }
+  ],
+  "stands": "Division of Occupational and Professional Licenses",
+  "type": "term",
+  "url": "https://dopl.idaho.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Issues Idaho's addiction counselor certifications.",
+  "id": "term:us-id:ibadcc",
+  "name": "IBADCC",
+  "place": "place:us-id",
+  "refs": [
+   "issuer:us-id:ibadcc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-id:id-dhw-recovery"
+   }
+  ],
+  "stands": "Idaho Board of Alcohol/Drug Counselor Certification",
+  "type": "term",
+  "url": "https://www.ibadcc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Idaho's administrative code citation prefix.",
+  "id": "term:us-id:idapa",
+  "name": "IDAPA",
+  "place": "place:us-id",
+  "refs": [
+   "credential:us-id:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-id:id-24-14-01-100"
+   }
+  ],
+  "stands": "Idaho Administrative Procedure Act rules",
+  "type": "term",
+  "url": "https://adminrules.idaho.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Idaho's associate MFT license.",
+  "id": "term:us-id:lamft",
+  "name": "LAMFT",
+  "place": "place:us-id",
+  "refs": [
+   "credential:us-id:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-id:id-mft-app"
+   }
+  ],
+  "stands": "Licensed Associate Marriage and Family Therapist",
+  "type": "term",
+  "url": "https://dopl.idaho.gov/cou/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Idaho's clinical counselor license.",
+  "id": "term:us-id:lcpc",
+  "name": "LCPC",
+  "place": "place:us-id",
+  "refs": [
+   "credential:us-id:lcpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-id:id-cou-zbr"
+   }
+  ],
+  "stands": "Licensed Clinical Professional Counselor",
+  "type": "term",
+  "url": "https://dopl.idaho.gov/cou/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Idaho's master's-level social work license.",
+  "id": "term:us-id:lmsw",
+  "name": "LMSW",
+  "place": "place:us-id",
+  "refs": [
+   "credential:us-id:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-id:id-24-14-01-100"
+   }
+  ],
+  "stands": "Licensed Master's Social Worker",
+  "type": "term",
+  "url": "https://dopl.idaho.gov/swo/"
+ }
+]

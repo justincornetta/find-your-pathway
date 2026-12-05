@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Idaho Code 37-2705(d); Idaho Code 37-2732(c)(3)",
+  "id": "rule:us-id:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-id",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-id:id-37-2705"
+   },
+   {
+    "source": "source:us-id:id-37-2732"
+   },
+   {
+    "source": "source:us-id:id-psilocybin-summary"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Idaho's Schedule I (Idaho Code 37-2705(d)) names psilocybin and psilocyn and, since 2004, spores or mycelium that can produce them. Possessing a nonnarcotic Schedule I drug such as psilocybin is a misdemeanor (up to one year and $1,000) under 37-2732(c)(3), while manufacture or delivery is a felony. Idaho has no psychedelic program or decriminalization. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Idaho Code 37-2705 (SB 1371, 2004)",
+  "id": "rule:us-id:spores-schedule-i",
+  "kind": "statute",
+  "name": "Psilocybin spores and mycelium in Schedule I (SB 1371, 2004)",
+  "place": "place:us-id",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-id:id-s1371-2004"
+   },
+   {
+    "source": "source:us-id:id-37-2705"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Since 2004 Idaho's Schedule I has listed spores or mycelium capable of producing mushrooms that contain psilocybin or psilocin, alongside the compounds themselves.",
+  "type": "rule"
+ }
+]

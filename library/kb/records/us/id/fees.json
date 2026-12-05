@@ -1,0 +1,242 @@
+[
+ {
+  "amount": 80,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:adc",
+  "id": "fee:us-id:adc-application",
+  "name": "ADC application",
+  "notes": "From a secondary source; verify at ibadcc.org.",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-adc-fees-secondary"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 235,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:adc",
+  "id": "fee:us-id:adc-exam",
+  "name": "IC&RC ADC exam",
+  "notes": "From a secondary source; verify at ibadcc.org.",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-adc-fees-secondary"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:lcpc",
+  "id": "fee:us-id:lcpc-application",
+  "name": "LPC or LCPC initial application",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-cou-board"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 240,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:lcpc",
+  "id": "fee:us-id:lcpc-renewal",
+  "name": "LPC or LCPC biennial renewal",
+  "notes": "$120 if renewing annually.",
+  "per": "period",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-cou-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 180,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:lcsw",
+  "id": "fee:us-id:lcsw-renewal",
+  "name": "LCSW biennial renewal",
+  "notes": "$90 if renewing annually.",
+  "per": "period",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-swo-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 210,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:lcsw",
+  "id": "fee:us-id:lcsw-upgrade",
+  "name": "LCSW upgrade application (exam)",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-swo-board"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:lmft",
+  "id": "fee:us-id:lmft-application",
+  "name": "LAMFT or LMFT initial application",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-cou-board"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 240,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:lmft",
+  "id": "fee:us-id:lmft-renewal",
+  "name": "LAMFT or LMFT biennial renewal",
+  "per": "period",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-cou-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 84,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:pa",
+  "id": "fee:us-id:pa-license",
+  "name": "PA initial license fee",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-paac"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 84,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:pa",
+  "id": "fee:us-id:pa-renewal",
+  "name": "PA biennial renewal",
+  "notes": "$42 if renewing annually.",
+  "per": "period",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-paac"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 140,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:pharmacist",
+  "id": "fee:us-id:pharm-license",
+  "name": "Pharmacist license",
+  "notes": "2020 fee rule.",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-bop-fees-2020"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:prescribing-psychologist",
+  "id": "fee:us-id:rxp-certification-fee",
+  "name": "Certification of prescriptive authority application",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-rxp-cert-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:prescribing-psychologist",
+  "id": "fee:us-id:rxp-provisional-fee",
+  "name": "Provisional prescriptive authority application",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-rxp-prov-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]
