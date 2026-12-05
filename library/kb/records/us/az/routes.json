@@ -232,6 +232,11 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-az:physician",
+  "fees": [
+   "fee:us-az:md-application",
+   "fee:us-az:md-initial",
+   "fee:us-az:md-renewal"
+  ],
   "id": "route:us-az:physician",
   "kind": "original",
   "name": "Physician license (MD)",
@@ -336,6 +341,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-az:rnp-pd",
+  "fees": [
+   "fee:us-az:rnp-certification",
+   "fee:us-az:rnp-prescribing"
+  ],
   "id": "route:us-az:rnp-pd",
   "kind": "original",
   "name": "Registered Nurse Practitioner (RNP) with prescribing and dispensing authority",

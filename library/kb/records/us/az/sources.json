@@ -110,6 +110,50 @@
   "url": "https://news.asu.edu/20260831-health-and-medicine-barrow-asu-embark-one-first-clinical-trials-ibogaine-us"
  },
  {
+  "id": "source:us-az:az-azbn-fees",
+  "kind": "fee_schedule",
+  "name": "Arizona State Board of Nursing: agency fees",
+  "place": "place:us-az",
+  "publisher": "Arizona State Board of Nursing",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://azbn.gov/licenses-and-certifications/agency-fees"
+ },
+ {
+  "id": "source:us-az:az-oifa-credentialing",
+  "kind": "agency_page",
+  "name": "AHCCCS OIFA: peer and recovery support specialist credentialing programs",
+  "place": "place:us-az",
+  "publisher": "Arizona Health Care Cost Containment System",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.azahcccs.gov/AHCCCS/HealthcareAdvocacy/OIFA/credentialing.html"
+ },
+ {
+  "id": "source:us-az:az-prss-copeland",
+  "kind": "agency_page",
+  "name": "Copeland Center: Arizona peer specialist certification",
+  "place": "place:us-az",
+  "publisher": "Copeland Center",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://copelandcenter.com/peer-specialists/arizona"
+ },
+ {
+  "id": "source:us-az:az-r4-16-205",
+  "kind": "regulation",
+  "name": "Ariz. Admin. Code R4-16-205, Arizona Medical Board fees and charges",
+  "place": "place:us-az",
+  "publisher": "Arizona Medical Board (via Cornell LII)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R4-16-205"
+ },
+ {
   "id": "source:us-az:azpa-app",
   "kind": "fee_schedule",
   "name": "Arizona Regulatory Board of Physician Assistants: PA license application",

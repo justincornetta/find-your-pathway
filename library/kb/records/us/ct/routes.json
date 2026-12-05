@@ -2,6 +2,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ct:aprn",
+  "fees": [
+   "fee:us-ct:aprn-application",
+   "fee:us-ct:aprn-renewal"
+  ],
   "id": "route:us-ct:aprn",
   "kind": "original",
   "name": "Advanced Practice Registered Nurse (APRN)",
@@ -31,6 +35,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ct:cpsrp",
+  "fees": [
+   "fee:us-ct:cpsrp-application"
+  ],
   "id": "route:us-ct:cpsrp",
   "kind": "original",
   "name": "Certified Peer Support and Recovery Professional (CPSRP)",

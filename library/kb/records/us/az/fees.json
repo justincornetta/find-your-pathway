@@ -148,6 +148,62 @@
   "type": "fee"
  },
  {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-az:physician",
+  "id": "fee:us-az:md-application",
+  "name": "MD application",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:az-r4-16-205"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-az:physician",
+  "id": "fee:us-az:md-initial",
+  "name": "MD initial license",
+  "notes": "Prorated to the renewal date.",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:az-r4-16-205"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-az:physician",
+  "id": "fee:us-az:md-renewal",
+  "name": "MD license renewal",
+  "notes": "Every two years.",
+  "per": "period",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:az-r4-16-205"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 125,
   "audience": "everyone",
   "checked": "2026-12-04",
@@ -273,6 +329,42 @@
    }
   ],
   "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-az:rnp-pd",
+  "id": "fee:us-az:rnp-certification",
+  "name": "Nurse practitioner initial certification",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:az-azbn-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-az:rnp-pd",
+  "id": "fee:us-az:rnp-prescribing",
+  "name": "Prescribing and dispensing authority",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:az-azbn-fees"
+   }
+  ],
+  "stage": "application",
   "type": "fee"
  }
 ]

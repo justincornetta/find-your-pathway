@@ -55,6 +55,28 @@
   "url": "https://mh.alabama.gov/wp-content/uploads/2023/03/2022-CRSS-Training-Application-1.pdf"
  },
  {
+  "id": "source:us-al:al-536-x-5-a1-current",
+  "kind": "regulation",
+  "name": "Ala. Admin. Code 536-X-5-A1, fees (marriage and family therapy)",
+  "place": "place:us-al",
+  "publisher": "Alabama Board of Examiners in Marriage and Family Therapy",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://admincode.alaleg.gov/api/rule/536-X-5-A1"
+ },
+ {
+  "id": "source:us-al:al-540-x-3-09",
+  "kind": "regulation",
+  "name": "Ala. Admin. Code r. 540-X-3-.09, fees for certificates of qualification",
+  "place": "place:us-al",
+  "publisher": "Alabama Board of Medical Examiners (via Cornell LII)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-540-X-3-.09"
+ },
+ {
   "id": "source:us-al:al-540-x-7-04",
   "kind": "regulation",
   "name": "Ala. Admin. Code r. 540-X-7-.04, Requirements for a physician assistant license",
@@ -108,6 +130,72 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-680-X-2-.34"
+ },
+ {
+  "id": "source:us-al:al-850-x-5-02",
+  "kind": "regulation",
+  "name": "Ala. Admin. Code r. 850-X-5-.02, processing fees (social work)",
+  "place": "place:us-al",
+  "publisher": "Alabama State Board of Social Work Examiners",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://admincode.alaleg.gov/api/rule/850-X-5-.02"
+ },
+ {
+  "id": "source:us-al:al-bme-full-license",
+  "kind": "fee_schedule",
+  "name": "Alabama Board of Medical Examiners: full license",
+  "place": "place:us-al",
+  "publisher": "Alabama Board of Medical Examiners",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.albme.gov/licensing/md-do/license-types/full-license/"
+ },
+ {
+  "id": "source:us-al:al-cps-guidelines",
+  "kind": "agency_page",
+  "name": "ADMH: guidelines and requirements of the Certified Peer Specialist training program",
+  "place": "place:us-al",
+  "publisher": "Alabama Department of Mental Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://mh.alabama.gov/wp-content/uploads/2019/01/Guidelines_and_Requirements_of_the_AL_CertifiedPeerSpecialistsTrainingProgram.pdf"
+ },
+ {
+  "id": "source:us-al:al-crss-app",
+  "kind": "agency_page",
+  "name": "ADMH: CRSS training application (2022)",
+  "place": "place:us-al",
+  "publisher": "Alabama Department of Mental Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://mh.alabama.gov/wp-content/uploads/2023/03/2022-CRSS-Training-Application-1.pdf"
+ },
+ {
+  "id": "source:us-al:al-psych-fees",
+  "kind": "fee_schedule",
+  "name": "Alabama Board of Examiners in Psychology: fee schedule (Aug 2022, updated June 2023)",
+  "place": "place:us-al",
+  "publisher": "Alabama Board of Examiners in Psychology",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychology.alabama.gov/wp-content/uploads/2023/06/Psychology-Board-Fees.pdf"
+ },
+ {
+  "id": "source:us-al:al-psych-renewal-form",
+  "kind": "fee_schedule",
+  "name": "Alabama Board of Examiners in Psychology: reinstatement and renewal form FY2024",
+  "place": "place:us-al",
+  "publisher": "Alabama Board of Examiners in Psychology",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychology.alabama.gov/wp-content/uploads/2023/08/Reinstatement-to-Active-Status-FY2024.pdf"
  },
  {
   "id": "source:us-al:al-sb321",

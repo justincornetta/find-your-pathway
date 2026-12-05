@@ -1,45 +1,6 @@
 [
  {
   "about": [
-   "credential:us-ct:aprn"
-  ],
-  "askOf": "issuer:us-ct:dph",
-  "checked": "2026-12-04",
-  "id": "question:us-ct:aprn-fees",
-  "name": "What does the Advanced Practice Registered Nurse (APRN) cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-ct",
-  "sources": [
-   {
-    "source": "source:us-ct:dph-aprn"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-ct:cpsrp"
-  ],
-  "askOf": "issuer:us-ct:dmhas",
-  "checked": "2026-12-04",
-  "id": "question:us-ct:cpsrp-fees",
-  "name": "What does the Certified Peer Support and Recovery Professional (CPSRP) cost to apply for and renew?",
-  "notes": "DMHAS has not posted a fee for the new credential.",
-  "place": "place:us-ct",
-  "sources": [
-   {
-    "source": "source:us-ct:dmhas-cpsrp"
-   },
-   {
-    "source": "source:us-ct:dmhas-cpsrp-req"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
    "credential:us-ct:lmft"
   ],
   "askOf": "issuer:us-ct:dph",

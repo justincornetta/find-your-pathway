@@ -1,5 +1,27 @@
 [
  {
+  "id": "source:us-ct:ct-aprn-fees",
+  "kind": "fee_schedule",
+  "name": "Connecticut DPH: Advanced Practice Registered Nurse licensure (fees)",
+  "place": "place:us-ct",
+  "publisher": "Connecticut Department of Public Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://portal.ct.gov/DPH/Practitioner-Licensing--Investigations/APRN/Advanced-Practice-Registered-Nurse-Licensure"
+ },
+ {
+  "id": "source:us-ct:ct-ccb-cpsrp-app",
+  "kind": "fee_schedule",
+  "name": "Connecticut Certification Board: CPSRP application (effective June 1, 2026)",
+  "place": "place:us-ct",
+  "publisher": "Connecticut Certification Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ctcertboard.org/wp-content/uploads/2026/06/CCB-CPSRP-Application.pdf"
+ },
+ {
   "id": "source:us-ct:dcp-pharmacist",
   "kind": "agency_page",
   "name": "Connecticut DCP Commission of Pharmacy: pharmacist license by examination",

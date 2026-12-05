@@ -7,7 +7,7 @@
   "checked": "2026-12-04",
   "id": "question:us-ak:cdc-ii-fees",
   "name": "What does the Chemical Dependency Counselor II (CDC II) cost to apply for and renew?",
-  "notes": "The Commission lists its fees on akcertification.org, which was not checked in this pass.",
+  "notes": "Not published: the Commission's redesigned site (checked in a browser, Dec 2026) says to see the fee schedule on its Forms page, but that page returns 404 and fees are paid only inside the applicant portal. Ask acbhc@akcertification.org.",
   "place": "place:us-ak",
   "sources": [
    {
@@ -36,93 +36,6 @@
    },
    {
     "source": "source:us-ak:pco-exam-app"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-ak:mft"
-  ],
-  "askOf": "issuer:us-ak:mft-board",
-  "checked": "2026-12-04",
-  "id": "question:us-ak:mft-fees",
-  "name": "What does the Licensed Marital and Family Therapist (MFT) cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-ak",
-  "sources": [
-   {
-    "source": "source:us-ak:mft-exams"
-   },
-   {
-    "source": "source:us-ak:mft-statutes"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-ak:peer-support"
-  ],
-  "askOf": "organization:us-ak:acbhc",
-  "checked": "2026-12-04",
-  "id": "question:us-ak:peer-support-fees",
-  "name": "What does the Peer Support Professional certification cost to apply for and renew?",
-  "notes": "The Commission lists its fees on akcertification.org, which was not checked in this pass.",
-  "place": "place:us-ak",
-  "sources": [
-   {
-    "source": "source:us-ak:doh-peer"
-   },
-   {
-    "source": "source:us-ak:impactce-ak"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-ak:pharmacist"
-  ],
-  "askOf": "issuer:us-ak:pharmacy-board",
-  "checked": "2026-12-04",
-  "id": "question:us-ak:pharmacist-fees",
-  "name": "What does the Pharmacist license by examination cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-ak",
-  "sources": [
-   {
-    "source": "source:us-ak:pha-exam-app"
-   },
-   {
-    "source": "source:us-ak:ttuhsc-pharm"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-ak:psychologist"
-  ],
-  "askOf": "issuer:us-ak:psychology-board",
-  "checked": "2026-12-04",
-  "id": "question:us-ak:psychologist-fees",
-  "name": "What does the Licensed Psychologist cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-ak",
-  "sources": [
-   {
-    "source": "source:us-ak:psy-temp-app"
-   },
-   {
-    "source": "source:us-ak:aac-60-080"
-   },
-   {
-    "source": "source:us-ak:psy-exam-app"
    }
   ],
   "status": "open",

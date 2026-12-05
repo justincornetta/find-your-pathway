@@ -1,5 +1,60 @@
 [
  {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ct:aprn",
+  "id": "fee:us-ct:aprn-application",
+  "name": "APRN initial application",
+  "per": "once",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:ct-aprn-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 130,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ct:aprn",
+  "id": "fee:us-ct:aprn-renewal",
+  "name": "APRN renewal",
+  "per": "period",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:ct-aprn-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ct:cpsrp",
+  "id": "fee:us-ct:cpsrp-application",
+  "name": "CPSRP application processing",
+  "notes": "Nonrefundable; grandparenting applications are free. Approved trainings set their own prices.",
+  "per": "once",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:ct-ccb-cpsrp-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
   "amount": 190,
   "audience": "everyone",
   "checked": "2026-12-04",

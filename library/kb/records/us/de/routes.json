@@ -2,6 +2,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-de:aprn",
+  "fees": [
+   "fee:us-de:aprn-application",
+   "fee:us-de:aprn-csr"
+  ],
   "id": "route:us-de:aprn",
   "kind": "original",
   "name": "Advanced Practice Registered Nurse (APRN)",
@@ -39,6 +43,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-de:cprs",
+  "fees": [
+   "fee:us-de:cprs-application"
+  ],
   "id": "route:us-de:cprs",
   "kind": "original",
   "name": "Certified Peer Recovery Specialist (CPRS)",
@@ -110,6 +117,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-de:lcsw",
+  "fees": [
+   "fee:us-de:lcsw-application"
+  ],
   "id": "route:us-de:lcsw",
   "kind": "original",
   "name": "Licensed Clinical Social Worker (LCSW)",
@@ -220,6 +230,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-de:pa",
+  "fees": [
+   "fee:us-de:pa-application"
+  ],
   "id": "route:us-de:pa",
   "kind": "original",
   "name": "Physician Associate (PA) license",
@@ -252,6 +265,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-de:pharmacist",
+  "fees": [
+   "fee:us-de:pharm-application"
+  ],
   "id": "route:us-de:pharmacist",
   "kind": "original",
   "name": "Pharmacist license",
@@ -285,6 +301,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-de:physician",
+  "fees": [
+   "fee:us-de:md-application"
+  ],
   "id": "route:us-de:physician",
   "kind": "original",
   "name": "Certificate to practice medicine",
@@ -318,6 +337,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-de:psychologist",
+  "fees": [
+   "fee:us-de:psy-application"
+  ],
   "id": "route:us-de:psychologist",
   "kind": "original",
   "name": "Licensed Psychologist",

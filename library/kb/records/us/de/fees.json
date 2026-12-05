@@ -1,5 +1,61 @@
 [
  {
+  "amount": 181,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:aprn",
+  "id": "fee:us-de:aprn-application",
+  "name": "APRN application (all types)",
+  "notes": "Prescriptive authority comes with the license.",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-nursing-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 210,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:aprn",
+  "id": "fee:us-de:aprn-csr",
+  "name": "Delaware controlled substance registration (APRN)",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-csr-fees"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:cprs",
+  "id": "fee:us-de:cprs-application",
+  "name": "CPRS application",
+  "notes": "Waived since May 1, 2023 through SAMHSA funding, as are recertification fees (secondary source); the IC&RC exam is separate.",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-cprs-copeland"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
   "amount": 272,
   "audience": "everyone",
   "checked": "2026-12-04",
@@ -13,6 +69,24 @@
   "sources": [
    {
     "source": "source:us-de:dpr-mhcdp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 205,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:lcsw",
+  "id": "fee:us-de:lcsw-application",
+  "name": "LCSW application",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-sw-fees"
    }
   ],
   "stage": "application",
@@ -50,6 +124,81 @@
   "sources": [
    {
     "source": "source:us-de:dpr-mhcdp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 430,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:physician",
+  "id": "fee:us-de:md-application",
+  "name": "Physician (MD or DO) application",
+  "notes": "Nonrefundable; the renewal amount is set at renewal time.",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-medical-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 222,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:pa",
+  "id": "fee:us-de:pa-application",
+  "name": "PA application",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-medical-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 226,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:pharmacist",
+  "id": "fee:us-de:pharm-application",
+  "name": "Pharmacist application",
+  "notes": "The intern permit is $55.",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-pharmacy-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 301,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:psychologist",
+  "id": "fee:us-de:psy-application",
+  "name": "Psychologist application",
+  "notes": "$55 to upgrade from psychological assistant.",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-psych-fees"
    }
   ],
   "stage": "application",

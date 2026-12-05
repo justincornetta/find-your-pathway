@@ -156,6 +156,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ak:mft",
+  "fees": [
+   "fee:us-ak:mft-application",
+   "fee:us-ak:mft-license"
+  ],
   "id": "route:us-ak:mft",
   "kind": "original",
   "name": "Licensed Marital and Family Therapist (MFT)",
@@ -233,6 +237,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ak:peer-support",
+  "fees": [
+   "fee:us-ak:peer-application",
+   "fee:us-ak:peer-renewal"
+  ],
   "id": "route:us-ak:peer-support",
   "kind": "original",
   "name": "Peer Support Professional certification",
@@ -261,6 +269,11 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ak:pharmacist",
+  "fees": [
+   "fee:us-ak:pharm-application",
+   "fee:us-ak:pharm-license",
+   "fee:us-ak:pharm-renewal"
+  ],
   "id": "route:us-ak:pharmacist",
   "kind": "original",
   "name": "Pharmacist license by examination",
@@ -341,6 +354,11 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ak:psychologist",
+  "fees": [
+   "fee:us-ak:psy-application",
+   "fee:us-ak:psy-license",
+   "fee:us-ak:psy-renewal"
+  ],
   "id": "route:us-ak:psychologist",
   "kind": "original",
   "name": "Licensed Psychologist",

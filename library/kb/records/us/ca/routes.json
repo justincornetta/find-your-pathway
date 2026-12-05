@@ -2,6 +2,11 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ca:aod-counselor",
+  "fees": [
+   "fee:us-ca:aod-registration",
+   "fee:us-ca:aod-registration-renewal",
+   "fee:us-ca:aod-sudcc"
+  ],
   "id": "route:us-ca:aod-counselor",
   "kind": "original",
   "name": "Certified alcohol and other drug counselor (via a DHCS-approved certifying organization)",
@@ -175,6 +180,11 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ca:np-103",
+  "fees": [
+   "fee:us-ca:np-certification",
+   "fee:us-ca:np-furnishing",
+   "fee:us-ca:np-renewal"
+  ],
   "id": "route:us-ca:np-103",
   "kind": "original",
   "name": "103 Nurse Practitioner (practice without standardized procedures in a group setting)",
@@ -250,6 +260,11 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ca:peer-support-specialist",
+  "fees": [
+   "fee:us-ca:pss-application",
+   "fee:us-ca:pss-exam",
+   "fee:us-ca:pss-renewal"
+  ],
   "id": "route:us-ca:peer-support-specialist",
   "kind": "original",
   "name": "Certified Medi-Cal Peer Support Specialist",
@@ -321,6 +336,11 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ca:physician",
+  "fees": [
+   "fee:us-ca:md-application",
+   "fee:us-ca:md-initial",
+   "fee:us-ca:md-renewal"
+  ],
   "id": "route:us-ca:physician",
   "kind": "original",
   "name": "Physician's and Surgeon's license",

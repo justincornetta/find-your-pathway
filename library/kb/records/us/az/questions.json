@@ -1,31 +1,13 @@
 [
  {
   "about": [
-   "credential:us-az:physician"
-  ],
-  "askOf": "issuer:us-az:medical-board",
-  "checked": "2026-12-04",
-  "id": "question:us-az:physician-fees",
-  "name": "What does the Physician license (MD) cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-az",
-  "sources": [
-   {
-    "source": "source:us-az:ars-32-1422"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
    "credential:us-az:prss"
   ],
   "askOf": "issuer:us-az:ahcccs",
   "checked": "2026-12-04",
   "id": "question:us-az:prss-fees",
   "name": "What does the Peer and Recovery Support Specialist (PRSS) credential cost to apply for and renew?",
-  "notes": "Training costs vary by program; AHCCCS sets no state fee.",
+  "notes": "No state fee: AHCCCS sets the standards, but the credential is issued by approved training programs that set their own prices (the OIFA program list gives no costs), and the credential does not expire or renew.",
   "place": "place:us-az",
   "sources": [
    {
@@ -57,27 +39,6 @@
   "substances": [
    "psilocybin"
   ],
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-az:rnp-pd"
-  ],
-  "askOf": "issuer:us-az:nursing-board",
-  "checked": "2026-12-04",
-  "id": "question:us-az:rnp-pd-fees",
-  "name": "What does the Registered Nurse Practitioner (RNP) with prescribing and dispensing authority cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-az",
-  "sources": [
-   {
-    "source": "source:us-az:aanp-az"
-   },
-   {
-    "source": "source:us-az:r4-19-511"
-   }
-  ],
-  "status": "open",
   "type": "question"
  }
 ]

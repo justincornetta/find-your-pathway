@@ -113,6 +113,43 @@
   "type": "fee"
  },
  {
+  "amount": 350,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:mft",
+  "id": "fee:us-ak:mft-application",
+  "name": "MFT application (by examination)",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:ak-mft-exam-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 750,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:mft",
+  "id": "fee:us-ak:mft-license",
+  "name": "MFT license fee",
+  "per": "once",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:ak-mft-exam-app"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
   "amount": 200,
   "audience": "everyone",
   "checked": "2026-12-04",
@@ -167,6 +204,99 @@
   "type": "fee"
  },
  {
+  "amount": 195,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:peer-support",
+  "id": "fee:us-ak:peer-application",
+  "name": "Peer Support Professional I certification",
+  "notes": "From the 2020 program manual; the current site shows fees only in the applicant portal. Plus a $5 online processing fee. Associate $180, Professional II $210, Professional III $230; traditional tracks cost the same.",
+  "per": "once",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:ak-peer-manual"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 180,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:peer-support",
+  "id": "fee:us-ak:peer-renewal",
+  "name": "Peer Support Professional I recertification",
+  "notes": "Every two years.",
+  "per": "period",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:ak-peer-manual"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:pharmacist",
+  "id": "fee:us-ak:pharm-application",
+  "name": "Pharmacist application",
+  "notes": "Nonrefundable; plus fingerprint processing.",
+  "per": "once",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:ak-12-aac-02-310"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:pharmacist",
+  "id": "fee:us-ak:pharm-license",
+  "name": "Pharmacist license (initial biennial period)",
+  "per": "once",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:ak-12-aac-02-310"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:pharmacist",
+  "id": "fee:us-ak:pharm-renewal",
+  "name": "Pharmacist biennial renewal",
+  "per": "period",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:ak-12-aac-02-310"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 400,
   "audience": "everyone",
   "checked": "2026-12-04",
@@ -200,6 +330,60 @@
    }
   ],
   "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:psychologist",
+  "id": "fee:us-ak:psy-application",
+  "name": "Psychologist application",
+  "per": "once",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:ak-12-aac-02-330"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:psychologist",
+  "id": "fee:us-ak:psy-license",
+  "name": "Psychologist license (initial biennial period)",
+  "per": "once",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:ak-12-aac-02-330"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:psychologist",
+  "id": "fee:us-ak:psy-renewal",
+  "name": "Psychologist biennial renewal",
+  "per": "period",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:ak-12-aac-02-330"
+   }
+  ],
+  "stage": "renewal",
   "type": "fee"
  }
 ]

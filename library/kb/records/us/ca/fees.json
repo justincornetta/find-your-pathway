@@ -1,5 +1,60 @@
 [
  {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:aod-counselor",
+  "id": "fee:us-ca:aod-registration",
+  "name": "Registration (CADTP route)",
+  "notes": "Fees vary by certifying organization; these are CADTP's. CCAPP and CAADE post no readable fee schedule.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:ca-cadtp-flyer"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 25,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:aod-counselor",
+  "id": "fee:us-ca:aod-registration-renewal",
+  "name": "Registration renewal (CADTP)",
+  "per": "year",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:ca-cadtp-flyer"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 350,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:aod-counselor",
+  "id": "fee:us-ca:aod-sudcc",
+  "name": "Certified counselor application and exam (CADTP)",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:ca-cadtp-flyer"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
   "amount": 125,
   "audience": "everyone",
   "checked": "2026-12-04",
@@ -361,6 +416,118 @@
   "type": "fee"
  },
  {
+  "amount": 674,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:physician",
+  "id": "fee:us-ca:md-application",
+  "name": "Physician's and surgeon's application",
+  "notes": "Includes the $49 fingerprint fee; nonrefundable.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:ca-mbc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 1176,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:physician",
+  "id": "fee:us-ca:md-initial",
+  "name": "Initial license",
+  "notes": "Includes the $25 loan repayment program fee.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:ca-mbc-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 1206,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:physician",
+  "id": "fee:us-ca:md-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:ca-mbc-renewal-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:np-103",
+  "id": "fee:us-ca:np-certification",
+  "name": "Nurse practitioner certification application",
+  "notes": "The 103 NP is a later step for certified NPs; the BRN fee schedule lists no separate 103 fee.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:ca-brn-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:np-103",
+  "id": "fee:us-ca:np-furnishing",
+  "name": "NP furnishing number application",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:ca-brn-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:np-103",
+  "id": "fee:us-ca:np-renewal",
+  "name": "NP certification renewal",
+  "notes": "Biennial; the furnishing number renews separately for $180.",
+  "per": "period",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:ca-brn-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 25,
   "audience": "everyone",
   "checked": "2026-12-04",
@@ -434,6 +601,63 @@
    }
   ],
   "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:peer-support-specialist",
+  "id": "fee:us-ca:pss-application",
+  "name": "Initial certification application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:ca-calmhsa-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:peer-support-specialist",
+  "id": "fee:us-ca:pss-exam",
+  "name": "Certification exam",
+  "notes": "Per attempt, up to three.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:ca-calmhsa-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 80,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:peer-support-specialist",
+  "id": "fee:us-ca:pss-renewal",
+  "name": "Certification renewal",
+  "notes": "Every two years.",
+  "per": "period",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:ca-calmhsa-fees"
+   }
+  ],
+  "stage": "renewal",
   "type": "fee"
  },
  {

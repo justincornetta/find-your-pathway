@@ -28,110 +28,11 @@
   "checked": "2026-12-04",
   "id": "question:us-al:cps-fees",
   "name": "What does the Certified Peer Specialist (CPS) cost to apply for and renew?",
-  "notes": "ADMH lists no fee for the training.",
+  "notes": "No fee is published: the ADMH CPS program guidelines and training application list no fee and do not say the training is free. Ask the ADMH Office of Consumer Relations, (334) 242-3456.",
   "place": "place:us-al",
   "sources": [
    {
     "source": "source:us-al:admh-cps-app"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-al:crss"
-  ],
-  "askOf": "issuer:us-al:admh",
-  "checked": "2026-12-04",
-  "id": "question:us-al:crss-fees",
-  "name": "What does the Certified Recovery Support Specialist (CRSS) cost to apply for and renew?",
-  "notes": "ADMH lists no fee for the training or exam.",
-  "place": "place:us-al",
-  "sources": [
-   {
-    "source": "source:us-al:admh-crss"
-   },
-   {
-    "source": "source:us-al:admh-crss-app"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-al:licsw"
-  ],
-  "askOf": "issuer:us-al:sw-board",
-  "checked": "2026-12-04",
-  "id": "question:us-al:licsw-fees",
-  "name": "What does the Licensed Independent Clinical Social Worker (LICSW) cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-al",
-  "sources": [
-   {
-    "source": "source:us-al:ala-850-x-2-02"
-   },
-   {
-    "source": "source:us-al:ala-850-x-3"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-al:lmft"
-  ],
-  "askOf": "issuer:us-al:mft-board",
-  "checked": "2026-12-04",
-  "id": "question:us-al:lmft-fees",
-  "name": "What does the Licensed Marriage and Family Therapist (LMFT) cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-al",
-  "sources": [
-   {
-    "source": "source:us-al:ala-536-x-2-02"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-al:physician"
-  ],
-  "askOf": "issuer:us-al:albme",
-  "checked": "2026-12-04",
-  "id": "question:us-al:physician-fees",
-  "name": "What does the Physician license cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-al",
-  "sources": [
-   {
-    "source": "source:us-al:albme-annual-2023"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-al:psychologist"
-  ],
-  "askOf": "issuer:us-al:psychology-board",
-  "checked": "2026-12-04",
-  "id": "question:us-al:psychologist-fees",
-  "name": "What does the Licensed Psychologist cost to apply for and renew?",
-  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
-  "place": "place:us-al",
-  "sources": [
-   {
-    "source": "source:us-al:abep-faq"
-   },
-   {
-    "source": "source:us-al:triad-al"
    }
   ],
   "status": "open",

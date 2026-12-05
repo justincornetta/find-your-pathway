@@ -66,6 +66,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-al:crss",
+  "fees": [
+   "fee:us-al:crss-training"
+  ],
   "id": "route:us-al:crss",
   "kind": "original",
   "name": "Certified Recovery Support Specialist (CRSS)",
@@ -98,6 +101,11 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-al:licsw",
+  "fees": [
+   "fee:us-al:licsw-exam",
+   "fee:us-al:licsw-pip",
+   "fee:us-al:licsw-renewal"
+  ],
   "id": "route:us-al:licsw",
   "kind": "original",
   "name": "Licensed Independent Clinical Social Worker (LICSW)",
@@ -130,6 +138,11 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-al:lmft",
+  "fees": [
+   "fee:us-al:lmft-credential-review",
+   "fee:us-al:lmft-license",
+   "fee:us-al:lmft-renewal"
+  ],
   "id": "route:us-al:lmft",
   "kind": "original",
   "name": "Licensed Marriage and Family Therapist (LMFT)",
@@ -288,6 +301,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-al:physician",
+  "fees": [
+   "fee:us-al:md-coq-application",
+   "fee:us-al:md-license"
+  ],
   "id": "route:us-al:physician",
   "kind": "original",
   "name": "Physician license",
@@ -321,6 +338,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-al:psychologist",
+  "fees": [
+   "fee:us-al:psy-application",
+   "fee:us-al:psy-renewal"
+  ],
   "id": "route:us-al:psychologist",
   "kind": "original",
   "name": "Licensed Psychologist",

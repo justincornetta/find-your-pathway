@@ -77,6 +77,61 @@
   "url": "https://rn.ca.gov/practice/ab890.shtml"
  },
  {
+  "id": "source:us-ca:ca-brn-fees",
+  "kind": "fee_schedule",
+  "name": "California Board of Registered Nursing: fee schedule",
+  "place": "place:us-ca",
+  "publisher": "California Board of Registered Nursing",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://rn.ca.gov/consumers/fees.shtml"
+ },
+ {
+  "id": "source:us-ca:ca-cadtp-flyer",
+  "kind": "fee_schedule",
+  "name": "San Diego County BHS: CADTP certification process flyer",
+  "place": "place:us-ca",
+  "publisher": "County of San Diego",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.sandiegocounty.gov/content/dam/sdc/hhsa/programs/bhs/documents/cadpt_flyer.pdf"
+ },
+ {
+  "id": "source:us-ca:ca-calmhsa-fees",
+  "kind": "fee_schedule",
+  "name": "CalMHSA Medi-Cal Peer Support Specialist Certification: fee schedule",
+  "place": "place:us-ca",
+  "publisher": "California Mental Health Services Authority",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.capeercertification.org/fee-schedule/"
+ },
+ {
+  "id": "source:us-ca:ca-mbc-fees",
+  "kind": "fee_schedule",
+  "name": "Medical Board of California: physician's and surgeon's license fees",
+  "place": "place:us-ca",
+  "publisher": "Medical Board of California",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://mbc.ca.gov/Licensing/Physicians-and-Surgeons/Apply/Physicians-and-Surgeons-License/Fees.aspx"
+ },
+ {
+  "id": "source:us-ca:ca-mbc-renewal-fees",
+  "kind": "fee_schedule",
+  "name": "Medical Board of California: renewal fees",
+  "place": "place:us-ca",
+  "publisher": "Medical Board of California",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://mbc.ca.gov/Licensing/Physicians-and-Surgeons/Renew/Current-status/Fees.aspx"
+ },
+ {
   "id": "source:us-ca:cabop-4209",
   "kind": "statute",
   "name": "California State Board of Pharmacy: BPC 4209 intern hours (law change notice)",

@@ -1,5 +1,42 @@
 [
  {
+  "amount": 25,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:aprn-prescriptive",
+  "id": "fee:us-ar:aprn-rx-certificate",
+  "name": "Certificate of prescriptive authority",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-asbn-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:cprs",
+  "id": "fee:us-ar:cprs-application",
+  "name": "Peer application (NCPRSS credential)",
+  "notes": "DHS pays the rest of the $235 NAADAC fee; the Core Peer test costs the candidate nothing.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-dhs-naadac"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
   "amount": 265,
   "audience": "everyone",
   "checked": "2026-12-04",
@@ -35,6 +72,25 @@
    }
   ],
   "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 5,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:lcsw",
+  "id": "fee:us-ar:lcsw-application",
+  "name": "LCSW application",
+  "notes": "$10.50 online; fees reduced from July 2023. The checklist lists no issuance or renewal fee and points to ASWB for the exam fee.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-swlb-checklist"
+   }
+  ],
+  "stage": "application",
   "type": "fee"
  },
  {
@@ -143,6 +199,150 @@
   "sources": [
    {
     "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:physician",
+  "id": "fee:us-ar:md-application",
+  "name": "MD or DO application (with credentials verification assessment)",
+  "notes": "Reduced fee through June 30, 2027; the standard rule fee is $400 plus the $100 credentials verification assessment.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-asmb-fees"
+   },
+   {
+    "source": "source:us-ar:ar-asmb-rule-46"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 11,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:physician",
+  "id": "fee:us-ar:md-renewal",
+  "name": "MD or DO annual renewal",
+  "notes": "Reduced through June 30, 2027; the standard rule fee is $220 a year.",
+  "per": "year",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-asmb-fees"
+   },
+   {
+    "source": "source:us-ar:ar-asmb-rule-46"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 4,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:pa",
+  "id": "fee:us-ar:pa-application",
+  "name": "PA application",
+  "notes": "Reduced through June 30, 2027; the standard rule fee is $80.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-asmb-fees"
+   },
+   {
+    "source": "source:us-ar:ar-asmb-rule-46"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 3,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:pa",
+  "id": "fee:us-ar:pa-renewal",
+  "name": "PA annual renewal",
+  "notes": "Reduced through June 30, 2027; the standard rule fee is $50.",
+  "per": "year",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-asmb-fees"
+   },
+   {
+    "source": "source:us-ar:ar-asmb-rule-46"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 25,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:pharmacist",
+  "id": "fee:us-ar:pharm-exam",
+  "name": "Pharmacist examination fee (board)",
+  "notes": "Plus the actual cost of the exams.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-pharmacy-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:pharmacist",
+  "id": "fee:us-ar:pharm-license",
+  "name": "Pharmacist initial license",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-pharmacy-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:pharmacist",
+  "id": "fee:us-ar:pharm-renewal",
+  "name": "Pharmacist renewal",
+  "notes": "Billed as two annual fees for each biennial term.",
+  "per": "year",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-pharmacy-fees"
    }
   ],
   "stage": "renewal",

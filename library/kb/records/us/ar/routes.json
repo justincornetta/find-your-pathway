@@ -2,6 +2,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ar:aprn-prescriptive",
+  "fees": [
+   "fee:us-ar:aprn-rx-certificate"
+  ],
   "id": "route:us-ar:aprn-prescriptive",
   "kind": "original",
   "name": "APRN prescriptive authority",
@@ -46,6 +49,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ar:cprs",
+  "fees": [
+   "fee:us-ar:cprs-application"
+  ],
   "id": "route:us-ar:cprs",
   "kind": "original",
   "name": "Core Peer Recovery Specialist (CPRS)",
@@ -122,6 +128,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ar:lcsw",
+  "fees": [
+   "fee:us-ar:lcsw-application"
+  ],
   "id": "route:us-ar:lcsw",
   "kind": "original",
   "name": "Licensed Certified Social Worker (LCSW)",
@@ -235,6 +244,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ar:pa",
+  "fees": [
+   "fee:us-ar:pa-application",
+   "fee:us-ar:pa-renewal"
+  ],
   "id": "route:us-ar:pa",
   "kind": "original",
   "name": "Physician Assistant (PA) license",
@@ -274,6 +287,11 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ar:pharmacist",
+  "fees": [
+   "fee:us-ar:pharm-exam",
+   "fee:us-ar:pharm-license",
+   "fee:us-ar:pharm-renewal"
+  ],
   "id": "route:us-ar:pharmacist",
   "kind": "original",
   "name": "Pharmacist license",
@@ -310,6 +328,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ar:physician",
+  "fees": [
+   "fee:us-ar:md-application",
+   "fee:us-ar:md-renewal"
+  ],
   "id": "route:us-ar:physician",
   "kind": "original",
   "name": "Physician license",

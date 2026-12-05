@@ -66,6 +66,72 @@
   "url": "https://healthy.arkansas.gov/wp-content/uploads/Controlled-Substances-List-2025-markup.pdf"
  },
  {
+  "id": "source:us-ar:ar-asbn-fees",
+  "kind": "regulation",
+  "name": "Arkansas State Board of Nursing rules, chapter 10: assessment of fees",
+  "place": "place:us-ar",
+  "publisher": "Arkansas State Board of Nursing (via Justia)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://regulations.justia.com/states/arkansas/agency-067/rule-067-00-96-003"
+ },
+ {
+  "id": "source:us-ar:ar-asmb-fees",
+  "kind": "fee_schedule",
+  "name": "Arkansas State Medical Board: fee schedule (reduction July 1, 2023 to June 30, 2027)",
+  "place": "place:us-ar",
+  "publisher": "Arkansas State Medical Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://armedicalboard.adh.arkansas.gov/Professionals/pdf/Fees.pdf"
+ },
+ {
+  "id": "source:us-ar:ar-asmb-rule-46",
+  "kind": "regulation",
+  "name": "Arkansas State Medical Board Rule 46, administrative fees",
+  "place": "place:us-ar",
+  "publisher": "Arkansas State Medical Board (via Cornell LII)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.law.cornell.edu/regulations/arkansas/239-02-22-Ark-Code-R-002"
+ },
+ {
+  "id": "source:us-ar:ar-dhs-naadac",
+  "kind": "fee_schedule",
+  "name": "Arkansas DHS: NAADAC credentialing communication (peer recovery)",
+  "place": "place:us-ar",
+  "publisher": "Arkansas Department of Human Services",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://humanservices.arkansas.gov/wp-content/uploads/NAADAC-Credentialing-COMMUNICATION.pdf"
+ },
+ {
+  "id": "source:us-ar:ar-pharmacy-fees",
+  "kind": "regulation",
+  "name": "Arkansas State Board of Pharmacy regulation 01-00-0007, fees",
+  "place": "place:us-ar",
+  "publisher": "Arkansas State Board of Pharmacy (via Justia)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://regulations.justia.com/states/arkansas/agency-070/rule-070-00-14-001/"
+ },
+ {
+  "id": "source:us-ar:ar-swlb-checklist",
+  "kind": "fee_schedule",
+  "name": "Arkansas Social Work Licensing Board: application checklist (May 2025)",
+  "place": "place:us-ar",
+  "publisher": "Arkansas Social Work Licensing Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://healthy.arkansas.gov/wp-content/uploads/SWLB_Application_Checklist-05.29.25.pdf"
+ },
+ {
   "id": "source:us-ar:asbn-aprn",
   "kind": "agency_page",
   "name": "Arkansas State Board of Nursing: advanced practice and prescriptive authority",

@@ -33,6 +33,50 @@
   "url": "https://storage.aanp.org/www/documents/no-index/state-fact-sheets/Alaska.pdf"
  },
  {
+  "id": "source:us-ak:ak-12-aac-02-310",
+  "kind": "regulation",
+  "name": "12 AAC 02.310, fees for the Board of Pharmacy",
+  "place": "place:us-ak",
+  "publisher": "Alaska DCCED (via Cornell LII)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.law.cornell.edu/regulations/alaska/12-AAC-02.310"
+ },
+ {
+  "id": "source:us-ak:ak-12-aac-02-330",
+  "kind": "regulation",
+  "name": "12 AAC 02.330, fees for the Board of Psychologist and Psychological Associate Examiners",
+  "place": "place:us-ak",
+  "publisher": "Alaska DCCED (via Cornell LII)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.law.cornell.edu/regulations/alaska/12-AAC-02.330"
+ },
+ {
+  "id": "source:us-ak:ak-mft-exam-app",
+  "kind": "fee_schedule",
+  "name": "Alaska Board of Marital and Family Therapy: license by examination application instructions (08-4933)",
+  "place": "place:us-ak",
+  "publisher": "Alaska Division of Corporations, Business and Professional Licensing",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.commerce.alaska.gov/web/Portals/5/pub/mft4933.pdf"
+ },
+ {
+  "id": "source:us-ak:ak-peer-manual",
+  "kind": "fee_schedule",
+  "name": "ACBHC: Peer Support Program manual (fees by tier)",
+  "place": "place:us-ak",
+  "publisher": "Alaska Commission for Behavioral Health Certification",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://akcertification.org/wp-content/uploads/2020/12/peer_support_certification_manual.pdf"
+ },
+ {
   "id": "source:us-ak:aprn-app",
   "kind": "form",
   "name": "Advanced Practice Registered Nurse License: online application instructions",
