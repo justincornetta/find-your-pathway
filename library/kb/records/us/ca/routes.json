@@ -212,6 +212,43 @@
  },
  {
   "checked": "2026-12-04",
+  "credential": "credential:us-ca:pa",
+  "fees": [
+   "fee:us-ca:pa-application",
+   "fee:us-ca:pa-initial",
+   "fee:us-ca:pa-renewal"
+  ],
+  "id": "route:us-ca:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-ca",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-ca:pab-faq"
+   },
+   {
+    "source": "source:us-ca:pab-fee-noa"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ca:pa-practice-agreement"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
   "credential": "credential:us-ca:peer-support-specialist",
   "id": "route:us-ca:peer-support-specialist",
   "kind": "original",

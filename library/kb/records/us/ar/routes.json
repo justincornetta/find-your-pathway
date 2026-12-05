@@ -234,6 +234,35 @@
  },
  {
   "checked": "2026-12-04",
+  "credential": "credential:us-ar:pa",
+  "id": "route:us-ar:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-ar",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-ar:asmb-pa"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ar:pa-supervision"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
   "credential": "credential:us-ar:pharmacist",
   "id": "route:us-ar:pharmacist",
   "kind": "original",

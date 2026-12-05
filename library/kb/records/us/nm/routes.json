@@ -227,6 +227,35 @@
  },
  {
   "checked": "2026-12-04",
+  "credential": "credential:us-nm:pa",
+  "id": "route:us-nm:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-nm",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-10-15"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nm:pa-supervision"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
   "credential": "credential:us-nm:pharmacist",
   "id": "route:us-nm:pharmacist",
   "kind": "original",

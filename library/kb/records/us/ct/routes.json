@@ -216,6 +216,39 @@
  },
  {
   "checked": "2026-12-04",
+  "credential": "credential:us-ct:pa",
+  "fees": [
+   "fee:us-ct:pa-application",
+   "fee:us-ct:pa-renewal"
+  ],
+  "id": "route:us-ct:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-ct",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-pa"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ct:pa-supervising"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
   "credential": "credential:us-ct:pharmacist",
   "fees": [
    "fee:us-ct:pharm-application"
@@ -253,6 +286,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ct:physician",
+  "fees": [
+   "fee:us-ct:physician-application",
+   "fee:us-ct:physician-renewal"
+  ],
   "id": "route:us-ct:physician",
   "kind": "original",
   "name": "Physician license",

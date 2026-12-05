@@ -154,6 +154,42 @@
  },
  {
   "checked": "2026-12-04",
+  "credential": "credential:us-az:pa",
+  "fees": [
+   "fee:us-az:pa-application",
+   "fee:us-az:pa-license"
+  ],
+  "id": "route:us-az:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-az",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-az:azpa-app"
+   },
+   {
+    "source": "source:us-az:ars-32-2531"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-az:pa-supervision"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
   "credential": "credential:us-az:pharmacist",
   "fees": [
    "fee:us-az:pharm-application",

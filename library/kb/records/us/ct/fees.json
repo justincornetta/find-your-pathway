@@ -74,6 +74,43 @@
   "type": "fee"
  },
  {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ct:pa",
+  "id": "fee:us-ct:pa-application",
+  "name": "PA initial application",
+  "notes": "The department lists no initial application fee.",
+  "per": "once",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-pa"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 155,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ct:pa",
+  "id": "fee:us-ct:pa-renewal",
+  "name": "PA renewal",
+  "per": "period",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-pa"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 200,
   "audience": "everyone",
   "checked": "2026-12-04",
@@ -90,6 +127,42 @@
    }
   ],
   "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 565,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ct:physician",
+  "id": "fee:us-ct:physician-application",
+  "name": "Physician initial application",
+  "per": "once",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-physician-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 575,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ct:physician",
+  "id": "fee:us-ct:physician-renewal",
+  "name": "Physician renewal",
+  "per": "period",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-physician-fees"
+   }
+  ],
+  "stage": "renewal",
   "type": "fee"
  },
  {

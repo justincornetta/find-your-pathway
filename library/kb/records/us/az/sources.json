@@ -44,6 +44,17 @@
   "url": "https://azleg.gov/ars/32/01422.htm"
  },
  {
+  "id": "source:us-az:ars-32-2531",
+  "kind": "statute",
+  "name": "A.R.S. 32-2531, Physician assistant scope of practice",
+  "place": "place:us-az",
+  "publisher": "Arizona Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.azleg.gov/ars/32/02531.htm"
+ },
+ {
   "id": "source:us-az:ars-32-3301",
   "kind": "statute",
   "name": "A.R.S. 32-3301, Licensed professional counselor requirements",
@@ -64,6 +75,17 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://news.asu.edu/20260831-health-and-medicine-barrow-asu-embark-one-first-clinical-trials-ibogaine-us"
+ },
+ {
+  "id": "source:us-az:azpa-app",
+  "kind": "fee_schedule",
+  "name": "Arizona Regulatory Board of Physician Assistants: PA license application",
+  "place": "place:us-az",
+  "publisher": "Arizona Regulatory Board of Physician Assistants",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.azpa.gov/Licensure/Licensing/pa-license-application"
  },
  {
   "id": "source:us-az:azpharm-instructions",

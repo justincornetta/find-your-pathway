@@ -111,5 +111,59 @@
   ],
   "stage": "application",
   "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:pa",
+  "id": "fee:us-ak:pa-application",
+  "name": "PA application (nonrefundable)",
+  "per": "once",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:med-4226"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:pa",
+  "id": "fee:us-ak:pa-collab-plan-fee",
+  "name": "Collaborative plan (establish or change)",
+  "per": "once",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:med-4226"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:pa",
+  "id": "fee:us-ak:pa-license",
+  "name": "PA permanent license",
+  "per": "once",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:med-4226"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
  }
 ]

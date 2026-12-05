@@ -176,6 +176,39 @@
   "url": "https://365.military.com/daily-news/2025/10/16/newsom-signs-veteran-backed-bill-accelerate-study-of-psychedelics-ptsd-mental-health.html"
  },
  {
+  "id": "source:us-ca:pab-faq",
+  "kind": "agency_page",
+  "name": "California Physician Assistant Board: applicant FAQs",
+  "place": "place:us-ca",
+  "publisher": "California Physician Assistant Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://pab.ca.gov/applicants/applicant_faqs.shtml"
+ },
+ {
+  "id": "source:us-ca:pab-fee-noa",
+  "kind": "regulation",
+  "name": "PAB order of adoption: 16 CCR 1399.550 initial license fee (June 16, 2025)",
+  "place": "place:us-ca",
+  "publisher": "California Physician Assistant Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.pab.ca.gov/lawsregs/1399_550_noa.pdf"
+ },
+ {
+  "id": "source:us-ca:pab-fee-text",
+  "kind": "fee_schedule",
+  "name": "PAB proposed text: 16 CCR 1399.550 physician assistant fees",
+  "place": "place:us-ca",
+  "publisher": "California Physician Assistant Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.pab.ca.gov/lawsregs/1399_550_pl.pdf"
+ },
+ {
   "id": "source:us-ca:psych-checklist",
   "kind": "agency_page",
   "name": "California Board of Psychology: initial application checklist",

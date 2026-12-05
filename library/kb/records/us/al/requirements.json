@@ -94,6 +94,20 @@
  },
  {
   "checked": "2026-12-04",
+  "id": "requirement:us-al:pa-registration",
+  "kind": "position",
+  "name": "Registration with a supervising physician",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:albme-pa"
+   }
+  ],
+  "summary": "The PA and physician register their supervisory relationship with the board before practice.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
   "id": "requirement:us-al:postgrad-training",
   "kind": "position",
   "name": "Postgraduate training required by the Medical Licensure Commission",

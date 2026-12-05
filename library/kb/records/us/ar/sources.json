@@ -99,6 +99,17 @@
   "url": "https://armedicalboard.adh.arkansas.gov/faq.aspx?type=1"
  },
  {
+  "id": "source:us-ar:asmb-pa",
+  "kind": "agency_page",
+  "name": "Arkansas State Medical Board: physician assistants (Ark. Code 17-105, Rule 24)",
+  "place": "place:us-ar",
+  "publisher": "Arkansas State Medical Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://armedicalboard.adh.arkansas.gov"
+ },
+ {
   "id": "source:us-ar:dhs-peer-certified",
   "kind": "agency_page",
   "name": "Arkansas DHS: How to get certified (peer recovery)",

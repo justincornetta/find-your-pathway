@@ -121,6 +121,28 @@
   "url": "https://www.impactce.com/approvals/board/43/alaska-commission-for-behavioral-health-certification?brand_id=7"
  },
  {
+  "id": "source:us-ak:med-4226",
+  "kind": "fee_schedule",
+  "name": "Alaska State Medical Board: physician assistant license application (08-4226)",
+  "place": "place:us-ak",
+  "publisher": "Alaska State Medical Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://commerce.alaska.gov/web/Portals/5/pub/med4226.pdf"
+ },
+ {
+  "id": "source:us-ak:med-4892",
+  "kind": "agency_page",
+  "name": "Alaska State Medical Board: physician assistant collaborative plan (08-4892, Rev. 06/2024)",
+  "place": "place:us-ak",
+  "publisher": "Alaska State Medical Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://commerce.alaska.gov/web/Portals/5/pub/med4892.pdf"
+ },
+ {
   "id": "source:us-ak:mft-exams",
   "kind": "agency_page",
   "name": "Board of Marital and Family Therapy: examinations",

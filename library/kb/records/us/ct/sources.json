@@ -110,6 +110,17 @@
   "url": "https://portal.ct.gov/dph/practitioner-licensing--investigations/professional-counselor/professional-counselor-associate"
  },
  {
+  "id": "source:us-ct:dph-pa",
+  "kind": "fee_schedule",
+  "name": "Connecticut DPH: Physician assistant licensure (fees)",
+  "place": "place:us-ct",
+  "publisher": "Connecticut Department of Public Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://portal.ct.gov/dph/practitioner-licensing--investigations/physician-assistant/physician-assistant-licensure?language=en_US"
+ },
+ {
   "id": "source:us-ct:dph-physician",
   "kind": "agency_page",
   "name": "Connecticut DPH: Physician licensure requirements, U.S.-trained applicants",
@@ -119,6 +130,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://portal.ct.gov/DPH/Practitioner-Licensing--Investigations/Physician/Physician-Licensure-Requirements--US-Trained-Applicants"
+ },
+ {
+  "id": "source:us-ct:dph-physician-fees",
+  "kind": "fee_schedule",
+  "name": "Connecticut DPH: Physician licensure (fees)",
+  "place": "place:us-ct",
+  "publisher": "Connecticut Department of Public Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://portal.ct.gov/dph/practitioner-licensing--investigations/physician/physician-licensure?language=en_US"
  },
  {
   "id": "source:us-ct:dph-psych",

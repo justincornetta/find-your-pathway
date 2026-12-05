@@ -132,6 +132,17 @@
   "url": "https://albme.gov/licensing/crnp-cnm"
  },
  {
+  "id": "source:us-al:albme-pa",
+  "kind": "agency_page",
+  "name": "Alabama Board of Medical Examiners: physician assistants",
+  "place": "place:us-al",
+  "publisher": "Alabama Board of Medical Examiners",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://albme.gov"
+ },
+ {
   "id": "source:us-al:copeland-al",
   "kind": "agency_page",
   "name": "Copeland Center: Alabama peer certification",

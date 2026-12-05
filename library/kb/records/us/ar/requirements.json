@@ -228,6 +228,20 @@
  },
  {
   "checked": "2026-12-04",
+  "id": "requirement:us-ar:pa-supervision",
+  "kind": "position",
+  "name": "Supervising physician",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:asmb-pa"
+   }
+  ],
+  "summary": "Practice is delegated by an Arkansas-licensed supervising physician.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
   "id": "requirement:us-ar:pharm-intern-hours",
   "kind": "supervised_hours",
   "name": "2,000 hours of internship training",

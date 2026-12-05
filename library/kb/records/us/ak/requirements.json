@@ -167,6 +167,20 @@
  },
  {
   "checked": "2026-12-04",
+  "id": "requirement:us-ak:pa-collab-plan",
+  "kind": "application",
+  "name": "Approved collaborative plan with an Alaska physician",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:med-4892"
+   }
+  ],
+  "summary": "PAs with under two years of full-time experience log supervised hours under the plan first.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
   "id": "requirement:us-ak:peer-training",
   "kind": "training_program",
   "name": "Commission-approved peer support training",

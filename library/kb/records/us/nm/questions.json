@@ -61,6 +61,24 @@
  },
  {
   "about": [
+   "credential:us-nm:pa"
+  ],
+  "askOf": "issuer:us-nm:medical-board",
+  "checked": "2026-12-04",
+  "id": "question:us-nm:pa-fees",
+  "name": "What does the Physician Assistant (PA) license cost to apply for and renew?",
+  "notes": "PA fees are set in 16.10.9 NMAC; the amounts were not confirmed in this pass.",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-10-15"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
    "credential:us-nm:pharmacist"
   ],
   "askOf": "issuer:us-nm:pharmacy-board",

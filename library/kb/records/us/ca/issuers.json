@@ -74,6 +74,20 @@
  },
  {
   "checked": "2026-12-04",
+  "id": "issuer:us-ca:pab",
+  "kind": "board",
+  "name": "California Physician Assistant Board (PAB)",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:pab-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://pab.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
   "id": "issuer:us-ca:pharmacy-board",
   "kind": "board",
   "name": "California State Board of Pharmacy",

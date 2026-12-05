@@ -245,6 +245,20 @@
  },
  {
   "checked": "2026-12-04",
+  "id": "requirement:us-nm:pa-supervision",
+  "kind": "position",
+  "name": "Supervising physician on file, or collaboration after three years",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-10-15"
+   }
+  ],
+  "summary": "Collaborating PAs must verify three years of clinical practice and carry malpractice insurance.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
   "id": "requirement:us-nm:psy-jurisprudence",
   "kind": "exam",
   "name": "Pass the New Mexico psychology jurisprudence exam",

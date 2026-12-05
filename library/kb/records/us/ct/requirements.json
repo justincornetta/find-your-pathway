@@ -189,6 +189,20 @@
  },
  {
   "checked": "2026-12-04",
+  "id": "requirement:us-ct:pa-supervising",
+  "kind": "position",
+  "name": "Supervising physician",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-pa"
+   }
+  ],
+  "summary": "Connecticut PAs practice under physician supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
   "id": "requirement:us-ct:pharm-intern-hours",
   "kind": "supervised_hours",
   "name": "1,500 pharmacy intern hours",

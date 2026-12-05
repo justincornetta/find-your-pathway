@@ -73,6 +73,20 @@
  },
  {
   "checked": "2026-12-04",
+  "id": "issuer:us-az:pa-board",
+  "kind": "board",
+  "name": "Arizona Regulatory Board of Physician Assistants",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:azpa-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.azpa.gov"
+ },
+ {
+  "checked": "2026-12-04",
   "id": "issuer:us-az:pharmacy-board",
   "kind": "board",
   "name": "Arizona State Board of Pharmacy",

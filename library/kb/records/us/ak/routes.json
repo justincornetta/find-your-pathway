@@ -195,6 +195,43 @@
  },
  {
   "checked": "2026-12-04",
+  "credential": "credential:us-ak:pa",
+  "fees": [
+   "fee:us-ak:pa-application",
+   "fee:us-ak:pa-license",
+   "fee:us-ak:pa-collab-plan-fee"
+  ],
+  "id": "route:us-ak:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-ak",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-ak:med-4226"
+   },
+   {
+    "source": "source:us-ak:med-4892"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ak:pa-collab-plan"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
   "credential": "credential:us-ak:peer-support",
   "id": "route:us-ak:peer-support",
   "kind": "original",

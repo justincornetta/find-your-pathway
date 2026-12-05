@@ -61,6 +61,24 @@
  },
  {
   "about": [
+   "credential:us-al:pa"
+  ],
+  "askOf": "issuer:us-al:albme",
+  "checked": "2026-12-04",
+  "id": "question:us-al:pa-fees",
+  "name": "What does the Physician Assistant (PA) license cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:albme-pa"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
    "issuer:us-al:admh"
   ],
   "askOf": "issuer:us-al:admh",

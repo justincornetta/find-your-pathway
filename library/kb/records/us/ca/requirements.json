@@ -234,6 +234,20 @@
  },
  {
   "checked": "2026-12-04",
+  "id": "requirement:us-ca:pa-practice-agreement",
+  "kind": "position",
+  "name": "Signed practice agreement with a supervising physician",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:pab-faq"
+   }
+  ],
+  "summary": "Required by BPC 3502.3 before practice begins.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
   "id": "requirement:us-ca:peer-80-hours",
   "kind": "training_program",
   "name": "Complete 80 hours of CalMHSA-approved core competency training",

@@ -105,6 +105,20 @@
  },
  {
   "checked": "2026-12-04",
+  "id": "requirement:us-az:pa-supervision",
+  "kind": "experience_hours",
+  "name": "Supervision agreement until 8,000 board-certified clinical hours",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:ars-32-2531"
+   }
+  ],
+  "summary": "After 8,000 hours, collaborative practice without a supervision agreement.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
   "id": "requirement:us-az:pd-authority",
   "kind": "application",
   "name": "Prescribing and dispensing (P&D) authority",

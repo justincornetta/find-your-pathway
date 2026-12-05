@@ -148,6 +148,42 @@
   "type": "fee"
  },
  {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-az:pa",
+  "id": "fee:us-az:pa-application",
+  "name": "PA application",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:azpa-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 370,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-az:pa",
+  "id": "fee:us-az:pa-license",
+  "name": "PA regular license",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:azpa-app"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
   "amount": 250,
   "audience": "everyone",
   "checked": "2026-12-04",
