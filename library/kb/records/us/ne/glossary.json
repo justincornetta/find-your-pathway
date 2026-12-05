@@ -1,0 +1,164 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Nebraska's nurse practitioner license.",
+  "id": "term:us-ne:aprn-np",
+  "name": "APRN-NP",
+  "place": "place:us-ne",
+  "refs": [
+   "credential:us-ne:aprn"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ne:ne-aprn-app"
+   }
+  ],
+  "stands": "Advanced Practice Registered Nurse-Nurse Practitioner",
+  "type": "term",
+  "url": "https://dhhs.ne.gov/licensure/pages/nurse-licensing.aspx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Nebraska's MFT certificate.",
+  "id": "term:us-ne:cmft",
+  "name": "CMFT",
+  "place": "place:us-ne",
+  "refs": [
+   "credential:us-ne:cmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ne:ne-mhp-app"
+   }
+  ],
+  "stands": "Certified Marriage and Family Therapist",
+  "type": "term",
+  "url": "https://dhhs.ne.gov/licensure/Pages/Mental-Health-and-Social-Work-Practice.aspx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Nebraska's master's social work certificate.",
+  "id": "term:us-ne:cmsw",
+  "name": "CMSW",
+  "place": "place:us-ne",
+  "refs": [
+   "credential:us-ne:cmsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ne:ne-mhp-app"
+   }
+  ],
+  "stands": "Certified Master Social Worker",
+  "type": "term",
+  "url": "https://dhhs.ne.gov/licensure/Pages/Mental-Health-and-Social-Work-Practice.aspx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Nebraska's peer credential.",
+  "id": "term:us-ne:cpss",
+  "name": "CPSS",
+  "place": "place:us-ne",
+  "refs": [
+   "credential:us-ne:cpss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ne:ne-cpss-guide"
+   }
+  ],
+  "stands": "Certified Peer Support Specialist",
+  "type": "term",
+  "url": "https://dhhs.ne.gov/Pages/Behavioral-Health.aspx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Nebraska's addiction counselor license.",
+  "id": "term:us-ne:ladc",
+  "name": "LADC",
+  "place": "place:us-ne",
+  "refs": [
+   "credential:us-ne:ladc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ne:ne-ladc-314"
+   }
+  ],
+  "stands": "Licensed Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://dhhs.ne.gov/licensure/Pages/Alcohol-and-Drug-Counselor.aspx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Nebraska's independent therapy license.",
+  "id": "term:us-ne:limhp",
+  "name": "LIMHP",
+  "place": "place:us-ne",
+  "refs": [
+   "credential:us-ne:limhp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ne:ne-limhp-app"
+   }
+  ],
+  "stands": "Licensed Independent Mental Health Practitioner",
+  "type": "term",
+  "url": "https://dhhs.ne.gov/licensure/Pages/Mental-Health-and-Social-Work-Practice.aspx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Nebraska's therapy license below the independent level.",
+  "id": "term:us-ne:lmhp",
+  "name": "LMHP",
+  "place": "place:us-ne",
+  "refs": [
+   "credential:us-ne:limhp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ne:ne-limhp-app"
+   }
+  ],
+  "stands": "Licensed Mental Health Practitioner",
+  "type": "term",
+  "url": "https://dhhs.ne.gov/licensure/Pages/Mental-Health-and-Social-Work-Practice.aspx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Nebraska's pre-licensure addiction counselor license.",
+  "id": "term:us-ne:pladc",
+  "name": "PLADC",
+  "place": "place:us-ne",
+  "refs": [
+   "credential:us-ne:ladc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ne:ne-ladc-314"
+   }
+  ],
+  "stands": "Provisional Licensed Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://dhhs.ne.gov/licensure/Pages/Alcohol-and-Drug-Counselor.aspx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Nebraska's pre-licensure therapy license.",
+  "id": "term:us-ne:plmhp",
+  "name": "PLMHP",
+  "place": "place:us-ne",
+  "refs": [
+   "credential:us-ne:limhp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ne:ne-limhp-app"
+   }
+  ],
+  "stands": "Provisionally Licensed Mental Health Practitioner",
+  "type": "term",
+  "url": "https://dhhs.ne.gov/licensure/Pages/Mental-Health-and-Social-Work-Practice.aspx"
+ }
+]

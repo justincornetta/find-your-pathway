@@ -1,0 +1,383 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ne:aprn",
+  "fees": [
+   "fee:us-ne:aprn-application",
+   "fee:us-ne:aprn-renewal"
+  ],
+  "id": "route:us-ne:aprn",
+  "kind": "original",
+  "name": "APRN-Nurse Practitioner (APRN-NP)",
+  "place": "place:us-ne",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-aprn-app"
+   },
+   {
+    "source": "source:us-ne:ne-38-2317"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ne:aprn-ttp"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ne:cmft",
+  "fees": [
+   "fee:us-ne:cmft-cert",
+   "fee:us-ne:cmft-renewal"
+  ],
+  "id": "route:us-ne:cmft",
+  "kind": "original",
+  "name": "Certified Marriage and Family Therapist (CMFT)",
+  "place": "place:us-ne",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-mhp-app"
+   },
+   {
+    "source": "source:us-ne:ne-mh-fees"
+   },
+   {
+    "source": "source:us-ne:ne-mh-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ne:cmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ne:cmsw",
+  "fees": [
+   "fee:us-ne:cmsw-cert",
+   "fee:us-ne:cmsw-renewal"
+  ],
+  "id": "route:us-ne:cmsw",
+  "kind": "original",
+  "name": "Certified Master Social Worker (CMSW)",
+  "place": "place:us-ne",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-mhp-app"
+   },
+   {
+    "source": "source:us-ne:ne-mh-fees"
+   },
+   {
+    "source": "source:us-ne:ne-mh-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ne:cmsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ne:cpss",
+  "fees": [
+   "fee:us-ne:cpss-application"
+  ],
+  "id": "route:us-ne:cpss",
+  "kind": "original",
+  "name": "Certified Peer Support Specialist (CPSS)",
+  "place": "place:us-ne",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-cpss-guide"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ne:cpss-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ne:cpss-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ne:ladc",
+  "fees": [
+   "fee:us-ne:pladc-license",
+   "fee:us-ne:ladc-license",
+   "fee:us-ne:ladc-renewal"
+  ],
+  "id": "route:us-ne:ladc",
+  "kind": "original",
+  "name": "Licensed Alcohol and Drug Counselor (LADC)",
+  "place": "place:us-ne",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-ladc-314"
+   },
+   {
+    "source": "source:us-ne:ne-ladc-316"
+   },
+   {
+    "source": "source:us-ne:ne-mh-fees"
+   },
+   {
+    "source": "source:us-ne:ne-ladc-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-ne:ladc-education"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ne:ladc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ne:ladc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ne:limhp",
+  "fees": [
+   "fee:us-ne:plmhp-license",
+   "fee:us-ne:lmhp-license",
+   "fee:us-ne:limhp-license",
+   "fee:us-ne:limhp-renewal"
+  ],
+  "id": "route:us-ne:limhp",
+  "kind": "original",
+  "name": "Licensed Independent Mental Health Practitioner (LIMHP)",
+  "place": "place:us-ne",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-limhp-app"
+   },
+   {
+    "source": "source:us-ne:ne-mhp-app"
+   },
+   {
+    "source": "source:us-ne:ne-mh-fees"
+   },
+   {
+    "source": "source:us-ne:ne-mh-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ne:limhp-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ne:limhp-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ne:pa",
+  "fees": [
+   "fee:us-ne:pa-application",
+   "fee:us-ne:pa-renewal"
+  ],
+  "id": "route:us-ne:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-ne",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-pa-page"
+   },
+   {
+    "source": "source:us-ne:ne-38-151"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ne:pharmacist",
+  "fees": [
+   "fee:us-ne:pharm-license",
+   "fee:us-ne:pharm-renewal"
+  ],
+  "id": "route:us-ne:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-ne",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-pharm-app"
+   },
+   {
+    "source": "source:us-ne:ne-pharm-page"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ne:physician",
+  "fees": [
+   "fee:us-ne:md-license",
+   "fee:us-ne:md-renewal"
+  ],
+  "id": "route:us-ne:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-ne",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-md-app"
+   },
+   {
+    "source": "source:us-ne:ne-38-151"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ne:pgy"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ne:psychologist",
+  "fees": [
+   "fee:us-ne:psy-license",
+   "fee:us-ne:psy-renewal"
+  ],
+  "id": "route:us-ne:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-ne",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-psy-page"
+   },
+   {
+    "source": "source:us-ne:ne-psy-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ne:psy-postdoc"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ne:psy-juris"
+   }
+  ],
+  "type": "route"
+ }
+]

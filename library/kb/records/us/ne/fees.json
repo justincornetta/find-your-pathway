@@ -1,0 +1,443 @@
+[
+ {
+  "amount": 68,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:aprn",
+  "id": "fee:us-ne:aprn-application",
+  "name": "APRN-NP license application",
+  "notes": "$25 from May through October of even-numbered years.",
+  "per": "once",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-aprn-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 68,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:aprn",
+  "id": "fee:us-ne:aprn-renewal",
+  "name": "Biennial renewal",
+  "notes": "Derived: the reinstatement total of $103 less Nebraska's standard $35 reinstatement fee (itemized on the physician form). The RN license renews separately.",
+  "per": "period",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-aprn-reinstate"
+   },
+   {
+    "source": "source:us-ne:ne-md-reinstate"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:cmft",
+  "id": "fee:us-ne:cmft-cert",
+  "name": "Certificate",
+  "per": "once",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-mhp-app"
+   },
+   {
+    "source": "source:us-ne:ne-mh-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:cmft",
+  "id": "fee:us-ne:cmft-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-mh-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:cmsw",
+  "id": "fee:us-ne:cmsw-cert",
+  "name": "Certificate, with an LMHP or LIMHP",
+  "notes": "The certificate alone is $125.",
+  "per": "once",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-mhp-app"
+   },
+   {
+    "source": "source:us-ne:ne-mh-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:cmsw",
+  "id": "fee:us-ne:cmsw-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-mh-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:cpss",
+  "id": "fee:us-ne:cpss-application",
+  "name": "State certification application",
+  "notes": "Nebraska charges no certification fee; the IC&RC exam fee is paid to IC&RC.",
+  "per": "once",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-cpss-guide"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:ladc",
+  "id": "fee:us-ne:ladc-license",
+  "name": "License",
+  "per": "once",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-mh-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:ladc",
+  "id": "fee:us-ne:ladc-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-ladc-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:limhp",
+  "id": "fee:us-ne:limhp-license",
+  "name": "Independent license, added to an LMHP",
+  "notes": "$155 without an LMHP.",
+  "per": "once",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-limhp-app"
+   },
+   {
+    "source": "source:us-ne:ne-mh-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 205,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:limhp",
+  "id": "fee:us-ne:limhp-renewal",
+  "name": "Biennial renewal of both licenses",
+  "notes": "LMHP $155 plus independent license $50.",
+  "per": "period",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-mh-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 155,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:limhp",
+  "id": "fee:us-ne:lmhp-license",
+  "name": "Mental health practitioner license (LMHP)",
+  "notes": "Prorated to $38.75 from March through August of even-numbered years.",
+  "per": "once",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-mhp-app"
+   },
+   {
+    "source": "source:us-ne:ne-mh-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:physician",
+  "id": "fee:us-ne:md-license",
+  "name": "Initial license",
+  "notes": "$75 from April through August of even-numbered years; a $50 patient safety fee is charged with each license and renewal, and fingerprinting is $75.",
+  "per": "once",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-md-app"
+   },
+   {
+    "source": "source:us-ne:ne-38-151"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 121,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:physician",
+  "id": "fee:us-ne:md-renewal",
+  "name": "Biennial renewal",
+  "notes": "Plus the $50 patient safety fee.",
+  "per": "period",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-md-reinstate"
+   },
+   {
+    "source": "source:us-ne:ne-38-151"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:pa",
+  "id": "fee:us-ne:pa-application",
+  "name": "Application",
+  "notes": "Plus a $20 patient safety fee with each license and renewal.",
+  "per": "once",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-pa-page"
+   },
+   {
+    "source": "source:us-ne:ne-38-151"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 110,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:pa",
+  "id": "fee:us-ne:pa-renewal",
+  "name": "Biennial renewal",
+  "notes": "Licenses expire October 1 of odd-numbered years.",
+  "per": "period",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-pa-page"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 178,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:pharmacist",
+  "id": "fee:us-ne:pharm-license",
+  "name": "License",
+  "notes": "Prorated to $44.50 from July through December of odd-numbered years.",
+  "per": "once",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-pharm-app"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 178,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:pharmacist",
+  "id": "fee:us-ne:pharm-renewal",
+  "name": "Biennial renewal",
+  "notes": "Derived: the reinstatement total of $213 less Nebraska's standard $35 reinstatement fee (itemized on the physician form).",
+  "per": "period",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-pharm-reinstate"
+   },
+   {
+    "source": "source:us-ne:ne-md-reinstate"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 275,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:ladc",
+  "id": "fee:us-ne:pladc-license",
+  "name": "Provisional license (PLADC)",
+  "per": "once",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-mh-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:limhp",
+  "id": "fee:us-ne:plmhp-license",
+  "name": "Provisional license (PLMHP)",
+  "per": "once",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-mh-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 183,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:psychologist",
+  "id": "fee:us-ne:psy-license",
+  "name": "Initial license",
+  "notes": "Prorated to $45.75 from July through December of even-numbered years; fingerprinting is $75.",
+  "per": "once",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-psy-app"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 183,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ne:psychologist",
+  "id": "fee:us-ne:psy-renewal",
+  "name": "Biennial renewal",
+  "notes": "Derived: the reinstatement total of $218 less Nebraska's standard $35 reinstatement fee (itemized on the physician form).",
+  "per": "period",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-psy-reinstate"
+   },
+   {
+    "source": "source:us-ne:ne-md-reinstate"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

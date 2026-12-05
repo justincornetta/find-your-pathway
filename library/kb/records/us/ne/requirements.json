@@ -1,0 +1,196 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ne:aprn-ttp",
+  "kind": "supervised_hours",
+  "name": "2,000 hours under a transition-to-practice agreement",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-aprn-app"
+   },
+   {
+    "source": "source:us-ne:ne-38-2317"
+   }
+  ],
+  "summary": "With a Nebraska physician or a nurse practitioner who has 10,000 practice hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ne:cmft-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of MFT experience within the last five years",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-mhp-app"
+   }
+  ],
+  "summary": "Including 1,500 hours of direct client contact and 100 hours of supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ne:cmsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-degree social work experience",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-mhp-app"
+   }
+  ],
+  "summary": "Supervised by a certified master social worker.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ne:cpss-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Peer Recovery exam",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-cpss-guide"
+   }
+  ],
+  "summary": "Within six months of approval to test.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ne:cpss-training",
+  "kind": "training_program",
+  "name": "Complete the 60-hour Peer Support Core Curriculum",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-cpss-guide"
+   }
+  ],
+  "summary": "Including 10 ethics hours and 40 live hours, finished within 12 months before applying.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ne:ladc-education",
+  "kind": "training_program",
+  "name": "270 hours of alcohol and drug counseling education and a 300-hour practicum",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-ladc-314"
+   }
+  ],
+  "summary": "Required for the provisional license; a high school diploma is the minimum degree.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ne:ladc-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC alcohol and drug counselor exam",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-ladc-316"
+   }
+  ],
+  "summary": "Board-approved exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ne:ladc-hours",
+  "kind": "supervised_hours",
+  "name": "6,000 hours of supervised paid clinical work",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-ladc-316"
+   }
+  ],
+  "summary": "A relevant master's degree substitutes for 4,000 hours, a bachelor's for 2,000 and an addictions associate degree for 1,000.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ne:limhp-exam",
+  "kind": "exam",
+  "name": "Pass the exam for your degree",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-limhp-app"
+   }
+  ],
+  "summary": "The NCE or NCMHCE for counselors, the ASWB clinical exam for social workers, or the AMFTRB exam for MFTs.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ne:limhp-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised post-master's practice",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-mhp-app"
+   },
+   {
+    "source": "source:us-ne:ne-limhp-app"
+   }
+  ],
+  "summary": "Including 1,500 hours of direct client contact for the LMHP and 1,500 hours with clients who have major mental disorders for the independent license, supervised by an LIMHP, psychologist or physician.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ne:pgy",
+  "kind": "position",
+  "name": "One year of accredited postgraduate training",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-md-app"
+   }
+  ],
+  "summary": "Two years for graduates of foreign medical schools.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ne:psy-juris",
+  "kind": "exam",
+  "name": "Pass the Nebraska jurisprudence exam",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-psy-app"
+   },
+   {
+    "source": "source:us-ne:ne-psy-page"
+   }
+  ],
+  "summary": "Open book; 80% to pass.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ne:psy-postdoc",
+  "kind": "supervised_hours",
+  "name": "One year of supervised postdoctoral experience",
+  "place": "place:us-ne",
+  "sources": [
+   {
+    "source": "source:us-ne:ne-psy-app"
+   },
+   {
+    "source": "source:us-ne:ne-psy-page"
+   }
+  ],
+  "summary": "At least 1,500 hours, 1,000 of them in direct service.",
+  "type": "requirement"
+ }
+]
