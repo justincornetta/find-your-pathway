@@ -1,0 +1,146 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "New Jersey's title for certified nurse practitioners.",
+  "id": "term:us-nj:apn",
+  "name": "APN",
+  "place": "place:us-nj",
+  "refs": [
+   "credential:us-nj:apn"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nj:nj-apn-page"
+   }
+  ],
+  "stands": "Advanced Practice Nurse",
+  "type": "term",
+  "url": "https://njconsumeraffairs.gov/nur"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New Jersey's supervised addiction counselor certification.",
+  "id": "term:us-nj:cadc",
+  "name": "CADC",
+  "place": "place:us-nj",
+  "refs": [
+   "credential:us-nj:lcadc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nj:nj-lcadc-faq"
+   }
+  ],
+  "stands": "Certified Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://njconsumeraffairs.gov/adc"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New Jersey's peer recovery credential.",
+  "id": "term:us-nj:cprs",
+  "name": "CPRS",
+  "place": "place:us-nj",
+  "refs": [
+   "credential:us-nj:cprs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nj:nj-cprs-certbd"
+   }
+  ],
+  "stands": "Certified Peer Recovery Specialist",
+  "type": "term",
+  "url": "https://certbd.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New Jersey's pre-licensure counselor license.",
+  "id": "term:us-nj:lac",
+  "name": "LAC",
+  "place": "place:us-nj",
+  "refs": [
+   "credential:us-nj:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nj:nj-pc-faq"
+   }
+  ],
+  "stands": "Licensed Associate Counselor",
+  "type": "term",
+  "url": "https://njconsumeraffairs.gov/pc"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New Jersey's pre-licensure MFT license.",
+  "id": "term:us-nj:lamft",
+  "name": "LAMFT",
+  "place": "place:us-nj",
+  "refs": [
+   "credential:us-nj:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nj:nj-mft-faq"
+   }
+  ],
+  "stands": "Licensed Associate Marriage and Family Therapist",
+  "type": "term",
+  "url": "https://njconsumeraffairs.gov/mft"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New Jersey's clinical addiction counselor license.",
+  "id": "term:us-nj:lcadc",
+  "name": "LCADC",
+  "place": "place:us-nj",
+  "refs": [
+   "credential:us-nj:lcadc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nj:nj-lcadc-faq"
+   }
+  ],
+  "stands": "Licensed Clinical Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://njconsumeraffairs.gov/adc"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New Jersey's master's-level social work license.",
+  "id": "term:us-nj:lsw",
+  "name": "LSW",
+  "place": "place:us-nj",
+  "refs": [
+   "credential:us-nj:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nj:nj-lcsw-req"
+   }
+  ],
+  "stands": "Licensed Social Worker",
+  "type": "term",
+  "url": "https://njconsumeraffairs.gov/sw"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New Jersey's session laws, cited by year and chapter.",
+  "id": "term:us-nj:p-l",
+  "name": "P.L.",
+  "place": "place:us-nj",
+  "refs": [
+   "place:us-nj"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nj:nj-pl2021-c9"
+   }
+  ],
+  "stands": "Pamphlet Laws",
+  "type": "term",
+  "url": "https://pub.njleg.gov"
+ }
+]

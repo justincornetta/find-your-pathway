@@ -1,0 +1,373 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nj:apn",
+  "fees": [
+   "fee:us-nj:apn-application",
+   "fee:us-nj:apn-cert",
+   "fee:us-nj:apn-renewal"
+  ],
+  "id": "route:us-nj:apn",
+  "kind": "original",
+  "name": "Advanced Practice Nurse (APN)",
+  "place": "place:us-nj",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-apn-page"
+   },
+   {
+    "source": "source:us-nj:nj-pl2026-c6"
+   },
+   {
+    "source": "source:us-nj:nj-nursing-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nj:apn-protocol"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nj:cprs",
+  "fees": [
+   "fee:us-nj:cprs-application",
+   "fee:us-nj:cprs-renewal"
+  ],
+  "id": "route:us-nj:cprs",
+  "kind": "original",
+  "name": "Certified Peer Recovery Specialist (CPRS)",
+  "place": "place:us-nj",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-cprs-certbd"
+   },
+   {
+    "source": "source:us-nj:nj-cprs-dhs"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nj:cprs-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nj:cprs-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nj:lcadc",
+  "fees": [
+   "fee:us-nj:lcadc-application",
+   "fee:us-nj:lcadc-license",
+   "fee:us-nj:lcadc-renewal"
+  ],
+  "id": "route:us-nj:lcadc",
+  "kind": "original",
+  "name": "Licensed Clinical Alcohol and Drug Counselor (LCADC)",
+  "place": "place:us-nj",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-lcadc-faq"
+   },
+   {
+    "source": "source:us-nj:nj-adc-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-nj:lcadc-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nj:lcadc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nj:lcadc-exams"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nj:lcsw",
+  "fees": [
+   "fee:us-nj:lcsw-application",
+   "fee:us-nj:lcsw-license",
+   "fee:us-nj:lcsw-renewal"
+  ],
+  "id": "route:us-nj:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-nj",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-lcsw-req"
+   },
+   {
+    "source": "source:us-nj:nj-lcsw-page"
+   },
+   {
+    "source": "source:us-nj:nj-sw-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nj:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nj:lmft",
+  "fees": [
+   "fee:us-nj:lmft-application",
+   "fee:us-nj:lmft-license",
+   "fee:us-nj:lmft-renewal"
+  ],
+  "id": "route:us-nj:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-nj",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-mft-faq"
+   },
+   {
+    "source": "source:us-nj:nj-mft-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nj:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nj:lpc",
+  "fees": [
+   "fee:us-nj:lpc-application",
+   "fee:us-nj:lpc-license",
+   "fee:us-nj:lpc-renewal"
+  ],
+  "id": "route:us-nj:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-nj",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-pc-faq"
+   },
+   {
+    "source": "source:us-nj:nj-pc-experience"
+   },
+   {
+    "source": "source:us-nj:nj-pc-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nj:lpc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:nce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nj:pa",
+  "fees": [
+   "fee:us-nj:pa-application",
+   "fee:us-nj:pa-license",
+   "fee:us-nj:pa-renewal"
+  ],
+  "id": "route:us-nj:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-nj",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-med-regs"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nj:pharmacist",
+  "fees": [
+   "fee:us-nj:pharm-application",
+   "fee:us-nj:pharm-license",
+   "fee:us-nj:pharm-renewal"
+  ],
+  "id": "route:us-nj:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-nj",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-pharm-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nj:physician",
+  "fees": [
+   "fee:us-nj:md-application",
+   "fee:us-nj:md-license",
+   "fee:us-nj:md-renewal"
+  ],
+  "id": "route:us-nj:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-nj",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-med-regs"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nj:pgy"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nj:psychologist",
+  "fees": [
+   "fee:us-nj:psy-application",
+   "fee:us-nj:psy-juris",
+   "fee:us-nj:psy-license",
+   "fee:us-nj:psy-renewal"
+  ],
+  "id": "route:us-nj:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-nj",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-psy-regs"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nj:psy-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-nj:psy-juris"
+   }
+  ],
+  "type": "route"
+ }
+]

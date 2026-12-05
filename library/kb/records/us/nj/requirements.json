@@ -1,0 +1,176 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nj:apn-protocol",
+  "kind": "position",
+  "name": "Joint protocol with a collaborating physician until 5,000 practice hours",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-pl2026-c6"
+   },
+   {
+    "source": "source:us-nj:nj-apn-page"
+   }
+  ],
+  "summary": "Independent APNs also need extra pharmacology education and malpractice coverage.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nj:cprs-hours",
+  "kind": "supervised_hours",
+  "name": "500 hours of work experience and a 25-hour supervised practicum",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-cprs-dhs"
+   }
+  ],
+  "summary": "In a pre-approved facility within the past two years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nj:cprs-training",
+  "kind": "training_program",
+  "name": "46 hours of pre-approved peer recovery training",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-cprs-dhs"
+   }
+  ],
+  "summary": "In advocacy, ethics, mentoring and education, and recovery support.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nj:lcadc-degree",
+  "kind": "degree",
+  "name": "Master's in counseling or a related field with 18 graduate credits in counseling",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-lcadc-faq"
+   }
+  ],
+  "summary": "Plus 270 hours of addiction counseling education.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nj:lcadc-exams",
+  "kind": "exam",
+  "name": "Pass the IC&RC written and oral exams",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-lcadc-faq"
+   }
+  ],
+  "summary": "Administered by the Certification Board of New Jersey.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nj:lcadc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised addiction counseling work",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-lcadc-faq"
+   }
+  ],
+  "summary": "Within five years, including a 300-hour supervised practicum across the 12 core functions.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nj:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "Two years of full-time clinical social work (3,000 hours) under direct supervision",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-lcsw-req"
+   }
+  ],
+  "summary": "Under the board's supervision standards.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nj:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "4,500 hours of supervised experience at up to 1,500 hours a year",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-mft-faq"
+   }
+  ],
+  "summary": "Two years of supervised MFT experience plus one year of counseling experience.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nj:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "4,500 hours of supervised counseling experience over three years",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-pc-faq"
+   },
+   {
+    "source": "source:us-nj:nj-pc-experience"
+   }
+  ],
+  "summary": "Two of the years must follow licensure as an associate counselor; 30 extra graduate credits in counseling cut the requirement to 3,000 hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nj:pgy",
+  "kind": "position",
+  "name": "Postgraduate training",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-med-regs"
+   }
+  ],
+  "summary": "Accredited residency training before full licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nj:psy-experience",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised experience, at least 1,750 hours each",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-psy-regs"
+   }
+  ],
+  "summary": "Each year includes 1,000 client contact hours and 200 hours of supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nj:psy-juris",
+  "kind": "exam",
+  "name": "Pass the board's online jurisprudence exam",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-psy-regs"
+   }
+  ],
+  "summary": "Within 90 days of passing the written exam.",
+  "type": "requirement"
+ }
+]
