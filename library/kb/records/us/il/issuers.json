@@ -1,0 +1,35 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-il:icb",
+  "kind": "certifying_body",
+  "name": "Illinois Certification Board (IAODAPCA)",
+  "notes": "Nonprofit IC&RC member board for addiction counselors and peer recovery specialists; the state recognizes its credentials for funded programs.",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-cadc-model"
+   },
+   {
+    "source": "source:us-il:il-icb-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://iaodapca.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-il:idfpr",
+  "kind": "board",
+  "name": "Illinois Department of Financial and Professional Regulation (IDFPR), Division of Professional Regulation",
+  "notes": "Licenses counselors, social workers, MFTs, psychologists, nurses, physicians, PAs and pharmacists, each with its own licensing board.",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-lcpc-quals"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://idfpr.illinois.gov/profs/profcounselor.html"
+ }
+]

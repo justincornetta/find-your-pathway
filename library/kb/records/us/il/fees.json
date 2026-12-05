@@ -1,0 +1,444 @@
+[
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:aprn",
+  "id": "fee:us-il:aprn-application",
+  "name": "APRN application (or full practice authority application)",
+  "per": "once",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1300-30"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 40,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:aprn",
+  "id": "fee:us-il:aprn-renewal",
+  "name": "APRN renewal",
+  "per": "year",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1300-30"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:cadc",
+  "id": "fee:us-il:cadc-application",
+  "name": "CADC application",
+  "per": "once",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 170,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:cadc",
+  "id": "fee:us-il:cadc-certification",
+  "name": "Initial certification",
+  "per": "once",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 225,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:cadc",
+  "id": "fee:us-il:cadc-exam",
+  "name": "CADC exam",
+  "per": "once",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 170,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:cadc",
+  "id": "fee:us-il:cadc-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:crss",
+  "id": "fee:us-il:crss-application",
+  "name": "CRSS application",
+  "per": "once",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:crss",
+  "id": "fee:us-il:crss-certification",
+  "name": "Initial certification",
+  "per": "once",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:crss",
+  "id": "fee:us-il:crss-exam",
+  "name": "CRSS exam",
+  "per": "once",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:crss",
+  "id": "fee:us-il:crss-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:lcpc",
+  "id": "fee:us-il:lcpc-application",
+  "name": "LPC or LCPC application",
+  "per": "once",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1375-205"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:lcpc",
+  "id": "fee:us-il:lcpc-renewal",
+  "name": "LPC or LCPC renewal",
+  "notes": "Licenses expire March 31 of odd years.",
+  "per": "period",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1375-205"
+   },
+   {
+    "source": "source:us-il:il-lcpc-quals"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:lcsw",
+  "id": "fee:us-il:lcsw-application",
+  "name": "LSW or LCSW application",
+  "notes": "$200 for applicants licensed in another state.",
+  "per": "once",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1470-55"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 30,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:lcsw",
+  "id": "fee:us-il:lcsw-renewal",
+  "name": "LCSW renewal",
+  "per": "year",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1470-55"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:lmft",
+  "id": "fee:us-il:lmft-application",
+  "name": "LMFT application",
+  "notes": "The associate license is also $100.",
+  "per": "once",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1283-95"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:lmft",
+  "id": "fee:us-il:lmft-renewal",
+  "name": "LMFT renewal",
+  "per": "year",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1283-95"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:physician",
+  "id": "fee:us-il:md-application",
+  "name": "Physician license",
+  "notes": "Licenses renew every three years.",
+  "per": "once",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-60-21"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:pa",
+  "id": "fee:us-il:pa-application",
+  "name": "PA application",
+  "per": "once",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1350-25"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 40,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:pa",
+  "id": "fee:us-il:pa-renewal",
+  "name": "PA renewal",
+  "per": "year",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1350-25"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:pharmacist",
+  "id": "fee:us-il:pharm-application",
+  "name": "Pharmacist license application",
+  "notes": "Same fee by license transfer; exams are paid to NABP.",
+  "per": "once",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1330-200"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:psychologist",
+  "id": "fee:us-il:psy-application",
+  "name": "Clinical psychologist application",
+  "notes": "$100 for psychologists licensed elsewhere.",
+  "per": "once",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1400-40"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 80,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:psychologist",
+  "id": "fee:us-il:psy-renewal",
+  "name": "Clinical psychologist renewal",
+  "per": "year",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1400-40"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:prescribing-psychologist",
+  "id": "fee:us-il:rxp-application",
+  "name": "Prescribing psychologist application",
+  "per": "once",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1400-40"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-il:prescribing-psychologist",
+  "id": "fee:us-il:rxp-renewal",
+  "name": "Prescribing psychologist renewal",
+  "notes": "In addition to the clinical psychologist renewal.",
+  "per": "year",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1400-40"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

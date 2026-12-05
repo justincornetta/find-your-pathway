@@ -1,0 +1,65 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "720 ILCS 570/204; 720 ILCS 570/402(c)",
+  "id": "rule:us-il:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-il",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-il:il-570-402"
+   },
+   {
+    "source": "source:us-il:il-psilocybin-summary"
+   },
+   {
+    "source": "source:us-il:il-hb1143"
+   },
+   {
+    "source": "source:us-il:il-sb2772"
+   },
+   {
+    "source": "source:us-il:il-btvsp-grant"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I under the Illinois Controlled Substances Act, and possessing any amount is a Class 4 felony under 720 ILCS 570/402(c), since hallucinogens other than LSD and peyote have no weight tier. The CURE Act (HB 1143), which would have created licensed psilocybin services, stalled in committee in March 2026, and the Psilocybin Advisory Board bill (SB 2772) passed the Senate in May 2026 but was sent back to House Rules. The one state program is research-only: grants for breakthrough therapies for veteran suicide prevention. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "20 ILCS 2305/8.6 (Public Act 104-0576)",
+  "id": "rule:us-il:veteran-breakthrough-therapies",
+  "kind": "statute",
+  "name": "Breakthrough Therapies for Veteran Suicide Prevention Program",
+  "place": "place:us-il",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-il:il-pa-104-0576"
+   },
+   {
+    "source": "source:us-il:il-btvsp-grant"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma"
+  ],
+  "summary": "A state-funded Department of Public Health program supports clinical research on FDA breakthrough therapies for veteran suicide prevention, with an advisory council of psychiatry, clinical trial and pharmacology experts and at least three veterans. It does not legalize any psychedelic outside research.",
+  "type": "rule"
+ }
+]

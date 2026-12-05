@@ -1,0 +1,200 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Illinois's associate MFT license.",
+  "id": "term:us-il:almft",
+  "name": "ALMFT",
+  "place": "place:us-il",
+  "refs": [
+   "credential:us-il:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-il:il-lmft-quals"
+   }
+  ],
+  "stands": "Associate Licensed Marriage and Family Therapist",
+  "type": "term",
+  "url": "https://idfpr.illinois.gov/profs/marrfamtherapy.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Illinois's baseline addiction counselor certification.",
+  "id": "term:us-il:cadc",
+  "name": "CADC",
+  "place": "place:us-il",
+  "refs": [
+   "credential:us-il:cadc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-cadc-model"
+   }
+  ],
+  "stands": "Certified Alcohol and Other Drug Counselor",
+  "type": "term",
+  "url": "https://iaodapca.org/Credentialing/CADC"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "ICB peer credential with the same requirements as the CRSS.",
+  "id": "term:us-il:cprs",
+  "name": "CPRS",
+  "place": "place:us-il",
+  "refs": [
+   "credential:us-il:crss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-crss"
+   }
+  ],
+  "stands": "Certified Peer Recovery Specialist",
+  "type": "term",
+  "url": "https://iaodapca.org/Credentialing/CPRS"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Illinois's state-recognized peer credential.",
+  "id": "term:us-il:crss",
+  "name": "CRSS",
+  "place": "place:us-il",
+  "refs": [
+   "credential:us-il:crss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-crss"
+   }
+  ],
+  "stands": "Certified Recovery Support Specialist",
+  "type": "term",
+  "url": "https://iaodapca.org/Credentialing/CRSS"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Illinois bill (HB 1143) for licensed psilocybin services; stalled in 2026.",
+  "id": "term:us-il:cure",
+  "name": "CURE",
+  "place": "place:us-il",
+  "refs": [
+   "rule:us-il:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:us-il:il-570-402"
+   }
+  ],
+  "stands": "Compassionate Use and Research of Entheogens Act",
+  "type": "term",
+  "url": "https://ilga.gov/ftp/legislation/104/BillStatus/HTML/10400HB1143.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Legal name of the Illinois Certification Board.",
+  "id": "term:us-il:iaodapca",
+  "name": "IAODAPCA",
+  "place": "place:us-il",
+  "refs": [
+   "issuer:us-il:icb"
+  ],
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-cadc-model"
+   }
+  ],
+  "stands": "Illinois Alcohol and Other Drug Abuse Professional Certification Association",
+  "type": "term",
+  "url": "https://iaodapca.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Certifies Illinois addiction counselors and peer specialists.",
+  "id": "term:us-il:icb",
+  "name": "ICB",
+  "place": "place:us-il",
+  "refs": [
+   "issuer:us-il:icb"
+  ],
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-cadc-model"
+   }
+  ],
+  "stands": "Illinois Certification Board",
+  "type": "term",
+  "url": "https://iaodapca.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Illinois's main professional licensing agency.",
+  "id": "term:us-il:idfpr",
+  "name": "IDFPR",
+  "place": "place:us-il",
+  "refs": [
+   "issuer:us-il:idfpr"
+  ],
+  "sources": [
+   {
+    "source": "source:us-il:il-lcpc-quals"
+   }
+  ],
+  "stands": "Illinois Department of Financial and Professional Regulation",
+  "type": "term",
+  "url": "https://idfpr.illinois.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Citation prefix for Illinois statutes.",
+  "id": "term:us-il:ilcs",
+  "name": "ILCS",
+  "place": "place:us-il",
+  "refs": [
+   "rule:us-il:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:us-il:il-570-402"
+   }
+  ],
+  "stands": "Illinois Compiled Statutes",
+  "type": "term",
+  "url": "https://www.ilga.gov/legislation/ilcs/ilcs.asp"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Illinois's independent counseling license.",
+  "id": "term:us-il:lcpc",
+  "name": "LCPC",
+  "place": "place:us-il",
+  "refs": [
+   "credential:us-il:lcpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-il:il-lcpc-quals"
+   }
+  ],
+  "stands": "Licensed Clinical Professional Counselor",
+  "type": "term",
+  "url": "https://idfpr.illinois.gov/profs/profcounselor.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Illinois's master's-level social work license.",
+  "id": "term:us-il:lsw",
+  "name": "LSW",
+  "place": "place:us-il",
+  "refs": [
+   "credential:us-il:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-il:il-lcsw-quals"
+   }
+  ],
+  "stands": "Licensed Social Worker",
+  "type": "term",
+  "url": "https://idfpr.illinois.gov/profs/socialworker.html"
+ }
+]
