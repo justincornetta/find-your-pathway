@@ -1,0 +1,372 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ny:casac",
+  "fees": [
+   "fee:us-ny:casac-application",
+   "fee:us-ny:casac-renewal"
+  ],
+  "id": "route:us-ny:casac",
+  "kind": "original",
+  "name": "Credentialed Alcoholism and Substance Abuse Counselor (CASAC)",
+  "place": "place:us-ny",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-casac-app"
+   },
+   {
+    "source": "source:us-ny:ny-casac-renew"
+   },
+   {
+    "source": "source:us-ny:ny-casac-rochester"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-ny:casac-education"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ny:casac-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ny:casac-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ny:crpa",
+  "fees": [
+   "fee:us-ny:crpa-application",
+   "fee:us-ny:crpa-exam"
+  ],
+  "id": "route:us-ny:crpa",
+  "kind": "original",
+  "name": "Certified Recovery Peer Advocate (CRPA)",
+  "place": "place:us-ny",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-crpa-oasas"
+   },
+   {
+    "source": "source:us-ny:ny-crpa-summary"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ny:crpa-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ny:crpa-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ny:crpa-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ny:lcsw",
+  "fees": [
+   "fee:us-ny:lcsw-license",
+   "fee:us-ny:lcsw-renewal"
+  ],
+  "id": "route:us-ny:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-ny",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-lcsw-req"
+   },
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ny:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ny:lmft",
+  "fees": [
+   "fee:us-ny:lmft-license",
+   "fee:us-ny:lmft-renewal"
+  ],
+  "id": "route:us-ny:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-ny",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-lmft-req"
+   },
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ny:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ny:lmhc",
+  "fees": [
+   "fee:us-ny:lmhc-license",
+   "fee:us-ny:lmhc-renewal"
+  ],
+  "id": "route:us-ny:lmhc",
+  "kind": "original",
+  "name": "Licensed Mental Health Counselor (LMHC)",
+  "place": "place:us-ny",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-lmhc-req"
+   },
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ny:lmhc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ny:lmhc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ny:np",
+  "fees": [
+   "fee:us-ny:np-cert",
+   "fee:us-ny:np-renewal"
+  ],
+  "id": "route:us-ny:np",
+  "kind": "original",
+  "name": "Nurse Practitioner (NP) certification",
+  "place": "place:us-ny",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-np-req"
+   },
+   {
+    "source": "source:us-ny:ny-np-2030"
+   },
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ny:np-agreement"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ny:pa",
+  "fees": [
+   "fee:us-ny:pa-license",
+   "fee:us-ny:pa-renewal"
+  ],
+  "id": "route:us-ny:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-ny",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-pa-req"
+   },
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ny:pharmacist",
+  "fees": [
+   "fee:us-ny:pharm-license",
+   "fee:us-ny:pharm-renewal"
+  ],
+  "id": "route:us-ny:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-ny",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-rph-req"
+   },
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ny:physician",
+  "fees": [
+   "fee:us-ny:md-license",
+   "fee:us-ny:md-renewal"
+  ],
+  "id": "route:us-ny:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-ny",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-md-req"
+   },
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ny:pgy"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ny:psychologist",
+  "fees": [
+   "fee:us-ny:psy-license",
+   "fee:us-ny:psy-renewal"
+  ],
+  "id": "route:us-ny:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-ny",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-psy-req"
+   },
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ny:psy-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ }
+]

@@ -1,0 +1,399 @@
+[
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:casac",
+  "id": "fee:us-ny:casac-application",
+  "name": "Application processing",
+  "notes": "From a university guide for the trainee application; OASAS names the fee without stating it.",
+  "per": "once",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-casac-rochester"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:casac",
+  "id": "fee:us-ny:casac-renewal",
+  "name": "Renewal",
+  "notes": "$200 on paper; $50 late fee.",
+  "per": "period",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-casac-renew"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:crpa",
+  "id": "fee:us-ny:crpa-application",
+  "name": "Application",
+  "notes": "Upgrading from the provisional credential is $50. The renewal fee is not published.",
+  "per": "once",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-crpa-summary"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 80,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:crpa",
+  "id": "fee:us-ny:crpa-exam",
+  "name": "IC&RC exam",
+  "per": "attempt",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-crpa-summary"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 294,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:lcsw",
+  "id": "fee:us-ny:lcsw-license",
+  "name": "Licensure and first registration",
+  "per": "once",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-lcsw-req"
+   },
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 224,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:lcsw",
+  "id": "fee:us-ny:lcsw-renewal",
+  "name": "Re-registration",
+  "notes": "Re-registration is triennial; the amount includes the $45 continuing education fee.",
+  "per": "period",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 371,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:lmft",
+  "id": "fee:us-ny:lmft-license",
+  "name": "Licensure and first registration",
+  "notes": "A limited permit is $70.",
+  "per": "once",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-lmft-req"
+   },
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 241,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:lmft",
+  "id": "fee:us-ny:lmft-renewal",
+  "name": "Re-registration",
+  "notes": "Re-registration is triennial; the amount includes the $45 continuing education fee.",
+  "per": "period",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 371,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:lmhc",
+  "id": "fee:us-ny:lmhc-license",
+  "name": "Licensure and first registration",
+  "notes": "A limited permit is $70.",
+  "per": "once",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-lmhc-req"
+   },
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 241,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:lmhc",
+  "id": "fee:us-ny:lmhc-renewal",
+  "name": "Re-registration",
+  "notes": "Re-registration is triennial; the amount includes the $45 continuing education fee.",
+  "per": "period",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 735,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:physician",
+  "id": "fee:us-ny:md-license",
+  "name": "Licensure and first registration",
+  "per": "once",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-md-req"
+   },
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 600,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:physician",
+  "id": "fee:us-ny:md-renewal",
+  "name": "Re-registration (two years)",
+  "per": "period",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:np",
+  "id": "fee:us-ny:np-cert",
+  "name": "Certification and initial registration (per specialty)",
+  "notes": "$50 application plus $35 registration.",
+  "per": "once",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-np-req"
+   },
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 35,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:np",
+  "id": "fee:us-ny:np-renewal",
+  "name": "Re-registration",
+  "notes": "The RN license re-registers separately for $73.",
+  "per": "period",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 115,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:pa",
+  "id": "fee:us-ny:pa-license",
+  "name": "Licensure and first registration",
+  "notes": "$70 application plus $45 first registration.",
+  "per": "once",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-pa-req"
+   },
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 45,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:pa",
+  "id": "fee:us-ny:pa-renewal",
+  "name": "Re-registration",
+  "per": "period",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 339,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:pharmacist",
+  "id": "fee:us-ny:pharm-license",
+  "name": "Licensure and first registration",
+  "per": "once",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-rph-req"
+   },
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 224,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:pharmacist",
+  "id": "fee:us-ny:pharm-renewal",
+  "name": "Re-registration",
+  "notes": "Re-registration is triennial; the amount includes the $45 continuing education fee.",
+  "per": "period",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 294,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:psychologist",
+  "id": "fee:us-ny:psy-license",
+  "name": "Licensure and first registration",
+  "per": "once",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-psy-req"
+   },
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 229,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:psychologist",
+  "id": "fee:us-ny:psy-renewal",
+  "name": "Re-registration",
+  "notes": "Triennial; includes a $50 continuing education fee.",
+  "per": "period",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

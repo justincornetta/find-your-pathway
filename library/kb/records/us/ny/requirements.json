@@ -1,0 +1,190 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ny:casac-education",
+  "kind": "training_program",
+  "name": "350 clock hours of OASAS-approved education and training",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-casac-app"
+   }
+  ],
+  "summary": "Plus one-time mandatory trainings.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ny:casac-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Alcohol and Drug Counselor exam",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-casac-app"
+   }
+  ],
+  "summary": "Taken once exam-eligible.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ny:casac-hours",
+  "kind": "supervised_hours",
+  "name": "6,000 hours of supervised work experience",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-casac-app"
+   }
+  ],
+  "summary": "A master's degree substitutes for up to 4,000 hours; includes 300 hours of supervised practical training.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ny:crpa-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Peer Recovery exam",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-crpa-summary"
+   }
+  ],
+  "summary": "$80, due with the application.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ny:crpa-hours",
+  "kind": "supervised_hours",
+  "name": "500 hours of work experience, including 25 hours of supervision",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-crpa-summary"
+   }
+  ],
+  "summary": "Hours as a provisional peer advocate count.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ny:crpa-training",
+  "kind": "training_program",
+  "name": "30 hours of approved training plus 16 hours of peer ethics",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-crpa-summary"
+   },
+   {
+    "source": "source:us-ny:ny-crpa-oasas"
+   }
+  ],
+  "summary": "A high school diploma or equivalent is required.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ny:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "36 months of supervised experience in diagnosis, psychotherapy and assessment-based treatment planning",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-lcsw-req"
+   }
+  ],
+  "summary": "After the MSW, as an LMSW or limited permit holder.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ny:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "1,500 supervised client contact hours in MFT",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-lmft-req"
+   }
+  ],
+  "summary": "In a setting acceptable to the Education Department.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ny:lmhc-exam",
+  "kind": "exam",
+  "name": "Pass the NCMHCE",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-lmhc-req"
+   }
+  ],
+  "summary": "The NCE is not accepted in New York.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ny:lmhc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised post-master's mental health counseling",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-lmhc-req"
+   }
+  ],
+  "summary": "In a setting acceptable to the Education Department.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ny:np-agreement",
+  "kind": "position",
+  "name": "Written practice agreement with a physician until 3,600 hours",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-np-2030"
+   },
+   {
+    "source": "source:us-ny:ny-np-req"
+   }
+  ],
+  "summary": "Also requires coursework on prescribing law and recordkeeping.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ny:pgy",
+  "kind": "position",
+  "name": "One year of accredited postgraduate training",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-md-req"
+   }
+  ],
+  "summary": "Three years for graduates of non-accredited medical programs.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ny:psy-experience",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised experience at 1,750 hours a year",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-psy-req"
+   }
+  ],
+  "summary": "No more than one year may come from the doctoral internship.",
+  "type": "requirement"
+ }
+]
