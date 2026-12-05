@@ -1,0 +1,233 @@
+[
+ {
+  "id": "source:us-ca:bbs-fee-faq",
+  "kind": "fee_schedule",
+  "name": "California Board of Behavioral Sciences: fee reduction FAQs (July 1, 2026 to June 30, 2030)",
+  "place": "place:us-ca",
+  "publisher": "California Board of Behavioral Sciences",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://bbs.ca.gov/pdf/publications/fee_reduction_faqs.pdf"
+ },
+ {
+  "id": "source:us-ca:bbs-fee-noa",
+  "kind": "regulation",
+  "name": "BBS notice of adoption: 16 CCR 1816, 1816.1, 1816.2 and 1816.4 fee reductions (Jan 30, 2026)",
+  "place": "place:us-ca",
+  "publisher": "California Board of Behavioral Sciences",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bbs.ca.gov/pdf/regulation/pending/fee_reduc_noa.pdf"
+ },
+ {
+  "id": "source:us-ca:bbs-lcsw",
+  "kind": "agency_page",
+  "name": "BBS: Licensed Clinical Social Worker applicants",
+  "place": "place:us-ca",
+  "publisher": "California Board of Behavioral Sciences",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bbs.ca.gov/applicants/lcsw.html"
+ },
+ {
+  "id": "source:us-ca:bbs-lmft",
+  "kind": "agency_page",
+  "name": "BBS: Licensed Marriage and Family Therapist applicants",
+  "place": "place:us-ca",
+  "publisher": "California Board of Behavioral Sciences",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bbs.ca.gov/applicants/lmft.html"
+ },
+ {
+  "id": "source:us-ca:bbs-lpcc",
+  "kind": "agency_page",
+  "name": "BBS: Licensed Professional Clinical Counselor applicants",
+  "place": "place:us-ca",
+  "publisher": "California Board of Behavioral Sciences",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bbs.ca.gov/applicants/lpcc.html"
+ },
+ {
+  "id": "source:us-ca:bbs-lpcc-app",
+  "kind": "agency_page",
+  "name": "BBS: LPCC application for licensure (in-state)",
+  "place": "place:us-ca",
+  "publisher": "California Board of Behavioral Sciences",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bbs.ca.gov/pdf/forms/lpc/lpc_app_st.pdf"
+ },
+ {
+  "id": "source:us-ca:brn-ab890",
+  "kind": "agency_page",
+  "name": "California Board of Registered Nursing: Assembly Bill 890 (103 and 104 NPs)",
+  "place": "place:us-ca",
+  "publisher": "California Board of Registered Nursing",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://rn.ca.gov/practice/ab890.shtml"
+ },
+ {
+  "id": "source:us-ca:cabop-4209",
+  "kind": "statute",
+  "name": "California State Board of Pharmacy: BPC 4209 intern hours (law change notice)",
+  "place": "place:us-ca",
+  "publisher": "California State Board of Pharmacy",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.pharmacy.ca.gov/forms/foreign_grad_law_change.pdf"
+ },
+ {
+  "id": "source:us-ca:cabop-exam",
+  "kind": "agency_page",
+  "name": "California State Board of Pharmacy: pharmacist exam information",
+  "place": "place:us-ca",
+  "publisher": "California State Board of Pharmacy",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.pharmacy.ca.gov/forms/exam_info_update.pdf"
+ },
+ {
+  "id": "source:us-ca:camft-experience",
+  "kind": "agency_page",
+  "name": "CAMFT: supervised experience for LMFT and LCSW",
+  "place": "place:us-ca",
+  "publisher": "California Association of Marriage and Family Therapists",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.camft.org/Membership/About-Us/Who-are-LMFTs/Supervised-Experience"
+ },
+ {
+  "id": "source:us-ca:dhcs-cos",
+  "kind": "agency_page",
+  "name": "DHCS: Counselor certification organizations",
+  "place": "place:us-ca",
+  "publisher": "California Department of Health Care Services",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.dhcs.ca.gov/providers-partners/counselor-certification-organizations/"
+ },
+ {
+  "id": "source:us-ca:dhcs-counselor",
+  "kind": "agency_page",
+  "name": "DHCS: Counselor certification (alcohol and other drug)",
+  "place": "place:us-ca",
+  "publisher": "California Department of Health Care Services",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.dhcs.ca.gov/providers-partners/counselor-certification/"
+ },
+ {
+  "id": "source:us-ca:dhcs-peer-faq",
+  "kind": "agency_page",
+  "name": "DHCS: Medi-Cal Peer Support Specialist program FAQs",
+  "place": "place:us-ca",
+  "publisher": "California Department of Health Care Services",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.dhcs.ca.gov/Pages/Medi-Cal-Peer-Support-Services-Specialist-Program-Frequently-Asked-Questions.aspx"
+ },
+ {
+  "id": "source:us-ca:lac-peer",
+  "kind": "agency_page",
+  "name": "LA County SAPC: Certified Medi-Cal Peer Support Specialist",
+  "place": "place:us-ca",
+  "publisher": "Los Angeles County Department of Public Health",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://admin.publichealth.lacounty.gov/sapc/providers/programs-and-initiatives/certified-support-specialist.htm"
+ },
+ {
+  "id": "source:us-ca:mbc-ptl",
+  "kind": "agency_page",
+  "name": "Medical Board of California: postgraduate training requirement",
+  "place": "place:us-ca",
+  "publisher": "Medical Board of California",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://mbc.ca.gov/Licensing/Physicians-and-Surgeons/Apply/Physicians-and-Surgeons-License/Postgraduate-Training.aspx"
+ },
+ {
+  "id": "source:us-ca:military-ab1103",
+  "kind": "agency_page",
+  "name": "Military.com: Newsom signs veteran-backed bill to accelerate study of psychedelics (Oct 16, 2025)",
+  "place": "place:us-ca",
+  "publisher": "Military.com",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://365.military.com/daily-news/2025/10/16/newsom-signs-veteran-backed-bill-accelerate-study-of-psychedelics-ptsd-mental-health.html"
+ },
+ {
+  "id": "source:us-ca:psych-checklist",
+  "kind": "agency_page",
+  "name": "California Board of Psychology: initial application checklist",
+  "place": "place:us-ca",
+  "publisher": "California Board of Psychology",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.psychology.ca.gov/forms_pubs/app_checklist_form.pdf"
+ },
+ {
+  "id": "source:us-ca:psych-faq",
+  "kind": "agency_page",
+  "name": "California Board of Psychology: licensure as a psychologist FAQs",
+  "place": "place:us-ca",
+  "publisher": "California Board of Psychology",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychology.ca.gov/licensees/faq.html"
+ },
+ {
+  "id": "source:us-ca:psych-oos",
+  "kind": "agency_page",
+  "name": "California Board of Psychology: how to apply for licensure",
+  "place": "place:us-ca",
+  "publisher": "California Board of Psychology",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychology.ca.gov/applicants/out_of_state_app.html"
+ },
+ {
+  "id": "source:us-ca:reason-dec-2025",
+  "kind": "agency_page",
+  "name": "Reason Foundation: state psychedelics policy roundup, December 2025",
+  "place": "place:us-ca",
+  "publisher": "Reason Foundation",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://reason.org/commentary/state-psychedelics-legalization-and-policy-roundup-december-2025"
+ },
+ {
+  "id": "source:us-ca:sb751-status",
+  "kind": "statute",
+  "name": "CalMatters Digital Democracy: SB 751 (2025-26) status",
+  "place": "place:us-ca",
+  "publisher": "CalMatters",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260sb751"
+ }
+]

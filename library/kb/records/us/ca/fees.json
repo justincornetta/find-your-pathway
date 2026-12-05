@@ -1,0 +1,418 @@
+[
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lcsw",
+  "id": "fee:us-ca:lcsw-application",
+  "name": "LCSW application for licensure",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $250.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lcsw",
+  "id": "fee:us-ca:lcsw-assoc-registration",
+  "name": "ASW registration application",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $150.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lcsw",
+  "id": "fee:us-ca:lcsw-assoc-renewal",
+  "name": "ASW annual renewal",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $150.",
+  "per": "year",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lcsw",
+  "id": "fee:us-ca:lcsw-initial",
+  "name": "LCSW initial license issuance",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $200.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lcsw",
+  "id": "fee:us-ca:lcsw-law-ethics",
+  "name": "California Law and Ethics Exam",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $150.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lcsw",
+  "id": "fee:us-ca:lcsw-renewal",
+  "name": "LCSW biennial active renewal",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $200. A $20 Mental Health Practitioner Education Fund fee is added and is not reduced.",
+  "per": "period",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lmft",
+  "id": "fee:us-ca:lmft-application",
+  "name": "LMFT application for licensure",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $250.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lmft",
+  "id": "fee:us-ca:lmft-assoc-registration",
+  "name": "AMFT registration application",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $150.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lmft",
+  "id": "fee:us-ca:lmft-assoc-renewal",
+  "name": "AMFT annual renewal",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $150.",
+  "per": "year",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lmft",
+  "id": "fee:us-ca:lmft-clinical-exam-fee",
+  "name": "LMFT Clinical Exam",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $250.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lmft",
+  "id": "fee:us-ca:lmft-initial",
+  "name": "LMFT initial license issuance",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $200.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lmft",
+  "id": "fee:us-ca:lmft-law-ethics",
+  "name": "California Law and Ethics Exam",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $150.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lmft",
+  "id": "fee:us-ca:lmft-renewal",
+  "name": "LMFT biennial active renewal",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $200. A $20 Mental Health Practitioner Education Fund fee is added and is not reduced.",
+  "per": "period",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lpcc",
+  "id": "fee:us-ca:lpcc-application",
+  "name": "LPCC application for licensure",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $250.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lpcc",
+  "id": "fee:us-ca:lpcc-assoc-registration",
+  "name": "APCC registration application",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $150.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lpcc",
+  "id": "fee:us-ca:lpcc-assoc-renewal",
+  "name": "APCC annual renewal",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $150.",
+  "per": "year",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lpcc",
+  "id": "fee:us-ca:lpcc-initial",
+  "name": "LPCC initial license issuance",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $200.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lpcc",
+  "id": "fee:us-ca:lpcc-law-ethics",
+  "name": "California Law and Ethics Exam",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $150.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:lpcc",
+  "id": "fee:us-ca:lpcc-renewal",
+  "name": "LPCC biennial active renewal",
+  "notes": "Reduced by half for July 1, 2026 through June 30, 2030 (16 CCR 1816 to 1816.4). Normally $200. A $20 Mental Health Practitioner Education Fund fee is added and is not reduced.",
+  "per": "period",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-fee-faq"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:pharmacist",
+  "id": "fee:us-ca:pharm-application",
+  "name": "Pharmacist examination application",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:cabop-exam"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 236,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:psychologist",
+  "id": "fee:us-ca:psy-application",
+  "name": "Psychologist application",
+  "notes": "Amount from the board's checklist for mailed applications.",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:psych-checklist"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 231,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ca:psychologist",
+  "id": "fee:us-ca:psy-initial",
+  "name": "Request for initial licensure",
+  "per": "once",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:psych-oos"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

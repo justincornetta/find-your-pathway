@@ -1,0 +1,398 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "A bill introduced in the California State Assembly.",
+  "id": "term:us-ca:ab",
+  "name": "AB",
+  "place": "place:us-ca",
+  "refs": [
+   "rule:us-ca:ab1103"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:military-ab1103"
+   }
+  ],
+  "stands": "Assembly Bill",
+  "type": "term",
+  "url": "https://leginfo.legislature.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "California's registered MFT associate.",
+  "id": "term:us-ca:amft",
+  "name": "AMFT",
+  "place": "place:us-ca",
+  "refs": [
+   "credential:us-ca:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lmft"
+   }
+  ],
+  "stands": "Associate Marriage and Family Therapist",
+  "type": "term",
+  "url": "https://www.bbs.ca.gov/applicants/lmft.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "California's term for substance use disorder programs and counselors.",
+  "id": "term:us-ca:aod",
+  "name": "AOD",
+  "place": "place:us-ca",
+  "refs": [
+   "credential:us-ca:aod-counselor"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:dhcs-counselor"
+   }
+  ],
+  "stands": "Alcohol and other drug",
+  "type": "term",
+  "url": "https://www.dhcs.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "California's registered counselor associate.",
+  "id": "term:us-ca:apcc",
+  "name": "APCC",
+  "place": "place:us-ca",
+  "refs": [
+   "credential:us-ca:lpcc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lpcc"
+   }
+  ],
+  "stands": "Associate Professional Clinical Counselor",
+  "type": "term",
+  "url": "https://www.bbs.ca.gov/applicants/lpcc.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "California's registered social work associate.",
+  "id": "term:us-ca:asw",
+  "name": "ASW",
+  "place": "place:us-ca",
+  "refs": [
+   "credential:us-ca:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lcsw"
+   }
+  ],
+  "stands": "Associate Clinical Social Worker",
+  "type": "term",
+  "url": "https://www.bbs.ca.gov/applicants/lcsw.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "California board for LMFTs, LCSWs, LPCCs and LEPs.",
+  "id": "term:us-ca:bbs",
+  "name": "BBS",
+  "place": "place:us-ca",
+  "refs": [
+   "issuer:us-ca:bbs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lpcc"
+   }
+  ],
+  "stands": "Board of Behavioral Sciences",
+  "type": "term",
+  "url": "https://www.bbs.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The California code that governs licensed professions.",
+  "id": "term:us-ca:bpc",
+  "name": "BPC",
+  "place": "place:us-ca",
+  "refs": [
+   "credential:us-ca:pharmacist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:cabop-exam"
+   }
+  ],
+  "stands": "Business and Professions Code",
+  "type": "term",
+  "url": "https://leginfo.legislature.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "California's nursing board; certifies nurse practitioners.",
+  "id": "term:us-ca:brn",
+  "name": "BRN",
+  "place": "place:us-ca",
+  "refs": [
+   "issuer:us-ca:brn"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:brn-ab890"
+   }
+  ],
+  "stands": "Board of Registered Nursing",
+  "type": "term",
+  "url": "https://rn.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A DHCS-approved addiction counselor certifying organization.",
+  "id": "term:us-ca:caade",
+  "name": "CAADE",
+  "place": "place:us-ca",
+  "refs": [
+   "credential:us-ca:aod-counselor"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:dhcs-counselor"
+   }
+  ],
+  "stands": "California Association for Alcohol and Drug Educators",
+  "type": "term",
+  "url": "https://www.caade.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A DHCS-approved addiction counselor certifying organization.",
+  "id": "term:us-ca:cadtp",
+  "name": "CADTP",
+  "place": "place:us-ca",
+  "refs": [
+   "credential:us-ca:aod-counselor"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:dhcs-counselor"
+   }
+  ],
+  "stands": "Certification for Alcohol and Drug Treatment Professionals",
+  "type": "term",
+  "url": "https://www.cadtp.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "County joint powers authority that runs Medi-Cal peer certification.",
+  "id": "term:us-ca:calmhsa",
+  "name": "CalMHSA",
+  "place": "place:us-ca",
+  "refs": [
+   "issuer:us-ca:calmhsa"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:dhcs-peer-faq"
+   }
+  ],
+  "stands": "California Mental Health Services Authority",
+  "type": "term",
+  "url": "https://www.capeercertification.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A DHCS-approved addiction counselor certifying organization.",
+  "id": "term:us-ca:ccapp",
+  "name": "CCAPP",
+  "place": "place:us-ca",
+  "refs": [
+   "credential:us-ca:aod-counselor"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:dhcs-counselor"
+   }
+  ],
+  "stands": "California Consortium of Addiction Programs and Professionals",
+  "type": "term",
+  "url": "https://www.ccapp.us"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "California's codified agency rules.",
+  "id": "term:us-ca:ccr",
+  "name": "CCR",
+  "place": "place:us-ca",
+  "refs": [
+   "credential:us-ca:lpcc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lpcc"
+   }
+  ],
+  "stands": "California Code of Regulations",
+  "type": "term",
+  "url": "https://oal.ca.gov/publications/ccr/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "California's pharmacy law exam.",
+  "id": "term:us-ca:cpje",
+  "name": "CPJE",
+  "place": "place:us-ca",
+  "refs": [
+   "credential:us-ca:pharmacist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:cabop-exam"
+   }
+  ],
+  "stands": "California Practice Standards and Jurisprudence Examination for Pharmacists",
+  "type": "term",
+  "url": "https://pharmacy.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "California's law and ethics exam for psychologists.",
+  "id": "term:us-ca:cplee",
+  "name": "CPLEE",
+  "place": "place:us-ca",
+  "refs": [
+   "credential:us-ca:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:psych-faq"
+   }
+  ],
+  "stands": "California Psychology Law and Ethics Examination",
+  "type": "term",
+  "url": "https://psychology.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "California's Medicaid (Medi-Cal) and behavioral health agency.",
+  "id": "term:us-ca:dhcs",
+  "name": "DHCS",
+  "place": "place:us-ca",
+  "refs": [
+   "issuer:us-ca:dhcs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:dhcs-counselor"
+   }
+  ],
+  "stands": "Department of Health Care Services",
+  "type": "term",
+  "url": "https://www.dhcs.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "California's master's-level school psychology license, also regulated by the BBS.",
+  "id": "term:us-ca:lep",
+  "name": "LEP",
+  "place": "place:us-ca",
+  "refs": [
+   "issuer:us-ca:bbs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lpcc"
+   }
+  ],
+  "stands": "Licensed Educational Psychologist",
+  "type": "term",
+  "url": "https://www.bbs.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "California's professional counselor license.",
+  "id": "term:us-ca:lpcc",
+  "name": "LPCC",
+  "place": "place:us-ca",
+  "refs": [
+   "credential:us-ca:lpcc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lpcc"
+   }
+  ],
+  "stands": "Licensed Professional Clinical Counselor",
+  "type": "term",
+  "url": "https://www.bbs.ca.gov/applicants/lpcc.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses California physicians.",
+  "id": "term:us-ca:mbc",
+  "name": "MBC",
+  "place": "place:us-ca",
+  "refs": [
+   "issuer:us-ca:mbc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:mbc-ptl"
+   }
+  ],
+  "stands": "Medical Board of California",
+  "type": "term",
+  "url": "https://mbc.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "NBCC's clinical simulation exam, used for counselor licensure in many states.",
+  "id": "term:us-ca:ncmhce",
+  "name": "NCMHCE",
+  "place": "place:us-ca",
+  "refs": [
+   "credential:us-ca:lpcc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lpcc"
+   }
+  ],
+  "stands": "National Clinical Mental Health Counseling Examination",
+  "type": "term",
+  "url": "https://www.nbcc.org/exams/ncmhce"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The supervised hours psychology boards require for licensure.",
+  "id": "term:us-ca:spe",
+  "name": "SPE",
+  "place": "place:us-ca",
+  "refs": [
+   "credential:us-ca:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:psych-faq"
+   }
+  ],
+  "stands": "Supervised professional experience",
+  "type": "term",
+  "url": "https://psychology.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The 4,600 hours a California NP needs before 103 NP status.",
+  "id": "term:us-ca:ttp",
+  "name": "TTP",
+  "place": "place:us-ca",
+  "refs": [
+   "credential:us-ca:np-103"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:brn-ab890"
+   }
+  ],
+  "stands": "Transition to practice",
+  "type": "term",
+  "url": "https://rn.ca.gov/practice/ab890.shtml"
+ }
+]

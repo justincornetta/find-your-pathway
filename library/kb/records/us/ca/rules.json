@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "AB 1103 (Ward), Stats. 2025",
+  "id": "rule:us-ca:ab1103",
+  "kind": "statute",
+  "name": "AB 1103 (2025): expedited state review of psychedelic and cannabis research",
+  "place": "place:us-ca",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-ca:military-ab1103"
+   },
+   {
+    "source": "source:us-ca:reason-dec-2025"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma"
+  ],
+  "summary": "Signed October 10, 2025. Lets a smaller group of the Research Advisory Panel of California approve FDA-authorized Schedule I and II studies that already comply with state law, within days instead of weeks. In effect January 1, 2026 until January 1, 2028.",
+  "type": "rule"
+ }
+]
