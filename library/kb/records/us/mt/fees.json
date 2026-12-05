@@ -1,0 +1,420 @@
+[
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:aprn",
+  "id": "fee:us-mt:aprn-renewal",
+  "name": "Specialty certification renewal",
+  "notes": "Prescriptive authority renewal is $75 plus a $60 prescription drug registry fee; the RN license renews separately for $100.",
+  "per": "period",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-nursing-fees"
+   },
+   {
+    "source": "source:us-mt:mt-aprn-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:aprn",
+  "id": "fee:us-mt:aprn-rx",
+  "name": "Prescriptive authority application",
+  "per": "once",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-nursing-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:aprn",
+  "id": "fee:us-mt:aprn-specialty",
+  "name": "APRN specialty certification application",
+  "per": "once",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-nursing-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:cbhpss",
+  "id": "fee:us-mt:cbhpss-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-bbh-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 93,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:cbhpss",
+  "id": "fee:us-mt:cbhpss-renewal",
+  "name": "Annual renewal (active)",
+  "per": "year",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-bbh-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:lac",
+  "id": "fee:us-mt:lac-application",
+  "name": "Application",
+  "notes": "The candidate license is also $250, plus $85 a year to register.",
+  "per": "once",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-bbh-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 128,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:lac",
+  "id": "fee:us-mt:lac-renewal",
+  "name": "Annual renewal (active)",
+  "per": "year",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-bbh-fees"
+   },
+   {
+    "source": "source:us-mt:mt-lac-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:lcpc",
+  "id": "fee:us-mt:lcpc-application",
+  "name": "Application",
+  "notes": "The candidate license is also $200 to apply, plus $85 a year to register.",
+  "per": "once",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-bbh-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 149,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:lcpc",
+  "id": "fee:us-mt:lcpc-renewal",
+  "name": "Annual renewal (active)",
+  "per": "year",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-bbh-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:lcsw",
+  "id": "fee:us-mt:lcsw-application",
+  "name": "Application",
+  "notes": "The candidate license is also $200, plus $85 a year to register.",
+  "per": "once",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-bbh-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 149,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:lcsw",
+  "id": "fee:us-mt:lcsw-renewal",
+  "name": "Annual renewal (active)",
+  "per": "year",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-bbh-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:lmft",
+  "id": "fee:us-mt:lmft-application",
+  "name": "Application",
+  "notes": "The candidate license is also $200, plus $85 a year to register.",
+  "per": "once",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-bbh-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 149,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:lmft",
+  "id": "fee:us-mt:lmft-renewal",
+  "name": "Annual renewal (active)",
+  "per": "year",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-bbh-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 375,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:physician",
+  "id": "fee:us-mt:md-application",
+  "name": "License application",
+  "per": "once",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-med-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 375,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:physician",
+  "id": "fee:us-mt:md-renewal",
+  "name": "Active license renewal",
+  "per": "period",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-med-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 375,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:pa",
+  "id": "fee:us-mt:pa-application",
+  "name": "License application",
+  "per": "once",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-pa-app"
+   },
+   {
+    "source": "source:us-mt:mt-med-fees-2026"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 375,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:pa",
+  "id": "fee:us-mt:pa-renewal",
+  "name": "Active license renewal",
+  "per": "period",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-med-fees-2026"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:pharmacist",
+  "id": "fee:us-mt:pharm-exam",
+  "name": "Montana exam processing (NAPLEX $35, MPJE $25)",
+  "notes": "Exam fees paid to the national pharmacy boards association are extra.",
+  "per": "once",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-pharm-exam-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 70,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:pharmacist",
+  "id": "fee:us-mt:pharm-license",
+  "name": "Initial license",
+  "per": "once",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-pharm-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 65,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:pharmacist",
+  "id": "fee:us-mt:pharm-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-pharm-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 310,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:psychologist",
+  "id": "fee:us-mt:psy-application",
+  "name": "Application",
+  "notes": "A postdoctoral supervision proposal is $25 to approve.",
+  "per": "once",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-psy-fees-2026"
+   },
+   {
+    "source": "source:us-mt:mt-psy-fees-adopted"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 280,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mt:psychologist",
+  "id": "fee:us-mt:psy-renewal",
+  "name": "Active license renewal",
+  "per": "period",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-psy-fees-2026"
+   },
+   {
+    "source": "source:us-mt:mt-psy-fees-adopted"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

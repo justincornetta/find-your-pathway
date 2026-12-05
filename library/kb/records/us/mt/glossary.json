@@ -1,0 +1,38 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Montana's peer credential.",
+  "id": "term:us-mt:cbhpss",
+  "name": "CBHPSS",
+  "place": "place:us-mt",
+  "refs": [
+   "credential:us-mt:cbhpss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mt:mt-cbhpss-statute"
+   }
+  ],
+  "stands": "Certified Behavioral Health Peer Support Specialist",
+  "type": "term",
+  "url": "https://boards.bsd.dli.mt.gov/behavioral-health/index"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Montana's family peer credential, created by House Bill 76 (2025).",
+  "id": "term:us-mt:cfpss",
+  "name": "CFPSS",
+  "place": "place:us-mt",
+  "refs": [
+   "credential:us-mt:cbhpss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mt:mt-cbhpss-statute"
+   }
+  ],
+  "stands": "Certified Family Peer Support Specialist",
+  "type": "term",
+  "url": "https://boards.bsd.dli.mt.gov/behavioral-health/index"
+ }
+]

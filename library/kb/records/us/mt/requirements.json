@@ -1,0 +1,159 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mt:aprn-rx",
+  "kind": "position",
+  "name": "Prescriptive authority endorsement",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-aprn-app"
+   }
+  ],
+  "summary": "Requires recent pharmacology coursework; 12 of each renewal's 24 contact hours must be in pharmacology.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mt:cbhpss-training",
+  "kind": "training_program",
+  "name": "Complete a board-approved peer support training course",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-cbhpss-statute"
+   }
+  ],
+  "summary": "The course must include an ethics module.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mt:lac-education",
+  "kind": "degree",
+  "name": "Degree with board-required addiction coursework",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-lac-checklist"
+   }
+  ],
+  "summary": "Addiction-specific courses are documented on the application.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mt:lac-exam",
+  "kind": "exam",
+  "name": "Pass a national addiction counselor exam",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-lac-checklist"
+   }
+  ],
+  "summary": "A NAADAC certification exam or the IC&RC alcohol and drug counselor or advanced exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mt:lac-hours",
+  "kind": "supervised_hours",
+  "name": "1,000 hours of supervised work in a qualified treatment program after graduation",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-lac-checklist"
+   }
+  ],
+  "summary": "Usually earned on a candidate license.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mt:lcpc-exam",
+  "kind": "exam",
+  "name": "Pass the NCE or the NCMHCE",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-lcpc-checklist"
+   }
+  ],
+  "summary": "Administered by NBCC.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mt:lcpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised counseling experience",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-24-219-604"
+   },
+   {
+    "source": "source:us-mt:mt-lcpc-checklist"
+   }
+  ],
+  "summary": "Up to 1,500 may be earned before the degree; post-degree hours must include 1,000 of direct client contact.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mt:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-graduate supervised work over at least 24 months",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-lcsw-checklist"
+   }
+  ],
+  "summary": "Under a board-qualified supervisor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mt:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised experience",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-lmft-checklist"
+   }
+  ],
+  "summary": "Meeting the board's MFT supervision rule.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mt:pgy",
+  "kind": "position",
+  "name": "Postgraduate training",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-med-fees"
+   }
+  ],
+  "summary": "Accredited residency training before full licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mt:psy-supervision",
+  "kind": "supervised_hours",
+  "name": "Supervised professional experience, including postdoctoral experience",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-psy-checklist"
+   }
+  ],
+  "summary": "Under a board-approved supervision proposal.",
+  "type": "requirement"
+ }
+]
