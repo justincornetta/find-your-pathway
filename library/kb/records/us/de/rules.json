@@ -1,0 +1,70 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "24 Del. C. 1936",
+  "id": "rule:us-de:aprn-independent-practice",
+  "kind": "statute",
+  "name": "APRN independent practice after two years and 4,000 hours",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-1936"
+   },
+   {
+    "source": "source:us-de:dpr-aprn"
+   }
+  ],
+  "status": "in_force",
+  "summary": "New APRN graduates and those seeking independent practice work under a collaborative agreement for two years and at least 4,000 full-time hours.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "16 Del. C. 4714; 16 Del. C. 4763",
+  "id": "rule:us-de:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-de",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-de:de-4714"
+   },
+   {
+    "source": "source:us-de:de-psilocybin-law"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Delaware writes its schedules into the Delaware Code: Schedule I (16 Del. C. 4714) names psilocybin and psilocyn, possessing a small amount is a class B misdemeanor under 16 Del. C. 4763, and larger amounts are felonies by weight. Delaware has no psychedelic program, decriminalization or trigger law. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "24 Del. C. ch. 17 subch. VI",
+  "id": "rule:us-de:pa-independent-practice",
+  "kind": "statute",
+  "name": "Physician associate independent practice after 6,000 hours",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-pa-ipa-act"
+   },
+   {
+    "source": "source:us-de:de-code-pa"
+   }
+  ],
+  "status": "in_force",
+  "summary": "Delaware renamed physician assistants physician associates. PAs practice under a collaborative agreement, and those with more than 6,000 postgraduate clinical hours may apply to the Regulatory Council for Physician Assistants for independent practice authority.",
+  "type": "rule"
+ }
+]

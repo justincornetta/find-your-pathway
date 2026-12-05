@@ -1,0 +1,103 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-de:dcb",
+  "kind": "board",
+  "name": "Delaware Certification Board",
+  "notes": "Certifies peer recovery specialists and addiction counselors using IC&RC exams; Delaware's Division of Substance Abuse and Mental Health (DSAMH) funds peer training.",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:copeland-de"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dhss.delaware.gov/dsamh/peerservices/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-de:medical-board",
+  "kind": "board",
+  "name": "Delaware Board of Medical Licensure and Discipline",
+  "notes": "Its Regulatory Council for Physician Assistants handles physician associate licensing and independent practice.",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-code-1720"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dpr.delaware.gov/boards/medicalpractice/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-de:mhcdp-board",
+  "kind": "board",
+  "name": "Delaware Board of Mental Health and Chemical Dependency Professionals",
+  "notes": "Licenses LPCMHs, LMFTs and LCDPs under the Division of Professional Regulation (DPR).",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-mhcdp"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dpr.delaware.gov/boards/profcounselors"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-de:nursing-board",
+  "kind": "board",
+  "name": "Delaware Board of Nursing",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-aprn"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dpr.delaware.gov/boards/nursing/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-de:pharmacy-board",
+  "kind": "board",
+  "name": "Delaware Board of Pharmacy",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-pharmacist"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dpr.delaware.gov/boards/pharmacy/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-de:psychology-board",
+  "kind": "board",
+  "name": "Delaware Board of Examiners of Psychologists",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-psych-exam"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dpr.delaware.gov/boards/psychology/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-de:sw-board",
+  "kind": "board",
+  "name": "Delaware Board of Social Work Examiners",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-3900-2024"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dpr.delaware.gov/boards/socialworkers/"
+ }
+]

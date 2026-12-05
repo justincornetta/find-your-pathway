@@ -1,0 +1,58 @@
+[
+ {
+  "amount": 272,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:lcdp",
+  "id": "fee:us-de:lcdp-application",
+  "name": "LCDP application",
+  "notes": "Renewal amounts are set at renewal time; moving from an associate to the full license is $55.",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-mhcdp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 55,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:lmft",
+  "id": "fee:us-de:lmft-upgrade",
+  "name": "Upgrade from associate to LMFT",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-mhcdp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 272,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:lpcmh",
+  "id": "fee:us-de:lpcmh-application",
+  "name": "LPCMH application",
+  "notes": "Renewal amounts are set at renewal time; moving from an associate to the full license is $55.",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-mhcdp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

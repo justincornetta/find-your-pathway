@@ -1,0 +1,350 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-de:aprn",
+  "id": "route:us-de:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-de",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-aprn"
+   },
+   {
+    "source": "source:us-de:de-1936"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-de:aprn-practice-hours"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:us-de:aprn-collab"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-de:cprs",
+  "id": "route:us-de:cprs",
+  "kind": "original",
+  "name": "Certified Peer Recovery Specialist (CPRS)",
+  "place": "place:us-de",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-de:dsamh-peer"
+   },
+   {
+    "source": "source:us-de:copeland-de"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-de:cprs-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-de:cprs-training"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-de:cprs-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-de:lcdp",
+  "fees": [
+   "fee:us-de:lcdp-application"
+  ],
+  "id": "route:us-de:lcdp",
+  "kind": "original",
+  "name": "Licensed Chemical Dependency Professional (LCDP)",
+  "place": "place:us-de",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-lcdp-exp"
+   },
+   {
+    "source": "source:us-de:de-3000-4"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-de:lcdp-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-de:lcdp-certification"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-de:lcsw",
+  "id": "route:us-de:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-de",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-de:de-3900-3"
+   },
+   {
+    "source": "source:us-de:de-3900-2024"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-de:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-de:lmft",
+  "fees": [
+   "fee:us-de:lmft-upgrade"
+  ],
+  "id": "route:us-de:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-de",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-de:de-3000-5"
+   },
+   {
+    "source": "source:us-de:de-code-3053"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-de:lamft"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-de:lmft-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-de:lpcmh",
+  "fees": [
+   "fee:us-de:lpcmh-application"
+  ],
+  "id": "route:us-de:lpcmh",
+  "kind": "original",
+  "name": "Licensed Professional Counselor of Mental Health (LPCMH)",
+  "place": "place:us-de",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-de:de-3000-2023"
+   },
+   {
+    "source": "source:us-de:dpr-lpcmh-apply"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-de:lacmh"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-de:lpcmh-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:nce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-de:pa",
+  "id": "route:us-de:pa",
+  "kind": "original",
+  "name": "Physician Associate (PA) license",
+  "place": "place:us-de",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-de:de-code-pa"
+   },
+   {
+    "source": "source:us-de:de-pa-ipa-act"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-de:pa-collab"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-de:pharmacist",
+  "id": "route:us-de:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-de",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-pharmacist"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-de:pharm-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-de:physician",
+  "id": "route:us-de:physician",
+  "kind": "original",
+  "name": "Certificate to practice medicine",
+  "place": "place:us-de",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-de:de-code-1720"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-de:internship"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-de:psychologist",
+  "id": "route:us-de:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-de",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-psych-exam"
+   },
+   {
+    "source": "source:us-de:dpr-psych-assistant"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-de:psych-assistant"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ }
+]
