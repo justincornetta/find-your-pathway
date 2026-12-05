@@ -1,0 +1,20 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ak:acbhc",
+  "kind": "certifying_body",
+  "name": "Alaska Commission for Behavioral Health Certification (ACBHC)",
+  "place": "place:us-ak",
+  "role": "Certifies Alaska's chemical dependency counselors (CT, CDC I, CDC II, CDCS) and peer support professionals.",
+  "sources": [
+   {
+    "source": "source:us-ak:post-disclosure"
+   },
+   {
+    "source": "source:us-ak:doh-peer"
+   }
+  ],
+  "type": "organization",
+  "url": "https://akcertification.org"
+ }
+]

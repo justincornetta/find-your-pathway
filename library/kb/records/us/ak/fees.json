@@ -1,0 +1,115 @@
+[
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:aprn",
+  "id": "fee:us-ak:aprn-application",
+  "name": "APRN application",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:aprn-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:aprn",
+  "id": "fee:us-ak:aprn-license",
+  "name": "APRN license",
+  "per": "period",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:aprn-app"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:aprn",
+  "id": "fee:us-ak:aprn-rx-controlled",
+  "name": "Prescriptive authority, controlled substances and legend drugs",
+  "notes": "Legend drugs only: $100.",
+  "per": "period",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:aprn-app"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:lcsw",
+  "id": "fee:us-ak:lcsw-license",
+  "name": "Clinical social worker initial license (biennial)",
+  "notes": "From a mirror of 12 AAC 02.155 current through February 2025; the application fee is listed on the current form.",
+  "per": "period",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:aac-02-155"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:lcsw",
+  "id": "fee:us-ak:lcsw-renewal",
+  "name": "Clinical social worker biennial renewal",
+  "notes": "From a mirror of 12 AAC 02.155.",
+  "per": "period",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:aac-02-155"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:lpc",
+  "id": "fee:us-ak:lpc-application",
+  "name": "Professional counselor application",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:pco-exam-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

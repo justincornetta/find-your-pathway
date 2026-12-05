@@ -1,0 +1,121 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ak:cbpl",
+  "kind": "agency",
+  "name": "Alaska Division of Corporations, Business and Professional Licensing (CBPL)",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:pco-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.commerce.alaska.gov/web/cbpl"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ak:medical-board",
+  "kind": "board",
+  "name": "Alaska State Medical Board",
+  "parent": "issuer:us-ak:cbpl",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:pco-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.commerce.alaska.gov/web/cbpl/ProfessionalLicensing/StateMedicalBoard"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ak:mft-board",
+  "kind": "board",
+  "name": "Alaska Board of Marital and Family Therapy",
+  "parent": "issuer:us-ak:cbpl",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:mft-exams"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.commerce.alaska.gov/web/cbpl/ProfessionalLicensing/BoardofMaritalFamilyTherapy"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ak:nursing-board",
+  "kind": "board",
+  "name": "Alaska Board of Nursing",
+  "parent": "issuer:us-ak:cbpl",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:aprn-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.commerce.alaska.gov/web/cbpl/ProfessionalLicensing/BoardofNursing"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ak:pco-board",
+  "kind": "board",
+  "name": "Alaska Board of Professional Counselors",
+  "parent": "issuer:us-ak:cbpl",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:pco-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.commerce.alaska.gov/web/cbpl/ProfessionalLicensing/ProfessionalCounselors"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ak:pharmacy-board",
+  "kind": "board",
+  "name": "Alaska Board of Pharmacy",
+  "parent": "issuer:us-ak:cbpl",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:pha-exam-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.commerce.alaska.gov/web/cbpl/ProfessionalLicensing/BoardofPharmacy"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ak:psychology-board",
+  "kind": "board",
+  "name": "Alaska Board of Psychologist and Psychological Associate Examiners",
+  "parent": "issuer:us-ak:cbpl",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:psy-temp-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.commerce.alaska.gov/web/cbpl/ProfessionalLicensing/BoardofPsychologists"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ak:sw-board",
+  "kind": "board",
+  "name": "Alaska Board of Social Work Examiners",
+  "parent": "issuer:us-ak:cbpl",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:csw-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.commerce.alaska.gov/web/cbpl/ProfessionalLicensing/SocialWorkExaminers"
+ }
+]

@@ -1,0 +1,149 @@
+[
+ {
+  "about": [
+   "credential:us-ak:cdc-ii"
+  ],
+  "askOf": "organization:us-ak:acbhc",
+  "checked": "2026-12-04",
+  "id": "question:us-ak:cdc-ii-fees",
+  "name": "What does the Chemical Dependency Counselor II (CDC II) cost to apply for and renew?",
+  "notes": "The Commission lists its fees on akcertification.org, which was not checked in this pass.",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:post-disclosure"
+   },
+   {
+    "source": "source:us-ak:impactce-ak"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-ak:lpc"
+  ],
+  "askOf": "issuer:us-ak:pco-board",
+  "checked": "2026-12-04",
+  "id": "question:us-ak:lpc-fees-2026",
+  "name": "What are the Alaska professional counselor license and renewal fees after the August 2026 fee regulations?",
+  "notes": "The board proposed raising the counselor license and renewal fees from $250 to $270, plus new associate and supervisor fees; confirm the adopted amounts.",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:pco-fee-faq"
+   },
+   {
+    "source": "source:us-ak:pco-exam-app"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-ak:mft"
+  ],
+  "askOf": "issuer:us-ak:mft-board",
+  "checked": "2026-12-04",
+  "id": "question:us-ak:mft-fees",
+  "name": "What does the Licensed Marital and Family Therapist (MFT) cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:mft-exams"
+   },
+   {
+    "source": "source:us-ak:mft-statutes"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-ak:peer-support"
+  ],
+  "askOf": "organization:us-ak:acbhc",
+  "checked": "2026-12-04",
+  "id": "question:us-ak:peer-support-fees",
+  "name": "What does the Peer Support Professional certification cost to apply for and renew?",
+  "notes": "The Commission lists its fees on akcertification.org, which was not checked in this pass.",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:doh-peer"
+   },
+   {
+    "source": "source:us-ak:impactce-ak"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-ak:pharmacist"
+  ],
+  "askOf": "issuer:us-ak:pharmacy-board",
+  "checked": "2026-12-04",
+  "id": "question:us-ak:pharmacist-fees",
+  "name": "What does the Pharmacist license by examination cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:pha-exam-app"
+   },
+   {
+    "source": "source:us-ak:ttuhsc-pharm"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:us-ak:medical-board"
+  ],
+  "askOf": "issuer:us-ak:medical-board",
+  "checked": "2026-12-04",
+  "id": "question:us-ak:physician",
+  "name": "What postgraduate training and exams does the Alaska State Medical Board require for a physician license?",
+  "notes": "Physician requirements were not checked in this pass.",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:pco-faq"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-ak:psychologist"
+  ],
+  "askOf": "issuer:us-ak:psychology-board",
+  "checked": "2026-12-04",
+  "id": "question:us-ak:psychologist-fees",
+  "name": "What does the Licensed Psychologist cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:psy-temp-app"
+   },
+   {
+    "source": "source:us-ak:aac-60-080"
+   },
+   {
+    "source": "source:us-ak:psy-exam-app"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]
