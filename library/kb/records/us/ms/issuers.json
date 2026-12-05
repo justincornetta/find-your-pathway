@@ -1,0 +1,108 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ms:dmh",
+  "kind": "agency",
+  "name": "Mississippi Department of Mental Health (DMH)",
+  "notes": "Credentials therapists, addictions therapists and peer support specialists who work in the state mental health system.",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-dmh-fees"
+   },
+   {
+    "source": "source:us-ms:ms-cpss-std"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.dmh.ms.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ms:lpc-board",
+  "kind": "board",
+  "name": "Mississippi Board of Examiners for Licensed Professional Counselors",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-2201-2-1"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.lpc.ms.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ms:medical-board",
+  "kind": "board",
+  "name": "Mississippi State Board of Medical Licensure",
+  "notes": "Licenses physicians and physician assistants.",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-msbml-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.msbml.ms.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ms:nursing-board",
+  "kind": "board",
+  "name": "Mississippi Board of Nursing",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-nursing-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.msbn.ms.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ms:pharmacy-board",
+  "kind": "board",
+  "name": "Mississippi Board of Pharmacy",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-pharm-renewal"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.mbp.ms.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ms:psychology-board",
+  "kind": "board",
+  "name": "Mississippi Board of Psychology",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-psy-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.psychologyboard.ms.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ms:swmft-board",
+  "kind": "board",
+  "name": "Mississippi Board of Examiners for Social Workers and Marriage and Family Therapists",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-1902-4-3"
+   },
+   {
+    "source": "source:us-ms:ms-mft-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.swmft.ms.gov"
+ }
+]

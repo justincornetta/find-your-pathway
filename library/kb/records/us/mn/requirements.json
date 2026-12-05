@@ -1,0 +1,227 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mn:aprn-2080",
+  "kind": "position",
+  "name": "2,080 hours of practice under a collaborative agreement",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-aprn-info"
+   }
+  ],
+  "summary": "Verified to the board on completion.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mn:cps-eligibility",
+  "kind": "position",
+  "name": "Age 21 with a past or current primary mental illness diagnosis",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-cps-dhs"
+   },
+   {
+    "source": "source:us-mn:mn-cps-training"
+   }
+  ],
+  "summary": "And willing to share one's story.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mn:cps-training",
+  "kind": "training_program",
+  "name": "Complete the DHS-approved training",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-cps-training"
+   },
+   {
+    "source": "source:us-mn:mn-cps-copeland"
+   },
+   {
+    "source": "source:us-mn:mn-cps-dhs"
+   }
+  ],
+  "summary": "Offered virtually by a state-contracted trainer; the test is part of the training. Certified peers then need 30 hours of continuing education.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mn:ladc-degree",
+  "kind": "degree",
+  "name": "Bachelor's degree or higher",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-ladc"
+   }
+  ],
+  "summary": "All education through an accredited school.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mn:ladc-education",
+  "kind": "coursework",
+  "name": "18 semester credits (270 clock hours) of alcohol and drug counseling coursework",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-ladc"
+   }
+  ],
+  "summary": "Covering the core functions.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mn:ladc-exam",
+  "kind": "exam",
+  "name": "Pass a written comprehensive exam, or written and oral exams",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-ladc"
+   }
+  ],
+  "summary": "Depending on the application method.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mn:ladc-practicum",
+  "kind": "supervised_hours",
+  "name": "880-hour alcohol and drug counseling practicum",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-ladc"
+   }
+  ],
+  "summary": "Completed through an accredited school.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mn:licsw-clock-hours",
+  "kind": "coursework",
+  "name": "360 clock hours in six clinical knowledge areas",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-licsw"
+   }
+  ],
+  "summary": "Certified on the board's forms.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mn:licsw-hours",
+  "kind": "supervised_hours",
+  "name": "4,000 hours of supervised clinical practice",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-licsw"
+   }
+  ],
+  "summary": "Under a clinical supervision plan.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mn:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "4,000 hours of supervised postgraduate experience, 1,000 in clinical client contact",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-5300-0150"
+   },
+   {
+    "source": "source:us-mn:mn-mft-checklist"
+   }
+  ],
+  "summary": "Over at least 24 months, with 200 hours of supervision by a board-approved LMFT supervisor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mn:lpcc-exam",
+  "kind": "exam",
+  "name": "Pass the board's national and state exams",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-lpcc-app"
+   }
+  ],
+  "summary": "As set out in the LPCC application.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mn:lpcc-hours",
+  "kind": "supervised_hours",
+  "name": "4,000 hours of supervised post-master's clinical practice with 200 hours of supervision",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-apply-lpc"
+   },
+   {
+    "source": "source:us-mn:mn-148b-5301"
+   }
+  ],
+  "summary": "In the diagnosis and treatment of mental illness, at two hours of supervision per 40 hours of practice.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mn:pgy",
+  "kind": "position",
+  "name": "Postgraduate training",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-bmp-fees"
+   }
+  ],
+  "summary": "Accredited residency training before full licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mn:psy-postdoc",
+  "kind": "supervised_hours",
+  "name": "Supervised postdoctoral employment or experience",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-lp-checklist"
+   }
+  ],
+  "summary": "Reported to the board with hours per week and supervision received.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mn:psy-pre",
+  "kind": "exam",
+  "name": "Pass the Professional Responsibility Exam",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-lp-checklist"
+   }
+  ],
+  "summary": "On the Psychology Practice Act; passing score 42.",
+  "type": "requirement"
+ }
+]

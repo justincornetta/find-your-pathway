@@ -1,0 +1,128 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Mississippi DMH addictions credential.",
+  "id": "term:us-ms:cat",
+  "name": "CAT",
+  "place": "place:us-ms",
+  "refs": [
+   "credential:us-ms:cat"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ms:ms-cat-req"
+   }
+  ],
+  "stands": "Certified Addictions Therapist",
+  "type": "term",
+  "url": "https://www.dmh.ms.gov/providers/place/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mississippi DMH peer credential.",
+  "id": "term:us-ms:cpssp",
+  "name": "CPSSP",
+  "place": "place:us-ms",
+  "refs": [
+   "credential:us-ms:cpssp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ms:ms-cpss-std"
+   }
+  ],
+  "stands": "Certified Peer Support Specialist Professional",
+  "type": "term",
+  "url": "https://www.dmh.ms.gov/providers/place/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mississippi agency that credentials state mental health system workers.",
+  "id": "term:us-ms:dmh",
+  "name": "DMH",
+  "place": "place:us-ms",
+  "refs": [
+   "issuer:us-ms:dmh"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ms:ms-dmh-fees"
+   }
+  ],
+  "stands": "Department of Mental Health",
+  "type": "term",
+  "url": "https://www.dmh.ms.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mississippi's clinical social work license.",
+  "id": "term:us-ms:lcsw",
+  "name": "LCSW",
+  "place": "place:us-ms",
+  "refs": [
+   "credential:us-ms:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ms:ms-1902-rules-update"
+   }
+  ],
+  "stands": "Licensed Certified Social Worker",
+  "type": "term",
+  "url": "https://www.swmft.ms.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mississippi's pre-licensure MFT license.",
+  "id": "term:us-ms:lmfta",
+  "name": "LMFTA",
+  "place": "place:us-ms",
+  "refs": [
+   "credential:us-ms:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ms:ms-1903-2-2"
+   }
+  ],
+  "stands": "Licensed Marriage and Family Therapist Associate",
+  "type": "term",
+  "url": "https://www.swmft.ms.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mississippi counselor qualified to supervise.",
+  "id": "term:us-ms:lpc-s",
+  "name": "LPC-S",
+  "place": "place:us-ms",
+  "refs": [
+   "credential:us-ms:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ms:ms-2201-4-3"
+   }
+  ],
+  "stands": "Licensed Professional Counselor-Supervisor",
+  "type": "term",
+  "url": "https://www.lpc.ms.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mississippi's pre-licensure counselor license.",
+  "id": "term:us-ms:p-lpc",
+  "name": "P-LPC",
+  "place": "place:us-ms",
+  "refs": [
+   "credential:us-ms:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ms:ms-2201-4-3"
+   }
+  ],
+  "stands": "Provisional Licensed Professional Counselor",
+  "type": "term",
+  "url": "https://www.lpc.ms.gov"
+ }
+]

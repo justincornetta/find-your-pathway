@@ -1,0 +1,421 @@
+[
+ {
+  "amount": 105,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:aprn",
+  "id": "fee:us-mn:aprn-license",
+  "name": "APRN initial licensure",
+  "notes": "Plus a $32 background check.",
+  "per": "once",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-nursing-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:aprn",
+  "id": "fee:us-mn:aprn-renewal",
+  "name": "APRN registration renewal",
+  "per": "period",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-nursing-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 295,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:ladc",
+  "id": "fee:us-mn:ladc-application",
+  "name": "LADC application",
+  "notes": "Plus a background check fee.",
+  "per": "once",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-148f-115"
+   },
+   {
+    "source": "source:us-mn:mn-ladc"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 295,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:ladc",
+  "id": "fee:us-mn:ladc-renewal",
+  "name": "License renewal (two years)",
+  "per": "period",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-148f-115"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:licsw",
+  "id": "fee:us-mn:licsw-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-148e-180"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 335,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:licsw",
+  "id": "fee:us-mn:licsw-license",
+  "name": "License fee (24 months)",
+  "notes": "A statutory maximum the board may lower.",
+  "per": "once",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-148e-180"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 335,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:licsw",
+  "id": "fee:us-mn:licsw-renewal",
+  "name": "Renewal (24 months)",
+  "notes": "A statutory maximum the board may lower.",
+  "per": "period",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-148e-180"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 142,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:lmft",
+  "id": "fee:us-mn:lmft-application",
+  "name": "Application for the national exam route",
+  "notes": "Includes a $32 background check; the state exam application is $110.",
+  "per": "once",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-mft-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:lmft",
+  "id": "fee:us-mn:lmft-license",
+  "name": "Initial LMFT license (prorated)",
+  "notes": "Maximum; the LAMFT license is $75.",
+  "per": "once",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-mft-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:lmft",
+  "id": "fee:us-mn:lmft-renewal",
+  "name": "Annual LMFT renewal",
+  "notes": "LAMFT renewal is $100.",
+  "per": "year",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-mft-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:lpcc",
+  "id": "fee:us-mn:lpcc-application",
+  "name": "LPCC application",
+  "notes": "Plus a $35 background check.",
+  "per": "once",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-lpcc-app"
+   },
+   {
+    "source": "source:us-mn:mn-148b-53"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:lpcc",
+  "id": "fee:us-mn:lpcc-license",
+  "name": "Initial license",
+  "per": "once",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-lpcc-app"
+   },
+   {
+    "source": "source:us-mn:mn-148b-53"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:lpcc",
+  "id": "fee:us-mn:lpcc-renewal",
+  "name": "Active license renewal",
+  "notes": "Set in law as $250 a year or equivalent.",
+  "per": "year",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-148b-53"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 424,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:physician",
+  "id": "fee:us-mn:md-initial",
+  "name": "Initial license (application, first annual fee and background check)",
+  "per": "once",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-bmp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 192,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:physician",
+  "id": "fee:us-mn:md-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-bmp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 267,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:pa",
+  "id": "fee:us-mn:pa-initial",
+  "name": "Initial license (application, first annual fee and background check)",
+  "per": "once",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-bmp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 115,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:pa",
+  "id": "fee:us-mn:pa-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-bmp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 225,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:pharmacist",
+  "id": "fee:us-mn:pharm-license",
+  "name": "Original pharmacist license",
+  "per": "once",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-151-065"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 225,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:pharmacist",
+  "id": "fee:us-mn:pharm-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-151-065"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:psychologist",
+  "id": "fee:us-mn:psy-application",
+  "name": "LP application",
+  "notes": "Plus $35 in background studies.",
+  "per": "once",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-psych-fees"
+   },
+   {
+    "source": "source:us-mn:mn-lp-checklist"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:psychologist",
+  "id": "fee:us-mn:psy-exams",
+  "name": "EPPP and Professional Responsibility Exam admission",
+  "notes": "$150 each, paid to the board.",
+  "per": "once",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-psych-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mn:psychologist",
+  "id": "fee:us-mn:psy-renewal",
+  "name": "Renewal (every two years)",
+  "per": "period",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-psych-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

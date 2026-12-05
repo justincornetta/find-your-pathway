@@ -1,0 +1,120 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mn:bbht",
+  "kind": "board",
+  "name": "Minnesota Board of Behavioral Health and Therapy (BBHT)",
+  "notes": "Licenses professional counselors and alcohol and drug counselors.",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-lpcc-app"
+   },
+   {
+    "source": "source:us-mn:mn-ladc"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mn.gov/boards/behavioral-health/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mn:dhs",
+  "kind": "agency",
+  "name": "Minnesota Department of Human Services (DHS)",
+  "notes": "Certifies mental health peer specialists for Medicaid-funded services.",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-cps-dhs"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mn.gov/dhs/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mn:medical-board",
+  "kind": "board",
+  "name": "Minnesota Board of Medical Practice",
+  "notes": "Licenses physicians and physician assistants.",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-bmp-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mn.gov/boards/medical-practice/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mn:mft-board",
+  "kind": "board",
+  "name": "Minnesota Board of Marriage and Family Therapy",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-mft-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mn.gov/boards/marriage-and-family/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mn:nursing-board",
+  "kind": "board",
+  "name": "Minnesota Board of Nursing",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-nursing-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mn.gov/boards/nursing/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mn:pharmacy-board",
+  "kind": "board",
+  "name": "Minnesota Board of Pharmacy",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-151-065"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mn.gov/boards/pharmacy/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mn:psychology-board",
+  "kind": "board",
+  "name": "Minnesota Board of Psychology",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-psych-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mn.gov/boards/psychology/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mn:sw-board",
+  "kind": "board",
+  "name": "Minnesota Board of Social Work",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-licsw"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mn.gov/boards/social-work/"
+ }
+]

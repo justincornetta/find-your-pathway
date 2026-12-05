@@ -1,0 +1,164 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses Minnesota counselors and addiction counselors.",
+  "id": "term:us-mn:bbht",
+  "name": "BBHT",
+  "place": "place:us-mn",
+  "refs": [
+   "issuer:us-mn:bbht"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mn:mn-lpcc-app"
+   }
+  ],
+  "stands": "Board of Behavioral Health and Therapy",
+  "type": "term",
+  "url": "https://mn.gov/boards/behavioral-health/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Minnesota's mental health peer certification.",
+  "id": "term:us-mn:cps",
+  "name": "CPS",
+  "place": "place:us-mn",
+  "refs": [
+   "credential:us-mn:cps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mn:mn-cps-dhs"
+   }
+  ],
+  "stands": "Certified Peer Specialist",
+  "type": "term",
+  "url": "https://mn.gov/dhs/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Minnesota agency that certifies peer specialists.",
+  "id": "term:us-mn:dhs",
+  "name": "DHS",
+  "place": "place:us-mn",
+  "refs": [
+   "issuer:us-mn:dhs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mn:mn-cps-dhs"
+   }
+  ],
+  "stands": "Department of Human Services",
+  "type": "term",
+  "url": "https://mn.gov/dhs/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Minnesota's addiction counselor license.",
+  "id": "term:us-mn:ladc",
+  "name": "LADC",
+  "place": "place:us-mn",
+  "refs": [
+   "credential:us-mn:ladc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mn:mn-ladc"
+   }
+  ],
+  "stands": "Licensed Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://mn.gov/boards/behavioral-health/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Minnesota's pre-licensure MFT license.",
+  "id": "term:us-mn:lamft",
+  "name": "LAMFT",
+  "place": "place:us-mn",
+  "refs": [
+   "credential:us-mn:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mn:mn-5300-0150"
+   }
+  ],
+  "stands": "Licensed Associate Marriage and Family Therapist",
+  "type": "term",
+  "url": "https://mn.gov/boards/marriage-and-family/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Minnesota's master's-level social work license.",
+  "id": "term:us-mn:lgsw",
+  "name": "LGSW",
+  "place": "place:us-mn",
+  "refs": [
+   "credential:us-mn:licsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mn:mn-licsw"
+   }
+  ],
+  "stands": "Licensed Graduate Social Worker",
+  "type": "term",
+  "url": "https://mn.gov/boards/social-work/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Minnesota's clinical social work license.",
+  "id": "term:us-mn:licsw",
+  "name": "LICSW",
+  "place": "place:us-mn",
+  "refs": [
+   "credential:us-mn:licsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mn:mn-licsw"
+   }
+  ],
+  "stands": "Licensed Independent Clinical Social Worker",
+  "type": "term",
+  "url": "https://mn.gov/boards/social-work/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Minnesota's psychologist license.",
+  "id": "term:us-mn:lp",
+  "name": "LP",
+  "place": "place:us-mn",
+  "refs": [
+   "credential:us-mn:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mn:mn-lp-checklist"
+   }
+  ],
+  "stands": "Licensed Psychologist",
+  "type": "term",
+  "url": "https://mn.gov/boards/psychology/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Minnesota's clinical counselor license.",
+  "id": "term:us-mn:lpcc",
+  "name": "LPCC",
+  "place": "place:us-mn",
+  "refs": [
+   "credential:us-mn:lpcc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mn:mn-lpcc-app"
+   }
+  ],
+  "stands": "Licensed Professional Clinical Counselor",
+  "type": "term",
+  "url": "https://mn.gov/boards/behavioral-health/"
+ }
+]

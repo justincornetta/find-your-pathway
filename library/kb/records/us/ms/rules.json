@@ -1,0 +1,59 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Miss. Code §41-29-113; §41-29-139(c)(1)",
+  "id": "rule:us-ms:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-ms",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ms:ms-psilocybin-summary"
+   },
+   {
+    "source": "source:us-ms:ms-hb314-news"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "ibogaine"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I in Mississippi, and possession is graded by the weight of the whole mixture: under 0.1 gram is a misdemeanor (up to 1 year, $1,000 fine); 0.1 to 2 grams carries up to 3 years; 2 to 10 grams up to 8 years; and 30 grams or more is trafficking (10 to 40 years). A 2026 law (House Bill 314) funds an ibogaine clinical trial but changes none of these penalties. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "2026 Miss. House Bill 314",
+  "id": "rule:us-ms:ibogaine-consortium",
+  "kind": "statute",
+  "name": "Ibogaine clinical trial consortium (House Bill 314, 2026)",
+  "place": "place:us-ms",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-ms:ms-hb314-status"
+   },
+   {
+    "source": "source:us-ms:ms-hb314-news"
+   },
+   {
+    "source": "source:us-ms:ms-hb314-funding"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "ibogaine"
+  ],
+  "summary": "Signed in March 2026 and effective July 1, 2026, the law directs the State Department of Health to select a consortium of a drug developer, a state university and a hospital to run an ibogaine clinical trial aimed at FDA approval for opioid use disorder and other conditions, and allows partnering with other states. Lawmakers expected up to $5 million in opioid settlement money to fund it. It does not legalize ibogaine outside the trial.",
+  "type": "rule"
+ }
+]

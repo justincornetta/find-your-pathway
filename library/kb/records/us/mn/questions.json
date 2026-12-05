@@ -1,0 +1,26 @@
+[
+ {
+  "about": [
+   "credential:us-mn:cps"
+  ],
+  "askOf": "issuer:us-mn:dhs",
+  "checked": "2026-12-04",
+  "id": "question:us-mn:cps-fees",
+  "name": "What does the Certified Peer Specialist (CPS) cost to apply for and renew?",
+  "notes": "The Department of Human Services lists no fee for certification, and the test is included in the training; a training cost for the state-contracted course is not published.",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-cps-dhs"
+   },
+   {
+    "source": "source:us-mn:mn-cps-training"
+   },
+   {
+    "source": "source:us-mn:mn-cps-copeland"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]
