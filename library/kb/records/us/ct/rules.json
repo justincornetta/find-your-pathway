@@ -1,0 +1,45 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Conn. Gen. Stat. 20-87a",
+  "id": "rule:us-ct:aprn-independent-practice",
+  "kind": "statute",
+  "name": "APRN practice without a collaborative agreement after three years and 2,000 hours",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-aprn"
+   }
+  ],
+  "status": "in_force",
+  "summary": "APRNs collaborate with a physician for their first three years and at least 2,000 hours, then may notify DPH and practice without a collaborative agreement.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Conn. Gen. Stat. 17a-484g, as amended by PA 26-108",
+  "id": "rule:us-ct:pat-pilot",
+  "kind": "statute",
+  "name": "Psychedelic-assisted therapy pilot program (PA 26-108)",
+  "place": "place:us-ct",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-ct:pa-26-108"
+   },
+   {
+    "source": "source:us-ct:pa-26-108-sum"
+   },
+   {
+    "source": "source:us-ct:sb191-jfr"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "mdma",
+   "psilocybin"
+  ],
+  "summary": "DMHAS runs, through a Connecticut medical school, a pilot giving MDMA- or psilocybin-assisted therapy in FDA-approved research. First set up in 2023 for veterans, retired first responders and health care workers; PA 26-108 (effective July 1, 2026) opens it to any adult resident who meets clinical criteria and lets it continue after federal rescheduling.",
+  "type": "rule"
+ }
+]

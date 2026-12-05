@@ -1,0 +1,232 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ct:aprn-collab",
+  "kind": "experience_hours",
+  "name": "Three years and 2,000 hours in collaboration with a physician",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-aprn"
+   }
+  ],
+  "summary": "After that, the APRN notifies DPH before practicing without a collaborative agreement.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ct:cpsrp-hours",
+  "kind": "supervised_hours",
+  "name": "300 hours of supervised employment with 25 hours of direct supervision",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dmhas-cpsrp-req"
+   }
+  ],
+  "summary": "Supervised volunteer hours in a recovery support role can also count, as the credential page sets out.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ct:cpsrp-test",
+  "kind": "exam",
+  "name": "Pass the CPSRP test",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dmhas-cpsrp"
+   }
+  ],
+  "summary": "Available with the application since June 1, 2026.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ct:cpsrp-training",
+  "kind": "training_program",
+  "name": "Training through a DMHAS-approved organization",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dmhas-cpsrp"
+   }
+  ],
+  "summary": "Approved organizations include Advocacy Unlimited, CCAR and New Life II.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ct:icrc-adc",
+  "kind": "exam",
+  "name": "Pass the IC&RC alcohol and other drug counselor exam",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-ladc"
+   }
+  ],
+  "summary": "Given four times a year.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ct:ladc-education",
+  "kind": "coursework",
+  "name": "360 hours of approved education, 240 in alcohol and drug counseling",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-ladc"
+   }
+  ],
+  "summary": "IC&RC member-board certification satisfies this.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ct:ladc-experience",
+  "kind": "supervised_hours",
+  "name": "Supervised work experience with alcohol and drug clients",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-ladc"
+   }
+  ],
+  "summary": "Three years of supervised paid work or unpaid internship; a master's degree substitutes for one year.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ct:ladc-practical",
+  "kind": "practicum",
+  "name": "300 hours of supervised practical training",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-ladc"
+   }
+  ],
+  "summary": "In alcohol and drug counseling.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ct:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-master's social work experience with 100 hours under supervision",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-lcsw"
+   }
+  ],
+  "summary": "Supervised by a licensed clinical or certified independent social worker.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ct:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "Postgraduate experience with 1,000 direct client hours and 100 hours of LMFT supervision",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-lmft"
+   }
+  ],
+  "summary": "At least 1,000 hours of direct marital and family therapy and 100 hours of supervision by a licensed MFT.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ct:lmfta",
+  "kind": "holds_credential",
+  "name": "Hold a Marital and Family Therapist Associate license",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-lmft"
+   },
+   {
+    "source": "source:us-ct:dph-lmft-assoc"
+   }
+  ],
+  "summary": "Required when the experience is done in Connecticut.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ct:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 postgraduate supervised hours over at least two years, 100 hours of direct supervision",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-lpc"
+   }
+  ],
+  "summary": "Supervision by an LPC, a board-certified psychiatrist, a psychologist, an APRN certified in psychiatric nursing, an LMFT or an LCSW.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ct:lpca",
+  "kind": "holds_credential",
+  "name": "Hold a Professional Counselor Associate license",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-lpc"
+   },
+   {
+    "source": "source:us-ct:dph-lpc-assoc"
+   }
+  ],
+  "summary": "Required when the supervised experience is done in Connecticut; no application fee.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ct:pharm-intern-hours",
+  "kind": "supervised_hours",
+  "name": "1,500 pharmacy intern hours",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dcp-pharmacist"
+   }
+  ],
+  "summary": "Verified by the school or the board of pharmacy where they were earned.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ct:postgrad-2-years",
+  "kind": "position",
+  "name": "Two years of progressive ACGME or AOA residency training",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-physician"
+   }
+  ],
+  "summary": "Verified directly by the residency program director.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ct:psy-year",
+  "kind": "supervised_hours",
+  "name": "One year of supervised work experience beyond the internship",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-psych"
+   }
+  ],
+  "summary": "Pre- or postdoctoral, with direct supervision by a licensed doctoral psychologist; the degree's required internship does not count.",
+  "type": "requirement"
+ }
+]

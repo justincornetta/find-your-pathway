@@ -1,0 +1,46 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ct:dcp-pharmacy",
+  "kind": "agency",
+  "name": "Connecticut Department of Consumer Protection, Commission of Pharmacy",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dcp-pharmacist"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://portal.ct.gov/dcp"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ct:dmhas",
+  "kind": "agency",
+  "name": "Connecticut Department of Mental Health and Addiction Services (DMHAS)",
+  "notes": "Runs the psychedelic-assisted therapy pilot program and the peer support credential.",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dmhas-cpsrp"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://portal.ct.gov/dmhas"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ct:dph",
+  "kind": "agency",
+  "name": "Connecticut Department of Public Health (DPH), Practitioner Licensing and Investigations Section",
+  "notes": "Licenses counselors, social workers, MFTs, psychologists, APRNs, addiction counselors and physicians directly, rather than through separate boards.",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-lpc"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://portal.ct.gov/dph/practitioner-licensing--investigations"
+ }
+]

@@ -1,0 +1,131 @@
+[
+ {
+  "amount": 190,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ct:ladc",
+  "id": "fee:us-ct:ladc-application",
+  "name": "LADC application",
+  "per": "once",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-ladc"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ct:lcsw",
+  "id": "fee:us-ct:lcsw-application",
+  "name": "LCSW application",
+  "notes": "The department states there is no application fee.",
+  "per": "once",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-lcsw"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ct:lmft",
+  "id": "fee:us-ct:lmfta-application",
+  "name": "Marital and family therapist associate application",
+  "per": "once",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-lmft-assoc"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ct:lpc",
+  "id": "fee:us-ct:lpc-application",
+  "name": "LPC application",
+  "notes": "The department states there is no application fee for this license.",
+  "per": "once",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-lpc"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ct:pharmacist",
+  "id": "fee:us-ct:pharm-application",
+  "name": "Pharmacist application (Connecticut)",
+  "notes": "NABP exam fees are separate: the page lists NAPLEX at $505 and the Connecticut MPJE at $250.",
+  "per": "once",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dcp-pharmacist"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 565,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ct:psychologist",
+  "id": "fee:us-ct:psy-application",
+  "name": "Psychologist initial application",
+  "per": "once",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-psych-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 570,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ct:psychologist",
+  "id": "fee:us-ct:psy-renewal",
+  "name": "Psychologist renewal",
+  "per": "period",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-psych-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

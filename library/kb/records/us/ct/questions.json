@@ -1,0 +1,98 @@
+[
+ {
+  "about": [
+   "credential:us-ct:aprn"
+  ],
+  "askOf": "issuer:us-ct:dph",
+  "checked": "2026-12-04",
+  "id": "question:us-ct:aprn-fees",
+  "name": "What does the Advanced Practice Registered Nurse (APRN) cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-aprn"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-ct:cpsrp"
+  ],
+  "askOf": "issuer:us-ct:dmhas",
+  "checked": "2026-12-04",
+  "id": "question:us-ct:cpsrp-fees",
+  "name": "What does the Certified Peer Support and Recovery Professional (CPSRP) cost to apply for and renew?",
+  "notes": "DMHAS has not posted a fee for the new credential.",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dmhas-cpsrp"
+   },
+   {
+    "source": "source:us-ct:dmhas-cpsrp-req"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-ct:lmft"
+  ],
+  "askOf": "issuer:us-ct:dph",
+  "checked": "2026-12-04",
+  "id": "question:us-ct:lmft-license-fee",
+  "name": "What is Connecticut's current LMFT application fee?",
+  "notes": "The requirements page refers to an application fee without stating it; the associate license fee is $125.",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-lmft"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-ct:physician"
+  ],
+  "askOf": "issuer:us-ct:dph",
+  "checked": "2026-12-04",
+  "id": "question:us-ct:physician-fees",
+  "name": "What does the Physician license cost to apply for and renew?",
+  "notes": "Fees appear only on the board's application forms or online portal; no primary fee schedule was found.",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-physician"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "place:us-ct"
+  ],
+  "checked": "2026-12-04",
+  "id": "question:us-ct:psilocybin-decriminalization",
+  "name": "Will Connecticut make small psilocybin possession an infraction?",
+  "notes": "HB 7065 (2025) would have made possessing under half an ounce a $150 fine; it passed the House on May 19, 2025 but died on the Senate calendar, as similar bills did in 2023 and 2024.",
+  "place": "place:us-ct",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-ct:hb7065-status"
+   }
+  ],
+  "status": "open",
+  "substances": [
+   "psilocybin"
+  ],
+  "type": "question"
+ }
+]
