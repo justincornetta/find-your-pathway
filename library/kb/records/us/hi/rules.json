@@ -1,0 +1,35 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "HRS 329-14(d); HRS 712-1243",
+  "id": "rule:us-hi:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-hi",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-hi:hi-psilocybin-summary"
+   },
+   {
+    "source": "source:us-hi:hi-act107-2025"
+   },
+   {
+    "source": "source:us-hi:hi-sb3199"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Hawaii's Schedule I (HRS 329-14(d)) names psilocybin and psilocyn, so possessing any amount is promoting a dangerous drug in the third degree, a class C felony (HRS 712-1243). Task force and pilot bills (SB 3199 and SB 1042) died in the 2026 session, so Hawaii has no psychedelic program or decriminalization. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

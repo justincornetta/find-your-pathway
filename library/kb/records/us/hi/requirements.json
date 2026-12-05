@@ -1,0 +1,241 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-hi:amhc",
+  "kind": "holds_credential",
+  "name": "Associate Mental Health Counselor provisional license",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-amhc-faq"
+   }
+  ],
+  "summary": "Practice only under a Hawaii-licensed supervisor while gaining hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-hi:aprn-rx",
+  "kind": "application",
+  "name": "Prescriptive authority from the Board of Nursing",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-457-8-6"
+   },
+   {
+    "source": "source:us-hi:hi-16-89-119"
+   }
+  ],
+  "summary": "Requires advanced pharmacology education and a separate application.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-hi:csac-education",
+  "kind": "coursework",
+  "name": "270 hours of substance abuse education",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-11-177-1-16"
+   }
+  ],
+  "summary": "Plus six hours each in ethics, federal confidentiality rules (42 CFR Part 2) and infectious disease.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-hi:csac-exam",
+  "kind": "exam",
+  "name": "Pass the department's certification exam",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-11-177-1-16"
+   }
+  ],
+  "summary": "Given through ADAD.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-hi:csac-experience",
+  "kind": "supervised_hours",
+  "name": "6,000 hours of supervised alcohol and drug treatment work",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-11-177-1-16"
+   }
+  ],
+  "summary": "Including 400 hours of supervised training across the twelve core functions (20 in each); an accredited certificate can replace 2,000 hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-hi:hcps-exams",
+  "kind": "exam",
+  "name": "Pass the HCPS oral and written exams",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-hcps"
+   }
+  ],
+  "summary": "Both are required for certification.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-hi:hcps-training",
+  "kind": "training_program",
+  "name": "Complete the AMHD peer specialist training",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-hcps"
+   },
+   {
+    "source": "source:us-hi:hi-hcps-copeland"
+   }
+  ],
+  "summary": "Apply with three professional references; other approved trainings may be considered.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-hi:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised clinical social work with 100 hours of face-to-face supervision",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-lcsw-app"
+   },
+   {
+    "source": "source:us-hi:hi-467e-7"
+   }
+  ],
+  "summary": "Over two to five years in an agency setting; at least 2,000 hours of assessment, diagnosis and psychotherapy; supervisor an LCSW with 4,500 post-master's hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-hi:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "1,000 hours of post-graduate MFT practice with 200 hours of supervision",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-aamft"
+   }
+  ],
+  "summary": "Over no less than two years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-hi:lmhc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-graduate counseling with 100 hours of face-to-face supervision",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-453d-7"
+   },
+   {
+    "source": "source:us-hi:hi-amhc-faq"
+   }
+  ],
+  "summary": "Supervised by an LMHC, psychologist, LCSW, psychiatric APRN, LMFT or psychiatrist.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-hi:lmhc-practicum",
+  "kind": "coursework",
+  "name": "Two-term practicum with 300 supervised client hours",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-453d-7"
+   }
+  ],
+  "summary": "Part of the graduate program.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-hi:pa-supervising",
+  "kind": "position",
+  "name": "Hawaii-licensed supervising physician",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-pa-app"
+   }
+  ],
+  "summary": "Signs the supervising physician verification form.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-hi:pgy1",
+  "kind": "position",
+  "name": "One year of ACGME-accredited residency",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-md-app"
+   }
+  ],
+  "summary": "Two years for most international graduates.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-hi:pharm-1500",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of practical pharmacy experience",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-pharmacist-app"
+   }
+  ],
+  "summary": "As a pharmacy intern or a practicing pharmacist in another state; can be verified before or after the exams.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-hi:psy-internship",
+  "kind": "supervised_hours",
+  "name": "One-year predoctoral internship of 1,900 hours",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-psychologist-app"
+   },
+   {
+    "source": "source:us-hi:hi-assoc-psych-faq"
+   }
+  ],
+  "summary": "In health service psychology.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-hi:psy-postdoc",
+  "kind": "supervised_hours",
+  "name": "One year (1,900 hours) of supervised postdoctoral experience",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-psychologist-app"
+   }
+  ],
+  "summary": "In health service psychology.",
+  "type": "requirement"
+ }
+]

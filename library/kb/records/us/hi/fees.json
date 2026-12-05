@@ -1,0 +1,59 @@
+[
+ {
+  "amount": 408,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:physician",
+  "id": "fee:us-hi:md-renewal",
+  "name": "Physician (MD) license renewal",
+  "notes": "Biennial, due June 30 of even years.",
+  "per": "period",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-medical-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 182,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:pa",
+  "id": "fee:us-hi:pa-application",
+  "name": "PA application and license",
+  "notes": "When applying in the first year of the biennium; includes a $20 nonrefundable application fee (2022 form).",
+  "per": "once",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-pa-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:pa",
+  "id": "fee:us-hi:pa-renewal",
+  "name": "PA renewal (active)",
+  "notes": "Due January 31 of even years.",
+  "per": "period",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-medical-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]
