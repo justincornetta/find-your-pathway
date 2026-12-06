@@ -1,0 +1,407 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-va:lcsw",
+  "fees": [
+   "fee:us-va:lcsw-application",
+   "fee:us-va:lcsw-renewal"
+  ],
+  "id": "route:us-va:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-va",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-va:va-sw-fees"
+   },
+   {
+    "source": "source:us-va:va-lcsw-exp"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-va:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-va:lmft",
+  "fees": [
+   "fee:us-va:lmft-resident",
+   "fee:us-va:lmft-license",
+   "fee:us-va:lmft-renewal"
+  ],
+  "id": "route:us-va:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-va",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-va:va-lmft-fees"
+   },
+   {
+    "source": "source:us-va:va-lmft-residency"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-va:lmft-residency"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-va:lpc",
+  "fees": [
+   "fee:us-va:resident-application",
+   "fee:us-va:lpc-license",
+   "fee:us-va:lpc-renewal"
+  ],
+  "id": "route:us-va:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-va",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-va:va-lpc-fees"
+   },
+   {
+    "source": "source:us-va:va-coun-fees"
+   },
+   {
+    "source": "source:us-va:va-lpc-rules"
+   },
+   {
+    "source": "source:us-va:va-lpc-exam"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-va:lpc-residency"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-va:lpc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-va:lsatp",
+  "fees": [
+   "fee:us-va:lsatp-resident",
+   "fee:us-va:lsatp-license",
+   "fee:us-va:lsatp-renewal"
+  ],
+  "id": "route:us-va:lsatp",
+  "kind": "original",
+  "name": "Licensed Substance Abuse Treatment Practitioner (LSATP)",
+  "place": "place:us-va",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-va:va-lsatp-fees"
+   },
+   {
+    "source": "source:us-va:va-lsatp-residency"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-va:lsatp-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-va:lsatp-residency"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-va:lsatp-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-va:np",
+  "fees": [
+   "fee:us-va:np-initial",
+   "fee:us-va:np-renewal",
+   "fee:us-va:np-autonomous"
+  ],
+  "id": "route:us-va:np",
+  "kind": "original",
+  "name": "Licensed Nurse Practitioner (LNP)",
+  "place": "place:us-va",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-va:va-np-fees"
+   },
+   {
+    "source": "source:us-va:va-np-auto"
+   },
+   {
+    "source": "source:us-va:va-np-2957"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-va:np-autonomous"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-va:pa",
+  "fees": [
+   "fee:us-va:pa-initial",
+   "fee:us-va:pa-renewal"
+  ],
+  "id": "route:us-va:pa",
+  "kind": "original",
+  "name": "Physician Assistant license",
+  "place": "place:us-va",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-va:va-pa-fees"
+   },
+   {
+    "source": "source:us-va:va-pa-2951"
+   },
+   {
+    "source": "source:us-va:va-pa-hb746"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-va:pa-agreement"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-va:pharmacist",
+  "fees": [
+   "fee:us-va:pharm-initial",
+   "fee:us-va:pharm-renewal"
+  ],
+  "id": "route:us-va:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-va",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-va:va-pharm-fees"
+   },
+   {
+    "source": "source:us-va:va-pharm-exp"
+   },
+   {
+    "source": "source:us-va:va-pharm-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-va:pharm-exp"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-va:physician",
+  "fees": [
+   "fee:us-va:md-application",
+   "fee:us-va:md-renewal"
+  ],
+  "id": "route:us-va:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-va",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-va:va-md-fees"
+   },
+   {
+    "source": "source:us-va:va-md-training"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-va:md-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-va:psychologist",
+  "fees": [
+   "fee:us-va:psy-application",
+   "fee:us-va:psy-renewal"
+  ],
+  "id": "route:us-va:psychologist",
+  "kind": "original",
+  "name": "Licensed Clinical Psychologist",
+  "place": "place:us-va",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-va:va-psy-fees"
+   },
+   {
+    "source": "source:us-va:va-psy-residency"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-va:psy-residency"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-va:rprs",
+  "fees": [
+   "fee:us-va:cprs-initial",
+   "fee:us-va:cprs-recert",
+   "fee:us-va:rprs-registration",
+   "fee:us-va:rprs-renewal"
+  ],
+  "id": "route:us-va:rprs",
+  "kind": "original",
+  "name": "Registered Peer Recovery Specialist (RPRS)",
+  "place": "place:us-va",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-va:va-rprs-fees"
+   },
+   {
+    "source": "source:us-va:va-rprs-page"
+   },
+   {
+    "source": "source:us-va:va-rprs-ce"
+   },
+   {
+    "source": "source:us-va:va-dbhds-peer"
+   },
+   {
+    "source": "source:us-va:va-vcb-compare"
+   },
+   {
+    "source": "source:us-va:va-vcb-cprs-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-va:rprs-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-va:rprs-cprs"
+   }
+  ],
+  "type": "route"
+ }
+]

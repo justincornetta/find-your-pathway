@@ -1,0 +1,494 @@
+[
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:rprs",
+  "id": "fee:us-va:cprs-initial",
+  "name": "Virginia Certification Board CPRS application (includes exam)",
+  "per": "once",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-vcb-compare"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:rprs",
+  "id": "fee:us-va:cprs-recert",
+  "name": "CPRS recertification every two years",
+  "notes": "20 education hours, 6 in ethics.",
+  "per": "period",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-vcb-recert"
+   },
+   {
+    "source": "source:us-va:va-vcb-compare"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 165,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:lcsw",
+  "id": "fee:us-va:lcsw-application",
+  "name": "Application and initial licensure",
+  "per": "once",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-sw-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 90,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:lcsw",
+  "id": "fee:us-va:lcsw-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-sw-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:lmft",
+  "id": "fee:us-va:lmft-license",
+  "name": "Initial licensure",
+  "per": "once",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-lmft-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 130,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:lmft",
+  "id": "fee:us-va:lmft-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-lmft-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 65,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:lmft",
+  "id": "fee:us-va:lmft-resident",
+  "name": "Resident in Marriage and Family Therapy license",
+  "notes": "Renewed for $30 a year.",
+  "per": "once",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-lmft-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:lpc",
+  "id": "fee:us-va:lpc-license",
+  "name": "LPC application and initial licensure",
+  "per": "once",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-lpc-fees"
+   },
+   {
+    "source": "source:us-va:va-coun-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 130,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:lpc",
+  "id": "fee:us-va:lpc-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-lpc-fees"
+   },
+   {
+    "source": "source:us-va:va-coun-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:lsatp",
+  "id": "fee:us-va:lsatp-license",
+  "name": "Initial licensure",
+  "per": "once",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-lsatp-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 130,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:lsatp",
+  "id": "fee:us-va:lsatp-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-lsatp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 65,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:lsatp",
+  "id": "fee:us-va:lsatp-resident",
+  "name": "Resident in Substance Abuse Treatment license",
+  "notes": "Renewed for $30 a year.",
+  "per": "once",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-lsatp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 302,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:physician",
+  "id": "fee:us-va:md-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-md-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 337,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:physician",
+  "id": "fee:us-va:md-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-md-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:np",
+  "id": "fee:us-va:np-autonomous",
+  "name": "Autonomous practice attestation",
+  "per": "once",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-np-fees"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:np",
+  "id": "fee:us-va:np-initial",
+  "name": "Initial licensure",
+  "per": "once",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-np-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 80,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:np",
+  "id": "fee:us-va:np-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-np-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 130,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:pa",
+  "id": "fee:us-va:pa-initial",
+  "name": "Initial licensure",
+  "per": "once",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-pa-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 135,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:pa",
+  "id": "fee:us-va:pa-renewal",
+  "name": "Biennial renewal",
+  "notes": "Due in the birth month in odd years.",
+  "per": "period",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-pa-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:pharmacist",
+  "id": "fee:us-va:pharm-initial",
+  "name": "Initial licensure",
+  "per": "once",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-pharm-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:pharmacist",
+  "id": "fee:us-va:pharm-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-pharm-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:psychologist",
+  "id": "fee:us-va:psy-application",
+  "name": "Application and initial licensure",
+  "per": "once",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-psy-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 140,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:psychologist",
+  "id": "fee:us-va:psy-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-psy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 65,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:lpc",
+  "id": "fee:us-va:resident-application",
+  "name": "Resident in Counseling license",
+  "notes": "Renewed for $30 a year.",
+  "per": "once",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-lpc-fees"
+   },
+   {
+    "source": "source:us-va:va-coun-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 30,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:rprs",
+  "id": "fee:us-va:rprs-registration",
+  "name": "Board of Counseling registration",
+  "per": "once",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-rprs-fees"
+   },
+   {
+    "source": "source:us-va:va-rprs-page"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 30,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-va:rprs",
+  "id": "fee:us-va:rprs-renewal",
+  "name": "Annual registration renewal",
+  "notes": "Due June 30; 8 continuing education hours a year, 2 in ethics.",
+  "per": "year",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-rprs-fees"
+   },
+   {
+    "source": "source:us-va:va-rprs-ce"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]
