@@ -1,0 +1,147 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Master's-level addiction counseling certification from the Pennsylvania Certification Board.",
+  "id": "term:us-pa:caadc",
+  "name": "CAADC",
+  "place": "place:us-pa",
+  "refs": [
+   "credential:us-pa:caadc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-caadc"
+   }
+  ],
+  "stands": "Certified Advanced Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://www.pacertboard.org/node/53"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Bachelor's-level addiction counseling certification.",
+  "id": "term:us-pa:cadc",
+  "name": "CADC",
+  "place": "place:us-pa",
+  "refs": [
+   "credential:us-pa:caadc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-caadc"
+   }
+  ],
+  "stands": "Certified Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://www.pacertboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Pennsylvania's mental health peer certification (PCB also uses CPS for Certified Prevention Specialist).",
+  "id": "term:us-pa:cps",
+  "name": "CPS",
+  "place": "place:us-pa",
+  "refs": [
+   "credential:us-pa:cps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-cps"
+   }
+  ],
+  "stands": "Certified Peer Specialist",
+  "type": "term",
+  "url": "https://www.pacertboard.org/cps"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Pennsylvania's nurse practitioner certification.",
+  "id": "term:us-pa:crnp",
+  "name": "CRNP",
+  "place": "place:us-pa",
+  "refs": [
+   "credential:us-pa:crnp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pa:pa-crnp-fees"
+   }
+  ],
+  "stands": "Certified Registered Nurse Practitioner",
+  "type": "term",
+  "url": "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/nursing"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Pennsylvania's substance use peer certification.",
+  "id": "term:us-pa:crs",
+  "name": "CRS",
+  "place": "place:us-pa",
+  "refs": [
+   "credential:us-pa:cps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-cps"
+   }
+  ],
+  "stands": "Certified Recovery Specialist",
+  "type": "term",
+  "url": "https://www.pacertboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Pennsylvania's master's-level social work license.",
+  "id": "term:us-pa:lsw",
+  "name": "LSW",
+  "place": "place:us-pa",
+  "refs": [
+   "credential:us-pa:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pa:pa-sw-fees"
+   }
+  ],
+  "stands": "Licensed Social Worker",
+  "type": "term",
+  "url": "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/social-workers-marriage-family-therapists-professional-counselors"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Part of the Pennsylvania Department of Human Services.",
+  "id": "term:us-pa:omhsas",
+  "name": "OMHSAS",
+  "place": "place:us-pa",
+  "refs": [
+   "credential:us-pa:cps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-cps"
+   }
+  ],
+  "stands": "Office of Mental Health and Substance Abuse Services",
+  "type": "term",
+  "url": "https://www.pa.gov/agencies/dhs"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Certifies Pennsylvania's addiction and peer professionals.",
+  "id": "term:us-pa:pcb",
+  "name": "PCB",
+  "place": "place:us-pa",
+  "refs": [
+   "credential:us-pa:caadc",
+   "credential:us-pa:cps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-caadc"
+   }
+  ],
+  "stands": "Pennsylvania Certification Board",
+  "type": "term",
+  "url": "https://www.pacertboard.org"
+ }
+]

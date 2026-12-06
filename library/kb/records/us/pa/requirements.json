@@ -1,0 +1,185 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pa:caadc-degree",
+  "kind": "degree",
+  "name": "Master's degree in a relevant field",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-caadc"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pa:caadc-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Advanced Alcohol and Drug Counselor exam",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-caadc"
+   }
+  ],
+  "summary": "150 multiple-choice questions in three hours, taken after the application is approved.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pa:caadc-hours",
+  "kind": "supervised_hours",
+  "name": "One year (2,000 hours) of clinical work with 100 hours of clinical supervision, plus 180 hours of training",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-caadc"
+   }
+  ],
+  "summary": "Across the four CAADC domains.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pa:cps-exam",
+  "kind": "exam",
+  "name": "Pass the Certified Peer Specialist exam",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-cps"
+   }
+  ],
+  "summary": "50 multiple-choice questions in 90 minutes.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pa:cps-training",
+  "kind": "training_program",
+  "name": "Complete the 75-hour peer specialist training from an approved vendor",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-cps"
+   },
+   {
+    "source": "source:us-pa:pa-omhsas-peer"
+   }
+  ],
+  "summary": "Ten days, from vendors approved by the state's mental health office.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pa:crnp-collab",
+  "kind": "other",
+  "name": "File a prescriptive authority collaborative agreement with a physician",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-crnp-collab"
+   },
+   {
+    "source": "source:us-pa:pa-crnp-fee-rule"
+   }
+  ],
+  "summary": "Needed to prescribe; 16 hours of pharmacology education every two years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pa:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-MSW supervised clinical experience over 2 to 6 years",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-lcsw-snapshot"
+   },
+   {
+    "source": "source:us-pa:pa-lcsw-reg"
+   }
+  ],
+  "summary": "Between 500 and 1,800 hours can count in any 12 months.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pa:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-master's supervised clinical experience",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-lmft-reg"
+   },
+   {
+    "source": "source:us-pa:pa-lmft-faq"
+   }
+  ],
+  "summary": "Supervised by a board-qualified supervisor; doctoral applicants need fewer.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pa:lpc-education",
+  "kind": "degree",
+  "name": "Master's with 60 semester hours of graduate coursework in counseling or a closely related field",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-lpc-reg"
+   }
+  ],
+  "summary": "Doctoral applicants need 2,400 supervised hours instead of 3,000.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pa:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-master's supervised clinical experience over 2 to 6 years",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-lpc-snapshot"
+   },
+   {
+    "source": "source:us-pa:pa-lpc-reg"
+   }
+  ],
+  "summary": "At least half supervised by a licensed professional counselor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pa:psy-experience",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised experience",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-psy-snapshot"
+   }
+  ],
+  "summary": "An accredited predoctoral internship counts as one of the two years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pa:psy-pple",
+  "kind": "exam",
+  "name": "Pass the Pennsylvania Psychology Law Examination",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-psy-snapshot"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

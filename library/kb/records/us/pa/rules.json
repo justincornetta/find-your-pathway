@@ -1,0 +1,55 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "35 P.S. § 780-104(1)(iii); 35 P.S. § 780-113(a)(16), (b)",
+  "id": "rule:us-pa:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-pa",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pa:pa-psilocybin-summary"
+   },
+   {
+    "source": "source:us-pa:pa-psilocybin-trigger-bill"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I, with no small-amount exception like marijuana's. Possession without registration is a misdemeanor punishable by up to one year in prison and a $5,000 fine; a pending bill would only reschedule an FDA-approved psilocybin medicine. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Pennsylvania House bill (2025-2026 session), referred to Health May 12, 2025",
+  "id": "rule:us-pa:psilocybin-trigger-bill",
+  "kind": "statute",
+  "name": "Bill to schedule FDA-approved crystalline polymorph psilocybin to match federal law",
+  "place": "place:us-pa",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-pa:pa-psilocybin-trigger-bill"
+   },
+   {
+    "source": "source:us-pa:pa-omara-release"
+   }
+  ],
+  "status": "proposed",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Introduced May 12, 2025 by Rep. Jennifer O'Mara and referred to the House Health Committee. If the FDA approves a crystalline polymorph psilocybin medicine and the DEA reschedules it, Pennsylvania would schedule it the same way through a Pennsylvania Bulletin notice. Earlier psilocybin research bills (House Bill 1959 of 2021 and its successors) died in committee.",
+  "type": "rule"
+ }
+]

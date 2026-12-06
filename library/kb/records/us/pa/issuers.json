@@ -1,0 +1,88 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-pa:medicine-board",
+  "kind": "board",
+  "name": "State Board of Medicine",
+  "notes": "Licenses MDs and physician assistants; osteopathic physicians are licensed by the State Board of Osteopathic Medicine.",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-med-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/medicine"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-pa:nursing-board",
+  "kind": "board",
+  "name": "State Board of Nursing",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-crnp-snapshot"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/nursing"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-pa:pcb",
+  "kind": "certifying_body",
+  "name": "Pennsylvania Certification Board",
+  "notes": "Private nonprofit that certifies addiction counselors, recovery specialists and certified peer specialists.",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-caadc"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.pacertboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-pa:pharmacy-board",
+  "kind": "board",
+  "name": "State Board of Pharmacy",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pharm-snapshot"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/pharmacy"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-pa:psychology-board",
+  "kind": "board",
+  "name": "State Board of Psychology",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-psy-snapshot"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/psychology"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-pa:sw-mft-pc-board",
+  "kind": "board",
+  "name": "State Board of Social Workers, Marriage and Family Therapists and Professional Counselors",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-sw-renewal"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/social-workers-marriage-family-therapists-professional-counselors"
+ }
+]
