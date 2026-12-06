@@ -1,0 +1,201 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nd:aprn-rx",
+  "kind": "training_program",
+  "name": "Prescriptive authority: 30 contact hours of pharmacotherapy education in the prior three years",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-aprn-rules"
+   }
+  ],
+  "summary": "Renewal needs 15 pharmacotherapy contact hours every two years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nd:cpss-recovery",
+  "kind": "position",
+  "name": "At least one year of recovery and a high school diploma or equivalent",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-peer-rules"
+   }
+  ],
+  "summary": "Shown in a personal statement with three letters of recommendation.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nd:cpss-training",
+  "kind": "training_program",
+  "name": "Complete a division-approved peer support training program",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-peer-page"
+   }
+  ],
+  "summary": "The division runs a 40-hour training that qualifies.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nd:lac-degree",
+  "kind": "degree",
+  "name": "Degree in addiction studies, or a related mental health field with at least 27 credits of required content",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lac-rules"
+   }
+  ],
+  "summary": "Bachelor's, master's or doctorate from an accredited program or regionally accredited institution.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nd:lac-exam",
+  "kind": "exam",
+  "name": "Pass the National Certified Addiction Counselor Level II or Master Addiction Counselor exam",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lac-rules"
+   }
+  ],
+  "summary": "Or another exam the board approves.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nd:lac-training",
+  "kind": "supervised_hours",
+  "name": "960 clinical training hours across levels of care",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lac-rules"
+   }
+  ],
+  "summary": "Including at least 40 hours of direct supervision and 30 hours of documentation supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nd:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised clinical social work within four years of the master's degree",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-sw-rules"
+   }
+  ],
+  "summary": "With at least 150 hours of face-to-face clinical supervision, no more than 50 of them in groups.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nd:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "Two years and 3,000 hours of postgraduate supervised experience, 1,500 of them direct client contact",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-mft-req"
+   }
+  ],
+  "summary": "At least 500 hours each with couples, families and individuals, and 200 hours of supervision by a licensed MFT supervisor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nd:lmft-oral",
+  "kind": "exam",
+  "name": "Pass the board's oral exam",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-mft-req"
+   },
+   {
+    "source": "source:us-nd:nd-mft-fees"
+   }
+  ],
+  "summary": "The second part of the licensing exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nd:lpc-supervision",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised experience for the LPC, with 100 hours of supervision",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lpc-rules"
+   }
+  ],
+  "summary": "At least 60 of the supervision hours individual and face to face.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nd:lpcc-exam",
+  "kind": "exam",
+  "name": "Pass the National Clinical Mental Health Counseling Examination",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lpcc-rules"
+   }
+  ],
+  "summary": "Offered by the National Board for Certified Counselors.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nd:lpcc-hours",
+  "kind": "supervised_hours",
+  "name": "Two years (3,000 hours) of post-master's clinical experience and 60 semester graduate hours",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lpcc-rules"
+   }
+  ],
+  "summary": "Including 100 hours of face-to-face supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nd:psy-hours",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of supervised predoctoral internship plus 1,500 more supervised hours",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-psy-rules"
+   }
+  ],
+  "summary": "The second 1,500 can be postdoctoral or additional predoctoral training, each with at least 100 hours of supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nd:psy-oral",
+  "kind": "exam",
+  "name": "Pass the board's oral examination",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-psy-rules"
+   }
+  ],
+  "summary": "A written professional responsibility exam on North Dakota law and ethics will replace it once the board adopts one.",
+  "type": "requirement"
+ }
+]

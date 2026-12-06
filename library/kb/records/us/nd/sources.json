@@ -1,0 +1,200 @@
+[
+ {
+  "id": "source:us-nd:nd-aprn-rules",
+  "kind": "regulation",
+  "name": "N.D. Admin. Code ch. 54-05-03.1, Advanced practice registered nurses",
+  "place": "place:us-nd",
+  "publisher": "North Dakota Board of Nursing",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ndlegis.gov/api/acdata/pdf/54-05-03.1.pdf"
+ },
+ {
+  "id": "source:us-nd:nd-bon-fees",
+  "kind": "fee_schedule",
+  "name": "NDBON: Fee schedule, fiscal year 2025",
+  "place": "place:us-nd",
+  "publisher": "North Dakota Board of Nursing",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ndbon.org/wp-content/uploads/2025/01/Fee-Schedule-FY25-1.pdf"
+ },
+ {
+  "id": "source:us-nd:nd-lac-rules",
+  "kind": "fee_schedule",
+  "name": "N.D. Admin. Code ch. 4.5-02.1-01, Initial licensure and fees (addiction counseling)",
+  "place": "place:us-nd",
+  "publisher": "North Dakota Board of Addiction Counseling Examiners",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ndlegis.gov/api/acdata/pdf/4.5-02.1-01.pdf"
+ },
+ {
+  "id": "source:us-nd:nd-lpc-rules",
+  "kind": "regulation",
+  "name": "N.D. Admin. Code ch. 97-02-01, Licensing requirements (professional counselors)",
+  "place": "place:us-nd",
+  "publisher": "North Dakota Board of Counselor Examiners",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ndlegis.gov/api/acdata/pdf/97-02-01.pdf"
+ },
+ {
+  "id": "source:us-nd:nd-lpcc-rules",
+  "kind": "regulation",
+  "name": "N.D. Admin. Code ch. 97-02-01.1, Licensed professional clinical counselor",
+  "place": "place:us-nd",
+  "publisher": "North Dakota Board of Counselor Examiners",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ndlegis.gov/api/acdata/pdf/97-02-01.1.pdf"
+ },
+ {
+  "id": "source:us-nd:nd-md-fees",
+  "kind": "fee_schedule",
+  "name": "N.D. Admin. Code ch. 50-02-07.1, License fees (physicians)",
+  "place": "place:us-nd",
+  "publisher": "North Dakota Board of Medicine",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ndlegis.gov/api/acdata/pdf/50-02-07.1.pdf"
+ },
+ {
+  "id": "source:us-nd:nd-mft-fees",
+  "kind": "fee_schedule",
+  "name": "N.D. Admin. Code ch. 111-02-04, Renewal of license and fees (marriage and family therapy)",
+  "place": "place:us-nd",
+  "publisher": "North Dakota Marriage and Family Therapy Licensure Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ndlegis.gov/api/acdata/pdf/111-02-04.pdf"
+ },
+ {
+  "id": "source:us-nd:nd-mft-req",
+  "kind": "regulation",
+  "name": "N.D. Admin. Code ch. 111-02-02, Preliminary licensing requirements (marriage and family therapy)",
+  "place": "place:us-nd",
+  "publisher": "North Dakota Marriage and Family Therapy Licensure Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ndlegis.gov/api/acdata/pdf/111-02-02.pdf"
+ },
+ {
+  "id": "source:us-nd:nd-pa-fees",
+  "kind": "fee_schedule",
+  "name": "N.D. Admin. Code 50-03-01-13, Fees (physician assistants)",
+  "place": "place:us-nd",
+  "publisher": "North Dakota Board of Medicine (via Justia)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://regulations.justia.com/states/north-dakota/title-50/article-50-03/chapter-50-03-01/section-50-03-01-13"
+ },
+ {
+  "id": "source:us-nd:nd-peer-page",
+  "kind": "agency_page",
+  "name": "ND HHS: Peer support certification requirements",
+  "place": "place:us-nd",
+  "publisher": "North Dakota Department of Health and Human Services, Behavioral Health Division",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.hhs.nd.gov/behavioral-health/peer-support/certification/requirement"
+ },
+ {
+  "id": "source:us-nd:nd-peer-rules",
+  "kind": "regulation",
+  "name": "N.D. Admin. Code ch. 75-03-43, Certified peer support specialists",
+  "place": "place:us-nd",
+  "publisher": "North Dakota Department of Health and Human Services",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ndlegis.gov/api/acdata/pdf/75-03-43.pdf"
+ },
+ {
+  "id": "source:us-nd:nd-pharm-fees",
+  "kind": "fee_schedule",
+  "name": "N.D. Admin. Code ch. 61-11-01, Fees (pharmacy)",
+  "place": "place:us-nd",
+  "publisher": "North Dakota State Board of Pharmacy",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ndlegis.gov/api/acdata/pdf/61-11-01.pdf"
+ },
+ {
+  "id": "source:us-nd:nd-pharm-renewal",
+  "kind": "statute",
+  "name": "N.D. Cent. Code 43-15-25, Term of license, renewal, fee",
+  "place": "place:us-nd",
+  "publisher": "North Dakota Legislative Assembly (via FindLaw)",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://codes.findlaw.com/nd/title-43-occupations-and-professions/nd-cent-code-sect-43-15-25/"
+ },
+ {
+  "id": "source:us-nd:nd-psilocybin-summary",
+  "kind": "statute",
+  "name": "RecordingLaw: North Dakota psilocybin mushroom laws",
+  "place": "place:us-nd",
+  "publisher": "Recording Law",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.recordinglaw.com/us-laws/psilocybin-mushroom-laws/north-dakota-psilocybin-mushroom-laws/"
+ },
+ {
+  "id": "source:us-nd:nd-psy-rules",
+  "kind": "fee_schedule",
+  "name": "N.D. Admin. Code ch. 66-02-01, Licensure and examining applications (psychology)",
+  "place": "place:us-nd",
+  "publisher": "North Dakota State Board of Psychologist Examiners",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ndlegis.gov/api/acdata/pdf/66-02-01.pdf"
+ },
+ {
+  "id": "source:us-nd:nd-sb2064",
+  "kind": "statute",
+  "name": "Senate Bill 2064 (2025), enrolled: scheduling of controlled substances",
+  "place": "place:us-nd",
+  "publisher": "North Dakota Legislative Assembly",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ndlegis.gov/api/assembly/69-2025/regular/documents/25-8048-03000.pdf"
+ },
+ {
+  "id": "source:us-nd:nd-sb2064-status",
+  "kind": "statute",
+  "name": "BillTrack50: North Dakota Senate Bill 2064 (2025) status",
+  "place": "place:us-nd",
+  "publisher": "BillTrack50",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.billtrack50.com/billdetail/1762159"
+ },
+ {
+  "id": "source:us-nd:nd-sw-rules",
+  "kind": "regulation",
+  "name": "N.D. Admin. Code ch. 75.5-02-03, The licensing process (social work)",
+  "place": "place:us-nd",
+  "publisher": "North Dakota Board of Social Work Examiners",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ndlegis.gov/api/acdata/pdf/75.5-02-03.pdf"
+ }
+]

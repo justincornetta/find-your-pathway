@@ -1,0 +1,541 @@
+[
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:aprn",
+  "id": "fee:us-nd:aprn-initial",
+  "name": "Initial APRN license",
+  "notes": "Plus a $20 criminal history check processing fee.",
+  "per": "once",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-aprn-rules"
+   },
+   {
+    "source": "source:us-nd:nd-bon-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 80,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:aprn",
+  "id": "fee:us-nd:aprn-renewal",
+  "name": "Biennial APRN renewal",
+  "per": "period",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-aprn-rules"
+   },
+   {
+    "source": "source:us-nd:nd-bon-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:aprn",
+  "id": "fee:us-nd:aprn-rx-initial",
+  "name": "Initial prescriptive authority",
+  "per": "once",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-aprn-rules"
+   },
+   {
+    "source": "source:us-nd:nd-bon-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:aprn",
+  "id": "fee:us-nd:aprn-rx-renewal",
+  "name": "Biennial prescriptive authority renewal",
+  "per": "period",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-aprn-rules"
+   },
+   {
+    "source": "source:us-nd:nd-bon-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:cpss",
+  "id": "fee:us-nd:cpss-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-peer-rules"
+   },
+   {
+    "source": "source:us-nd:nd-peer-page"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:cpss",
+  "id": "fee:us-nd:cpss-recert",
+  "name": "Recertification (every two years)",
+  "per": "period",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-peer-rules"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:lac",
+  "id": "fee:us-nd:lac-exam-admin",
+  "name": "Written exam (board administrative fee)",
+  "notes": "Plus the national testing agency's fee.",
+  "per": "attempt",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lac-rules"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:lac",
+  "id": "fee:us-nd:lac-initial",
+  "name": "Initial license",
+  "notes": "Prorated by when the application arrives: $300, $250, $150 or $100 across the two-year cycle.",
+  "per": "once",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lac-rules"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:lac",
+  "id": "fee:us-nd:lac-renewal",
+  "name": "Biennial renewal",
+  "notes": "Late renewal adds $200.",
+  "per": "period",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lac-rules"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 40,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:lmft",
+  "id": "fee:us-nd:lmft-oral-exam",
+  "name": "Oral examination",
+  "notes": "The written exam fee is set by the Association of Marital and Family Therapy Regulatory Boards.",
+  "per": "attempt",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-mft-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 328,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:lmft",
+  "id": "fee:us-nd:lmft-original",
+  "name": "Original license",
+  "notes": "Associates pay $130 for the original associate license.",
+  "per": "once",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-mft-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 288,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:lmft",
+  "id": "fee:us-nd:lmft-renewal",
+  "name": "Biennial renewal",
+  "notes": "Plus a $40 renewal application fee; associates renew for $75 a year.",
+  "per": "period",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-mft-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:lpcc",
+  "id": "fee:us-nd:lpc-application",
+  "name": "LPC application (also charged to advance from associate)",
+  "per": "once",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lpc-rules"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:lpcc",
+  "id": "fee:us-nd:lpc-renewal",
+  "name": "LPC renewal (every two years)",
+  "notes": "A $100 late fee applies if not filed 30 days before expiration.",
+  "per": "period",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lpc-rules"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:lpcc",
+  "id": "fee:us-nd:lpcc-application",
+  "name": "LPCC application",
+  "per": "once",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lpcc-rules"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:lpcc",
+  "id": "fee:us-nd:lpcc-renewal",
+  "name": "LPCC renewal",
+  "notes": "Renews with the LPC license.",
+  "per": "period",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lpcc-rules"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:physician",
+  "id": "fee:us-nd:md-license",
+  "name": "License fee",
+  "notes": "Charged per year of licensure, the same for qualification, compact and locum tenens licenses.",
+  "per": "year",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-md-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:physician",
+  "id": "fee:us-nd:md-renewal",
+  "name": "Annual renewal",
+  "notes": "An expired license renews at $200 a year for up to three years.",
+  "per": "period",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-md-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:pa",
+  "id": "fee:us-nd:pa-initial",
+  "name": "Initial license",
+  "per": "year",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-pa-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:pa",
+  "id": "fee:us-nd:pa-renewal",
+  "name": "Annual renewal",
+  "per": "period",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-pa-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:pharmacist",
+  "id": "fee:us-nd:pharm-exam",
+  "name": "North Dakota examination",
+  "notes": "Licensure by reciprocity is $150.",
+  "per": "attempt",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-pharm-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:pharmacist",
+  "id": "fee:us-nd:pharm-renewal",
+  "name": "Annual renewal (active, in state)",
+  "notes": "Late renewal adds $25.",
+  "per": "period",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-pharm-fees"
+   },
+   {
+    "source": "source:us-nd:nd-pharm-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 450,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:psychologist",
+  "id": "fee:us-nd:psy-initiation",
+  "name": "Application initiation",
+  "notes": "The online application fee is paid to the Association of State and Provincial Psychology Boards.",
+  "per": "once",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-psy-rules"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:psychologist",
+  "id": "fee:us-nd:psy-oral-exam",
+  "name": "Oral examination",
+  "per": "attempt",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-psy-rules"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:psychologist",
+  "id": "fee:us-nd:psy-renewal",
+  "name": "Annual renewal",
+  "notes": "Due November 15; late renewal is $100.",
+  "per": "period",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-psy-rules"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 25,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:lcsw",
+  "id": "fee:us-nd:sw-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-sw-rules"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:lcsw",
+  "id": "fee:us-nd:sw-initial",
+  "name": "Initial license",
+  "notes": "Moving up from another license level costs $25.",
+  "per": "once",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-sw-rules"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nd:lcsw",
+  "id": "fee:us-nd:sw-renewal",
+  "name": "Biennial renewal",
+  "notes": "Late renewal, after November 15, is $150 including the renewal fee.",
+  "per": "period",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-sw-rules"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

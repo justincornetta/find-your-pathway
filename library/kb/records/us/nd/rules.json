@@ -1,0 +1,55 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "N.D. Cent. Code 19-03.1-05(5); 19-03.1-23",
+  "id": "rule:us-nd:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-nd",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nd:nd-psilocybin-summary"
+   },
+   {
+    "source": "source:us-nd:nd-sb2064"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I in North Dakota. Willful possession is a class A misdemeanor for a first offense and a class C felony for a repeat offense; selling or possessing with intent to deliver is a class B felony. There is no psilocybin therapy program or decriminalization law; a 2025 scheduling bill placed only the drug product COMP360 in Schedule IV, pending FDA approval. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "N.D. Cent. Code 19-03.1-11(7), as amended by Senate Bill 2064 (2025)",
+  "id": "rule:us-nd:comp360-schedule-iv",
+  "kind": "scheduling",
+  "name": "Crystalline polymorph psilocybin (COMP360) placed in Schedule IV (Senate Bill 2064, 2025)",
+  "place": "place:us-nd",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-nd:nd-sb2064"
+   },
+   {
+    "source": "source:us-nd:nd-sb2064-status"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "A State Board of Pharmacy scheduling bill, enacted in March 2025, lists the pharmaceutical composition of crystalline polymorph psilocybin known as COMP360, or its FDA-approved trade name, in Schedule IV. Psilocybin itself stays in Schedule I, so the change matters only if the FDA approves that drug product.",
+  "type": "rule"
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "An investigational psilocybin drug product, placed in Schedule IV in North Dakota pending FDA approval.",
+  "id": "term:us-nd:comp360",
+  "name": "COMP360",
+  "place": "place:us-nd",
+  "refs": [
+   "rule:us-nd:comp360-schedule-iv"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nd:nd-sb2064"
+   }
+  ],
+  "stands": "Compass Pathways' crystalline polymorph psilocybin",
+  "type": "term",
+  "url": "https://ndlegis.gov/api/assembly/69-2025/regular/documents/25-8048-03000.pdf"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "North Dakota's peer support certification, at Levels I and II.",
+  "id": "term:us-nd:cpss",
+  "name": "CPSS",
+  "place": "place:us-nd",
+  "refs": [
+   "credential:us-nd:cpss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nd:nd-peer-rules"
+   }
+  ],
+  "stands": "Certified Peer Support Specialist",
+  "type": "term",
+  "url": "https://www.hhs.nd.gov/behavioral-health/peer-support/certification"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "North Dakota's addiction counselor license.",
+  "id": "term:us-nd:lac",
+  "name": "LAC",
+  "place": "place:us-nd",
+  "refs": [
+   "credential:us-nd:lac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lac-rules"
+   }
+  ],
+  "stands": "Licensed Addiction Counselor",
+  "type": "term",
+  "url": "https://ndlegis.gov/api/acdata/pdf/4.5-02.1-01.pdf"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "North Dakota's associate counselor license.",
+  "id": "term:us-nd:lapc",
+  "name": "LAPC",
+  "place": "place:us-nd",
+  "refs": [
+   "credential:us-nd:lpcc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lpc-rules"
+   }
+  ],
+  "stands": "Licensed Associate Professional Counselor",
+  "type": "term",
+  "url": "https://www.ndbce.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "North Dakota's clinical counselor license.",
+  "id": "term:us-nd:lpcc",
+  "name": "LPCC",
+  "place": "place:us-nd",
+  "refs": [
+   "credential:us-nd:lpcc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lpc-rules"
+   }
+  ],
+  "stands": "Licensed Professional Clinical Counselor",
+  "type": "term",
+  "url": "https://www.ndbce.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses nurses and APRNs in North Dakota.",
+  "id": "term:us-nd:ndbon",
+  "name": "NDBON",
+  "place": "place:us-nd",
+  "refs": [
+   "credential:us-nd:aprn"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nd:nd-aprn-rules"
+   }
+  ],
+  "stands": "North Dakota Board of Nursing",
+  "type": "term",
+  "url": "https://www.ndbon.org"
+ }
+]
