@@ -1,0 +1,159 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sd:cnp-transition",
+  "kind": "supervised_hours",
+  "name": "Practice 1,040 hours under a collaborative agreement",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-cnp-app"
+   }
+  ],
+  "summary": "Then file the practice verification form to retire the agreement.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sd:cpss-requirements",
+  "kind": "other",
+  "name": "Meet the board's education, work experience, supervision and exam requirements for certified peer support specialists",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-bapp-rules-2026"
+   }
+  ],
+  "summary": "Set by the 2026 rules package; candidates may first hold peer support specialist trainee or supervisee recognition.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sd:cswpip-experience",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised experience in the intended specialization, under a board-approved supervision contract",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-sw-statute"
+   }
+  ],
+  "summary": "Taken while licensed as a CSW.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sd:lac-exam",
+  "kind": "exam",
+  "name": "Pass a national addiction counseling exam",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-lac-app"
+   }
+  ],
+  "summary": "Required before licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sd:lac-requirements",
+  "kind": "supervised_hours",
+  "name": "Meet the board's education, supervised work experience and trainee requirements",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-lac-app"
+   },
+   {
+    "source": "source:us-sd:sd-bapp-fees"
+   }
+  ],
+  "summary": "Candidates usually start as addiction counselor trainees.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sd:lmft-supervision",
+  "kind": "supervised_hours",
+  "name": "Postgraduate supervised clinical experience under a board-approved plan of supervision",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-mft-fees"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sd:lpcmh-degree",
+  "kind": "degree",
+  "name": "Master's or doctorate with 60 credit hours in counseling (48 for programs begun before July 1, 2024)",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-lpcmh-statute"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sd:lpcmh-exam",
+  "kind": "exam",
+  "name": "Pass the NCMHCE",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-lpcmh-statute"
+   }
+  ],
+  "summary": "Administered by the national counselor certification board.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sd:lpcmh-hours",
+  "kind": "supervised_hours",
+  "name": "2,000 hours of postgraduate supervised direct client contact within the four years before applying",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-lpcmh-statute"
+   }
+  ],
+  "summary": "Under a board-approved plan of supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sd:psy-oral",
+  "kind": "exam",
+  "name": "Pass the board's oral examination (75% or higher)",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-psy-rules"
+   }
+  ],
+  "summary": "Focused on ethical and professional issues.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sd:psy-postdoc",
+  "kind": "supervised_hours",
+  "name": "One year of supervised postdoctoral psychology practice",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-psy-licensing"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "about": [
+   "credential:us-sd:cpss"
+  ],
+  "askOf": "issuer:us-sd:bapp",
+  "checked": "2026-12-04",
+  "id": "question:us-sd:cpss-fees",
+  "name": "What does the Certified Peer Support Specialist cost to apply for and renew?",
+  "notes": "Not yet published: House Bill 1029 caps peer support certification and renewal at $200 and trainee recognition at $150, but the board's fee page lists no peer fees yet. Recheck after the 2026 rules take effect.",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-hb1029"
+   },
+   {
+    "source": "source:us-sd:sd-bapp-rules-2026"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-sd:cpss"
+  ],
+  "askOf": "issuer:us-sd:bapp",
+  "checked": "2026-12-04",
+  "id": "question:us-sd:cpss-rules-verify",
+  "name": "Have the 2026 rules for South Dakota's certified peer support specialist taken effect, and what do they require?",
+  "notes": "The board held its hearing in July 2026; replace the general requirement step with the adopted education, work experience, supervision and exam figures.",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-bapp-rules-2026"
+   },
+   {
+    "source": "source:us-sd:sd-hb1029"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-sd:lmft"
+  ],
+  "askOf": "issuer:us-sd:counselor-board",
+  "checked": "2026-12-04",
+  "id": "question:us-sd:lmft-hours-verify",
+  "name": "How many postgraduate supervised hours does South Dakota require for the LMFT?",
+  "notes": "The fee rule was found but not the statute or rule stating the supervised hours (SDCL 36-33).",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-mft-fees"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]
