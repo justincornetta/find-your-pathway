@@ -1,0 +1,57 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "N.C. Gen. Stat. 90-89(3); 90-95(d)(1)",
+  "id": "rule:us-nc:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-nc",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nc:nc-psilocybin-summary"
+   },
+   {
+    "source": "source:us-nc:nc-s1018"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin is Schedule I in North Carolina, and possessing any amount is a Class I felony; selling it is a Class G felony and manufacturing or delivering it a Class H felony. Senate Bill 1018 (2025-2026), which would fund breakthrough-therapy research and a task force, was referred to committee in May 2026 and has not passed. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "N.C. Senate Bill 1018 (2025-2026)",
+  "id": "rule:us-nc:heal-act",
+  "kind": "statute",
+  "name": "HEAL Act: Breakthrough Therapies Research Grant Fund and Task Force (Senate Bill 1018)",
+  "place": "place:us-nc",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-nc:nc-s1018"
+   },
+   {
+    "source": "source:us-nc:nc-s1018-text"
+   }
+  ],
+  "status": "proposed",
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "ibogaine"
+  ],
+  "summary": "Filed April 30, 2026, the bill would create a grant fund in the Department of Health and Human Services for research on FDA-designated breakthrough therapies, awarding up to five grants of at least $1 million, and a Breakthrough Therapies Task Force to recommend grantees, licensing and insurance requirements. After first reading it was referred to the Senate appropriations committee on May 5, 2026, and it has not been enacted.",
+  "type": "rule"
+ }
+]

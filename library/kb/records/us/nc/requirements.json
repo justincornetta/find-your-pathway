@@ -1,0 +1,204 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nc:cpss-exam",
+  "kind": "exam",
+  "name": "Pass the certification exam before the first recertification",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-cpss"
+   }
+  ],
+  "summary": "Recertification is every two years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nc:cpss-recovery",
+  "kind": "position",
+  "name": "At least 18 months in recovery and a high school diploma or equivalent",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-cpss"
+   }
+  ],
+  "summary": "Applicants must be 18 or older.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nc:cpss-training",
+  "kind": "training_program",
+  "name": "20 hours of prerequisite training and the Foundations of Peer Support course, parts 1 and 2",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-cpss"
+   }
+  ],
+  "summary": "The prerequisite hours include 3 in ethics.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nc:lcas-degree",
+  "kind": "degree",
+  "name": "Master's degree with a clinical application in a human services field",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcas-statute"
+   }
+  ],
+  "summary": "From a regionally accredited college or university.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nc:lcas-exam",
+  "kind": "exam",
+  "name": "Pass the board's master's-level written exam",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcas-statute"
+   }
+  ],
+  "summary": "The IC&RC advanced alcohol and drug counselor exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nc:lcas-hours",
+  "kind": "supervised_hours",
+  "name": "Two years of postgraduate supervised substance use disorder counseling and 300 hours of supervised practical training",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcas-statute"
+   }
+  ],
+  "summary": "Under a board-approved supervision contract (Criteria A).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nc:lcmhc-exam",
+  "kind": "exam",
+  "name": "Pass a national counselor exam: the NCE, the NCMHCE or the Certified Rehabilitation Counselor exam",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcmhc-applying"
+   }
+  ],
+  "summary": "The board accepts official scores from any of the three.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nc:lcmhc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised professional practice, at least 2,000 of them direct counseling",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcmhca-page"
+   }
+  ],
+  "summary": "As an associate, with at least 100 hours of clinical supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nc:lcmhc-juris",
+  "kind": "exam",
+  "name": "Pass the board's jurisprudence exam",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcmhc-pathways"
+   }
+  ],
+  "summary": "Taken within six months before applying for the full license.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nc:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-MSW paid clinical social work over two to six years",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-sw-cert"
+   }
+  ],
+  "summary": "With 100 hours of clinical supervision, no more than 25 of them in groups.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nc:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of supervised clinical experience with 200 hours of supervision",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-mft-supervision"
+   },
+   {
+    "source": "source:us-nc:nc-mft-aamft"
+   }
+  ],
+  "summary": "Supervision by an AAMFT Approved Supervisor; up to 500 client contact hours from the degree program may count.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nc:np-cpa",
+  "kind": "position",
+  "name": "Collaborative practice agreement with a supervising physician",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-np-rules"
+   },
+   {
+    "source": "source:us-nc:nc-np-renewal"
+   }
+  ],
+  "summary": "Under the joint rules' quality assurance standards; approval renews each year by the end of the birth month, with 50 contact hours of continuing education a year.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nc:pgy",
+  "kind": "position",
+  "name": "Postgraduate training",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-ncmb-fees"
+   }
+  ],
+  "summary": "Accredited residency training before full licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nc:psy-state-exam",
+  "kind": "exam",
+  "name": "Pass the board's State Examination",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-psy-exam"
+   }
+  ],
+  "summary": "Covers the Psychology Practice Act, the board's rules and the ethics code.",
+  "type": "requirement"
+ }
+]

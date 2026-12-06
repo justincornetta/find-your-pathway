@@ -1,0 +1,20 @@
+[
+ {
+  "about": [
+   "credential:us-nc:lcmhc"
+  ],
+  "askOf": "issuer:us-nc:lcmhc-board",
+  "checked": "2026-12-04",
+  "id": "question:us-nc:lcmhc-juris-fees",
+  "name": "What does North Carolina's counselor jurisprudence exam cost?",
+  "notes": "The board's rules say the exam administrator's fee is paid directly to the administrator, but no amount was found in a board or rule source.",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcmhc-pathways"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]
