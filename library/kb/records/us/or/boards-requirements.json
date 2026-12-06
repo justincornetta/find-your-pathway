@@ -1,0 +1,165 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-or:cadc-education",
+  "kind": "training_program",
+  "name": "Addiction-specific education: 150 hours (CADC I) or 300 hours (CADC II and III)",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-mhacbo-levels"
+   }
+  ],
+  "summary": "CADC II needs an associate degree or equivalent; CADC III a master's in a behavioral health field.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-or:cadc-exam",
+  "kind": "exam",
+  "name": "Pass the level's national exam, plus the Oregon jurisprudence exam for CADC II and III",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-mhacbo-levels"
+   }
+  ],
+  "summary": "IC&RC for CADC I; NAADAC exams for CADC II and III.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-or:cadc-hours",
+  "kind": "supervised_hours",
+  "name": "Supervised hours: 1,000 (CADC I), 4,000 (CADC II) or 6,000 (CADC III)",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-mhacbo-levels"
+   }
+  ],
+  "summary": "CADC I hours can be a supervised internship.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-or:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,500 post-MSW work hours over at least 24 months, 2,000 of them direct client",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-blsw-lcsw"
+   }
+  ],
+  "summary": "With 100 hours of supervision, at least 50 individual.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-or:lcsw-rules-exam",
+  "kind": "exam",
+  "name": "Pass the Oregon laws and rules exam",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-blsw-lcsw"
+   }
+  ],
+  "summary": "Open book and self-paced.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-or:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "Three years of supervised clinical experience with 1,900 hours of direct client contact, 750 with couples and families",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-lpct-experience"
+   },
+   {
+    "source": "source:us-or:or-lpct-hours-qa"
+   }
+  ],
+  "summary": "Up to 400 of the hours can come from the graduate internship.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-or:lpc-exam",
+  "kind": "exam",
+  "name": "Pass the NCE or the NCMHCE",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-lpct-checklist"
+   }
+  ],
+  "summary": "Taken after the board approves the application.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-or:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "Three years of supervised clinical experience with at least 1,900 hours of direct client contact",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-lpct-experience"
+   },
+   {
+    "source": "source:us-or:or-lpct-hours-qa"
+   }
+  ],
+  "summary": "Up to 400 of the hours (and one year) can come from the graduate internship.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-or:pss-training",
+  "kind": "training_program",
+  "name": "Complete a 40-hour state-approved peer support specialist training",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-amh-peer"
+   },
+   {
+    "source": "source:us-or:or-thw-faq"
+   }
+  ],
+  "summary": "Plus a state criminal history check.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-or:psy-oje",
+  "kind": "exam",
+  "name": "Pass the Oregon Jurisprudence Exam",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-psy-exams"
+   }
+  ],
+  "summary": "Can be taken before, during or after the residency.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-or:psy-residency",
+  "kind": "supervised_hours",
+  "name": "One year (1,500 hours) of postdoctoral supervised work experience",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-psy-residency"
+   }
+  ],
+  "summary": "Under a board-approved resident supervision contract when completed in Oregon.",
+  "type": "requirement"
+ }
+]

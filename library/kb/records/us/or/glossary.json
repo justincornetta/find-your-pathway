@@ -1,6 +1,24 @@
 [
  {
   "checked": "2026-12-04",
+  "definition": "Oregon's social work licensing board.",
+  "id": "term:us-or:blsw",
+  "name": "BLSW",
+  "place": "place:us-or",
+  "refs": [
+   "credential:us-or:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:or-blsw-fees"
+   }
+  ],
+  "stands": "Board of Licensed Social Workers",
+  "type": "term",
+  "url": "https://www.oregon.gov/blsw"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "OLCC's online system for marijuana worker permit applications.",
   "id": "term:us-or:camp",
   "name": "CAMP",
@@ -16,6 +34,42 @@
   "stands": "Cannabis Account Management Portal",
   "type": "term",
   "url": "https://www.oregon.gov/olcc"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "MHACBO's addiction peer credential in Oregon.",
+  "id": "term:us-or:crm",
+  "name": "CRM",
+  "place": "place:us-or",
+  "refs": [
+   "credential:us-or:pss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:or-thw-pss"
+   }
+  ],
+  "stands": "Certified Recovery Mentor",
+  "type": "term",
+  "url": "https://www.mhacbo.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Oregon's supervised pre-licensure clinical social work certificate.",
+  "id": "term:us-or:cswa",
+  "name": "CSWA",
+  "place": "place:us-or",
+  "refs": [
+   "credential:us-or:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:or-blsw-fees"
+   }
+  ],
+  "stands": "Clinical Social Work Associate",
+  "type": "term",
+  "url": "https://www.oregon.gov/blsw"
  },
  {
   "checked": "2026-12-04",
@@ -55,6 +109,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "Certifies Oregon's addiction counselors and recovery mentors.",
+  "id": "term:us-or:mhacbo",
+  "name": "MHACBO",
+  "place": "place:us-or",
+  "refs": [
+   "credential:us-or:cadc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:or-mhacbo-fees"
+   }
+  ],
+  "stands": "Mental Health and Addiction Certification Board of Oregon",
+  "type": "term",
+  "url": "https://www.mhacbo.org"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Oregon agency rules; psilocybin rules are in chapter 333, division 333.",
   "id": "term:us-or:oar",
   "name": "OAR",
@@ -67,6 +139,25 @@
   "stands": "Oregon Administrative Rules",
   "type": "term",
   "url": "https://secure.sos.state.or.us/oard/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses counselors and MFTs in Oregon.",
+  "id": "term:us-or:oblpct",
+  "name": "OBLPCT",
+  "place": "place:us-or",
+  "refs": [
+   "credential:us-or:lpc",
+   "credential:us-or:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:or-lpct-fees"
+   }
+  ],
+  "stands": "Oregon Board of Licensed Professional Counselors and Therapists",
+  "type": "term",
+  "url": "https://www.oregon.gov/oblpct"
  },
  {
   "checked": "2026-12-04",
@@ -94,7 +185,7 @@
   "place": "place:us-or",
   "sources": [
    {
-    "source": "source:us-or:ops-lab-fact-sheet"
+    "source": "source:us-or:or-thw-faq"
    }
   ],
   "stands": "Oregon Health Authority",
@@ -160,11 +251,65 @@
   "place": "place:us-or",
   "sources": [
    {
-    "source": "source:us-or:ors-475a"
+    "source": "source:us-or:or-psilocybin-summary"
    }
   ],
   "stands": "Oregon Revised Statutes",
   "type": "term",
   "url": "https://www.oregonlegislature.gov/bills_laws"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses nurses and nurse practitioners in Oregon.",
+  "id": "term:us-or:osbn",
+  "name": "OSBN",
+  "place": "place:us-or",
+  "refs": [
+   "credential:us-or:np"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:or-np-fees"
+   }
+  ],
+  "stands": "Oregon State Board of Nursing",
+  "type": "term",
+  "url": "https://www.oregon.gov/osbn"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Oregon's peer support certification under the Traditional Health Worker program.",
+  "id": "term:us-or:pss",
+  "name": "PSS",
+  "place": "place:us-or",
+  "refs": [
+   "credential:us-or:pss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:or-thw-pss"
+   }
+  ],
+  "stands": "Peer Support Specialist",
+  "type": "term",
+  "url": "https://www.oregon.gov/oha/ei/pages/thw-pss.aspx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Oregon's umbrella certification for peer support specialists, community health workers and doulas.",
+  "id": "term:us-or:thw",
+  "name": "THW",
+  "place": "place:us-or",
+  "refs": [
+   "credential:us-or:pss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:or-thw-pss"
+   }
+  ],
+  "stands": "Traditional Health Worker",
+  "type": "term",
+  "url": "https://www.oregon.gov/oha/ei/pages/thw-pss.aspx"
  }
 ]

@@ -1,0 +1,408 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-or:cadc",
+  "fees": [
+   "fee:us-or:cadc-registration",
+   "fee:us-or:cadc-exam",
+   "fee:us-or:cadc-recert"
+  ],
+  "id": "route:us-or:cadc",
+  "kind": "original",
+  "name": "Certified Alcohol and Drug Counselor (CADC)",
+  "place": "place:us-or",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-or:or-mhacbo-fees"
+   },
+   {
+    "source": "source:us-or:or-mhacbo-cadc-r"
+   },
+   {
+    "source": "source:us-or:or-mhacbo-recert"
+   },
+   {
+    "source": "source:us-or:or-mhacbo-levels"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-or:cadc-education"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-or:cadc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-or:cadc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-or:lcsw",
+  "fees": [
+   "fee:us-or:lcsw-application",
+   "fee:us-or:lcsw-initial",
+   "fee:us-or:lcsw-renewal"
+  ],
+  "id": "route:us-or:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-or",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-or:or-blsw-fees"
+   },
+   {
+    "source": "source:us-or:or-blsw-lcsw"
+   },
+   {
+    "source": "source:us-or:or-blsw-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-or:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-or:lcsw-rules-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-or:lmft",
+  "fees": [
+   "fee:us-or:lmft-application",
+   "fee:us-or:lmft-initial",
+   "fee:us-or:lmft-renewal"
+  ],
+  "id": "route:us-or:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-or",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-or:or-lpct-fees"
+   },
+   {
+    "source": "source:us-or:or-lpct-apply"
+   },
+   {
+    "source": "source:us-or:or-lpct-fee-qa"
+   },
+   {
+    "source": "source:us-or:or-lpct-experience"
+   },
+   {
+    "source": "source:us-or:or-lpct-hours-qa"
+   },
+   {
+    "source": "source:us-or:or-lpct-checklist"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-or:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-or:lpc",
+  "fees": [
+   "fee:us-or:lpc-application",
+   "fee:us-or:lpc-initial",
+   "fee:us-or:lpc-renewal"
+  ],
+  "id": "route:us-or:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-or",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-or:or-lpct-fees"
+   },
+   {
+    "source": "source:us-or:or-lpct-apply"
+   },
+   {
+    "source": "source:us-or:or-lpct-fee-qa"
+   },
+   {
+    "source": "source:us-or:or-lpct-experience"
+   },
+   {
+    "source": "source:us-or:or-lpct-hours-qa"
+   },
+   {
+    "source": "source:us-or:or-lpct-checklist"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-or:lpc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-or:lpc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-or:np",
+  "fees": [
+   "fee:us-or:np-initial",
+   "fee:us-or:np-renewal"
+  ],
+  "id": "route:us-or:np",
+  "kind": "original",
+  "name": "Nurse Practitioner (NP) license",
+  "place": "place:us-or",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-or:or-np-fees"
+   },
+   {
+    "source": "source:us-or:or-np-fees-2026"
+   },
+   {
+    "source": "source:us-or:or-np-aanp"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-or:pa",
+  "fees": [
+   "fee:us-or:pa-application",
+   "fee:us-or:pa-renewal"
+  ],
+  "id": "route:us-or:pa",
+  "kind": "original",
+  "name": "Physician Associate (PA) license",
+  "place": "place:us-or",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-or:or-omb-fees-rule"
+   },
+   {
+    "source": "source:us-or:or-omb-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-or:pharmacist",
+  "fees": [
+   "fee:us-or:pharm-exam",
+   "fee:us-or:pharm-renewal"
+  ],
+  "id": "route:us-or:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-or",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-or:or-pharm-fees"
+   },
+   {
+    "source": "source:us-or:or-pharm-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-or:physician",
+  "fees": [
+   "fee:us-or:md-application",
+   "fee:us-or:md-renewal"
+  ],
+  "id": "route:us-or:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-or",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-or:or-omb-fees-rule"
+   },
+   {
+    "source": "source:us-or:or-omb-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-or:pss",
+  "fees": [
+   "fee:us-or:pss-application"
+  ],
+  "id": "route:us-or:pss",
+  "kind": "original",
+  "name": "Certified Peer Support Specialist (Traditional Health Worker)",
+  "place": "place:us-or",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-or:or-thw-pss"
+   },
+   {
+    "source": "source:us-or:or-thw-faq"
+   },
+   {
+    "source": "source:us-or:or-amh-peer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-or:pss-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-or:psychologist",
+  "fees": [
+   "fee:us-or:psy-application",
+   "fee:us-or:psy-oje",
+   "fee:us-or:psy-renewal"
+  ],
+  "id": "route:us-or:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-or",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-or:or-psy-fees"
+   },
+   {
+    "source": "source:us-or:or-psy-residency"
+   },
+   {
+    "source": "source:us-or:or-psy-exams"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-or:psy-residency"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-or:psy-oje"
+   }
+  ],
+  "type": "route"
+ }
+]

@@ -1,0 +1,103 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-or:lpct-board",
+  "kind": "board",
+  "name": "Oregon Board of Licensed Professional Counselors and Therapists",
+  "notes": "Part of the Mental Health Regulatory Agency; licenses professional counselors and marriage and family therapists.",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-lpct-apply"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.oregon.gov/oblpct"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-or:medical-board",
+  "kind": "board",
+  "name": "Oregon Medical Board",
+  "notes": "Licenses physicians (MD and DO) and physician associates.",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-omb-fees-rule"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.oregon.gov/omb"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-or:mhacbo",
+  "kind": "certifying_body",
+  "name": "Mental Health and Addiction Certification Board of Oregon",
+  "notes": "Certifies addiction counselors, recovery mentors, prevention specialists and qualified mental health associates.",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-mhacbo-cadc-r"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.mhacbo.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-or:nursing-board",
+  "kind": "board",
+  "name": "Oregon State Board of Nursing",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-np-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.oregon.gov/osbn"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-or:pharmacy-board",
+  "kind": "board",
+  "name": "Oregon Board of Pharmacy",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-pharm-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.oregon.gov/pharmacy"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-or:psychology-board",
+  "kind": "board",
+  "name": "Oregon Board of Psychology",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-psy-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.oregon.gov/psychology"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-or:sw-board",
+  "kind": "board",
+  "name": "Oregon Board of Licensed Social Workers",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-blsw-lcsw"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.oregon.gov/blsw"
+ }
+]

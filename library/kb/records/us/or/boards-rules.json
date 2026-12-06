@@ -1,0 +1,35 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "ORS 475.752 (as amended by Oregon Laws 2024, ch. 70); ORS chapter 475A",
+  "id": "rule:us-or:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:or-psilocybin-summary"
+   },
+   {
+    "source": "source:us-or:or-hb4002-ops"
+   },
+   {
+    "source": "source:us-or:or-hb4002-law"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Legal only inside the licensed program. Adults 21 and older may consume psilocybin at a licensed service center under a licensed facilitator (Measure 109). Outside it psilocybin remains illegal: since September 1, 2024 (House Bill 4002, which ended Measure 110's decriminalization), possessing less than 10 grams is a drug enforcement misdemeanor, with felony tiers for larger amounts. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]
