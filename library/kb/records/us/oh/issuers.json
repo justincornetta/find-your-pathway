@@ -1,0 +1,110 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-oh:cdp-board",
+  "kind": "board",
+  "name": "Ohio Chemical Dependency Professionals Board",
+  "notes": "IC&RC member board for Ohio's chemical dependency counselor and prevention credentials.",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-licdc-rule"
+   },
+   {
+    "source": "source:us-oh:oh-cdp-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ocdp.ohio.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-oh:cswmft-board",
+  "kind": "board",
+  "name": "Ohio Counselor, Social Worker, and Marriage and Family Therapist Board",
+  "notes": "One board licenses counselors, social workers and marriage and family therapists.",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-csw-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cswmft.ohio.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-oh:dbh",
+  "kind": "agency",
+  "name": "Ohio Department of Behavioral Health",
+  "notes": "Formerly the Ohio Department of Mental Health and Addiction Services; renamed by H.B. 96 (2025). Certifies peer supporters.",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-peer-rule"
+   },
+   {
+    "source": "source:us-oh:oh-hb96-mha"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mha.ohio.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-oh:medical-board",
+  "kind": "board",
+  "name": "State Medical Board of Ohio",
+  "notes": "Licenses physicians and physician assistants.",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-med-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://med.ohio.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-oh:nursing-board",
+  "kind": "board",
+  "name": "Ohio Board of Nursing",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-nur-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://nursing.ohio.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-oh:pharmacy-board",
+  "kind": "board",
+  "name": "Ohio Board of Pharmacy",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-pharm-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.pharmacy.ohio.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-oh:psychology-board",
+  "kind": "board",
+  "name": "Ohio State Board of Psychology",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-psy-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://psychology.ohio.gov"
+ }
+]

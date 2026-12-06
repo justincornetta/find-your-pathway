@@ -1,0 +1,187 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-oh:aprn-sca",
+  "kind": "position",
+  "name": "Standard care arrangement with a collaborating physician",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-sca"
+   }
+  ],
+  "summary": "A written agreement covering consultation, referral and emergency coverage.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-oh:cprs-basics",
+  "kind": "position",
+  "name": "Age 18 or older with a high school diploma or equivalent",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-peer-rule"
+   }
+  ],
+  "summary": "Plus state and federal criminal records checks.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-oh:cprs-exam",
+  "kind": "exam",
+  "name": "Pass the department's peer supporter exam",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-peer-rule"
+   }
+  ],
+  "summary": "Renewal every two years needs 30 hours of continuing education.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-oh:cprs-training",
+  "kind": "training_program",
+  "name": "40 hours of approved peer services training and 16 hours of online learning",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-peer-rule"
+   }
+  ],
+  "summary": "Three years of verifiable peer work can substitute for the 40-hour training.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-oh:imft-hours",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised MFT practice with 1,000 hours of face-to-face client contact",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-imft-rules"
+   }
+  ],
+  "summary": "At least 500 client hours with couples or families, and 200 hours of supervision, 100 of them individual.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-oh:licdc-degree",
+  "kind": "degree",
+  "name": "Master's or higher degree in a behavioral science or nursing",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-licdc-rule"
+   }
+  ],
+  "summary": "From an accredited school or university.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-oh:licdc-education",
+  "kind": "training_program",
+  "name": "180 hours of substance use disorder education",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-licdc-rule"
+   }
+  ],
+  "summary": "Half completed within five years of applying.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-oh:licdc-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC alcohol and drug counselor exam",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-licdc-rule"
+   }
+  ],
+  "summary": "Or another board-approved exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-oh:licdc-hours",
+  "kind": "supervised_hours",
+  "name": "2,000 hours of work experience, at least 220 in core functions",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-licdc-rule"
+   }
+  ],
+  "summary": "May combine work experience with a supervised internship or apprenticeship.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-oh:lisw-hours",
+  "kind": "supervised_hours",
+  "name": "Two years and 3,000 hours of paid, supervised social work experience",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-lisw-rules"
+   }
+  ],
+  "summary": "No more than 1,500 hours in any 12 months, supervised by an independent social worker.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-oh:lpcc-exam",
+  "kind": "exam",
+  "name": "Pass the National Clinical Mental Health Counseling Examination",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-lpcc-guide"
+   }
+  ],
+  "summary": "The LPC license requires the NCE first.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-oh:lpcc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised clinical counseling experience over at least two years",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-lpcc-rule"
+   },
+   {
+    "source": "source:us-oh:oh-lpcc-guide"
+   }
+  ],
+  "summary": "At least half of the work in face-to-face client contact.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-oh:psy-hours",
+  "kind": "supervised_hours",
+  "name": "Two years (3,600 hours) of supervised professional experience",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-psy-exp"
+   }
+  ],
+  "summary": "One of the two years is the predoctoral internship.",
+  "type": "requirement"
+ }
+]
