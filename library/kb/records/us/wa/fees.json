@@ -1,0 +1,460 @@
+[
+ {
+  "amount": 130,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:arnp",
+  "id": "fee:us-wa:arnp-application",
+  "name": "Application (per specialty)",
+  "notes": "RN license fees are separate.",
+  "per": "once",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-nursing-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 130,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:arnp",
+  "id": "fee:us-wa:arnp-renewal",
+  "name": "Renewal every two years (per specialty)",
+  "per": "period",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-nursing-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:cpss",
+  "id": "fee:us-wa:cpss-application",
+  "name": "Application and certification",
+  "per": "once",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-peer-rule"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:cpss",
+  "id": "fee:us-wa:cpss-renewal",
+  "name": "Renewal every two years",
+  "notes": "Due on the birthday; late penalty $50.",
+  "per": "period",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-peer-rule"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:cpss",
+  "id": "fee:us-wa:cpss-trainee",
+  "name": "Trainee certification",
+  "notes": "The rule sets no fee for trainees.",
+  "per": "once",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-peer-rule"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 170,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:licsw",
+  "id": "fee:us-wa:licsw-application",
+  "name": "Application and initial license",
+  "notes": "Plus the $16 HEAL-WA fee.",
+  "per": "once",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-counselor-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 35,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:licsw",
+  "id": "fee:us-wa:licsw-associate",
+  "name": "Associate application",
+  "notes": "Plus the $16 HEAL-WA fee; renewed for $25.",
+  "per": "once",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-counselor-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 70,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:licsw",
+  "id": "fee:us-wa:licsw-renewal",
+  "name": "Annual renewal",
+  "notes": "Plus the $16 HEAL-WA fee.",
+  "per": "year",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-counselor-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 290,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:lmft",
+  "id": "fee:us-wa:lmft-application",
+  "name": "Application and initial license",
+  "notes": "Plus the $16 HEAL-WA fee.",
+  "per": "once",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-counselor-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 65,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:lmft",
+  "id": "fee:us-wa:lmft-associate",
+  "name": "Associate application",
+  "notes": "Plus the $16 HEAL-WA fee; renewed for $50 plus $16.",
+  "per": "once",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-counselor-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 180,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:lmft",
+  "id": "fee:us-wa:lmft-renewal",
+  "name": "Annual renewal",
+  "notes": "Plus the $16 HEAL-WA fee.",
+  "per": "year",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-counselor-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:lmhc",
+  "id": "fee:us-wa:lmhc-application",
+  "name": "Application and initial license",
+  "notes": "$95 application plus $80 initial license, plus the $16 HEAL-WA fee.",
+  "per": "once",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-counselor-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 35,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:lmhc",
+  "id": "fee:us-wa:lmhc-associate",
+  "name": "Associate application",
+  "notes": "Plus the $16 UW HEAL-WA library fee; renewed for $25 plus $16.",
+  "per": "once",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-counselor-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:lmhc",
+  "id": "fee:us-wa:lmhc-renewal",
+  "name": "Annual renewal",
+  "notes": "Plus the $16 HEAL-WA fee.",
+  "per": "year",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-counselor-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 425,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:physician",
+  "id": "fee:us-wa:md-application",
+  "name": "Application",
+  "notes": "Plus $16 HEAL-WA and $70 physician health program surcharges.",
+  "per": "once",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-md-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 824,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:physician",
+  "id": "fee:us-wa:md-renewal",
+  "name": "Two-year renewal",
+  "notes": "Plus $32 HEAL-WA and $140 physician health program surcharges.",
+  "per": "period",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-md-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:pa",
+  "id": "fee:us-wa:pa-application",
+  "name": "Application",
+  "notes": "Plus $16 HEAL-WA and $70 physician health program surcharges.",
+  "per": "once",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-pa-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 247,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:pa",
+  "id": "fee:us-wa:pa-renewal",
+  "name": "Two-year renewal",
+  "notes": "Plus $32 HEAL-WA and $140 physician health program surcharges.",
+  "per": "period",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-pa-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:pharmacist",
+  "id": "fee:us-wa:pharm-original",
+  "name": "Original credential",
+  "per": "once",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-pharm-page"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 530,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:pharmacist",
+  "id": "fee:us-wa:pharm-renewal",
+  "name": "Renewal (two-year cycle)",
+  "per": "period",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-pharm-page"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 231,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:psychologist",
+  "id": "fee:us-wa:psy-application",
+  "name": "Application",
+  "notes": "Includes the $16 HEAL-WA fee.",
+  "per": "once",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-psy-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 311,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:psychologist",
+  "id": "fee:us-wa:psy-renewal",
+  "name": "Annual renewal",
+  "notes": "Includes the $16 HEAL-WA fee.",
+  "per": "year",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-psy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:sudp",
+  "id": "fee:us-wa:sudp-application",
+  "name": "Application and initial certification",
+  "notes": "Capped at $100 through June 30, 2027; the rule's uncapped amounts are $260 plus $295.",
+  "per": "once",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-sudp-faq"
+   },
+   {
+    "source": "source:us-wa:wa-sudp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wa:sudp",
+  "id": "fee:us-wa:sudp-renewal",
+  "name": "Annual renewal",
+  "notes": "Capped at $100 through June 30, 2027; $300 uncapped.",
+  "per": "year",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-sudp-faq"
+   },
+   {
+    "source": "source:us-wa:wa-sudp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

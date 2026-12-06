@@ -1,0 +1,66 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wa:doh",
+  "kind": "agency",
+  "name": "Washington State Department of Health (DOH)",
+  "notes": "Licenses counselors, social workers, MFTs, substance use disorder professionals, peer support specialists and psychologists; most licenses renew on the practitioner's birthday.",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-counselor-fees"
+   },
+   {
+    "source": "source:us-wa:wa-sudp-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://doh.wa.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wa:nursing-board",
+  "kind": "board",
+  "name": "Washington State Board of Nursing",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-nursing-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://nursing.wa.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wa:pqac",
+  "kind": "board",
+  "name": "Washington Pharmacy Quality Assurance Commission",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-pharm-page"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://doh.wa.gov/bs/node/7669"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wa:wmc",
+  "kind": "board",
+  "name": "Washington Medical Commission",
+  "notes": "Licenses physicians (MD) and physician assistants.",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-md-fees"
+   },
+   {
+    "source": "source:us-wa:wa-pa-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://wmc.wa.gov"
+ }
+]

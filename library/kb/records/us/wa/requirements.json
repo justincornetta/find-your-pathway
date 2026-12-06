@@ -1,0 +1,213 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wa:cpss-hours",
+  "kind": "supervised_hours",
+  "name": "1,000 hours of supervised peer support as a certified trainee",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-peer-page"
+   },
+   {
+    "source": "source:us-wa:wa-peer-rule"
+   }
+  ],
+  "summary": "Under an approved supervisor; qualifying pre-July 2025 peer counselor experience may count.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wa:cpss-training",
+  "kind": "training_program",
+  "name": "Complete the Health Care Authority's 80-hour peer specialist training, which includes the exams",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-peer-page"
+   }
+  ],
+  "summary": "Holders of the older 40-hour peer counselor training take the gap training.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wa:licsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised experience over at least two years, 1,000 of them direct client contact",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-18-225-090"
+   }
+  ],
+  "summary": "At least 100 supervision hours by a licensed mental health practitioner, 70 with a qualifying LICSW and 60 one-to-one.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wa:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised experience, 1,000 of them direct client contact and 500 with couples and families",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-lmft-page"
+   }
+  ],
+  "summary": "200 hours of supervision, 100 with an LMFT with five years of clinical experience.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wa:lmhc-exam",
+  "kind": "exam",
+  "name": "Pass an approved examination",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-18-225-090"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wa:lmhc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised postgraduate counseling (or 36 months full time), 1,200 of them direct",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-18-225-090"
+   },
+   {
+    "source": "source:us-wa:wa-lmhc-page"
+   }
+  ],
+  "summary": "Including 100 hours of immediate supervision; CACREP graduates are credited 500 hours and 50 supervision hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wa:md-training",
+  "kind": "position",
+  "name": "Two years of ACGME-accredited postgraduate training",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-md-training"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wa:pa-supervised",
+  "kind": "supervised_hours",
+  "name": "4,000 postgraduate hours under supervision, or 2,000 hours in the chosen specialty",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-pa-2041"
+   },
+   {
+    "source": "source:us-wa:wa-pa-wmc"
+   }
+  ],
+  "summary": "Then collaboration with a participating physician; a new specialty needs 2,000 supervised hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wa:pharm-intern",
+  "kind": "supervised_hours",
+  "name": "1,500 pharmacy internship hours",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-pharm-qual"
+   },
+   {
+    "source": "source:us-wa:wa-pharm-page"
+   }
+  ],
+  "summary": "Hours from an accredited school's program are accepted.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wa:psy-hours",
+  "kind": "supervised_hours",
+  "name": "3,300 hours of supervised experience: 300 practicum, a 1,500-hour internship and 1,500 more",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-psy-page"
+   },
+   {
+    "source": "source:us-wa:wa-psy-app"
+   }
+  ],
+  "summary": "The last 1,500 can be preinternship, extra internship or up to 1,500 postdoctoral hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wa:psy-juris",
+  "kind": "exam",
+  "name": "Pass the state jurisprudence exam",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-psy-app"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wa:sudp-education",
+  "kind": "coursework",
+  "name": "Associate degree in human services (or 90 quarter credits) with 45 quarter credits of substance use disorder coursework",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-sudp-page"
+   }
+  ],
+  "summary": "A registered apprenticeship is an alternative path.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wa:sudp-exam",
+  "kind": "exam",
+  "name": "Pass the NAADAC exam at National Certified Addiction Counselor Level I or higher",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-sudp-faq"
+   }
+  ],
+  "summary": "IC&RC ADC or AADC scores are also accepted, though that exam is not offered in Washington.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wa:sudp-hours",
+  "kind": "supervised_hours",
+  "name": "2,500 hours of supervised substance use disorder counseling with an associate degree",
+  "place": "place:us-wa",
+  "sources": [
+   {
+    "source": "source:us-wa:wa-sudp-page"
+   }
+  ],
+  "summary": "2,000 hours with a bachelor's degree, 1,500 with a master's or doctorate, 1,000 for certain licensed professionals.",
+  "type": "requirement"
+ }
+]
