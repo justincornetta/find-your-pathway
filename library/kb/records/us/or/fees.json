@@ -60,11 +60,14 @@
    {
     "locator": "333-333-4060",
     "source": "source:us-or:oar-333-333"
+   },
+   {
+    "source": "source:us-or:lucid-ops-fees-2026"
    }
   ],
   "stage": "initial_license",
   "type": "fee",
-  "waivedIf": "Reduced to $1,000 for veterans and people receiving SSI or food stamp benefits or enrolled in the Oregon Health Plan. The 2026 proposed rules would raise fees and end reduced fees."
+  "waivedIf": "Reduced to $1,000 for veterans and people receiving SSI or food stamp benefits or enrolled in the Oregon Health Plan. The 2026 proposal to raise fees and end reduced fees was shelved in September 2026."
  },
  {
   "amount": 150,

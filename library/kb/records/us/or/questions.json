@@ -1,31 +1,6 @@
 [
  {
   "about": [
-   "rule:us-or:oar-333-333-2026-proposed",
-   "fee:us-or:facilitator-annual"
-  ],
-  "askOf": "issuer:us-or:ops",
-  "checked": "2026-12-03",
-  "id": "question:us-or:final-2026-fees",
-  "name": "What will facilitator and business fees be after the 2026 rulemaking?",
-  "place": "place:us-or",
-  "psychedelic": true,
-  "sources": [
-   {
-    "source": "source:us-or:ops-2026-rac-message"
-   },
-   {
-    "source": "source:us-or:ops-rules-page"
-   }
-  ],
-  "status": "open",
-  "substances": [
-   "psilocybin"
-  ],
-  "type": "question"
- },
- {
-  "about": [
    "credential:us-or:marijuana-worker-permit"
   ],
   "askOf": "issuer:us-or:olcc",

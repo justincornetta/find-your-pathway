@@ -45,7 +45,7 @@
   "for": "credential:us-ny:crpa",
   "id": "fee:us-ny:crpa-application",
   "name": "Application",
-  "notes": "Upgrading from the provisional credential is $50. The renewal fee is not published.",
+  "notes": "Upgrading from the provisional credential is $50.",
   "per": "once",
   "place": "place:us-ny",
   "sources": [
@@ -72,6 +72,25 @@
    }
   ],
   "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 103,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ny:crpa",
+  "id": "fee:us-ny:crpa-renewal",
+  "name": "Renewal every three years",
+  "notes": "Paid by credit card; 28 approved continuing education hours. Applications filed within 45 days of expiry add a $25 late fee.",
+  "per": "period",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-crpa-renewal"
+   }
+  ],
+  "stage": "renewal",
   "type": "fee"
  },
  {

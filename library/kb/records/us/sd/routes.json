@@ -42,6 +42,12 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-sd:cpss",
+  "fees": [
+   "fee:us-sd:cpss-application",
+   "fee:us-sd:cpss-exam",
+   "fee:us-sd:cpss-certification",
+   "fee:us-sd:cpss-renewal"
+  ],
   "id": "route:us-sd:cpss",
   "kind": "original",
   "name": "Certified Peer Support Specialist",
@@ -52,7 +58,13 @@
     "source": "source:us-sd:sd-hb1029"
    },
    {
-    "source": "source:us-sd:sd-bapp-rules-2026"
+    "source": "source:us-sd:sd-bapp-cert-rule"
+   },
+   {
+    "source": "source:us-sd:sd-bapp-fee-rule"
+   },
+   {
+    "source": "source:us-sd:sd-bapp-ce-rule"
    }
   ],
   "steps": [
@@ -62,7 +74,15 @@
    },
    {
     "order": 2,
-    "requirement": "requirement:us-sd:cpss-requirements"
+    "requirement": "requirement:us-sd:cpss-education"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-sd:cpss-experience"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-sd:cpss-exam"
    }
   ],
   "type": "route"
@@ -108,6 +128,8 @@
   "credential": "credential:us-sd:lac",
   "fees": [
    "fee:us-sd:lac-application",
+   "fee:us-sd:lac-exam",
+   "fee:us-sd:lac-license",
    "fee:us-sd:lac-renewal"
   ],
   "id": "route:us-sd:lac",
@@ -117,13 +139,16 @@
   "role": "role:world:addiction-counselor",
   "sources": [
    {
-    "source": "source:us-sd:sd-bapp-fees"
+    "source": "source:us-sd:sd-bapp-fee-rule"
    },
    {
     "source": "source:us-sd:sd-bapp-renewal"
    },
    {
     "source": "source:us-sd:sd-lac-app"
+   },
+   {
+    "source": "source:us-sd:sd-bapp-ce-rule"
    }
   ],
   "steps": [
@@ -153,6 +178,9 @@
   "sources": [
    {
     "source": "source:us-sd:sd-mft-fees"
+   },
+   {
+    "source": "source:us-sd:sd-mft-hours"
    }
   ],
   "steps": [

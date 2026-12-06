@@ -1,6 +1,25 @@
 [
  {
   "checked": "2026-12-04",
+  "definition": "South Dakota's code of agency rules.",
+  "id": "term:us-sd:arsd",
+  "name": "ARSD",
+  "place": "place:us-sd",
+  "refs": [
+   "credential:us-sd:lmft",
+   "credential:us-sd:cpss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-sd:sd-mft-fees"
+   }
+  ],
+  "stands": "Administrative Rules of South Dakota",
+  "type": "term",
+  "url": "https://sdlegislature.gov/Rules/Administrative"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "South Dakota's addiction counseling and peer support board.",
   "id": "term:us-sd:bapp",
   "name": "BAPP",
@@ -11,7 +30,7 @@
   ],
   "sources": [
    {
-    "source": "source:us-sd:sd-bapp-fees"
+    "source": "source:us-sd:sd-bapp-fee-rule"
    }
   ],
   "stands": "Board of Addiction and Prevention Professionals",

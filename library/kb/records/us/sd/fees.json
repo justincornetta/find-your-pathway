@@ -36,6 +36,83 @@
   "type": "fee"
  },
  {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sd:cpss",
+  "id": "fee:us-sd:cpss-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-bapp-fee-rule"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sd:cpss",
+  "id": "fee:us-sd:cpss-certification",
+  "name": "Peer support certification",
+  "notes": "Trainee and supervisee recognition are $50 each.",
+  "per": "once",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-bapp-fee-rule"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sd:cpss",
+  "id": "fee:us-sd:cpss-exam",
+  "name": "Examination",
+  "per": "attempt",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-bapp-fee-rule"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sd:cpss",
+  "id": "fee:us-sd:cpss-renewal",
+  "name": "Biennial renewal",
+  "notes": "40 continuing education hours per cycle, 4 in ethics.",
+  "per": "period",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-bapp-fee-rule"
+   },
+   {
+    "source": "source:us-sd:sd-bapp-ce-rule"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 210,
   "audience": "everyone",
   "checked": "2026-12-04",
@@ -73,21 +150,57 @@
   "type": "fee"
  },
  {
-  "amount": 250,
+  "amount": 50,
   "audience": "everyone",
   "checked": "2026-12-04",
   "currency": "USD",
   "for": "credential:us-sd:lac",
   "id": "fee:us-sd:lac-application",
-  "name": "Application and examination",
+  "name": "Application",
   "per": "once",
   "place": "place:us-sd",
   "sources": [
    {
-    "source": "source:us-sd:sd-bapp-fees"
+    "source": "source:us-sd:sd-bapp-fee-rule"
    }
   ],
   "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sd:lac",
+  "id": "fee:us-sd:lac-exam",
+  "name": "Examination",
+  "per": "attempt",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-bapp-fee-rule"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sd:lac",
+  "id": "fee:us-sd:lac-license",
+  "name": "Addiction counselor licensure",
+  "per": "once",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-bapp-fee-rule"
+   }
+  ],
+  "stage": "initial_license",
   "type": "fee"
  },
  {
@@ -98,14 +211,18 @@
   "for": "credential:us-sd:lac",
   "id": "fee:us-sd:lac-renewal",
   "name": "Biennial renewal",
+  "notes": "40 continuing education hours per cycle, 4 in ethics.",
   "per": "period",
   "place": "place:us-sd",
   "sources": [
    {
-    "source": "source:us-sd:sd-bapp-fees"
+    "source": "source:us-sd:sd-bapp-fee-rule"
    },
    {
     "source": "source:us-sd:sd-bapp-renewal"
+   },
+   {
+    "source": "source:us-sd:sd-bapp-ce-rule"
    }
   ],
   "stage": "renewal",

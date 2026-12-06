@@ -1,6 +1,21 @@
 [
  {
   "checked": "2026-12-04",
+  "id": "issuer:us-sc:apsc",
+  "kind": "certifying_body",
+  "name": "Addiction Professionals of South Carolina, Peer Support Specialist Certification Commission",
+  "notes": "Issues and renews the CPSS and CPRS; members pay lower certification fees.",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-apsc-manual"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.addictionprofessionalsofsouthcarolina.org"
+ },
+ {
+  "checked": "2026-12-04",
   "id": "issuer:us-sc:bhdd",
   "kind": "agency",
   "name": "South Carolina Department of Behavioral Health and Developmental Disabilities",

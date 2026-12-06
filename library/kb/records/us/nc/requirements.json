@@ -119,10 +119,13 @@
   "place": "place:us-nc",
   "sources": [
    {
+    "source": "source:us-nc:nc-juris-board"
+   },
+   {
     "source": "source:us-nc:nc-lcmhc-pathways"
    }
   ],
-  "summary": "Taken within six months before applying for the full license.",
+  "summary": "Online, open book and no-fail; taken within six months before applying, and again for each renewal. It counts as five ethics hours.",
   "type": "requirement"
  },
  {

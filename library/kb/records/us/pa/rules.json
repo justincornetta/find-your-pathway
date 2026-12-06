@@ -31,13 +31,16 @@
  },
  {
   "checked": "2026-12-04",
-  "citation": "Pennsylvania House bill (2025-2026 session), referred to Health May 12, 2025",
+  "citation": "Pa. House Bill 1439 (Printer's No. 1678), 2025-2026 session",
   "id": "rule:us-pa:psilocybin-trigger-bill",
   "kind": "statute",
   "name": "Bill to schedule FDA-approved crystalline polymorph psilocybin to match federal law",
   "place": "place:us-pa",
   "psychedelic": true,
   "sources": [
+   {
+    "source": "source:us-pa:pa-hb1439"
+   },
    {
     "source": "source:us-pa:pa-psilocybin-trigger-bill"
    },
@@ -50,6 +53,26 @@
    "psilocybin"
   ],
   "summary": "Introduced May 12, 2025 by Rep. Jennifer O'Mara and referred to the House Health Committee. If the FDA approves a crystalline polymorph psilocybin medicine and the DEA reschedules it, Pennsylvania would schedule it the same way through a Pennsylvania Bulletin notice. Earlier psilocybin research bills (House Bill 1959 of 2021 and its successors) died in committee.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Pa. Senate Bill 1149, 2025-2026 session",
+  "id": "rule:us-pa:sb1149-veterans-psilocybin",
+  "kind": "statute",
+  "name": "Senate Bill 1149: synthetic psilocybin treatment for veterans",
+  "place": "place:us-pa",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-pa:pa-sb1149"
+   }
+  ],
+  "status": "proposed",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Introduced January 23, 2026 by Sen. Tracy Pennycuick and referred to the Senate Judiciary Committee; it concerns synthetic psilocybin for veterans.",
   "type": "rule"
  }
 ]

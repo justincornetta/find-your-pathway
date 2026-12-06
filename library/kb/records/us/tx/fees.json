@@ -279,19 +279,63 @@
   "type": "fee"
  },
  {
-  "amount": 537,
+  "amount": 535,
   "audience": "everyone",
   "checked": "2026-12-04",
   "currency": "USD",
   "for": "credential:us-tx:pa",
   "id": "fee:us-tx:pa-renewal",
   "name": "Subsequent biennial registration",
-  "notes": "From the 2024 rule text; current totals add statutory fees.",
+  "notes": "Agency fee; with statutory and processing fees the total is $565.48.",
   "per": "period",
   "place": "place:us-tx",
   "sources": [
    {
+    "source": "source:us-tx:tx-pa-renewal"
+   },
+   {
     "source": "source:us-tx:tx-pa-reg"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:peer-specialist",
+  "id": "fee:us-tx:peer-application",
+  "name": "Certification application",
+  "notes": "Covers both the six-month initial and the full certification.",
+  "per": "once",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-tcb-cert"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:peer-specialist",
+  "id": "fee:us-tx:peer-renewal",
+  "name": "Recertification every two years",
+  "notes": "20 training hours every two years; late fees are extra.",
+  "per": "period",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-tcb-renewal"
+   },
+   {
+    "source": "source:us-tx:tx-peer-renewal"
    }
   ],
   "stage": "renewal",
@@ -305,7 +349,6 @@
   "for": "credential:us-tx:pharmacist",
   "id": "fee:us-tx:pharm-exam",
   "name": "License by examination application",
-  "notes": "The initial license fee is prorated.",
   "per": "once",
   "place": "place:us-tx",
   "sources": [
@@ -317,19 +360,44 @@
   "type": "fee"
  },
  {
-  "amount": 316,
+  "amount": 399,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:pharmacist",
+  "id": "fee:us-tx:pharm-initial",
+  "name": "Initial license (two-year registration)",
+  "notes": "Prorated to the assigned expiration date; effective September 1, 2025.",
+  "per": "once",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-pharm-2025"
+   },
+   {
+    "source": "source:us-tx:tx-pharm-adopted"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 396,
   "audience": "everyone",
   "checked": "2026-12-04",
   "currency": "USD",
   "for": "credential:us-tx:pharmacist",
   "id": "fee:us-tx:pharm-renewal",
   "name": "Biennial renewal (base)",
-  "notes": "Plus Texas.gov, peer assistance and patient protection fees.",
+  "notes": "Effective September 1, 2025; Texas.gov, peer assistance and patient protection fees are added.",
   "per": "period",
   "place": "place:us-tx",
   "sources": [
    {
-    "source": "source:us-tx:tx-pharm-fees"
+    "source": "source:us-tx:tx-pharm-2025"
+   },
+   {
+    "source": "source:us-tx:tx-pharm-adopted"
    }
   ],
   "stage": "renewal",

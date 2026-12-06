@@ -351,6 +351,12 @@
    },
    {
     "source": "source:us-tn:tn-psy-app"
+   },
+   {
+    "source": "source:us-tn:tn-psy-qual"
+   },
+   {
+    "source": "source:us-tn:tn-psy-hsp"
    }
   ],
   "steps": [
@@ -364,6 +370,10 @@
    },
    {
     "order": 3,
+    "requirement": "requirement:us-tn:psy-hsp-experience"
+   },
+   {
+    "order": 4,
     "requirement": "requirement:us-tn:psy-ethics"
    }
   ],

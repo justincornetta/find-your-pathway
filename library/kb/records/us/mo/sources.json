@@ -209,6 +209,28 @@
   "url": "https://missouricb.com/wp-content/uploads/2025/02/CRADC-February-2025.pdf"
  },
  {
+  "id": "source:us-mo:mo-mcb-fall-renewal",
+  "kind": "fee_schedule",
+  "name": "Missouri Credentialing Board: Fall renewal (2026 cycle)",
+  "place": "place:us-mo",
+  "publisher": "Missouri Credentialing Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://missouricb.com/fall-renewal/"
+ },
+ {
+  "id": "source:us-mo:mo-pa-instructions",
+  "kind": "form",
+  "name": "Healing Arts Board: Instructions for physician assistant application (form 375-0453)",
+  "place": "place:us-mo",
+  "publisher": "Missouri State Board of Registration for the Healing Arts",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://pr.mo.gov/boards/healingarts/375-0453.pdf"
+ },
+ {
   "id": "source:us-mo:mo-psilocybin-summary",
   "kind": "agency_page",
   "name": "RecordingLaw: Missouri psilocybin mushroom laws",
@@ -229,5 +251,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://pr.mo.gov/boards/psychology/instruction_letter.pdf"
+ },
+ {
+  "id": "source:us-mo:mo-renewal-dates",
+  "kind": "regulation",
+  "name": "20 CSR 2231-2.010, Designation of license renewal dates",
+  "place": "place:us-mo",
+  "publisher": "Missouri Secretary of State",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.sos.mo.gov/adrules/csr/current/20csr/20c2231-2.pdf"
  }
 ]

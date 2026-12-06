@@ -344,6 +344,9 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-la:pss",
+  "fees": [
+   "fee:us-la:pss-training"
+  ],
   "id": "route:us-la:pss",
   "kind": "original",
   "name": "Peer Support Specialist (PSS)",
@@ -358,6 +361,9 @@
    },
    {
     "source": "source:us-la:la-sb426-digest"
+   },
+   {
+    "source": "source:us-la:la-pss-training-app"
    }
   ],
   "steps": [

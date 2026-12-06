@@ -38,6 +38,81 @@
   "type": "fee"
  },
  {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:cpss",
+  "id": "fee:us-sc:cpss-cert-member",
+  "name": "Certification fee (Addiction Professionals of South Carolina member)",
+  "notes": "The manual's fee table prints two columns; the lower figures are the member rates, since the manual says membership reduces certification fees.",
+  "per": "once",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-apsc-manual"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:cpss",
+  "id": "fee:us-sc:cpss-cert-nonmember",
+  "name": "Certification fee (nonmember)",
+  "per": "once",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-apsc-manual"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 45,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:cpss",
+  "id": "fee:us-sc:cpss-recert-member",
+  "name": "Recertification every two years (member)",
+  "notes": "40 continuing education hours every two years, 12 in ethics and at least 24 attended live; late fee $50 within 90 days after expiry.",
+  "per": "period",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-apsc-manual"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:cpss",
+  "id": "fee:us-sc:cpss-recert-nonmember",
+  "name": "Recertification every two years (nonmember)",
+  "notes": "Late fee $50.",
+  "per": "period",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-apsc-manual"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 300,
   "audience": "everyone",
   "checked": "2026-12-04",

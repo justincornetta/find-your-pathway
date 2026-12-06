@@ -44,13 +44,13 @@
   "currency": "USD",
   "for": "credential:us-ri:cprs",
   "id": "fee:us-ri:cprs-application",
-  "name": "Application (includes exam)",
-  "notes": "From the Copeland Center's state survey; the board's own fee page was not reachable.",
+  "name": "Certification fee (includes exam)",
+  "notes": "Half is refunded if the application is denied or cancelled before the exam.",
   "per": "once",
   "place": "place:us-ri",
   "sources": [
    {
-    "source": "source:us-ri:ri-peer-copeland"
+    "source": "source:us-ri:ri-cprs-app"
    }
   ],
   "stage": "application",
@@ -63,12 +63,13 @@
   "currency": "USD",
   "for": "credential:us-ri:cprs",
   "id": "fee:us-ri:cprs-recert",
-  "name": "Recertification",
+  "name": "Recertification (every two years)",
+  "notes": "20 continuing education hours, 6 in ethics; a lapsed credential adds $100.",
   "per": "period",
   "place": "place:us-ri",
   "sources": [
    {
-    "source": "source:us-ri:ri-peer-copeland"
+    "source": "source:us-ri:ri-recert-fees"
    }
   ],
   "stage": "renewal",

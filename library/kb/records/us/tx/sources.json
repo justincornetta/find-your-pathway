@@ -154,6 +154,17 @@
   "url": "https://regulations.justia.com/states/texas/title-22/part-9/chapter-175/section-175-2/"
  },
  {
+  "id": "source:us-tx:tx-pa-renewal",
+  "kind": "agency_page",
+  "name": "Texas Medical Board: Physician assistant registration renewal",
+  "place": "place:us-tx",
+  "publisher": "Texas Physician Assistant Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.tmb.state.tx.us/page/renewal-physician-assistant"
+ },
+ {
   "id": "source:us-tx:tx-paa",
   "kind": "regulation",
   "name": "22 Tex. Admin. Code § 222.5, Prescriptive authority agreement",
@@ -196,6 +207,28 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://regulations.justia.com/states/texas/title-1/part-15/chapter-354/subchapter-n/division-6/section-354-3205"
+ },
+ {
+  "id": "source:us-tx:tx-pharm-2025",
+  "kind": "register_notice",
+  "name": "22 Tex. Admin. Code § 295.5, Pharmacist license or renewal fees, as proposed July 4, 2025 (Texas Register)",
+  "place": "place:us-tx",
+  "publisher": "Texas Secretary of State",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.sos.texas.gov/texreg/archive/July42025/Proposed%20Rules/22.EXAMINING%20BOARDS.html"
+ },
+ {
+  "id": "source:us-tx:tx-pharm-adopted",
+  "kind": "agency_page",
+  "name": "Texas State Board of Pharmacy: Recent adopted rule changes (§295.5 effective September 1, 2025)",
+  "place": "place:us-tx",
+  "publisher": "Texas State Board of Pharmacy",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.pharmacy.texas.gov/Rules_Recent_Adopted_Changes.asp"
  },
  {
   "id": "source:us-tx:tx-pharm-exam",
@@ -262,6 +295,28 @@
   "tier": "primary",
   "type": "source",
   "url": "https://gov.texas.gov/news/post/governor-abbott-signs-ibogaine-treatment-research-law-at-texas-capitol"
+ },
+ {
+  "id": "source:us-tx:tx-tcb-cert",
+  "kind": "fee_schedule",
+  "name": "Texas Certification Board: Certification applications (peer specialist fees)",
+  "place": "place:us-tx",
+  "publisher": "Texas Certification Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.tcbap.org/page/certification"
+ },
+ {
+  "id": "source:us-tx:tx-tcb-renewal",
+  "kind": "fee_schedule",
+  "name": "Texas Certification Board: Certification renewal",
+  "place": "place:us-tx",
+  "publisher": "Texas Certification Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.tcbap.org/page/45"
  },
  {
   "id": "source:us-tx:tx-tmb-faq",

@@ -178,5 +178,22 @@
   ],
   "summary": "$100.",
   "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tn:psy-hsp-experience",
+  "kind": "supervised_hours",
+  "name": "For the Health Service Provider designation: a 1,900-hour internship and one postdoctoral year",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-psy-qual"
+   },
+   {
+    "source": "source:us-tn:tn-psy-hsp"
+   }
+  ],
+  "summary": "The internship lasts at least one calendar year at a health services site in an organized training program; the postdoctoral year is supervised by a psychologist with the designation.",
+  "type": "requirement"
  }
 ]

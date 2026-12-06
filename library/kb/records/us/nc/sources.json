@@ -11,6 +11,28 @@
   "url": "https://pss.unc.edu/certification"
  },
  {
+  "id": "source:us-nc:nc-juris-board",
+  "kind": "agency_page",
+  "name": "NCBLCMHC: Jurisprudence exam",
+  "place": "place:us-nc",
+  "publisher": "North Carolina Board of Licensed Clinical Mental Health Counselors",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ncblcmhc.org/Licensure/Applying/Jurisprudence"
+ },
+ {
+  "id": "source:us-nc:nc-juris-provider",
+  "kind": "fee_schedule",
+  "name": "ContinuingEdCourses.Net: North Carolina LCMHC Jurisprudence Exam",
+  "place": "place:us-nc",
+  "publisher": "ContinuingEdCourses.Net",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://continuingedcourses.net/course/north-carolina-lcmhc-jurisprudence-exam/"
+ },
+ {
   "id": "source:us-nc:nc-lcas-fees",
   "kind": "fee_schedule",
   "name": "Wake Tech: North Carolina Addictions Specialist Professional Practice Board fee schedule",

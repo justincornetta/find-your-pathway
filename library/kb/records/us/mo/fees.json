@@ -72,6 +72,25 @@
   "type": "fee"
  },
  {
+  "amount": 209,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:cradc",
+  "id": "fee:us-mo:cradc-renewal",
+  "name": "Renewal every two years",
+  "notes": "Standard fee for one credential when filed by September 30 in the fall cycle; filing in October adds a processing fee.",
+  "per": "period",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-mcb-fall-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 440,
   "audience": "everyone",
   "checked": "2026-12-04",
@@ -79,7 +98,7 @@
   "for": "credential:us-mo:cradc",
   "id": "fee:us-mo:cradc-total",
   "name": "Total CRADC fee, new applicant",
-  "notes": "Upgrading from MAADC I or II is $357.50 and from the CADC $137.50. Renewal fees are posted only during open renewal cycles.",
+  "notes": "Upgrading from MAADC I or II is $357.50 and from the CADC $137.50.",
   "per": "once",
   "place": "place:us-mo",
   "sources": [
@@ -280,8 +299,9 @@
   "currency": "USD",
   "for": "credential:us-mo:physician",
   "id": "fee:us-mo:md-renewal",
-  "name": "Renewal",
-  "per": "period",
+  "name": "Annual renewal",
+  "notes": "Due by January 31.",
+  "per": "year",
   "place": "place:us-mo",
   "sources": [
    {
@@ -317,12 +337,16 @@
   "currency": "USD",
   "for": "credential:us-mo:pa",
   "id": "fee:us-mo:pa-renewal",
-  "name": "Renewal",
-  "per": "period",
+  "name": "Annual renewal",
+  "notes": "All physician assistant licenses expire January 31.",
+  "per": "year",
   "place": "place:us-mo",
   "sources": [
    {
     "source": "source:us-mo:mo-2150-7"
+   },
+   {
+    "source": "source:us-mo:mo-pa-instructions"
    }
   ],
   "stage": "renewal",

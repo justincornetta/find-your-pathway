@@ -71,7 +71,8 @@
   "checked": "2026-12-04",
   "credential": "credential:us-mo:cradc",
   "fees": [
-   "fee:us-mo:cradc-total"
+   "fee:us-mo:cradc-total",
+   "fee:us-mo:cradc-renewal"
   ],
   "id": "route:us-mo:cradc",
   "kind": "original",
@@ -81,6 +82,9 @@
   "sources": [
    {
     "source": "source:us-mo:mo-mcb-cradc"
+   },
+   {
+    "source": "source:us-mo:mo-mcb-fall-renewal"
    }
   ],
   "steps": [
@@ -228,6 +232,12 @@
   "sources": [
    {
     "source": "source:us-mo:mo-2150-7"
+   },
+   {
+    "source": "source:us-mo:mo-pa-instructions"
+   },
+   {
+    "source": "source:us-mo:mo-renewal-dates"
    }
   ],
   "steps": [
@@ -290,6 +300,9 @@
   "sources": [
    {
     "source": "source:us-mo:mo-2150-2"
+   },
+   {
+    "source": "source:us-mo:mo-renewal-dates"
    }
   ],
   "steps": [

@@ -42,7 +42,11 @@
   "checked": "2026-12-04",
   "credential": "credential:us-sc:cpss",
   "fees": [
-   "fee:us-sc:cpss-training"
+   "fee:us-sc:cpss-training",
+   "fee:us-sc:cpss-cert-member",
+   "fee:us-sc:cpss-cert-nonmember",
+   "fee:us-sc:cpss-recert-member",
+   "fee:us-sc:cpss-recert-nonmember"
   ],
   "id": "route:us-sc:cpss",
   "kind": "original",
@@ -55,6 +59,9 @@
    },
    {
     "source": "source:us-sc:sc-cpss-copeland"
+   },
+   {
+    "source": "source:us-sc:sc-apsc-manual"
    }
   ],
   "steps": [
@@ -352,6 +359,9 @@
    },
    {
     "source": "source:us-sc:sc-fees-ch10"
+   },
+   {
+    "source": "source:us-sc:sc-psy-regs"
    }
   ],
   "steps": [
@@ -365,6 +375,10 @@
    },
    {
     "order": 3,
+    "requirement": "requirement:us-sc:psy-supervised"
+   },
+   {
+    "order": 4,
     "requirement": "requirement:us-sc:psy-oral"
    }
   ],

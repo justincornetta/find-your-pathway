@@ -290,7 +290,7 @@
   "for": "credential:us-tn:pa",
   "id": "fee:us-tn:pa-application",
   "name": "Application total (application, initial license and regulatory fee)",
-  "notes": "The board held a 2025 hearing on raising this to $435 in total; the published rule still shows $335.",
+  "notes": "$75 application, $250 initial license and $10 regulatory fee. A 2025 proposal to raise these was heard but not adopted; the rule was last amended in 2016.",
   "per": "once",
   "place": "place:us-tn",
   "sources": [
@@ -312,7 +312,7 @@
   "for": "credential:us-tn:pa",
   "id": "fee:us-tn:pa-renewal",
   "name": "Biennial renewal",
-  "notes": "A $275 renewal was proposed in 2025.",
+  "notes": "Unchanged by the 2025 proposal, which did not take effect.",
   "per": "period",
   "place": "place:us-tn",
   "sources": [

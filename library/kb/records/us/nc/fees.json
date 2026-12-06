@@ -132,6 +132,28 @@
   "type": "fee"
  },
  {
+  "amount": 54,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nc:lcmhc",
+  "id": "fee:us-nc:lcmhc-juris",
+  "name": "Jurisprudence exam (provider price)",
+  "notes": "Paid to ContinuingEdCourses.Net, the board's exclusive provider; required again at each renewal.",
+  "per": "attempt",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-juris-provider"
+   },
+   {
+    "source": "source:us-nc:nc-juris-board"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
   "amount": 200,
   "audience": "everyone",
   "checked": "2026-12-04",

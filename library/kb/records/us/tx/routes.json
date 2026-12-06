@@ -211,6 +211,9 @@
    },
    {
     "source": "source:us-tx:tx-pa-app"
+   },
+   {
+    "source": "source:us-tx:tx-pa-renewal"
    }
   ],
   "steps": [
@@ -228,6 +231,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-tx:peer-specialist",
+  "fees": [
+   "fee:us-tx:peer-application",
+   "fee:us-tx:peer-renewal"
+  ],
   "id": "route:us-tx:peer-specialist",
   "kind": "original",
   "name": "Certified Peer Specialist (mental health or recovery support)",
@@ -245,6 +252,12 @@
    },
    {
     "source": "source:us-tx:tx-rsps-app"
+   },
+   {
+    "source": "source:us-tx:tx-tcb-cert"
+   },
+   {
+    "source": "source:us-tx:tx-tcb-renewal"
    }
   ],
   "steps": [
@@ -268,6 +281,7 @@
   "credential": "credential:us-tx:pharmacist",
   "fees": [
    "fee:us-tx:pharm-exam",
+   "fee:us-tx:pharm-initial",
    "fee:us-tx:pharm-renewal"
   ],
   "id": "route:us-tx:pharmacist",
@@ -281,6 +295,12 @@
    },
    {
     "source": "source:us-tx:tx-pharm-exam"
+   },
+   {
+    "source": "source:us-tx:tx-pharm-2025"
+   },
+   {
+    "source": "source:us-tx:tx-pharm-adopted"
    }
   ],
   "steps": [

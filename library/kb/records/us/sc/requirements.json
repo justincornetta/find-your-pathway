@@ -95,15 +95,35 @@
  {
   "checked": "2026-12-04",
   "id": "requirement:us-sc:psy-oral",
-  "kind": "other",
-  "name": "Supervised experience and the board's remaining exams",
+  "kind": "exam",
+  "name": "Pass an oral examination before the board",
   "place": "place:us-sc",
   "sources": [
    {
     "source": "source:us-sc:sc-psy-licensure"
+   },
+   {
+    "source": "source:us-sc:sc-psy-regs"
    }
   ],
-  "summary": "The board sets a passing scaled score of 500 on the EPPP.",
+  "summary": "Covers scope of practice, professional ethics and jurisprudence; taken after the EPPP, which needs a scaled score of 500. A failed oral exam can be retaken after six months.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sc:psy-supervised",
+  "kind": "supervised_hours",
+  "name": "Two years and 3,000 hours of supervised experience, at least one year postdoctoral",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-psy-licensure"
+   },
+   {
+    "source": "source:us-sc:sc-psy-regs"
+   }
+  ],
+  "summary": "The predoctoral internship can count as one year; postdoctoral supervision is at least one hour a week face to face.",
   "type": "requirement"
  }
 ]

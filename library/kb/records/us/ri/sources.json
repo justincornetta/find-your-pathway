@@ -33,6 +33,17 @@
   "url": "https://recoveryfriendly.ri.gov/recovery-resources/rhode-island-peer-recovery-association-certified-peer-recovery-specialists-cprs"
  },
  {
+  "id": "source:us-ri:ri-cprs-app",
+  "kind": "form",
+  "name": "RICB CPRS Application (revised October 2025)",
+  "place": "place:us-ri",
+  "publisher": "Rhode Island Certification Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ricertboard.org/sites/default/files/2025-10/RICB_CPRS_App_Oct%202025.pdf"
+ },
+ {
   "id": "source:us-ri:ri-fees",
   "kind": "fee_schedule",
   "name": "216-RICR-10-05-2, Fee Structure for Licensing, Laboratory and Administrative Services Provided by the Department of Health",
@@ -229,6 +240,17 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.law.cornell.edu/regulations/rhode-island/216-RICR-40-05-15.7"
+ },
+ {
+  "id": "source:us-ri:ri-recert-fees",
+  "kind": "fee_schedule",
+  "name": "RICB: Recertification requirements and fees",
+  "place": "place:us-ri",
+  "publisher": "Rhode Island Certification Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ricertboard.org/recertification-requirements-fees"
  },
  {
   "id": "source:us-ri:ri-sw-app",

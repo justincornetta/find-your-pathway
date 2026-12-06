@@ -82,6 +82,7 @@
   "credential": "credential:us-nc:lcmhc",
   "fees": [
    "fee:us-nc:lcmhc-application",
+   "fee:us-nc:lcmhc-juris",
    "fee:us-nc:lcmhc-renewal"
   ],
   "id": "route:us-nc:lcmhc",

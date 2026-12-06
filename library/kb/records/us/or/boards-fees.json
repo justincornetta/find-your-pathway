@@ -292,15 +292,15 @@
   "for": "credential:us-or:np",
   "id": "fee:us-or:np-initial",
   "name": "Initial NP license",
-  "notes": "From the Board's October 2025 fee rulemaking; its July 2026 filing shows the companion RN renewal ($245) as current rule text. Prescriptive authority application $75.",
+  "notes": "Current text of OAR 851-002-0020 in the Board's August 2026 packet, in effect from January 1, 2026; the August 2026 rulemaking left nurse practitioner fees unchanged. Prescriptive authority application $75.",
   "per": "once",
   "place": "place:us-or",
   "sources": [
    {
-    "source": "source:us-or:or-np-fees"
+    "source": "source:us-or:or-osbn-aug2026"
    },
    {
-    "source": "source:us-or:or-np-fees-2026"
+    "source": "source:us-or:or-np-fees"
    }
   ],
   "stage": "initial_license",
@@ -318,6 +318,9 @@
   "per": "period",
   "place": "place:us-or",
   "sources": [
+   {
+    "source": "source:us-or:or-osbn-aug2026"
+   },
    {
     "source": "source:us-or:or-np-fees"
    }

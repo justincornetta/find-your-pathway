@@ -15,16 +15,44 @@
  },
  {
   "checked": "2026-12-04",
-  "id": "requirement:us-sd:cpss-requirements",
-  "kind": "other",
-  "name": "Meet the board's education, work experience, supervision and exam requirements for certified peer support specialists",
+  "id": "requirement:us-sd:cpss-education",
+  "kind": "training_program",
+  "name": "High school diploma and 36 hours of approved peer recovery training",
   "place": "place:us-sd",
   "sources": [
    {
-    "source": "source:us-sd:sd-bapp-rules-2026"
+    "source": "source:us-sd:sd-bapp-cert-rule"
    }
   ],
-  "summary": "Set by the 2026 rules package; candidates may first hold peer support specialist trainee or supervisee recognition.",
+  "summary": "10 hours advocacy, 10 hours mentoring and education, 16 hours ethical responsibility, from a board-approved program (ARSD 20:80:15:12).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sd:cpss-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Peer Recovery exam or the NCC AP peer recovery support specialist exam",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-bapp-cert-rule"
+   }
+  ],
+  "summary": "The applicant also attests to at least one year of continuous recovery.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sd:cpss-experience",
+  "kind": "experience_hours",
+  "name": "500 hours of work experience, 25 of them supervised under a board-approved plan",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-bapp-cert-rule"
+   }
+  ],
+  "summary": "Hours before the plan of supervision is approved do not count (ARSD 20:80:16).",
   "type": "requirement"
  },
  {
@@ -80,10 +108,10 @@
   "place": "place:us-sd",
   "sources": [
    {
-    "source": "source:us-sd:sd-mft-fees"
+    "source": "source:us-sd:sd-mft-hours"
    }
   ],
-  "summary": "",
+  "summary": "At least 1,600 hours of direct client contact (no more than 1,000 by electronic means) and 100 hours of supervision, under ARSD 20:71:05:02.",
   "type": "requirement"
  },
  {

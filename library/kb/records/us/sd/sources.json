@@ -1,5 +1,38 @@
 [
  {
+  "id": "source:us-sd:sd-bapp-ce-rule",
+  "kind": "regulation",
+  "name": "ARSD 20:80:19, Continuing education (addiction and prevention professionals)",
+  "place": "place:us-sd",
+  "publisher": "South Dakota Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://sdlegislature.gov/api/Rules/Rule/20:80:19.html?all=true"
+ },
+ {
+  "id": "source:us-sd:sd-bapp-cert-rule",
+  "kind": "regulation",
+  "name": "ARSD 20:80:13, 20:80:15, 20:80:16 and 20:80:17, Certification, education, experience and examination requirements (effective October 11, 2026)",
+  "place": "place:us-sd",
+  "publisher": "South Dakota Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://sdlegislature.gov/api/Rules/Rule/20:80:13.html?all=true"
+ },
+ {
+  "id": "source:us-sd:sd-bapp-fee-rule",
+  "kind": "fee_schedule",
+  "name": "ARSD 20:80:14:02, Fee schedule (addiction and prevention professionals, effective October 11, 2026)",
+  "place": "place:us-sd",
+  "publisher": "South Dakota Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://sdlegislature.gov/api/Rules/Rule/20:80:14.html?all=true"
+ },
+ {
   "id": "source:us-sd:sd-bapp-fees",
   "kind": "fee_schedule",
   "name": "South Dakota Board of Addiction and Prevention Professionals: Fee schedule",
@@ -141,6 +174,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://sdlegislature.gov/api/Rules/Rule/20:71:04.html?all=true"
+ },
+ {
+  "id": "source:us-sd:sd-mft-hours",
+  "kind": "regulation",
+  "name": "ARSD 20:71:05:02 as adopted October 14, 2020 (marriage and family therapist supervised experience)",
+  "place": "place:us-sd",
+  "publisher": "South Dakota Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://rules.sd.gov/Uploads/718_AdoptedRules.pdf"
  },
  {
   "id": "source:us-sd:sd-pa-fees",

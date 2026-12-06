@@ -44,6 +44,17 @@
   "url": "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/nursing/certified-registered-nurse-practitioner-licensure-snapshot.html"
  },
  {
+  "id": "source:us-pa:pa-hb1439",
+  "kind": "statute",
+  "name": "Pennsylvania General Assembly: House Bill 1439 of 2025 (Printer's No. 1678)",
+  "place": "place:us-pa",
+  "publisher": "Pennsylvania General Assembly",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.palegis.us/legislation/bills/2025/hb1439"
+ },
+ {
   "id": "source:us-pa:pa-lcsw-reg",
   "kind": "regulation",
   "name": "49 Pa. Code § 47.12c, Licensed clinical social worker",
@@ -251,6 +262,28 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/psychology/psychologist-licensure-snapshot.html"
+ },
+ {
+  "id": "source:us-pa:pa-sb1149",
+  "kind": "statute",
+  "name": "Pennsylvania General Assembly: Senate Bill 1149 of 2025-2026 (synthetic psilocybin for veterans)",
+  "place": "place:us-pa",
+  "publisher": "Pennsylvania General Assembly",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.palegis.us/legislation/bills/2025/sb1149"
+ },
+ {
+  "id": "source:us-pa:pa-sb25",
+  "kind": "statute",
+  "name": "Pennsylvania General Assembly: Senate Bill 25 of 2025-2026 (Professional Nursing Law modernization)",
+  "place": "place:us-pa",
+  "publisher": "Pennsylvania General Assembly",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.palegis.us/legislation/bills/2025/sb25"
  },
  {
   "id": "source:us-pa:pa-sw-fees",

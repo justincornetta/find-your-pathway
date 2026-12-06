@@ -360,6 +360,28 @@
   "type": "fee"
  },
  {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-la:pss",
+  "id": "fee:us-la:pss-training",
+  "name": "Training registration (76-hour course)",
+  "notes": "Paid by the employing agency when it sponsors a peer for the Office of Behavioral Health training. Act 767 lets ADRA charge peer support specialists an application fee of $50 to $300, an exam fee of $100 to $300 and a renewal fee of $100 to $300; ADRA has not yet set those amounts.",
+  "per": "once",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-pss-training-app"
+   },
+   {
+    "source": "source:us-la:la-act-767-digest"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
   "amount": 200,
   "audience": "everyone",
   "checked": "2026-12-04",

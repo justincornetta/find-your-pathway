@@ -43,7 +43,8 @@
   "credential": "credential:us-ny:crpa",
   "fees": [
    "fee:us-ny:crpa-application",
-   "fee:us-ny:crpa-exam"
+   "fee:us-ny:crpa-exam",
+   "fee:us-ny:crpa-renewal"
   ],
   "id": "route:us-ny:crpa",
   "kind": "original",
@@ -56,6 +57,9 @@
    },
    {
     "source": "source:us-ny:ny-crpa-summary"
+   },
+   {
+    "source": "source:us-ny:ny-crpa-renewal"
    }
   ],
   "steps": [
