@@ -1,0 +1,179 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ok:aprn-rx",
+  "kind": "position",
+  "name": "Supervised prescriptive authority, then independent authority after 6,240 clinical practice hours",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-hb2298"
+   },
+   {
+    "source": "source:us-ok:ok-hb2298-faq"
+   }
+  ],
+  "summary": "Independent prescriptive authority (House Bill 2298, 2025) needs a separate application.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ok:ladc-degree",
+  "kind": "degree",
+  "name": "Master's degree in alcohol and substance abuse counseling or another recognized clinical counseling field",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-ladc-req"
+   }
+  ],
+  "summary": "Including a supervised practicum or internship.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ok:ladc-exam",
+  "kind": "exam",
+  "name": "Pass the board's written and oral examinations",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-ladc-req"
+   },
+   {
+    "source": "source:us-ok:ok-ladc-fees"
+   }
+  ],
+  "summary": "The exam fee is set by the exam provider.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ok:ladc-hours",
+  "kind": "supervised_hours",
+  "name": "One year (2,000 hours) of full-time work experience, 1,000 hours of it direct client contact",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-ladc-req"
+   }
+  ],
+  "summary": "At least 500 hours in alcohol and drug counseling; licensed mental health professionals have a separate route.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ok:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "4,000 hours over two years of supervised clinical social work, 3,000 of them direct client contact",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-lcsw-req"
+   }
+  ],
+  "summary": "Including at least 100 hours of face-to-face supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ok:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "Two years of post-degree supervised MFT work with at least 1,000 hours of direct client contact",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-mft-aamft"
+   }
+  ],
+  "summary": "At least 250 of the client hours with families, couples or groups.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ok:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised experience, including 1,000 hours of direct client counseling",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-lpc-guide"
+   },
+   {
+    "source": "source:us-ok:ok-lpc-supervision"
+   }
+  ],
+  "summary": "Over at least two years, completed within 60 months of the first approved supervision agreement.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ok:lpc-olere",
+  "kind": "exam",
+  "name": "Pass the Oklahoma Legal and Ethical Responsibilities Examination",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-lpc-guide"
+   }
+  ],
+  "summary": "The state's jurisprudence exam on the LPC Act and board rules.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ok:prss-basics",
+  "kind": "position",
+  "name": "Age 18 or older with a high school diploma or equivalent",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-prss-rule"
+   }
+  ],
+  "summary": "Employed by or interning with a state, state-contracted, certified, tribal or veterans behavioral health provider within six months of applying.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ok:prss-training",
+  "kind": "training_program",
+  "name": "Complete the five-day (40-hour) state training and pass the exam with 75%",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-prss-page"
+   }
+  ],
+  "summary": "Training is free; renewal needs 12 continuing education hours a year, 3 in ethics.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ok:psy-hours",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised experience, at least one of them postdoctoral",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-psy-req"
+   }
+  ],
+  "summary": "The predoctoral internship can count for part of the requirement.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ok:psy-jp",
+  "kind": "exam",
+  "name": "Pass the Oklahoma Jurisprudence Examination",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-psy-exam"
+   }
+  ],
+  "summary": "In person only.",
+  "type": "requirement"
+ }
+]
