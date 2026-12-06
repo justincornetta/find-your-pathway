@@ -1,0 +1,23 @@
+[
+ {
+  "about": [
+   "credential:us-ny:crpa"
+  ],
+  "askOf": "issuer:us-ny:nycb",
+  "checked": "2026-12-04",
+  "id": "question:us-ny:crpa-renewal-fees",
+  "name": "What does it cost to renew the New York CRPA?",
+  "notes": "The New York Certification Board's summary gives the $100 application and $80 exam but no renewal fee.",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-crpa-summary"
+   },
+   {
+    "source": "source:us-ny:ny-crpa-oasas"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

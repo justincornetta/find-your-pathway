@@ -1,7 +1,9 @@
-"""Write FEE-GAPS.md: every credential whose fee no primary source publishes.
+"""Write FEE-GAPS.md: the final-pass list of gaps to close.
 
-The list comes from the open fee questions the build creates when a license has a
-fee_note instead of fees, so it updates itself as places are added. Run after each build.
+Part 1 lists every credential whose fee no primary source publishes (open questions
+ending -fees). Part 2 lists other facts recorded on partial evidence that need
+confirming before the PR (open questions ending -verify). Both update themselves as
+places are added. Run after each build.
 """
 import glob
 import json
@@ -11,13 +13,16 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def main():
-    rows = {}
+    rows, checks = {}, {}
     for path in sorted(glob.glob(os.path.join(ROOT, "records", "**", "*questions.json"), recursive=True)):
         for q in json.load(open(path)):
-            if not q["id"].endswith("-fees") or q.get("status") != "open":
+            if q.get("status") != "open":
                 continue
             place = q["id"].split(":")[1]
-            rows.setdefault(place, []).append(q)
+            if q["id"].endswith("-fees"):
+                rows.setdefault(place, []).append(q)
+            elif q["id"].endswith("-verify"):
+                checks.setdefault(place, []).append(q)
     total = sum(len(v) for v in rows.values())
     out = ["# Fee gaps", "",
            "Credentials whose fees no primary source publishes, after the search the build requires "
@@ -30,9 +35,20 @@ def main():
             about = ", ".join(q.get("about", []))
             out.append(f"- **{q['name']}** ({about}): {q.get('notes', '')}")
         out.append("")
+    nchecks = sum(len(v) for v in checks.values())
+    out += ["# Other checks for the final pass", "",
+            "Facts recorded on partial evidence, to confirm before the pull request. Generated from open questions ending -verify.", "",
+            f"{nchecks} open across {len(checks)} places.", ""]
+    for place in sorted(checks):
+        out.append(f"## {place}")
+        out.append("")
+        for q in sorted(checks[place], key=lambda r: r["id"]):
+            about = ", ".join(q.get("about", []))
+            out.append(f"- **{q['name']}** ({about}): {q.get('notes', '')}")
+        out.append("")
     with open(os.path.join(ROOT, "FEE-GAPS.md"), "w") as f:
         f.write("\n".join(out))
-    print(f"{total} fee gaps across {len(rows)} places")
+    print(f"{total} fee gaps across {len(rows)} places; {nchecks} other checks")
 
 
 if __name__ == "__main__":

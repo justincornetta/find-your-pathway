@@ -1,0 +1,23 @@
+[
+ {
+  "about": [
+   "credential:us-or:np"
+  ],
+  "askOf": "issuer:us-or:nursing-board",
+  "checked": "2026-12-04",
+  "id": "question:us-or:np-fees-verify",
+  "name": "Did the Board of Nursing adopt the higher nurse practitioner fees ($250 initial, $205 renewal) proposed in October 2025?",
+  "notes": "Recorded figures come from the October 2025 proposed rule; the July 2026 filing shows the companion RN renewal fee as current text, which suggests adoption but does not say so. The older rule listed $150 initial and $105 renewal. Confirm against the adopted OAR 851-002 text or the board's fee page.",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-np-fees"
+   },
+   {
+    "source": "source:us-or:or-np-fees-2026"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]
