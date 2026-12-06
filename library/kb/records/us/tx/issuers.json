@@ -1,0 +1,106 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-tx:bhec",
+  "kind": "agency",
+  "name": "Texas Behavioral Health Executive Council (BHEC)",
+  "notes": "Umbrella agency for the boards of professional counselors, social workers, marriage and family therapists and psychologists.",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bhec-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://bhec.texas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-tx:hhsc",
+  "kind": "agency",
+  "name": "Texas Health and Human Services Commission (HHSC)",
+  "notes": "Licenses chemical dependency counselors and sets Medicaid peer specialist standards.",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-lcdc-intern"
+   },
+   {
+    "source": "source:us-tx:tx-peer-hhsc"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.hhs.texas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-tx:medical-board",
+  "kind": "board",
+  "name": "Texas Medical Board",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-tmb-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.tmb.texas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-tx:nursing-board",
+  "kind": "board",
+  "name": "Texas Board of Nursing",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-aprn-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.bon.texas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-tx:pa-board",
+  "kind": "board",
+  "name": "Texas Physician Assistant Board",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-pa-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://tmb.texas.gov/apply-renew/physician-assistant"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-tx:pharmacy-board",
+  "kind": "board",
+  "name": "Texas State Board of Pharmacy",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-pharm-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.pharmacy.texas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-tx:tcb",
+  "kind": "certifying_body",
+  "name": "Texas Certification Board",
+  "notes": "Certifies Texas peer specialists and administers the counselor exam.",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-rsps-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.tcbap.org"
+ }
+]

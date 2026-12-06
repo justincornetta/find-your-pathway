@@ -1,0 +1,93 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Texas's umbrella agency for counselor, social work, MFT and psychology boards.",
+  "id": "term:us-tx:bhec",
+  "name": "BHEC",
+  "place": "place:us-tx",
+  "refs": [
+   "credential:us-tx:lpc",
+   "credential:us-tx:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bhec-fees"
+   }
+  ],
+  "stands": "Behavioral Health Executive Council",
+  "type": "term",
+  "url": "https://bhec.texas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Texas agency that licenses chemical dependency counselors.",
+  "id": "term:us-tx:hhsc",
+  "name": "HHSC",
+  "place": "place:us-tx",
+  "refs": [
+   "credential:us-tx:lcdc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tx:tx-lcdc-fees"
+   }
+  ],
+  "stands": "Health and Human Services Commission",
+  "type": "term",
+  "url": "https://www.hhs.texas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Texas's addiction counselor license.",
+  "id": "term:us-tx:lcdc",
+  "name": "LCDC",
+  "place": "place:us-tx",
+  "refs": [
+   "credential:us-tx:lcdc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tx:tx-lcdc-fees"
+   }
+  ],
+  "stands": "Licensed Chemical Dependency Counselor",
+  "type": "term",
+  "url": "https://www.hhs.texas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Texas's compiled agency rules.",
+  "id": "term:us-tx:tac",
+  "name": "TAC",
+  "place": "place:us-tx",
+  "refs": [
+   "credential:us-tx:lcdc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tx:tx-lcdc-fees"
+   }
+  ],
+  "stands": "Texas Administrative Code",
+  "type": "term",
+  "url": "https://www.sos.state.tx.us/tac/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Certifies Texas peer specialists.",
+  "id": "term:us-tx:tcb",
+  "name": "TCB",
+  "place": "place:us-tx",
+  "refs": [
+   "credential:us-tx:peer-specialist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tx:tx-peer-hhsc"
+   }
+  ],
+  "stands": "Texas Certification Board",
+  "type": "term",
+  "url": "https://www.tcbap.org"
+ }
+]

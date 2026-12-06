@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Tex. Health & Safety Code §§ 481.103 (Penalty Group 2), 481.116",
+  "id": "rule:us-tx:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-tx",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tx:tx-psilocybin-summary"
+   },
+   {
+    "source": "source:us-tx:tx-hs491"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocin are in Penalty Group 2, and possessing any amount is a felony: a state jail felony under one gram, rising to a third-degree felony at one to four grams. Texas funds ibogaine trials under S.B. 2308 but has no legal psychedelic access. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Tex. Health & Safety Code ch. 491 (Acts 2025, 89th Leg., R.S., ch. 333), effective June 11, 2025",
+  "id": "rule:us-tx:sb2308-ibogaine",
+  "kind": "statute",
+  "name": "S.B. 2308 (2025): state-funded ibogaine drug development clinical trials",
+  "place": "place:us-tx",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-tx:tx-hs491"
+   },
+   {
+    "source": "source:us-tx:tx-sb2308-gov"
+   },
+   {
+    "source": "source:us-tx:tx-ibogaine-tribune"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "ibogaine"
+  ],
+  "summary": "Authorizes HHSC to select a consortium of a public university, a hospital and a drug developer to run FDA ibogaine trials, with $50 million in state matching funds. No consortium met the matching terms, and in March 2026 state leaders said Texas would run the program with its own medical researchers instead. Ibogaine stays a controlled substance outside trials.",
+  "type": "rule"
+ }
+]
