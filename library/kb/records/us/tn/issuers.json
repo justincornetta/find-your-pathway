@@ -1,0 +1,129 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-tn:adac-board",
+  "kind": "board",
+  "name": "Tennessee Board of Alcohol and Drug Abuse Counselors",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-adac-edu"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.tn.gov/health/licensure/adac.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-tn:counselor-board",
+  "kind": "board",
+  "name": "Tennessee Board for Licensed Professional Counselors, Marital and Family Therapists and Clinical Pastoral Therapists",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-lpc-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.tn.gov/health/licensure/pct.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-tn:medical-board",
+  "kind": "board",
+  "name": "Tennessee Board of Medical Examiners",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-md-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.tn.gov/health/licensure/me.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-tn:nursing-board",
+  "kind": "board",
+  "name": "Tennessee Board of Nursing",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-nursing"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.tn.gov/health/licensure/nurs.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-tn:pa-board",
+  "kind": "board",
+  "name": "Tennessee Board of Physician Assistants",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-pa-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.tn.gov/health/licensure/pa.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-tn:pharmacy-board",
+  "kind": "board",
+  "name": "Tennessee Board of Pharmacy",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-pharm-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.tn.gov/commerce/regboards/pharmacy.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-tn:psychology-board",
+  "kind": "board",
+  "name": "Tennessee Board of Examiners in Psychology",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-psy-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.tn.gov/health/licensure/psy.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-tn:sw-board",
+  "kind": "board",
+  "name": "Tennessee Board of Social Worker Licensure",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-sw-board"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.tn.gov/health/licensure/sw.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-tn:tdmhsas",
+  "kind": "agency",
+  "name": "Tennessee Department of Mental Health and Substance Abuse Services",
+  "notes": "Runs the Certified Peer Recovery Specialist program.",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-cprs-part1"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.tn.gov/behavioral-health"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Tennessee's peer certification.",
+  "id": "term:us-tn:cprs",
+  "name": "CPRS",
+  "place": "place:us-tn",
+  "refs": [
+   "credential:us-tn:cprs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tn:tn-cprs-part1"
+   }
+  ],
+  "stands": "Certified Peer Recovery Specialist",
+  "type": "term",
+  "url": "https://www.tn.gov/behavioral-health/cprs"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Tennessee's 2026 ibogaine research law.",
+  "id": "term:us-tn:hope",
+  "name": "HOPE",
+  "place": "place:us-tn",
+  "refs": [
+   "rule:us-tn:hope-treatment-act"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tn:tn-sb2149"
+   }
+  ],
+  "stands": "Helping Open Pathways to Effective (Treatment Act)",
+  "type": "term",
+  "url": "https://legilist.com/states/tennessee/bill/114/sb-2149"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Tennessee designation for psychologists who practice independently.",
+  "id": "term:us-tn:hsp",
+  "name": "HSP",
+  "place": "place:us-tn",
+  "refs": [
+   "credential:us-tn:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tn:tn-psy-fees"
+   }
+  ],
+  "stands": "Health Service Provider",
+  "type": "term",
+  "url": "https://www.tn.gov/health/licensure/psy.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Tennessee's addiction counselor license, in two levels.",
+  "id": "term:us-tn:ladac",
+  "name": "LADAC",
+  "place": "place:us-tn",
+  "refs": [
+   "credential:us-tn:ladac-ii"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tn:tn-adac-fees"
+   }
+  ],
+  "stands": "Licensed Alcohol and Drug Abuse Counselor",
+  "type": "term",
+  "url": "https://www.tn.gov/health/licensure/adac.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Tennessee's higher addiction counselor license.",
+  "id": "term:us-tn:ladac-ii",
+  "name": "LADAC II",
+  "place": "place:us-tn",
+  "refs": [
+   "credential:us-tn:ladac-ii"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tn:tn-adac-fees"
+   }
+  ],
+  "stands": "Licensed Alcohol and Drug Abuse Counselor, Level II",
+  "type": "term",
+  "url": "https://www.tn.gov/health/licensure/adac.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Tennessee's clinical counselor license.",
+  "id": "term:us-tn:lpc-mhsp",
+  "name": "LPC/MHSP",
+  "place": "place:us-tn",
+  "refs": [
+   "credential:us-tn:lpc-mhsp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tn:tn-lpc-fees"
+   }
+  ],
+  "stands": "Licensed Professional Counselor with Mental Health Service Provider designation",
+  "type": "term",
+  "url": "https://www.tn.gov/health/licensure/pct.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Tennessee's clinical designation on a counselor license.",
+  "id": "term:us-tn:mhsp",
+  "name": "MHSP",
+  "place": "place:us-tn",
+  "refs": [
+   "credential:us-tn:lpc-mhsp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tn:tn-lpc-fees"
+   }
+  ],
+  "stands": "Mental Health Service Provider",
+  "type": "term",
+  "url": "https://www.tn.gov/health/licensure/pct.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Runs Tennessee's peer recovery certification.",
+  "id": "term:us-tn:tdmhsas",
+  "name": "TDMHSAS",
+  "place": "place:us-tn",
+  "refs": [
+   "credential:us-tn:cprs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tn:tn-cprs-part1"
+   }
+  ],
+  "stands": "Tennessee Department of Mental Health and Substance Abuse Services",
+  "type": "term",
+  "url": "https://www.tn.gov/behavioral-health"
+ }
+]

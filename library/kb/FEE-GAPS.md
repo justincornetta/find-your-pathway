@@ -83,7 +83,7 @@ Credentials whose fees no primary source publishes, after the search the build r
 
 Facts recorded on partial evidence, to confirm before the pull request. Generated from open questions ending -verify.
 
-10 open across 6 places.
+12 open across 7 places.
 
 ## us-mo
 
@@ -112,3 +112,8 @@ Facts recorded on partial evidence, to confirm before the pull request. Generate
 
 - **Have the 2026 rules for South Dakota's certified peer support specialist taken effect, and what do they require?** (credential:us-sd:cpss): The board held its hearing in July 2026; replace the general requirement step with the adopted education, work experience, supervision and exam figures.
 - **How many postgraduate supervised hours does South Dakota require for the LMFT?** (credential:us-sd:lmft): The fee rule was found but not the statute or rule stating the supervised hours (SDCL 36-33).
+
+## us-tn
+
+- **Did Tennessee adopt the higher physician assistant fees proposed in 2025?** (credential:us-tn:pa): The April 2025 hearing proposed a $425 application, $350 initial license and $275 renewal; the rule text found still lists $75, $250 and $175. Check the Secretary of State's current chapter 1130-01.
+- **How much supervised experience does Tennessee require for psychologist licensure and the HSP designation?** (credential:us-tn:psychologist): The fee rule and application were found but not the experience totals in chapter 1180-02.

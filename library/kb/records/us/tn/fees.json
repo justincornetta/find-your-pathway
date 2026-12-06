@@ -1,0 +1,456 @@
+[
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:aprn",
+  "id": "fee:us-tn:aprn-initial",
+  "name": "Initial APRN certificate",
+  "notes": "Effective April 8, 2026, including the state regulatory fee.",
+  "per": "once",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-nursing"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:aprn",
+  "id": "fee:us-tn:aprn-renewal",
+  "name": "Biennial renewal",
+  "notes": "Effective April 8, 2026 (previously $110).",
+  "per": "period",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-nursing"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:cprs",
+  "id": "fee:us-tn:cprs-training",
+  "name": "Training",
+  "notes": "The department provides the training free to accepted applicants; no certification fee is listed. Renewal needs 20 continuing education hours every two years.",
+  "per": "once",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-cprs-part1"
+   },
+   {
+    "source": "source:us-tn:tn-cprs-j"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:ladac-ii",
+  "id": "fee:us-tn:ladac-application",
+  "name": "Application",
+  "notes": "Plus the $10 state regulatory fee.",
+  "per": "once",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-adac-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:ladac-ii",
+  "id": "fee:us-tn:ladac-license",
+  "name": "License",
+  "per": "once",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-adac-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:ladac-ii",
+  "id": "fee:us-tn:ladac-renewal",
+  "name": "Biennial renewal",
+  "notes": "Plus the $10 biennial state regulatory fee.",
+  "per": "period",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-adac-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:lcsw",
+  "id": "fee:us-tn:lcsw-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-sw-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:lcsw",
+  "id": "fee:us-tn:lcsw-license",
+  "name": "License",
+  "per": "once",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-sw-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 95,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:lcsw",
+  "id": "fee:us-tn:lcsw-renewal",
+  "name": "Biennial renewal",
+  "notes": "Plus the $10 biennial state regulatory fee.",
+  "per": "period",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-sw-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:lmft",
+  "id": "fee:us-tn:lmft-application",
+  "name": "Application and oral examination",
+  "per": "once",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-mft-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 115,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:lmft",
+  "id": "fee:us-tn:lmft-renewal",
+  "name": "Biennial renewal",
+  "notes": "Plus the $10 biennial state regulatory fee.",
+  "per": "period",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-mft-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:lpc-mhsp",
+  "id": "fee:us-tn:lpc-application",
+  "name": "Application",
+  "notes": "Plus the $10 state regulatory fee; the MHSP upgrade application is $75.",
+  "per": "once",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-lpc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 115,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:lpc-mhsp",
+  "id": "fee:us-tn:lpc-renewal",
+  "name": "Biennial renewal",
+  "notes": "Plus the $10 biennial state regulatory fee.",
+  "per": "period",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-lpc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:physician",
+  "id": "fee:us-tn:md-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-md-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:physician",
+  "id": "fee:us-tn:md-renewal",
+  "name": "Biennial renewal",
+  "notes": "Plus the state regulatory fee.",
+  "per": "period",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-md-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 335,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:pa",
+  "id": "fee:us-tn:pa-application",
+  "name": "Application total (application, initial license and regulatory fee)",
+  "notes": "The board held a 2025 hearing on raising this to $435 in total; the published rule still shows $335.",
+  "per": "once",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-pa-fees"
+   },
+   {
+    "source": "source:us-tn:tn-pa-minutes-2025"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:pa",
+  "id": "fee:us-tn:pa-renewal",
+  "name": "Biennial renewal",
+  "notes": "A $275 renewal was proposed in 2025.",
+  "per": "period",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-pa-fees"
+   },
+   {
+    "source": "source:us-tn:tn-pa-minutes-2025"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:pharmacist",
+  "id": "fee:us-tn:pharm-exam",
+  "name": "Examination application",
+  "notes": "Plus the cost of the exams.",
+  "per": "once",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-pharm-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:pharmacist",
+  "id": "fee:us-tn:pharm-registration",
+  "name": "Registration",
+  "per": "once",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-pharm-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:pharmacist",
+  "id": "fee:us-tn:pharm-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-pharm-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:psychologist",
+  "id": "fee:us-tn:psy-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-psy-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:psychologist",
+  "id": "fee:us-tn:psy-exam",
+  "name": "Ethics and jurisprudence examination",
+  "per": "attempt",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-psy-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:psychologist",
+  "id": "fee:us-tn:psy-license",
+  "name": "License",
+  "per": "once",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-psy-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 225,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tn:psychologist",
+  "id": "fee:us-tn:psy-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-psy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

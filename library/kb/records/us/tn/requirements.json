@@ -1,0 +1,182 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tn:cprs-supervised",
+  "kind": "supervised_hours",
+  "name": "Deliver peer support services under an approved supervisor",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-cprs-milestone"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tn:cprs-training",
+  "kind": "training_program",
+  "name": "Attend all of the state's 40-hour CPRS training",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-cprs-part1"
+   },
+   {
+    "source": "source:us-tn:tn-cprs-milestone"
+   }
+  ],
+  "summary": "Requires at least two years in recovery.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tn:ladac-degree",
+  "kind": "degree",
+  "name": "Bachelor's in a behavioral health field (or a higher degree in another field)",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-adac-edu"
+   },
+   {
+    "source": "source:us-tn:tn-adac-rule-2018"
+   }
+  ],
+  "summary": "A master's with 12 counseling-related hours shortens the experience to one year.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tn:ladac-exam",
+  "kind": "exam",
+  "name": "Pass the board-approved national exam and the Tennessee jurisprudence exam",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-adac-rule-2018"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tn:ladac-experience",
+  "kind": "supervised_hours",
+  "name": "Supervised alcohol and drug counseling experience under a qualified clinical supervisor",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-adac-rule-2018"
+   }
+  ],
+  "summary": "One year full time with a qualifying master's; two years otherwise.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tn:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised clinical experience (client-therapist contact)",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-sw-newsletter"
+   },
+   {
+    "source": "source:us-tn:tn-sw-board"
+   }
+  ],
+  "summary": "Documented on the board's LCSW supervision log and verification forms.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tn:lmft-experience",
+  "kind": "supervised_hours",
+  "name": "Two years of post-master's clinical experience, at least 10 hours a week",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-mft-faq"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tn:lmft-oral",
+  "kind": "exam",
+  "name": "Pass the board's oral and jurisprudence exams",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-mft-fees"
+   }
+  ],
+  "summary": "The application fee covers the oral exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tn:lpcmhsp-degree",
+  "kind": "degree",
+  "name": "Master's with 60 graduate semester hours in counseling",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-lpc-app"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tn:lpcmhsp-exams",
+  "kind": "exam",
+  "name": "Pass the NCE, the NCMHCE and the Tennessee jurisprudence exam",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-lpc-app"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tn:lpcmhsp-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised post-master's experience, 1,500 of them clinical, with 150 hours of supervision",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-lpc-app"
+   },
+   {
+    "source": "source:us-tn:tn-lpc-quals"
+   }
+  ],
+  "summary": "Over at least two years under an approved supervisor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tn:psy-ethics",
+  "kind": "exam",
+  "name": "Pass the board's ethics and jurisprudence exam",
+  "place": "place:us-tn",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-psy-fees"
+   }
+  ],
+  "summary": "$100.",
+  "type": "requirement"
+ }
+]
