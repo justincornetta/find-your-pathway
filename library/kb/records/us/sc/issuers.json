@@ -1,0 +1,103 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-sc:bhdd",
+  "kind": "agency",
+  "name": "South Carolina Department of Behavioral Health and Developmental Disabilities",
+  "notes": "Oversees peer support specialist certification, with training delivered by approved peer-run organizations.",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-cpss-training"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://bhdd.sc.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-sc:counselor-board",
+  "kind": "board",
+  "name": "Board of Examiners for Licensure of Professional Counselors, Marriage and Family Therapists, Addiction Counselors, and Psycho-Educational Specialists",
+  "notes": "Part of the Department of Labor, Licensing and Regulation; applications are reviewed by the Center for Credentialing and Education.",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-lpc-page"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://llr.sc.gov/cou"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-sc:medical-board",
+  "kind": "board",
+  "name": "South Carolina Board of Medical Examiners",
+  "notes": "Licenses physicians and physician assistants.",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://llr.sc.gov/med"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-sc:nursing-board",
+  "kind": "board",
+  "name": "South Carolina Board of Nursing",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://llr.sc.gov/nurse"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-sc:pharmacy-board",
+  "kind": "board",
+  "name": "South Carolina Board of Pharmacy",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-pharm-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://llr.sc.gov/bop"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-sc:psychology-board",
+  "kind": "board",
+  "name": "South Carolina Board of Examiners in Psychology",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-psy-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://llr.sc.gov/psych"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-sc:sw-board",
+  "kind": "board",
+  "name": "South Carolina Board of Social Work Examiners",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-sw-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://llr.sc.gov/sw"
+ }
+]

@@ -79,7 +79,7 @@ Credentials whose fees no primary source publishes, after the search the build r
 
 Facts recorded on partial evidence, to confirm before the pull request. Generated from open questions ending -verify.
 
-6 open across 4 places.
+8 open across 5 places.
 
 ## us-mo
 
@@ -98,3 +98,8 @@ Facts recorded on partial evidence, to confirm before the pull request. Generate
 
 - **What are the Rhode Island Certification Board's current CPRS application and recertification fees?** (credential:us-ri:cprs): The recorded $175 and $75 come from the Copeland Center's state survey, not the board.
 - **How many supervised hours does Rhode Island's LICSW require?** (credential:us-ri:licsw): Secondary guides say 3,000 hours over 24 to 72 months, half of them direct client contact, but the primary rule text fetched did not state the total. Confirm in 216-RICR-40-05-7 or R.I. Gen. Laws § 5-39.1-8.
+
+## us-sc
+
+- **Does South Carolina charge to renew the CPSS, and how many continuing education hours does renewal need?** (credential:us-sc:cpss): No renewal fee was found. The Copeland Center survey says 20 approved CEUs a year; a 2025 job description template says 12 every two years. Confirm with the state's peer support certification office.
+- **What supervised experience and oral or jurisprudence exams does South Carolina require of psychologists?** (credential:us-sc:psychologist): The licensure page fetched gave the EPPP passing score but not the supervised experience total or the oral exam; confirm in S.C. Code Regs. Chapter 100.
