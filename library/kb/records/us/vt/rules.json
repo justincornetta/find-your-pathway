@@ -1,0 +1,81 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Act 126 (2024), S.114",
+  "id": "rule:us-vt:act126-psychedelic-working-group",
+  "kind": "statute",
+  "name": "Psychedelic Therapy Advisory Working Group",
+  "place": "place:us-vt",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-vt:vt-act126"
+   },
+   {
+    "source": "source:us-vt:vt-act126-text"
+   },
+   {
+    "source": "source:us-vt:vt-shroomap"
+   }
+  ],
+  "status": "expired",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Signed May 2024. Created a working group to review research on psychedelics for mental health and advise on a state program letting health care providers administer them; it reported in November 2024 that Vermont was not ready for legal psychedelic-assisted therapy and ceased to exist January 1, 2025.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "18 V.S.A. § 4235",
+  "id": "rule:us-vt:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-vt",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-vt:vt-4235"
+   },
+   {
+    "source": "source:us-vt:vt-psilocybin-summary"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin is a regulated hallucinogenic drug; knowingly possessing it is punishable by up to one year in prison, a fine of up to $2,000, or both, with higher penalties for larger amounts. The state studied psychedelic therapy in 2024 but has passed no reform. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "S.106 (2025) and other 2025-2026 bills",
+  "id": "rule:us-vt:pending-psilocybin-bills",
+  "kind": "statute",
+  "name": "2025-2026 bills on psilocybin decriminalization and continuing the working group",
+  "place": "place:us-vt",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-vt:vt-smp-report-2026"
+   },
+   {
+    "source": "source:us-vt:vt-shroomap"
+   }
+  ],
+  "status": "proposed",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Bills filed in the 2025-2026 session would continue the Psychedelic Therapy Advisory Working Group (S.106) or decriminalize psilocybin-containing mushrooms and create a Psilocybin Therapeutic Consultation Program; none had been enacted as of July 2026.",
+  "type": "rule"
+ }
+]

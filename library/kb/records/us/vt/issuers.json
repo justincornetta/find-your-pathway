@@ -1,0 +1,35 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-vt:medical-board",
+  "kind": "board",
+  "name": "Vermont Board of Medical Practice",
+  "notes": "Within the Department of Health; licenses physicians (MD) and physician assistants.",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-bmp-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.healthvermont.gov/systems/medical-practice-board"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-vt:opr",
+  "kind": "agency",
+  "name": "Vermont Office of Professional Regulation (OPR)",
+  "notes": "Part of the Secretary of State's office; licenses counselors, social workers, MFTs, addiction counselors, peers, psychologists, nurses and pharmacists through boards and advisor professions.",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-opr-fees"
+   },
+   {
+    "source": "source:us-vt:vt-3vsa125"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://sos.vermont.gov/opr"
+ }
+]

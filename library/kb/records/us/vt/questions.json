@@ -1,0 +1,23 @@
+[
+ {
+  "about": [
+   "credential:us-vt:lcmhc"
+  ],
+  "askOf": "issuer:us-vt:opr",
+  "checked": "2026-12-04",
+  "id": "question:us-vt:lcmhc-fees-verify",
+  "name": "Which clinical mental health counselor fees does OPR actually charge: the statute's $150 and $200, or its fee chart's $175 and $230?",
+  "notes": "26 V.S.A. § 3270a, as shown on the Legislature's site with the 2026 session, sets $150 to apply and $200 to renew; OPR's fee chart updated July 1, 2025 lists $175 and $230. Every other profession checked matched between the two. The record follows the statute.",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-cmhc-fees"
+   },
+   {
+    "source": "source:us-vt:vt-opr-fees"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]
