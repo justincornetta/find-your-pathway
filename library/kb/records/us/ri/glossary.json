@@ -1,0 +1,131 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Rhode Island's nurse practitioner license title.",
+  "id": "term:us-ri:aprn-cnp",
+  "name": "APRN-CNP",
+  "place": "place:us-ri",
+  "refs": [
+   "credential:us-ri:aprn-cnp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "stands": "Advanced Practice Registered Nurse, Certified Nurse Practitioner",
+  "type": "term",
+  "url": "https://health.ri.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Rhode Island's peer recovery certification.",
+  "id": "term:us-ri:cprs",
+  "name": "CPRS",
+  "place": "place:us-ri",
+  "refs": [
+   "credential:us-ri:cprs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ri:ri-peer-faq"
+   }
+  ],
+  "stands": "Certified Peer Recovery Specialist",
+  "type": "term",
+  "url": "https://www.ricertboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Rhode Island's addiction counselor license.",
+  "id": "term:us-ri:lcdp",
+  "name": "LCDP",
+  "place": "place:us-ri",
+  "refs": [
+   "credential:us-ri:lcdp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "stands": "Licensed Chemical Dependency Professional",
+  "type": "term",
+  "url": "https://health.ri.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Rhode Island's counselor license.",
+  "id": "term:us-ri:lcmhc",
+  "name": "LCMHC",
+  "place": "place:us-ri",
+  "refs": [
+   "credential:us-ri:lcmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "stands": "Licensed Clinical Mental Health Counselor",
+  "type": "term",
+  "url": "https://health.ri.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Rhode Island's independent clinical social work license.",
+  "id": "term:us-ri:licsw",
+  "name": "LICSW",
+  "place": "place:us-ri",
+  "refs": [
+   "credential:us-ri:licsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "stands": "Licensed Independent Clinical Social Worker",
+  "type": "term",
+  "url": "https://health.ri.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The state's IC&RC member board for addiction and peer credentials.",
+  "id": "term:us-ri:ricb",
+  "name": "RICB",
+  "place": "place:us-ri",
+  "refs": [
+   "credential:us-ri:cprs",
+   "credential:us-ri:lcdp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ri:ri-peer-faq"
+   }
+  ],
+  "stands": "Rhode Island Certification Board",
+  "type": "term",
+  "url": "https://www.ricertboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses nearly every health profession in Rhode Island.",
+  "id": "term:us-ri:ridoh",
+  "name": "RIDOH",
+  "place": "place:us-ri",
+  "refs": [
+   "credential:us-ri:lcmhc",
+   "credential:us-ri:licsw",
+   "credential:us-ri:lcdp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "stands": "Rhode Island Department of Health",
+  "type": "term",
+  "url": "https://health.ri.gov"
+ }
+]

@@ -1,0 +1,35 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ri:ricb",
+  "kind": "certifying_body",
+  "name": "Rhode Island Certification Board (RICB)",
+  "notes": "The state's IC&RC member board; certifies addiction counselors and peer recovery specialists.",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-lcdp-rule"
+   },
+   {
+    "source": "source:us-ri:ri-peer-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ricertboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ri:ridoh",
+  "kind": "agency",
+  "name": "Rhode Island Department of Health (RIDOH)",
+  "notes": "Licenses nearly every health profession through boards housed in the department, including counselors, social workers, psychologists, nurses, physicians, PAs and pharmacists.",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://health.ri.gov"
+ }
+]

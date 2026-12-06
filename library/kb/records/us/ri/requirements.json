@@ -1,0 +1,171 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ri:cprs-education",
+  "kind": "training_program",
+  "name": "46 hours of education in the peer recovery domains",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-peer-faq"
+   },
+   {
+    "source": "source:us-ri:ri-peer-copeland"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ri:cprs-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Peer Recovery exam",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-cprs"
+   }
+  ],
+  "summary": "Administered through the Certification Board.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ri:cprs-fieldwork",
+  "kind": "supervised_hours",
+  "name": "500 hours of field work",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-peer-faq"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ri:lcdp-cert",
+  "kind": "other",
+  "name": "Hold current Rhode Island Certification Board certification at the appropriate level",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-lcdp-rule"
+   }
+  ],
+  "summary": "The certification carries the IC&RC exam and must stay current to renew.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ri:lcdp-hours",
+  "kind": "supervised_hours",
+  "name": "6,000 hours of supervised chemical dependency counseling within the 60 months before applying",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-lcdp-rule"
+   }
+  ],
+  "summary": "In a licensed or IC&RC-approved facility.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ri:lcmhc-degree",
+  "kind": "degree",
+  "name": "Master's in counseling with at least 60 credits, including practicum and internship",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-mhc-app"
+   },
+   {
+    "source": "source:us-ri:ri-mhc-statute"
+   }
+  ],
+  "summary": "A degree from a program accredited by the national counseling accreditation council meets the coursework requirement.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ri:lcmhc-exam",
+  "kind": "exam",
+  "name": "Pass the board's national clinical counseling exam",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-mhc-statute"
+   },
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "summary": "Reexamination costs $70.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ri:lcmhc-hours",
+  "kind": "supervised_hours",
+  "name": "Two years of post-graduate experience with at least 2,000 hours of direct client contact",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-mhc-statute"
+   }
+  ],
+  "summary": "Under a board-approved supervisor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ri:licsw-hours",
+  "kind": "supervised_hours",
+  "name": "Supervised clinical social work experience under an LICSW",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-sw-rule"
+   },
+   {
+    "source": "source:us-ri:ri-sw-app"
+   }
+  ],
+  "summary": "At least two hours of supervision every two weeks; the board's forms document the hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ri:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "Two calendar years of supervised work experience after the qualifying degree",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-mft-statute"
+   }
+  ],
+  "summary": "In marriage and family therapy or mental health counseling under qualified supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ri:psy-supervised",
+  "kind": "supervised_hours",
+  "name": "Pre- and post-doctoral supervised practice",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-psy-rule"
+   },
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "summary": "Documented on the board's supervised practice forms; a psychologist trainee permit ($120) covers the postdoctoral period.",
+  "type": "requirement"
+ }
+]

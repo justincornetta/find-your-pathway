@@ -1,0 +1,397 @@
+[
+ {
+  "amount": 145,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:aprn-cnp",
+  "id": "fee:us-ri:aprn-application",
+  "name": "Initial application",
+  "notes": "A controlled substance registration is $200.",
+  "per": "once",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 145,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:aprn-cnp",
+  "id": "fee:us-ri:aprn-renewal",
+  "name": "Renewal (with prescriptive authority)",
+  "notes": "$80 without prescriptive authority.",
+  "per": "period",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:cprs",
+  "id": "fee:us-ri:cprs-application",
+  "name": "Application (includes exam)",
+  "notes": "From the Copeland Center's state survey; the board's own fee page was not reachable.",
+  "per": "once",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-peer-copeland"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:cprs",
+  "id": "fee:us-ri:cprs-recert",
+  "name": "Recertification",
+  "per": "period",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-peer-copeland"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:lcdp",
+  "id": "fee:us-ri:lcdp-license",
+  "name": "License",
+  "notes": "Certification Board fees are separate.",
+  "per": "once",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   },
+   {
+    "source": "source:us-ri:ri-lcdp-rule"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:lcdp",
+  "id": "fee:us-ri:lcdp-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   },
+   {
+    "source": "source:us-ri:ri-lcdp-rule"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 70,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:lcmhc",
+  "id": "fee:us-ri:lcmhc-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:lcmhc",
+  "id": "fee:us-ri:lcmhc-renewal",
+  "name": "Biennial renewal",
+  "notes": "Licenses expire July 1 of even-numbered years.",
+  "per": "period",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   },
+   {
+    "source": "source:us-ri:ri-mhc-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 70,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:licsw",
+  "id": "fee:us-ri:licsw-license",
+  "name": "License",
+  "notes": "The LCSW application is also $70.",
+  "per": "once",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 70,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:licsw",
+  "id": "fee:us-ri:licsw-renewal",
+  "name": "Renewal",
+  "notes": "Late renewal adds $40.",
+  "per": "period",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 130,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:lmft",
+  "id": "fee:us-ri:lmft-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 130,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:lmft",
+  "id": "fee:us-ri:lmft-renewal",
+  "name": "Biennial renewal",
+  "notes": "Late renewal adds $90.",
+  "per": "period",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   },
+   {
+    "source": "source:us-ri:ri-mhc-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 1090,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:physician",
+  "id": "fee:us-ri:md-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 1090,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:physician",
+  "id": "fee:us-ri:md-renewal",
+  "name": "Biennial renewal",
+  "notes": "$870 with approved training; controlled substance registration $200.",
+  "per": "period",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   },
+   {
+    "source": "source:us-ri:ri-md-req"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 110,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:pa",
+  "id": "fee:us-ri:pa-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 110,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:pa",
+  "id": "fee:us-ri:pa-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   },
+   {
+    "source": "source:us-ri:ri-pa-rule"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:pharmacist",
+  "id": "fee:us-ri:pharm-license",
+  "name": "License",
+  "per": "once",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:pharmacist",
+  "id": "fee:us-ri:pharm-renewal",
+  "name": "Biennial renewal",
+  "notes": "The 2024 cycle was a one-time 30-month renewal at $280.",
+  "per": "period",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   },
+   {
+    "source": "source:us-ri:ri-pharm-changes"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 230,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:psychologist",
+  "id": "fee:us-ri:psy-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 230,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ri:psychologist",
+  "id": "fee:us-ri:psy-renewal",
+  "name": "Biennial renewal",
+  "notes": "Late renewal adds $50.",
+  "per": "period",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   },
+   {
+    "source": "source:us-ri:ri-psy-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

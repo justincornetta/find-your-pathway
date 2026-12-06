@@ -1,0 +1,41 @@
+[
+ {
+  "about": [
+   "credential:us-ri:cprs"
+  ],
+  "askOf": "issuer:us-ri:ricb",
+  "checked": "2026-12-04",
+  "id": "question:us-ri:cprs-fees-verify",
+  "name": "What are the Rhode Island Certification Board's current CPRS application and recertification fees?",
+  "notes": "The recorded $175 and $75 come from the Copeland Center's state survey, not the board.",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-peer-copeland"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-ri:licsw"
+  ],
+  "askOf": "issuer:us-ri:ridoh",
+  "checked": "2026-12-04",
+  "id": "question:us-ri:licsw-hours-verify",
+  "name": "How many supervised hours does Rhode Island's LICSW require?",
+  "notes": "Secondary guides say 3,000 hours over 24 to 72 months, half of them direct client contact, but the primary rule text fetched did not state the total. Confirm in 216-RICR-40-05-7 or R.I. Gen. Laws § 5-39.1-8.",
+  "place": "place:us-ri",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-sw-rule"
+   },
+   {
+    "source": "source:us-ri:ri-sw-app"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

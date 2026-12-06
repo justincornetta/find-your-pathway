@@ -1,0 +1,55 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "R.I. Gen. Laws § 21-28-2.01 (schedule I); § 21-28-4.01(c)(2)",
+  "id": "rule:us-ri:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-ri",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ri:ri-psilocybin-summary"
+   },
+   {
+    "source": "source:us-ri:ri-h7925-status"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I. Possessing 10 grams or less is a misdemeanor (up to 2 years, $500); more than 10 grams but less than an ounce is a felony (up to 3 years, $5,000). Decriminalization bills have repeatedly died in committee. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "R.I. House Bill 7925 (2026 session)",
+  "id": "rule:us-ri:h7925-psilocybin",
+  "kind": "statute",
+  "name": "H 7925 (2026): psilocybin possession, cultivation and sharing exemption",
+  "place": "place:us-ri",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-ri:ri-h7925"
+   },
+   {
+    "source": "source:us-ri:ri-h7925-status"
+   }
+  ],
+  "status": "expired",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Would have exempted possession and sharing of under an ounce of psilocybin and home cultivation, and had the Department of Health write rules if the FDA reschedules it. Introduced February 27, 2026 and referred to House Health and Human Services, where it died; similar bills (H 7047 of 2024, H 5186 of 2025) also did not pass.",
+  "type": "rule"
+ }
+]

@@ -79,7 +79,7 @@ Credentials whose fees no primary source publishes, after the search the build r
 
 Facts recorded on partial evidence, to confirm before the pull request. Generated from open questions ending -verify.
 
-4 open across 3 places.
+6 open across 4 places.
 
 ## us-mo
 
@@ -93,3 +93,8 @@ Facts recorded on partial evidence, to confirm before the pull request. Generate
 
 - **Do Pennsylvania nurse practitioners still need a physician collaborative agreement to practice and prescribe?** (credential:us-pa:crnp): Recorded as not independent under 49 Pa. Code § 21.285. Full-practice bills have been introduced in past sessions; confirm none has been enacted.
 - **What is the bill number of Rep. O'Mara's 2025 bill to schedule FDA-approved crystalline polymorph psilocybin?** (rule:us-pa:psilocybin-trigger-bill): BillTrack50 and the caucus release describe the bill (introduced and referred to the House Health Committee May 12, 2025) but neither gives its number. Look it up on palegis.us and update the rule's citation and status.
+
+## us-ri
+
+- **What are the Rhode Island Certification Board's current CPRS application and recertification fees?** (credential:us-ri:cprs): The recorded $175 and $75 come from the Copeland Center's state survey, not the board.
+- **How many supervised hours does Rhode Island's LICSW require?** (credential:us-ri:licsw): Secondary guides say 3,000 hours over 24 to 72 months, half of them direct client contact, but the primary rule text fetched did not state the total. Confirm in 216-RICR-40-05-7 or R.I. Gen. Laws § 5-39.1-8.
