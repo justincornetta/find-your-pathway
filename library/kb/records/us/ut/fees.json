@@ -1,0 +1,446 @@
+[
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:cmhc",
+  "id": "fee:us-ut:acmhc-application",
+  "name": "Associate (ACMHC) application",
+  "notes": "Fingerprint background check fees are extra.",
+  "per": "once",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:mft",
+  "id": "fee:us-ut:amft-application",
+  "name": "Associate MFT application",
+  "per": "once",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:aprn",
+  "id": "fee:us-ut:aprn-application",
+  "name": "APRN application",
+  "notes": "A Utah controlled substance license is $90, renewed for $68.",
+  "per": "once",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 78,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:aprn",
+  "id": "fee:us-ut:aprn-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:asudc",
+  "id": "fee:us-ut:asudc-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 88,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:asudc",
+  "id": "fee:us-ut:asudc-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:cmhc",
+  "id": "fee:us-ut:cmhc-application",
+  "name": "CMHC application",
+  "per": "once",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 103,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:cmhc",
+  "id": "fee:us-ut:cmhc-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   },
+   {
+    "source": "source:us-ut:ut-dopl-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:cpss",
+  "id": "fee:us-ut:cpss-application",
+  "name": "Certification application",
+  "notes": "The office answers in its frequently asked questions that there are no application fees.",
+  "per": "once",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-peer-faq"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:cpss",
+  "id": "fee:us-ut:cpss-recert",
+  "name": "Recertification every two years",
+  "notes": "The recertification form asks for no payment; it needs 20 continuing education hours, including 5 in peer support, 3 in ethics and 2 in suicide prevention.",
+  "per": "period",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-peer-recert"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:cpss",
+  "id": "fee:us-ut:cpss-training",
+  "name": "Training",
+  "notes": "Free under grant funding; travel and lodging may apply.",
+  "per": "once",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-peer-faq"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:lcsw",
+  "id": "fee:us-ut:csw-application",
+  "name": "Certified Social Worker application",
+  "per": "once",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:lcsw",
+  "id": "fee:us-ut:lcsw-application",
+  "name": "LCSW application",
+  "per": "once",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 103,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:lcsw",
+  "id": "fee:us-ut:lcsw-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:physician",
+  "id": "fee:us-ut:md-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 193,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:physician",
+  "id": "fee:us-ut:md-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:mft",
+  "id": "fee:us-ut:mft-application",
+  "name": "MFT application",
+  "per": "once",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 103,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:mft",
+  "id": "fee:us-ut:mft-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   },
+   {
+    "source": "source:us-ut:ut-dopl-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 180,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:pa",
+  "id": "fee:us-ut:pa-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 133,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:pa",
+  "id": "fee:us-ut:pa-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 110,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:pharmacist",
+  "id": "fee:us-ut:pharm-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 73,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:pharmacist",
+  "id": "fee:us-ut:pharm-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:psychologist",
+  "id": "fee:us-ut:psy-application",
+  "name": "Application",
+  "notes": "Fingerprint background check fees are extra.",
+  "per": "once",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 138,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ut:psychologist",
+  "id": "fee:us-ut:psy-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

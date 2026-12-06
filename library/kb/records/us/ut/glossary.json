@@ -1,0 +1,147 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Utah's pre-licensure counselor license.",
+  "id": "term:us-ut:acmhc",
+  "name": "ACMHC",
+  "place": "place:us-ut",
+  "refs": [
+   "credential:us-ut:cmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stands": "Associate Clinical Mental Health Counselor",
+  "type": "term",
+  "url": "https://commerce.utah.gov/dopl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Utah's pre-clinical social work license.",
+  "id": "term:us-ut:csw",
+  "name": "CSW",
+  "place": "place:us-ut",
+  "refs": [
+   "credential:us-ut:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stands": "Certified Social Worker",
+  "type": "term",
+  "url": "https://commerce.utah.gov/dopl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Utah's licensing agency for health and other professions.",
+  "id": "term:us-ut:dopl",
+  "name": "DOPL",
+  "place": "place:us-ut",
+  "refs": [
+   "credential:us-ut:cmhc",
+   "credential:us-ut:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stands": "Division of Professional Licensing",
+  "type": "term",
+  "url": "https://commerce.utah.gov/dopl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Certifies foreign pharmacy graduates.",
+  "id": "term:us-ut:fpgec",
+  "name": "FPGEC",
+  "place": "place:us-ut",
+  "refs": [
+   "credential:us-ut:pharmacist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stands": "Foreign Pharmacy Graduate Examination Committee",
+  "type": "term",
+  "url": "https://nabp.pharmacy"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "An entactogen studied for PTSD.",
+  "id": "term:us-ut:mdma",
+  "name": "MDMA",
+  "place": "place:us-ut",
+  "refs": [
+   "rule:us-ut:behavioral-health-drug-programs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ut:ut-58-37-309"
+   }
+  ],
+  "stands": "3,4-methylenedioxymethamphetamine",
+  "type": "term",
+  "url": "https://www.dea.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The clinical counselor exam from the National Board for Certified Counselors.",
+  "id": "term:us-ut:ncmhce",
+  "name": "NCMHCE",
+  "place": "place:us-ut",
+  "refs": [
+   "credential:us-ut:cmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stands": "National Clinical Mental Health Counseling Examination",
+  "type": "term",
+  "url": "https://www.nbcc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A trauma-related mental health condition.",
+  "id": "term:us-ut:ptsd",
+  "name": "PTSD",
+  "place": "place:us-ut",
+  "refs": [
+   "rule:us-ut:veterans-psychedelic-study"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ut:ut-hb390"
+   }
+  ],
+  "stands": "post-traumatic stress disorder",
+  "type": "term",
+  "url": "https://www.nimh.nih.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Utah's entry addiction counselor license.",
+  "id": "term:us-ut:sudc",
+  "name": "SUDC",
+  "place": "place:us-ut",
+  "refs": [
+   "credential:us-ut:asudc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   }
+  ],
+  "stands": "Substance Use Disorder Counselor",
+  "type": "term",
+  "url": "https://commerce.utah.gov/dopl"
+ }
+]
