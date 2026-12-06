@@ -253,6 +253,17 @@
   "url": "https://doh.wa.gov/bs/node/6682"
  },
  {
+  "id": "source:us-wa:wa-sudp-apply",
+  "kind": "fee_schedule",
+  "name": "DOH: Apply for a Substance Use Disorder Professional certification (fee schedule; cap funded through June 30, 2027)",
+  "place": "place:us-wa",
+  "publisher": "Washington State Department of Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://doh.wa.gov/licenses-permits-and-certificates/professions-new-renew-or-update/substance-use-disorder-professional/apply-certification"
+ },
+ {
   "id": "source:us-wa:wa-sudp-faq",
   "kind": "agency_page",
   "name": "DOH: Substance Use Disorder Professional FAQ (fee cap through June 30, 2027; NAADAC exam)",

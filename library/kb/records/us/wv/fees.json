@@ -1,0 +1,473 @@
+[
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:adc",
+  "id": "fee:us-wv:adc-application",
+  "name": "Application review",
+  "notes": "The board's fee list shows $125 application review, $75 and $225 upgrade amounts without clear pairing; exam costs are separate.",
+  "per": "once",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-cbapp-faq"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:adc",
+  "id": "fee:us-wv:adc-recert",
+  "name": "Recertification every two years",
+  "notes": "Late or rush fee $75.",
+  "per": "period",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-cbapp-recert"
+   },
+   {
+    "source": "source:us-wv:wv-cbapp-faq"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 35,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:aprn",
+  "id": "fee:us-wv:aprn-application",
+  "name": "APRN license application",
+  "per": "once",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-rn-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 90,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:aprn",
+  "id": "fee:us-wv:aprn-renewal",
+  "name": "Biennial APRN renewal",
+  "notes": "The RN renewal fee is waived for active APRNs.",
+  "per": "period",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-rn-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:aprn",
+  "id": "fee:us-wv:aprn-rxa",
+  "name": "Prescriptive authority application",
+  "per": "once",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-rn-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:aprn",
+  "id": "fee:us-wv:aprn-rxa-renewal",
+  "name": "Biennial prescriptive authority renewal",
+  "per": "period",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-rn-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 90,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:licsw",
+  "id": "fee:us-wv:licsw-license",
+  "name": "Biennial license certificate",
+  "notes": "Amount in the rule version effective July 1, 2022; a new fee rule took effect October 9, 2026.",
+  "per": "once",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-sw-fees-2022"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 76,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:licsw",
+  "id": "fee:us-wv:licsw-renewal",
+  "name": "Biennial renewal",
+  "notes": "Amount in the July 2022 rule version.",
+  "per": "period",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-sw-fees-2022"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:lmft",
+  "id": "fee:us-wv:lmft-application",
+  "name": "Initial application",
+  "notes": "The first license is prorated from the renewal fee.",
+  "per": "once",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-mft-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 145,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:lmft",
+  "id": "fee:us-wv:lmft-renewal",
+  "name": "Annual renewal",
+  "notes": "Due June 30.",
+  "per": "year",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-mft-fees"
+   },
+   {
+    "source": "source:us-wv:wv-bec-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:lpc",
+  "id": "fee:us-wv:lpc-application",
+  "name": "Initial application",
+  "notes": "The first license certificate is prorated from the renewal fee.",
+  "per": "once",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-lpc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 145,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:lpc",
+  "id": "fee:us-wv:lpc-renewal",
+  "name": "Annual renewal",
+  "notes": "Due June 30; $100 late fee within 60 days.",
+  "per": "year",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-lpc-fees"
+   },
+   {
+    "source": "source:us-wv:wv-bec-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:physician",
+  "id": "fee:us-wv:md-application",
+  "name": "Application",
+  "notes": "$50 of it goes to the physician health program.",
+  "per": "once",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-bom-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:physician",
+  "id": "fee:us-wv:md-renewal",
+  "name": "Biennial active renewal",
+  "notes": "Including $50 for the physician health program.",
+  "per": "period",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-bom-fees"
+   },
+   {
+    "source": "source:us-wv:wv-bom-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:pa",
+  "id": "fee:us-wv:pa-application",
+  "name": "Application",
+  "notes": "Plus $50 for the physician health program.",
+  "per": "once",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-bom-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:pa",
+  "id": "fee:us-wv:pa-renewal",
+  "name": "Biennial renewal",
+  "notes": "Plus $50 for the physician health program.",
+  "per": "period",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-bom-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 255,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:pharmacist",
+  "id": "fee:us-wv:pharm-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-bop-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:pharmacist",
+  "id": "fee:us-wv:pharm-renewal",
+  "name": "Biennial renewal",
+  "notes": "$100 plus the $20 pharmacist recovery network fee; $100 late fee.",
+  "per": "period",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-bop-renew"
+   },
+   {
+    "source": "source:us-wv:wv-bop-prn"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:prss",
+  "id": "fee:us-wv:prss-application",
+  "name": "Application review",
+  "notes": "Exam costs are separate; adding the mental health track costs $50.",
+  "per": "once",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-cbapp-faq"
+   },
+   {
+    "source": "source:us-wv:wv-cbapp-apps"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:prss",
+  "id": "fee:us-wv:prss-recert",
+  "name": "Recertification every two years",
+  "notes": "Per credential; $75 late fee after August 30.",
+  "per": "period",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-prss-recert"
+   },
+   {
+    "source": "source:us-wv:wv-cbapp-faq"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:psychologist",
+  "id": "fee:us-wv:psy-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-psy-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 405,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:psychologist",
+  "id": "fee:us-wv:psy-oral",
+  "name": "Oral exam",
+  "notes": "Continued oral exam $180.",
+  "per": "attempt",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-psy-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 405,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:psychologist",
+  "id": "fee:us-wv:psy-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-psy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wv:psychologist",
+  "id": "fee:us-wv:psy-supervision",
+  "name": "Annual supervision fee",
+  "notes": "While practicing under supervision.",
+  "per": "year",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-psy-fees"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ }
+]

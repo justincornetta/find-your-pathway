@@ -1,0 +1,243 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wv:adc-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Alcohol and Drug Counselor exam",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-cbapp-apps"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wv:adc-experience",
+  "kind": "experience_hours",
+  "name": "Six years of qualifying experience, at least three of them supervised substance use disorder work",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-cbapp-apps"
+   }
+  ],
+  "summary": "An accredited degree counts for three years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wv:adc-supervision",
+  "kind": "supervised_hours",
+  "name": "100 to 300 hours of supervision, depending on education",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-cbapp-apps"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wv:adc-training",
+  "kind": "training_program",
+  "name": "300 hours of training, 70 specific to substance use disorder counseling",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-cbapp-apps"
+   }
+  ],
+  "summary": "Including six hours of ethics.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wv:aprn-collab",
+  "kind": "experience_hours",
+  "name": "Three years of prescriptive authority under a physician collaborative agreement",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-rxa-reqs"
+   }
+  ],
+  "summary": "Waived with three years of prescriptive authority elsewhere.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wv:licsw-hours",
+  "kind": "supervised_hours",
+  "name": "Two years of full-time employment and 3,000 hours of practice",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-licsw-page"
+   }
+  ],
+  "summary": "With at least 100 hours of face-to-face supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wv:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised MFT experience over at least two years (1,500 over one year with a doctorate)",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-aamft"
+   }
+  ],
+  "summary": "At least half direct client contact.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wv:lpc-exam",
+  "kind": "exam",
+  "name": "Pass the NCE, NCMHCE or CRC exam",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-bec-becoming"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wv:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised counseling after the master's degree (1,500 after a doctorate), at least half direct client contact",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-lpc-rule"
+   },
+   {
+    "source": "source:us-wv:wv-30-31-8"
+   }
+  ],
+  "summary": "One hour of individual supervision for every 20 hours of practice; the statute sets at least two years after a master's.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wv:md-gme",
+  "kind": "position",
+  "name": "One year of approved graduate medical education (two for international graduates)",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-30-3-10"
+   }
+  ],
+  "summary": "All USMLE parts must be passed within 10 years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wv:pa-notification",
+  "kind": "other",
+  "name": "File a practice notification with a collaborating physician and facility",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-30-3e-10a"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wv:pharm-intern",
+  "kind": "supervised_hours",
+  "name": "1,500 internship hours",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-bop-steps"
+   }
+  ],
+  "summary": "Usually credited through an accredited school's experiential program.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wv:prss-education",
+  "kind": "training_program",
+  "name": "High school diploma and 46 clock hours of domain education",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-cbapp-apps"
+   }
+  ],
+  "summary": "The mental health track adds 15 hours, including Mental Health First Aid and suicide prevention.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wv:prss-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Peer Recovery exam",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-cbapp-apps"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wv:prss-experience",
+  "kind": "supervised_hours",
+  "name": "500 hours of paid or volunteer peer work",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-cbapp-apps"
+   }
+  ],
+  "summary": "With 30 hours of supervision (25 for the mental health track), at least four times a month.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wv:psy-oral",
+  "kind": "exam",
+  "name": "Pass the board's oral exam",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-psy-doctoral"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wv:psy-supervision",
+  "kind": "supervised_hours",
+  "name": "A 1,800-hour internship and one year of supervision, or two years of supervised practice without one",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-psy-doctoral"
+   }
+  ],
+  "summary": "With quarterly reports to the board.",
+  "type": "requirement"
+ }
+]

@@ -1,0 +1,103 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wv:bop",
+  "kind": "board",
+  "name": "West Virginia Board of Pharmacy",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-bop-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.wvbop.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wv:psych-board",
+  "kind": "board",
+  "name": "West Virginia Board of Examiners of Psychologists",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-psy-doctoral"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://psychbd.wv.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wv:rn-board",
+  "kind": "board",
+  "name": "West Virginia Board of Registered Nurses",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-rn-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://wvrnboard.wv.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wv:sw-board",
+  "kind": "board",
+  "name": "West Virginia Board of Social Work",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-licsw-page"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.wvsocialworkboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wv:wvbec",
+  "kind": "board",
+  "name": "West Virginia Board of Examiners in Counseling",
+  "notes": "Licenses professional counselors and marriage and family therapists; licenses renew yearly by June 30.",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-30-31-8"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://wvbec.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wv:wvbom",
+  "kind": "board",
+  "name": "West Virginia Board of Medicine",
+  "notes": "Licenses physicians (MD), podiatrists and physician assistants.",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-bom-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://wvbom.wv.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wv:wvcbapp",
+  "kind": "certifying_body",
+  "name": "West Virginia Certification Board for Addiction and Prevention Professionals (WVCBAPP)",
+  "notes": "IC&RC member board that certifies addiction counselors and peer recovery support specialists.",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-cbapp-apps"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.wvcbapp.org"
+ }
+]

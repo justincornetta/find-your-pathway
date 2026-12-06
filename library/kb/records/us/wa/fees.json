@@ -414,19 +414,19 @@
   "type": "fee"
  },
  {
-  "amount": 100,
+  "amount": 200,
   "audience": "everyone",
   "checked": "2026-12-04",
   "currency": "USD",
   "for": "credential:us-wa:sudp",
   "id": "fee:us-wa:sudp-application",
   "name": "Application and initial certification",
-  "notes": "Capped at $100 through June 30, 2027; the rule's uncapped amounts are $260 plus $295.",
+  "notes": "$100 application plus $100 initial certification, each capped at $100 through June 30, 2027; the rule's uncapped amounts are $260 plus $295.",
   "per": "once",
   "place": "place:us-wa",
   "sources": [
    {
-    "source": "source:us-wa:wa-sudp-faq"
+    "source": "source:us-wa:wa-sudp-apply"
    },
    {
     "source": "source:us-wa:wa-sudp-fees"
@@ -448,7 +448,7 @@
   "place": "place:us-wa",
   "sources": [
    {
-    "source": "source:us-wa:wa-sudp-faq"
+    "source": "source:us-wa:wa-sudp-apply"
    },
    {
     "source": "source:us-wa:wa-sudp-fees"
