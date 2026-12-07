@@ -1,0 +1,62 @@
+[
+ {
+  "about": [
+   "credential:us-mp:aprn"
+  ],
+  "askOf": "issuer:us-mp:bon",
+  "checked": "2026-12-04",
+  "id": "question:us-mp:aprn-fees",
+  "name": "What does the Advanced Practice Registered Nurse (APRN) cost to apply for and renew?",
+  "notes": "The Board of Nursing publishes no current APRN fee schedule online.",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-aanp"
+   },
+   {
+    "source": "source:us-mp:mp-bon-ccr"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-mp:aprn"
+  ],
+  "askOf": "issuer:us-mp:bon",
+  "checked": "2026-12-04",
+  "id": "question:us-mp:aprn-fees-verify",
+  "name": "What does the Northern Mariana Islands Board of Nursing charge to license and renew an APRN?",
+  "notes": "The board reported in its 2024 citizen-centric report that it was updating its rules.",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-bon-ccr"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-mp:prs"
+  ],
+  "askOf": "issuer:us-mp:psamhcb",
+  "checked": "2026-12-04",
+  "id": "question:us-mp:prs-fees",
+  "name": "What does the Peer Recovery Specialist (PRS) cost to apply for and renew?",
+  "notes": "The regional certification board publishes no application, exam or renewal amounts.",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-icrc"
+   },
+   {
+    "source": "source:us-mp:mp-pbhcc"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]
