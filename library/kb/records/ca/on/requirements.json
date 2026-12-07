@@ -1,0 +1,114 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-on:cnple",
+  "kind": "exam",
+  "name": "Pass the Canadian Nurse Practitioner Licensure Exam (CNPLE) and CNO's jurisprudence exam",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cno-fees"
+   }
+  ],
+  "summary": "The CNPLE fee is paid to the exam provider.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-on:cpbao-jee",
+  "kind": "exam",
+  "name": "Pass the Jurisprudence and Ethics Examination (JEE)",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpbao-exams"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-on:cpbao-oral",
+  "kind": "exam",
+  "name": "Pass the oral examination after the period of supervised practice",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpbao-exams"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-on:crpo-exam",
+  "kind": "exam",
+  "name": "Pass the CRPO registration exam",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-crpo-exam"
+   }
+  ],
+  "summary": "Offered spring and fall; first attempt within two years of applying.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-on:crpo-hours",
+  "kind": "supervised_hours",
+  "name": "450 hours of direct client contact and 100 hours of clinical supervision",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-crpo-exam"
+   }
+  ],
+  "summary": "Must be completed within five years of becoming an RP (Qualifying).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-on:crpo-jurisprudence",
+  "kind": "training_program",
+  "name": "Complete CRPO's jurisprudence e-learning module",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-crpo-apply"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-on:np-program",
+  "kind": "degree",
+  "name": "Complete an approved nurse practitioner program",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cno-fees"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-on:ocp-je",
+  "kind": "exam",
+  "name": "Pass OCP's jurisprudence, ethics and professionalism exam",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-ocp-fees"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

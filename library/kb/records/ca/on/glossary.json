@@ -1,0 +1,200 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates nurses and nurse practitioners in Ontario.",
+  "id": "term:ca-on:cno",
+  "name": "CNO",
+  "place": "place:ca-on",
+  "refs": [
+   "issuer:ca-on:cno"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-on:on-cno-fees"
+   }
+  ],
+  "stands": "College of Nurses of Ontario",
+  "type": "term",
+  "url": "https://www.cno.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The organization that develops and administers the CRPO registration exam.",
+  "id": "term:ca-on:compass",
+  "name": "COMPASS",
+  "place": "place:ca-on",
+  "refs": [
+   "credential:ca-on:rp"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-on:on-crpo-apply"
+   }
+  ],
+  "stands": "COMPASS",
+  "type": "term",
+  "url": "https://crpo.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates psychologists in Ontario.",
+  "id": "term:ca-on:cpbao",
+  "name": "CPBAO",
+  "place": "place:ca-on",
+  "refs": [
+   "issuer:ca-on:cpbao"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpbao-fees"
+   }
+  ],
+  "stands": "College of Psychologists and Behaviour Analysts of Ontario",
+  "type": "term",
+  "url": "https://cpbao.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates physicians and physician assistants in Ontario.",
+  "id": "term:ca-on:cpso",
+  "name": "CPSO",
+  "place": "place:ca-on",
+  "refs": [
+   "issuer:ca-on:cpso"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpso-fees"
+   }
+  ],
+  "stands": "College of Physicians and Surgeons of Ontario",
+  "type": "term",
+  "url": "https://www.cpso.on.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates psychotherapists in Ontario.",
+  "id": "term:ca-on:crpo",
+  "name": "CRPO",
+  "place": "place:ca-on",
+  "refs": [
+   "issuer:ca-on:crpo"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-on:on-crpo-fees"
+   }
+  ],
+  "stands": "College of Registered Psychotherapists of Ontario",
+  "type": "term",
+  "url": "https://crpo.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Ontario's psychology law and ethics exam.",
+  "id": "term:ca-on:jee",
+  "name": "JEE",
+  "place": "place:ca-on",
+  "refs": [
+   "credential:ca-on:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpbao-fees"
+   }
+  ],
+  "stands": "Jurisprudence and Ethics Examination",
+  "type": "term",
+  "url": "https://cpbao.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates pharmacists in Ontario.",
+  "id": "term:ca-on:ocp",
+  "name": "OCP",
+  "place": "place:ca-on",
+  "refs": [
+   "issuer:ca-on:ocp"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-on:on-ocp-fees"
+   }
+  ],
+  "stands": "Ontario College of Pharmacists",
+  "type": "term",
+  "url": "https://ocpinfo.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates social workers in Ontario.",
+  "id": "term:ca-on:ocswssw",
+  "name": "OCSWSSW",
+  "place": "place:ca-on",
+  "refs": [
+   "issuer:ca-on:ocswssw"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-on:on-ocswssw-fees"
+   }
+  ],
+  "stands": "Ontario College of Social Workers and Social Service Workers",
+  "type": "term",
+  "url": "https://www.ocswssw.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Ontario's umbrella health professions law.",
+  "id": "term:ca-on:rhpa",
+  "name": "RHPA",
+  "place": "place:ca-on",
+  "refs": [
+   "rule:ca-on:psychotherapy-controlled-act"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-on:on-rhpa"
+   }
+  ],
+  "stands": "Regulated Health Professions Act",
+  "type": "term",
+  "url": "https://www.ontario.ca/laws/statute/91r18"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Voluntary Ontario association designation.",
+  "id": "term:ca-on:rmft",
+  "name": "RMFT",
+  "place": "place:ca-on",
+  "refs": [
+   "question:ca-on:mft-credential"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-on:on-rhpa"
+   }
+  ],
+  "stands": "Registered Marriage and Family Therapist",
+  "type": "term",
+  "url": "https://www.oamft.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Ontario's regulated psychotherapy title.",
+  "id": "term:ca-on:rp",
+  "name": "RP",
+  "place": "place:ca-on",
+  "refs": [
+   "credential:ca-on:rp"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-on:on-crpo-apply"
+   }
+  ],
+  "stands": "Registered Psychotherapist",
+  "type": "term",
+  "url": "https://crpo.ca"
+ }
+]

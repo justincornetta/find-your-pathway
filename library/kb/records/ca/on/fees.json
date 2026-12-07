@@ -1,0 +1,500 @@
+[
+ {
+  "amount": 1725,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:physician",
+  "id": "fee:ca-on:md-annual",
+  "name": "Annual membership fee",
+  "notes": "$431.25 penalty if paid after June 1.",
+  "per": "year",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpso-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 1035,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:physician",
+  "id": "fee:ca-on:md-application",
+  "name": "Application fee (all other classes)",
+  "per": "once",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpso-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 368,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:np",
+  "id": "fee:ca-on:np-annual",
+  "name": "Annual renewal fee (2026)",
+  "notes": "Plus HST; $386 in 2027.",
+  "per": "year",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cno-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 433,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:np",
+  "id": "fee:ca-on:np-application",
+  "name": "Application fee (2026)",
+  "notes": "Plus HST; $454 in 2027.",
+  "per": "once",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cno-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 40,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:np",
+  "id": "fee:ca-on:np-jurisprudence",
+  "name": "Jurisprudence exam (2026)",
+  "notes": "Plus HST; $42 in 2027.",
+  "per": "attempt",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cno-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 138,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:np",
+  "id": "fee:ca-on:np-registration",
+  "name": "NP registration fee (2026)",
+  "notes": "Plus HST; $144 in 2027.",
+  "per": "once",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cno-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 425,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:pa",
+  "id": "fee:ca-on:pa-annual",
+  "name": "Physician assistant annual membership fee",
+  "per": "year",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpso-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:pa",
+  "id": "fee:ca-on:pa-application",
+  "name": "Physician assistant application fee",
+  "per": "once",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpso-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 113.77,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:pharmacist",
+  "id": "fee:ca-on:pharm-application",
+  "name": "Application fee on a complete application, 2026",
+  "notes": "Plus HST.",
+  "per": "once",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-ocp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 907.67,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:pharmacist",
+  "id": "fee:ca-on:pharm-issuance",
+  "name": "Issuance fee, Part A (registration March 10 to August 31), 2026",
+  "notes": "Plus HST; half that from September 1.",
+  "per": "once",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-ocp-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 208.08,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:pharmacist",
+  "id": "fee:ca-on:pharm-je",
+  "name": "Jurisprudence exam, 2026",
+  "notes": "Plus HST.",
+  "per": "attempt",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-ocp-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 453.89,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:pharmacist",
+  "id": "fee:ca-on:pharm-preregistration",
+  "name": "Initial application (pre-registration), 2026",
+  "notes": "Plus HST; valid five years.",
+  "per": "once",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-ocp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 907.67,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:pharmacist",
+  "id": "fee:ca-on:pharm-renewal",
+  "name": "Annual renewal, Part A, 2026",
+  "notes": "Plus HST; $935.80 in 2027.",
+  "per": "year",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-ocp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 1200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:psychologist",
+  "id": "fee:ca-on:psy-annual",
+  "name": "Annual fee, autonomous practice (2026-2027)",
+  "notes": "20% penalty if paid after June 1.",
+  "per": "year",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpbao-renewal"
+   },
+   {
+    "source": "source:ca-on:on-cpbao-bylaw18"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 230,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:psychologist",
+  "id": "fee:ca-on:psy-application",
+  "name": "Application for supervised practice",
+  "notes": "A September 2026 bylaw proposal would raise this to $299.",
+  "per": "once",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpbao-fees"
+   },
+   {
+    "source": "source:ca-on:on-cpbao-bylaw18"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:psychologist",
+  "id": "fee:ca-on:psy-jee",
+  "name": "Jurisprudence and Ethics Examination",
+  "notes": "Proposed to rise to $270.",
+  "per": "attempt",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpbao-fees"
+   },
+   {
+    "source": "source:ca-on:on-cpbao-bylaw18"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 550,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:psychologist",
+  "id": "fee:ca-on:psy-oral",
+  "name": "Oral examination",
+  "notes": "Proposed to rise to $740.",
+  "per": "attempt",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpbao-fees"
+   },
+   {
+    "source": "source:ca-on:on-cpbao-bylaw18"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 600,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:psychologist",
+  "id": "fee:ca-on:psy-supervised-annual",
+  "name": "Annual fee, supervised practice",
+  "notes": "Invoiced in two instalments.",
+  "per": "year",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpbao-renewal"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 641,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:rp",
+  "id": "fee:ca-on:rp-annual",
+  "name": "Registered Psychotherapist registration or renewal",
+  "notes": "Plus HST.",
+  "per": "year",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-crpo-fees"
+   },
+   {
+    "source": "source:ca-on:on-crpo-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 173,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:rp",
+  "id": "fee:ca-on:rp-application",
+  "name": "Application (recognized program)",
+  "notes": "Plus HST; non-recognized programs add a $108 education assessment.",
+  "per": "once",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-crpo-apply"
+   },
+   {
+    "source": "source:ca-on:on-crpo-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 545,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:rp",
+  "id": "fee:ca-on:rp-exam",
+  "name": "Registration exam",
+  "notes": "Plus HST; paid to COMPASS, the exam provider.",
+  "per": "attempt",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-crpo-exam"
+   },
+   {
+    "source": "source:ca-on:on-crpo-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 157,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:rp",
+  "id": "fee:ca-on:rp-jurisprudence",
+  "name": "Jurisprudence e-learning module",
+  "notes": "Plus HST.",
+  "per": "once",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-crpo-apply"
+   }
+  ],
+  "stage": "training",
+  "type": "fee"
+ },
+ {
+  "amount": 350,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:rp",
+  "id": "fee:ca-on:rp-qualifying",
+  "name": "RP (Qualifying) registration or renewal",
+  "notes": "Plus HST.",
+  "per": "year",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-crpo-fees"
+   },
+   {
+    "source": "source:ca-on:on-crpo-renewal"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:rsw",
+  "id": "fee:ca-on:rsw-application",
+  "name": "Application fee",
+  "per": "once",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-ocswssw-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-on:rsw",
+  "id": "fee:ca-on:rsw-registration",
+  "name": "Annual registration fee",
+  "notes": "$300 for new graduates in their first year; unchanged for 2027.",
+  "per": "year",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-ocswssw-fees"
+   },
+   {
+    "source": "source:ca-on:on-ocswssw-2027"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

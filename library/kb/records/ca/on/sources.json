@@ -1,0 +1,156 @@
+[
+ {
+  "id": "source:ca-on:on-cno-fees",
+  "kind": "fee_schedule",
+  "name": "CNO: Application and membership fees (2026 and 2027)",
+  "place": "place:ca-on",
+  "publisher": "College of Nurses of Ontario",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cno.org/become-a-nurse/fees/application-membership-fees"
+ },
+ {
+  "id": "source:ca-on:on-cpbao-bylaw18",
+  "kind": "proposed_regulation",
+  "name": "CPBAO By-law 18: Fees, proposed amendments (September 2026)",
+  "place": "place:ca-on",
+  "publisher": "College of Psychologists and Behaviour Analysts of Ontario",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cpbao.ca/wp-content/uploads/By-Law-18-Proposed-Amendments-September-2026.pdf"
+ },
+ {
+  "id": "source:ca-on:on-cpbao-exams",
+  "kind": "agency_page",
+  "name": "CPBAO Registration Guidelines Section G: Examinations (EPPP, JEE, oral) (Sept 2026)",
+  "place": "place:ca-on",
+  "publisher": "College of Psychologists and Behaviour Analysts of Ontario",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cpbao.ca/cpo_resources/psychologist-g-examinations/"
+ },
+ {
+  "id": "source:ca-on:on-cpbao-fees",
+  "kind": "fee_schedule",
+  "name": "CPBAO Registration Guidelines Appendix A: Fees in the registration process",
+  "place": "place:ca-on",
+  "publisher": "College of Psychologists and Behaviour Analysts of Ontario",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cpbao.ca/cpo_resources/registration-guidelines-appendix-a-fees-in-the-registration-process/"
+ },
+ {
+  "id": "source:ca-on:on-cpbao-renewal",
+  "kind": "fee_schedule",
+  "name": "CPBAO: Membership renewal 2026-2027 fees",
+  "place": "place:ca-on",
+  "publisher": "College of Psychologists and Behaviour Analysts of Ontario",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cpbao.ca/members/member-services/membership-renewal/"
+ },
+ {
+  "id": "source:ca-on:on-cpso-fees",
+  "kind": "fee_schedule",
+  "name": "CPSO fee schedule",
+  "place": "place:ca-on",
+  "publisher": "College of Physicians and Surgeons of Ontario",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cpso.on.ca/physicians/your-practice/membership-services/fee-schedule"
+ },
+ {
+  "id": "source:ca-on:on-crpo-apply",
+  "kind": "agency_page",
+  "name": "CRPO: Application overview (application fees; substantial completion rules changing January 1, 2027)",
+  "place": "place:ca-on",
+  "publisher": "College of Registered Psychotherapists of Ontario",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://crpo.ca/apply-to-crpo/how-to-apply/application-overview/"
+ },
+ {
+  "id": "source:ca-on:on-crpo-exam",
+  "kind": "exam_bulletin",
+  "name": "CRPO: Requirements and writing the registration exam ($545 plus HST, paid to COMPASS)",
+  "place": "place:ca-on",
+  "publisher": "College of Registered Psychotherapists of Ontario",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://crpo.ca/registrant-information/registrant-requirements/requirements-writing-the-exam/"
+ },
+ {
+  "id": "source:ca-on:on-crpo-fees",
+  "kind": "fee_schedule",
+  "name": "CRPO fees (rates as of June 16, 2026, before HST)",
+  "place": "place:ca-on",
+  "publisher": "College of Registered Psychotherapists of Ontario",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://crpo.ca/wp-content/uploads/2024/09/Fee-Increase-Effective-June-16-FINAL-new-rates.pdf"
+ },
+ {
+  "id": "source:ca-on:on-crpo-renewal",
+  "kind": "fee_schedule",
+  "name": "CRPO: Registration renewal fees",
+  "place": "place:ca-on",
+  "publisher": "College of Registered Psychotherapists of Ontario",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://crpo.ca/registrant-information/registrant-requirements/registration-renewal/"
+ },
+ {
+  "id": "source:ca-on:on-ocp-fees",
+  "kind": "fee_schedule",
+  "name": "OCP schedule of fees (2026 and 2027)",
+  "place": "place:ca-on",
+  "publisher": "Ontario College of Pharmacists",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ocpinfo.com/wp-content/uploads/2025/05/schedule-of-fees.pdf"
+ },
+ {
+  "id": "source:ca-on:on-ocswssw-2027",
+  "kind": "agency_page",
+  "name": "OCSWSSW: No increase to registration and renewal fees for 2027 (June 30, 2026)",
+  "place": "place:ca-on",
+  "publisher": "Ontario College of Social Workers and Social Service Workers",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ocswssw.org/2026/06/30/college-update-no-increase-to-registration-and-renewal-fees-for-2027-reminder-on-2026-ccp-required-resources/"
+ },
+ {
+  "id": "source:ca-on:on-ocswssw-fees",
+  "kind": "fee_schedule",
+  "name": "OCSWSSW fee chart (application $100; registration $400)",
+  "place": "place:ca-on",
+  "publisher": "Ontario College of Social Workers and Social Service Workers",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ocswssw.org/ocswssw-resources/fee-chart/"
+ },
+ {
+  "id": "source:ca-on:on-rhpa",
+  "kind": "statute",
+  "name": "Regulated Health Professions Act, 1991, S.O. 1991, c. 18, s. 27(2), para. 14 (controlled act of psychotherapy, in force Dec 31, 2017)",
+  "place": "place:ca-on",
+  "publisher": "Government of Ontario (e-Laws)",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ontario.ca/laws/statute/91r18"
+ }
+]
