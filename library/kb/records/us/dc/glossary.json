@@ -1,0 +1,110 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "DC's addiction counselor certification, in levels I and II.",
+  "id": "term:us-dc:cac",
+  "name": "CAC",
+  "place": "place:us-dc",
+  "refs": [
+   "credential:us-dc:cac-ii"
+  ],
+  "sources": [
+   {
+    "source": "source:us-dc:dc-3-1208-52"
+   }
+  ],
+  "stands": "Certified Addiction Counselor",
+  "type": "term",
+  "url": "https://dchealth.dc.gov/service/professional-counseling-licensing"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "DC's behavioral health agency.",
+  "id": "term:us-dc:dbh",
+  "name": "DBH",
+  "place": "place:us-dc",
+  "refs": [
+   "credential:us-dc:cps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-dc:dc-dbh-peer"
+   }
+  ],
+  "stands": "Department of Behavioral Health",
+  "type": "term",
+  "url": "https://dbh.dc.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "DC's compiled regulations.",
+  "id": "term:us-dc:dcmr",
+  "name": "DCMR",
+  "place": "place:us-dc",
+  "refs": [
+   "credential:us-dc:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-dc:dc-lgpc-regs"
+   }
+  ],
+  "stands": "District of Columbia Municipal Regulations",
+  "type": "term",
+  "url": "https://www.dcregs.dc.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "DC's pre-independent counselor license.",
+  "id": "term:us-dc:lgpc",
+  "name": "LGPC",
+  "place": "place:us-dc",
+  "refs": [
+   "credential:us-dc:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-dc:dc-lgpc-regs"
+   }
+  ],
+  "stands": "Licensed Graduate Professional Counselor",
+  "type": "term",
+  "url": "https://dchealth.dc.gov/service/professional-counseling-licensing"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "DC's entry-level master's social work license.",
+  "id": "term:us-dc:lgsw",
+  "name": "LGSW",
+  "place": "place:us-dc",
+  "refs": [
+   "credential:us-dc:licsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-dc:dc-3-1208-04"
+   }
+  ],
+  "stands": "Licensed Graduate Social Worker",
+  "type": "term",
+  "url": "https://dchealth.dc.gov/service/social-work-licensing"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "DC's police force.",
+  "id": "term:us-dc:mpd",
+  "name": "MPD",
+  "place": "place:us-dc",
+  "refs": [
+   "rule:us-dc:initiative-81"
+  ],
+  "sources": [
+   {
+    "source": "source:us-dc:dc-law-23-268"
+   }
+  ],
+  "stands": "Metropolitan Police Department",
+  "type": "term",
+  "url": "https://mpdc.dc.gov"
+ }
+]
