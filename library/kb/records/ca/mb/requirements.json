@@ -1,0 +1,61 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-mb:cnple",
+  "kind": "exam",
+  "name": "Pass the Canadian Nurse Practitioner Licensure Exam (CNPLE)",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-crnm-np"
+   }
+  ],
+  "summary": "Used in Manitoba from May 2026.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-mb:np-program",
+  "kind": "degree",
+  "name": "Complete an approved nurse practitioner program",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-crnm-np"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-mb:pam-jurisprudence",
+  "kind": "exam",
+  "name": "Pass PAM's jurisprudence exam",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-pam-candidate"
+   }
+  ],
+  "summary": "50-question open-book online exam; 80% to pass.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-mb:pam-oral",
+  "kind": "exam",
+  "name": "Pass PAM's oral examination",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-pam-candidate"
+   },
+   {
+    "source": "source:ca-mb:mb-pam-oral"
+   }
+  ],
+  "summary": "The last step, after all candidacy requirements and a supervisor's readiness rating.",
+  "type": "requirement"
+ }
+]

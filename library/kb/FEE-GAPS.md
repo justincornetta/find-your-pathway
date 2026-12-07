@@ -98,7 +98,7 @@ Credentials whose fees no primary source publishes, after the search the build r
 
 Facts recorded on partial evidence, to confirm before the pull request. Generated from open questions ending -verify.
 
-15 open across 10 places.
+16 open across 11 places.
 
 ## ca-ab
 
@@ -107,6 +107,10 @@ Facts recorded on partial evidence, to confirm before the pull request. Generate
 ## ca-bc
 
 - **What will CHCPBC charge to register psychotherapists from November 29, 2027?** (rule:ca-bc:psychotherapy-regulation, credential:ca-bc:rcc): Recheck once the college publishes psychotherapy bylaws and fees; the RCC record should then point to the regulated licence.
+
+## ca-mb
+
+- **Does MCSW require the ASWB exam, and what are its full registration requirements?** (credential:ca-mb:rsw): Only the fee schedule was confirmed; check the registration requirements page.
 
 ## us
 

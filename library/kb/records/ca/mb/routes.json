@@ -1,0 +1,221 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-mb:np",
+  "fees": [
+   "fee:ca-mb:np-cnple-processing",
+   "fee:ca-mb:np-application",
+   "fee:ca-mb:np-registration",
+   "fee:ca-mb:np-practice"
+  ],
+  "id": "route:ca-mb:np",
+  "kind": "original",
+  "name": "Registered Nurse (Nurse Practitioner), RN(NP)",
+  "place": "place:ca-mb",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-crnm-np"
+   },
+   {
+    "source": "source:ca-mb:mb-crnm-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-mb:np-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca-mb:cnple"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-mb:pa",
+  "fees": [
+   "fee:ca-mb:pa-documentation",
+   "fee:ca-mb:pa-registration",
+   "fee:ca-mb:pa-practice"
+  ],
+  "id": "route:ca-mb:pa",
+  "kind": "original",
+  "name": "Physician Assistant certificate of practice",
+  "place": "place:ca-mb",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-cpsm-fees"
+   },
+   {
+    "source": "source:ca-mb:mb-cpsm-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:paccc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-mb:pharmacist",
+  "fees": [
+   "fee:ca-mb:pharm-application",
+   "fee:ca-mb:pharm-registration",
+   "fee:ca-mb:pharm-licence"
+  ],
+  "id": "route:ca-mb:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist licence",
+  "place": "place:ca-mb",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-cphm-fees"
+   },
+   {
+    "source": "source:ca-mb:mb-cphm-fees-2025"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:pebc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-mb:physician",
+  "fees": [
+   "fee:ca-mb:md-documentation",
+   "fee:ca-mb:md-registration",
+   "fee:ca-mb:md-practice"
+  ],
+  "id": "route:ca-mb:physician",
+  "kind": "original",
+  "name": "Physician certificate of practice (full practising)",
+  "place": "place:ca-mb",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-cpsm-fees"
+   },
+   {
+    "source": "source:ca-mb:mb-cpsm-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:mccqe"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:ca:specialty-certification"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-mb:psychologist",
+  "fees": [
+   "fee:ca-mb:psy-application",
+   "fee:ca-mb:psy-jurisprudence",
+   "fee:ca-mb:psy-oral",
+   "fee:ca-mb:psy-candidate-annual",
+   "fee:ca-mb:psy-annual"
+  ],
+  "id": "route:ca-mb:psychologist",
+  "kind": "original",
+  "name": "Registered Psychologist",
+  "place": "place:ca-mb",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-pam-candidate"
+   },
+   {
+    "source": "source:ca-mb:mb-pam-fees"
+   },
+   {
+    "source": "source:ca-mb:mb-pam-oral"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca-mb:pam-jurisprudence"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:ca-mb:pam-oral"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-mb:rsw",
+  "fees": [
+   "fee:ca-mb:rsw-application",
+   "fee:ca-mb:rsw-annual"
+  ],
+  "id": "route:ca-mb:rsw",
+  "kind": "original",
+  "name": "Registered Social Worker (RSW)",
+  "place": "place:ca-mb",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-mcsw-fees"
+   },
+   {
+    "source": "source:ca-mb:mb-mcsw-fee-notice"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   }
+  ],
+  "type": "route"
+ }
+]

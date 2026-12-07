@@ -1,0 +1,394 @@
+[
+ {
+  "amount": 210,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:physician",
+  "id": "fee:ca-mb:md-documentation",
+  "name": "Applicant's documentation fee",
+  "notes": "Not charged to Manitoba medical graduates.",
+  "per": "once",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-cpsm-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 2530,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:physician",
+  "id": "fee:ca-mb:md-practice",
+  "name": "Annual certificate of practice, 2026/2027",
+  "notes": "$420 a month if pro-rated.",
+  "per": "year",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-cpsm-fees"
+   },
+   {
+    "source": "source:ca-mb:mb-cpsm-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:physician",
+  "id": "fee:ca-mb:md-registration",
+  "name": "Certificate of registration fee",
+  "per": "once",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-cpsm-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 152.25,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:np",
+  "id": "fee:ca-mb:np-application",
+  "name": "Nurse practitioner application processing fee",
+  "notes": "Including GST; $307.13 for endorsement from another jurisdiction.",
+  "per": "once",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-crnm-np"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 220.5,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:np",
+  "id": "fee:ca-mb:np-cnple-processing",
+  "name": "CNPLE application processing fee",
+  "notes": "Including GST; the exam itself is paid to the exam provider.",
+  "per": "once",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-crnm-np"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 847.1,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:np",
+  "id": "fee:ca-mb:np-practice",
+  "name": "Annual certificate of practice, RN(NP)",
+  "notes": "Including GST; the same for 2026 and 2027, pro-rated by quarter in the first year.",
+  "per": "year",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-crnm-np"
+   },
+   {
+    "source": "source:ca-mb:mb-crnm-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 52.5,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:np",
+  "id": "fee:ca-mb:np-registration",
+  "name": "Certificate of registration",
+  "notes": "Including GST.",
+  "per": "once",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-crnm-np"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 330,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:pa",
+  "id": "fee:ca-mb:pa-documentation",
+  "name": "Applicant's documentation fee",
+  "notes": "Not charged to Manitoba physician assistant graduates.",
+  "per": "once",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-cpsm-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 493,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:pa",
+  "id": "fee:ca-mb:pa-practice",
+  "name": "Annual certificate of practice, 2026/2027",
+  "per": "year",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-cpsm-fees"
+   },
+   {
+    "source": "source:ca-mb:mb-cpsm-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:pa",
+  "id": "fee:ca-mb:pa-registration",
+  "name": "Certificate of registration fee",
+  "per": "once",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-cpsm-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 155,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:pharmacist",
+  "id": "fee:ca-mb:pharm-application",
+  "name": "Application fee",
+  "notes": "Plus GST.",
+  "per": "once",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-cphm-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 1170,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:pharmacist",
+  "id": "fee:ca-mb:pharm-licence",
+  "name": "Annual practising licence, 2026",
+  "notes": "Plus GST ($1,228.50).",
+  "per": "year",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-cphm-fees-2025"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 618,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:pharmacist",
+  "id": "fee:ca-mb:pharm-registration",
+  "name": "Initial registration processing fee",
+  "notes": "Plus GST, with a $412 initial pharmacist processing fee.",
+  "per": "once",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-cphm-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 1500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:psychologist",
+  "id": "fee:ca-mb:psy-annual",
+  "name": "Annual registration, registered psychologist",
+  "per": "year",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-pam-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:psychologist",
+  "id": "fee:ca-mb:psy-application",
+  "name": "Candidate application",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-pam-candidate"
+   },
+   {
+    "source": "source:ca-mb:mb-pam-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 1100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:psychologist",
+  "id": "fee:ca-mb:psy-candidate-annual",
+  "name": "Annual registration as a psychologist candidate",
+  "per": "year",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-pam-fees"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:psychologist",
+  "id": "fee:ca-mb:psy-jurisprudence",
+  "name": "Jurisprudence exam",
+  "per": "attempt",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-pam-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 600,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:psychologist",
+  "id": "fee:ca-mb:psy-oral",
+  "name": "Oral exam",
+  "notes": "Not refunded on failure.",
+  "per": "attempt",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-pam-fees"
+   },
+   {
+    "source": "source:ca-mb:mb-pam-oral"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 450,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:rsw",
+  "id": "fee:ca-mb:rsw-annual",
+  "name": "Annual practising registration",
+  "notes": "Non-refundable.",
+  "per": "year",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-mcsw-fees"
+   },
+   {
+    "source": "source:ca-mb:mb-mcsw-fee-notice"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-mb:rsw",
+  "id": "fee:ca-mb:rsw-application",
+  "name": "Application fee",
+  "notes": "Applicants with another degree pay a $350 education evaluation fee.",
+  "per": "once",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-mcsw-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

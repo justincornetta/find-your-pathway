@@ -1,0 +1,123 @@
+[
+ {
+  "id": "source:ca-mb:mb-cphm-fees",
+  "kind": "fee_schedule",
+  "name": "CPhM 2026 fee schedule (Schedule A to the bylaws)",
+  "place": "place:ca-mb",
+  "publisher": "College of Pharmacists of Manitoba",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cphm.ca/wp-content/uploads/Resource-Library/2026-Fee-Schedule-Schedule-A-to-CPhM-Bylaws-v.6.pdf"
+ },
+ {
+  "id": "source:ca-mb:mb-cphm-fees-2025",
+  "kind": "fee_schedule",
+  "name": "CPhM 2025-2026 fee schedule (2026 practising licence $1,170 plus GST)",
+  "place": "place:ca-mb",
+  "publisher": "College of Pharmacists of Manitoba",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cphm.ca/wp-content/uploads/Resource-Library/2025-2026-Fee-Schedule.pdf"
+ },
+ {
+  "id": "source:ca-mb:mb-cpsm-fees",
+  "kind": "fee_schedule",
+  "name": "CPSM Fee Bylaw, Schedule A (certificate year 2026/2027), revised June 24, 2026",
+  "place": "place:ca-mb",
+  "publisher": "College of Physicians & Surgeons of Manitoba",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cpsm.mb.ca/assets/ByLaws/Fee%20Bylaw.pdf"
+ },
+ {
+  "id": "source:ca-mb:mb-cpsm-renewal",
+  "kind": "agency_page",
+  "name": "CPSM: Tips for the annual certificate of practice renewal (2026 fees: physicians $2,530; physician assistants $493)",
+  "place": "place:ca-mb",
+  "publisher": "College of Physicians & Surgeons of Manitoba",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cpsm.mb.ca/news/preparing-for-your-annual-renewal"
+ },
+ {
+  "id": "source:ca-mb:mb-crnm-np",
+  "kind": "agency_page",
+  "name": "CRNM: Nurse practitioners (application packages, CNPLE and 2026 fees)",
+  "place": "place:ca-mb",
+  "publisher": "College of Registered Nurses of Manitoba",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.crnm.mb.ca/applicants/nurse-practitioners/"
+ },
+ {
+  "id": "source:ca-mb:mb-crnm-renewal",
+  "kind": "agency_page",
+  "name": "CRNM renewal FAQs: 2027 fees (RN(NP) $847.10 with GST)",
+  "place": "place:ca-mb",
+  "publisher": "College of Registered Nurses of Manitoba",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.crnm.mb.ca/rns-nps/registration-renewal/renewal-faqs/"
+ },
+ {
+  "id": "source:ca-mb:mb-mcsw-fee-notice",
+  "kind": "register_notice",
+  "name": "MCSW notice of fee adjustment effective September 1, 2025",
+  "place": "place:ca-mb",
+  "publisher": "Manitoba College of Social Workers",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://mcsw.ca/wp-content/uploads/2025/08/Notice-of-Fee-Adjustment-eff-Sept-1-2025.pdf"
+ },
+ {
+  "id": "source:ca-mb:mb-mcsw-fees",
+  "kind": "fee_schedule",
+  "name": "MCSW fee schedule effective September 1, 2025 (application $125; practising registration $450 a year)",
+  "place": "place:ca-mb",
+  "publisher": "Manitoba College of Social Workers",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://mcsw.ca/wp-content/uploads/2024/12/MCSW-Fee-Schedule-effective-Sept-1-2025.pdf"
+ },
+ {
+  "id": "source:ca-mb:mb-pam-candidate",
+  "kind": "form",
+  "name": "PAM psychologist or psychological associate candidate application ($400 application; jurisprudence, EPPP and oral exams)",
+  "place": "place:ca-mb",
+  "publisher": "Psychological Association of Manitoba",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cpmb.ca/documents/Candidate%20Application.pdf"
+ },
+ {
+  "id": "source:ca-mb:mb-pam-fees",
+  "kind": "fee_schedule",
+  "name": "Psychological Association of Manitoba: Fees",
+  "place": "place:ca-mb",
+  "publisher": "Psychological Association of Manitoba",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cpmb.ca/documents/Fees.pdf"
+ },
+ {
+  "id": "source:ca-mb:mb-pam-oral",
+  "kind": "form",
+  "name": "PAM oral exam application ($600)",
+  "place": "place:ca-mb",
+  "publisher": "Psychological Association of Manitoba",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cpmb.ca/documents/Oral%20Application.pdf"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "CDSA s. 4 and Schedules I and III",
+  "id": "rule:ca-mb:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:ca-mb",
+  "psychedelic": true,
+  "related": [
+   "rule:ca:cdsa",
+   "rule:ca:csr-2026",
+   "rule:ca:sap-restricted-drugs"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-cpsm-fees"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd",
+   "ketamine",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal to possess without federal authorization. Manitoba has no provincial psychedelic licensing scheme or decriminalization; psychedelic therapy is limited to federal Special Access Program authorizations and approved trials, overseen by the professional colleges. Federal law governs possession everywhere in Canada: psilocybin, psilocin, LSD, DMT and mescaline are Schedule III and MDMA and ketamine Schedule I under the Controlled Drugs and Substances Act. Legal paths that exist anyway: Health Canada's Special Access Program, individual section 56 exemptions, authorized clinical trials, and ketamine prescribed by a licensed clinician.",
+  "type": "rule"
+ }
+]

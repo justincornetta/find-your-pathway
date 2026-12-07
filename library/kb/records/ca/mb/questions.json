@@ -1,0 +1,54 @@
+[
+ {
+  "about": [
+   "credential:ca:ccc"
+  ],
+  "checked": "2026-12-04",
+  "id": "question:ca-mb:counselling-credential",
+  "name": "Does Manitoba plan to regulate counsellors or psychotherapists?",
+  "notes": "No Manitoba regulator for counselling or psychotherapy was found; counsellors rely on the national CCC.",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-pam-candidate"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca:ccc"
+  ],
+  "checked": "2026-12-04",
+  "id": "question:ca-mb:mft-credential",
+  "name": "How do marriage and family therapists practise in Manitoba, which regulates no MFT title?",
+  "notes": "Family therapists usually register as social workers or psychological associates, or practise unregulated.",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-pam-candidate"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-mb:rsw"
+  ],
+  "askOf": "issuer:ca-mb:mcsw",
+  "checked": "2026-12-04",
+  "id": "question:ca-mb:rsw-exam-verify",
+  "name": "Does MCSW require the ASWB exam, and what are its full registration requirements?",
+  "notes": "Only the fee schedule was confirmed; check the registration requirements page.",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-mcsw-fees"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

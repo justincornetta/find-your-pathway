@@ -1,0 +1,74 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-mb:cphm",
+  "kind": "regulator",
+  "name": "College of Pharmacists of Manitoba (CPhM)",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-cphm-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cphm.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-mb:cpsm",
+  "kind": "regulator",
+  "name": "College of Physicians & Surgeons of Manitoba (CPSM)",
+  "notes": "Regulates physicians, physician assistants and clinical assistants.",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-cpsm-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cpsm.mb.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-mb:crnm",
+  "kind": "regulator",
+  "name": "College of Registered Nurses of Manitoba (CRNM)",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-crnm-np"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.crnm.mb.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-mb:mcsw",
+  "kind": "regulator",
+  "name": "Manitoba College of Social Workers (MCSW)",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-mcsw-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mcsw.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-mb:pam",
+  "kind": "regulator",
+  "name": "Psychological Association of Manitoba (PAM)",
+  "notes": "The regulatory body for psychology in Manitoba despite its name.",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-pam-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.cpmb.ca"
+ }
+]
