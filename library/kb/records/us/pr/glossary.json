@@ -1,0 +1,146 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Puerto Rico's mental health and addiction services agency.",
+  "id": "term:us-pr:assmca",
+  "name": "ASSMCA",
+  "place": "place:us-pr",
+  "refs": [
+   "credential:us-pr:cprs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pr:pr-irbo-cprs"
+   }
+  ],
+  "stands": "Administración de Servicios de Salud Mental y Contra la Adicción",
+  "type": "term",
+  "url": "https://www.assmca.pr.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Puerto Rico's licensed professional counselor title.",
+  "id": "term:us-pr:cpl",
+  "name": "CPL",
+  "place": "place:us-pr",
+  "refs": [
+   "credential:us-pr:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-147"
+   }
+  ],
+  "stands": "Consejero Profesional Licenciado",
+  "type": "term",
+  "url": "https://www.salud.pr.gov/CMS/132"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Puerto Rico's IC&RC member board.",
+  "id": "term:us-pr:irbo",
+  "name": "IRBO",
+  "place": "place:us-pr",
+  "refs": [
+   "credential:us-pr:cadc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pr:pr-irbo"
+   }
+  ],
+  "stands": "International Reciprocity Board of Therapeutic Professional Counselors",
+  "type": "term",
+  "url": "http://prcertificationboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Puerto Rico's private addiction counselor certifying board.",
+  "id": "term:us-pr:jcpaa",
+  "name": "JCPAA",
+  "place": "place:us-pr",
+  "refs": [
+   "credential:us-pr:cac-i"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pr:pr-jcpaa-cac1"
+   }
+  ],
+  "stands": "Junta de Certificación para Profesionales en Adicción y Alcoholismo",
+  "type": "term",
+  "url": "https://jcpaapr.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Puerto Rico's medical licensing board.",
+  "id": "term:us-pr:jldm",
+  "name": "JLDM",
+  "place": "place:us-pr",
+  "refs": [
+   "credential:us-pr:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-139"
+   }
+  ],
+  "stands": "Junta de Licenciamiento y Disciplina Médica",
+  "type": "term",
+  "url": "https://www.salud.pr.gov/CMS/120"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "NBCC's clinical counseling exam.",
+  "id": "term:us-pr:ncmhce",
+  "name": "NCMHCE",
+  "place": "place:us-pr",
+  "refs": [
+   "credential:us-pr:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-147"
+   }
+  ],
+  "stands": "National Clinical Mental Health Counseling Examination",
+  "type": "term",
+  "url": "https://www.nbcc.org/exams/ncmhce"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Executive order of the Governor of Puerto Rico.",
+  "id": "term:us-pr:oe",
+  "name": "OE",
+  "place": "place:us-pr",
+  "refs": [
+   "rule:us-pr:oe-2026-037"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pr:pr-oe-2026-037"
+   }
+  ],
+  "stands": "Orden Ejecutiva",
+  "type": "term",
+  "url": "https://docs.pr.gov/files/Estado/OrdenesEjecutivas/2026/OE-2026-037.pdf"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Vendor that processes Puerto Rico social work license applications.",
+  "id": "term:us-pr:pcs",
+  "name": "PCS",
+  "place": "place:us-pr",
+  "refs": [
+   "credential:us-pr:sw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-171"
+   }
+  ],
+  "stands": "Professional Credential Services",
+  "type": "term",
+  "url": "https://pr.pcshq.com"
+ }
+]

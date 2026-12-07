@@ -1,0 +1,396 @@
+[
+ {
+  "amount": 30,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:aprn",
+  "id": "fee:us-pr:aprn-application",
+  "name": "License application (document evaluation)",
+  "per": "once",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-jee-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:aprn",
+  "id": "fee:us-pr:aprn-endorse",
+  "name": "Application by endorsement or from abroad",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-jee-endorse"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:aprn",
+  "id": "fee:us-pr:aprn-renewal",
+  "name": "Renewal every three years",
+  "notes": "With 50 hours of continuing education.",
+  "per": "period",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-aprn-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:cac-i",
+  "id": "fee:us-pr:cac-cert",
+  "name": "Certification fee",
+  "per": "once",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-jcpaa-cac1"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:cadc",
+  "id": "fee:us-pr:cadc-approval",
+  "name": "Approval to test",
+  "per": "once",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-irbo"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:cadc",
+  "id": "fee:us-pr:cadc-exam",
+  "name": "Exam appointment",
+  "per": "attempt",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-irbo"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:cadc",
+  "id": "fee:us-pr:cadc-review",
+  "name": "Application review",
+  "per": "once",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-irbo"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 30,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:lpc",
+  "id": "fee:us-pr:lpc-exam",
+  "name": "Exam application for the provisional license",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-lpc-prov-form"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:lpc",
+  "id": "fee:us-pr:lpc-permanent",
+  "name": "Permanent license application",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-lpc-perm-form"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 30,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:lpc",
+  "id": "fee:us-pr:lpc-renewal",
+  "name": "Registration renewal every three years",
+  "notes": "With 45 hours of continuing education.",
+  "per": "period",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-lpc-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 750,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:physician",
+  "id": "fee:us-pr:md-application",
+  "name": "Regular license application",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-md-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 550,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:physician",
+  "id": "fee:us-pr:md-exam",
+  "name": "Board reválida, per written part",
+  "notes": "Only for the board's own exam route.",
+  "per": "attempt",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-md-exam"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:physician",
+  "id": "fee:us-pr:md-renewal",
+  "name": "Registration renewal every three years",
+  "notes": "$500 if late; 60 hours of continuing education.",
+  "per": "period",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-md-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:pa",
+  "id": "fee:us-pr:pa-application",
+  "name": "License application",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-pa-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:pa",
+  "id": "fee:us-pr:pa-renewal",
+  "name": "Registration renewal",
+  "notes": "$500 if late; 30 hours of continuing education.",
+  "per": "period",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-pa-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:pharmacist",
+  "id": "fee:us-pr:pharm-exam",
+  "name": "Reválida application",
+  "notes": "Plus $75 paid to Didaxis to administer the exam.",
+  "per": "attempt",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-farm-exam"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:pharmacist",
+  "id": "fee:us-pr:pharm-renewal",
+  "name": "Registration renewal",
+  "notes": "With 35 hours of continuing education.",
+  "per": "period",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-farm-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:psychologist",
+  "id": "fee:us-pr:psy-exam",
+  "name": "Exam or re-exam application",
+  "notes": "Non-refundable.",
+  "per": "attempt",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-psy-exam"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:psychologist",
+  "id": "fee:us-pr:psy-renewal",
+  "name": "Recertification every three years",
+  "notes": "With 45 hours of continuing education.",
+  "per": "period",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-psy-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:sw",
+  "id": "fee:us-pr:sw-permanent",
+  "name": "Permanent license application (by master's or by experience)",
+  "notes": "$100 plus a $25 increase from July 1, 2026 that includes a wallet card.",
+  "per": "once",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-sw-masters"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:sw",
+  "id": "fee:us-pr:sw-provisional",
+  "name": "Provisional license application",
+  "notes": "$60 plus the $25 increase from July 1, 2026.",
+  "per": "once",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-sw-prov"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ }
+]

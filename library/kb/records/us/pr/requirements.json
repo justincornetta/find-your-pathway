@@ -1,0 +1,269 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:aprn-degree",
+  "kind": "degree",
+  "name": "Graduate advanced practice nursing program",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-254"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:aprn-exam",
+  "kind": "exam",
+  "name": "Pass the Puerto Rico reválida in the nurse practitioner category (78% to pass), or hold accepted national certification by endorsement",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-jee-exam"
+   },
+   {
+    "source": "source:us-pr:pr-jee-endorse"
+   }
+  ],
+  "summary": "Nurse practitioners licensed elsewhere need ANCC certification.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:cac-course",
+  "kind": "coursework",
+  "name": "39 hours of addiction continuing education (the JCPAA basic course)",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-jcpaa-cac1"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:cac-exp",
+  "kind": "experience_hours",
+  "name": "High school diploma and six months of full-time work in human behavior or addiction counseling within five years",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-jcpaa-cac1"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:cadc-ed",
+  "kind": "coursework",
+  "name": "300 hours of education (180 specific to substance use disorders)",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-irbo"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:cadc-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC ADC exam",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-irbo"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:cadc-exp",
+  "kind": "supervised_hours",
+  "name": "Up to 6,000 hours of supervised counseling experience, depending on level",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-irbo"
+   }
+  ],
+  "summary": "Up to 300 hours of direct supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:cprs-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Peer Recovery exam",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-irbo-cprs"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:cprs-train",
+  "kind": "training_program",
+  "name": "46 hours of training and 1,000 hours of supervised recovery support practice",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-irbo-cprs"
+   }
+  ],
+  "summary": "With 25 hours of peer-specific supervision; renewal needs 20 hours every two years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:lpc-exam",
+  "kind": "exam",
+  "name": "Pass the board's exam, or have NCE or NCMHCE results validated",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-lpc-prov-form"
+   }
+  ],
+  "summary": "The National Counselor Examination or National Clinical Mental Health Counseling Examination counts by convalidation.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:lpc-mentor",
+  "kind": "supervised_hours",
+  "name": "500 hours of practice supervised by a Certified Mentor on the provisional license",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-147"
+   }
+  ],
+  "summary": "The provisional license lasts up to three years.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:md-exam",
+  "kind": "exam",
+  "name": "USMLE Step 3, Federation Licensing Examination or National Board scores, or the board's own reválida",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-md-app"
+   },
+   {
+    "source": "source:us-pr:pr-md-exam"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:md-intern",
+  "kind": "position",
+  "name": "Completed internship",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-md-app"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:pharm-intern",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of pharmacy internship",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-farm-guide"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:pharm-law",
+  "kind": "exam",
+  "name": "Pass the Puerto Rico pharmacy law exam",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-farm-guide"
+   },
+   {
+    "source": "source:us-pr:pr-farm-exam"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:psy-degree",
+  "kind": "degree",
+  "name": "Master's or doctoral degree in psychology",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-96"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:psy-exam",
+  "kind": "exam",
+  "name": "Pass the board's licensing exam (administered electronically by Didaxis; 70% to pass)",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-psy-exam"
+   },
+   {
+    "source": "source:us-pr:pr-psy-exam-2026"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-pr:sw-alt",
+  "kind": "experience_hours",
+  "name": "Or: a provisional license and three years of full-time social work",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-171"
+   },
+   {
+    "source": "source:us-pr:pr-sw-prov"
+   }
+  ],
+  "summary": "The experience route to the permanent license.",
+  "type": "requirement"
+ }
+]

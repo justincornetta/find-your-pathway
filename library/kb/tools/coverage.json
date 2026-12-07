@@ -51,7 +51,8 @@
     "us-wv",
     "us-wi",
     "us-wy",
-    "us-dc"
+    "us-dc",
+    "us-pr"
   ],
   "core_roles": {
     "professional counselor": [
@@ -92,6 +93,9 @@
   "exceptions": {
     "us-al": {
       "addiction counselor": "question:us-al:addiction-counselor-credential"
+    },
+    "us-pr": {
+      "marriage and family therapist": "question:us-pr:mft-credential"
     }
   }
 }
