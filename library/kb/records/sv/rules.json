@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Decreto 728, arts. 3 and 37",
+  "id": "rule:sv:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:sv",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:sv:decreto-728"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "mescaline",
+   "lsd",
+   "mdma"
+  ],
+  "summary": "Illegal. All activity with hallucinogens is prohibited except authorized research and medical use, and possession of drugs in quantities a judge considers commercial is punished by three to six years in prison. There is no psychedelic exemption.",
+  "type": "rule"
+ }
+]

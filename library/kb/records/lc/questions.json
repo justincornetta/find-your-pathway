@@ -1,0 +1,19 @@
+[
+ {
+  "about": [
+   "rule:lc:baseline-legal-status"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lc:not-built",
+  "name": "Saint Lucia's licensing layer has not been built: which regulators license the core roles, and at what cost?",
+  "notes": "Deferred by design (light-depth country): only the legal status of psychedelics is recorded.",
+  "place": "place:lc",
+  "sources": [
+   {
+    "source": "source:lc:cap-3-02"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "about": [
+   "rule:dm:baseline-legal-status"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:dm:not-built",
+  "name": "Dominica's licensing layer has not been built: which regulators license the core roles, and at what cost?",
+  "notes": "Deferred by design (light-depth country): only the legal status of psychedelics is recorded.",
+  "place": "place:dm",
+  "sources": [
+   {
+    "source": "source:dm:dm-2cb"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

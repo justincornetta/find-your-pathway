@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Código Penal (Ley 151 de 2022), arts. 235 and 236",
+  "id": "rule:cu:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:cu",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:cu:ley-151-2022"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "mescaline",
+   "lsd",
+   "mdma"
+  ],
+  "summary": "Illegal. Simple possession of illicit drugs without authorization is a crime, with prison or fines depending on the substance, and trafficking carries up to life imprisonment or death. There is no psychedelic exemption.",
+  "type": "rule"
+ }
+]

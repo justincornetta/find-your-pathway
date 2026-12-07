@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Código Penal (Ley 641), art. 358",
+  "id": "rule:ni:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:ni",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:ni:codigo-penal-358"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "mescaline",
+   "lsd",
+   "mdma"
+  ],
+  "summary": "Illegal. Possessing one to five psychoactive plants, or one to five grams of a controlled substance other than cannabis, is punished by six months to three years in prison; larger amounts carry three to eight years. There is no psychedelic exemption.",
+  "type": "rule"
+ }
+]

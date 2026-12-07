@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Loi de 2001, arts. 3, 9 and 63",
+  "id": "rule:ht:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:ht",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:ht:loi-2001"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "mescaline",
+   "lsd",
+   "mdma"
+  ],
+  "summary": "Illegal. Substances in the UN conventions' schedules, including the psychedelics, are controlled; possessing a small amount for personal use is punishable by six months in prison and a fine, or a treatment order instead. There is no psychedelic exemption.",
+  "type": "rule"
+ }
+]

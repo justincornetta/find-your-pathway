@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Drugs (Prevention of Misuse) Act, Chap. 40:07",
+  "id": "rule:dm:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:dm",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:dm:dm-2cb"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "mescaline",
+   "lsd",
+   "mdma"
+  ],
+  "summary": "Illegal. Psilocin is a Class A controlled drug, which reaches psilocybin as its ester and any preparation containing it. There is no psychedelic exemption.",
+  "type": "rule"
+ }
+]

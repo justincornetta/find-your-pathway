@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Decreto 126-89, arts. 11, 18 and 26",
+  "id": "rule:hn:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:hn",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:hn:decreto-126-89"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "mescaline",
+   "lsd",
+   "mdma"
+  ],
+  "summary": "Illegal. Possessing any controlled substance without authorization is prohibited; a minimal amount for immediate personal use leads to compulsory internment of up to 30 days and a fine for a first offence, and anything more is treated as trafficking (15 to 20 years). There is no psychedelic exemption.",
+  "type": "rule"
+ }
+]

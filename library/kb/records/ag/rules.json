@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Misuse of Drugs Act, Cap. 283",
+  "id": "rule:ag:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:ag",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:ag:cap-283"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "mescaline",
+   "lsd",
+   "mdma"
+  ],
+  "summary": "Illegal. Psilocin, mescaline, LSD and DMT are Class A controlled drugs, and possession is an offence. There is no psychedelic exemption.",
+  "type": "rule"
+ }
+]

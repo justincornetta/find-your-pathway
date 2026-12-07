@@ -1,0 +1,19 @@
+[
+ {
+  "about": [
+   "rule:vc:baseline-legal-status"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:vc:not-built",
+  "name": "Saint Vincent and the Grenadines's licensing layer has not been built: which regulators license the core roles, and at what cost?",
+  "notes": "Deferred by design (light-depth country): only the legal status of psychedelics is recorded.",
+  "place": "place:vc",
+  "sources": [
+   {
+    "source": "source:vc:cap-284"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

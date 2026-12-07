@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Drugs (Prevention of Misuse) Act, Cap. 284, as amended 2019",
+  "id": "rule:vc:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:vc",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:vc:cap-284"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "mescaline",
+   "lsd",
+   "mdma"
+  ],
+  "summary": "Illegal. The Act controls psychotropic substances in line with the UN conventions, and possession of a controlled drug is an offence; the 2019 amendment decriminalized up to 56 grams of cannabis. There is no psychedelic exemption.",
+  "type": "rule"
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "about": [
+   "rule:cu:baseline-legal-status"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cu:not-built",
+  "name": "Cuba's licensing layer has not been built: which regulators license the core roles, and at what cost?",
+  "notes": "Deferred by design (light-depth country): only the legal status of psychedelics is recorded.",
+  "place": "place:cu",
+  "sources": [
+   {
+    "source": "source:cu:ley-151-2022"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

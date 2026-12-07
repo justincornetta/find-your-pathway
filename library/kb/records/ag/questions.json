@@ -1,0 +1,19 @@
+[
+ {
+  "about": [
+   "rule:ag:baseline-legal-status"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ag:not-built",
+  "name": "Antigua and Barbuda's licensing layer has not been built: which regulators license the core roles, and at what cost?",
+  "notes": "Deferred by design (light-depth country): only the legal status of psychedelics is recorded.",
+  "place": "place:ag",
+  "sources": [
+   {
+    "source": "source:ag:cap-283"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]
