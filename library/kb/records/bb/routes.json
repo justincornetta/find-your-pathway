@@ -1,0 +1,95 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:bb:clinical-psychologist",
+  "fees": [
+   "fee:bb:psy-first",
+   "fee:bb:psy-annual"
+  ],
+  "id": "route:bb:clinical-psychologist",
+  "kind": "original",
+  "name": "Clinical Psychologist (paramedical registration)",
+  "place": "place:bb",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:bb:cap-372c"
+   },
+   {
+    "source": "source:bb:cap-373"
+   },
+   {
+    "source": "source:bb:ppc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:bb:counselling-psychologist",
+  "fees": [
+   "fee:bb:cp-first",
+   "fee:bb:cp-annual"
+  ],
+  "id": "route:bb:counselling-psychologist",
+  "kind": "original",
+  "name": "Counselling Psychologist (paramedical registration)",
+  "place": "place:bb",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:bb:cap-372c"
+   },
+   {
+    "source": "source:bb:cap-373"
+   },
+   {
+    "source": "source:bb:ppc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:bb:pharmacist",
+  "fees": [
+   "fee:bb:pharm-first",
+   "fee:bb:pharm-annual"
+  ],
+  "id": "route:bb:pharmacist",
+  "kind": "original",
+  "name": "Registered Pharmacist",
+  "place": "place:bb",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:bb:cap-372d"
+   },
+   {
+    "source": "source:bb:cap-373"
+   },
+   {
+    "source": "source:bb:pharmacy-council"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:bs:hpc",
+  "kind": "regulator",
+  "name": "Health Professions Council (HPC)",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:hpc-home"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://hpcbahamas.com"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:bs:medical-council",
+  "kind": "regulator",
+  "name": "Bahamas Medical Council",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:mohw-medical"
+   }
+  ],
+  "type": "issuer",
+  "url": "http://bahamasmedicalcouncil.net"
+ }
+]

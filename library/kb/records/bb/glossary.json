@@ -1,0 +1,20 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for the Barbados dollar.",
+  "id": "term:bb:bbd",
+  "name": "BBD",
+  "place": "place:bb",
+  "refs": [
+   "credential:bb:pharmacist"
+  ],
+  "sources": [
+   {
+    "source": "source:bb:cap-372d"
+   }
+  ],
+  "stands": "Barbados dollars",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ }
+]

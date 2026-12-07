@@ -1,0 +1,46 @@
+[
+ {
+  "id": "source:bz:cap-103",
+  "kind": "statute",
+  "name": "Misuse of Drugs Act, Cap. 103 (Revised Edition 2000), Second Schedule",
+  "place": "place:bz",
+  "publisher": "Government of Belize",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://bco.wimp.bz/file_directory/files/legislation_(belize)/20010106MisuseDrugsAct.pdf"
+ },
+ {
+  "id": "source:bz:cap-103-regs",
+  "kind": "regulation",
+  "name": "Misuse of Drugs Regulations, Cap. 103 (Revised Edition 2020), Schedule I and cannabis violation tickets",
+  "place": "place:bz",
+  "publisher": "Attorney General's Ministry, Belize",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://agm.gov.bz/uploads/laws/63f5161530204_Cap_103_Misuse_of_Drugs_Regulations_1.pdf"
+ },
+ {
+  "id": "source:bz:mcb-registration",
+  "kind": "agency_page",
+  "name": "Medical Council of Belize: registration requirements",
+  "place": "place:bz",
+  "publisher": "Medical Council of Belize",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.medicalcouncil.bz/registration"
+ },
+ {
+  "id": "source:bz:nmcb-renewal",
+  "kind": "fee_schedule",
+  "name": "Nurses and Midwives Council of Belize: renew licence (renewal fees by qualification)",
+  "place": "place:bz",
+  "publisher": "Nurses and Midwives Council of Belize",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://belizenursingcouncil.org/renewal"
+ }
+]

@@ -1,0 +1,84 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:bs:clinical-psychologist",
+  "fees": [
+   "fee:bs:psy-evaluation",
+   "fee:bs:psy-registration",
+   "fee:bs:psy-licence"
+  ],
+  "id": "route:bs:clinical-psychologist",
+  "kind": "original",
+  "name": "Clinical Psychologist (HPC registration and licence)",
+  "place": "place:bs",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:bs:hpc-regs"
+   },
+   {
+    "source": "source:bs:hpc-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:bs:psy-qualification"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:bs:pharmacist",
+  "id": "route:bs:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist (HPC registration)",
+  "place": "place:bs",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:bs:gov-hpc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:bs:physician",
+  "fees": [
+   "fee:bs:md-registration",
+   "fee:bs:md-licence"
+  ],
+  "id": "route:bs:physician",
+  "kind": "original",
+  "name": "Medical practitioner registration and annual licence",
+  "place": "place:bs",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:bs:mohw-medical"
+   },
+   {
+    "source": "source:bs:gov-medical-licence"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ }
+]

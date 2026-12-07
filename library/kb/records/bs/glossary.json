@@ -1,0 +1,56 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Used in BS$, the symbol for the Bahamian dollar.",
+  "id": "term:bs:bs",
+  "name": "BS",
+  "place": "place:bs",
+  "refs": [
+   "credential:bs:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:bs:mohw-medical"
+   }
+  ],
+  "stands": "Bahamas",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for the Bahamian dollar.",
+  "id": "term:bs:bsd",
+  "name": "BSD",
+  "place": "place:bs",
+  "refs": [
+   "credential:bs:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:bs:mohw-medical"
+   }
+  ],
+  "stands": "Bahamian dollars",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates allied health professions in The Bahamas.",
+  "id": "term:bs:hpc",
+  "name": "HPC",
+  "place": "place:bs",
+  "refs": [
+   "issuer:bs:hpc"
+  ],
+  "sources": [
+   {
+    "source": "source:bs:hpc-home"
+   }
+  ],
+  "stands": "Health Professions Council",
+  "type": "term",
+  "url": "https://hpcbahamas.com"
+ }
+]

@@ -71,7 +71,10 @@
     "pa",
     "gt",
     "do",
-    "tt"
+    "tt",
+    "bb",
+    "bs",
+    "bz"
   ],
   "core_roles": {
     "professional counselor": [
@@ -221,6 +224,34 @@
       "physician assistant": "question:tt:pa-credential",
       "psychologist": "question:tt:psychologist-credential",
       "clinical social worker": "question:tt:social-work-credential"
+    },
+    "bb": {
+      "marriage and family therapist": "question:bb:mft-credential",
+      "addiction counselor": "question:bb:addiction-credential",
+      "peer specialist": "question:bb:peer-credential",
+      "physician assistant": "question:bb:pa-credential",
+      "physician": "question:bb:physician-credential",
+      "clinical social worker": "question:bb:social-work-credential",
+      "nurse practitioner": "question:bb:np-credential"
+    },
+    "bs": {
+      "marriage and family therapist": "question:bs:mft-credential",
+      "addiction counselor": "question:bs:addiction-credential",
+      "peer specialist": "question:bs:peer-credential",
+      "physician assistant": "question:bs:pa-credential",
+      "professional counselor": "question:bs:counselor-credential",
+      "clinical social worker": "question:bs:social-work-credential",
+      "nurse practitioner": "question:bs:np-credential"
+    },
+    "bz": {
+      "marriage and family therapist": "question:bz:mft-credential",
+      "addiction counselor": "question:bz:addiction-credential",
+      "peer specialist": "question:bz:peer-credential",
+      "physician assistant": "question:bz:pa-credential",
+      "psychologist": "question:bz:psychologist-credential",
+      "professional counselor": "question:bz:counselor-credential",
+      "clinical social worker": "question:bz:social-work-credential",
+      "pharmacist": "question:bz:pharmacist-credential"
     }
   }
 }

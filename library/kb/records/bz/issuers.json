@@ -1,0 +1,30 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:bz:mcb",
+  "kind": "regulator",
+  "name": "Medical Council of Belize",
+  "place": "place:bz",
+  "sources": [
+   {
+    "source": "source:bz:mcb-registration"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.medicalcouncil.bz"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:bz:nmcb",
+  "kind": "regulator",
+  "name": "Nurses and Midwives Council of Belize",
+  "place": "place:bz",
+  "sources": [
+   {
+    "source": "source:bz:nmcb-renewal"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://belizenursingcouncil.org"
+ }
+]

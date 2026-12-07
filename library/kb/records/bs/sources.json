@@ -1,0 +1,112 @@
+[
+ {
+  "id": "source:bs:cannabis-bill-2023",
+  "kind": "proposed_regulation",
+  "name": "Cannabis Bill, 2023",
+  "place": "place:bs",
+  "publisher": "Office of the Prime Minister, The Bahamas",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://opm.gov.bs/wp-content/uploads/2023/08/Cannabis-Bill-2023.pdf"
+ },
+ {
+  "id": "source:bs:dda-bill-2023",
+  "kind": "proposed_regulation",
+  "name": "Dangerous Drugs (Amendment) Bill, 2023",
+  "place": "place:bs",
+  "publisher": "Office of the Prime Minister, The Bahamas",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://opm.gov.bs/wp-content/uploads/2023/08/Dangerous-Drugs-Amendment-Bill-2023.pdf"
+ },
+ {
+  "id": "source:bs:ewnews-mushrooms",
+  "kind": "agency_page",
+  "name": "Eyewitness News: Mushroom duo charged (possession, cultivation and supply of dangerous drugs)",
+  "place": "place:bs",
+  "publisher": "Eyewitness News Bahamas",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://ewnews.com/mushroom-duo-charged/"
+ },
+ {
+  "id": "source:bs:gov-hpc",
+  "kind": "agency_page",
+  "name": "Government of The Bahamas: registration of health professionals (includes pharmacists and clinical psychology)",
+  "place": "place:bs",
+  "publisher": "Government of The Bahamas",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bahamas.gov.bs/service/health-professionals-registration-of"
+ },
+ {
+  "id": "source:bs:gov-medical-licence",
+  "kind": "agency_page",
+  "name": "Government of The Bahamas: licensing of medical practitioners (BS$210 renewal)",
+  "place": "place:bs",
+  "publisher": "Government of The Bahamas",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bahamas.gov.bs/service/licensing-of-medical-practitioners"
+ },
+ {
+  "id": "source:bs:hpc-fees",
+  "kind": "fee_schedule",
+  "name": "Health Professions Council: fees, payments and refunds (evaluation fee $50 or $75)",
+  "place": "place:bs",
+  "publisher": "Health Professions Council",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://hpcbahamas.com/registration/fees-payments-refunds/"
+ },
+ {
+  "id": "source:bs:hpc-home",
+  "kind": "agency_page",
+  "name": "Health Professions Council: regulated professions",
+  "place": "place:bs",
+  "publisher": "Health Professions Council",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://hpcbahamas.com/"
+ },
+ {
+  "id": "source:bs:hpc-regs",
+  "kind": "regulation",
+  "name": "Health Professions (General) Regulations, 2000 (clinical psychology qualifications; First Schedule fees)",
+  "place": "place:bs",
+  "publisher": "Government of The Bahamas",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "http://laws.bahamas.gov.bs/cms/images/LEGISLATION/SUBORDINATE/2000/2000-0078/2000-0078_1.pdf"
+ },
+ {
+  "id": "source:bs:mohw-medical",
+  "kind": "agency_page",
+  "name": "Ministry of Health and Wellness: registration of medical professionals (BS$100 registration; BS$200 annual licence)",
+  "place": "place:bs",
+  "publisher": "Ministry of Health and Wellness, The Bahamas",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.mohw.gov.bs/registration-of-medical-professionals"
+ },
+ {
+  "id": "source:bs:psilocybinalpha",
+  "kind": "agency_page",
+  "name": "Mapping psychedelic drug laws: the Bahamas",
+  "place": "place:bs",
+  "publisher": "Psilocybin Alpha",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.psilocybinalpha.com/data/worldwide-psychedelic-laws"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Misuse of Drugs Act, Cap. 103; Misuse of Drugs Regulations, Schedule I",
+  "id": "rule:bz:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:bz",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:bz:cap-103"
+   },
+   {
+    "source": "source:bz:cap-103-regs"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "lsd",
+   "mescaline",
+   "mdma",
+   "cannabis"
+  ],
+  "summary": "Illegal. Psilocin, mescaline, LSD and DMT are Schedule I controlled drugs, and any preparation or product containing them is also controlled, which reaches psilocybin mushrooms. Possession is an offence. Small amounts of cannabis are handled by violation tickets rather than prosecution.",
+  "type": "rule"
+ }
+]

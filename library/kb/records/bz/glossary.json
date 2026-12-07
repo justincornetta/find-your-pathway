@@ -1,0 +1,38 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Used in BZ$, the symbol for the Belize dollar.",
+  "id": "term:bz:bz",
+  "name": "BZ",
+  "place": "place:bz",
+  "refs": [
+   "credential:bz:np"
+  ],
+  "sources": [
+   {
+    "source": "source:bz:nmcb-renewal"
+   }
+  ],
+  "stands": "Belize",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for the Belize dollar.",
+  "id": "term:bz:bzd",
+  "name": "BZD",
+  "place": "place:bz",
+  "refs": [
+   "credential:bz:np"
+  ],
+  "sources": [
+   {
+    "source": "source:bz:nmcb-renewal"
+   }
+  ],
+  "stands": "Belize dollars",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ }
+]

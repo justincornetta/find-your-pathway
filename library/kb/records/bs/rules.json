@@ -1,0 +1,35 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Dangerous Drugs Act, Ch. 228",
+  "id": "rule:bs:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:bs",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:bs:dda-bill-2023"
+   },
+   {
+    "source": "source:bs:psilocybinalpha"
+   },
+   {
+    "source": "source:bs:ewnews-mushrooms"
+   },
+   {
+    "source": "source:bs:cannabis-bill-2023"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd",
+   "dmt",
+   "cannabis"
+  ],
+  "summary": "Unsettled for mushrooms, illegal for other psychedelics. Some sources describe psilocybin mushrooms as not identified as a dangerous drug, but people have been charged with possessing, cultivating and supplying mushrooms as dangerous drugs, so the practical position is not legal. MDMA, LSD and DMT are controlled. The 2023 reforms moved cannabis to a separate medical and religious-use framework.",
+  "type": "rule"
+ }
+]
