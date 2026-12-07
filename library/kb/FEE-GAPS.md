@@ -89,7 +89,12 @@ Credentials whose fees no primary source publishes, after the search the build r
 
 Facts recorded on partial evidence, to confirm before the pull request. Generated from open questions ending -verify.
 
-11 open across 7 places.
+13 open across 8 places.
+
+## us
+
+- **Where does the paused DEA rulemaking on moving all marijuana to Schedule III stand?** (rule:us:marijuana-full-rescheduling, rule:us:schedule-i): Validator recheck flagged Dec 6, 2026. The hearing was paused in late September 2026; at the final pass, check for a resumed hearing, a final rule or a withdrawal, and update the Schedule I record if anything changed.
+- **Did the DEA telemedicine special registration rule take effect Jan 1, 2027 as published?** (rule:us:telemedicine-special-registration, credential:us:dea-practitioner, credential:us:dea-telemedicine-registration): Validator recheck flagged Dec 6, 2026. At the final pass, confirm the effective date held (no delay notice), then mark the rule in force and the 2026 telemedicine flexibilities expired, and recheck both DEA credentials against it.
 
 ## us-as
 
