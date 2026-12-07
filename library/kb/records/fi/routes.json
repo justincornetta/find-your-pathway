@@ -1,0 +1,162 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:fi:nurse",
+  "fees": [
+   "fee:fi:rn-licence"
+  ],
+  "id": "route:fi:nurse",
+  "kind": "original",
+  "name": "Licensed nurse (psychiatric nursing)",
+  "place": "place:fi",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:fi:lvv-fees-2026"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:fi:pharmacist",
+  "fees": [
+   "fee:fi:pharm-licence"
+  ],
+  "id": "route:fi:pharmacist",
+  "kind": "original",
+  "name": "Licensed pharmacist (proviisori)",
+  "place": "place:fi",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:fi:lvv-fees-2026"
+   },
+   {
+    "source": "source:fi:lvv-rights"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:fi:physician",
+  "fees": [
+   "fee:fi:md-licence"
+  ],
+  "id": "route:fi:physician",
+  "kind": "original",
+  "name": "Licensed physician, specialist in psychiatry",
+  "place": "place:fi",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:fi:lvv-fees-2026"
+   },
+   {
+    "source": "source:fi:lvv-rights"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:fi:psychologist",
+  "fees": [
+   "fee:fi:psy-licence"
+  ],
+  "id": "route:fi:psychologist",
+  "kind": "original",
+  "name": "Licensed psychologist (laillistettu psykologi)",
+  "place": "place:fi",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:fi:lvv-fees-2026"
+   },
+   {
+    "source": "source:fi:lvv-rights"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:fi:psych-masters"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:fi:psychotherapist",
+  "fees": [
+   "fee:fi:pt-title"
+  ],
+  "id": "route:fi:psychotherapist",
+  "kind": "original",
+  "name": "Psychotherapist (protected title)",
+  "place": "place:fi",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:fi:lvv-fees-2026"
+   },
+   {
+    "source": "source:fi:lvv-rights"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:fi:psychotherapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:fi:social-worker",
+  "fees": [
+   "fee:fi:sw-licence"
+  ],
+  "id": "route:fi:social-worker",
+  "kind": "original",
+  "name": "Licensed social worker (sosiaalityöntekijä)",
+  "place": "place:fi",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:fi:lvv-fees-2026"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:fi:sw-masters"
+   }
+  ],
+  "type": "route"
+ }
+]

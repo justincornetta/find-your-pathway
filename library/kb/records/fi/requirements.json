@@ -1,0 +1,44 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:fi:psych-masters",
+  "kind": "degree",
+  "name": "Master's in psychology",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:lvv-rights"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:fi:psychotherapy-training",
+  "kind": "training_program",
+  "name": "Recognised psychotherapist training",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:lvv-rights"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:fi:sw-masters",
+  "kind": "degree",
+  "name": "Master's in social work",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:lvv-fees-2026"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

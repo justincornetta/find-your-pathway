@@ -1,0 +1,158 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:se:kurator",
+  "fees": [
+   "fee:se:kurator-licence"
+  ],
+  "id": "route:se:kurator",
+  "kind": "original",
+  "name": "Licensed health care counsellor (hälso- och sjukvårdskurator)",
+  "place": "place:se",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:se:sos-kurator"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:se:kurator-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:se:pharmacist",
+  "fees": [
+   "fee:se:pharm-licence"
+  ],
+  "id": "route:se:pharmacist",
+  "kind": "original",
+  "name": "Licensed pharmacist (apotekare)",
+  "place": "place:se",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:se:physician",
+  "fees": [
+   "fee:se:md-licence",
+   "fee:se:md-specialist"
+  ],
+  "id": "route:se:physician",
+  "kind": "original",
+  "name": "Licensed physician with specialist competence in psychiatry",
+  "place": "place:se",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   },
+   {
+    "source": "source:se:sos-kurator"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:se:psychologist",
+  "fees": [
+   "fee:se:psy-licence"
+  ],
+  "id": "route:se:psychologist",
+  "kind": "original",
+  "name": "Licensed psychologist (legitimerad psykolog)",
+  "place": "place:se",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   },
+   {
+    "source": "source:se:sos-psychotherapist"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:se:psych-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:se:psychotherapist",
+  "fees": [
+   "fee:se:pt-licence"
+  ],
+  "id": "route:se:psychotherapist",
+  "kind": "original",
+  "name": "Licensed psychotherapist (legitimerad psykoterapeut)",
+  "place": "place:se",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:se:sos-psychotherapist"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:se:psychotherapy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:se:specialist-nurse",
+  "fees": [
+   "fee:se:rn-licence",
+   "fee:se:sn-certificate"
+  ],
+  "id": "route:se:specialist-nurse",
+  "kind": "original",
+  "name": "Licensed nurse with specialist nurse title in psychiatric care",
+  "place": "place:se",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   }
+  ],
+  "type": "route"
+ }
+]

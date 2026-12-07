@@ -1,0 +1,96 @@
+[
+ {
+  "amount": 3689,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "DKK",
+  "for": "credential:dk:physician",
+  "id": "fee:dk:md-independent",
+  "name": "Permission for independent practice (2026)",
+  "per": "once",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:bek-gebyr"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 5463,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "DKK",
+  "for": "credential:dk:physician",
+  "id": "fee:dk:md-specialist",
+  "name": "Specialist designation (2026)",
+  "per": "once",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:bek-gebyr"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 1362,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "DKK",
+  "for": "credential:dk:psychologist",
+  "id": "fee:dk:psy-auth",
+  "name": "Authorisation application (2026)",
+  "per": "once",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:bek-gebyr"
+   },
+   {
+    "source": "source:dk:stps-psychologists"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 3900,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "DKK",
+  "for": "credential:dk:psychologist",
+  "id": "fee:dk:psy-clinical",
+  "name": "Clinical psychologist designation (2026)",
+  "notes": "After completing the practice training.",
+  "per": "once",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:bek-gebyr"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 1362,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "DKK",
+  "for": "credential:dk:nurse",
+  "id": "fee:dk:rn-auth",
+  "name": "Authorisation application (2026)",
+  "per": "once",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:bek-gebyr"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

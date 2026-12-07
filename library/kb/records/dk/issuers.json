@@ -1,0 +1,16 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:dk:stps",
+  "kind": "agency",
+  "name": "Danish Patient Safety Authority (Styrelsen for Patientsikkerhed)",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:stps-psychologists"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://stps.dk"
+ }
+]

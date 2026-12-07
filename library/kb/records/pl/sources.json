@@ -1,0 +1,57 @@
+[
+ {
+  "id": "source:pl:gov-psych",
+  "kind": "agency_page",
+  "name": "Ministry of Family, Labour and Social Policy: the psychologist profession (new act in force May 19, 2028)",
+  "place": "place:pl",
+  "publisher": "Ministerstwo Rodziny, Pracy i Polityki Społecznej",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.gov.pl/web/rodzina/zawod-psycholog"
+ },
+ {
+  "id": "source:pl:nipip-dues",
+  "kind": "fee_schedule",
+  "name": "Supreme Chamber of Nurses and Midwives: membership fee (89 PLN a month from March 2026)",
+  "place": "place:pl",
+  "publisher": "Naczelna Izba Pielęgniarek i Położnych",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nipip.pl/skladki/"
+ },
+ {
+  "id": "source:pl:oil-warszawa",
+  "kind": "fee_schedule",
+  "name": "Warsaw Regional Medical Chamber: membership fee (120 PLN a month)",
+  "place": "place:pl",
+  "publisher": "Okręgowa Izba Lekarska w Warszawie",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://izba-lekarska.pl/dla-lekarzy/skladka"
+ },
+ {
+  "id": "source:pl:psych-act-2026",
+  "kind": "statute",
+  "name": "Act of Jan 23, 2026 on the profession of psychologist and the psychologists' self-government (Dz.U. 2026 item 187)",
+  "place": "place:pl",
+  "publisher": "Sejm (ELI)",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://eli.gov.pl/eli/DU/2026/187"
+ },
+ {
+  "id": "source:pl:psylonews",
+  "kind": "agency_page",
+  "name": "Legal status of psychedelics 2026: Poland (law as of Dec 4, 2026; Act on Counteracting Drug Addiction art. 62)",
+  "place": "place:pl",
+  "publisher": "Psylonews",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://psylonews.pl/status-prawny-psychodelikow/"
+ }
+]

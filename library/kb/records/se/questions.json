@@ -1,0 +1,70 @@
+[
+ {
+  "about": [
+   "issuer:se:socialstyrelsen"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:se:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Sweden?",
+  "notes": "Not a licensed profession.",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:se:socialstyrelsen"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:se:mft-credential",
+  "name": "Is there a licence for family therapists in Sweden?",
+  "notes": "Family therapy is a psychotherapist orientation.",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:sos-psychotherapist"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:se:socialstyrelsen"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:se:pa-credential",
+  "name": "Does Sweden have physician assistants?",
+  "notes": "No licensed role.",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:se:socialstyrelsen"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:se:peer-credential",
+  "name": "Is there a credential for peer workers in Sweden?",
+  "notes": "Not a licensed profession.",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:fi:lvv",
+  "kind": "agency",
+  "name": "Licensing and Supervisory Agency (Lupa- ja valvontavirasto)",
+  "notes": "Took over professional licensing from Valvira on January 1, 2026.",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:lvv-rights"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://lvv.fi"
+ }
+]

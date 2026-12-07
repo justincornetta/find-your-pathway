@@ -1,0 +1,54 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:pl:nurse-prescriber",
+  "fees": [
+   "fee:pl:nurse-dues"
+  ],
+  "id": "route:pl:nurse-prescriber",
+  "kind": "original",
+  "name": "Nurse with right to practise and prescribing qualifications",
+  "place": "place:pl",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:pl:nipip-dues"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:pl:physician",
+  "fees": [
+   "fee:pl:md-dues"
+  ],
+  "id": "route:pl:physician",
+  "kind": "original",
+  "name": "Physician with right to practise, medical chamber member, specialist in psychiatry",
+  "place": "place:pl",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:pl:oil-warszawa"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ }
+]

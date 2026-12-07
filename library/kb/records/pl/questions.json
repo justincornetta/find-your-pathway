@@ -1,0 +1,141 @@
+[
+ {
+  "about": [
+   "issuer:pl:psych-chambers"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pl:addiction-credential",
+  "name": "What does the addiction psychotherapy specialist certificate cost in Poland?",
+  "notes": "Addiction psychotherapy specialists and instructors are certified by the national addiction centre; fees were not checked.",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:pl:psylonews"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:pl:psych-chambers"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pl:counselor-credential",
+  "name": "Is there a licence for counsellors or psychotherapists in Poland?",
+  "notes": "Not yet; psychotherapy is unregulated outside health care.",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:pl:gov-psych"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:pl:psych-chambers"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pl:mft-credential",
+  "name": "Is there a licence for family therapists in Poland?",
+  "notes": "None.",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:pl:gov-psych"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:pl:oil"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pl:pa-credential",
+  "name": "Does Poland have physician assistants?",
+  "notes": "No.",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:pl:oil-warszawa"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:pl:psych-chambers"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pl:peer-credential",
+  "name": "Is there a credential for peer workers in Poland?",
+  "notes": "None found.",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:pl:gov-psych"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:pl:oil"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pl:pharmacist-credential",
+  "name": "What do pharmacists' chambers in Poland charge?",
+  "notes": "Pharmacists need a right to practise from a regional pharmaceutical chamber; dues were not checked.",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:pl:oil-warszawa"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:pl:psych-chambers"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pl:psychologist-credential",
+  "name": "When will Poland's psychologist register open, and what will it cost?",
+  "notes": "The 2001 act's chambers were never set up, so no psychologist can currently confirm a right to practise. The 2026 act takes full effect on May 19, 2028; the entry fee will be capped at 10 percent of the average wage, plus 50 PLN for the certificate.",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:pl:psych-act-2026"
+   },
+   {
+    "source": "source:pl:gov-psych"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:pl:psych-chambers"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pl:social-work-credential",
+  "name": "Is there a licence for social workers in Poland?",
+  "notes": "Qualifications are set in law but there is no chamber or register.",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:pl:gov-psych"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:se:socialstyrelsen",
+  "kind": "agency",
+  "name": "National Board of Health and Welfare (Socialstyrelsen)",
+  "notes": "Issues lifelong licences (legitimation) for health professions.",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:sos-psychotherapist"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://legitimation.socialstyrelsen.se"
+ }
+]

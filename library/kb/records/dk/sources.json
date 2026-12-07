@@ -1,0 +1,35 @@
+[
+ {
+  "id": "source:dk:bek-euforiserende",
+  "kind": "regulation",
+  "name": "Executive Order on euphoriant substances (in force March 29, 2026), List A including psilocybin and psilocybin mushrooms",
+  "place": "place:dk",
+  "publisher": "Retsinformation",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.retsinformation.dk/eli/lta/2026/405/dan/pdf"
+ },
+ {
+  "id": "source:dk:bek-gebyr",
+  "kind": "regulation",
+  "name": "Executive Order 1662/2025 on fees for authorisation of health professionals (2026 level)",
+  "place": "place:dk",
+  "publisher": "Retsinformation",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.retsinformation.dk/eli/lta/2025/1662/pdf"
+ },
+ {
+  "id": "source:dk:stps-psychologists",
+  "kind": "agency_page",
+  "name": "Danish Patient Safety Authority: authorisation of psychologists (from Jan 1, 2026)",
+  "place": "place:dk",
+  "publisher": "Styrelsen for Patientsikkerhed",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://stps.dk/sundhedsfaglig/autorisation/om-autorisationer/autorisation-af-psykologer"
+ }
+]

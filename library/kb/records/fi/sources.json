@@ -1,0 +1,35 @@
+[
+ {
+  "id": "source:fi:lvv-fees-2026",
+  "kind": "regulation",
+  "name": "Government Decree 1177/2025 on the Licensing and Supervisory Agency's fees in 2026",
+  "place": "place:fi",
+  "publisher": "Finlex",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.finlex.fi/api/media/statute-consolidated/1003536/media/8374.pdf?timestamp=2026-05-20T12%3A38%3A26.172Z"
+ },
+ {
+  "id": "source:fi:lvv-rights",
+  "kind": "handbook",
+  "name": "Licensing and Supervisory Agency: professional practice rights in social welfare and health care (March 17, 2026)",
+  "place": "place:fi",
+  "publisher": "Lupa- ja valvontavirasto",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.oph.fi/sites/default/files/documents/Rights%20to%20practise%20in%20social%20welfare%20and%20health%20care%2017.3.2026.pdf"
+ },
+ {
+  "id": "source:fi:paihdepolitiikka",
+  "kind": "agency_page",
+  "name": "Drug use offence under Criminal Code ch. 50 s. 2a (fine or up to six months)",
+  "place": "place:fi",
+  "publisher": "Päihdepolitiikka Nyt",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.paihdepolitiikka.fi/kieltolakiopas/huumausaineen-kayttorikos"
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Criminal Code ch. 50, ss. 1 and 2a",
+  "id": "rule:fi:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:fi",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:fi:paihdepolitiikka"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal. Using a drug or holding a small amount for personal use is a drug use offence punished by a fine or up to six months in prison; growing psilocybin mushrooms or holding more is a drug offence with up to two years. No therapy route exists outside trials.",
+  "type": "rule"
+ }
+]

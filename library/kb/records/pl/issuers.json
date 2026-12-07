@@ -1,0 +1,47 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:pl:nurses-chamber",
+  "kind": "regulator",
+  "name": "Chambers of Nurses and Midwives",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:pl:nipip-dues"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://nipip.pl"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:pl:oil",
+  "kind": "regulator",
+  "name": "Regional Medical Chambers, e.g. Warsaw",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:pl:oil-warszawa"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://izba-lekarska.pl"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:pl:psych-chambers",
+  "kind": "regulator",
+  "name": "Regional psychologists' councils (being established)",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:pl:psych-act-2026"
+   },
+   {
+    "source": "source:pl:gov-psych"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.gov.pl/web/rodzina/zawod-psycholog"
+ }
+]

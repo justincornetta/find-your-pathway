@@ -1,0 +1,46 @@
+[
+ {
+  "id": "source:se:narkotikastrafflag",
+  "kind": "statute",
+  "name": "Narcotic Drugs (Punishments) Act 1968:64",
+  "place": "place:se",
+  "publisher": "Sveriges riksdag",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/narkotikastrafflag-196864_sfs-1968-64/"
+ },
+ {
+  "id": "source:se:psf-8",
+  "kind": "regulation",
+  "name": "Patient Safety Ordinance 2010:1369, ch. 8 (fee classes for licences)",
+  "place": "place:se",
+  "publisher": "lagar.se (from SFS)",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.lagar.se/lag/sfs-2010-1369/kapitel-8/"
+ },
+ {
+  "id": "source:se:sos-kurator",
+  "kind": "fee_schedule",
+  "name": "National Board of Health and Welfare: health care counsellor trained in Sweden (fee 990 kronor)",
+  "place": "place:se",
+  "publisher": "Socialstyrelsen",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://legitimation.socialstyrelsen.se/legitimation/utbildad-i-sverige/halso-och-sjukvardskurator-utbildad-i-sverige/"
+ },
+ {
+  "id": "source:se:sos-psychotherapist",
+  "kind": "fee_schedule",
+  "name": "National Board of Health and Welfare: psychotherapist trained in Sweden (fee 3,300 kronor)",
+  "place": "place:se",
+  "publisher": "Socialstyrelsen",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://legitimation.socialstyrelsen.se/legitimation/utbildad-i-sverige/psykoterapeut-utbildad-i-sverige/"
+ }
+]

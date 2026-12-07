@@ -1,0 +1,20 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for the Polish złoty.",
+  "id": "term:pl:pln",
+  "name": "PLN",
+  "place": "place:pl",
+  "refs": [
+   "credential:pl:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:pl:oil-warszawa"
+   }
+  ],
+  "stands": "Polish złoty",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for the Danish krone.",
+  "id": "term:dk:dkk",
+  "name": "DKK",
+  "place": "place:dk",
+  "refs": [
+   "credential:dk:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:dk:bek-gebyr"
+   }
+  ],
+  "stands": "Danish krone",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ }
+]

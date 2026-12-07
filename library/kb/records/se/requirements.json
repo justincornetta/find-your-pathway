@@ -1,0 +1,44 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:se:kurator-degree",
+  "kind": "degree",
+  "name": "Health care counsellor degree",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:sos-kurator"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:se:psych-degree",
+  "kind": "degree",
+  "name": "Psychologist degree and practical service year (PTP)",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:se:psychotherapy-degree",
+  "kind": "degree",
+  "name": "University psychotherapist degree",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:sos-psychotherapist"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

@@ -1,0 +1,121 @@
+[
+ {
+  "about": [
+   "issuer:dk:stps"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:dk:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Denmark?",
+  "notes": "None found.",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:stps-psychologists"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:dk:stps"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:dk:counselor-credential",
+  "name": "Is there a licence for counsellors or psychotherapists in Denmark?",
+  "notes": "Psychotherapist is not a protected title.",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:stps-psychologists"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:dk:stps"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:dk:mft-credential",
+  "name": "Is there a licence for family therapists in Denmark?",
+  "notes": "None.",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:stps-psychologists"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:dk:stps"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:dk:pa-credential",
+  "name": "Does Denmark have physician assistants?",
+  "notes": "No authorised role.",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:bek-gebyr"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:dk:stps"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:dk:peer-credential",
+  "name": "Is there a credential for peer workers in Denmark?",
+  "notes": "None found.",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:stps-psychologists"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:dk:stps"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:dk:pharmacist-credential",
+  "name": "How are pharmacists authorised in Denmark?",
+  "notes": "Pharmacists are not covered by the Patient Safety Authority's fee order; the route and cost were not confirmed.",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:bek-gebyr"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:dk:stps"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:dk:social-work-credential",
+  "name": "Is there a licence for social workers in Denmark?",
+  "notes": "Not an authorised health profession.",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:stps-psychologists"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

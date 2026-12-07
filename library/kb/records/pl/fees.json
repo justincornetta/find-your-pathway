@@ -1,0 +1,40 @@
+[
+ {
+  "amount": 1440,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "PLN",
+  "for": "credential:pl:physician",
+  "id": "fee:pl:md-dues",
+  "name": "Medical chamber dues",
+  "notes": "120 PLN a month; 60 for interns; exempt from age 70.",
+  "per": "year",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:pl:oil-warszawa"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 1068,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "PLN",
+  "for": "credential:pl:nurse-prescriber",
+  "id": "fee:pl:nurse-dues",
+  "name": "Nurses' chamber dues (March 2026 to February 2027)",
+  "notes": "89 PLN a month, set at 1 percent of the national average wage.",
+  "per": "year",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:pl:nipip-dues"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]
