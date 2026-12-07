@@ -98,7 +98,7 @@ Credentials whose fees no primary source publishes, after the search the build r
 
 Facts recorded on partial evidence, to confirm before the pull request. Generated from open questions ending -verify.
 
-16 open across 11 places.
+18 open across 12 places.
 
 ## ca-ab
 
@@ -111,6 +111,11 @@ Facts recorded on partial evidence, to confirm before the pull request. Generate
 ## ca-mb
 
 - **Does MCSW require the ASWB exam, and what are its full registration requirements?** (credential:ca-mb:rsw): Only the fee schedule was confirmed; check the registration requirements page.
+
+## ca-qc
+
+- **Confirm the IPSSM specialty exam fee and requirements on the OIIQ site.** (credential:ca-qc:ipssm): The fee comes from a dated secondary summary of OIIQ pages.
+- **What are the Ordre des pharmaciens' permit application and internship fees for new graduates?** (credential:ca-qc:pharmacist): Only annual dues were found.
 
 ## us
 

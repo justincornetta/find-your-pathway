@@ -1,0 +1,222 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-qc:ipssm",
+  "fees": [
+   "fee:ca-qc:ipssm-exam",
+   "fee:ca-qc:ipssm-annual"
+  ],
+  "id": "route:ca-qc:ipssm",
+  "kind": "original",
+  "name": "Specialized nurse practitioner in mental health (IPSSM)",
+  "place": "place:ca-qc",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-ips-reg"
+   },
+   {
+    "source": "source:ca-qc:qc-ipssm"
+   },
+   {
+    "source": "source:ca-qc:qc-oiiq-dues"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-qc:ipssm-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca-qc:ipssm-program"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:ca-qc:ipssm-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-qc:mft",
+  "fees": [
+   "fee:ca-qc:mft-file",
+   "fee:ca-qc:mft-annual"
+  ],
+  "id": "route:ca-qc:mft",
+  "kind": "original",
+  "name": "Couple and family therapist (T.C.F.)",
+  "place": "place:ca-qc",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-ots-admission"
+   },
+   {
+    "source": "source:ca-qc:qc-ots-annual"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-qc:pharmacist",
+  "fees": [
+   "fee:ca-qc:pharm-annual"
+  ],
+  "id": "route:ca-qc:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist permit",
+  "place": "place:ca-qc",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-pharm-dues"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-qc:physician",
+  "fees": [
+   "fee:ca-qc:md-permit",
+   "fee:ca-qc:md-annual"
+  ],
+  "id": "route:ca-qc:physician",
+  "kind": "original",
+  "name": "Physician regular permit",
+  "place": "place:ca-qc",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-cmq-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca:specialty-certification"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-qc:psychologist",
+  "fees": [
+   "fee:ca-qc:psy-file",
+   "fee:ca-qc:psy-annual"
+  ],
+  "id": "route:ca-qc:psychologist",
+  "kind": "original",
+  "name": "Psychologist permit",
+  "place": "place:ca-qc",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-psy-fees"
+   },
+   {
+    "source": "source:ca-qc:qc-psy-annual"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-qc:psychotherapist",
+  "fees": [
+   "fee:ca-qc:pt-file",
+   "fee:ca-qc:pt-review",
+   "fee:ca-qc:pt-register",
+   "fee:ca-qc:pt-issue",
+   "fee:ca-qc:pt-annual-member",
+   "fee:ca-qc:pt-annual-nonmember"
+  ],
+  "id": "route:ca-qc:psychotherapist",
+  "kind": "original",
+  "name": "Psychotherapist permit",
+  "place": "place:ca-qc",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-psychotherapy-fees"
+   },
+   {
+    "source": "source:ca-qc:qc-psychotherapy-law"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-qc:psychotherapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-qc:social-worker",
+  "fees": [
+   "fee:ca-qc:sw-file",
+   "fee:ca-qc:sw-annual"
+  ],
+  "id": "route:ca-qc:social-worker",
+  "kind": "original",
+  "name": "Social worker (T.S.)",
+  "place": "place:ca-qc",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-ots-admission"
+   },
+   {
+    "source": "source:ca-qc:qc-ots-annual"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   }
+  ],
+  "type": "route"
+ }
+]

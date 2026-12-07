@@ -1,0 +1,325 @@
+[
+ {
+  "amount": 466.34,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:ipssm",
+  "id": "fee:ca-qc:ipssm-annual",
+  "name": "Annual OIIQ dues (2026-2027)",
+  "notes": "Plus taxes, the Office des professions contribution and insurance ($579 total).",
+  "per": "year",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-oiiq-dues"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 770.33,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:ipssm",
+  "id": "fee:ca-qc:ipssm-exam",
+  "name": "Specialty exam",
+  "per": "attempt",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-ipssm"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 1930,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:physician",
+  "id": "fee:ca-qc:md-annual",
+  "name": "Annual dues, active member (2026-2027)",
+  "notes": "Plus the $37.60 Office des professions contribution; half if registering from October 1.",
+  "per": "year",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-cmq-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 900,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:physician",
+  "id": "fee:ca-qc:md-permit",
+  "name": "Regular permit: file review, issuance and specialist certificate",
+  "per": "once",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-cmq-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 689,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:mft",
+  "id": "fee:ca-qc:mft-annual",
+  "name": "Annual dues, regular rate (2026-2027)",
+  "notes": "Plus taxes and the $37.60 Office des professions contribution.",
+  "per": "year",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-ots-annual"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 206.96,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:mft",
+  "id": "fee:ca-qc:mft-file",
+  "name": "File opening for admission",
+  "notes": "Equivalence candidates pay a further $903.70 to $1,179.64 file review.",
+  "per": "once",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-ots-admission"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 1387,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:pharmacist",
+  "id": "fee:ca-qc:pharm-annual",
+  "name": "Annual dues (2026-2027)",
+  "notes": "Plus taxes and the $37.60 Office des professions contribution; $138.70 late fee after March 16.",
+  "per": "year",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-pharm-dues"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 786.85,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:psychologist",
+  "id": "fee:ca-qc:psy-annual",
+  "name": "Annual dues, regular member (2026-2027)",
+  "notes": "Plus taxes and the $37.60 Office des professions contribution ($942.28 total).",
+  "per": "year",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-psy-annual"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 127,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:psychologist",
+  "id": "fee:ca-qc:psy-file",
+  "name": "File opening",
+  "notes": "Plus taxes; equivalence review for degrees from outside Quebec is $993.",
+  "per": "once",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-psy-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 313.35,
+  "audience": "member",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:psychotherapist",
+  "id": "fee:ca-qc:pt-annual-member",
+  "name": "Annual dues, member of a professional order",
+  "notes": "Plus taxes, the $37.60 Office des professions contribution and $130.80 liability insurance.",
+  "per": "year",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-psychotherapy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 761.85,
+  "audience": "nonmember",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:psychotherapist",
+  "id": "fee:ca-qc:pt-annual-nonmember",
+  "name": "Annual dues, not a member of a professional order",
+  "notes": "Plus taxes, the $37.60 Office des professions contribution and $130.80 liability insurance.",
+  "per": "year",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-psychotherapy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 127,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:psychotherapist",
+  "id": "fee:ca-qc:pt-file",
+  "name": "File opening",
+  "notes": "Plus taxes.",
+  "per": "once",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-psychotherapy-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 152,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:psychotherapist",
+  "id": "fee:ca-qc:pt-issue",
+  "name": "Permit issuance (first year)",
+  "notes": "Plus taxes.",
+  "per": "once",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-psychotherapy-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 77,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:psychotherapist",
+  "id": "fee:ca-qc:pt-register",
+  "name": "Registration in the register of psychotherapist permit holders (first year)",
+  "notes": "Plus taxes.",
+  "per": "once",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-psychotherapy-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 914,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:psychotherapist",
+  "id": "fee:ca-qc:pt-review",
+  "name": "File review",
+  "notes": "Plus taxes.",
+  "per": "once",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-psychotherapy-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 689,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:social-worker",
+  "id": "fee:ca-qc:sw-annual",
+  "name": "Annual dues, regular rate (2026-2027)",
+  "notes": "Plus taxes and the $37.60 Office des professions contribution ($829.78 total); recent graduates pay $230.",
+  "per": "year",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-ots-annual"
+   },
+   {
+    "source": "source:ca-qc:qc-ots-admission"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 206.96,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:social-worker",
+  "id": "fee:ca-qc:sw-file",
+  "name": "File opening for admission",
+  "per": "once",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-ots-admission"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

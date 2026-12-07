@@ -1,0 +1,125 @@
+[
+ {
+  "id": "source:ca-qc:qc-cmq-fees",
+  "kind": "fee_schedule",
+  "name": "Collège des médecins du Québec: fee schedule (from April 1, 2026; 2026-2027 dues)",
+  "place": "place:ca-qc",
+  "publisher": "Collège des médecins du Québec",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cmq.org/fr/grille-tarifaire-cmq"
+ },
+ {
+  "id": "source:ca-qc:qc-ips-reg",
+  "kind": "regulation",
+  "name": "Regulation respecting specialized nurse practitioners, CQLR c. I-8, r. 15.1.1.1 (mental health class, art. 24)",
+  "place": "place:ca-qc",
+  "publisher": "LégisQuébec",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.legisquebec.gouv.qc.ca/en/document/cr/I-8,%20r.%2015.1.1.1"
+ },
+ {
+  "id": "source:ca-qc:qc-ipssm",
+  "kind": "agency_page",
+  "name": "IPSSM: training, rules and the specialty exam ($770.33) (Nov 23, 2026, citing OIIQ)",
+  "notes": "Secondary summary of OIIQ pages, dated November 23, 2026.",
+  "place": "place:ca-qc",
+  "publisher": "Agent Santé",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://agentsante.com/nouvelles/ipssm-sante-mentale/"
+ },
+ {
+  "id": "source:ca-qc:qc-oiiq-dues",
+  "kind": "agency_page",
+  "name": "OIIQ: permit, registration and 2026-2027 dues ($466.34 before taxes) (Nov 9, 2026)",
+  "notes": "Secondary summary of OIIQ pages, dated November 9, 2026.",
+  "place": "place:ca-qc",
+  "publisher": "Agent Santé",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://agentsante.com/nouvelles/oiiq-permis-examen-cotisation/"
+ },
+ {
+  "id": "source:ca-qc:qc-ots-admission",
+  "kind": "fee_schedule",
+  "name": "OTSTCFQ: admission, registration and insurance fees 2026-2027",
+  "place": "place:ca-qc",
+  "publisher": "Ordre des travailleurs sociaux et des thérapeutes conjugaux et familiaux du Québec",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.otstcfq.org/exercer-au-quebec/exercer-au-quebec/tableau-frais-admission-inscription-reinscription/"
+ },
+ {
+  "id": "source:ca-qc:qc-ots-annual",
+  "kind": "fee_schedule",
+  "name": "OTSTCFQ: annual fees 2026-2027 (regular dues $689 before taxes)",
+  "place": "place:ca-qc",
+  "publisher": "Ordre des travailleurs sociaux et des thérapeutes conjugaux et familiaux du Québec",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.otstcfq.org/membres/cotisation/tableau-des-frais/"
+ },
+ {
+  "id": "source:ca-qc:qc-pharm-dues",
+  "kind": "fee_schedule",
+  "name": "Ordre des pharmaciens du Québec: annual dues 2026-2027 ($1,387 before taxes)",
+  "place": "place:ca-qc",
+  "publisher": "Ordre des pharmaciens du Québec",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.opq.org/cotisation-annuelle/"
+ },
+ {
+  "id": "source:ca-qc:qc-psy-annual",
+  "kind": "fee_schedule",
+  "name": "Ordre des psychologues du Québec: annual registration 2026-2027 (regular dues $786.85 before taxes)",
+  "place": "place:ca-qc",
+  "publisher": "Ordre des psychologues du Québec",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ordrepsy.qc.ca/inscription-annuelle-membres"
+ },
+ {
+  "id": "source:ca-qc:qc-psy-fees",
+  "kind": "fee_schedule",
+  "name": "Ordre des psychologues du Québec: fees and financial aid (file opening $127)",
+  "place": "place:ca-qc",
+  "publisher": "Ordre des psychologues du Québec",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ordrepsy.qc.ca/frais-aide-financiere"
+ },
+ {
+  "id": "source:ca-qc:qc-psychotherapy-fees",
+  "kind": "fee_schedule",
+  "name": "Ordre des psychologues du Québec: psychotherapist permit form and fees (from April 1, 2026)",
+  "place": "place:ca-qc",
+  "publisher": "Ordre des psychologues du Québec",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ordrepsy.qc.ca/psychotherapie-formulaire-frais"
+ },
+ {
+  "id": "source:ca-qc:qc-psychotherapy-law",
+  "kind": "statute",
+  "name": "Professional Code, CQLR c. C-26, ss. 187.1 to 187.3.2 (reserved title and practice of psychotherapy, in force June 21, 2012)",
+  "place": "place:ca-qc",
+  "publisher": "LégisQuébec",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/C-26"
+ }
+]

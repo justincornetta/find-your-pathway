@@ -1,0 +1,56 @@
+[
+ {
+  "about": [
+   "credential:ca-qc:ipssm"
+  ],
+  "askOf": "issuer:ca-qc:oiiq",
+  "checked": "2026-12-04",
+  "id": "question:ca-qc:ipssm-verify",
+  "name": "Confirm the IPSSM specialty exam fee and requirements on the OIIQ site.",
+  "notes": "The fee comes from a dated secondary summary of OIIQ pages.",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-ipssm"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca:ccpa-pa"
+  ],
+  "askOf": "issuer:ca-qc:cmq",
+  "checked": "2026-12-04",
+  "id": "question:ca-qc:pa-credential",
+  "name": "Does Quebec license physician assistants?",
+  "notes": "No CMQ fee or permit for physician assistants was found.",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-cmq-fees"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-qc:pharmacist"
+  ],
+  "askOf": "issuer:ca-qc:ordre-pharmaciens",
+  "checked": "2026-12-04",
+  "id": "question:ca-qc:pharmacist-entry-verify",
+  "name": "What are the Ordre des pharmaciens' permit application and internship fees for new graduates?",
+  "notes": "Only annual dues were found.",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-pharm-dues"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

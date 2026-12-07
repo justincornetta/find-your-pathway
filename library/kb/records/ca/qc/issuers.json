@@ -1,0 +1,74 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-qc:cmq",
+  "kind": "regulator",
+  "name": "Collège des médecins du Québec (CMQ)",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-cmq-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.cmq.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-qc:oiiq",
+  "kind": "regulator",
+  "name": "Ordre des infirmières et infirmiers du Québec (OIIQ)",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-oiiq-dues"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.oiiq.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-qc:ordre-pharmaciens",
+  "kind": "regulator",
+  "name": "Ordre des pharmaciens du Québec",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-pharm-dues"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.opq.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-qc:ordre-psychologues",
+  "kind": "regulator",
+  "name": "Ordre des psychologues du Québec",
+  "notes": "Licenses psychologists and issues the psychotherapist permit to other qualified professionals.",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-psy-annual"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ordrepsy.qc.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-qc:otstcfq",
+  "kind": "regulator",
+  "name": "Ordre des travailleurs sociaux et des thérapeutes conjugaux et familiaux du Québec (OTSTCFQ)",
+  "notes": "Licenses social workers and couple and family therapists.",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-ots-annual"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.otstcfq.org"
+ }
+]
