@@ -1,0 +1,216 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wi:aprn-hours",
+  "kind": "experience_hours",
+  "name": "3,840 hours of APRN practice working with a physician before independent practice",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-act17-hall"
+   },
+   {
+    "source": "source:us-wi:wi-act17-memo"
+   }
+  ],
+  "summary": "Plus 3,840 hours of RN clinical practice.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wi:cps-exam",
+  "kind": "exam",
+  "name": "Pass the certification exam with 85% or higher",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-uwm-cps"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wi:cps-training",
+  "kind": "training_program",
+  "name": "Complete the free state-approved peer specialist training course",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dhs-peer"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wi:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised clinical social work (2,000 with a doctorate), 1,000 of them face-to-face",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-457-08"
+   },
+   {
+    "source": "source:us-wi:wi-cr19-138"
+   }
+  ],
+  "summary": "Including 600 hours of DSM diagnosis and treatment.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wi:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised marriage and family therapy, including 1,000 hours of face-to-face client contact",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-457-10"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wi:lpc-exam",
+  "kind": "exam",
+  "name": "Pass an exam approved by the professional counselor section",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-457-12"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wi:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised counseling practice, including 1,000 hours of face-to-face client contact",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-mpsw-12"
+   },
+   {
+    "source": "source:us-wi:wi-lpc-page"
+   }
+  ],
+  "summary": "Completed on a training license; about one hour of supervision a week.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wi:md-training",
+  "kind": "position",
+  "name": "24 months of accredited postgraduate training",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-448-05"
+   }
+  ],
+  "summary": "Or 12 months with the program director's endorsement to complete 24.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wi:pharm-intern",
+  "kind": "supervised_hours",
+  "name": "1,500-hour pharmacy internship",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-phar-2"
+   }
+  ],
+  "summary": "School practical experience hours count.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wi:psy-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 supervised hours: a 1,500-hour internship and 1,500 more",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-psy-2"
+   },
+   {
+    "source": "source:us-wi:wi-psy-info"
+   }
+  ],
+  "summary": "The second 1,500 can be pre-internship, extra internship or postdoctoral hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wi:psy-juris",
+  "kind": "exam",
+  "name": "Pass the Wisconsin jurisprudence exam",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-psy-2"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wi:sac-education",
+  "kind": "coursework",
+  "name": "360 hours of substance use disorder education",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-sps-161"
+   },
+   {
+    "source": "source:us-wi:wi-sac-page"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wi:sac-exam",
+  "kind": "exam",
+  "name": "Pass the NAADAC NCAC I exam and the state jurisprudence exam",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-sps-161"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wi:sac-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised work experience within five years, 1,000 in counseling",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-sps-161"
+   },
+   {
+    "source": "source:us-wi:wi-sac-page"
+   }
+  ],
+  "summary": "At least 500 one-on-one, while holding an in-training certificate.",
+  "type": "requirement"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Wisconsin's peer support certification.",
+  "id": "term:us-wi:cps",
+  "name": "CPS",
+  "place": "place:us-wi",
+  "refs": [
+   "credential:us-wi:cps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dhs-peer"
+   }
+  ],
+  "stands": "Certified Peer Specialist",
+  "type": "term",
+  "url": "https://www.dhs.wisconsin.gov/peer-services/peer-specialists.htm"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Wisconsin's advanced addiction counselor certification.",
+  "id": "term:us-wi:csac",
+  "name": "CSAC",
+  "place": "place:us-wi",
+  "refs": [
+   "credential:us-wi:sac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wi:wi-sps-161"
+   }
+  ],
+  "stands": "Clinical Substance Abuse Counselor",
+  "type": "term",
+  "url": "https://dsps.wi.gov/Pages/Professions/SubstanceAbuseCounselor"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Wisconsin's health agency.",
+  "id": "term:us-wi:dhs",
+  "name": "DHS",
+  "place": "place:us-wi",
+  "refs": [
+   "credential:us-wi:cps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dhs-peer"
+   }
+  ],
+  "stands": "Department of Health Services",
+  "type": "term",
+  "url": "https://www.dhs.wisconsin.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The American Psychiatric Association's diagnostic manual.",
+  "id": "term:us-wi:dsm",
+  "name": "DSM",
+  "place": "place:us-wi",
+  "refs": [
+   "credential:us-wi:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wi:wi-457-08"
+   }
+  ],
+  "stands": "Diagnostic and Statistical Manual of Mental Disorders",
+  "type": "term",
+  "url": "https://www.psychiatry.org/psychiatrists/practice/dsm"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Wisconsin's licensing agency.",
+  "id": "term:us-wi:dsps",
+  "name": "DSPS",
+  "place": "place:us-wi",
+  "refs": [
+   "credential:us-wi:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wi:wi-457-12"
+   }
+  ],
+  "stands": "Department of Safety and Professional Services",
+  "type": "term",
+  "url": "https://dsps.wi.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Wisconsin's board for counselors, MFTs and social workers.",
+  "id": "term:us-wi:mpsw",
+  "name": "MPSW",
+  "place": "place:us-wi",
+  "refs": [
+   "credential:us-wi:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wi:wi-457-12"
+   }
+  ],
+  "stands": "Marriage and Family Therapy, Professional Counseling, and Social Work Examining Board",
+  "type": "term",
+  "url": "https://dsps.wi.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "NAADAC's addiction counselor exam and credential.",
+  "id": "term:us-wi:ncac",
+  "name": "NCAC",
+  "place": "place:us-wi",
+  "refs": [
+   "credential:us-wi:sac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wi:wi-sps-161"
+   }
+  ],
+  "stands": "National Certified Addiction Counselor",
+  "type": "term",
+  "url": "https://www.naadac.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Wisconsin's addiction counselor certification.",
+  "id": "term:us-wi:sac",
+  "name": "SAC",
+  "place": "place:us-wi",
+  "refs": [
+   "credential:us-wi:sac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wi:wi-sps-161"
+   }
+  ],
+  "stands": "Substance Abuse Counselor",
+  "type": "term",
+  "url": "https://dsps.wi.gov/Pages/Professions/SubstanceAbuseCounselor"
+ }
+]
