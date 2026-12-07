@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Law of Feb 24, 1921; Royal Decree of Sept 6, 2017",
+  "id": "rule:be:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:be",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:be:ar-2017"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal. Psilocybin, LSD, MDMA and the other psychedelics are controlled, and holding, buying or using them without an authorisation, which is granted only for scientific or tightly limited medical purposes, is an offence. There is no psychedelic therapy route outside authorised research.",
+  "type": "rule"
+ }
+]

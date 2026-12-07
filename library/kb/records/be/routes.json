@@ -1,0 +1,85 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:be:clinical-psychologist",
+  "fees": [
+   "fee:be:compsy-first",
+   "fee:be:compsy-annual"
+  ],
+  "id": "route:be:clinical-psychologist",
+  "kind": "original",
+  "name": "Clinical psychologist (recognition and visa) registered with the Psychologists' Commission",
+  "place": "place:be",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:be:compsy-clinician"
+   },
+   {
+    "source": "source:be:spf-psychologist"
+   },
+   {
+    "source": "source:be:compsy-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:be:clinical-psych-master"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:be:pharmacist",
+  "fees": [
+   "fee:be:pharm-registration"
+  ],
+  "id": "route:be:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist with visa and Order registration",
+  "place": "place:be",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:be:ordre-pharma"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:be:physician",
+  "id": "route:be:physician",
+  "kind": "original",
+  "name": "Physician with visa and Order registration, specialist in psychiatry",
+  "place": "place:be",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:be:ordomedic-visa"
+   },
+   {
+    "source": "source:be:spf-visa"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ }
+]

@@ -1,0 +1,49 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:at:aerztekammer",
+  "kind": "regulator",
+  "name": "Medical Chambers (Ärztekammern), e.g. Vienna",
+  "place": "place:at",
+  "sources": [
+   {
+    "source": "source:at:aekwien-umlage"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.aekwien.at"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:at:gbr",
+  "kind": "agency",
+  "name": "Health Professions Register (Gesundheitsberuferegister)",
+  "notes": "Registers nurses and therapy professions, through the Chamber of Labour or Gesundheit Österreich GmbH.",
+  "place": "place:at",
+  "sources": [
+   {
+    "source": "source:at:gbr-registration"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://gbr.goeg.at"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:at:ministry",
+  "kind": "ministry",
+  "name": "Federal Ministry of Health (professional lists)",
+  "notes": "Keeps the lists of psychotherapists and clinical psychologists; entry is required before independent practice.",
+  "place": "place:at",
+  "sources": [
+   {
+    "source": "source:at:pthg-2024"
+   },
+   {
+    "source": "source:at:plg-27"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.sozialministerium.gv.at"
+ }
+]

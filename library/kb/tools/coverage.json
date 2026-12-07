@@ -84,7 +84,9 @@
     "ie",
     "cz",
     "pt",
-    "ch"
+    "ch",
+    "at",
+    "be"
   ],
   "core_roles": {
     "professional counselor": [
@@ -329,6 +331,24 @@
       "peer specialist": "question:ch:peer-credential",
       "nurse practitioner": "question:ch:np-credential",
       "physician assistant": "question:ch:pa-credential"
+    },
+    "at": {
+      "clinical social worker": "question:at:social-work-credential",
+      "marriage and family therapist": "question:at:mft-credential",
+      "addiction counselor": "question:at:addiction-credential",
+      "peer specialist": "question:at:peer-credential",
+      "nurse practitioner": "question:at:np-credential",
+      "physician assistant": "question:at:pa-credential",
+      "pharmacist": "question:at:pharmacist-credential"
+    },
+    "be": {
+      "professional counselor": "question:be:counselor-credential",
+      "clinical social worker": "question:be:social-work-credential",
+      "marriage and family therapist": "question:be:mft-credential",
+      "addiction counselor": "question:be:addiction-credential",
+      "peer specialist": "question:be:peer-credential",
+      "nurse practitioner": "question:be:np-credential",
+      "physician assistant": "question:be:pa-credential"
     }
   }
 }

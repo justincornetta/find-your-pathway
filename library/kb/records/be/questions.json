@@ -1,0 +1,142 @@
+[
+ {
+  "about": [
+   "issuer:be:communities"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:be:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Belgium?",
+  "notes": "None found.",
+  "place": "place:be",
+  "sources": [
+   {
+    "source": "source:be:spf-visa"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:be:communities"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:be:counselor-credential",
+  "name": "Is there a licence for counsellors in Belgium?",
+  "notes": "No; psychotherapy is reserved to clinical psychologists, clinical orthopedagogues and physicians.",
+  "place": "place:be",
+  "sources": [
+   {
+    "source": "source:be:compsy-clinician"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:be:communities"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:be:mft-credential",
+  "name": "Is there a licence for family therapists in Belgium?",
+  "notes": "None.",
+  "place": "place:be",
+  "sources": [
+   {
+    "source": "source:be:compsy-clinician"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:be:communities"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:be:np-credential",
+  "name": "Does Belgium license nurse practitioners?",
+  "notes": "Nurses receive a federal visa; specialist titles are recognised by the communities, but no nurse practitioner licence was found.",
+  "place": "place:be",
+  "sources": [
+   {
+    "source": "source:be:spf-visa"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:be:communities"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:be:pa-credential",
+  "name": "Does Belgium have physician assistants?",
+  "notes": "No.",
+  "place": "place:be",
+  "sources": [
+   {
+    "source": "source:be:spf-visa"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:be:communities"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:be:peer-credential",
+  "name": "Is there a credential for peer workers in Belgium?",
+  "notes": "None found.",
+  "place": "place:be",
+  "sources": [
+   {
+    "source": "source:be:spf-visa"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:be:physician"
+  ],
+  "askOf": "issuer:be:ordre-medecins",
+  "checked": "2026-12-07",
+  "id": "question:be:physician-fees",
+  "name": "What does the Physician with visa and Order registration, specialist in psychiatry cost to apply for and renew?",
+  "notes": "The Order's annual dues were not found on its public pages.",
+  "place": "place:be",
+  "sources": [
+   {
+    "source": "source:be:ordomedic-visa"
+   },
+   {
+    "source": "source:be:spf-visa"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:be:communities"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:be:social-work-credential",
+  "name": "Is there a licence for social workers in Belgium?",
+  "notes": "Not a regulated health profession.",
+  "place": "place:be",
+  "sources": [
+   {
+    "source": "source:be:spf-visa"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

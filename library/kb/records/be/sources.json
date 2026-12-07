@@ -1,0 +1,79 @@
+[
+ {
+  "id": "source:be:ar-2017",
+  "kind": "regulation",
+  "name": "Royal Decree of Sept 6, 2017 regulating narcotic and psychotropic substances (updated to June 23, 2026)",
+  "place": "place:be",
+  "publisher": "Justel (Service public fédéral Justice)",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ejustice.just.fgov.be/eli/arrete/2017/09/06/2017031231/justel"
+ },
+ {
+  "id": "source:be:compsy-clinician",
+  "kind": "agency_page",
+  "name": "Psychologists' Commission: clinical psychologist, visa and recognition (internship abolished from Jan 1, 2026)",
+  "place": "place:be",
+  "publisher": "Commission des Psychologues",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.compsy.be/thematiques/le-psychologue/psychologue-clinicien"
+ },
+ {
+  "id": "source:be:compsy-fees",
+  "kind": "fee_schedule",
+  "name": "Psychologists' Commission: registration fees (95 euros a year; 10 in the year of graduation)",
+  "place": "place:be",
+  "publisher": "Commission des Psychologues",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.compsy.be/frais-d-inscription"
+ },
+ {
+  "id": "source:be:ordomedic-visa",
+  "kind": "agency_page",
+  "name": "Order of Physicians: visa",
+  "place": "place:be",
+  "publisher": "Ordre des médecins",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ordomedic.be/fr/avis/autorite/visa"
+ },
+ {
+  "id": "source:be:ordre-pharma",
+  "kind": "agency_page",
+  "name": "Order of Pharmacists: registration (free; annual dues apply)",
+  "place": "place:be",
+  "publisher": "Ordre des pharmaciens",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ordredespharmaciens.be/lordre-mission-et-historique/demande-dinscription-lordre-des-pharmaciens"
+ },
+ {
+  "id": "source:be:spf-psychologist",
+  "kind": "agency_page",
+  "name": "FPS Public Health: clinical psychologist (recognition and visa)",
+  "place": "place:be",
+  "publisher": "SPF Santé publique",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.health.belgium.be/fr/professionnels/professionnels-sante/sante-humaine/professions-sante/acces-aux-professions-soins-sante/professions-sante-mentale/psychologue-clinicienne"
+ },
+ {
+  "id": "source:be:spf-visa",
+  "kind": "agency_page",
+  "name": "FPS Public Health: visa portal for health professions",
+  "place": "place:be",
+  "publisher": "SPF Santé publique",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.health.belgium.be/fr/outils/portail-visas-professions-sante"
+ }
+]

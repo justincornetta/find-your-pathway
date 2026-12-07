@@ -1,0 +1,90 @@
+[
+ {
+  "id": "source:at:aekwien-umlage",
+  "kind": "regulation",
+  "name": "Vienna Medical Chamber: levy rules 2026 (2.2 percent of income from medical work; minimum 100 euros)",
+  "place": "place:at",
+  "publisher": "Ärztekammer für Wien",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.aekwien.at/documents/d/wien/umlagenordnung_2025"
+ },
+ {
+  "id": "source:at:gbr-registration",
+  "kind": "agency_page",
+  "name": "Health professions register: how registration works (registration is free)",
+  "place": "place:at",
+  "publisher": "Gesundheit Österreich GmbH",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://gbr.goeg.at/so-funktioniert-die-registrierung"
+ },
+ {
+  "id": "source:at:plg-27",
+  "kind": "statute",
+  "name": "Psychologists Act 2013, s. 27 (entry on the clinical psychologist list)",
+  "place": "place:at",
+  "publisher": "Rechtsinformationssystem des Bundes",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Anlage=&Artikel=&Gesetzesnummer=20008552&Paragraf=27&Uebergangsrecht="
+ },
+ {
+  "id": "source:at:pthg-2024",
+  "kind": "statute",
+  "name": "Psychotherapy Act 2024, s. 24 (entry on the psychotherapist list)",
+  "place": "place:at",
+  "publisher": "Rechtsinformationssystem des Bundes",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012578"
+ },
+ {
+  "id": "source:at:smg",
+  "kind": "statute",
+  "name": "Narcotic Substances Act (Suchtmittelgesetz), consolidated Dec 5, 2026",
+  "place": "place:at",
+  "publisher": "Rechtsinformationssystem des Bundes",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ris.bka.gv.at/geltendefassung.wxe?abfrage=bundesnormen&gesetzesnummer=10011040"
+ },
+ {
+  "id": "source:at:smg-27",
+  "kind": "statute",
+  "name": "Narcotic Substances Act s. 27 (psilocybin mushrooms)",
+  "place": "place:at",
+  "publisher": "Rechtsinformationssystem des Bundes",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Anlage=&Artikel=&FassungVom=2026-03-03&Gesetzesnummer=10011040&Paragraf=27&Uebergangsrecht="
+ },
+ {
+  "id": "source:at:smg-35",
+  "kind": "statute",
+  "name": "Narcotic Substances Act s. 35 (provisional withdrawal of prosecution for personal use)",
+  "place": "place:at",
+  "publisher": "Rechtsinformationssystem des Bundes",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011040&Paragraf=35"
+ },
+ {
+  "id": "source:at:usp-psychotherapy",
+  "kind": "agency_page",
+  "name": "Business service portal: psychotherapy qualification recognition (fees about 200 to 500 euros)",
+  "place": "place:at",
+  "publisher": "Unternehmensserviceportal",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.usp.gv.at/BARL/psychotherapie-qualifikation-anerkennung.html"
+ }
+]

@@ -1,0 +1,75 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:at:clinical-psychologist",
+  "id": "route:at:clinical-psychologist",
+  "kind": "original",
+  "name": "Clinical psychologist (list of clinical psychologists)",
+  "place": "place:at",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:at:plg-27"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:at:clinical-psych-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:at:physician",
+  "fees": [
+   "fee:at:md-levy"
+  ],
+  "id": "route:at:physician",
+  "kind": "original",
+  "name": "Physician, medical chamber member, specialist in psychiatry and psychotherapeutic medicine",
+  "place": "place:at",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:at:aekwien-umlage"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:at:psychotherapist",
+  "id": "route:at:psychotherapist",
+  "kind": "original",
+  "name": "Psychotherapist (psychotherapist list)",
+  "place": "place:at",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:at:pthg-2024"
+   },
+   {
+    "source": "source:at:usp-psychotherapy"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:at:psychotherapy-training"
+   }
+  ],
+  "type": "route"
+ }
+]

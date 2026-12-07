@@ -1,0 +1,30 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:at:clinical-psych-training",
+  "kind": "training_program",
+  "name": "Master's in psychology and postgraduate clinical psychology training",
+  "place": "place:at",
+  "sources": [
+   {
+    "source": "source:at:plg-27"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:at:psychotherapy-training",
+  "kind": "training_program",
+  "name": "Psychotherapy training under the Psychotherapy Act",
+  "place": "place:at",
+  "sources": [
+   {
+    "source": "source:at:pthg-2024"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

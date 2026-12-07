@@ -1,0 +1,38 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Belgian federal ministry; FPS Public Health issues health visas.",
+  "id": "term:be:fps",
+  "name": "FPS",
+  "place": "place:be",
+  "refs": [
+   "issuer:be:communities"
+  ],
+  "sources": [
+   {
+    "source": "source:be:spf-psychologist"
+   }
+  ],
+  "stands": "Federal Public Service",
+  "type": "term",
+  "url": "https://www.health.belgium.be"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "French name for a Belgian federal ministry.",
+  "id": "term:be:spf",
+  "name": "SPF",
+  "place": "place:be",
+  "refs": [
+   "issuer:be:communities"
+  ],
+  "sources": [
+   {
+    "source": "source:be:spf-psychologist"
+   }
+  ],
+  "stands": "Service public fédéral (Federal Public Service)",
+  "type": "term",
+  "url": "https://www.health.belgium.be"
+ }
+]
