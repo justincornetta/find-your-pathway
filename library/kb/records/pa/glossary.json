@@ -1,0 +1,56 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Panama's currency, at par with the U.S. dollar.",
+  "id": "term:pa:b",
+  "name": "B/.",
+  "place": "place:pa",
+  "refs": [
+   "credential:pa:psicologo"
+  ],
+  "sources": [
+   {
+    "source": "source:pa:ley-55-2002"
+   }
+  ],
+  "stands": "Balboa",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Panama's psychology licensing council.",
+  "id": "term:pa:ctp",
+  "name": "CTP",
+  "place": "place:pa",
+  "refs": [
+   "issuer:pa:ctp"
+  ],
+  "sources": [
+   {
+    "source": "source:pa:ley-55-2002"
+   }
+  ],
+  "stands": "Consejo Técnico de Psicología",
+  "type": "term",
+  "url": "https://ctppanama.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Panama's health professions licensing council.",
+  "id": "term:pa:cts",
+  "name": "CTS",
+  "place": "place:pa",
+  "refs": [
+   "issuer:pa:cts"
+  ],
+  "sources": [
+   {
+    "source": "source:pa:cts-requisitos"
+   }
+  ],
+  "stands": "Consejo Técnico de Salud",
+  "type": "term",
+  "url": "https://www.minsa.gob.pa"
+ }
+]

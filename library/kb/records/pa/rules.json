@@ -1,0 +1,30 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Código Penal (Ley 14 de 2007), arts. 318 to 324",
+  "id": "rule:pa:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:pa",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:pa:codigo-penal"
+   },
+   {
+    "source": "source:pa:minseg-boletin"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "mdma",
+   "lsd",
+   "mescaline",
+   "ketamine"
+  ],
+  "summary": "Illegal. Panama's Penal Code punishes international trafficking, production and possession of drugs for sale or distribution, applying the UN conventions' schedules, which include psilocybin, DMT, LSD and MDMA. No psychedelic exemption, decriminalization or retreat framework exists. Medical cannabis was legalized separately in 2021.",
+  "type": "rule"
+ }
+]

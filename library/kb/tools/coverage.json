@@ -67,7 +67,9 @@
     "ca-pe",
     "mx",
     "jm",
-    "cr"
+    "cr",
+    "pa",
+    "gt"
   ],
   "core_roles": {
     "professional counselor": [
@@ -183,6 +185,23 @@
       "addiction counselor": "question:cr:addiction-credential",
       "peer specialist": "question:cr:peer-credential",
       "physician assistant": "question:cr:pa-credential"
+    },
+    "pa": {
+      "professional counselor": "question:pa:counselor-credential",
+      "marriage and family therapist": "question:pa:mft-credential",
+      "nurse practitioner": "question:pa:np-credential",
+      "addiction counselor": "question:pa:addiction-credential",
+      "peer specialist": "question:pa:peer-credential",
+      "physician assistant": "question:pa:pa-credential"
+    },
+    "gt": {
+      "clinical social worker": "question:gt:social-work-credential",
+      "professional counselor": "question:gt:counselor-credential",
+      "marriage and family therapist": "question:gt:mft-credential",
+      "nurse practitioner": "question:gt:np-credential",
+      "addiction counselor": "question:gt:addiction-credential",
+      "peer specialist": "question:gt:peer-credential",
+      "physician assistant": "question:gt:pa-credential"
     }
   }
 }

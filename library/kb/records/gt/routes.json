@@ -1,0 +1,90 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:gt:farmaceutico",
+  "fees": [
+   "fee:gt:far-colegiacion",
+   "fee:gt:far-dues"
+  ],
+  "id": "route:gt:farmaceutico",
+  "kind": "original",
+  "name": "Pharmaceutical chemist (colegiado activo, Colegio de Farmacéuticos y Químicos)",
+  "place": "place:gt",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:gt:cofaqui-funeral"
+   },
+   {
+    "source": "source:gt:cofaqui-fees-2017"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:gt:medico",
+  "fees": [
+   "fee:gt:md-inscription",
+   "fee:gt:md-dues"
+  ],
+  "id": "route:gt:medico",
+  "kind": "original",
+  "name": "Physician (colegiado activo, Colegio de Médicos y Cirujanos)",
+  "place": "place:gt",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:gt:cmcg-servicios"
+   },
+   {
+    "source": "source:gt:cmcg-fees-2017"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:gt:psicologo",
+  "fees": [
+   "fee:gt:psi-inscription",
+   "fee:gt:psi-dues"
+  ],
+  "id": "route:gt:psicologo",
+  "kind": "original",
+  "name": "Psychologist (colegiado activo, Colegio de Psicólogos)",
+  "place": "place:gt",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:gt:cpg-inscripciones"
+   },
+   {
+    "source": "source:gt:cpg-pagos"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:gt:licenciatura-psicologia"
+   }
+  ],
+  "type": "route"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:pa:farm-exam",
+  "kind": "exam",
+  "name": "Pass the Consejo de Certificación Farmacéutica general knowledge exam",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:conalfarm-faq"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:pa:licenciatura-psicologia",
+  "kind": "degree",
+  "name": "Licenciatura in psychology (foreign degrees revalidated by the University of Panama)",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:ley-55-2002"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:pa:licenciatura-ts",
+  "kind": "degree",
+  "name": "Licenciatura in social work accredited by the University of Panama",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:ley-17-1981"
+   },
+   {
+    "source": "source:pa:ley-16-2009"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]
