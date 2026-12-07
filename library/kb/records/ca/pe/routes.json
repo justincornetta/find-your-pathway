@@ -1,0 +1,229 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-pe:cct",
+  "fees": [
+   "fee:ca-pe:cct-application",
+   "fee:ca-pe:cct-jurisprudence",
+   "fee:ca-pe:cct-registration"
+  ],
+  "id": "route:ca-pe:cct",
+  "kind": "original",
+  "name": "Counselling Therapist (general registration)",
+  "place": "place:ca-pe",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-cctpei-general"
+   },
+   {
+    "source": "source:ca-pe:pe-cctpei-provisional"
+   },
+   {
+    "source": "source:ca-pe:pe-cctpei-education"
+   },
+   {
+    "source": "source:ca-pe:pe-cctpei-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-pe:cct-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca-pe:cct-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-pe:np",
+  "fees": [
+   "fee:ca-pe:np-cnple-application",
+   "fee:ca-pe:np-application",
+   "fee:ca-pe:np-registration"
+  ],
+  "id": "route:ca-pe:np",
+  "kind": "original",
+  "name": "Nurse Practitioner (NP)",
+  "place": "place:ca-pe",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-peicnm-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-pe:np-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-pe:pa",
+  "id": "route:ca-pe:pa",
+  "kind": "original",
+  "name": "Physician Assistant registration",
+  "place": "place:ca-pe",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-regulated"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:paccc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-pe:pharmacist",
+  "fees": [
+   "fee:ca-pe:pharm-initial",
+   "fee:ca-pe:pharm-renewal"
+  ],
+  "id": "route:ca-pe:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist general registration",
+  "place": "place:ca-pe",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-peicp-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:pebc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-pe:physician",
+  "fees": [
+   "fee:ca-pe:md-credentialing",
+   "fee:ca-pe:md-admin",
+   "fee:ca-pe:md-registration"
+  ],
+  "id": "route:ca-pe:physician",
+  "kind": "original",
+  "name": "Physician general registration",
+  "place": "place:ca-pe",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-cpspei-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:mccqe"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:ca:specialty-certification"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-pe:psychologist",
+  "fees": [
+   "fee:ca-pe:psy-application",
+   "fee:ca-pe:psy-annual"
+  ],
+  "id": "route:ca-pe:psychologist",
+  "kind": "original",
+  "name": "Registered Psychologist",
+  "place": "place:ca-pe",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-psych"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-pe:psy-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:ca-pe:psy-oral"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-pe:rsw",
+  "fees": [
+   "fee:ca-pe:sw-application",
+   "fee:ca-pe:sw-renewal"
+  ],
+  "id": "route:ca-pe:rsw",
+  "kind": "original",
+  "name": "Registered Social Worker (R.S.W.)",
+  "place": "place:ca-pe",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-swrb"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   }
+  ],
+  "type": "route"
+ }
+]

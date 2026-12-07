@@ -1,0 +1,235 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-ns:clinical-sw",
+  "fees": [
+   "fee:ca-ns:sw-application",
+   "fee:ca-ns:sw-clinical-application",
+   "fee:ca-ns:sw-annual"
+  ],
+  "id": "route:ca-ns:clinical-sw",
+  "kind": "original",
+  "name": "Registered Social Worker with clinical specialist designation",
+  "place": "place:ca-ns",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nscsw-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-ns:clinical-specialist"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-ns:np",
+  "fees": [
+   "fee:ca-ns:np-application",
+   "fee:ca-ns:np-exam-admin",
+   "fee:ca-ns:np-initial",
+   "fee:ca-ns:np-licence"
+  ],
+  "id": "route:ca-ns:np",
+  "kind": "original",
+  "name": "Nurse Practitioner (NP)",
+  "place": "place:ca-ns",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nsnmr-fees"
+   },
+   {
+    "source": "source:ca-ns:ns-nsnmr-annual"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-ns:np-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-ns:pa",
+  "fees": [
+   "fee:ca-ns:pa-licence"
+  ],
+  "id": "route:ca-ns:pa",
+  "kind": "original",
+  "name": "Physician Assistant licence",
+  "place": "place:ca-ns",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-cpsns-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:paccc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-ns:pharmacist",
+  "fees": [
+   "fee:ca-ns:pharm-application",
+   "fee:ca-ns:pharm-jp",
+   "fee:ca-ns:pharm-licence"
+  ],
+  "id": "route:ca-ns:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist direct patient care licence",
+  "place": "place:ca-ns",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nspr-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:pebc"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca-ns:nspr-jp"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-ns:physician",
+  "fees": [
+   "fee:ca-ns:md-application",
+   "fee:ca-ns:md-registration",
+   "fee:ca-ns:md-licence"
+  ],
+  "id": "route:ca-ns:physician",
+  "kind": "original",
+  "name": "Physician full licence",
+  "place": "place:ca-ns",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-cpsns-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:mccqe"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:ca:specialty-certification"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-ns:psychologist",
+  "fees": [
+   "fee:ca-ns:psy-application",
+   "fee:ca-ns:psy-oral",
+   "fee:ca-ns:psy-annual"
+  ],
+  "id": "route:ca-ns:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:ca-ns",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nsrp-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca-ns:nsrp-oral"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-ns:rct",
+  "fees": [
+   "fee:ca-ns:rct-application",
+   "fee:ca-ns:rct-licence"
+  ],
+  "id": "route:ca-ns:rct",
+  "kind": "original",
+  "name": "Registered Counselling Therapist (RCT)",
+  "place": "place:ca-ns",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nscct-canadian"
+   },
+   {
+    "source": "source:ca-ns:ns-nscct-faq"
+   },
+   {
+    "source": "source:ca-ns:ns-nscct-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-ns:rct-candidacy"
+   }
+  ],
+  "type": "route"
+ }
+]

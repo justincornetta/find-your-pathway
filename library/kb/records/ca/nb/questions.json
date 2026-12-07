@@ -1,0 +1,37 @@
+[
+ {
+  "about": [
+   "credential:ca-nb:lct"
+  ],
+  "askOf": "issuer:ca-nb:cctnb",
+  "checked": "2026-12-04",
+  "id": "question:ca-nb:lct-hours-verify",
+  "name": "How many supervised hours must an LCT-Candidate complete to become a full LCT?",
+  "notes": "The supervision rules are published separately and were being revised in 2026.",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cctnb-apply"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-nb:lct"
+  ],
+  "checked": "2026-12-04",
+  "id": "question:ca-nb:mft-credential",
+  "name": "How do marriage and family therapists practise in New Brunswick?",
+  "notes": "New Brunswick has no MFT title; family therapists generally register as counselling therapists, social workers or psychologists.",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cctnb-apply"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

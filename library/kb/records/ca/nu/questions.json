@@ -1,0 +1,19 @@
+[
+ {
+  "about": [
+   "place:ca-nu"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ca-nu:not-built",
+  "name": "Nunavut's licensing layer has not been built: which regulators license the core roles here, and at what cost?",
+  "notes": "Deferred by design: Nunavut adds no licence type beyond those already modelled. Until it is built, use the Canada federal layer and national certifications (CCC, CCAC, Peer Support Canada, MCCQE, PEBC); every regulated profession still needs a territory-level licence here.",
+  "place": "place:ca-nu",
+  "sources": [
+   {
+    "source": "source:ca:cdsa"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

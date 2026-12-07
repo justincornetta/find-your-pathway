@@ -1,0 +1,87 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-nb:cctnb",
+  "kind": "regulator",
+  "name": "College of Licensed Counselling Therapists of New Brunswick (CCTNB)",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cctnb-apply"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cctnb.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-nb:cnnb",
+  "kind": "regulator",
+  "name": "College of Nurses of New Brunswick (CNNB)",
+  "notes": "Formerly the Nurses Association of New Brunswick.",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cnnb-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://nanb.nb.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-nb:cpnb",
+  "kind": "regulator",
+  "name": "College of Psychologists of New Brunswick (CPNB)",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cpnb-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cpnb.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-nb:cpsnb",
+  "kind": "regulator",
+  "name": "College of Physicians and Surgeons of New Brunswick (CPSNB)",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cpsnb-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cpsnb.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-nb:nbasw",
+  "kind": "regulator",
+  "name": "New Brunswick Association of Social Workers (NBASW)",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-nbasw-apply"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.nbasw-atsnb.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-nb:nbcp",
+  "kind": "regulator",
+  "name": "New Brunswick College of Pharmacists (NBCP)",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-nbcp-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://nbpharmacists.ca"
+ }
+]

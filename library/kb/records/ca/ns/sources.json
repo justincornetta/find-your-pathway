@@ -1,0 +1,101 @@
+[
+ {
+  "id": "source:ca-ns:ns-cpsns-fees",
+  "kind": "fee_schedule",
+  "name": "CPSNS licensing and other fees (2027 fee schedule)",
+  "place": "place:ca-ns",
+  "publisher": "College of Physicians and Surgeons of Nova Scotia",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cpsns.ns.ca/registrants/physicians/your-practice/licensing-fees/"
+ },
+ {
+  "id": "source:ca-ns:ns-nscct-canadian",
+  "kind": "agency_page",
+  "name": "NSCCT: Graduate of a Canadian counselling therapy master's program (application requirements)",
+  "place": "place:ca-ns",
+  "publisher": "Nova Scotia College of Counselling Therapists",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nscct.ca/graduate-of-a-canadian-counselling-therapy-masters-program/"
+ },
+ {
+  "id": "source:ca-ns:ns-nscct-faq",
+  "kind": "handbook",
+  "name": "NSCCT frequently asked questions (July 2026; 2,000 candidacy hours)",
+  "place": "place:ca-ns",
+  "publisher": "Nova Scotia College of Counselling Therapists",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nscct.ca/wp-content/uploads/2026/01/NSCCT-FAQ-01-05-2026.pdf"
+ },
+ {
+  "id": "source:ca-ns:ns-nscct-fees",
+  "kind": "fee_schedule",
+  "name": "NSCCT schedule of fees (approved May 27, 2026)",
+  "place": "place:ca-ns",
+  "publisher": "Nova Scotia College of Counselling Therapists",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nscct.ca/schedule-of-fees/"
+ },
+ {
+  "id": "source:ca-ns:ns-nscsw-fees",
+  "kind": "fee_schedule",
+  "name": "NSCSW registration fees 2026/27 and 2027/28 (including clinical specialist)",
+  "place": "place:ca-ns",
+  "publisher": "Nova Scotia College of Social Workers",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nscsw.org/applicants/registration-fees/"
+ },
+ {
+  "id": "source:ca-ns:ns-nsnmr-annual",
+  "kind": "fee_schedule",
+  "name": "NSCN annual fee package for registrants, 2026-2027",
+  "place": "place:ca-ns",
+  "publisher": "Nova Scotia Nursing and Midwifery Regulator",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nsnmr.ca/sites/default/files/documents/Registration/Renewal/Annual_Fee_Package_2026.pdf"
+ },
+ {
+  "id": "source:ca-ns:ns-nsnmr-fees",
+  "kind": "fee_schedule",
+  "name": "NSNMR fees and payments: nurse practitioners",
+  "place": "place:ca-ns",
+  "publisher": "Nova Scotia Nursing and Midwifery Regulator",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nsnmr.ca/registration-licensing/fees-and-payments"
+ },
+ {
+  "id": "source:ca-ns:ns-nspr-fees",
+  "kind": "fee_schedule",
+  "name": "Nova Scotia Pharmacy Regulator 2026 fees",
+  "place": "place:ca-ns",
+  "publisher": "Nova Scotia Pharmacy Regulator",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nspharmacy.ca/wp-content/uploads/Resource_Registrations_Fees2026.pdf"
+ },
+ {
+  "id": "source:ca-ns:ns-nsrp-fees",
+  "kind": "fee_schedule",
+  "name": "NSRP listing of relevant fees (NSBEP became NSRP on November 24, 2025)",
+  "place": "place:ca-ns",
+  "publisher": "Nova Scotia Regulator of Psychology",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ns-rp.ca/about-nsbep/all-fees/"
+ }
+]
