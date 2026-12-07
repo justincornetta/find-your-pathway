@@ -102,7 +102,7 @@ Credentials whose fees no primary source publishes, after the search the build r
 
 Facts recorded on partial evidence, to confirm before the pull request. Generated from open questions ending -verify.
 
-21 open across 15 places.
+24 open across 16 places.
 
 ## ca-ab
 
@@ -128,6 +128,12 @@ Facts recorded on partial evidence, to confirm before the pull request. Generate
 
 - **Confirm the IPSSM specialty exam fee and requirements on the OIIQ site.** (credential:ca-qc:ipssm): The fee comes from a dated secondary summary of OIIQ pages.
 - **What are the Ordre des pharmaciens' permit application and internship fees for new graduates?** (credential:ca-qc:pharmacist): Only annual dues were found.
+
+## jm
+
+- **Have the Nurses and Midwives Act amendments registering APRNs and granting prescriptive rights passed?** (credential:jm:mhpnp): Cabinet approved drafting instructions in November 2023.
+- **What is the Medical Council of Jamaica's one-time full registration fee?** (credential:jm:physician): The council says a registration fee is paid after the interview but does not publish the amount.
+- **Is purified psilocybin (as opposed to the mushrooms) controlled under Jamaica's Dangerous Drugs Act?** (rule:jm:baseline-legal-status): Sources disagree; check the Act's schedules.
 
 ## mx
 

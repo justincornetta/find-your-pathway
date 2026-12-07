@@ -1,0 +1,59 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:jm:cpsm",
+  "kind": "regulator",
+  "name": "Council for Professions Supplementary to Medicine (CPSM)",
+  "notes": "Statutory council under the Ministry of Health and Wellness; registration is mandatory for psychologists and counsellors.",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:cpsm-services"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cpsmja.org"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:jm:mcj",
+  "kind": "regulator",
+  "name": "Medical Council of Jamaica",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:mcj-existing"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://medicalcouncilja.com"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:jm:ncj",
+  "kind": "regulator",
+  "name": "Nursing Council of Jamaica",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:ncj-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ncj.org.jm"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:jm:pcoj",
+  "kind": "regulator",
+  "name": "Pharmacy Council of Jamaica",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:pcoj-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://pcoj.gov.jm"
+ }
+]

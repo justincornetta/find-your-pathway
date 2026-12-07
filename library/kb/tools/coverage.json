@@ -65,7 +65,8 @@
     "ca-ns",
     "ca-nb",
     "ca-pe",
-    "mx"
+    "mx",
+    "jm"
   ],
   "core_roles": {
     "professional counselor": [
@@ -166,6 +167,13 @@
       "addiction counselor": "question:mx:addiction-credential",
       "peer specialist": "question:mx:peer-credential",
       "physician assistant": "question:mx:pa-credential"
+    },
+    "jm": {
+      "clinical social worker": "question:jm:social-work-credential",
+      "marriage and family therapist": "question:jm:mft-credential",
+      "addiction counselor": "question:jm:addiction-credential",
+      "peer specialist": "question:jm:peer-credential",
+      "physician assistant": "question:jm:pa-credential"
     }
   }
 }

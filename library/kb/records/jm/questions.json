@@ -1,0 +1,144 @@
+[
+ {
+  "about": [
+   "issuer:jm:cpsm"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:jm:addiction-credential",
+  "name": "Is there a certification for addiction counsellors in Jamaica?",
+  "notes": "Check the National Council on Drug Abuse and any regional IC&RC board.",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:gleaner-ncda"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:jm:mhpnp"
+  ],
+  "askOf": "issuer:jm:ncj",
+  "checked": "2026-12-07",
+  "id": "question:jm:aprn-law-verify",
+  "name": "Have the Nurses and Midwives Act amendments registering APRNs and granting prescriptive rights passed?",
+  "notes": "Cabinet approved drafting instructions in November 2023.",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:moh-aprn"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:jm:physician"
+  ],
+  "askOf": "issuer:jm:mcj",
+  "checked": "2026-12-07",
+  "id": "question:jm:mcj-registration-fee-verify",
+  "name": "What is the Medical Council of Jamaica's one-time full registration fee?",
+  "notes": "The council says a registration fee is paid after the interview but does not publish the amount.",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:mcj-existing"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:jm:professional-counsellor"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:jm:mft-credential",
+  "name": "How are marriage and family therapists recognized in Jamaica?",
+  "notes": "No separate MFT licence was found; family therapists likely register with CPSM as counsellors or psychologists.",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:jampsych-licensure"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:jm:mcj"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:jm:pa-credential",
+  "name": "Does Jamaica recognize physician assistants?",
+  "notes": "None found.",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:mcj-existing"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:jm:cpsm"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:jm:peer-credential",
+  "name": "Is there a certification for peer support workers in Jamaica?",
+  "notes": "None found.",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:jampsych-licensure"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "rule:jm:baseline-legal-status"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:jm:psilocybin-status-verify",
+  "name": "Is purified psilocybin (as opposed to the mushrooms) controlled under Jamaica's Dangerous Drugs Act?",
+  "notes": "Sources disagree; check the Act's schedules.",
+  "place": "place:jm",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:jm:stabroek-retreats"
+   },
+   {
+    "source": "source:jm:hs-jamaica"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:jm:cpsm"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:jm:social-work-credential",
+  "name": "Will Jamaica's new social work registration board become statutory, and what will it charge?",
+  "notes": "The Jamaica Association of Social Workers launched a registration board in December 2026; it is voluntary, not a statutory licence.",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:jasw-board"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

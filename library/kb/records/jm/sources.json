@@ -1,0 +1,145 @@
+[
+ {
+  "id": "source:jm:cpsm-services",
+  "kind": "fee_schedule",
+  "name": "Council for Professions Supplementary to Medicine: regulated professions, forms and fees",
+  "place": "place:jm",
+  "publisher": "Council for Professions Supplementary to Medicine",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cpsmja.org/services"
+ },
+ {
+  "id": "source:jm:gleaner-ncda",
+  "kind": "agency_page",
+  "name": "Gleaner (Feb 15, 2024): NCDA head says amend the Dangerous Drugs Act to include magic mushrooms",
+  "place": "place:jm",
+  "publisher": "Jamaica Gleaner",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.pressreader.com/jamaica/jamaica-gleaner/20240215/281539410874176"
+ },
+ {
+  "id": "source:jm:hs-jamaica",
+  "kind": "agency_page",
+  "name": "Harris Sliwoski: Jamaica, psilocybin leader",
+  "place": "place:jm",
+  "publisher": "Harris Sliwoski LLP",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://harris-sliwoski.com/psychlawblog/jamaica-psilocybin-leader/"
+ },
+ {
+  "id": "source:jm:jampsych-licensure",
+  "kind": "agency_page",
+  "name": "Jamaica Psychological Society: licensure categories and requirements",
+  "place": "place:jm",
+  "publisher": "Jamaica Psychological Society",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://jampsych.com/licensure/"
+ },
+ {
+  "id": "source:jm:jasw-board",
+  "kind": "agency_page",
+  "name": "Jamaica introduces social work registration board (Dec 5, 2026)",
+  "place": "place:jm",
+  "publisher": "Jamaica Inquirer",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://jamaicainquirer.com/jamaica-introduces-social-work-registration-board-and-national-child-protection-training-programme-to-strengthen-accountability/"
+ },
+ {
+  "id": "source:jm:mcj-existing",
+  "kind": "agency_page",
+  "name": "Medical Council of Jamaica: existing doctors (registration and annual practising certificate)",
+  "place": "place:jm",
+  "publisher": "Medical Council of Jamaica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://medicalcouncilja.com/existing-doctors/"
+ },
+ {
+  "id": "source:jm:mcj-fees",
+  "kind": "fee_schedule",
+  "name": "Medical Council of Jamaica: new fees for practising certificates (from April 1, 2024)",
+  "place": "place:jm",
+  "publisher": "Medical Council of Jamaica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://medicalcouncilja.com/wp-content/uploads/2024/12/New-fees-for-Practicing-Certificates-1.pdf"
+ },
+ {
+  "id": "source:jm:moh-aprn",
+  "kind": "agency_page",
+  "name": "Ministry of Health and Wellness: Cabinet approves prescriptive rights for APRNs (Nov 23, 2023)",
+  "place": "place:jm",
+  "publisher": "Ministry of Health and Wellness, Jamaica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.moh.gov.jm/cabinet-gives-approval-for-prescriptive-rights-for-advanced-practice-registered-nurses/"
+ },
+ {
+  "id": "source:jm:ncj-faq",
+  "kind": "agency_page",
+  "name": "Nursing Council of Jamaica: FAQ (biennial renewal JMD 2,000 per licence)",
+  "place": "place:jm",
+  "publisher": "Nursing Council of Jamaica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ncj.org.jm/faq/"
+ },
+ {
+  "id": "source:jm:ncj-fees",
+  "kind": "fee_schedule",
+  "name": "Nursing Council of Jamaica: revised fee structure (effective April 2, 2026)",
+  "place": "place:jm",
+  "publisher": "Nursing Council of Jamaica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ncj.org.jm/wp-content/uploads/2026/01/Revised__Fee_structure-1.pdf"
+ },
+ {
+  "id": "source:jm:pcoj-fees",
+  "kind": "fee_schedule",
+  "name": "Pharmacy Council of Jamaica: cost of services",
+  "place": "place:jm",
+  "publisher": "Pharmacy Council of Jamaica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://pcoj.gov.jm/cost-of-services/"
+ },
+ {
+  "id": "source:jm:stabroek-retreats",
+  "kind": "agency_page",
+  "name": "Americans are swarming Jamaica for mushroom sessions (report quoting the Ministry of Health and Wellness)",
+  "place": "place:jm",
+  "publisher": "Stabroek News",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://stabroeknews.com/?p=563787"
+ },
+ {
+  "id": "source:jm:umialr-note",
+  "kind": "agency_page",
+  "name": "University of Miami Inter-American Law Review, vol. 57: note on Jamaica's unregulated psilocybin model",
+  "place": "place:jm",
+  "publisher": "University of Miami School of Law",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://repository.law.miami.edu/umialr/vol57/iss1/7/"
+ }
+]

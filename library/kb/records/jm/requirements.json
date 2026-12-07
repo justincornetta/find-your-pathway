@@ -1,0 +1,64 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:jm:cpsm-hours",
+  "kind": "supervised_hours",
+  "name": "2,500 hours of post-degree supervised practice",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:cpsm-services"
+   },
+   {
+    "source": "source:jm:jampsych-licensure"
+   }
+  ],
+  "summary": "May include practicum or internship hours. Foreign-licensed applicants need 500 hours supervised by a local practitioner.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:jm:internship",
+  "kind": "position",
+  "name": "One year of internship, and CAMC, PLAB or USMLE exams for graduates of unlisted schools",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:mcj-existing"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:jm:pharm-internship",
+  "kind": "position",
+  "name": "Complete the Pharmacy Council's internship",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:pcoj-fees"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:jm:psy-degree",
+  "kind": "degree",
+  "name": "Master's degree or higher in psychology from a UCJ-accredited or recognized institution",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:jampsych-licensure"
+   },
+   {
+    "source": "source:jm:cpsm-services"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

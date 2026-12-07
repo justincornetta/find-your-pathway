@@ -1,0 +1,166 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:jm:mhpnp",
+  "fees": [
+   "fee:jm:np-renewal"
+  ],
+  "id": "route:jm:mhpnp",
+  "kind": "original",
+  "name": "Mental Health Psychiatric Nurse Practitioner",
+  "place": "place:jm",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:jm:moh-aprn"
+   },
+   {
+    "source": "source:jm:ncj-fees"
+   },
+   {
+    "source": "source:jm:ncj-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:jm:pharmacist",
+  "fees": [
+   "fee:jm:pharm-internship",
+   "fee:jm:pharm-registration"
+  ],
+  "id": "route:jm:pharmacist",
+  "kind": "original",
+  "name": "Registered Pharmacist",
+  "place": "place:jm",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:jm:pcoj-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:jm:pharm-internship"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:jm:physician",
+  "fees": [
+   "fee:jm:md-cert-new",
+   "fee:jm:md-cert-mid",
+   "fee:jm:md-cert-senior"
+  ],
+  "id": "route:jm:physician",
+  "kind": "original",
+  "name": "Medical practitioner full registration and annual practising certificate",
+  "place": "place:jm",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:jm:mcj-existing"
+   },
+   {
+    "source": "source:jm:mcj-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:jm:internship"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:jm:professional-counsellor",
+  "fees": [
+   "fee:jm:pc-application",
+   "fee:jm:pc-renewal"
+  ],
+  "id": "route:jm:professional-counsellor",
+  "kind": "original",
+  "name": "Professional Counsellor (CPSM registration)",
+  "place": "place:jm",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:jm:cpsm-services"
+   },
+   {
+    "source": "source:jm:jampsych-licensure"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:jm:cpsm-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:jm:psychologist",
+  "fees": [
+   "fee:jm:psy-application",
+   "fee:jm:psy-renewal"
+  ],
+  "id": "route:jm:psychologist",
+  "kind": "original",
+  "name": "Psychologist (CPSM registration)",
+  "place": "place:jm",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:jm:cpsm-services"
+   },
+   {
+    "source": "source:jm:jampsych-licensure"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:jm:psy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:jm:cpsm-hours"
+   }
+  ],
+  "type": "route"
+ }
+]
