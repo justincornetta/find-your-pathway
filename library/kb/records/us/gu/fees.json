@@ -1,0 +1,382 @@
+[
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:aprn",
+  "id": "fee:us-gu:aprn-application",
+  "name": "APRN license application",
+  "notes": "Prescriptive authority is $150 more.",
+  "per": "once",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-gbne-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:aprn",
+  "id": "fee:us-gu:aprn-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-gbne-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:lmhc",
+  "id": "fee:us-gu:lmhc-application",
+  "name": "Initial application",
+  "notes": "Interns pay $200.",
+  "per": "once",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-gbahe-fees"
+   },
+   {
+    "source": "source:us-gu:gu-25gar-10"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:lmhc",
+  "id": "fee:us-gu:lmhc-renewal",
+  "name": "Biennial renewal",
+  "notes": "Interns pay $150.",
+  "per": "period",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-gbahe-fees"
+   },
+   {
+    "source": "source:us-gu:gu-25gar-10"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:lpc",
+  "id": "fee:us-gu:lpc-application",
+  "name": "Initial application",
+  "notes": "Interns pay $200.",
+  "per": "once",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-gbahe-fees"
+   },
+   {
+    "source": "source:us-gu:gu-25gar-10"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:lpc",
+  "id": "fee:us-gu:lpc-renewal",
+  "name": "Biennial renewal",
+  "notes": "Interns pay $150.",
+  "per": "period",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-gbahe-fees"
+   },
+   {
+    "source": "source:us-gu:gu-25gar-10"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:physician",
+  "id": "fee:us-gu:md-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-gbme-packet"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:physician",
+  "id": "fee:us-gu:md-license",
+  "name": "License",
+  "per": "once",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-gbme-packet"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:physician",
+  "id": "fee:us-gu:md-renewal",
+  "name": "Biennial renewal",
+  "notes": "100 CME hours; $150 late penalty.",
+  "per": "period",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-gbme-packet"
+   },
+   {
+    "source": "source:us-gu:gu-25gar-11"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:mft",
+  "id": "fee:us-gu:mft-application",
+  "name": "Initial application",
+  "notes": "Interns pay $200.",
+  "per": "once",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-gbahe-fees"
+   },
+   {
+    "source": "source:us-gu:gu-25gar-10"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:mft",
+  "id": "fee:us-gu:mft-renewal",
+  "name": "Biennial renewal",
+  "notes": "Interns pay $150.",
+  "per": "period",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-gbahe-fees"
+   },
+   {
+    "source": "source:us-gu:gu-25gar-10"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:pa",
+  "id": "fee:us-gu:pa-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-pa-packet"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:pa",
+  "id": "fee:us-gu:pa-cpa",
+  "name": "Collaborative practice agreement, initial or renewal",
+  "per": "once",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-pa-packet"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:pa",
+  "id": "fee:us-gu:pa-license",
+  "name": "Initial license",
+  "per": "once",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-pa-packet"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 80,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:pa",
+  "id": "fee:us-gu:pa-renewal",
+  "name": "Renewal",
+  "per": "period",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-pa-packet"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:pharmacist",
+  "id": "fee:us-gu:pharm-application",
+  "name": "Licensure application (charged once)",
+  "per": "once",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-pharm-exam"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:pharmacist",
+  "id": "fee:us-gu:pharm-renewal",
+  "name": "Renewal",
+  "notes": "15 hours of continuing education; $40 late fee.",
+  "per": "period",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-pharm-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 350,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:psychologist",
+  "id": "fee:us-gu:psy-application",
+  "name": "Initial application",
+  "notes": "Prescriptive authority is a separate $250 application.",
+  "per": "once",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-gbahe-fees"
+   },
+   {
+    "source": "source:us-gu:gu-25gar-10"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:psychologist",
+  "id": "fee:us-gu:psy-renewal",
+  "name": "Biennial renewal",
+  "notes": "40 hours of continuing education.",
+  "per": "period",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-gbahe-fees"
+   },
+   {
+    "source": "source:us-gu:gu-25gar-10"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

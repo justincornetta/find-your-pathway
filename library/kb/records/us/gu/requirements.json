@@ -1,0 +1,198 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-gu:csac-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Alcohol and Drug Counselor (ADC) exam",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-icrc"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-gu:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-master's clinical social work experience",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   }
+  ],
+  "summary": "At least 2,000 hours of assessment, diagnosis and psychotherapy, and 100 hours of face-to-face supervision (60 individual).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-gu:lmhc-degree",
+  "kind": "degree",
+  "name": "Master's or doctorate with at least 60 semester (90 quarter) graduate hours",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   }
+  ],
+  "summary": "Including a 100-hour practicum and a 600-hour internship.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-gu:lmhc-exam",
+  "kind": "exam",
+  "name": "Pass the NCE and the NCMHCE",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-gu:lmhc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-graduate clinical experience, with 100 hours of supervision",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   }
+  ],
+  "summary": "At least 1,500 hours face to face with clients.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-gu:lpc-ce",
+  "kind": "coursework",
+  "name": "Board-approved coursework in ethics and culturally competent counseling with Micronesian communities",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   }
+  ],
+  "summary": "At least six hours of ethics and three hours on Micronesian communities.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-gu:lpc-degree",
+  "kind": "degree",
+  "name": "Master's or doctorate in counseling with at least 48 semester (72 quarter) graduate hours",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   }
+  ],
+  "summary": "Including a 100-hour practicum and a 600-hour internship.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-gu:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-graduate clinical experience, with 100 hours of supervision",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   }
+  ],
+  "summary": "At least 1,500 hours face to face with clients.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-gu:md-training",
+  "kind": "position",
+  "name": "36 months of progressive postgraduate medical training",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p1"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-gu:mft-degree",
+  "kind": "degree",
+  "name": "Master's or doctorate with at least 60 semester (90 quarter) graduate hours in MFT",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   }
+  ],
+  "summary": "The internship includes 240 clock hours of direct service, mostly with couples and families.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-gu:mft-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-graduate clinical experience, with 100 hours of supervision",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   }
+  ],
+  "summary": "At least 1,500 hours face to face.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-gu:pharm-hours",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of practical pharmacy experience",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-pharm-exam"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-gu:prs-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Peer Recovery exam",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-icrc"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-gu:psy-intern",
+  "kind": "supervised_hours",
+  "name": "Two years of internship, at least one after the doctorate",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

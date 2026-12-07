@@ -1,0 +1,406 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-gu:aprn",
+  "fees": [
+   "fee:us-gu:aprn-application",
+   "fee:us-gu:aprn-renewal"
+  ],
+  "id": "route:us-gu:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-gu",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p1"
+   },
+   {
+    "source": "source:us-gu:gu-gbne-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-gu:csac",
+  "id": "route:us-gu:csac",
+  "kind": "original",
+  "name": "Certified Substance Abuse Counselor (CSAC)",
+  "place": "place:us-gu",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-icrc"
+   },
+   {
+    "source": "source:us-gu:gu-pbhcc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-gu:csac-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-gu:lcsw",
+  "id": "route:us-gu:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-gu",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   },
+   {
+    "source": "source:us-gu:gu-gbsw-001"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-gu:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-gu:lmhc",
+  "fees": [
+   "fee:us-gu:lmhc-application",
+   "fee:us-gu:lmhc-renewal"
+  ],
+  "id": "route:us-gu:lmhc",
+  "kind": "original",
+  "name": "Licensed Mental Health Counselor (LMHC)",
+  "place": "place:us-gu",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   },
+   {
+    "source": "source:us-gu:gu-25gar-10"
+   },
+   {
+    "source": "source:us-gu:gu-gbahe-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-gu:lmhc-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-gu:lmhc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-gu:lmhc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-gu:lpc",
+  "fees": [
+   "fee:us-gu:lpc-application",
+   "fee:us-gu:lpc-renewal"
+  ],
+  "id": "route:us-gu:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-gu",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   },
+   {
+    "source": "source:us-gu:gu-25gar-10"
+   },
+   {
+    "source": "source:us-gu:gu-gbahe-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-gu:lpc-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-gu:lpc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:nce"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-gu:lpc-ce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-gu:mft",
+  "fees": [
+   "fee:us-gu:mft-application",
+   "fee:us-gu:mft-renewal"
+  ],
+  "id": "route:us-gu:mft",
+  "kind": "original",
+  "name": "Marriage and Family Therapist (MFT)",
+  "place": "place:us-gu",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   },
+   {
+    "source": "source:us-gu:gu-25gar-10"
+   },
+   {
+    "source": "source:us-gu:gu-gbahe-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-gu:mft-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-gu:mft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-gu:pa",
+  "fees": [
+   "fee:us-gu:pa-application",
+   "fee:us-gu:pa-license",
+   "fee:us-gu:pa-cpa",
+   "fee:us-gu:pa-renewal"
+  ],
+  "id": "route:us-gu:pa",
+  "kind": "original",
+  "name": "Physician Assistant license",
+  "place": "place:us-gu",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p1"
+   },
+   {
+    "source": "source:us-gu:gu-25gar-11"
+   },
+   {
+    "source": "source:us-gu:gu-pa-packet"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-gu:pharmacist",
+  "fees": [
+   "fee:us-gu:pharm-application",
+   "fee:us-gu:pharm-renewal"
+  ],
+  "id": "route:us-gu:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-gu",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p1"
+   },
+   {
+    "source": "source:us-gu:gu-pharm-exam"
+   },
+   {
+    "source": "source:us-gu:gu-pharm-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-gu:pharm-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-gu:physician",
+  "fees": [
+   "fee:us-gu:md-application",
+   "fee:us-gu:md-license",
+   "fee:us-gu:md-renewal"
+  ],
+  "id": "route:us-gu:physician",
+  "kind": "original",
+  "name": "Full medical license (MD)",
+  "place": "place:us-gu",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p1"
+   },
+   {
+    "source": "source:us-gu:gu-25gar-11"
+   },
+   {
+    "source": "source:us-gu:gu-gbme-packet"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-gu:md-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-gu:prs",
+  "id": "route:us-gu:prs",
+  "kind": "original",
+  "name": "Peer Recovery Specialist (PRS)",
+  "place": "place:us-gu",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-icrc"
+   },
+   {
+    "source": "source:us-gu:gu-gbhwc-rfp"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-gu:prs-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-gu:psychologist",
+  "fees": [
+   "fee:us-gu:psy-application",
+   "fee:us-gu:psy-renewal"
+  ],
+  "id": "route:us-gu:psychologist",
+  "kind": "original",
+  "name": "Licensed Clinical Psychologist",
+  "place": "place:us-gu",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   },
+   {
+    "source": "source:us-gu:gu-25gar-10"
+   },
+   {
+    "source": "source:us-gu:gu-gbahe-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-gu:psy-intern"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ }
+]

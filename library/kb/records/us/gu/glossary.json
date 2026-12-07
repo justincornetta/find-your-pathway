@@ -1,0 +1,236 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "The Pacific board's addiction counselor credential.",
+  "id": "term:us-gu:csac",
+  "name": "CSAC",
+  "place": "place:us-gu",
+  "refs": [
+   "credential:us-gu:csac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-gu:gu-icrc"
+   }
+  ],
+  "stands": "Certified Substance Abuse Counselor",
+  "type": "term",
+  "url": "https://www.pbhcc.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Guam's compiled regulations.",
+  "id": "term:us-gu:gar",
+  "name": "GAR",
+  "place": "place:us-gu",
+  "refs": [
+   "credential:us-gu:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   }
+  ],
+  "stands": "Guam Administrative Rules and Regulations",
+  "type": "term",
+  "url": "https://col.guamcourts.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Guam's board for psychologists, counselors, MFTs and other allied health professions.",
+  "id": "term:us-gu:gbahe",
+  "name": "GBAHE",
+  "place": "place:us-gu",
+  "refs": [
+   "credential:us-gu:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   }
+  ],
+  "stands": "Guam Board of Allied Health Examiners",
+  "type": "term",
+  "url": "https://guamhplo.org/gbahe"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Guam's pharmacy board.",
+  "id": "term:us-gu:gbep",
+  "name": "GBEP",
+  "place": "place:us-gu",
+  "refs": [
+   "credential:us-gu:pharmacist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p1"
+   }
+  ],
+  "stands": "Guam Board of Examiners for Pharmacy",
+  "type": "term",
+  "url": "https://guamhplo.org/gbep"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Guam's public behavioral health agency.",
+  "id": "term:us-gu:gbhwc",
+  "name": "GBHWC",
+  "place": "place:us-gu",
+  "refs": [
+   "credential:us-gu:prs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-gu:gu-icrc"
+   }
+  ],
+  "stands": "Guam Behavioral Health and Wellness Center",
+  "type": "term",
+  "url": "https://gbhwc.guam.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Guam's board for physicians and physician assistants.",
+  "id": "term:us-gu:gbme",
+  "name": "GBME",
+  "place": "place:us-gu",
+  "refs": [
+   "credential:us-gu:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p1"
+   }
+  ],
+  "stands": "Guam Board of Medical Examiners",
+  "type": "term",
+  "url": "https://guamhplo.org/gbme"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Guam's nursing board.",
+  "id": "term:us-gu:gbne",
+  "name": "GBNE",
+  "place": "place:us-gu",
+  "refs": [
+   "credential:us-gu:aprn"
+  ],
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p1"
+   }
+  ],
+  "stands": "Guam Board of Nurse Examiners",
+  "type": "term",
+  "url": "https://guamhplo.org/gbne"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Guam's social work licensing board.",
+  "id": "term:us-gu:gbsw",
+  "name": "GBSW",
+  "place": "place:us-gu",
+  "refs": [
+   "credential:us-gu:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   }
+  ],
+  "stands": "Guam Board of Social Work",
+  "type": "term",
+  "url": "https://guamhplo.org/gbsw"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Guam's compiled statutes.",
+  "id": "term:us-gu:gca",
+  "name": "GCA",
+  "place": "place:us-gu",
+  "refs": [
+   "credential:us-gu:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   }
+  ],
+  "stands": "Guam Code Annotated",
+  "type": "term",
+  "url": "https://col.guamcourts.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Guam office that administers the health licensing boards.",
+  "id": "term:us-gu:hplo",
+  "name": "HPLO",
+  "place": "place:us-gu",
+  "refs": [
+   "credential:us-gu:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   }
+  ],
+  "stands": "Health Professional Licensing Office",
+  "type": "term",
+  "url": "https://guamhplo.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regional council that runs the Pacific certification board.",
+  "id": "term:us-gu:pbhcc",
+  "name": "PBHCC",
+  "place": "place:us-gu",
+  "refs": [
+   "credential:us-gu:csac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-gu:gu-icrc"
+   }
+  ],
+  "stands": "Pacific Behavioral Health Collaborating Council",
+  "type": "term",
+  "url": "https://www.pbhcc.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The Pacific board's peer credential.",
+  "id": "term:us-gu:prs",
+  "name": "PRS",
+  "place": "place:us-gu",
+  "refs": [
+   "credential:us-gu:prs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-gu:gu-icrc"
+   }
+  ],
+  "stands": "Peer Recovery Specialist",
+  "type": "term",
+  "url": "https://www.pbhcc.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regional IC&RC board for the U.S.-affiliated Pacific islands.",
+  "id": "term:us-gu:psamhcb",
+  "name": "PSAMHCB",
+  "place": "place:us-gu",
+  "refs": [
+   "credential:us-gu:csac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-gu:gu-icrc"
+   }
+  ],
+  "stands": "Pacific Substance Abuse Mental Health Certification Board",
+  "type": "term",
+  "url": "https://www.pbhcc.com"
+ }
+]
