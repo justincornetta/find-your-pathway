@@ -1,0 +1,200 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Voluntary association granting the RCC.",
+  "id": "term:ca-bc:bcacc",
+  "name": "BCACC",
+  "place": "place:ca-bc",
+  "refs": [
+   "issuer:ca-bc:bcacc"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-bcacc-eligibility"
+   }
+  ],
+  "stands": "BC Association of Clinical Counsellors",
+  "type": "term",
+  "url": "https://bcacc.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates nurses, nurse practitioners and midwives in BC.",
+  "id": "term:ca-bc:bccnm",
+  "name": "BCCNM",
+  "place": "place:ca-bc",
+  "refs": [
+   "issuer:ca-bc:bccnm"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-bccnm-np-fees"
+   }
+  ],
+  "stands": "BC College of Nurses and Midwives",
+  "type": "term",
+  "url": "https://www.bccnm.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates social workers in BC.",
+  "id": "term:ca-bc:bccsw",
+  "name": "BCCSW",
+  "place": "place:ca-bc",
+  "refs": [
+   "issuer:ca-bc:bccsw"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-bccsw-fees"
+   }
+  ],
+  "stands": "British Columbia College of Social Workers",
+  "type": "term",
+  "url": "https://bccsw.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "BC's multi-profession college, including psychologists.",
+  "id": "term:ca-bc:chcpbc",
+  "name": "CHCPBC",
+  "place": "place:ca-bc",
+  "refs": [
+   "issuer:ca-bc:chcpbc"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-chcpbc-fees"
+   }
+  ],
+  "stands": "College of Health and Care Professionals of BC",
+  "type": "term",
+  "url": "https://chcpbc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "National NP licensing exam introduced in 2027.",
+  "id": "term:ca-bc:cnple",
+  "name": "CNPLE",
+  "place": "place:ca-bc",
+  "refs": [
+   "credential:ca-bc:np"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-bccnm-np-fees"
+   }
+  ],
+  "stands": "Canadian Nurse Practitioner Licensing Exam",
+  "type": "term",
+  "url": "https://www.bccnm.ca/NP/applications_registration/exams/Pages/CNPLE.aspx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates pharmacists in BC.",
+  "id": "term:ca-bc:cpbc",
+  "name": "CPBC",
+  "place": "place:ca-bc",
+  "refs": [
+   "issuer:ca-bc:cpbc"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-cpbc-fees"
+   }
+  ],
+  "stands": "College of Pharmacists of British Columbia",
+  "type": "term",
+  "url": "https://www.bcpharmacists.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates physicians and physician assistants in BC.",
+  "id": "term:ca-bc:cpsbc",
+  "name": "CPSBC",
+  "place": "place:ca-bc",
+  "refs": [
+   "issuer:ca-bc:cpsbc"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-cpsbc-bylaws"
+   }
+  ],
+  "stands": "College of Physicians and Surgeons of BC",
+  "type": "term",
+  "url": "https://www.cpsbc.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "BC's health profession law, in force April 1, 2026.",
+  "id": "term:ca-bc:hpoa",
+  "name": "HPOA",
+  "place": "place:ca-bc",
+  "refs": [
+   "rule:ca-bc:psychotherapy-regulation"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-psychotherapy-qa"
+   }
+  ],
+  "stands": "Health Professions and Occupations Act",
+  "type": "term",
+  "url": "https://www.bclaws.gov.bc.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Given directly into a vein.",
+  "id": "term:ca-bc:iv",
+  "name": "IV",
+  "place": "place:ca-bc",
+  "refs": [
+   "rule:ca-bc:ketamine-standards"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-cpsbc-ketamine-iv"
+   }
+  ],
+  "stands": "Intravenous",
+  "type": "term",
+  "url": "https://www.cpsbc.ca/files/pdf/NH-AS-Intravenous-Ketamine-Mood-Disorders.pdf"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "NCCPA's U.S. physician assistant certification.",
+  "id": "term:ca-bc:pa-c",
+  "name": "PA-C",
+  "place": "place:ca-bc",
+  "refs": [
+   "credential:ca-bc:pa"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-cpsbc-pa"
+   }
+  ],
+  "stands": "Physician Assistant-Certified",
+  "type": "term",
+  "url": "https://www.nccpa.net"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "BCACC's voluntary counselling designation.",
+  "id": "term:ca-bc:rcc",
+  "name": "RCC",
+  "place": "place:ca-bc",
+  "refs": [
+   "credential:ca-bc:rcc"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-bcacc-eligibility"
+   }
+  ],
+  "stands": "Registered Clinical Counsellor",
+  "type": "term",
+  "url": "https://bcacc.ca"
+ }
+]

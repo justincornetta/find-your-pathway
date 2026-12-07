@@ -1,0 +1,41 @@
+[
+ {
+  "about": [
+   "rule:ca-bc:psychotherapy-regulation"
+  ],
+  "checked": "2026-12-04",
+  "id": "question:ca-bc:mft-credential",
+  "name": "How do marriage and family therapists practise in British Columbia before psychotherapy is regulated?",
+  "notes": "BC has no MFT title; family therapists usually hold the RCC or a social work or psychology licence. Check whether Part 10 will cover them from November 29, 2027.",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-psychotherapy-qa"
+   },
+   {
+    "source": "source:ca-bc:bc-chcpbc-psychotherapy"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "rule:ca-bc:psychotherapy-regulation",
+   "credential:ca-bc:rcc"
+  ],
+  "askOf": "issuer:ca-bc:chcpbc",
+  "checked": "2026-12-04",
+  "id": "question:ca-bc:psychotherapy-fees-verify",
+  "name": "What will CHCPBC charge to register psychotherapists from November 29, 2027?",
+  "notes": "Recheck once the college publishes psychotherapy bylaws and fees; the RCC record should then point to the regulated licence.",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-chcpbc-psychotherapy"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

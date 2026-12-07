@@ -98,11 +98,15 @@ Credentials whose fees no primary source publishes, after the search the build r
 
 Facts recorded on partial evidence, to confirm before the pull request. Generated from open questions ending -verify.
 
-14 open across 9 places.
+15 open across 10 places.
 
 ## ca-ab
 
 - **What training and qualifications do the Psychedelic Drug Treatment Services Standards require of medical directors, prescribers and therapists?** (rule:ca-ab:psychedelic-treatment-services, credential:ca-ab:pdts-licence): The regulation defers training details to the Standards, which are published separately by the ministry.
+
+## ca-bc
+
+- **What will CHCPBC charge to register psychotherapists from November 29, 2027?** (rule:ca-bc:psychotherapy-regulation, credential:ca-bc:rcc): Recheck once the college publishes psychotherapy bylaws and fees; the RCC record should then point to the regulated licence.
 
 ## us
 

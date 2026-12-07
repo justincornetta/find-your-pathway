@@ -57,7 +57,8 @@
     "us-vi",
     "us-mp",
     "us-as",
-    "ca-ab"
+    "ca-ab",
+    "ca-bc"
   ],
   "core_roles": {
     "professional counselor": [
@@ -114,6 +115,11 @@
       "addiction counselor": "credential:ca:ccac",
       "peer specialist": "credential:ca:psc-certified-peer-supporter",
       "marriage and family therapist": "question:ca-ab:mft-credential"
+    },
+    "ca-bc": {
+      "addiction counselor": "credential:ca:ccac",
+      "peer specialist": "credential:ca:psc-certified-peer-supporter",
+      "marriage and family therapist": "question:ca-bc:mft-credential"
     }
   }
 }

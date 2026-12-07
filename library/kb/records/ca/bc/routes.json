@@ -1,0 +1,256 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-bc:np",
+  "fees": [
+   "fee:ca-bc:np-application",
+   "fee:ca-bc:np-registration"
+  ],
+  "id": "route:ca-bc:np",
+  "kind": "original",
+  "name": "Nurse Practitioner (NP)",
+  "place": "place:ca-bc",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-bccnm-np-fees"
+   },
+   {
+    "source": "source:ca-bc:bc-bccnm-cnple"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-bc:np-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca-bc:cnple"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-bc:pa",
+  "fees": [
+   "fee:ca-bc:pa-application",
+   "fee:ca-bc:pa-renewal"
+  ],
+  "id": "route:ca-bc:pa",
+  "kind": "original",
+  "name": "Physician Assistant licence",
+  "place": "place:ca-bc",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-cpsbc-pa"
+   },
+   {
+    "source": "source:ca-bc:bc-cpsbc-bylaws"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-bc:pa-cert"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-bc:pharmacist",
+  "fees": [
+   "fee:ca-bc:pharm-application",
+   "fee:ca-bc:pharm-je",
+   "fee:ca-bc:pharm-annual"
+  ],
+  "id": "route:ca-bc:pharmacist",
+  "kind": "original",
+  "name": "Full Pharmacist",
+  "place": "place:ca-bc",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-cpbc-fees"
+   },
+   {
+    "source": "source:ca-bc:bc-cpbc-hpoa"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:pebc"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca-bc:cpbc-je"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-bc:physician",
+  "fees": [
+   "fee:ca-bc:md-application",
+   "fee:ca-bc:md-renewal"
+  ],
+  "id": "route:ca-bc:physician",
+  "kind": "original",
+  "name": "Physician full licence",
+  "place": "place:ca-bc",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-cpsbc-bylaws"
+   },
+   {
+    "source": "source:ca-bc:bc-cpsbc-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:mccqe"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:ca:specialty-certification"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-bc:psychologist",
+  "fees": [
+   "fee:ca-bc:psy-application",
+   "fee:ca-bc:psy-eppp",
+   "fee:ca-bc:psy-oral",
+   "fee:ca-bc:psy-licence"
+  ],
+  "id": "route:ca-bc:psychologist",
+  "kind": "original",
+  "name": "Registered Psychologist",
+  "place": "place:ca-bc",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-chcpbc-fees"
+   },
+   {
+    "source": "source:ca-bc:bc-chcpbc-bylaws"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca-bc:psy-oral"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-bc:rcc",
+  "fees": [
+   "fee:ca-bc:rcc-application",
+   "fee:ca-bc:rcc-annual"
+  ],
+  "id": "route:ca-bc:rcc",
+  "kind": "original",
+  "name": "Registered Clinical Counsellor (RCC)",
+  "place": "place:ca-bc",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-bcacc-eligibility"
+   },
+   {
+    "source": "source:ca-bc:bc-bcacc-guide"
+   },
+   {
+    "source": "source:ca-bc:bc-bcacc-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-bc:rcc-supervision"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-bc:rcsw",
+  "fees": [
+   "fee:ca-bc:rcsw-application",
+   "fee:ca-bc:rcsw-annual"
+  ],
+  "id": "route:ca-bc:rcsw",
+  "kind": "original",
+  "name": "Registered Clinical Social Worker (RCSW)",
+  "place": "place:ca-bc",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-bccsw-clinical"
+   },
+   {
+    "source": "source:ca-bc:bc-bccsw-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-bc:rcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ }
+]
