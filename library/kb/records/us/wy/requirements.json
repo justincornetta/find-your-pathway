@@ -1,0 +1,156 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wy:cps-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Peer Recovery exam",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-peer-page"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wy:cps-experience",
+  "kind": "supervised_hours",
+  "name": "500 hours of peer work within two years, with 25 hours of supervision",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-peer-app"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wy:cps-training",
+  "kind": "training_program",
+  "name": "46 hours of training in the IC&RC domains",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-peer-app"
+   }
+  ],
+  "summary": "16 of them in ethics.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wy:lat-degree",
+  "kind": "degree",
+  "name": "Qualifying graduate degree",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lat-rule"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wy:lat-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised addictions therapy after the degree, 1,200 of them direct client contact",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lat-rule"
+   }
+  ],
+  "summary": "With 100 hours of clinical supervision, over 18 to 36 months.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wy:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised clinical experience after the degree, 1,200 of them direct client contact",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lcsw-rule"
+   }
+  ],
+  "summary": "With 100 hours of clinical supervision, over 18 to 36 months.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wy:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised clinical experience, 1,200 direct and 500 of those with couples and families",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lmft-rule"
+   }
+  ],
+  "summary": "With 100 hours of clinical supervision, over 18 to 36 months.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wy:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised clinical experience after the degree, 1,200 of them direct client contact",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lpc-rule"
+   }
+  ],
+  "summary": "With 100 hours of clinical supervision, over 18 to 36 months.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wy:md-training",
+  "kind": "position",
+  "name": "One year of accredited postgraduate training",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-33-26-303"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wy:pharm-intern",
+  "kind": "supervised_hours",
+  "name": "1,200 hours of practical experience as a licensed pharmacy intern",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-pharm-faq"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-wy:psy-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised experience over at least two years",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-psy-exp"
+   }
+  ],
+  "summary": "Up to 1,500 postdoctoral hours count toward the total.",
+  "type": "requirement"
+ }
+]

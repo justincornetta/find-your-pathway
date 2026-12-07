@@ -1,0 +1,92 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Wyoming's bachelor's-level addiction credential.",
+  "id": "term:us-wy:cap",
+  "name": "CAP",
+  "place": "place:us-wy",
+  "refs": [
+   "credential:us-wy:lat"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lat-rule"
+   }
+  ],
+  "stands": "Certified Addictions Practitioner",
+  "type": "term",
+  "url": "https://mentalhealth.wyo.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Wyoming's graduate-level addiction therapy license.",
+  "id": "term:us-wy:lat",
+  "name": "LAT",
+  "place": "place:us-wy",
+  "refs": [
+   "credential:us-wy:lat"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lat-rule"
+   }
+  ],
+  "stands": "Licensed Addictions Therapist",
+  "type": "term",
+  "url": "https://mentalhealth.wyo.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Federal database of adverse actions against health practitioners.",
+  "id": "term:us-wy:npdb",
+  "name": "NPDB",
+  "place": "place:us-wy",
+  "refs": [
+   "credential:us-wy:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lpc-rule"
+   }
+  ],
+  "stands": "National Practitioner Data Bank",
+  "type": "term",
+  "url": "https://www.npdb.hrsa.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Wyoming's compiled statutes.",
+  "id": "term:us-wy:w-s",
+  "name": "W.S.",
+  "place": "place:us-wy",
+  "refs": [
+   "credential:us-wy:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wy:wy-bom-fees"
+   }
+  ],
+  "stands": "Wyoming Statutes",
+  "type": "term",
+  "url": "https://wyoleg.gov/statutes"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Wyoming's peer recovery credential.",
+  "id": "term:us-wy:wcps",
+  "name": "WCPS",
+  "place": "place:us-wy",
+  "refs": [
+   "credential:us-wy:cps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wy:wy-peer-page"
+   }
+  ],
+  "stands": "Wyoming Certified Peer Specialist",
+  "type": "term",
+  "url": "https://health.wyo.gov/behavioralhealth/mhsa/peer-specialists/"
+ }
+]
