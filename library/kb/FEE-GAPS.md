@@ -73,7 +73,7 @@ Credentials whose fees no primary source publishes, after the search the build r
 
 Facts recorded on partial evidence, to confirm before the pull request. Generated from open questions ending -verify.
 
-5 open across 4 places.
+9 open across 5 places.
 
 ## us-gu
 
@@ -83,6 +83,13 @@ Facts recorded on partial evidence, to confirm before the pull request. Generate
 
 - **Does the pharmacy board charge a separate license fee after the reválida, and how much?** (credential:us-pr:pharmacist): The practice application form on the board page is a scanned image with no readable text.
 - **Does the psychology board charge a fee to issue the license after the exam, and how much?** (credential:us-pr:psychologist): The board publishes the $75 exam fee and the $60 recertification fee; no license issuance amount was found.
+
+## us-vi
+
+- **Is the CISW renewal fee the same as the $195 license fee?** (credential:us-vi:cisw): DLCA lists license amounts by level without saying whether they cover renewal.
+- **What do physician assistant license issuance and renewal cost?** (credential:us-vi:pa): Only the $125 application fee is published.
+- **How often does a pharmacist license renew, and for how much?** (credential:us-vi:pharmacist): The application and the code sections reviewed give no pharmacist renewal amount.
+- **What does the psychology board charge to issue and renew a license, and how often does it renew?** (credential:us-vi:psychologist): The application lists only the $125 application fee.
 
 ## us-vt
 

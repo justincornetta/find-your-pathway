@@ -1,0 +1,92 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-vi:bme",
+  "kind": "board",
+  "name": "Virgin Islands Board of Medical Examiners",
+  "notes": "Licenses physicians and physician assistants.",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-bme-ua"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://doh.vi.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-vi:bnl",
+  "kind": "board",
+  "name": "Virgin Islands Board of Nurse Licensure (VIBNL)",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-bnl-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://vibnl.vi.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-vi:bop",
+  "kind": "board",
+  "name": "Virgin Islands Board of Pharmacy",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-pharm-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://doh.vi.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-vi:bopc",
+  "kind": "board",
+  "name": "Virgin Islands Board of Professional Counselors and Therapists",
+  "notes": "Under the Department of Licensing and Consumer Affairs (DLCA); CCE Global reviews applications. Licenses counselors, MFTs and substance abuse counselors.",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-27-4a"
+   },
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dlca.vi.gov/boardcertifications/steps/counselorrequirements/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-vi:bpe",
+  "kind": "board",
+  "name": "Virgin Islands Board of Psychology Examiners",
+  "notes": "Under the Department of Health's Office of Professional Licensure and Health Planning.",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-psy-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://doh.vi.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-vi:bswl",
+  "kind": "board",
+  "name": "Virgin Islands Board of Social Workers' Licensure",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-sw-req"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dlca.vi.gov/boardcertifications/steps/swrequirements/"
+ }
+]

@@ -1,0 +1,415 @@
+[
+ {
+  "amount": 80,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:aprn",
+  "id": "fee:us-vi:aprn-cert",
+  "name": "APRN certification (endorsement)",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-bnl-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 40,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:aprn",
+  "id": "fee:us-vi:aprn-renewal",
+  "name": "APRN certification renewal",
+  "notes": "The RN license renews separately for $175.",
+  "per": "period",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-bnl-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:cisw",
+  "id": "fee:us-vi:cisw-application",
+  "name": "Application",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-sw-req"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 195,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:cisw",
+  "id": "fee:us-vi:cisw-license",
+  "name": "License",
+  "notes": "The NASW Virgin Islands chapter lists $97.50, half the amount DLCA posts.",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-sw-req"
+   },
+   {
+    "source": "source:us-vi:vi-naswvi"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 171,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:lpc",
+  "id": "fee:us-vi:lpc-application",
+  "name": "Application, paid to CCE Global",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:lpc",
+  "id": "fee:us-vi:lpc-background",
+  "name": "Background check (Interscope Security)",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:lpc",
+  "id": "fee:us-vi:lpc-license",
+  "name": "License",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:lpc",
+  "id": "fee:us-vi:lpc-renewal",
+  "name": "Renewal every two years",
+  "per": "period",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:physician",
+  "id": "fee:us-vi:md-application",
+  "name": "Application",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-bme-ua"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 1000,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:physician",
+  "id": "fee:us-vi:md-renewal",
+  "name": "Renewal (two-year cycle beginning October 1)",
+  "notes": "50 AMA Category 1 CME hours; amount from the 2022-2024 renewal notice.",
+  "per": "period",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-bme-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 171,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:lmft",
+  "id": "fee:us-vi:mft-application",
+  "name": "Application, paid to CCE Global",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:lmft",
+  "id": "fee:us-vi:mft-background",
+  "name": "Background check (Interscope Security)",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:lmft",
+  "id": "fee:us-vi:mft-license",
+  "name": "License",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:lmft",
+  "id": "fee:us-vi:mft-renewal",
+  "name": "Renewal every two years",
+  "per": "period",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:pa",
+  "id": "fee:us-vi:pa-application",
+  "name": "Application",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-bme-ua"
+   },
+   {
+    "source": "source:us-vi:vi-pa-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 25,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:pharmacist",
+  "id": "fee:us-vi:pharm-application",
+  "name": "Application",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-pharm-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 5,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:pharmacist",
+  "id": "fee:us-vi:pharm-license",
+  "name": "License (statutory fee)",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-27-146"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:psychologist",
+  "id": "fee:us-vi:psy-application",
+  "name": "Application",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-psy-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 171,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:lsac",
+  "id": "fee:us-vi:sac-application",
+  "name": "Application, paid to CCE Global",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:lsac",
+  "id": "fee:us-vi:sac-background",
+  "name": "Background check (Interscope Security)",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:lsac",
+  "id": "fee:us-vi:sac-license",
+  "name": "License",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:lsac",
+  "id": "fee:us-vi:sac-renewal",
+  "name": "Renewal every two years",
+  "per": "period",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

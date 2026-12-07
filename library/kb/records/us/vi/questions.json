@@ -1,0 +1,93 @@
+[
+ {
+  "about": [
+   "credential:us-vi:cisw"
+  ],
+  "askOf": "issuer:us-vi:bswl",
+  "checked": "2026-12-04",
+  "id": "question:us-vi:cisw-renewal-verify",
+  "name": "Is the CISW renewal fee the same as the $195 license fee?",
+  "notes": "DLCA lists license amounts by level without saying whether they cover renewal.",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-sw-req"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-vi:pa"
+  ],
+  "askOf": "issuer:us-vi:bme",
+  "checked": "2026-12-04",
+  "id": "question:us-vi:pa-renewal-verify",
+  "name": "What do physician assistant license issuance and renewal cost?",
+  "notes": "Only the $125 application fee is published.",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-bme-ua"
+   },
+   {
+    "source": "source:us-vi:vi-pa-app"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:us-vi:bopc"
+  ],
+  "checked": "2026-12-04",
+  "id": "question:us-vi:peer-credential",
+  "name": "Does the U.S. Virgin Islands have any peer specialist certification? None was found from the Department of Health or a regional board.",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-sw-req"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-vi:pharmacist"
+  ],
+  "askOf": "issuer:us-vi:bop",
+  "checked": "2026-12-04",
+  "id": "question:us-vi:pharm-renewal-verify",
+  "name": "How often does a pharmacist license renew, and for how much?",
+  "notes": "The application and the code sections reviewed give no pharmacist renewal amount.",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-pharm-app"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-vi:psychologist"
+  ],
+  "askOf": "issuer:us-vi:bpe",
+  "checked": "2026-12-04",
+  "id": "question:us-vi:psy-renewal-verify",
+  "name": "What does the psychology board charge to issue and renew a license, and how often does it renew?",
+  "notes": "The application lists only the $125 application fee.",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-psy-app"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]
