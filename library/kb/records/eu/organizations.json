@@ -1,0 +1,62 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:eu:eap",
+  "kind": "professional_association",
+  "name": "European Association for Psychotherapy (EAP)",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:ecp-doc"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.europsyche.org"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:eu:efpa",
+  "kind": "professional_association",
+  "name": "European Federation of Psychologists' Associations (EFPA)",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:europsy-regs"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.efpa.eu"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:eu:ema",
+  "kind": "government",
+  "name": "European Medicines Agency (EMA)",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:ema-workshop"
+   },
+   {
+    "source": "source:eu:ema-spravato"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.ema.europa.eu"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:eu:euda",
+  "kind": "government",
+  "name": "European Union Drugs Agency (EUDA)",
+  "notes": "Formerly the EMCDDA; renamed in July 2024. Monitors drug use and drug law across the EU.",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:euda-cannabis-faq"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.euda.europa.eu"
+ }
+]

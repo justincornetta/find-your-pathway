@@ -1,0 +1,44 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:eu:automatic-recognition",
+  "kind": "holds_credential",
+  "name": "Qualification listed in Annex V of Directive 2005/36/EC",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "summary": "Physicians, specialists, general care nurses and pharmacists trained to EU minimum standards in an EU country are recognised automatically elsewhere in the EU.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:eu:ecp-training",
+  "kind": "training_program",
+  "name": "At least 3,200 hours of psychotherapy education and training",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:ecp-doc"
+   }
+  ],
+  "summary": "Including 250 hours of personal therapy, 500 to 800 hours of theory, 300 hours of supervised practice with 150 hours of supervision, and a mental health placement.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:eu:europsy-education",
+  "kind": "degree",
+  "name": "Five years of university psychology (300 ECTS) plus one year of supervised practice (1,500 hours, 50 hours of supervision)",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:europsy-regs"
+   }
+  ],
+  "summary": "The EuroPsy standard totals six years (360 ECTS), usually a bachelor's and master's in psychology followed by supervised practice.",
+  "type": "requirement"
+ }
+]

@@ -1,0 +1,59 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Betäubungsmittelgesetz, ss. 1, 3 and 29; Annex I",
+  "id": "rule:de:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:de",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:de:btmg"
+   },
+   {
+    "source": "source:de:btmg-anlage-1"
+   },
+   {
+    "source": "source:de:zi-compassionate"
+   },
+   {
+    "source": "source:de:psyche-de"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "dmt",
+   "mescaline",
+   "mdma",
+   "cannabis"
+  ],
+  "summary": "Illegal. Psilocybin, psilocin, LSD, DMT, mescaline and MDMA are non-marketable narcotics in Annex I of the BtMG, and fungi containing them are covered when intended for intoxication. Unauthorised possession is a crime punishable by up to five years in prison, though prosecutors may drop cases involving small amounts for personal use. The only legal clinical access outside trials is a psilocybin compassionate use programme for treatment-resistant depression at the ZI Mannheim and the OVID Clinic Berlin, running since July 2025 in renewable one-year periods. Cannabis has been legal for adults under a separate law since April 2024.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "Arzneimittelgesetz s. 21(2) no. 6; Arzneimittel-Härtefall-Verordnung",
+  "id": "rule:de:compassionate-use-psilocybin",
+  "kind": "regulation",
+  "name": "Psilocybin compassionate use programme",
+  "place": "place:de",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:de:zi-compassionate"
+   },
+   {
+    "source": "source:de:psyche-de"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "The first psilocybin compassionate use programme in the EU. Adults with treatment-resistant depression who cannot join a trial may receive psilocybin with psychotherapy at two sites. The current period runs from June 18, 2026 to June 17, 2027.",
+  "type": "rule"
+ }
+]

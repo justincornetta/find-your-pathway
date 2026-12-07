@@ -1,0 +1,33 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:de:drv",
+  "kind": "government",
+  "name": "German Pension Insurance (Deutsche Rentenversicherung)",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:drv-sucht"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.deutsche-rentenversicherung.de"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:de:ex-in",
+  "kind": "certifying_body",
+  "name": "EX-IN Deutschland e. V.",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:exin-mv"
+   },
+   {
+    "source": "source:de:pinel-exin"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.ex-in.de"
+ }
+]

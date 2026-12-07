@@ -1,0 +1,51 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:eu:ecp",
+  "fees": [
+   "fee:eu:ecp-application",
+   "fee:eu:ecp-annual"
+  ],
+  "id": "route:eu:ecp-direct",
+  "kind": "original",
+  "name": "ECP by direct award (graduate of an accredited training institute)",
+  "place": "place:eu",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:eu:ecp-doc"
+   },
+   {
+    "source": "source:eu:ecp-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:ecp-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:eu:europsy",
+  "id": "route:eu:europsy",
+  "kind": "original",
+  "name": "EuroPsy certificate",
+  "place": "place:eu",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:eu:europsy-regs"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:europsy-education"
+   }
+  ],
+  "type": "route"
+ }
+]

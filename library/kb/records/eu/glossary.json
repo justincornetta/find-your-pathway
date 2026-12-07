@@ -1,0 +1,272 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "A tryptamine psychedelic controlled under the 1971 UN convention.",
+  "id": "term:eu:dmt",
+  "name": "DMT",
+  "place": "place:eu",
+  "refs": [
+   "rule:eu:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:eu:fd-2004-757"
+   }
+  ],
+  "stands": "N,N-Dimethyltryptamine",
+  "type": "term",
+  "url": "https://www.euda.europa.eu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Awards the European Certificate of Psychotherapy.",
+  "id": "term:eu:eap",
+  "name": "EAP",
+  "place": "place:eu",
+  "refs": [
+   "issuer:eu:eap"
+  ],
+  "sources": [
+   {
+    "source": "source:eu:ecp-doc"
+   }
+  ],
+  "stands": "European Association for Psychotherapy",
+  "type": "term",
+  "url": "https://www.europsyche.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Label in the citation of EU directives adopted before 2009, such as Directive 2005/36/EC.",
+  "id": "term:eu:ec",
+  "name": "EC",
+  "place": "place:eu",
+  "refs": [
+   "rule:eu:professional-qualifications"
+  ],
+  "sources": [
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "stands": "European Community",
+  "type": "term",
+  "url": "https://eur-lex.europa.eu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Europe-wide voluntary psychotherapy qualification.",
+  "id": "term:eu:ecp",
+  "name": "ECP",
+  "place": "place:eu",
+  "refs": [
+   "credential:eu:ecp"
+  ],
+  "sources": [
+   {
+    "source": "source:eu:ecp-doc"
+   }
+  ],
+  "stands": "European Certificate of Psychotherapy",
+  "type": "term",
+  "url": "https://www.europsyche.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "University credits; 60 ECTS is one year of full-time study.",
+  "id": "term:eu:ects",
+  "name": "ECTS",
+  "place": "place:eu",
+  "refs": [
+   "requirement:eu:europsy-education"
+  ],
+  "sources": [
+   {
+    "source": "source:eu:europsy-regs"
+   }
+  ],
+  "stands": "European Credit Transfer and Accumulation System",
+  "type": "term",
+  "url": "https://education.ec.europa.eu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Federation of national psychology associations; owns EuroPsy.",
+  "id": "term:eu:efpa",
+  "name": "EFPA",
+  "place": "place:eu",
+  "refs": [
+   "organization:eu:efpa"
+  ],
+  "sources": [
+   {
+    "source": "source:eu:europsy-regs"
+   }
+  ],
+  "stands": "European Federation of Psychologists' Associations",
+  "type": "term",
+  "url": "https://www.efpa.eu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Evaluates medicines for EU-wide authorisation.",
+  "id": "term:eu:ema",
+  "name": "EMA",
+  "place": "place:eu",
+  "refs": [
+   "organization:eu:ema"
+  ],
+  "sources": [
+   {
+    "source": "source:eu:ema-workshop"
+   }
+  ],
+  "stands": "European Medicines Agency",
+  "type": "term",
+  "url": "https://www.ema.europa.eu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Former name of the EUDA.",
+  "id": "term:eu:emcdda",
+  "name": "EMCDDA",
+  "place": "place:eu",
+  "refs": [
+   "organization:eu:euda"
+  ],
+  "sources": [
+   {
+    "source": "source:eu:euda-cannabis-faq"
+   }
+  ],
+  "stands": "European Monitoring Centre for Drugs and Drug Addiction",
+  "type": "term",
+  "url": "https://www.euda.europa.eu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Online EU recognition procedure for some professions.",
+  "id": "term:eu:epc",
+  "name": "EPC",
+  "place": "place:eu",
+  "refs": [
+   "credential:eu:european-professional-card"
+  ],
+  "sources": [
+   {
+    "source": "source:eu:epc"
+   }
+  ],
+  "stands": "European Professional Card",
+  "type": "term",
+  "url": "https://europa.eu/youreurope/citizens/work/professional-qualifications/european-professional-card/index_en.htm"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Political and economic union of 27 European countries.",
+  "id": "term:eu:eu",
+  "name": "EU",
+  "place": "place:eu",
+  "refs": [
+   "rule:eu:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:eu:fd-2004-757"
+   }
+  ],
+  "stands": "European Union",
+  "type": "term",
+  "url": "https://european-union.europa.eu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "EU drug monitoring agency, formerly the EMCDDA.",
+  "id": "term:eu:euda",
+  "name": "EUDA",
+  "place": "place:eu",
+  "refs": [
+   "organization:eu:euda"
+  ],
+  "sources": [
+   {
+    "source": "source:eu:euda-cannabis-faq"
+   }
+  ],
+  "stands": "European Union Drugs Agency",
+  "type": "term",
+  "url": "https://www.euda.europa.eu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Label in the citation of EU criminal-law framework decisions.",
+  "id": "term:eu:jha",
+  "name": "JHA",
+  "place": "place:eu",
+  "refs": [
+   "rule:eu:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:eu:fd-2004-757"
+   }
+  ],
+  "stands": "Justice and Home Affairs",
+  "type": "term",
+  "url": "https://eur-lex.europa.eu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A classic psychedelic controlled under the 1971 UN convention.",
+  "id": "term:eu:lsd",
+  "name": "LSD",
+  "place": "place:eu",
+  "refs": [
+   "rule:eu:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:eu:fd-2004-757"
+   }
+  ],
+  "stands": "Lysergic acid diethylamide",
+  "type": "term",
+  "url": "https://www.euda.europa.eu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "An entactogen controlled under the 1971 UN convention.",
+  "id": "term:eu:mdma",
+  "name": "MDMA",
+  "place": "place:eu",
+  "refs": [
+   "rule:eu:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:eu:fd-2004-757"
+   }
+  ],
+  "stands": "3,4-methylenedioxymethamphetamine",
+  "type": "term",
+  "url": "https://www.euda.europa.eu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The 1961 and 1971 UN drug conventions define the controlled substances.",
+  "id": "term:eu:un",
+  "name": "UN",
+  "place": "place:eu",
+  "refs": [
+   "rule:eu:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:eu:fd-2004-757"
+   }
+  ],
+  "stands": "United Nations",
+  "type": "term",
+  "url": "https://www.unodc.org"
+ }
+]

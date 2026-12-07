@@ -74,7 +74,8 @@
     "tt",
     "bb",
     "bs",
-    "bz"
+    "bz",
+    "de"
   ],
   "core_roles": {
     "professional counselor": [
@@ -252,6 +253,11 @@
       "professional counselor": "question:bz:counselor-credential",
       "clinical social worker": "question:bz:social-work-credential",
       "pharmacist": "question:bz:pharmacist-credential"
+    },
+    "de": {
+      "marriage and family therapist": "question:de:mft-credential",
+      "nurse practitioner": "question:de:np-credential",
+      "physician assistant": "question:de:pa-credential"
     }
   }
 }

@@ -1,0 +1,236 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Umbrella body of the state medical chambers.",
+  "id": "term:de:b-k",
+  "name": "BÄK",
+  "place": "place:de",
+  "refs": [
+   "question:de:pa-credential"
+  ],
+  "sources": [
+   {
+    "source": "source:de:baek-pa"
+   }
+  ],
+  "stands": "Bundesärztekammer (German Medical Association)",
+  "type": "term",
+  "url": "https://www.bundesaerztekammer.de"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Germany's medicines and narcotics agency.",
+  "id": "term:de:bfarm",
+  "name": "BfArM",
+  "place": "place:de",
+  "refs": [
+   "issuer:de:bfarm"
+  ],
+  "sources": [
+   {
+    "source": "source:de:btmg"
+   }
+  ],
+  "stands": "Bundesinstitut für Arzneimittel und Medizinprodukte (Federal Institute for Drugs and Medical Devices)",
+  "type": "term",
+  "url": "https://www.bfarm.de"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Germany's federal drug law.",
+  "id": "term:de:btmg",
+  "name": "BtMG",
+  "place": "place:de",
+  "refs": [
+   "rule:de:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:de:btmg"
+   }
+  ],
+  "stands": "Betäubungsmittelgesetz (Narcotics Act)",
+  "type": "term",
+  "url": "https://www.gesetze-im-internet.de/btmg_1981/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "National nursing professional body.",
+  "id": "term:de:dbfk",
+  "name": "DBfK",
+  "place": "place:de",
+  "refs": [
+   "question:de:np-credential"
+  ],
+  "sources": [
+   {
+    "source": "source:de:pflbg"
+   }
+  ],
+  "stands": "Deutscher Berufsverband für Pflegeberufe (German Nurses Association)",
+  "type": "term",
+  "url": "https://www.dbfk.de"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Provider of recognised addiction therapist training.",
+  "id": "term:de:dgws",
+  "name": "DGWS",
+  "place": "place:de",
+  "refs": [
+   "credential:de:addiction-therapist"
+  ],
+  "sources": [
+   {
+    "source": "source:de:drv-sucht"
+   }
+  ],
+  "stands": "Deutsche Gesellschaft für Weiterbildung in der Suchttherapie",
+  "type": "term",
+  "url": "https://suchttherapie-weiterbildung.de/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Funds addiction rehabilitation and recognises addiction therapist training.",
+  "id": "term:de:drv",
+  "name": "DRV",
+  "place": "place:de",
+  "refs": [
+   "organization:de:drv"
+  ],
+  "sources": [
+   {
+    "source": "source:de:drv-sucht"
+   }
+  ],
+  "stands": "Deutsche Rentenversicherung (German Pension Insurance)",
+  "type": "term",
+  "url": "https://www.deutsche-rentenversicherung.de"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "First part of the EX-IN peer support training name.",
+  "id": "term:de:ex",
+  "name": "EX",
+  "place": "place:de",
+  "refs": [
+   "organization:de:ex-in"
+  ],
+  "sources": [
+   {
+    "source": "source:de:exin-mv"
+   }
+  ],
+  "stands": "Experienced (as in EX-IN, Experienced Involvement)",
+  "type": "term",
+  "url": "https://www.ex-in.de"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Peer support training model for people with lived experience of psychiatric crisis.",
+  "id": "term:de:ex-in",
+  "name": "EX-IN",
+  "place": "place:de",
+  "refs": [
+   "organization:de:ex-in"
+  ],
+  "sources": [
+   {
+    "source": "source:de:exin-mv"
+   }
+  ],
+  "stands": "Experienced Involvement",
+  "type": "term",
+  "url": "https://www.ex-in.de"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Grants Approbation in Berlin.",
+  "id": "term:de:lageso",
+  "name": "LAGeSo",
+  "place": "place:de",
+  "refs": [
+   "issuer:de:state-approbation-authorities"
+  ],
+  "sources": [
+   {
+    "source": "source:de:brd-approbation"
+   }
+  ],
+  "stands": "Landesamt für Gesundheit und Soziales (Berlin State Office for Health and Social Affairs)",
+  "type": "term",
+  "url": "https://www.berlin.de/lageso/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Grants Approbation in Lower Saxony.",
+  "id": "term:de:nizza",
+  "name": "NiZzA",
+  "place": "place:de",
+  "refs": [
+   "issuer:de:state-approbation-authorities"
+  ],
+  "sources": [
+   {
+    "source": "source:de:brd-approbation"
+   }
+  ],
+  "stands": "Niedersächsischer Zweckverband zur Approbationserteilung",
+  "type": "term",
+  "url": "https://www.nizza.niedersachsen.de"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Germany's most populous state.",
+  "id": "term:de:nrw",
+  "name": "NRW",
+  "place": "place:de",
+  "refs": [
+   "credential:de:psychotherapist"
+  ],
+  "sources": [
+   {
+    "source": "source:de:berlin-psychth-approbation"
+   }
+  ],
+  "stands": "North Rhine-Westphalia",
+  "type": "term",
+  "url": "https://www.land.nrw"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Private psychiatric clinic running the psilocybin compassionate use programme in Berlin.",
+  "id": "term:de:ovid",
+  "name": "OVID",
+  "place": "place:de",
+  "refs": [
+   "rule:de:compassionate-use-psilocybin"
+  ],
+  "sources": [
+   {
+    "source": "source:de:zi-compassionate"
+   }
+  ],
+  "stands": "OVID Clinic Berlin",
+  "type": "term",
+  "url": "https://ovid-clinics.de"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Psychiatric research hospital in Mannheim.",
+  "id": "term:de:zi",
+  "name": "ZI",
+  "place": "place:de",
+  "refs": [
+   "rule:de:compassionate-use-psilocybin"
+  ],
+  "sources": [
+   {
+    "source": "source:de:zi-compassionate"
+   }
+  ],
+  "stands": "Zentralinstitut für Seelische Gesundheit (Central Institute of Mental Health)",
+  "type": "term",
+  "url": "https://www.zi-mannheim.de"
+ }
+]

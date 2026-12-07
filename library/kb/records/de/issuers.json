@@ -1,0 +1,105 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:de:bfarm",
+  "kind": "agency",
+  "name": "Federal Institute for Drugs and Medical Devices (BfArM)",
+  "notes": "Grants narcotics permits under the BtMG and receives compassionate use notifications.",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:btmg"
+   },
+   {
+    "source": "source:de:psyche-de"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.bfarm.de"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:de:health-offices",
+  "kind": "agency",
+  "name": "Local health and public order offices (Heilpraktiker permits)",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:berlin-hp-fees"
+   },
+   {
+    "source": "source:de:hamburg-hp-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.berlin.de/ba-tempelhof-schoeneberg/politik-und-verwaltung/aemter/gesundheitsamt/heilpraktikerbereich/"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:de:medical-chambers",
+  "kind": "regulator",
+  "name": "State medical chambers (Landesärztekammern)",
+  "notes": "Compulsory membership for physicians; they award specialist titles such as psychiatry and psychotherapy.",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:aekhh-fees"
+   },
+   {
+    "source": "source:de:aekn-exam"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.bundesaerztekammer.de"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:de:psychotherapist-chambers",
+  "kind": "regulator",
+  "name": "State psychotherapist chambers (Landespsychotherapeutenkammern)",
+  "notes": "Compulsory membership for licensed psychotherapists; they run specialist further training and set annual dues, which differ by state.",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:ptk-berlin-dues"
+   },
+   {
+    "source": "source:de:ptk-nrw-dues"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.bptk.de"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:de:state-approbation-authorities",
+  "kind": "agency",
+  "name": "State Approbation authorities (Landesprüfungsämter and Approbationsbehörden)",
+  "notes": "Each of the 16 states grants Approbation (the licence for physicians, pharmacists and psychotherapists), valid nationwide. Fees differ by state.",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:brd-approbation"
+   },
+   {
+    "source": "source:de:berlin-psychth-approbation"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.brd.nrw.de"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:de:state-social-work-recognition",
+  "kind": "agency",
+  "name": "State recognition offices for social work (usually the awarding university)",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:kassel-sozarb"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.uni-kassel.de"
+ }
+]

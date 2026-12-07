@@ -1,0 +1,237 @@
+[
+ {
+  "amount": 3050,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:de:peer-support-worker",
+  "id": "fee:de:exin-course",
+  "name": "EX-IN course (Mecklenburg-Western Pomerania)",
+  "notes": "Includes the 50-euro certificate fee. Providers charge from about 3,050 to 4,020 (Pinel Berlin).",
+  "per": "once",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:exin-mv"
+   },
+   {
+    "source": "source:de:pinel-exin"
+   }
+  ],
+  "stage": "training",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:de:heilpraktiker-psychotherapy",
+  "id": "fee:de:hp-total",
+  "name": "Heilpraktiker permit including both checks (Berlin)",
+  "notes": "Paid as 90 at application, 110 before the written test and 200 after passing. Totals differ by city: Hamburg about 840 and Stuttgart about 1,228.",
+  "per": "once",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:berlin-hp-fees"
+   },
+   {
+    "source": "source:de:hamburg-hp-fees"
+   },
+   {
+    "source": "source:de:stuttgart-hp-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:de:physician",
+  "id": "fee:de:md-approbation",
+  "name": "Medical Approbation (Düsseldorf)",
+  "notes": "Set by each state: 139 euros in Berlin, 150 in North Rhine-Westphalia, 150 to 250 in Saxony-Anhalt, 260 in Lower Saxony.",
+  "per": "once",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:brd-approbation"
+   },
+   {
+    "source": "source:de:lsa-approbation"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:de:physician",
+  "id": "fee:de:md-specialist-exam",
+  "name": "Specialist examination (Hamburg)",
+  "notes": "Set by each chamber: Schleswig-Holstein 215; free for the first attempt in Lower Saxony and, from July 2026, in North Rhine.",
+  "per": "attempt",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:aekhh-fees"
+   },
+   {
+    "source": "source:de:aeksh-faq"
+   },
+   {
+    "source": "source:de:aekn-exam"
+   },
+   {
+    "source": "source:de:aekno-free"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:de:pharmacist",
+  "id": "fee:de:pharm-approbation",
+  "name": "Pharmaceutical Approbation (Düsseldorf)",
+  "notes": "Set by each state: 139 euros in Berlin, 150 in North Rhine-Westphalia, 150 to 250 in Saxony-Anhalt, 260 in Lower Saxony.",
+  "per": "once",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:brd-approbation"
+   },
+   {
+    "source": "source:de:lsa-approbation"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 139,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:de:psychotherapist",
+  "id": "fee:de:psychth-approbation",
+  "name": "Approbation (Berlin)",
+  "notes": "Set by each state: 139 euros in Berlin, 150 in North Rhine-Westphalia, 150 to 250 in Saxony-Anhalt, 260 in Lower Saxony.",
+  "per": "once",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:berlin-psychth-approbation"
+   },
+   {
+    "source": "source:de:nizza-approbation"
+   },
+   {
+    "source": "source:de:brd-approbation"
+   },
+   {
+    "source": "source:de:lsa-approbation"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 455,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:de:psychotherapist",
+  "id": "fee:de:psychth-chamber",
+  "name": "Psychotherapist chamber annual fee (Berlin, 2026)",
+  "notes": "Compulsory. Set by each state chamber: Berlin 455, Bavaria 485 to 535, Lower Saxony 530, Rhineland-Palatinate 680; North Rhine-Westphalia charges 77 to 1,352 by income. First-year fees are usually reduced.",
+  "per": "year",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:ptk-berlin-dues"
+   },
+   {
+    "source": "source:de:ptk-bayern-dues"
+   },
+   {
+    "source": "source:de:ptk-nds-dues"
+   },
+   {
+    "source": "source:de:lpk-rlp-dues"
+   },
+   {
+    "source": "source:de:ptk-nrw-dues"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:de:psychotherapist",
+  "id": "fee:de:psychth-exam-admin",
+  "name": "State examination application processing (Berlin)",
+  "notes": "50 euros if withdrawn before admission.",
+  "per": "once",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:berlin-psychth-exam"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 11145,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:de:addiction-therapist",
+  "id": "fee:de:sucht-training",
+  "name": "Addiction therapist training (DGWS)",
+  "notes": "Paid in six semester instalments of 1,857.50; other providers charge about 12,300 plus board.",
+  "per": "once",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:dgws"
+   }
+  ],
+  "stage": "training",
+  "type": "fee"
+ },
+ {
+  "amount": 65,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:de:social-worker",
+  "id": "fee:de:sw-recognition",
+  "name": "State recognition certificate (Hesse)",
+  "notes": "Fees differ by state; 850 euros in Hesse if more than three years passed between graduation and the practice phase.",
+  "per": "once",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:kassel-sozarb"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]
