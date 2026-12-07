@@ -1,0 +1,57 @@
+[
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "DOP",
+  "for": "credential:do:farmaceutico",
+  "id": "fee:do:far-exequatur",
+  "name": "Exequátur de ley fee",
+  "per": "once",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:msp-exequatur"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "DOP",
+  "for": "credential:do:medico",
+  "id": "fee:do:md-exequatur",
+  "name": "Exequátur de ley fee",
+  "per": "once",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:msp-exequatur"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "DOP",
+  "for": "credential:do:psicologo",
+  "id": "fee:do:psi-exequatur",
+  "name": "Exequátur de ley fee",
+  "notes": "Paid to the National Treasury; processing takes six to twelve months.",
+  "per": "once",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:msp-exequatur"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

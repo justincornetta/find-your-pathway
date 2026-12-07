@@ -1,0 +1,116 @@
+[
+ {
+  "amount": 1000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "TTD",
+  "for": "credential:tt:physician",
+  "id": "fee:tt:md-arf",
+  "name": "Annual retention fee",
+  "notes": "TT$500 penalty after March 31.",
+  "per": "year",
+  "place": "place:tt",
+  "sources": [
+   {
+    "source": "source:tt:mbtt-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 1000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "TTD",
+  "for": "credential:tt:physician",
+  "id": "fee:tt:md-full",
+  "name": "Application for full registration",
+  "notes": "International applicants also pay a TT$630 (US$100) processing fee.",
+  "per": "once",
+  "place": "place:tt",
+  "sources": [
+   {
+    "source": "source:tt:mbtt-fees"
+   },
+   {
+    "source": "source:tt:mbtt-registration"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 1000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "TTD",
+  "for": "credential:tt:physician",
+  "id": "fee:tt:md-specialist",
+  "name": "Registering specialist qualifications",
+  "per": "once",
+  "place": "place:tt",
+  "sources": [
+   {
+    "source": "source:tt:mbtt-fees"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "TTD",
+  "for": "credential:tt:apn",
+  "id": "fee:tt:np-psych-annual",
+  "name": "Annual registration fee, psychiatric nurse certificate",
+  "notes": "Advanced practice licence fees were not found in the schedule.",
+  "per": "year",
+  "place": "place:tt",
+  "sources": [
+   {
+    "source": "source:tt:nursing-act"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "TTD",
+  "for": "credential:tt:pharmacist",
+  "id": "fee:tt:pharm-registration",
+  "name": "Registration as a pharmacist",
+  "per": "once",
+  "place": "place:tt",
+  "sources": [
+   {
+    "source": "source:tt:pharmacy-regs"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "TTD",
+  "for": "credential:tt:pharmacist",
+  "id": "fee:tt:pharm-retention",
+  "name": "Annual retention fee",
+  "per": "year",
+  "place": "place:tt",
+  "sources": [
+   {
+    "source": "source:tt:pharmacy-regs"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:tt:mbtt",
+  "kind": "board",
+  "name": "Medical Board of Trinidad and Tobago (MBTT)",
+  "place": "place:tt",
+  "sources": [
+   {
+    "source": "source:tt:mbtt-registration"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mbtt.org"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:tt:nursing-council",
+  "kind": "board",
+  "name": "Nursing Council of Trinidad and Tobago",
+  "place": "place:tt",
+  "sources": [
+   {
+    "source": "source:tt:nursing-act"
+   }
+  ],
+  "type": "issuer",
+  "url": "http://laws.gov.tt"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:tt:pharmacy-board",
+  "kind": "board",
+  "name": "Pharmacy Board of Trinidad and Tobago",
+  "place": "place:tt",
+  "sources": [
+   {
+    "source": "source:tt:pharmacy-regs"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.pharmaceuticalsocietytt.com"
+ }
+]

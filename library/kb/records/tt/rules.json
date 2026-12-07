@@ -1,0 +1,30 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Dangerous Drugs Act, Chap. 11:25, as amended by Act No. 24 of 2019",
+  "id": "rule:tt:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:tt",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:tt:dda-2019"
+   },
+   {
+    "source": "source:tt:dda-2019-bill"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd",
+   "ketamine",
+   "dmt",
+   "cannabis"
+  ],
+  "summary": "Illegal. The Dangerous Drugs Act controls psychedelics, and the 2019 amendment expressly added ecstasy (MDMA), LSD and ketamine and raised penalties for possession and trafficking, while decriminalizing small amounts of cannabis. There is no psychedelic exemption or retreat framework.",
+  "type": "rule"
+ }
+]

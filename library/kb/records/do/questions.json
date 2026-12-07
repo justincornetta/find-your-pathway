@@ -1,0 +1,140 @@
+[
+ {
+  "about": [
+   "issuer:do:msp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:do:addiction-credential",
+  "name": "Is there a certification for addiction counsellors in the Dominican Republic?",
+  "notes": "None found.",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:ley-50-88"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:do:psicologo"
+  ],
+  "askOf": "issuer:do:codopsi",
+  "checked": "2026-12-07",
+  "id": "question:do:codopsi-fees-verify",
+  "name": "What are CODOPSI's registration fee and annual dues?",
+  "notes": "The law requires current dues but no amount was published.",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:ley-22-01"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:do:codopsi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:do:counselor-credential",
+  "name": "How are counsellors regulated in the Dominican Republic?",
+  "notes": "No counselling licence; therapy falls under clinical psychology.",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:ley-22-01"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:do:codopsi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:do:mft-credential",
+  "name": "How are family therapists recognized in the Dominican Republic?",
+  "notes": "None found.",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:ley-22-01"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:do:msp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:do:np-credential",
+  "name": "Does the Dominican Republic have nurse practitioners?",
+  "notes": "None found.",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:msp-exequatur"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:do:msp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:do:pa-credential",
+  "name": "Does the Dominican Republic recognize physician assistants?",
+  "notes": "None found.",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:msp-exequatur"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:do:msp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:do:peer-credential",
+  "name": "Is there a certification for peer support workers in the Dominican Republic?",
+  "notes": "None found.",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:ley-50-88"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:do:trabajador-social"
+  ],
+  "askOf": "issuer:do:mescyt",
+  "checked": "2026-12-07",
+  "id": "question:do:trabajador-social-fees",
+  "name": "What does the Social worker exequátur cost to apply for and renew?",
+  "notes": "MESCyT lists the service at RD$0 and says the processing body sets any charge; no amount for social work was published.",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:mescyt-exequatur"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

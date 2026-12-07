@@ -1,0 +1,142 @@
+[
+ {
+  "about": [
+   "issuer:tt:mbtt"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:tt:addiction-credential",
+  "name": "Is there a certification for addiction counsellors in Trinidad and Tobago?",
+  "notes": "None found.",
+  "place": "place:tt",
+  "sources": [
+   {
+    "source": "source:tt:camhanach-counselling"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:tt:apn"
+  ],
+  "askOf": "issuer:tt:nursing-council",
+  "checked": "2026-12-07",
+  "id": "question:tt:apn-fees-verify",
+  "name": "What does the Nursing Council charge to register and license an advanced practice nurse?",
+  "notes": "The fee schedule seen predates or omits advanced practice fees.",
+  "place": "place:tt",
+  "sources": [
+   {
+    "source": "source:tt:nursing-act"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:tt:mbtt"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:tt:counselor-credential",
+  "name": "Will Trinidad and Tobago regulate counsellors?",
+  "notes": "Unregulated.",
+  "place": "place:tt",
+  "sources": [
+   {
+    "source": "source:tt:camhanach-counselling"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:tt:mbtt"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:tt:mft-credential",
+  "name": "Are family therapists regulated in Trinidad and Tobago?",
+  "notes": "Unregulated.",
+  "place": "place:tt",
+  "sources": [
+   {
+    "source": "source:tt:camhanach-counselling"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:tt:mbtt"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:tt:pa-credential",
+  "name": "Does Trinidad and Tobago recognize physician assistants?",
+  "notes": "None found.",
+  "place": "place:tt",
+  "sources": [
+   {
+    "source": "source:tt:mbtt-registration"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:tt:mbtt"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:tt:peer-credential",
+  "name": "Is there a certification for peer support workers in Trinidad and Tobago?",
+  "notes": "None found.",
+  "place": "place:tt",
+  "sources": [
+   {
+    "source": "source:tt:camhanach-counselling"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:tt:mbtt"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:tt:psychologist-credential",
+  "name": "Will Trinidad and Tobago regulate psychologists?",
+  "notes": "There is no licensure of psychologists or counsellors; the national association has worked on a scope of practice since at least 2017.",
+  "place": "place:tt",
+  "sources": [
+   {
+    "source": "source:tt:camhanach-counselling"
+   },
+   {
+    "source": "source:tt:jsc-2017"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:tt:mbtt"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:tt:social-work-credential",
+  "name": "Are social workers regulated in Trinidad and Tobago?",
+  "notes": "No statutory regulator found.",
+  "place": "place:tt",
+  "sources": [
+   {
+    "source": "source:tt:camhanach-counselling"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

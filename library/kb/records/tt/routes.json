@@ -1,0 +1,92 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:tt:apn",
+  "fees": [
+   "fee:tt:np-psych-annual"
+  ],
+  "id": "route:tt:apn",
+  "kind": "original",
+  "name": "Advanced Practice Nurse (psychiatric nurse registration)",
+  "place": "place:tt",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:tt:nursing-act"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:tt:pharmacist",
+  "fees": [
+   "fee:tt:pharm-registration",
+   "fee:tt:pharm-retention"
+  ],
+  "id": "route:tt:pharmacist",
+  "kind": "original",
+  "name": "Registered Pharmacist",
+  "place": "place:tt",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:tt:pharmacy-regs"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:tt:physician",
+  "fees": [
+   "fee:tt:md-full",
+   "fee:tt:md-specialist",
+   "fee:tt:md-arf"
+  ],
+  "id": "route:tt:physician",
+  "kind": "original",
+  "name": "Medical practitioner full registration",
+  "place": "place:tt",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:tt:mbtt-registration"
+   },
+   {
+    "source": "source:tt:mbtt-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:tt:internship"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ }
+]

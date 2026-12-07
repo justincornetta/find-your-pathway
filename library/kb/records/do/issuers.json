@@ -1,0 +1,45 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:do:codopsi",
+  "kind": "regulator",
+  "name": "Colegio Dominicano de Psicólogos (CODOPSI)",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:ley-22-01"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://codopsi.com.do"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:do:mescyt",
+  "kind": "ministry",
+  "name": "Ministerio de Educación Superior, Ciencia y Tecnología (MESCyT)",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:mescyt-exequatur"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mescyt.gob.do"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:do:msp",
+  "kind": "ministry",
+  "name": "Ministerio de Salud Pública (MSP)",
+  "notes": "Processes the exequátur, the presidential decree authorizing practice, for health professions including psychology.",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:msp-exequatur"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.msp.gob.do"
+ }
+]

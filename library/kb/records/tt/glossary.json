@@ -1,0 +1,74 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Registers physicians in Trinidad and Tobago.",
+  "id": "term:tt:mbtt",
+  "name": "MBTT",
+  "place": "place:tt",
+  "refs": [
+   "issuer:tt:mbtt"
+  ],
+  "sources": [
+   {
+    "source": "source:tt:mbtt-registration"
+   }
+  ],
+  "stands": "Medical Board of Trinidad and Tobago",
+  "type": "term",
+  "url": "https://mbtt.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Used in TT$, the symbol for the Trinidad and Tobago dollar.",
+  "id": "term:tt:tt",
+  "name": "TT",
+  "place": "place:tt",
+  "refs": [
+   "credential:tt:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:tt:mbtt-registration"
+   }
+  ],
+  "stands": "Trinidad and Tobago",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for the Trinidad and Tobago dollar.",
+  "id": "term:tt:ttd",
+  "name": "TTD",
+  "place": "place:tt",
+  "refs": [
+   "credential:tt:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:tt:mbtt-registration"
+   }
+  ],
+  "stands": "Trinidad and Tobago dollars",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Used in US$, the symbol for the U.S. dollar.",
+  "id": "term:tt:us",
+  "name": "US",
+  "place": "place:tt",
+  "refs": [
+   "credential:tt:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:tt:mbtt-registration"
+   }
+  ],
+  "stands": "United States",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ }
+]
