@@ -55,7 +55,8 @@
     "us-pr",
     "us-gu",
     "us-vi",
-    "us-mp"
+    "us-mp",
+    "us-as"
   ],
   "core_roles": {
     "professional counselor": [
@@ -102,6 +103,10 @@
     },
     "us-vi": {
       "peer specialist": "question:us-vi:peer-credential"
+    },
+    "us-as": {
+      "professional counselor": "question:us-as:counselor-credential",
+      "marriage and family therapist": "question:us-as:mft-credential"
     }
   }
 }

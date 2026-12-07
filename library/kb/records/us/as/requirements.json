@@ -1,0 +1,100 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-as:csac-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Alcohol and Drug Counselor (ADC) exam",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-icrc"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-as:md-training",
+  "kind": "position",
+  "name": "At least one year of postgraduate training in an accredited facility",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-as:np-elig",
+  "kind": "holds_credential",
+  "name": "Be eligible for nurse practitioner licensure in the United States or another listed country",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "summary": "Or show education consistent with nurse practitioner licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-as:pharm-elig",
+  "kind": "holds_credential",
+  "name": "Be eligible for pharmacist licensure in the United States or another listed country",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-as:prs-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Peer Recovery exam",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-icrc"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-as:psy-postdoc",
+  "kind": "supervised_hours",
+  "name": "At least two years of postdoctoral experience acceptable to the board",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-as:sw-apply",
+  "kind": "application",
+  "name": "Apply to the board and meet its general qualifications",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "summary": "At least 18, no disqualifying conviction, and any further requirements the board sets.",
+  "type": "requirement"
+ }
+]

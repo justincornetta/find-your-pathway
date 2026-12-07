@@ -1,0 +1,38 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-as:hsrb",
+  "kind": "board",
+  "name": "American Samoa Health Services Regulatory Board",
+  "notes": "Chaired by the Director of Health; licenses all health occupations under ASAC Title 31, Chapter 4.",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   },
+   {
+    "source": "source:us-as:as-31-1003"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.americansamoa.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-as:psamhcb",
+  "kind": "certifying_body",
+  "name": "Pacific Substance Abuse Mental Health Certification Board (PSAMHCB)",
+  "notes": "Regional IC&RC member board based in Saipan; American Samoa is a member jurisdiction.",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-icrc"
+   },
+   {
+    "source": "source:us-as:as-pbhcc"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.pbhcc.com"
+ }
+]
