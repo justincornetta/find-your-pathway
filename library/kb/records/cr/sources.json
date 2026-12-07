@@ -1,0 +1,124 @@
+[
+ {
+  "id": "source:cr:cmc-colegiatura",
+  "kind": "fee_schedule",
+  "name": "Colegio de Médicos y Cirujanos: monthly dues (₡21,035)",
+  "place": "place:cr",
+  "publisher": "Colegio de Médicos y Cirujanos de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://medicos.cr/web2/colegiatura/"
+ },
+ {
+  "id": "source:cr:cmc-incorporacion",
+  "kind": "agency_page",
+  "name": "Colegio de Médicos y Cirujanos: incorporation (ethics course ₡60,000; ECOM-CR exam; social service year)",
+  "place": "place:cr",
+  "publisher": "Colegio de Médicos y Cirujanos de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://medicos.cr/web2/incorporacion/"
+ },
+ {
+  "id": "source:cr:colfar-inscripcion",
+  "kind": "agency_page",
+  "name": "Colegio de Farmacéuticos: incorporation (₡139,500 plus first monthly fee ₡16,331)",
+  "place": "place:cr",
+  "publisher": "Colegio de Farmacéuticos de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.colfar.com/inscrip.html"
+ },
+ {
+  "id": "source:cr:coltras-afiliacion",
+  "kind": "agency_page",
+  "name": "COLTRAS: incorporation services (₡20,000; ethics course)",
+  "place": "place:cr",
+  "publisher": "Colegio de Trabajadores Sociales de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://trabajosocial.or.cr/servicios-de-afiliacion/"
+ },
+ {
+  "id": "source:cr:coltras-cuotas",
+  "kind": "agency_page",
+  "name": "Trabajo social in Costa Rica 2026: requirements and dues (citing COLTRAS and La Gaceta 153, Aug 14, 2026)",
+  "notes": "Dated November 19, 2026.",
+  "place": "place:cr",
+  "publisher": "TrabajoExpress",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://trabajoexpress.com/consejos/costa-rica/trabajo-social-empleo"
+ },
+ {
+  "id": "source:cr:cppcr-dues",
+  "kind": "fee_schedule",
+  "name": "CPPCR: 2026 monthly dues (₡10,275)",
+  "place": "place:cr",
+  "publisher": "Colegio de Profesionales en Psicología de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psicologiacr.com/monto-de-colegiatura-correspondiente-al-periodo-2026-y-sorteo-pago-de-anualidad/"
+ },
+ {
+  "id": "source:cr:cppcr-incorporation",
+  "kind": "agency_page",
+  "name": "CPPCR: incorporation process (₡45,000; ethics course required)",
+  "place": "place:cr",
+  "publisher": "Colegio de Profesionales en Psicología de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://portal.psicologiacr.com/ServiceRequests/Details?serviceRequestTypeId=IncorporationProcess"
+ },
+ {
+  "id": "source:cr:larepublica-plantas",
+  "kind": "agency_page",
+  "name": "La República: Wellness tourism and sacred plants in Costa Rica, the need for clear regulation",
+  "place": "place:cr",
+  "publisher": "La República",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.larepublica.net/noticia/turismo-de-bienestar-y-plantas-sagradas-en-costa-rica-la-necesidad-de-una-regulacion-clara"
+ },
+ {
+  "id": "source:cr:ley-8204",
+  "kind": "statute",
+  "name": "Ley N° 8204 sobre estupefacientes, sustancias psicotrópicas, drogas de uso no autorizado y actividades conexas",
+  "place": "place:cr",
+  "publisher": "Asamblea Legislativa de Costa Rica (via OAS CICAD)",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "http://www.cicad.oas.org/fortalecimiento_institucional/legislations/PDF/CR/ley_8204.pdf"
+ },
+ {
+  "id": "source:cr:tico-warning",
+  "kind": "agency_page",
+  "name": "Tico Times (Jan 28, 2025): Costa Rica issues health warning on ayahuasca and ibogaine use",
+  "place": "place:cr",
+  "publisher": "The Tico Times",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://ticotimes.net/2025/01/28/costa-rica-issues-health-warning-on-ayahuasca-ibogaine-use"
+ },
+ {
+  "id": "source:cr:tni-cr",
+  "kind": "agency_page",
+  "name": "TNI: Drug law reform in Costa Rica, a basic guide (personal consumption not penalized)",
+  "place": "place:cr",
+  "publisher": "Transnational Institute",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.tni.org/es/publicacion/reforma-de-la-ley-de-drogas-en-costa-rica-guia-basica"
+ }
+]

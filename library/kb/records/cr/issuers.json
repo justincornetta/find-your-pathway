@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:cr:cmc",
+  "kind": "regulator",
+  "name": "Colegio de Médicos y Cirujanos de Costa Rica",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:cmc-incorporacion"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://medicos.cr"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:cr:colfar",
+  "kind": "regulator",
+  "name": "Colegio de Farmacéuticos de Costa Rica",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:colfar-inscripcion"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.colfar.com"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:cr:coltras",
+  "kind": "regulator",
+  "name": "Colegio de Trabajadores Sociales de Costa Rica (COLTRAS)",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:coltras-afiliacion"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://trabajosocial.or.cr"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:cr:cppcr",
+  "kind": "regulator",
+  "name": "Colegio de Profesionales en Psicología de Costa Rica (CPPCR)",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:cppcr-incorporation"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://psicologiacr.com"
+ }
+]

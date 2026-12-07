@@ -102,7 +102,7 @@ Credentials whose fees no primary source publishes, after the search the build r
 
 Facts recorded on partial evidence, to confirm before the pull request. Generated from open questions ending -verify.
 
-24 open across 16 places.
+26 open across 17 places.
 
 ## ca-ab
 
@@ -128,6 +128,11 @@ Facts recorded on partial evidence, to confirm before the pull request. Generate
 
 - **Confirm the IPSSM specialty exam fee and requirements on the OIIQ site.** (credential:ca-qc:ipssm): The fee comes from a dated secondary summary of OIIQ pages.
 - **What are the Ordre des pharmaciens' permit application and internship fees for new graduates?** (credential:ca-qc:pharmacist): Only annual dues were found.
+
+## cr
+
+- **What does the CPPCR ethics and deontology course cost?** (credential:cr:psicologo): The fee is set yearly by the executive director and was not published.
+- **What does the ECOM-CR medical knowledge exam cost, and what does psychiatry specialty registration cost?** (credential:cr:medico): The college says a registration fee applies but does not publish it on the incorporation page.
 
 ## jm
 

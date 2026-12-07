@@ -1,0 +1,177 @@
+[
+ {
+  "amount": 16331,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CRC",
+  "for": "credential:cr:farmaceutico",
+  "id": "fee:cr:far-dues",
+  "name": "Monthly dues",
+  "notes": "Monthly; the first month is paid with incorporation.",
+  "per": "period",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:colfar-inscripcion"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 139500,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CRC",
+  "for": "credential:cr:farmaceutico",
+  "id": "fee:cr:far-incorporation",
+  "name": "Incorporation fee",
+  "per": "once",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:colfar-inscripcion"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 21035,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CRC",
+  "for": "credential:cr:medico",
+  "id": "fee:cr:md-dues",
+  "name": "Monthly dues",
+  "notes": "Monthly.",
+  "per": "period",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:cmc-colegiatura"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 60000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CRC",
+  "for": "credential:cr:medico",
+  "id": "fee:cr:md-ethics",
+  "name": "Ethics and deontology course",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:cmc-incorporacion"
+   }
+  ],
+  "stage": "training",
+  "type": "fee"
+ },
+ {
+  "amount": 10275,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CRC",
+  "for": "credential:cr:psicologo",
+  "id": "fee:cr:psi-dues",
+  "name": "Monthly dues (2026)",
+  "notes": "Monthly; ₡113,025 if the year is paid in advance.",
+  "per": "period",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:cppcr-dues"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 45000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CRC",
+  "for": "credential:cr:psicologo",
+  "id": "fee:cr:psi-incorporation",
+  "name": "Incorporation fee",
+  "notes": "Includes credentials; paid online.",
+  "per": "once",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:cppcr-incorporation"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 12235,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CRC",
+  "for": "credential:cr:trabajador-social",
+  "id": "fee:cr:ts-dues",
+  "name": "Monthly dues, licenciatura level",
+  "notes": "Monthly; ₡10,775 at bachelor's level; 10% off for paying the year by March.",
+  "per": "period",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:coltras-cuotas"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 60000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CRC",
+  "for": "credential:cr:trabajador-social",
+  "id": "fee:cr:ts-ethics",
+  "name": "Ethics course enrolment",
+  "notes": "La Gaceta 153 (Aug 14, 2026) lists ₡45,000; confirm before paying.",
+  "per": "once",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:coltras-afiliacion"
+   },
+   {
+    "source": "source:cr:coltras-cuotas"
+   }
+  ],
+  "stage": "training",
+  "type": "fee"
+ },
+ {
+  "amount": 20000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CRC",
+  "for": "credential:cr:trabajador-social",
+  "id": "fee:cr:ts-incorporation",
+  "name": "Incorporation fee",
+  "per": "once",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:coltras-afiliacion"
+   },
+   {
+    "source": "source:cr:coltras-cuotas"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]
