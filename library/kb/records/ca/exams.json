@@ -1,0 +1,54 @@
+[
+ {
+  "administrator": "organization:ca:cfpc",
+  "checked": "2026-12-07",
+  "id": "exam:ca:cfpc-certification",
+  "name": "CFPC Certification Examination in Family Medicine",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:cfpc-fees"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "administrator": "organization:ca:mcc",
+  "checked": "2026-12-07",
+  "id": "exam:ca:mccqe",
+  "name": "Medical Council of Canada Qualifying Examination (MCCQE, formerly Part I)",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:mcc-fees"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "administrator": "organization:ca:capa",
+  "checked": "2026-12-07",
+  "id": "exam:ca:paccc-pace",
+  "name": "PACCC Physician Assistant Entry to Practice Certification Examination (PACE)",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:paccc-exam"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "administrator": "organization:ca:pebc",
+  "checked": "2026-12-07",
+  "id": "exam:ca:pebc-qualifying",
+  "name": "PEBC Pharmacist Qualifying Examination (Part I MCQ and Part II OSCE)",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:pebc-fees"
+   }
+  ],
+  "type": "exam"
+ }
+]

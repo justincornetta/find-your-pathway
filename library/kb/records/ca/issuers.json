@@ -1,0 +1,80 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:ca:caccf",
+  "kind": "certifying_body",
+  "name": "Canadian Addiction Counsellors Certification Federation (CACCF)",
+  "notes": "National certifying body for addiction counsellors and peer support specialists; an IC&RC member board.",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:caccf-certs"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://caccf.ca"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:ca:ccpa",
+  "kind": "certifying_body",
+  "name": "Canadian Counselling and Psychotherapy Association (CCPA)",
+  "notes": "National association that grants the Canadian Certified Counsellor designation to its members.",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:ccpa-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ccpa-accp.ca"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:ca:health-canada",
+  "kind": "agency",
+  "name": "Health Canada",
+  "notes": "Administers the Controlled Drugs and Substances Act and its regulations, the Special Access Program and section 56 exemptions. Professional licensing is provincial.",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:cdsa"
+   },
+   {
+    "source": "source:ca:csr"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.canada.ca/en/health-canada.html"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:ca:paccc",
+  "kind": "certifying_body",
+  "name": "Physician Assistant Certification Council of Canada (PACCC)",
+  "notes": "Independent council of CAPA that runs the PA certification exam.",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:paccc-exam"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://capa-acam.ca/paccc/"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:ca:psc",
+  "kind": "certifying_body",
+  "name": "Peer Support Canada",
+  "notes": "Certifies peer supporters and family peer supporters against national standards of practice; recognized in every province and territory.",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:psc-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://peersupportcanada.ca"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "about": [
+   "credential:ca:ccac",
+   "credential:ca:ccpss"
+  ],
+  "askOf": "issuer:ca:caccf",
+  "checked": "2026-12-07",
+  "id": "question:ca:caccf-fees",
+  "name": "What do CACCF's CCAC and CCPSS certifications cost to apply for, sit the exam and renew?",
+  "notes": "CACCF says certification and membership are combined into one annual fee and that the CCAC exam and study guide cost extra, but publishes amounts only for its gambling credentials.",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:caccf-certs"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca:ccpa-pa"
+  ],
+  "askOf": "issuer:ca:paccc",
+  "checked": "2026-12-07",
+  "id": "question:ca:paccc-fees",
+  "name": "What does the PACCC PA certification exam cost, on top of CAPA membership?",
+  "notes": "CAPA posts membership fees but not the exam fee.",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:paccc-exam"
+   },
+   {
+    "source": "source:ca:capa-membership"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

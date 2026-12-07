@@ -1,0 +1,131 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "CDSA s. 56(1) exemption to the Province of British Columbia",
+  "effective": "2023-01-31",
+  "expires": "2026-01-31",
+  "id": "rule:ca:bc-decriminalization",
+  "kind": "policy",
+  "name": "British Columbia decriminalization exemption (personal possession)",
+  "place": "place:ca",
+  "psychedelic": false,
+  "sources": [
+   {
+    "source": "source:ca:bc-decrim"
+   },
+   {
+    "source": "source:ca:bc-decrim-report"
+   }
+  ],
+  "status": "expired",
+  "substances": [
+   "mdma",
+   "ketamine"
+  ],
+  "summary": "A three-year pilot that removed criminal penalties for adults possessing up to 2.5 grams in total of opioids, cocaine, methamphetamine and MDMA in British Columbia. B.C. did not seek renewal and it expired on January 31, 2026; possession is again an offence anywhere without a specific exemption. Psilocybin was never covered.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "S.C. 1996, c. 19",
+  "id": "rule:ca:cdsa",
+  "kind": "statute",
+  "name": "Controlled Drugs and Substances Act",
+  "place": "place:ca",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:ca:cdsa"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "dmt",
+   "mescaline",
+   "mdma",
+   "ketamine"
+  ],
+  "summary": "Canada's federal drug law. Psilocybin, psilocin, LSD, DMT and mescaline are in Schedule III (peyote itself is excluded); MDMA and ketamine are in Schedule I. Possessing a Schedule III substance without authorization is punishable by up to three years on indictment, or on summary conviction a fine of up to $1,000 or six months for a first offence; for Schedule I the indictable maximum is seven years. Section 56 lets the Minister of Health grant exemptions.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "SOR/2025-242",
+  "effective": "2026-10-01",
+  "id": "rule:ca:csr-2026",
+  "kind": "regulation",
+  "name": "Controlled Substances Regulations",
+  "place": "place:ca",
+  "psychedelic": true,
+  "replaces": "rule:ca:psilocybin-mdma-class-exemption",
+  "sources": [
+   {
+    "source": "source:ca:csr"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "dmt",
+   "mescaline",
+   "mdma",
+   "ketamine"
+  ],
+  "summary": "In force October 1, 2026. Consolidates the Narcotic Control Regulations, the Benzodiazepines and Other Targeted Substances Regulations, Parts G and J of the Food and Drug Regulations and the New Classes of Practitioners Regulations, and folds six class exemptions into one set of rules. Psilocybin, psilocin, LSD and other psychedelics are restricted drugs (Schedule 4); among those who may possess a restricted drug is a practitioner named in a Special Access Program letter of authorization.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "CDSA s. 56(1) class exemption (2022)",
+  "effective": "2022-01-05",
+  "expires": "2026-09-30",
+  "id": "rule:ca:psilocybin-mdma-class-exemption",
+  "kind": "policy",
+  "name": "Section 56(1) class exemption for psilocybin and MDMA under a Special Access Program authorization",
+  "place": "place:ca",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:ca:class-exemption"
+   },
+   {
+    "source": "source:ca:csr"
+   }
+  ],
+  "status": "expired",
+  "substances": [
+   "psilocybin",
+   "mdma"
+  ],
+  "summary": "Let practitioners, their agents, pharmacists, hospitals and licensed dealers possess, sell, prescribe and administer psilocybin or MDMA for an authorized Special Access Program patient. Its activities were folded into the Controlled Substances Regulations when they took effect on October 1, 2026.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "Food and Drug Regulations, s. C.08.010 (restored Jan 5, 2022)",
+  "effective": "2022-01-05",
+  "id": "rule:ca:sap-restricted-drugs",
+  "kind": "regulation",
+  "name": "Special Access Program access to restricted drugs",
+  "place": "place:ca",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:ca:sap-psychedelic-notice"
+   },
+   {
+    "source": "source:ca:csr"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma"
+  ],
+  "summary": "Since January 2022, a practitioner can ask Health Canada's Special Access Program for a restricted drug such as psilocybin or MDMA for a patient with a serious or life-threatening condition when other treatments have failed, are unsuitable or are unavailable. Each request is decided case by case and results in a letter of authorization naming the practitioner.",
+  "type": "rule"
+ }
+]
