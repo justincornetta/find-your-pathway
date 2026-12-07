@@ -1,0 +1,112 @@
+[
+ {
+  "id": "source:es:codem-eir",
+  "kind": "exam_bulletin",
+  "name": "College of Nursing of Madrid: EIR 2026 specialist training places (exam fee 23.33 euros)",
+  "place": "place:es",
+  "publisher": "Colegio Oficial de Enfermería de Madrid",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.codem.es/actualidad/eir-2026-sanidad-oferta-258-plazas-formacion-sanitaria-especializada-en-comunidad-madrid"
+ },
+ {
+  "id": "source:es:codem-ingreso",
+  "kind": "fee_schedule",
+  "name": "Official College of Nursing of Madrid: new members (18.19 euros a month; entry fee waived)",
+  "place": "place:es",
+  "publisher": "Colegio Oficial de Enfermería de Madrid",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.codem.es/ingeso"
+ },
+ {
+  "id": "source:es:cofm-cuotas",
+  "kind": "fee_schedule",
+  "name": "Official College of Pharmacists of Madrid: 2026 dues",
+  "place": "place:es",
+  "publisher": "Colegio Oficial de Farmacéuticos de Madrid",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cofm.es/resources/doc/portal/2026/01/09/cuotas-colegiales.pdf"
+ },
+ {
+  "id": "source:es:copm-cuotas",
+  "kind": "fee_schedule",
+  "name": "Official College of Psychology of Madrid: fees (July 2026 to June 2027)",
+  "place": "place:es",
+  "publisher": "Colegio Oficial de la Psicología de Madrid",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://web.copmadrid.org/colegiacion-y-tramites/alta/cuotas"
+ },
+ {
+  "id": "source:es:cts-madrid",
+  "kind": "fee_schedule",
+  "name": "Official College of Social Work of Madrid: join (40 euros plus 65 a semester)",
+  "place": "place:es",
+  "publisher": "Colegio Oficial de Trabajo Social de Madrid",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.comtrabajosocial.com/profesionales-y-futuras-profesionales/colegiate/"
+ },
+ {
+  "id": "source:es:hongos-ley",
+  "kind": "agency_page",
+  "name": "Hallucinogenic mushrooms and the law in Spain (Royal Decree 2829/1977, List I; texts reviewed Oct 10, 2026)",
+  "place": "place:es",
+  "publisher": "hongosmagicos.es",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://hongosmagicos.es/ley"
+ },
+ {
+  "id": "source:es:icomem-cuotas",
+  "kind": "agency_page",
+  "name": "Official College of Physicians of Madrid: membership dues",
+  "place": "place:es",
+  "publisher": "Ilustre Colegio Oficial de Médicos de Madrid",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.icomem.es/seccion/acceso-profesion-medica-y-ejercicio/cuotas-colegiacion"
+ },
+ {
+  "id": "source:es:lo-4-2015",
+  "kind": "statute",
+  "name": "Organic Law 4/2015 on public safety, arts. 36.16 and 39 (consolidated)",
+  "place": "place:es",
+  "publisher": "Boletín Oficial del Estado",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442"
+ },
+ {
+  "id": "source:es:pnsd-delitos",
+  "kind": "agency_page",
+  "name": "National Plan on Drugs: drug offences and penalties in Spain",
+  "place": "place:es",
+  "publisher": "Ministerio de Sanidad",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://pnsd.sanidad.gob.es/ciudadanos/legislacion/delitos/home.htm"
+ },
+ {
+  "id": "source:es:psicologia-colegiarse",
+  "kind": "agency_page",
+  "name": "Registering as a psychologist in Spain: requirements (general health psychologist master's)",
+  "place": "place:es",
+  "publisher": "psicologiasanitaria.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://psicologiasanitaria.eu/colegiarse-psicologo-espana-requisitos-precio/"
+ }
+]

@@ -1,0 +1,131 @@
+[
+ {
+  "amount": 1000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CHF",
+  "for": "credential:ch:physician",
+  "id": "fee:ch:md-bab",
+  "name": "Cantonal practice licence (Zurich)",
+  "notes": "Licences are cantonal; Zurich's fees are shown. A valid licence from another canton is recognised free of charge.",
+  "per": "once",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:zh-bab"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CHF",
+  "for": "credential:ch:physician",
+  "id": "fee:ch:md-bab-renewal",
+  "name": "Licence renewal after ten years (Zurich)",
+  "per": "period",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:zh-bab"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 1000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CHF",
+  "for": "credential:ch:pharmacist",
+  "id": "fee:ch:pharm-bab",
+  "name": "Licence for independent practice (Zurich)",
+  "notes": "Licences are cantonal; Zurich's fees are shown. A valid licence from another canton is recognised free of charge.",
+  "per": "once",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:zh-pharmacist"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CHF",
+  "for": "credential:ch:pharmacist",
+  "id": "fee:ch:pharm-renewal",
+  "name": "Renewal after ten years (Zurich)",
+  "per": "period",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:zh-pharmacist"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 1000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CHF",
+  "for": "credential:ch:psychotherapist",
+  "id": "fee:ch:pt-bab",
+  "name": "Cantonal practice licence (Zurich)",
+  "notes": "Licences are cantonal; Zurich's fees are shown. A valid licence from another canton is recognised free of charge.",
+  "per": "once",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:zh-bab"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CHF",
+  "for": "credential:ch:psychotherapist",
+  "id": "fee:ch:pt-bab-renewal",
+  "name": "Licence renewal after ten years (Zurich)",
+  "per": "period",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:zh-bab"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CHF",
+  "for": "credential:ch:psychotherapist",
+  "id": "fee:ch:pt-title",
+  "name": "Federal title and PsyReg entry",
+  "per": "once",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:bag-psyg-faq"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

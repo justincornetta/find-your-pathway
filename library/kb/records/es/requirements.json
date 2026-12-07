@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:es:eir",
+  "kind": "exam",
+  "name": "Pass the EIR exam and complete the two-year mental health nursing residency",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:codem-eir"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:es:mpgs",
+  "kind": "degree",
+  "name": "Master's in General Health Psychology",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:psicologia-colegiarse"
+   }
+  ],
+  "summary": "Required for health care practice.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:es:psych-degree",
+  "kind": "degree",
+  "name": "Bachelor's degree in psychology",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:copm-cuotas"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:es:social-work-degree",
+  "kind": "degree",
+  "name": "Bachelor's degree in social work",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:cts-madrid"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

@@ -1,0 +1,131 @@
+[
+ {
+  "amount": 665,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:ie:doctor",
+  "id": "fee:ie:md-retention",
+  "name": "Annual retention (more than three years on the register, 2026)",
+  "notes": "560 for the newly qualified; rises to 732 in 2027; 50 late fee.",
+  "per": "year",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:medical-council-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 491,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:ie:pharmacist",
+  "id": "fee:ie:pharm-continued",
+  "name": "Continued registration (from May 2026)",
+  "notes": "515 from May 2027.",
+  "per": "year",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:psi-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 698,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:ie:pharmacist",
+  "id": "fee:ie:pharm-first",
+  "name": "First registration (from May 2026)",
+  "notes": "732 from May 2027.",
+  "per": "once",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:psi-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:ie:ranp-mental-health",
+  "id": "fee:ie:ranp-registration",
+  "name": "Advanced practitioner registration",
+  "per": "once",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:nmbi-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:ie:ranp-mental-health",
+  "id": "fee:ie:ranp-retention",
+  "name": "Annual retention",
+  "per": "year",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:nmbi-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:ie:social-worker",
+  "id": "fee:ie:sw-application",
+  "name": "Application fee (covers the rest of the registration year)",
+  "per": "once",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:coru-renewals"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:ie:social-worker",
+  "id": "fee:ie:sw-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:coru-renewals"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

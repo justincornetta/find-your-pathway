@@ -1,0 +1,121 @@
+[
+ {
+  "about": [
+   "issuer:ch:cantons"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ch:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Switzerland?",
+  "notes": "None found.",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:zh-bab"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ch:cantons"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ch:counselor-credential",
+  "name": "Is there a licence for counsellors in Switzerland?",
+  "notes": "No; psychotherapy is reserved to recognised psychological psychotherapists and physicians.",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:psyg"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ch:cantons"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ch:mft-credential",
+  "name": "Is there a licence for family therapists in Switzerland?",
+  "notes": "Systemic therapy is a psychotherapy orientation.",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:psyg"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ch:cantons"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ch:np-credential",
+  "name": "Does Switzerland license nurse practitioners?",
+  "notes": "Not federally; some cantons, such as Vaud, recognise specialised nurse practitioners.",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:zh-bab"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ch:cantons"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ch:pa-credential",
+  "name": "Does Switzerland have physician assistants?",
+  "notes": "No regulated role.",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:zh-bab"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ch:cantons"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ch:peer-credential",
+  "name": "Is there a credential for peer workers in Switzerland?",
+  "notes": "Peer workers train through EX-IN Switzerland courses; there is no licence.",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:zh-bab"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ch:cantons"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ch:social-work-credential",
+  "name": "Is there a licence for social workers in Switzerland?",
+  "notes": "No health-profession licence.",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:zh-bab"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

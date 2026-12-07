@@ -1,0 +1,134 @@
+[
+ {
+  "id": "source:ie:coru-cp-open",
+  "kind": "agency_page",
+  "name": "CORU: opening of the counsellors and psychotherapists registers",
+  "place": "place:ie",
+  "publisher": "CORU",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.coru.ie/health-and-social-care-professionals/guidance/faqs/faq-b-opening-of-the-registers/"
+ },
+ {
+  "id": "source:ie:coru-psy-fee",
+  "kind": "agency_page",
+  "name": "CORU Psychologists Registration Board: registration process (annual fee 100 euros per register)",
+  "place": "place:ie",
+  "publisher": "CORU",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.coru.ie/about-us/registration-boards/psychologists-registration-board/faqs/faq-e-introduction-to-the-registration-process/"
+ },
+ {
+  "id": "source:ie:coru-psy-open",
+  "kind": "agency_page",
+  "name": "CORU Psychologists Registration Board: opening of registers (expected 2027)",
+  "place": "place:ie",
+  "publisher": "CORU",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.coru.ie/about-us/registration-boards/psychologists-registration-board/faqs/opening-of-registers/"
+ },
+ {
+  "id": "source:ie:coru-renewals",
+  "kind": "fee_schedule",
+  "name": "CORU: registration renewals FAQ (application and annual fee 100 euros)",
+  "place": "place:ie",
+  "publisher": "CORU",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.coru.ie/health-and-social-care-professionals/registration/registration-faqs/registration-renewals-faqs/"
+ },
+ {
+  "id": "source:ie:garda-hrs",
+  "kind": "handbook",
+  "name": "An Garda Síochána: Health Referral Scheme pilot policy (effective Aug 31, 2026)",
+  "place": "place:ie",
+  "publisher": "An Garda Síochána",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.garda.ie/en/about-us/publications/policy-documents/policy-health-referral-scheme.pdf"
+ },
+ {
+  "id": "source:ie:mda-1977",
+  "kind": "statute",
+  "name": "Misuse of Drugs Act 1977, revised to July 29, 2026 (s. 3 possession)",
+  "place": "place:ie",
+  "publisher": "Law Reform Commission",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://revisedacts.lawreform.ie/eli/1977/act/12/revised/en/html"
+ },
+ {
+  "id": "source:ie:medical-council-fees",
+  "kind": "fee_schedule",
+  "name": "Medical Council: fees (2026 retention 665 euros)",
+  "place": "place:ie",
+  "publisher": "Medical Council",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.medicalcouncil.ie/registration-applications/fees/"
+ },
+ {
+  "id": "source:ie:nmbi-fees",
+  "kind": "fee_schedule",
+  "name": "NMBI: registration fees (annual retention 100 euros; advanced practitioner registration 150 euros)",
+  "place": "place:ie",
+  "publisher": "Nursing and Midwifery Board of Ireland",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nmbi.ie/registration/registration-fees"
+ },
+ {
+  "id": "source:ie:oireachtas-pq",
+  "kind": "meeting_record",
+  "name": "Dáil written answer, Sept 29, 2026: opening of the counsellor and psychotherapist registers",
+  "place": "place:ie",
+  "publisher": "Houses of the Oireachtas",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.oireachtas.ie/en/debates/question/2026-09-29/894/"
+ },
+ {
+  "id": "source:ie:psi-fees",
+  "kind": "fee_schedule",
+  "name": "Pharmaceutical Society of Ireland: registration fees (from May 1, 2026)",
+  "place": "place:ie",
+  "publisher": "Pharmaceutical Society of Ireland",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.psi.ie/registration/registration-fees"
+ },
+ {
+  "id": "source:ie:si-53-2006",
+  "kind": "regulation",
+  "name": "S.I. 53/2006: magic mushrooms added to Schedule 1 of the Misuse of Drugs Regulations",
+  "place": "place:ie",
+  "publisher": "electronic Irish Statute Book",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.irishstatutebook.ie/eli/2006/si/53/made/en"
+ },
+ {
+  "id": "source:ie:si-55-2006",
+  "kind": "regulation",
+  "name": "S.I. 55/2006: fungus containing psilocin declared a controlled drug",
+  "place": "place:ie",
+  "publisher": "electronic Irish Statute Book",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.irishstatutebook.ie/eli/2006/si/55/made/en/print"
+ }
+]

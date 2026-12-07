@@ -1,0 +1,101 @@
+[
+ {
+  "id": "source:cz:act-270-2025-s39",
+  "kind": "statute",
+  "name": "Act 270/2025 amending the Addictive Substances Act, s. 39 (misdemeanours)",
+  "place": "place:cz",
+  "publisher": "penize.cz (consolidating the Collection of Laws)",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://zakony.penize.cz/zakon-c-270-2025-sb-kterym-se-meni-zakon-c-40-2009-sb-trestni-zakonik-ve-zneni-pozdejsich-predpisu-zakon-c-141-1961-sb-o-trestnim-rizeni-soudnim-trest/10"
+ },
+ {
+  "id": "source:cz:act-270-2025-tz",
+  "kind": "statute",
+  "name": "Act 270/2025 amending the Criminal Code, ss. 284 and 285 (in force Jan 1, 2026)",
+  "place": "place:cz",
+  "publisher": "Usucapio (consolidating the Collection of Laws)",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://zakony.usucapio.com/2025/270/cast_1-cl_1-bod_88"
+ },
+ {
+  "id": "source:cz:clk-dues",
+  "kind": "fee_schedule",
+  "name": "Czech Medical Chamber: membership dues (2026 and 2027) and registration fee",
+  "place": "place:cz",
+  "publisher": "Česká lékařská komora",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.lkcr.cz/clenske-prispevky-2"
+ },
+ {
+  "id": "source:cz:clnk-join",
+  "kind": "agency_page",
+  "name": "Czech Chamber of Pharmacists: instructions for applicants (registration fee 200 CZK)",
+  "place": "place:cz",
+  "publisher": "Česká lékárnická komora",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://lekarnici.cz/pokyny-a-informace-pro-uchazece-o-zapis-do-seznamu-clenu-ceske-lekarnicke-komory/"
+ },
+ {
+  "id": "source:cz:fees-act-item7",
+  "kind": "statute",
+  "name": "Administrative Fees Act 634/2004, item 7 (certificate to practise without supervision, 100 CZK)",
+  "place": "place:cz",
+  "publisher": "Collection of Laws (via Ministry of Agriculture portal)",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://mze.gov.cz/public/portal/mze/legislativa/vap58613-9991"
+ },
+ {
+  "id": "source:cz:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country: Czechia (checked Oct 14, 2026)",
+  "place": "place:cz",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:cz:nv-552-2025",
+  "kind": "regulation",
+  "name": "Government Regulation 552/2025 on prescribing and using psilocybin for therapy (in force Jan 1, 2026)",
+  "place": "place:cz",
+  "publisher": "Collection of Laws (via Zákony pro lidi)",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.zakonyprolidi.cz/cs/2025-552"
+ },
+ {
+  "id": "source:cz:nv-552-2025-en",
+  "kind": "regulation",
+  "name": "Regulation 552/2025, English text notified to the European Commission (TRIS 27453)",
+  "place": "place:cz",
+  "publisher": "European Commission TRIS",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://technical-regulation-information-system.ec.europa.eu/da/notification/27453/text/F/EN"
+ },
+ {
+  "id": "source:cz:psilocybin-guideline",
+  "kind": "standard_doc",
+  "name": "Czech Psychiatric Society: 2026 psychiatric care guidelines, psilocybin treatment",
+  "place": "place:cz",
+  "publisher": "Psychiatrická společnost ČLS JEP",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://postupy-pece.psychiatrie.cz/lecba/lecba-psilocybinem"
+ }
+]

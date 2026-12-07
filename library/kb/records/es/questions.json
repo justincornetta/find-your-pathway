@@ -1,0 +1,105 @@
+[
+ {
+  "about": [
+   "issuer:es:cop"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:es:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Spain?",
+  "notes": "None found.",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:pnsd-delitos"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:es:cop"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:es:counselor-credential",
+  "name": "Is there a licence for counsellors in Spain?",
+  "notes": "No; health care psychotherapy is reserved to general health psychologists, clinical psychologists and psychiatrists.",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:psicologia-colegiarse"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:es:cop"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:es:mft-credential",
+  "name": "Is there a licence for family therapists in Spain?",
+  "notes": "None; association accreditation only.",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:psicologia-colegiarse"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:es:medicos"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:es:pa-credential",
+  "name": "Does Spain have physician assistants?",
+  "notes": "No.",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:icomem-cuotas"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:es:cop"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:es:peer-credential",
+  "name": "Is there a credential for peer support workers in Spain?",
+  "notes": "None found.",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:pnsd-delitos"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:es:psiquiatra"
+  ],
+  "askOf": "issuer:es:medicos",
+  "checked": "2026-12-07",
+  "id": "question:es:psiquiatra-fees",
+  "name": "What does the Physician specialist in psychiatry with college membership cost to apply for and renew?",
+  "notes": "The Madrid college publishes its dues as a downloadable table that was not readable; a voluntary 25-euro quarterly foundation fee is separate.",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:icomem-cuotas"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

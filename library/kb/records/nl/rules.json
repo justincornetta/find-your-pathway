@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Opiumwet, Lists I and II; Decree of Nov 17, 2008",
+  "id": "rule:nl:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:nl",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:nl:trimbos-psychedelics"
+   },
+   {
+    "source": "source:nl:stb-2008-486"
+   },
+   {
+    "source": "source:nl:kst-24077-557"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Mostly illegal, with one notable gap. Psilocybin, psilocin, LSD and MDMA are on List I of the Opium Act, and psilocybin mushrooms have been on List II since December 2008. Psilocybin truffles (sclerotia) are not mushrooms and remain legal to buy and use. In June 2025 the cabinet kept MDMA on List I but backed research toward MDMA therapy for PTSD; outside clinical trials with an Opium Act exemption, therapists may not use MDMA.",
+  "type": "rule"
+ }
+]

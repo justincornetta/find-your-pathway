@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:fr:deass",
+  "kind": "degree",
+  "name": "State diploma in social work (DEASS), three years",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:ars-paca-rpps"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:fr:ipa-diploma",
+  "kind": "degree",
+  "name": "Two-year state diploma in advanced practice nursing, psychiatry and mental health",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:decret-2019-836"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:fr:psych-licence-master",
+  "kind": "degree",
+  "name": "Bachelor's and master's in psychology with a placement",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:ars-na-psy"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:fr:psychopathology-training",
+  "kind": "training_program",
+  "name": "400 hours of clinical psychopathology training and a placement",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:paps-psychotherapeute"
+   }
+  ],
+  "summary": "At an approved institution; open only to physicians and holders of a master's in psychology or psychoanalysis.",
+  "type": "requirement"
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "German name of the FOPH.",
+  "id": "term:ch:bag",
+  "name": "BAG",
+  "place": "place:ch",
+  "refs": [
+   "issuer:ch:foph"
+  ],
+  "sources": [
+   {
+    "source": "source:ch:bag-limited-use"
+   }
+  ],
+  "stands": "Bundesamt für Gesundheit (Federal Office of Public Health)",
+  "type": "term",
+  "url": "https://www.bag.admin.ch"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Swiss federal drug law.",
+  "id": "term:ch:betmg",
+  "name": "BetmG",
+  "place": "place:ch",
+  "refs": [
+   "rule:ch:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:ch:betmg"
+   }
+  ],
+  "stands": "Betäubungsmittelgesetz (Federal Narcotics Act)",
+  "type": "term",
+  "url": "https://www.fedlex.admin.ch"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for the Swiss franc.",
+  "id": "term:ch:chf",
+  "name": "CHF",
+  "place": "place:ch",
+  "refs": [
+   "credential:ch:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:ch:zh-bab"
+   }
+  ],
+  "stands": "Swiss francs",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Part of the EX-IN name.",
+  "id": "term:ch:ex",
+  "name": "EX",
+  "place": "place:ch",
+  "refs": [
+   "question:ch:peer-credential"
+  ],
+  "sources": [
+   {
+    "source": "source:ch:zh-bab"
+   }
+  ],
+  "stands": "Experienced (as in EX-IN)",
+  "type": "term",
+  "url": "https://www.ex-in.ch"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Peer support training model.",
+  "id": "term:ch:ex-in",
+  "name": "EX-IN",
+  "place": "place:ch",
+  "refs": [
+   "question:ch:peer-credential"
+  ],
+  "sources": [
+   {
+    "source": "source:ch:zh-bab"
+   }
+  ],
+  "stands": "Experienced Involvement",
+  "type": "term",
+  "url": "https://www.ex-in.ch"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Swiss federal health agency.",
+  "id": "term:ch:foph",
+  "name": "FOPH",
+  "place": "place:ch",
+  "refs": [
+   "issuer:ch:foph"
+  ],
+  "sources": [
+   {
+    "source": "source:ch:bag-limited-use"
+   }
+  ],
+  "stands": "Federal Office of Public Health",
+  "type": "term",
+  "url": "https://www.bag.admin.ch"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Swiss law on psychology professions.",
+  "id": "term:ch:psyg",
+  "name": "PsyG",
+  "place": "place:ch",
+  "refs": [
+   "credential:ch:psychotherapist"
+  ],
+  "sources": [
+   {
+    "source": "source:ch:psyg"
+   }
+  ],
+  "stands": "Psychologieberufegesetz (Psychology Professions Act)",
+  "type": "term",
+  "url": "https://www.fedlex.admin.ch"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Federal register of titled psychologists.",
+  "id": "term:ch:psyreg",
+  "name": "PsyReg",
+  "place": "place:ch",
+  "refs": [
+   "credential:ch:psychotherapist"
+  ],
+  "sources": [
+   {
+    "source": "source:ch:psyg"
+   }
+  ],
+  "stands": "Psychologieberuferegister (Psychology Professions Register)",
+  "type": "term",
+  "url": "https://www.psyreg.admin.ch"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A common indication for MDMA authorisations.",
+  "id": "term:ch:ptsd",
+  "name": "PTSD",
+  "place": "place:ch",
+  "refs": [
+   "rule:ch:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:ch:betmg"
+   }
+  ],
+  "stands": "Post-traumatic stress disorder",
+  "type": "term",
+  "url": "https://www.bag.admin.ch"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Citation prefix for Swiss federal law.",
+  "id": "term:ch:sr",
+  "name": "SR",
+  "place": "place:ch",
+  "refs": [
+   "rule:ch:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:ch:betmg"
+   }
+  ],
+  "stands": "Systematische Rechtssammlung (Classified Compilation of Federal Law)",
+  "type": "term",
+  "url": "https://www.fedlex.admin.ch"
+ }
+]

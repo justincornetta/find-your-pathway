@@ -1,0 +1,48 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:cz:clk",
+  "kind": "regulator",
+  "name": "Czech Medical Chamber",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:clk-dues"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.lkcr.cz"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:cz:clnk",
+  "kind": "regulator",
+  "name": "Czech Chamber of Pharmacists",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:clnk-join"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://lekarnici.cz"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:cz:mzcr",
+  "kind": "ministry",
+  "name": "Ministry of Health",
+  "notes": "Issues certificates to practise health professions without supervision, including clinical psychology, and psilocybin handling permits.",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:fees-act-item7"
+   },
+   {
+    "source": "source:cz:nv-552-2025"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mzd.gov.cz"
+ }
+]

@@ -1,0 +1,200 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Former departmental register replaced by the RPPS.",
+  "id": "term:fr:adeli",
+  "name": "ADELI",
+  "place": "place:fr",
+  "refs": [
+   "issuer:fr:ars"
+  ],
+  "sources": [
+   {
+    "source": "source:fr:ars-paca-rpps"
+   }
+  ],
+  "stands": "Automatisation des listes",
+  "type": "term",
+  "url": "https://esante.gouv.fr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regional arm of the French health ministry.",
+  "id": "term:fr:ars",
+  "name": "ARS",
+  "place": "place:fr",
+  "refs": [
+   "issuer:fr:ars"
+  ],
+  "sources": [
+   {
+    "source": "source:fr:ars-paca-rpps"
+   }
+  ],
+  "stands": "Agence régionale de santé (regional health agency)",
+  "type": "term",
+  "url": "https://www.ars.sante.fr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "National council of the physicians' order.",
+  "id": "term:fr:cnom",
+  "name": "CNOM",
+  "place": "place:fr",
+  "refs": [
+   "issuer:fr:cnom"
+  ],
+  "sources": [
+   {
+    "source": "source:fr:cnom-2026"
+   }
+  ],
+  "stands": "Conseil national de l'Ordre des médecins",
+  "type": "term",
+  "url": "https://www.conseil-national.medecin.fr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "National council of the pharmacists' order.",
+  "id": "term:fr:cnop",
+  "name": "CNOP",
+  "place": "place:fr",
+  "refs": [
+   "issuer:fr:cnop"
+  ],
+  "sources": [
+   {
+    "source": "source:fr:cnop-budget"
+   }
+  ],
+  "stands": "Conseil national de l'Ordre des pharmaciens",
+  "type": "term",
+  "url": "https://www.ordre.pharmacien.fr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "French state diploma in social work.",
+  "id": "term:fr:deass",
+  "name": "DEASS",
+  "place": "place:fr",
+  "refs": [
+   "credential:fr:assistant-service-social"
+  ],
+  "sources": [
+   {
+    "source": "source:fr:ars-paca-rpps"
+   }
+  ],
+  "stands": "Diplôme d'État d'assistant de service social",
+  "type": "term",
+  "url": "https://www.paca.ars.sante.fr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "French specialist medical residency diploma.",
+  "id": "term:fr:des",
+  "name": "DES",
+  "place": "place:fr",
+  "refs": [
+   "credential:fr:medecin-psychiatre"
+  ],
+  "sources": [
+   {
+    "source": "source:fr:cnom-2026"
+   }
+  ],
+  "stands": "Diplôme d'études spécialisées",
+  "type": "term",
+  "url": "https://www.conseil-national.medecin.fr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "French advanced practice nursing role.",
+  "id": "term:fr:ipa",
+  "name": "IPA",
+  "place": "place:fr",
+  "refs": [
+   "credential:fr:ipa-psy"
+  ],
+  "sources": [
+   {
+    "source": "source:fr:decret-2019-836"
+   }
+  ],
+  "stands": "Infirmier en pratique avancée (advanced practice nurse)",
+  "type": "term",
+  "url": "https://www.paps.sante.fr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "French nurses' order.",
+  "id": "term:fr:oni",
+  "name": "ONI",
+  "place": "place:fr",
+  "refs": [
+   "issuer:fr:oni"
+  ],
+  "sources": [
+   {
+    "source": "source:fr:oni-dues"
+   }
+  ],
+  "stands": "Ordre national des infirmiers",
+  "type": "term",
+  "url": "https://www.ordre-infirmiers.fr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "French region.",
+  "id": "term:fr:paca",
+  "name": "PACA",
+  "place": "place:fr",
+  "refs": [
+   "issuer:fr:ars"
+  ],
+  "sources": [
+   {
+    "source": "source:fr:ars-paca-rpps"
+   }
+  ],
+  "stands": "Provence-Alpes-Côte d'Azur",
+  "type": "term",
+  "url": "https://www.paca.ars.sante.fr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Government portal for health professionals.",
+  "id": "term:fr:paps",
+  "name": "PAPS",
+  "place": "place:fr",
+  "refs": [
+   "credential:fr:ipa-psy"
+  ],
+  "sources": [
+   {
+    "source": "source:fr:decret-2019-836"
+   }
+  ],
+  "stands": "Portail d'accompagnement des professionnels de santé",
+  "type": "term",
+  "url": "https://www.paps.sante.fr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "National directory of health professionals.",
+  "id": "term:fr:rpps",
+  "name": "RPPS",
+  "place": "place:fr",
+  "refs": [
+   "issuer:fr:ars"
+  ],
+  "sources": [
+   {
+    "source": "source:fr:ars-paca-rpps"
+   }
+  ],
+  "stands": "Répertoire partagé des professionnels de santé",
+  "type": "term",
+  "url": "https://esante.gouv.fr"
+ }
+]

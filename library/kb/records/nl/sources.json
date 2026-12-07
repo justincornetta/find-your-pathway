@@ -1,0 +1,134 @@
+[
+ {
+  "id": "source:nl:big-fees",
+  "kind": "fee_schedule",
+  "name": "BIG register: processing time and costs (85 euros; 124.46 from Jan 1, 2027)",
+  "place": "place:nl",
+  "publisher": "Ministry of Health, Welfare and Sport",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bigregister.nl/registratie/nederlands-diploma-registreren/doorlooptijd-en-kosten"
+ },
+ {
+  "id": "source:nl:big-pa",
+  "kind": "agency_page",
+  "name": "BIG register: physician assistants in the BIG register from Sept 1, 2018",
+  "place": "place:nl",
+  "publisher": "Ministry of Health, Welfare and Sport",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bigregister.nl/actueel/nieuws/2018/05/09/physician-assistants"
+ },
+ {
+  "id": "source:nl:big-tariff-2027",
+  "kind": "regulation",
+  "name": "Staatscourant 2026, 36523: new BIG register tariffs from Jan 1, 2027",
+  "place": "place:nl",
+  "publisher": "Ministry of Health, Welfare and Sport",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-36523.html"
+ },
+ {
+  "id": "source:nl:ggzvs-registration",
+  "kind": "agency_page",
+  "name": "GGZ-VS training institute: registration as mental health nurse specialist (RSV fee 200 euros excl. VAT)",
+  "place": "place:nl",
+  "publisher": "Opleidingsinstelling GGZ Verpleegkundig Specialist",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ggzvs.nl/ons-beroep/sprekerspool/registratie/"
+ },
+ {
+  "id": "source:nl:kst-24077-557",
+  "kind": "register_notice",
+  "name": "Cabinet response to the State Commission on MDMA (Kamerstuk 24077 no. 557, June 17, 2025)",
+  "place": "place:nl",
+  "publisher": "Tweede Kamer der Staten-Generaal",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://zoek.officielebekendmakingen.nl/kst-24077-557.pdf"
+ },
+ {
+  "id": "source:nl:nip-europsy",
+  "kind": "fee_schedule",
+  "name": "NIP: EuroPsy costs (169 euros for members, 250 for non-members, excl. VAT)",
+  "place": "place:nl",
+  "publisher": "Nederlands Instituut van Psychologen",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nip.nl/overige-registraties/europsy/kosten/"
+ },
+ {
+  "id": "source:nl:registerplein-2026",
+  "kind": "fee_schedule",
+  "name": "Registerplein: tariffs from Jan 1, 2026 by register",
+  "place": "place:nl",
+  "publisher": "Registerplein",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.registerplein.nl/tarieven-per-1-1-2026/"
+ },
+ {
+  "id": "source:nl:registerplein-peer",
+  "kind": "fee_schedule",
+  "name": "Registerplein: register for experts by experience, tariffs",
+  "place": "place:nl",
+  "publisher": "Registerplein",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.registerplein.nl/registers/ervaringsdeskundigen/tarieven/"
+ },
+ {
+  "id": "source:nl:rgs-fees",
+  "kind": "fee_schedule",
+  "name": "KNMG: RGS fees for specialist registration (2026 and 2027)",
+  "place": "place:nl",
+  "publisher": "Royal Dutch Medical Association",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.knmg.nl/ik-ben-arts/rgs/registers/tarieven-rgs"
+ },
+ {
+  "id": "source:nl:stb-2008-486",
+  "kind": "regulation",
+  "name": "Decree of Nov 17, 2008 adding hallucinogenic mushrooms to List II of the Opium Act (Staatsblad 2008, 486)",
+  "place": "place:nl",
+  "publisher": "Officiële bekendmakingen",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://zoek.officielebekendmakingen.nl/stb-2008-486.html"
+ },
+ {
+  "id": "source:nl:trimbos-psychedelics",
+  "kind": "handbook",
+  "name": "Trimbos Institute: psychedelic therapy fact sheet (Opium Act lists; truffles legal)",
+  "place": "place:nl",
+  "publisher": "Trimbos-instituut",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.trimbos.nl/wp-content/uploads/2023/06/AF2076-Psychedelica-therapie..pdf"
+ },
+ {
+  "id": "source:nl:vs-register",
+  "kind": "agency_page",
+  "name": "V&VN: registration after nurse specialist training",
+  "place": "place:nl",
+  "publisher": "V&VN",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.venvn.nl/registers/verpleegkundig-specialisten-register/registratie"
+ }
+]

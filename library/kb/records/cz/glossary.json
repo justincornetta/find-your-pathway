@@ -1,0 +1,38 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for the Czech crown.",
+  "id": "term:cz:czk",
+  "name": "CZK",
+  "place": "place:cz",
+  "refs": [
+   "credential:cz:psychiatrist"
+  ],
+  "sources": [
+   {
+    "source": "source:cz:clk-dues"
+   }
+  ],
+  "stands": "Czech koruna",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "EU system where countries notify draft technical rules.",
+  "id": "term:cz:tris",
+  "name": "TRIS",
+  "place": "place:cz",
+  "refs": [
+   "rule:cz:medical-psilocybin"
+  ],
+  "sources": [
+   {
+    "source": "source:cz:nv-552-2025"
+   }
+  ],
+  "stands": "Technical Regulation Information System",
+  "type": "term",
+  "url": "https://technical-regulation-information-system.ec.europa.eu"
+ }
+]

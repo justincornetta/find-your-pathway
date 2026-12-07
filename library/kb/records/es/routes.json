@@ -1,0 +1,141 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:es:enfermera-salud-mental",
+  "fees": [
+   "fee:es:eir-exam",
+   "fee:es:nurse-dues"
+  ],
+  "id": "route:es:enfermera-salud-mental",
+  "kind": "original",
+  "name": "Specialist nurse in mental health (enfermera especialista en salud mental)",
+  "place": "place:es",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:es:codem-ingreso"
+   },
+   {
+    "source": "source:es:codem-eir"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:es:eir"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:es:farmaceutico",
+  "fees": [
+   "fee:es:pharm-enrol",
+   "fee:es:pharm-dues"
+  ],
+  "id": "route:es:farmaceutico",
+  "kind": "original",
+  "name": "Pharmacist with college membership",
+  "place": "place:es",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:es:cofm-cuotas"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:es:psicologo-general-sanitario",
+  "fees": [
+   "fee:es:cop-enrol",
+   "fee:es:cop-annual"
+  ],
+  "id": "route:es:psicologo-general-sanitario",
+  "kind": "original",
+  "name": "General health psychologist (psicólogo general sanitario) with college membership",
+  "place": "place:es",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:es:copm-cuotas"
+   },
+   {
+    "source": "source:es:psicologia-colegiarse"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:es:psych-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:es:mpgs"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:es:psiquiatra",
+  "id": "route:es:psiquiatra",
+  "kind": "original",
+  "name": "Physician specialist in psychiatry with college membership",
+  "place": "place:es",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:es:icomem-cuotas"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:es:trabajador-social",
+  "fees": [
+   "fee:es:ts-enrol",
+   "fee:es:ts-annual"
+  ],
+  "id": "route:es:trabajador-social",
+  "kind": "original",
+  "name": "Social worker (graduado en trabajo social) with college membership",
+  "place": "place:es",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:es:cts-madrid"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:es:social-work-degree"
+   }
+  ],
+  "type": "route"
+ }
+]

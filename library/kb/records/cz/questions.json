@@ -1,0 +1,121 @@
+[
+ {
+  "about": [
+   "issuer:cz:mzcr"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cz:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Czechia?",
+  "notes": "None found.",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:fees-act-item7"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cz:mzcr"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cz:counselor-credential",
+  "name": "Is there a licence for counsellors or psychotherapists in Czechia?",
+  "notes": "Psychotherapy outside health care is not licensed; association certificates are voluntary.",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:fees-act-item7"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cz:mzcr"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cz:mft-credential",
+  "name": "Is there a licence for family therapists in Czechia?",
+  "notes": "None.",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:fees-act-item7"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cz:mzcr"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cz:np-credential",
+  "name": "Does Czechia license nurse practitioners?",
+  "notes": "No nurse practitioner title.",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:fees-act-item7"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cz:clk"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cz:pa-credential",
+  "name": "Does Czechia have physician assistants?",
+  "notes": "No.",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:clk-dues"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cz:mzcr"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cz:peer-credential",
+  "name": "Is there a credential for peer workers in Czechia?",
+  "notes": "None found.",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:fees-act-item7"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cz:mzcr"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cz:social-work-credential",
+  "name": "Is there a register for social workers in Czechia?",
+  "notes": "The Social Services Act sets qualification requirements but there is no licence or register.",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:fees-act-item7"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

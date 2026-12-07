@@ -1,0 +1,59 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:fr:ars",
+  "kind": "agency",
+  "name": "Regional health agencies (ARS)",
+  "notes": "Register psychologists, psychotherapists and social workers in the national RPPS directory.",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:ars-paca-rpps"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ars.sante.fr"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:fr:cnom",
+  "kind": "regulator",
+  "name": "National Order of Physicians (Ordre des médecins)",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:cnom-2026"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.conseil-national.medecin.fr"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:fr:cnop",
+  "kind": "regulator",
+  "name": "National Order of Pharmacists (Ordre national des pharmaciens)",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:cnop-budget"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ordre.pharmacien.fr"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:fr:oni",
+  "kind": "regulator",
+  "name": "National Order of Nurses (Ordre national des infirmiers)",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:oni-dues"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ordre-infirmiers.fr"
+ }
+]

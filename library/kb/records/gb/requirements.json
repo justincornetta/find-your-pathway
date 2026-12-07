@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:gb:counselling-training",
+  "kind": "exam",
+  "name": "Complete a BACP-accredited course or pass the Certificate of Proficiency",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:bacp-cop"
+   }
+  ],
+  "summary": "The Certificate of Proficiency is a free online multiple-choice assessment, taken up to three times.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:gb:cra",
+  "kind": "exam",
+  "name": "Pass the Common Registration Assessment",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:gphc-cra"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:gb:social-work-degree",
+  "kind": "degree",
+  "name": "Approved degree in social work",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:swe-fees"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:gb:v300",
+  "kind": "training_program",
+  "name": "Independent and supplementary prescribing qualification (V300)",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:nmc-fees-rules"
+   }
+  ],
+  "summary": "Recorded on the NMC register.",
+  "type": "requirement"
+ }
+]

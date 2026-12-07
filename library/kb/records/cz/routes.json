@@ -1,0 +1,82 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:cz:clinical-psychologist",
+  "fees": [
+   "fee:cz:cp-certificate"
+  ],
+  "id": "route:cz:clinical-psychologist",
+  "kind": "original",
+  "name": "Clinical psychologist (certificate to practise without supervision)",
+  "place": "place:cz",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:cz:fees-act-item7"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:cz:pharmacist",
+  "fees": [
+   "fee:cz:pharm-registration"
+  ],
+  "id": "route:cz:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist, Czech Chamber of Pharmacists member",
+  "place": "place:cz",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:cz:clnk-join"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:cz:psychiatrist",
+  "fees": [
+   "fee:cz:md-registration",
+   "fee:cz:md-dues"
+  ],
+  "id": "route:cz:psychiatrist",
+  "kind": "original",
+  "name": "Physician, Czech Medical Chamber member, specialist in psychiatry",
+  "place": "place:cz",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:cz:clk-dues"
+   },
+   {
+    "source": "source:cz:nv-552-2025"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ }
+]

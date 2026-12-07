@@ -1,0 +1,59 @@
+[
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:fr:ipa-psy",
+  "id": "fee:fr:ipa-dues",
+  "name": "Order of Nurses annual dues (self-employed)",
+  "notes": "35 euros for salaried nurses; new graduates are exempt in their first year.",
+  "per": "year",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:oni-dues"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 365,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:fr:medecin-psychiatre",
+  "id": "fee:fr:md-dues",
+  "name": "Order of Physicians annual dues (2026)",
+  "notes": "Half in the first year of registration.",
+  "per": "year",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:cnom-2026"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:fr:psychotherapeute",
+  "id": "fee:fr:pt-registration",
+  "name": "Registration on the national psychotherapist register",
+  "notes": "Free.",
+  "per": "once",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:paps-psychotherapeute"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

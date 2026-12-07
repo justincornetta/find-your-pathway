@@ -1,0 +1,79 @@
+[
+ {
+  "id": "source:ch:bag-limited-use",
+  "kind": "agency_page",
+  "name": "FOPH: limited medical use of prohibited narcotics (exceptional authorisations)",
+  "place": "place:ch",
+  "publisher": "Federal Office of Public Health",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bag.admin.ch/de/beschraenkte-medizinische-anwendung-von-verbotenen-betaeubungsmitteln"
+ },
+ {
+  "id": "source:ch:bag-psyg-faq",
+  "kind": "agency_page",
+  "name": "FOPH: FAQ on the Psychology Professions Act (federal title and PsyReg entry 250 francs)",
+  "place": "place:ch",
+  "publisher": "Federal Office of Public Health",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bag.admin.ch/de/haeufige-fragen-faq-zum-psychologieberufegesetz-psyg"
+ },
+ {
+  "id": "source:ch:betmg",
+  "kind": "statute",
+  "name": "Federal Narcotics Act (BetmG), SR 812.121",
+  "place": "place:ch",
+  "publisher": "Fedlex",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1952/241_241_245/de"
+ },
+ {
+  "id": "source:ch:liechti-2025",
+  "kind": "dataset",
+  "name": "FOPH expert report: LSD-, psilocybin- and MDMA-assisted therapy in Switzerland 2020 to 2024 (Feb 2025)",
+  "place": "place:ch",
+  "publisher": "Federal Office of Public Health",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bag.admin.ch/dam/de/sd-web/7g3b6SYAsiyU/Expertenbericht%20BAG%20Aerzte%20Hallus%20MDMA%20Liechti_2025.pdf"
+ },
+ {
+  "id": "source:ch:psyg",
+  "kind": "statute",
+  "name": "Psychology Professions Act (PsyG), SR 935.81",
+  "place": "place:ch",
+  "publisher": "Fedlex",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.fedlex.admin.ch/eli/cc/2012/268/de"
+ },
+ {
+  "id": "source:ch:zh-bab",
+  "kind": "fee_schedule",
+  "name": "Canton of Zurich: apply for a practice licence (1,000 francs for physicians and psychotherapists; 800 for other health professions)",
+  "place": "place:ch",
+  "publisher": "Kanton Zürich",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.zh.ch/de/gesundheit/gesundheitsberufe/bewilligungen/berufsausuebungsbewilligung/berufsausuebungsbewilligung-beantragen.html"
+ },
+ {
+  "id": "source:ch:zh-pharmacist",
+  "kind": "fee_schedule",
+  "name": "Canton of Zurich: licence for independent practice as a pharmacist (1,000 francs; renewal 250)",
+  "place": "place:ch",
+  "publisher": "Kanton Zürich",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.zh.ch/de/gesundheit/gesundheitsberufe/fachspezifische-informationen/pharmazie/bewilligung-eigenverantwortliche-taetigkeit.html"
+ }
+]

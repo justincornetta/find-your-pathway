@@ -1,0 +1,174 @@
+[
+ {
+  "amount": 195.6,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:pt:psiquiatra",
+  "id": "fee:pt:md-dues",
+  "name": "Annual Order dues",
+  "notes": "130.40 for physicians without full autonomy; a third from age 70.",
+  "per": "year",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:om-quotas"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 144,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:pt:enfermeiro-especialista-saude-mental",
+  "id": "fee:pt:nurse-dues",
+  "name": "Annual Order dues (2026)",
+  "notes": "12 a month.",
+  "per": "year",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:oe-2026"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:pt:enfermeiro-especialista-saude-mental",
+  "id": "fee:pt:nurse-title",
+  "name": "Processing fee for the nurse title",
+  "notes": "The specialist title itself is free.",
+  "per": "once",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:oe-2026"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 148.08,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:pt:psicologo",
+  "id": "fee:pt:opp-annual",
+  "name": "Annual dues (more than eight years after training, 2026)",
+  "notes": "99.12 for four to eight years; 50.04 for under four years.",
+  "per": "year",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:opp-faq"
+   },
+   {
+    "source": "source:pt:opp-anexo-2026"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:pt:psicologo",
+  "id": "fee:pt:opp-enrolment",
+  "name": "Enrolment fee",
+  "per": "once",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:opp-faq"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 65,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:pt:psicologo",
+  "id": "fee:pt:opp-internship",
+  "name": "Internship fee per semester",
+  "notes": "Plus 70 on submitting the internship report and 15 for the full-member card.",
+  "per": "once",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:opp-anexo-2026"
+   }
+  ],
+  "stage": "training",
+  "type": "fee"
+ },
+ {
+  "amount": 40,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:pt:psicologo",
+  "id": "fee:pt:opp-registration",
+  "name": "Registration fee",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:opp-faq"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 204.84,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:pt:farmaceutico",
+  "id": "fee:pt:pharm-dues",
+  "name": "Annual Order dues",
+  "notes": "17.07 a month; 16.22 a month if the year is paid by early February.",
+  "per": "year",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:of-quotas"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:pt:farmaceutico",
+  "id": "fee:pt:pharm-enrol",
+  "name": "Enrolment fee",
+  "per": "once",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:of-quotas"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

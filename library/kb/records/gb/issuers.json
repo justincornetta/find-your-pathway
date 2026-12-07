@@ -1,0 +1,90 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:gb:bacp",
+  "kind": "certifying_body",
+  "name": "British Association for Counselling and Psychotherapy (BACP)",
+  "notes": "Keeps a register accredited by the Professional Standards Authority; counselling itself is not a protected title.",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:bacp-registered"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.bacp.co.uk"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:gb:gmc",
+  "kind": "regulator",
+  "name": "General Medical Council (GMC)",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:gmc-doctors"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.gmc-uk.org"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:gb:gphc",
+  "kind": "regulator",
+  "name": "General Pharmaceutical Council (GPhC)",
+  "notes": "Regulates pharmacists in Great Britain; Northern Ireland has the Pharmaceutical Society of Northern Ireland.",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:gphc-renew"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.pharmacyregulation.org"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:gb:hcpc",
+  "kind": "regulator",
+  "name": "Health and Care Professions Council (HCPC)",
+  "notes": "Regulates practitioner psychologists, among other professions, across the UK.",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-reg-fee"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.hcpc-uk.org"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:gb:nmc",
+  "kind": "regulator",
+  "name": "Nursing and Midwifery Council (NMC)",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:nmc-uk-trained"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.nmc.org.uk"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:gb:swe",
+  "kind": "regulator",
+  "name": "Social Work England",
+  "notes": "Regulates social workers in England. Scotland, Wales and Northern Ireland have their own social care regulators.",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:swe-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.socialworkengland.org.uk"
+ }
+]

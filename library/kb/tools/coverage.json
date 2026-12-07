@@ -75,7 +75,16 @@
     "bb",
     "bs",
     "bz",
-    "de"
+    "de",
+    "nl",
+    "gb",
+    "fr",
+    "es",
+    "it",
+    "ie",
+    "cz",
+    "pt",
+    "ch"
   ],
   "core_roles": {
     "professional counselor": [
@@ -258,6 +267,68 @@
       "marriage and family therapist": "question:de:mft-credential",
       "nurse practitioner": "question:de:np-credential",
       "physician assistant": "question:de:pa-credential"
+    },
+    "nl": {
+      "marriage and family therapist": "question:nl:mft-credential",
+      "addiction counselor": "question:nl:addiction-credential"
+    },
+    "gb": {
+      "marriage and family therapist": "question:gb:mft-credential",
+      "addiction counselor": "question:gb:addiction-credential",
+      "peer specialist": "question:gb:peer-credential"
+    },
+    "fr": {
+      "marriage and family therapist": "question:fr:mft-credential",
+      "addiction counselor": "question:fr:addiction-credential",
+      "peer specialist": "question:fr:peer-credential",
+      "physician assistant": "question:fr:pa-credential"
+    },
+    "es": {
+      "professional counselor": "question:es:counselor-credential",
+      "marriage and family therapist": "question:es:mft-credential",
+      "addiction counselor": "question:es:addiction-credential",
+      "peer specialist": "question:es:peer-credential",
+      "physician assistant": "question:es:pa-credential"
+    },
+    "it": {
+      "marriage and family therapist": "question:it:mft-credential",
+      "addiction counselor": "question:it:addiction-credential",
+      "peer specialist": "question:it:peer-credential",
+      "nurse practitioner": "question:it:np-credential",
+      "physician assistant": "question:it:pa-credential"
+    },
+    "ie": {
+      "psychologist": "question:ie:psychologist-credential",
+      "professional counselor": "question:ie:counselor-credential",
+      "marriage and family therapist": "question:ie:mft-credential",
+      "addiction counselor": "question:ie:addiction-credential",
+      "peer specialist": "question:ie:peer-credential",
+      "physician assistant": "question:ie:pa-credential"
+    },
+    "cz": {
+      "professional counselor": "question:cz:counselor-credential",
+      "clinical social worker": "question:cz:social-work-credential",
+      "marriage and family therapist": "question:cz:mft-credential",
+      "addiction counselor": "question:cz:addiction-credential",
+      "peer specialist": "question:cz:peer-credential",
+      "nurse practitioner": "question:cz:np-credential",
+      "physician assistant": "question:cz:pa-credential"
+    },
+    "pt": {
+      "professional counselor": "question:pt:counselor-credential",
+      "marriage and family therapist": "question:pt:mft-credential",
+      "addiction counselor": "question:pt:addiction-credential",
+      "peer specialist": "question:pt:peer-credential",
+      "physician assistant": "question:pt:pa-credential"
+    },
+    "ch": {
+      "professional counselor": "question:ch:counselor-credential",
+      "clinical social worker": "question:ch:social-work-credential",
+      "marriage and family therapist": "question:ch:mft-credential",
+      "addiction counselor": "question:ch:addiction-credential",
+      "peer specialist": "question:ch:peer-credential",
+      "nurse practitioner": "question:ch:np-credential",
+      "physician assistant": "question:ch:pa-credential"
     }
   }
 }

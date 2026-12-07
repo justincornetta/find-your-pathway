@@ -1,0 +1,36 @@
+[
+ {
+  "about": [
+   "issuer:nl:rgs"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:nl:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in the Netherlands?",
+  "notes": "Addiction medicine is a physician profile registered with the RGS; non-medical addiction workers have no separate credential.",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:rgs-fees"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:nl:big-register"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:nl:mft-credential",
+  "name": "Is there a licence for family therapists in the Netherlands?",
+  "notes": "Systemic therapy is not a BIG profession; family therapists register voluntarily with their association.",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

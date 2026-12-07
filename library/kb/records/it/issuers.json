@@ -1,0 +1,72 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:it:omceo",
+  "kind": "regulator",
+  "name": "Provincial Orders of Physicians (OMCeO), e.g. Rome",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:omceo-roma"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ordinemediciroma.it"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:it:opi",
+  "kind": "regulator",
+  "name": "Provincial Orders of Nursing Professions (OPI), e.g. Rome",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:opi-roma"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://opi.roma.it"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:it:ordine-assistenti-sociali",
+  "kind": "regulator",
+  "name": "Regional Orders of Social Workers, e.g. Lazio",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:croas-lazio"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.oaslazio.it"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:it:ordine-farmacisti",
+  "kind": "regulator",
+  "name": "Provincial Orders of Pharmacists, e.g. Rome",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:farm-roma"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ordinefarmacistiroma.it"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:it:ordine-psicologi",
+  "kind": "regulator",
+  "name": "Regional Orders of Psychologists, e.g. Lazio",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:psi-lazio-iscrizione"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ordinepsicologilazio.it"
+ }
+]

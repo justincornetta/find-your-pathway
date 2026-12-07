@@ -1,0 +1,154 @@
+[
+ {
+  "amount": 163,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:it:assistente-sociale",
+  "id": "fee:it:as-annual",
+  "name": "Annual order contribution (Lazio, 2026)",
+  "notes": "Includes 45 euros for the national council. Orders are regional or provincial and set their own dues; Rome and Lazio are shown.",
+  "per": "year",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:croas-lazio"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 180,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:it:psichiatra",
+  "id": "fee:it:md-annual",
+  "name": "Annual order fee (Rome, one register)",
+  "notes": "Reductions for graduates of under three years with low income. Orders are regional or provincial and set their own dues; Rome and Lazio are shown.",
+  "per": "year",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:omceo-roma"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 130,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:it:farmacista",
+  "id": "fee:it:pharm-annual",
+  "name": "Annual order fee (Rome, 2026)",
+  "notes": "Orders are regional or provincial and set their own dues; Rome and Lazio are shown.",
+  "per": "year",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:farm-roma"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 168,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:it:farmacista",
+  "id": "fee:it:pharm-cg",
+  "name": "Government concession tax",
+  "per": "once",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:farm-roma-iscrizione"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 145,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:it:farmacista",
+  "id": "fee:it:pharm-first",
+  "name": "First registration fee (Rome)",
+  "per": "once",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:farm-roma-iscrizione"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 140,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:it:psicologo",
+  "id": "fee:it:psi-annual",
+  "name": "Annual order fee (Lazio, 2026)",
+  "notes": "70 in the first three years. Orders are regional or provincial and set their own dues; Rome and Lazio are shown.",
+  "per": "year",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:psi-lazio-quota"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 16,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:it:psicologo",
+  "id": "fee:it:psi-bollo",
+  "name": "Stamp duty on the application",
+  "per": "once",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:psi-lazio-iscrizione"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 168,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:it:psicologo",
+  "id": "fee:it:psi-cg",
+  "name": "Government concession tax",
+  "notes": "Paid once at first registration, the same in every region.",
+  "per": "once",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:psi-lazio-iscrizione"
+   },
+   {
+    "source": "source:it:fuoriseduta-albo"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

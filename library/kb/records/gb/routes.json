@@ -1,0 +1,210 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:gb:bacp-registered",
+  "fees": [
+   "fee:gb:bacp-annual"
+  ],
+  "id": "route:gb:bacp-registered",
+  "kind": "original",
+  "name": "Registered Member of BACP (MBACP)",
+  "place": "place:gb",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:gb:bacp-registered"
+   },
+   {
+    "source": "source:gb:bacp-cop"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:gb:counselling-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:gb:doctor",
+  "fees": [
+   "fee:gb:md-full",
+   "fee:gb:md-annual"
+  ],
+  "id": "route:gb:doctor",
+  "kind": "original",
+  "name": "Doctor with a licence to practise (GMC), on the specialist register in psychiatry",
+  "place": "place:gb",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:gb:gmc-doctors"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:gb:mental-health-nurse-prescriber",
+  "fees": [
+   "fee:gb:rmn-registration",
+   "fee:gb:rmn-annual",
+   "fee:gb:rmn-v300"
+  ],
+  "id": "route:gb:mental-health-nurse-prescriber",
+  "kind": "original",
+  "name": "Registered mental health nurse with independent prescribing (NMC)",
+  "place": "place:gb",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:gb:nmc-uk-trained"
+   },
+   {
+    "source": "source:gb:nmc-fees-rules"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:gb:v300"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:gb:pharmacist",
+  "fees": [
+   "fee:gb:pharm-cra",
+   "fee:gb:pharm-application",
+   "fee:gb:pharm-entry",
+   "fee:gb:pharm-renewal"
+  ],
+  "id": "route:gb:pharmacist",
+  "kind": "original",
+  "name": "Registered pharmacist (GPhC)",
+  "place": "place:gb",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:gb:gphc-cra"
+   },
+   {
+    "source": "source:gb:gphc-fees-note"
+   },
+   {
+    "source": "source:gb:gphc-renew"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:gb:cra"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:gb:physician-associate",
+  "fees": [
+   "fee:gb:pa-registration",
+   "fee:gb:pa-annual"
+  ],
+  "id": "route:gb:physician-associate",
+  "kind": "original",
+  "name": "Physician associate (GMC), to be renamed physician assistant",
+  "place": "place:gb",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:gb:gmc-pa"
+   },
+   {
+    "source": "source:gb:gmc-reform-consult"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:gb:practitioner-psychologist",
+  "fees": [
+   "fee:gb:psy-scrutiny",
+   "fee:gb:psy-registration",
+   "fee:gb:psy-renewal"
+  ],
+  "id": "route:gb:practitioner-psychologist",
+  "kind": "original",
+  "name": "Practitioner psychologist (HCPC), for example clinical or counselling psychologist",
+  "place": "place:gb",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-reg-fee"
+   },
+   {
+    "source": "source:gb:hcpc-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:gb:social-worker",
+  "fees": [
+   "fee:gb:sw-initial",
+   "fee:gb:sw-renewal"
+  ],
+  "id": "route:gb:social-worker",
+  "kind": "original",
+  "name": "Registered social worker (Social Work England)",
+  "place": "place:gb",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:gb:swe-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:gb:social-work-degree"
+   }
+  ],
+  "type": "route"
+ }
+]

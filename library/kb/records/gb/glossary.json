@@ -1,0 +1,182 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Professional body with an accredited register.",
+  "id": "term:gb:bacp",
+  "name": "BACP",
+  "place": "place:gb",
+  "refs": [
+   "issuer:gb:bacp"
+  ],
+  "sources": [
+   {
+    "source": "source:gb:bacp-registered"
+   }
+  ],
+  "stands": "British Association for Counselling and Psychotherapy",
+  "type": "term",
+  "url": "https://www.bacp.co.uk"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "UK government health department.",
+  "id": "term:gb:dhsc",
+  "name": "DHSC",
+  "place": "place:gb",
+  "refs": [
+   "credential:gb:physician-associate"
+  ],
+  "sources": [
+   {
+    "source": "source:gb:gmc-pa"
+   }
+  ],
+  "stands": "Department of Health and Social Care",
+  "type": "term",
+  "url": "https://www.gov.uk/government/organisations/department-of-health-and-social-care"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for the British pound.",
+  "id": "term:gb:gbp",
+  "name": "GBP",
+  "place": "place:gb",
+  "refs": [
+   "credential:gb:doctor"
+  ],
+  "sources": [
+   {
+    "source": "source:gb:gmc-doctors"
+   }
+  ],
+  "stands": "Pounds sterling",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "UK regulator for doctors and physician associates.",
+  "id": "term:gb:gmc",
+  "name": "GMC",
+  "place": "place:gb",
+  "refs": [
+   "issuer:gb:gmc"
+  ],
+  "sources": [
+   {
+    "source": "source:gb:gmc-doctors"
+   }
+  ],
+  "stands": "General Medical Council",
+  "type": "term",
+  "url": "https://www.gmc-uk.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulator for pharmacists in Great Britain.",
+  "id": "term:gb:gphc",
+  "name": "GPhC",
+  "place": "place:gb",
+  "refs": [
+   "issuer:gb:gphc"
+  ],
+  "sources": [
+   {
+    "source": "source:gb:gphc-renew"
+   }
+  ],
+  "stands": "General Pharmaceutical Council",
+  "type": "term",
+  "url": "https://www.pharmacyregulation.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "UK regulator for practitioner psychologists and other professions.",
+  "id": "term:gb:hcpc",
+  "name": "HCPC",
+  "place": "place:gb",
+  "refs": [
+   "issuer:gb:hcpc"
+  ],
+  "sources": [
+   {
+    "source": "source:gb:hcpc-reg-fee"
+   }
+  ],
+  "stands": "Health and Care Professions Council",
+  "type": "term",
+  "url": "https://www.hcpc-uk.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Designation for registered BACP members.",
+  "id": "term:gb:mbacp",
+  "name": "MBACP",
+  "place": "place:gb",
+  "refs": [
+   "credential:gb:bacp-registered"
+  ],
+  "sources": [
+   {
+    "source": "source:gb:bacp-registered"
+   }
+  ],
+  "stands": "Member of the British Association for Counselling and Psychotherapy",
+  "type": "term",
+  "url": "https://www.bacp.co.uk"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The UK's public health service.",
+  "id": "term:gb:nhs",
+  "name": "NHS",
+  "place": "place:gb",
+  "refs": [
+   "credential:gb:bacp-registered"
+  ],
+  "sources": [
+   {
+    "source": "source:gb:bacp-registered"
+   }
+  ],
+  "stands": "National Health Service",
+  "type": "term",
+  "url": "https://www.nhs.uk"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "UK regulator for nurses and midwives.",
+  "id": "term:gb:nmc",
+  "name": "NMC",
+  "place": "place:gb",
+  "refs": [
+   "issuer:gb:nmc"
+  ],
+  "sources": [
+   {
+    "source": "source:gb:nmc-uk-trained"
+   }
+  ],
+  "stands": "Nursing and Midwifery Council",
+  "type": "term",
+  "url": "https://www.nmc.org.uk"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "England, Scotland, Wales and Northern Ireland.",
+  "id": "term:gb:uk",
+  "name": "UK",
+  "place": "place:gb",
+  "refs": [
+   "rule:gb:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:gb:mda-1971"
+   }
+  ],
+  "stands": "United Kingdom",
+  "type": "term",
+  "url": "https://www.gov.uk"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:ch:psych-masters",
+  "kind": "degree",
+  "name": "Recognised master's in psychology with clinical psychology and psychopathology",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:psyg"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:ch:psychotherapy-postgrad",
+  "kind": "training_program",
+  "name": "Accredited postgraduate psychotherapy programme",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:bag-psyg-faq"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

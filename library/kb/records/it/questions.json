@@ -1,0 +1,105 @@
+[
+ {
+  "about": [
+   "issuer:it:ordine-psicologi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:it:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Italy?",
+  "notes": "None found.",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:prefettura-art75"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:it:ordine-psicologi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:it:mft-credential",
+  "name": "Is there a licence for family therapists in Italy?",
+  "notes": "Systemic family therapy is one psychotherapy orientation within the psychotherapist annotation.",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:fuoriseduta-albo"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:it:opi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:it:np-credential",
+  "name": "Does Italy license nurse practitioners?",
+  "notes": "No nurse practitioner title; nurses register with the provincial OPI (Rome's annual fee is 67 euros) and may hold master's-level clinical specialisations.",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:opi-roma"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:it:omceo"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:it:pa-credential",
+  "name": "Does Italy have physician assistants?",
+  "notes": "No.",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:omceo-roma"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:it:ordine-psicologi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:it:peer-credential",
+  "name": "Is there a credential for peer support workers in Italy?",
+  "notes": "None found.",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:prefettura-art75"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:it:psicoterapeuta"
+  ],
+  "askOf": "issuer:it:ordine-psicologi",
+  "checked": "2026-12-07",
+  "id": "question:it:psicoterapeuta-fees",
+  "name": "What does the Psychotherapist (annotation on the psychologists' or physicians' register) cost to apply for and renew?",
+  "notes": "Each order sets its own form and any fee for the annotation; Lazio's was not published.",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:fuoriseduta-albo"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

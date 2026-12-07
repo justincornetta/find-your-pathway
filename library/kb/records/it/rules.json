@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "DPR 309/1990, arts. 14, 73 and 75",
+  "id": "rule:it:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:it",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:it:dpr-309"
+   },
+   {
+    "source": "source:it:dpr-309-art75"
+   },
+   {
+    "source": "source:it:prefettura-art75"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal, but personal possession is not a crime. The classic psychedelics and MDMA are in Table I of the drug law. Possessing them for personal use is an administrative offence handled by the prefecture, which can suspend a driving licence, passport or gun licence for two months to a year and may invite the person into a treatment programme; a first minor case can end with a formal warning. Production, sale and possession to supply are crimes.",
+  "type": "rule"
+ }
+]

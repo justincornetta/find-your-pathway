@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:pt:junior-year",
+  "kind": "supervised_hours",
+  "name": "Twelve-month professional junior year (supervised internship)",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:opp-faq"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:pt:psych-masters",
+  "kind": "degree",
+  "name": "Bachelor's and master's in psychology with a curricular placement",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:opp-faq"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:pt:social-work-degree",
+  "kind": "degree",
+  "name": "Degree in social work",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:oas"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:pt:specialist-course",
+  "kind": "training_program",
+  "name": "Postgraduate specialisation in mental health and psychiatric nursing",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:oe-2026"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

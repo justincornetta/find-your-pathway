@@ -1,0 +1,77 @@
+[
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CZK",
+  "for": "credential:cz:clinical-psychologist",
+  "id": "fee:cz:cp-certificate",
+  "name": "Application for the certificate to practise without supervision",
+  "notes": "The same fee applies to each renewal.",
+  "per": "once",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:fees-act-item7"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 3000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CZK",
+  "for": "credential:cz:psychiatrist",
+  "id": "fee:cz:md-dues",
+  "name": "Annual chamber dues, employed physician (2026)",
+  "notes": "4,000 for private or senior physicians; free for the first two years after graduation; 20,000 for joining more than a year late.",
+  "per": "year",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:clk-dues"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CZK",
+  "for": "credential:cz:psychiatrist",
+  "id": "fee:cz:md-registration",
+  "name": "Chamber registration fee",
+  "per": "once",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:clk-dues"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CZK",
+  "for": "credential:cz:pharmacist",
+  "id": "fee:cz:pharm-registration",
+  "name": "Chamber registration fee",
+  "notes": "Annual dues are published only to members.",
+  "per": "once",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:clnk-join"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

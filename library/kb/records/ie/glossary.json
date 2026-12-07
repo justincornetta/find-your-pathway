@@ -1,0 +1,92 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Ireland's multi-profession health and social care regulator.",
+  "id": "term:ie:coru",
+  "name": "CORU",
+  "place": "place:ie",
+  "refs": [
+   "issuer:ie:coru"
+  ],
+  "sources": [
+   {
+    "source": "source:ie:coru-renewals"
+   }
+  ],
+  "stands": "CORU (from the Irish 'cóir', fair)",
+  "type": "term",
+  "url": "https://www.coru.ie"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Irish nursing regulator.",
+  "id": "term:ie:nmbi",
+  "name": "NMBI",
+  "place": "place:ie",
+  "refs": [
+   "issuer:ie:nmbi"
+  ],
+  "sources": [
+   {
+    "source": "source:ie:nmbi-fees"
+   }
+  ],
+  "stands": "Nursing and Midwifery Board of Ireland",
+  "type": "term",
+  "url": "https://www.nmbi.ie"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Irish pharmacy regulator.",
+  "id": "term:ie:psi",
+  "name": "PSI",
+  "place": "place:ie",
+  "refs": [
+   "issuer:ie:psi"
+  ],
+  "sources": [
+   {
+    "source": "source:ie:psi-fees"
+   }
+  ],
+  "stands": "Pharmaceutical Society of Ireland",
+  "type": "term",
+  "url": "https://www.psi.ie"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Irish secondary legislation.",
+  "id": "term:ie:s-i",
+  "name": "S.I",
+  "place": "place:ie",
+  "refs": [
+   "rule:ie:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:ie:mda-1977"
+   }
+  ],
+  "stands": "Statutory Instrument",
+  "type": "term",
+  "url": "https://www.irishstatutebook.ie"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Irish secondary legislation.",
+  "id": "term:ie:si",
+  "name": "SI",
+  "place": "place:ie",
+  "refs": [
+   "rule:ie:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:ie:mda-1977"
+   }
+  ],
+  "stands": "Statutory Instrument",
+  "type": "term",
+  "url": "https://www.irishstatutebook.ie"
+ }
+]

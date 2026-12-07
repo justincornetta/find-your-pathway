@@ -1,0 +1,92 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Regional college of psychologists.",
+  "id": "term:es:cop",
+  "name": "COP",
+  "place": "place:es",
+  "refs": [
+   "issuer:es:cop"
+  ],
+  "sources": [
+   {
+    "source": "source:es:copm-cuotas"
+   }
+  ],
+  "stands": "Colegio Oficial de la Psicología",
+  "type": "term",
+  "url": "https://web.copmadrid.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Spain's national exam and residency system for specialist nurses.",
+  "id": "term:es:eir",
+  "name": "EIR",
+  "place": "place:es",
+  "refs": [
+   "credential:es:enfermera-salud-mental"
+  ],
+  "sources": [
+   {
+    "source": "source:es:codem-ingreso"
+   }
+  ],
+  "stands": "Enfermero interno residente",
+  "type": "term",
+  "url": "https://www.sanidad.gob.es"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Spain's national exam and residency system for physicians.",
+  "id": "term:es:mir",
+  "name": "MIR",
+  "place": "place:es",
+  "refs": [
+   "credential:es:psiquiatra"
+  ],
+  "sources": [
+   {
+    "source": "source:es:icomem-cuotas"
+   }
+  ],
+  "stands": "Médico interno residente",
+  "type": "term",
+  "url": "https://www.sanidad.gob.es"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Master's required for health care psychology.",
+  "id": "term:es:mpgs",
+  "name": "MPGS",
+  "place": "place:es",
+  "refs": [
+   "credential:es:psicologo-general-sanitario"
+  ],
+  "sources": [
+   {
+    "source": "source:es:copm-cuotas"
+   }
+  ],
+  "stands": "Máster en Psicología General Sanitaria",
+  "type": "term",
+  "url": "https://web.copmadrid.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Spain's residency for the clinical psychology specialty.",
+  "id": "term:es:pir",
+  "name": "PIR",
+  "place": "place:es",
+  "refs": [
+   "credential:es:psicologo-general-sanitario"
+  ],
+  "sources": [
+   {
+    "source": "source:es:copm-cuotas"
+   }
+  ],
+  "stands": "Psicólogo interno residente",
+  "type": "term",
+  "url": "https://www.sanidad.gob.es"
+ }
+]
