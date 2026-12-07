@@ -64,7 +64,8 @@
     "ca-qc",
     "ca-ns",
     "ca-nb",
-    "ca-pe"
+    "ca-pe",
+    "mx"
   ],
   "core_roles": {
     "professional counselor": [
@@ -157,6 +158,14 @@
       "addiction counselor": "credential:ca:ccac",
       "peer specialist": "credential:ca:psc-certified-peer-supporter",
       "marriage and family therapist": "question:ca-pe:mft-credential"
+    },
+    "mx": {
+      "professional counselor": "question:mx:counselor-credential",
+      "marriage and family therapist": "question:mx:mft-credential",
+      "nurse practitioner": "question:mx:np-credential",
+      "addiction counselor": "question:mx:addiction-credential",
+      "peer specialist": "question:mx:peer-credential",
+      "physician assistant": "question:mx:pa-credential"
     }
   }
 }

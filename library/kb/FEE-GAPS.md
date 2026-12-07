@@ -102,7 +102,7 @@ Credentials whose fees no primary source publishes, after the search the build r
 
 Facts recorded on partial evidence, to confirm before the pull request. Generated from open questions ending -verify.
 
-20 open across 14 places.
+21 open across 15 places.
 
 ## ca-ab
 
@@ -128,6 +128,10 @@ Facts recorded on partial evidence, to confirm before the pull request. Generate
 
 - **Confirm the IPSSM specialty exam fee and requirements on the OIIQ site.** (credential:ca-qc:ipssm): The fee comes from a dated secondary summary of OIIQ pages.
 - **What are the Ordre des pharmaciens' permit application and internship fees for new graduates?** (credential:ca-qc:pharmacist): Only annual dues were found.
+
+## mx
+
+- **Has the Supreme Court decided Amparo en Revisión 374/2020 on hallucinogenic mushrooms since September 2025?** (rule:mx:scjn-mushrooms-case): Recheck the SCJN lists before the pull request.
 
 ## us
 

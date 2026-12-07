@@ -1,0 +1,135 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:mx:cedula-farmacia",
+  "fees": [
+   "fee:mx:qfb-registro",
+   "fee:mx:qfb-cedula"
+  ],
+  "id": "route:mx:cedula-farmacia",
+  "kind": "original",
+  "name": "Cédula profesional: Químico Farmacéutico Biólogo (or equivalent pharmacy degree)",
+  "place": "place:mx",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:mx:lfd-185"
+   },
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:mx:cedula-psicologia",
+  "fees": [
+   "fee:mx:psi-registro",
+   "fee:mx:psi-cedula"
+  ],
+  "id": "route:mx:cedula-psicologia",
+  "kind": "original",
+  "name": "Cédula profesional: Licenciado en Psicología",
+  "place": "place:mx",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:mx:lfd-185"
+   },
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:mx:licenciatura-psicologia"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:mx:cedula-trabajo-social",
+  "fees": [
+   "fee:mx:ts-registro",
+   "fee:mx:ts-cedula"
+  ],
+  "id": "route:mx:cedula-trabajo-social",
+  "kind": "original",
+  "name": "Cédula profesional: Licenciado en Trabajo Social",
+  "place": "place:mx",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:mx:lfd-185"
+   },
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:mx:licenciatura-ts"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:mx:psiquiatra",
+  "fees": [
+   "fee:mx:md-enarm",
+   "fee:mx:md-registro",
+   "fee:mx:md-cedula",
+   "fee:mx:md-cmp-cert",
+   "fee:mx:md-cmp-renewal"
+  ],
+  "id": "route:mx:psiquiatra",
+  "kind": "original",
+  "name": "Cédula de especialista en Psiquiatría with Consejo Mexicano de Psiquiatría certification",
+  "place": "place:mx",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:mx:lfd-185"
+   },
+   {
+    "source": "source:mx:enarm-2026"
+   },
+   {
+    "source": "source:mx:cmp-cert"
+   },
+   {
+    "source": "source:mx:cmp-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:mx:enarm"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:mx:cmp-exam"
+   }
+  ],
+  "type": "route"
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "about": [
+   "issuer:mx:dgp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:mx:addiction-credential",
+  "name": "Is there a national certification for addiction counsellors in Mexico?",
+  "notes": "Check CONASAMA (the national mental health and addictions commission) and CONOCER competency standards.",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:mx:dgp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:mx:counselor-credential",
+  "name": "How are counsellors and psychotherapists recognized in Mexico, which has no counselling licence?",
+  "notes": "Graduates of counselling or psychotherapy master's programs receive a cédula de grado (academic degree) but no profession-specific licence; practising psychology requires the psychology cédula.",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:mx:dgp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:mx:mft-credential",
+  "name": "How are family therapists recognized in Mexico?",
+  "notes": "Family therapy is taught at master's level and recorded through a cédula de grado; there is no separate licence.",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:mx:dgp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:mx:np-credential",
+  "name": "Does Mexico have a nurse practitioner role with prescribing authority?",
+  "notes": "Nurses hold a cédula in nursing, and mental health nursing is a postgraduate specialty, but no NP licence with independent prescribing was found.",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:mx:dgp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:mx:pa-credential",
+  "name": "Does Mexico recognize physician assistants?",
+  "notes": "No such profession was found.",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:mx:dgp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:mx:peer-credential",
+  "name": "Is there a certification for peer support workers in Mexico?",
+  "notes": "Peer roles exist in mutual-aid and recovery groups, but no national certification was found.",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "rule:mx:scjn-mushrooms-case"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:mx:scjn-374-verify",
+  "name": "Has the Supreme Court decided Amparo en Revisión 374/2020 on hallucinogenic mushrooms since September 2025?",
+  "notes": "Recheck the SCJN lists before the pull request.",
+  "place": "place:mx",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:mx:scjn-374-sent-on"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]
