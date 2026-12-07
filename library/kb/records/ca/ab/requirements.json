@@ -1,0 +1,154 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-ab:acp-entry",
+  "kind": "training_program",
+  "name": "Complete ACP's entry-to-practice requirements, including the jurisprudence exam, on the provisional register",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-acp-pharmacists"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-ab:leap",
+  "kind": "exam",
+  "name": "Pass the Law and Ethics for Alberta Psychologists (LEAP) exam",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cap-exams"
+   }
+  ],
+  "summary": "To be attempted within six months of provisional registration.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-ab:np-exam",
+  "kind": "exam",
+  "name": "Pass a CRNA-approved nurse practitioner registration exam and the jurisprudence requirement",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-crna-np"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-ab:np-program",
+  "kind": "degree",
+  "name": "Complete an approved graduate nurse practitioner program and the CRNA's controlled-drug prescribing course",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-crna-np"
+   }
+  ],
+  "summary": "Graduates may hold a provisional permit as a graduate nurse practitioner while completing registration requirements.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-ab:pa-cert",
+  "kind": "holds_credential",
+  "name": "Hold CAPA (PACCC) or NCCPA certification and one year of recent practice or training",
+  "place": "place:ca-ab",
+  "refs": [
+   "credential:ca:ccpa-pa"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cpsa-pa"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-ab:pdts-application",
+  "kind": "application",
+  "name": "Submit the Psychedelic Drug Treatment Services Licence Application and meet the provincial Standards",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-pdts-licensing"
+   },
+   {
+    "source": "source:ca-ab:ab-mhspr"
+   }
+  ],
+  "summary": "Includes written policies on safety, staff qualifications, records and facilities, a complaint process and critical incident reporting.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-ab:psy-degree",
+  "kind": "degree",
+  "name": "Graduate degree (master's or doctoral) with a major in psychology",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cap-process"
+   },
+   {
+    "source": "source:ca-ab:ab-cap-2030"
+   }
+  ],
+  "summary": "Evaluated by CAP against its academic criteria; stricter criteria (72 credits and a 400-hour practicum) apply to applications from January 1, 2030.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-ab:psy-hours",
+  "kind": "supervised_hours",
+  "name": "1,600 hours of supervised and evaluated practice plus 107 hours of supervision",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cap-process"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-ab:rcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-MSW clinical practice (1,600 direct client contact) and 100 hours of clinical supervision",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-acsw-clinical"
+   },
+   {
+    "source": "source:ca-ab:ab-acsw-clinical-2026"
+   }
+  ],
+  "summary": "At least 50 supervision hours from a registered clinical social worker, plus 45 hours each of coursework in human development, DSM diagnosis and assessment, and psychotherapy.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-ab:rsw",
+  "kind": "holds_credential",
+  "name": "Register as a Registered Social Worker for at least two years",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-acsw-clinical-2026"
+   }
+  ],
+  "summary": "From the revised 2026 pathway: two years on the general register without conditions and three years of post-MSW experience.",
+  "type": "requirement"
+ }
+]

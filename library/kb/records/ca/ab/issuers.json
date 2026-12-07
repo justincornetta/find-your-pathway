@@ -1,0 +1,89 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-ab:acp",
+  "kind": "regulator",
+  "name": "Alberta College of Pharmacy (ACP)",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-acp-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://abpharmacy.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-ab:acsw",
+  "kind": "regulator",
+  "name": "Alberta College of Social Workers (ACSW)",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-acsw-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://acsw.ab.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-ab:cap",
+  "kind": "regulator",
+  "name": "College of Alberta Psychologists (CAP)",
+  "notes": "Has been asked by the province to take on regulation of counselling therapists as well; that is not yet in force.",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cap-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.cap.ab.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-ab:cpsa",
+  "kind": "regulator",
+  "name": "College of Physicians & Surgeons of Alberta (CPSA)",
+  "notes": "Regulates physicians and physician assistants.",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cpsa-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cpsa.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-ab:crna",
+  "kind": "regulator",
+  "name": "College of Registered Nurses of Alberta (CRNA)",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-crna-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.nurses.ab.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-ab:mha",
+  "kind": "ministry",
+  "name": "Alberta Ministry of Mental Health and Addiction (Compliance and Monitoring)",
+  "notes": "Licenses psychedelic drug treatment service providers under the Mental Health Services Protection Act.",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-pdts-licensing"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.alberta.ca/psychedelic-drug-treatment-service-provider-licensing"
+ }
+]
