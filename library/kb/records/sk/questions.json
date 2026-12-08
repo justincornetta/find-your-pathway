@@ -1,0 +1,138 @@
+[
+ {
+  "about": [
+   "issuer:sk:skp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:sk:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Slovakia?",
+  "notes": "Addiction work is a certified activity for health psychologists; not checked further.",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:sk:skp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:sk:counselor-credential",
+  "name": "Is there a licence for counsellors in Slovakia?",
+  "notes": "Not regulated; psychotherapy is a certified activity in health care.",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:sk:skp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:sk:mft-credential",
+  "name": "Is there a licence for family therapists in Slovakia?",
+  "notes": "None.",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:sk:skp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:sk:np-credential",
+  "name": "Does Slovakia license nurse practitioners?",
+  "notes": "No nurse practitioner title found.",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:sk:skp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:sk:pa-credential",
+  "name": "Does Slovakia have physician assistants?",
+  "notes": "No.",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:sk:skp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:sk:peer-credential",
+  "name": "Is there a credential for peer workers in Slovakia?",
+  "notes": "None found.",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:sk:skp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:sk:pharmacist-credential",
+  "name": "What does the Slovak Chamber of Pharmacists charge?",
+  "notes": "Not checked.",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:sk:skp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:sk:social-work-credential",
+  "name": "Is there a licence for social workers in Slovakia?",
+  "notes": "A chamber of social workers exists; fees were not checked.",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

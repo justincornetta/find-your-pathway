@@ -1,0 +1,35 @@
+[
+ {
+  "id": "source:ro:cmb-fees",
+  "kind": "fee_schedule",
+  "name": "Bucharest College of Physicians: fees and dues (enrolment 50 lei; 100 lei a month)",
+  "place": "place:ro",
+  "publisher": "Colegiul Medicilor din Municipiul București",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cmb.ro/taxe-si-cotizatii/"
+ },
+ {
+  "id": "source:ro:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:ro",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:ro:mypraxio-cotizatie",
+  "kind": "agency_page",
+  "name": "MyPraxio: College of Psychologists dues 2026 (250 lei a year; 300 lei per practice certificate)",
+  "place": "place:ro",
+  "publisher": "MyPraxio",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://mypraxio.ro/blog/cotizatie-colegiul-psihologilor/"
+ }
+]

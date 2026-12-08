@@ -1,0 +1,30 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:ro:cmr",
+  "kind": "regulator",
+  "name": "College of Physicians of Romania (county colleges, e.g. Bucharest)",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:cmb-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.cmb.ro"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:ro:copsi",
+  "kind": "regulator",
+  "name": "College of Psychologists of Romania (COPSI)",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:mypraxio-cotizatie"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.copsi.ro"
+ }
+]

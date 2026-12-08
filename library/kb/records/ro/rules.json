@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Law 143/2000, art. 4 and Table I",
+  "id": "rule:ro:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:ro",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:ro:magic-mushrooms-eu"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal and a crime to possess. Table I of Law 143/2000 lists all Psilocybe species and psilocybin as high-risk drugs. Possession for personal use carries six months to three years; importing high-risk drugs carries ten to twenty years.",
+  "type": "rule"
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "id": "source:sk:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:sk",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:sk:prouctovnik",
+  "kind": "agency_page",
+  "name": "ProÚčtovník: private psychological practice 2026 (health-sector licence 66 euros)",
+  "place": "place:sk",
+  "publisher": "ProÚčtovník",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://prouctovnik.sk/sukromna-psychologicka-prax-2026/"
+ },
+ {
+  "id": "source:sk:skp-faq",
+  "kind": "agency_page",
+  "name": "Slovak Chamber of Psychologists: registration FAQ (non-health licences not yet available)",
+  "place": "place:sk",
+  "publisher": "Slovenská komora psychológov",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.komorapsychologov.sk/caste-otazky-registracia/"
+ },
+ {
+  "id": "source:sk:skp-register",
+  "kind": "fee_schedule",
+  "name": "Slovak Chamber of Psychologists: how to register (13 euros; 15 euros a year; membership 195 euros)",
+  "place": "place:sk",
+  "publisher": "Slovenská komora psychológov",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.komorapsychologov.sk/ako-sa-registrovat/"
+ },
+ {
+  "id": "source:sk:slk-fees",
+  "kind": "fee_schedule",
+  "name": "Slovak Medical Chamber: dues and fees (registration 13 euros; dues 165 euros; licence 66 euros)",
+  "place": "place:sk",
+  "publisher": "Slovenská lekárska komora",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.lekom.sk/pre-lekarov/prispevky-a-poplatky"
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Croatia's physicians' chamber.",
+  "id": "term:hr:hlk",
+  "name": "HLK",
+  "place": "place:hr",
+  "refs": [
+   "issuer:hr:hlk"
+  ],
+  "sources": [
+   {
+    "source": "source:hr:hlk-dues"
+   }
+  ],
+  "stands": "Hrvatska liječnička komora (Croatian Medical Chamber)",
+  "type": "term",
+  "url": "https://www.hlk.hr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Croatia's psychology regulator.",
+  "id": "term:hr:hpk",
+  "name": "HPK",
+  "place": "place:hr",
+  "refs": [
+   "issuer:hr:hpk"
+  ],
+  "sources": [
+   {
+    "source": "source:hr:hpk-register"
+   }
+  ],
+  "stands": "Hrvatska psihološka komora (Croatian Psychological Chamber)",
+  "type": "term",
+  "url": "https://www.psiholoska-komora.hr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Croatia's official gazette.",
+  "id": "term:hr:nn",
+  "name": "NN",
+  "place": "place:hr",
+  "refs": [
+   "rule:hr:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:hr:magic-mushrooms-eu"
+   }
+  ],
+  "stands": "Narodne novine (Official Gazette)",
+  "type": "term",
+  "url": "https://narodne-novine.nn.hr"
+ }
+]

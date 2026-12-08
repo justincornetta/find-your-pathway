@@ -1,0 +1,60 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:hr:physician",
+  "fees": [
+   "fee:hr:md-enrol",
+   "fee:hr:md-dues"
+  ],
+  "id": "route:hr:physician",
+  "kind": "original",
+  "name": "Physician, Croatian Medical Chamber member, specialist in psychiatry",
+  "place": "place:hr",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:hr:hlk-dues"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:hr:psychologist",
+  "fees": [
+   "fee:hr:psy-enrol",
+   "fee:hr:psy-trainee",
+   "fee:hr:psy-dues"
+  ],
+  "id": "route:hr:psychologist",
+  "kind": "original",
+  "name": "Licensed psychologist (Croatian Psychological Chamber member)",
+  "place": "place:hr",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:hr:hpk-register"
+   },
+   {
+    "source": "source:hr:hpk-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:hr:psych-masters"
+   }
+  ],
+  "type": "route"
+ }
+]

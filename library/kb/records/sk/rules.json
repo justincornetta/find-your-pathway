@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Act 139/1998; Criminal Code ss. 171-172 and annexes",
+  "id": "rule:sk:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:sk",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:sk:magic-mushrooms-eu"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal and a crime to possess. The Criminal Code annexes name psilocybin-containing fungi. Possessing a small amount for personal use (for mushrooms, up to 10 g of dry matter) carries up to two years; growing up to 40 fruiting bodies for own use up to one year.",
+  "type": "rule"
+ }
+]

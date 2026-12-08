@@ -1,0 +1,30 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:hr:hlk",
+  "kind": "regulator",
+  "name": "Croatian Medical Chamber (HLK)",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:hlk-dues"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.hlk.hr"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:hr:hpk",
+  "kind": "regulator",
+  "name": "Croatian Psychological Chamber (HPK)",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:hpk-register"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.psiholoska-komora.hr"
+ }
+]

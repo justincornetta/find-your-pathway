@@ -1,0 +1,16 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:hu:mok",
+  "kind": "regulator",
+  "name": "Hungarian Medical Chamber (Magyar Orvosi Kamara)",
+  "place": "place:hu",
+  "sources": [
+   {
+    "source": "source:hu:mok-membership"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mok.hu"
+ }
+]

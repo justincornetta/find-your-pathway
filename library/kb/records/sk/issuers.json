@@ -1,0 +1,30 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:sk:skp",
+  "kind": "regulator",
+  "name": "Slovak Chamber of Psychologists",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:skp-register"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.komorapsychologov.sk"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:sk:slk",
+  "kind": "regulator",
+  "name": "Slovak Medical Chamber",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:slk-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.lekom.sk"
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:bg:bls",
+  "kind": "regulator",
+  "name": "Bulgarian Medical Association (regional colleges)",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:bls-dues"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://blsbg.com"
+ }
+]

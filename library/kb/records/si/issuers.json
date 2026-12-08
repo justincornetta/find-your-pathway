@@ -1,0 +1,16 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:si:zzs",
+  "kind": "regulator",
+  "name": "Medical Chamber of Slovenia (Zdravniška zbornica Slovenije)",
+  "place": "place:si",
+  "sources": [
+   {
+    "source": "source:si:zzs-register"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.zdravniskazbornica.si"
+ }
+]

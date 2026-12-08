@@ -1,0 +1,95 @@
+[
+ {
+  "amount": 360.84,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:hr:physician",
+  "id": "fee:hr:md-dues",
+  "name": "Chamber dues (from Feb 2026)",
+  "notes": "30.07 euros a month, indexed to inflation.",
+  "per": "year",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:hlk-dues"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 15,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:hr:physician",
+  "id": "fee:hr:md-enrol",
+  "name": "First enrolment",
+  "notes": "200 euros for re-enrolment.",
+  "per": "once",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:hlk-dues"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 144,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:hr:psychologist",
+  "id": "fee:hr:psy-dues",
+  "name": "Chamber dues, employed members (2026)",
+  "notes": "12 euros a month; 6 for trainees; unemployed members are exempt.",
+  "per": "year",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:hpk-faq"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 26.54,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:hr:psychologist",
+  "id": "fee:hr:psy-enrol",
+  "name": "Chamber enrolment fee",
+  "per": "once",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:hpk-register"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 13.27,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:hr:psychologist",
+  "id": "fee:hr:psy-trainee",
+  "name": "Trainee register entry",
+  "per": "once",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:hpk-faq"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

@@ -1,0 +1,21 @@
+[
+ {
+  "amount": 148.8,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:bg:physician",
+  "id": "fee:bg:md-dues",
+  "name": "Minimum membership dues (2026)",
+  "notes": "12.40 euros a month, set at 2 percent of the minimum wage; regional colleges may charge more.",
+  "per": "year",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:bls-dues"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

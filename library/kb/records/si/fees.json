@@ -1,0 +1,21 @@
+[
+ {
+  "amount": 387.6,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:si:physician",
+  "id": "fee:si:md-dues",
+  "name": "Annual chamber dues, specialist under ten years after the exam",
+  "notes": "418.80 euros after ten years; 294 for specialists in training; free while unemployed.",
+  "per": "year",
+  "place": "place:si",
+  "sources": [
+   {
+    "source": "source:si:zzs-dues"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Control of Narcotic Substances Act; List I; Criminal Code art. 354a",
+  "id": "rule:bg:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:bg",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:bg:magic-mushrooms-eu"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal and a crime to possess. Psilocybin and psilocin are on List I, which covers any material containing them. Possession of high-risk drugs carries one to six years and a fine, or a fine in minor cases; carrying them across the border is smuggling.",
+  "type": "rule"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:bg:physician",
+  "fees": [
+   "fee:bg:md-dues"
+  ],
+  "id": "route:bg:physician",
+  "kind": "original",
+  "name": "Physician, Bulgarian Medical Association member, specialist in psychiatry",
+  "place": "place:bg",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:bg:bls-dues"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ }
+]

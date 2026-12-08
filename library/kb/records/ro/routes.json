@@ -1,0 +1,56 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ro:physician",
+  "fees": [
+   "fee:ro:md-enrol",
+   "fee:ro:md-dues"
+  ],
+  "id": "route:ro:physician",
+  "kind": "original",
+  "name": "Physician, College of Physicians member, specialist in psychiatry",
+  "place": "place:ro",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:ro:cmb-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ro:psychologist",
+  "fees": [
+   "fee:ro:psy-atestat",
+   "fee:ro:psy-dues"
+  ],
+  "id": "route:ro:psychologist",
+  "kind": "original",
+  "name": "Psychologist with right of free practice (atestat de liberă practică), e.g. clinical psychology",
+  "place": "place:ro",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:ro:mypraxio-cotizatie"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ro:psych-masters"
+   }
+  ],
+  "type": "route"
+ }
+]

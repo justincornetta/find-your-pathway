@@ -1,0 +1,33 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:si:physician",
+  "fees": [
+   "fee:si:md-dues"
+  ],
+  "id": "route:si:physician",
+  "kind": "original",
+  "name": "Physician in the register of the Medical Chamber, specialist in psychiatry",
+  "place": "place:si",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:si:zzs-register"
+   },
+   {
+    "source": "source:si:zzs-dues"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ }
+]

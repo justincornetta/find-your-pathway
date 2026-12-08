@@ -1,0 +1,35 @@
+[
+ {
+  "id": "source:hu:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:hu",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:hu:mok-membership",
+  "kind": "agency_page",
+  "name": "Hungarian Medical Chamber: membership (covers physicians and clinical psychologists)",
+  "place": "place:hu",
+  "publisher": "Magyar Orvosi Kamara",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://mok.hu/tagsagi-jelentkezes-informaciok-a-mokreg-programhoz"
+ },
+ {
+  "id": "source:hu:orvosok-lapja",
+  "kind": "agency_page",
+  "name": "Orvosok Lapja: what the chamber means for clinical psychologists (Oct 15, 2026)",
+  "place": "place:hu",
+  "publisher": "Magyar Orvosi Kamara",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://orvosoklapja.mok.hu/2026/10/15/mit-jelent-szamunkra-a-kamara/"
+ }
+]

@@ -1,0 +1,77 @@
+[
+ {
+  "amount": 1200,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "RON",
+  "for": "credential:ro:physician",
+  "id": "fee:ro:md-dues",
+  "name": "Membership dues (Bucharest)",
+  "notes": "100 lei a month; 50 for residents.",
+  "per": "year",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:cmb-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "RON",
+  "for": "credential:ro:physician",
+  "id": "fee:ro:md-enrol",
+  "name": "Enrolment fee (Bucharest)",
+  "per": "once",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:cmb-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "RON",
+  "for": "credential:ro:psychologist",
+  "id": "fee:ro:psy-atestat",
+  "name": "Practice certificate per specialty",
+  "notes": "150 lei for some categories, such as people with a disability.",
+  "per": "once",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:mypraxio-cotizatie"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "RON",
+  "for": "credential:ro:psychologist",
+  "id": "fee:ro:psy-dues",
+  "name": "Annual dues (2026)",
+  "notes": "Paid in two instalments of 125 lei; one fee regardless of the number of certificates.",
+  "per": "year",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:mypraxio-cotizatie"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

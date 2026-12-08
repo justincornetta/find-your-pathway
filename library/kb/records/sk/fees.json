@@ -1,0 +1,133 @@
+[
+ {
+  "amount": 165,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:sk:physician",
+  "id": "fee:sk:md-dues",
+  "name": "Membership dues, working physician aged 30 to 68 (2027)",
+  "notes": "60 euros under age 30.",
+  "per": "year",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:slk-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 66,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:sk:physician",
+  "id": "fee:sk:md-licence",
+  "name": "Licence for independent practice",
+  "per": "once",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:slk-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 13,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:sk:physician",
+  "id": "fee:sk:md-reg",
+  "name": "Registration fee",
+  "per": "once",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:slk-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 15,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:sk:physician",
+  "id": "fee:sk:md-register",
+  "name": "Annual register fee",
+  "per": "year",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:slk-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 66,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:sk:psychologist",
+  "id": "fee:sk:psy-licence",
+  "name": "Licence for independent health practice",
+  "per": "once",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:prouctovnik"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 13,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:sk:psychologist",
+  "id": "fee:sk:psy-reg",
+  "name": "Registration fee",
+  "per": "once",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:skp-register"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 15,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:sk:psychologist",
+  "id": "fee:sk:psy-register-annual",
+  "name": "Annual register fee",
+  "notes": "Optional membership costs 195 euros a year including this fee.",
+  "per": "year",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:skp-register"
+   },
+   {
+    "source": "source:sk:skp-faq"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

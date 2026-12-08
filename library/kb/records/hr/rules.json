@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Act on Combating Drug Abuse, art. 54; List of drugs (NN 19/23)",
+  "id": "rule:hr:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:hr",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:hr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal, with personal possession a misdemeanour. Psilocybin and psilocin are on the drug list (mushrooms are not named). Possession for personal use is punished by a fine or up to 90 days; supply is a crime.",
+  "type": "rule"
+ }
+]

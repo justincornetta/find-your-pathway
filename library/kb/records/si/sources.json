@@ -1,0 +1,35 @@
+[
+ {
+  "id": "source:si:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:si",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:si:zzs-dues",
+  "kind": "regulation",
+  "name": "Decision on membership fees of the Medical Chamber of Slovenia (consolidated; applies from 2023)",
+  "place": "place:si",
+  "publisher": "PISRS",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://pisrs.si/pregledPredpisa?id=SKLE6761&tab=analiticni"
+ },
+ {
+  "id": "source:si:zzs-register",
+  "kind": "agency_page",
+  "name": "Medical Chamber of Slovenia: register entry and membership",
+  "place": "place:si",
+  "publisher": "Zdravniška zbornica Slovenije",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.zdravniskazbornica.si/register-in-licence/clanstvo-in-registracija"
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "id": "source:hr:hlk-dues",
+  "kind": "fee_schedule",
+  "name": "Croatian Medical Chamber: enrolment and dues (first enrolment 15 euros; 30.07 euros a month from Feb 2026)",
+  "place": "place:hr",
+  "publisher": "Hrvatska liječnička komora",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.hlk.hr/clanarina.aspx"
+ },
+ {
+  "id": "source:hr:hpk-faq",
+  "kind": "fee_schedule",
+  "name": "Croatian Psychological Chamber: FAQ (2026 dues 12 euros a month; trainee register fee 13.27 euros)",
+  "place": "place:hr",
+  "publisher": "Hrvatska psihološka komora",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.psiholoska-komora.hr/cesta-pitanja-197/"
+ },
+ {
+  "id": "source:hr:hpk-register",
+  "kind": "fee_schedule",
+  "name": "Croatian Psychological Chamber: entry in the register of members (enrolment fee 26.54 euros)",
+  "place": "place:hr",
+  "publisher": "Hrvatska psihološka komora",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.psiholoska-komora.hr/upis-u-registar-clanova-hrvatske-psiholoske-komore-618/"
+ },
+ {
+  "id": "source:hr:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:hr",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ }
+]

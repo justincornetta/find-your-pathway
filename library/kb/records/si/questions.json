@@ -1,0 +1,155 @@
+[
+ {
+  "about": [
+   "issuer:si:zzs"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:si:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Slovenia?",
+  "notes": "None found.",
+  "place": "place:si",
+  "sources": [
+   {
+    "source": "source:si:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:si:zzs"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:si:counselor-credential",
+  "name": "Is there a licence for counsellors or psychotherapists in Slovenia?",
+  "notes": "Not regulated; a psychotherapy act has been discussed for years.",
+  "place": "place:si",
+  "sources": [
+   {
+    "source": "source:si:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:si:zzs"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:si:mft-credential",
+  "name": "Is there a licence for family therapists in Slovenia?",
+  "notes": "None found.",
+  "place": "place:si",
+  "sources": [
+   {
+    "source": "source:si:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:si:zzs"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:si:np-credential",
+  "name": "Does Slovenia license nurse practitioners?",
+  "notes": "No nurse practitioner title found.",
+  "place": "place:si",
+  "sources": [
+   {
+    "source": "source:si:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:si:zzs"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:si:pa-credential",
+  "name": "Does Slovenia have physician assistants?",
+  "notes": "No.",
+  "place": "place:si",
+  "sources": [
+   {
+    "source": "source:si:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:si:zzs"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:si:peer-credential",
+  "name": "Is there a credential for peer workers in Slovenia?",
+  "notes": "None found.",
+  "place": "place:si",
+  "sources": [
+   {
+    "source": "source:si:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:si:zzs"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:si:pharmacist-credential",
+  "name": "What does the Slovenian Chamber of Pharmacy charge?",
+  "notes": "Not checked.",
+  "place": "place:si",
+  "sources": [
+   {
+    "source": "source:si:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:si:zzs"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:si:psychologist-credential",
+  "name": "How are clinical psychologists licensed in Slovenia, and at what cost?",
+  "notes": "Clinical psychology is a health specialisation; the register and fees were not checked.",
+  "place": "place:si",
+  "sources": [
+   {
+    "source": "source:si:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:si:zzs"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:si:social-work-credential",
+  "name": "Is there a licence for social workers in Slovenia?",
+  "notes": "Not checked.",
+  "place": "place:si",
+  "sources": [
+   {
+    "source": "source:si:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]
