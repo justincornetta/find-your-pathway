@@ -352,6 +352,17 @@
   "url": "https://copelandcenter.com/content/alabama"
  },
  {
+  "id": "source:us-al:psilorecord-recruiting",
+  "kind": "dataset",
+  "name": "The Psilocybin Record: recruiting psilocybin trials by state (Alabama: UAB and VA sites)",
+  "place": "place:us-al",
+  "publisher": "The Psilocybin Record",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://psilocybinlegalization.com/clinical-trials/recruiting"
+ },
+ {
   "id": "source:us-al:triad-al",
   "kind": "agency_page",
   "name": "Triad: Alabama licensure pathways",

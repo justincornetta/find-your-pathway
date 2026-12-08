@@ -306,5 +306,27 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.legis.iowa.gov/docs/aco/bulletincontent/12-13-2023.Regulatory%20Analysis_2395938683981662.pdf"
+ },
+ {
+  "id": "source:us-ia:uiowa-aud-trial",
+  "kind": "agency_page",
+  "name": "University of Iowa Clinical Research and Trials: psilocybin or ketamine for alcohol use disorder (NCT06405607)",
+  "place": "place:us-ia",
+  "publisher": "University of Iowa Health Care",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://clinicaltrials.uihealthcare.org/studies/psilocybin-or-ketamine-alcohol-use-disorder-active-comparator-trial"
+ },
+ {
+  "id": "source:us-ia:uiowa-iprp",
+  "kind": "agency_page",
+  "name": "University of Iowa Psychedelics Research Program",
+  "place": "place:us-ia",
+  "publisher": "University of Iowa",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychedelics.lab.uiowa.edu/"
  }
 ]

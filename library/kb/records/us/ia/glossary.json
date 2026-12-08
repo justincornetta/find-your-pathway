@@ -37,6 +37,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "A recording of the brain's electrical activity.",
+  "id": "term:us-ia:eeg",
+  "name": "EEG",
+  "place": "place:us-ia",
+  "refs": [
+   "organization:us-ia:uiowa-iprp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ia:uiowa-iprp"
+   }
+  ],
+  "stands": "electroencephalography",
+  "type": "term",
+  "url": "https://psychedelics.lab.uiowa.edu/"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "IBC credential with IC&RC reciprocity.",
   "id": "term:us-ia:iadc",
   "name": "IADC",

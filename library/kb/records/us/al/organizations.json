@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-al:uab-psilocybin-research",
+  "kind": "research",
+  "name": "University of Alabama at Birmingham psilocybin research",
+  "notes": "UAB psychology and psychiatry teams list study staff contacts; good fit for coordinator and research assistant roles.",
+  "place": "place:us-al",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:psychedelic-researcher",
+   "role:world:trial-session-therapist",
+   "role:world:psychologist",
+   "role:world:addiction-counselor"
+  ],
+  "role": "UAB runs psilocybin trials for smoking cessation, fibromyalgia and (planned) methamphetamine use disorder, plus an industry depression trial; the Birmingham and Tuscaloosa VA centers are sites in a VA psilocybin trial for veterans.",
+  "sources": [
+   {
+    "source": "source:us-al:psilorecord-recruiting"
+   }
+  ],
+  "type": "organization",
+  "url": "https://psilocybinlegalization.com/clinical-trials/recruiting"
+ }
+]
