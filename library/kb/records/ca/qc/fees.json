@@ -131,6 +131,25 @@
   "type": "fee"
  },
  {
+  "amount": 352.44,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-qc:pharmacist",
+  "id": "fee:ca-qc:pharm-student-register",
+  "name": "Student register (whole program)",
+  "notes": "Taxes included; non-refundable. The permit fee varies with the month it is issued.",
+  "per": "once",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:opq-students"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
   "amount": 786.85,
   "audience": "everyone",
   "checked": "2026-12-04",

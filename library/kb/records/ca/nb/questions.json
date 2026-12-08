@@ -3,6 +3,8 @@
   "about": [
    "credential:ca-nb:lct"
   ],
+  "answer": "2,000 counselling hours, including 800 hours of direct client contact, under 50 hours of supervision, completed over two to five years (supervision rules revised December 10, 2025).",
+  "answered": "2026-12-07",
   "askOf": "issuer:ca-nb:cctnb",
   "checked": "2026-12-04",
   "id": "question:ca-nb:lct-hours-verify",
@@ -12,9 +14,12 @@
   "sources": [
    {
     "source": "source:ca-nb:nb-cctnb-apply"
+   },
+   {
+    "source": "source:ca-nb:cctnb-supervision-rules"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  },
  {

@@ -74,6 +74,7 @@
   "checked": "2026-12-04",
   "credential": "credential:ca-qc:pharmacist",
   "fees": [
+   "fee:ca-qc:pharm-student-register",
    "fee:ca-qc:pharm-annual"
   ],
   "id": "route:ca-qc:pharmacist",

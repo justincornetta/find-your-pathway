@@ -3,27 +3,8 @@
   "about": [
    "credential:us-mp:aprn"
   ],
-  "askOf": "issuer:us-mp:bon",
-  "checked": "2026-12-04",
-  "id": "question:us-mp:aprn-fees",
-  "name": "What does the Advanced Practice Registered Nurse (APRN) cost to apply for and renew?",
-  "notes": "The Board of Nursing publishes no current APRN fee schedule online.",
-  "place": "place:us-mp",
-  "sources": [
-   {
-    "source": "source:us-mp:mp-aanp"
-   },
-   {
-    "source": "source:us-mp:mp-bon-ccr"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
-   "credential:us-mp:aprn"
-  ],
+  "answer": "$300 for an initial or endorsement APRN license and $160 to renew (60 days before expiry; $180 within 30 days).",
+  "answered": "2026-12-07",
   "askOf": "issuer:us-mp:bon",
   "checked": "2026-12-04",
   "id": "question:us-mp:aprn-fees-verify",
@@ -33,9 +14,15 @@
   "sources": [
    {
     "source": "source:us-mp:mp-bon-ccr"
+   },
+   {
+    "source": "source:us-mp:nmibon-fees-2023"
+   },
+   {
+    "source": "source:us-mp:nmibon-aprn-renewal"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  },
  {

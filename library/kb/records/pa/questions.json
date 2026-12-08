@@ -105,6 +105,8 @@
   "about": [
    "rule:pa:baseline-legal-status"
   ],
+  "answer": "Article 320 of the Penal Code: buying or possessing a small quantity for one's own use is punished by 50 to 250 day-fines, weekend arrest or community service; a dependent user gets a security measure instead. Possession not for personal use carries eight to twelve years (art. 321).",
+  "answered": "2026-12-07",
   "checked": "2026-12-07",
   "id": "question:pa:possession-verify",
   "name": "How does Panama's Penal Code treat possession of a small amount for personal use?",
@@ -114,9 +116,12 @@
   "sources": [
    {
     "source": "source:pa:codigo-penal"
+   },
+   {
+    "source": "source:pa:cp-pa-mp"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  },
  {

@@ -240,5 +240,27 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.cnmilicensing.gov.mp/wp-content/uploads/2025/06/Social-Work-Application.pdf"
+ },
+ {
+  "id": "source:us-mp:nmibon-aprn-renewal",
+  "kind": "form",
+  "name": "NMI Board of Nursing: APRN renewal checklist (Feb 8, 2024)",
+  "place": "place:us-mp",
+  "publisher": "NMI Board of Nursing",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nmibon.info/wp-content/uploads/2024/04/doc-16.-aprn-renewal-requirements-02.08.2024.pdf"
+ },
+ {
+  "id": "source:us-mp:nmibon-fees-2023",
+  "kind": "fee_schedule",
+  "name": "NMI Board of Nursing fee schedule (Nov 14, 2023)",
+  "place": "place:us-mp",
+  "publisher": "NMI Board of Nursing",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nmibon.info/wp-content/uploads/2023/11/11.14.23-fee-schedule-1.pdf"
  }
 ]

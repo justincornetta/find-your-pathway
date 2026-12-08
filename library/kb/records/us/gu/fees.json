@@ -37,6 +37,44 @@
   "type": "fee"
  },
  {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:lcsw",
+  "id": "fee:us-gu:lcsw-application",
+  "name": "Application and license",
+  "notes": "The board currently charges no fee for any licensing service.",
+  "per": "once",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gbsw-faq"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-gu:lcsw",
+  "id": "fee:us-gu:lcsw-renewal",
+  "name": "Biennial renewal",
+  "notes": "No fee currently charged.",
+  "per": "period",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gbsw-faq"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 300,
   "audience": "everyone",
   "checked": "2026-12-04",

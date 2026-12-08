@@ -97,5 +97,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://ns-rp.ca/about-nsbep/all-fees/"
+ },
+ {
+  "id": "source:ca-ns:nscsw-clinical",
+  "kind": "agency_page",
+  "name": "NSCSW: clinical registration requirements",
+  "place": "place:ca-ns",
+  "publisher": "Nova Scotia College of Social Workers",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nscsw.org/applicants/clinical-application/"
  }
 ]

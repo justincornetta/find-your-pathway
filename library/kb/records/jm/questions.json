@@ -20,6 +20,8 @@
   "about": [
    "credential:jm:mhpnp"
   ],
+  "answer": "No. The Nurses and Midwives (Amendment) Bill was still being drafted at the end of the 2025-2026 legislative year, and the ministry was awaiting an updated bill from the drafters in mid-2026.",
+  "answered": "2026-12-07",
   "askOf": "issuer:jm:ncj",
   "checked": "2026-12-07",
   "id": "question:jm:aprn-law-verify",
@@ -29,15 +31,23 @@
   "sources": [
    {
     "source": "source:jm:moh-aprn"
+   },
+   {
+    "source": "source:jm:goj-leg-2026"
+   },
+   {
+    "source": "source:jm:mohw-2026-highlights"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  },
  {
   "about": [
    "credential:jm:physician"
   ],
+  "answer": "Not published. The council publishes annual practising certificate fees (J$10,000 to J$24,000 by years in practice, from April 2024) but not the one-time registration fee.",
+  "answered": "2026-12-07",
   "askOf": "issuer:jm:mcj",
   "checked": "2026-12-07",
   "id": "question:jm:mcj-registration-fee-verify",
@@ -47,9 +57,12 @@
   "sources": [
    {
     "source": "source:jm:mcj-existing"
+   },
+   {
+    "source": "source:jm:mcj-pc-fees-2024"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  },
  {
@@ -107,6 +120,8 @@
   "about": [
    "rule:jm:baseline-legal-status"
   ],
+  "answer": "Not on the face of the Act. Part IV of the Dangerous Drugs Act lists opiates, coca derivatives and cannabis extracts, and neither the Act nor its regulations name psilocybin or psilocin. The minister can extend Part IV to other drugs by order; no such order for psilocybin was found.",
+  "answered": "2026-12-07",
   "checked": "2026-12-07",
   "id": "question:jm:psilocybin-status-verify",
   "name": "Is purified psilocybin (as opposed to the mushrooms) controlled under Jamaica's Dangerous Drugs Act?",
@@ -119,9 +134,12 @@
    },
    {
     "source": "source:jm:hs-jamaica"
+   },
+   {
+    "source": "source:jm:moj-dda"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  },
  {

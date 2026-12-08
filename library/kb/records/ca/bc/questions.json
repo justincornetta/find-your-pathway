@@ -24,6 +24,8 @@
    "rule:ca-bc:psychotherapy-regulation",
    "credential:ca-bc:rcc"
   ],
+  "answer": "Not yet set. CHCPBC's bylaws of October 31, 2026 list no psychotherapy fees; eligibility standards were to be consulted on in fall 2026, applications from experienced practitioners are expected to open in summer 2027, and licensure is required from November 29, 2027.",
+  "answered": "2026-12-07",
   "askOf": "issuer:ca-bc:chcpbc",
   "checked": "2026-12-04",
   "id": "question:ca-bc:psychotherapy-fees-verify",
@@ -33,9 +35,12 @@
   "sources": [
    {
     "source": "source:ca-bc:bc-chcpbc-psychotherapy"
+   },
+   {
+    "source": "source:ca-bc:chcpbc-bylaws-2026"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  }
 ]

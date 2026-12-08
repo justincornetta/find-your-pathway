@@ -78,6 +78,28 @@
   "url": "https://portal.psicologiacr.com/ServiceRequests/Details?serviceRequestTypeId=IncorporationProcess"
  },
  {
+  "id": "source:cr:cppcr-portal-incorporacion",
+  "kind": "agency_page",
+  "name": "CPPCR service portal: incorporation process (₡45,000; 50-hour ethics course required)",
+  "place": "place:cr",
+  "publisher": "Colegio de Profesionales en Psicología de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://portal.psicologiacr.com/ServiceRequests/Details?serviceRequestTypeId=IncorporationProcess"
+ },
+ {
+  "id": "source:cr:ecom-2023",
+  "kind": "form",
+  "name": "ECOM-CR first call (August 2023): exam cost ₡125,000 for graduates",
+  "place": "place:cr",
+  "publisher": "Colegio de Médicos y Cirujanos de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.medicos.cr/ecomcr/wp-content/uploads/2023/06/CONVOCATORIA-I.pdf"
+ },
+ {
   "id": "source:cr:larepublica-plantas",
   "kind": "agency_page",
   "name": "La República: Wellness tourism and sacred plants in Costa Rica, the need for clear regulation",

@@ -321,6 +321,25 @@
   "type": "fee"
  },
  {
+  "amount": 80,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:pharmacist",
+  "id": "fee:us-vi:pharm-renewal",
+  "name": "Annual renewal",
+  "notes": "Paid December 1 to 31; licenses expire December 31.",
+  "per": "year",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-27-148"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 125,
   "audience": "everyone",
   "checked": "2026-12-04",
@@ -337,6 +356,46 @@
    }
   ],
   "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:psychologist",
+  "id": "fee:us-vi:psy-license",
+  "name": "Original license (statutory minimum)",
+  "per": "once",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-psy-board-faq"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vi:psychologist",
+  "id": "fee:us-vi:psy-renewal",
+  "name": "Biennial renewal",
+  "notes": "$250 for associate psychologists; $50 extra if renewed after expiry.",
+  "per": "period",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-psy-board-faq"
+   },
+   {
+    "source": "source:us-vi:vi-psy-board-renew"
+   }
+  ],
+  "stage": "renewal",
   "type": "fee"
  },
  {

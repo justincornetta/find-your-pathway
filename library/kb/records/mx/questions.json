@@ -105,6 +105,8 @@
   "about": [
    "rule:mx:scjn-mushrooms-case"
   ],
+  "answer": "No. The outgoing First Chamber left the case undecided in August 2025, and no ruling by the new court had been published as of November 2026.",
+  "answered": "2026-12-07",
   "checked": "2026-12-07",
   "id": "question:mx:scjn-374-verify",
   "name": "Has the Supreme Court decided Amparo en Revisión 374/2020 on hallucinogenic mushrooms since September 2025?",
@@ -114,9 +116,12 @@
   "sources": [
    {
     "source": "source:mx:scjn-374-sent-on"
+   },
+   {
+    "source": "source:mx:lifesynergy-mx-2026"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  }
 ]

@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:us-pr:pr-20-lpra-409n",
+  "kind": "statute",
+  "name": "20 L.P.R.A. § 409n, pharmacy fees (pharmacist license $100 until the board sets fees by regulation)",
+  "place": "place:us-pr",
+  "publisher": "Justia",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://law.justia.com/codes/puerto-rico/2024/title-twenty/chapter-20/subchapter-iv/409n/"
+ },
+ {
   "id": "source:us-pr:pr-aprn-renewal",
   "kind": "form",
   "name": "Requisitos de renovación de licencia de Práctica Avanzada ($50; 50 hours)",
@@ -515,5 +526,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://dts.poderjudicial.pr/ta/2026/TA2025CE00709-21012026.PDF"
+ },
+ {
+  "id": "source:us-pr:pucpr-psy-costs",
+  "kind": "handbook",
+  "name": "PUCPR: psychology reválida costs, citing the Junta Examinadora de Psicólogos' 2018 manual",
+  "place": "place:us-pr",
+  "publisher": "Pontificia Universidad Católica de Puerto Rico",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://colegios.pucpr.edu/wp-content/uploads/2019/05/Examen-Rev%C3%A1lida-Psicolog%C3%ADa-Escolar.pdf"
  }
 ]

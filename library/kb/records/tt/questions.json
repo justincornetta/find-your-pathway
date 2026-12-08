@@ -20,6 +20,8 @@
   "about": [
    "credential:tt:apn"
   ],
+  "answer": "Not published. The Nurses and Midwives Registration Regulations' fee schedule predates the 2014 amendment that created the advanced practice nurse register, and no newer schedule was found.",
+  "answered": "2026-12-07",
   "askOf": "issuer:tt:nursing-council",
   "checked": "2026-12-07",
   "id": "question:tt:apn-fees-verify",
@@ -29,9 +31,12 @@
   "sources": [
    {
     "source": "source:tt:nursing-act"
+   },
+   {
+    "source": "source:tt:tt-nmr-act"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  },
  {

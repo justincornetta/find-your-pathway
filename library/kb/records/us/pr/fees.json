@@ -337,6 +337,25 @@
   "type": "fee"
  },
  {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pr:psychologist",
+  "id": "fee:us-pr:psy-license",
+  "name": "License issuance",
+  "notes": "Plus $30 to register the license; amounts from the board's 2018 manual.",
+  "per": "once",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pucpr-psy-costs"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
   "amount": 60,
   "audience": "everyone",
   "checked": "2026-12-04",

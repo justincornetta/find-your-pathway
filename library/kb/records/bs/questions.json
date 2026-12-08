@@ -37,6 +37,8 @@
   "about": [
    "credential:bs:clinical-psychologist"
   ],
+  "answer": "The government's licensing service page lists BS$210 a year for HPC professions, including clinical psychology: the $200 licence plus a $10 licence identification fee. Registration is a one-time fee equal to the annual licence fee. The council's own 2020 fee schedule could not be read.",
+  "answered": "2026-12-07",
   "askOf": "issuer:bs:hpc",
   "checked": "2026-12-07",
   "id": "question:bs:hpc-fees-verify",
@@ -46,9 +48,12 @@
   "sources": [
    {
     "source": "source:bs:hpc-fees"
+   },
+   {
+    "source": "source:bs:gov-hpc-annual"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  },
  {
@@ -72,6 +77,8 @@
   "about": [
    "rule:bs:baseline-legal-status"
   ],
+  "answer": "Psilocybin is controlled. The Dangerous Drugs (Application) Order, 1994 (S.I. 77 of 1994) applies Part IV of the Act to psilocybine and psilocine, and the 2024 replacement order also lists psilocybine. Neither names the mushrooms, which are reached as preparations containing the drug. Police seized psilocybin mushrooms and arrested the operators of an unlicensed retreat in August 2024.",
+  "answered": "2026-12-07",
   "checked": "2026-12-07",
   "id": "question:bs:mushrooms-verify",
   "name": "Are psilocybin mushrooms a dangerous drug under the Bahamas Dangerous Drugs Act?",
@@ -84,9 +91,15 @@
    },
    {
     "source": "source:bs:ewnews-mushrooms"
+   },
+   {
+    "source": "source:bs:dda-application-2024"
+   },
+   {
+    "source": "source:bs:2cb-bahamas"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  },
  {

@@ -312,6 +312,7 @@
   "credential": "credential:us-pr:psychologist",
   "fees": [
    "fee:us-pr:psy-exam",
+   "fee:us-pr:psy-license",
    "fee:us-pr:psy-renewal"
   ],
   "id": "route:us-pr:psychologist",

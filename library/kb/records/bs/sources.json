@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:bs:2cb-bahamas",
+  "kind": "agency_page",
+  "name": "2CB.com: psilocybin in the Bahamas, read from the 1994 Application Order (verified Oct 2, 2026)",
+  "place": "place:bs",
+  "publisher": "2CB.com",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://2cb.com/legality/psilocybin/bahamas"
+ },
+ {
   "id": "source:bs:cannabis-bill-2023",
   "kind": "proposed_regulation",
   "name": "Cannabis Bill, 2023",
@@ -9,6 +20,18 @@
   "tier": "primary",
   "type": "source",
   "url": "https://opm.gov.bs/wp-content/uploads/2023/08/Cannabis-Bill-2023.pdf"
+ },
+ {
+  "id": "source:bs:dda-application-2024",
+  "kind": "regulation",
+  "name": "Dangerous Drugs (Application) Order, 2024 (lists psilocybine; revokes S.I. 77 of 1994)",
+  "notes": "Published without an S.I. number or execution date; read with the 1994 order.",
+  "place": "place:bs",
+  "publisher": "Office of the Attorney General, The Bahamas",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cdn.bahamas.gov.bs/tenant/tenantministryofattorneygenera/documents/DANGEROUS-DRUGS-APPLICATION-ORDER-2024-20250428105103.pdf"
  },
  {
   "id": "source:bs:dda-bill-2023",
@@ -42,6 +65,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.bahamas.gov.bs/service/health-professionals-registration-of"
+ },
+ {
+  "id": "source:bs:gov-hpc-annual",
+  "kind": "agency_page",
+  "name": "Government of The Bahamas: Health Professionals' Annual Licensing (BS$210 including BS$10 licence identification fee)",
+  "place": "place:bs",
+  "publisher": "Government of The Bahamas",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bahamas.gov.bs/service/health-professionals-annual-licensing"
  },
  {
   "id": "source:bs:gov-medical-licence",

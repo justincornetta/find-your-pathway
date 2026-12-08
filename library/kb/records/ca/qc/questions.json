@@ -3,6 +3,8 @@
   "about": [
    "credential:ca-qc:ipssm"
   ],
+  "answer": "The exam's structure is confirmed in the OIIQ's IPS exam guide (two parts, offered in May and November). The $770.33 fee is not on an OIIQ page read; the last amount the OIIQ published, on its 2020 registration form, was $735.84.",
+  "answered": "2026-12-07",
   "askOf": "issuer:ca-qc:oiiq",
   "checked": "2026-12-04",
   "id": "question:ca-qc:ipssm-verify",
@@ -12,9 +14,15 @@
   "sources": [
    {
     "source": "source:ca-qc:qc-ipssm"
+   },
+   {
+    "source": "source:ca-qc:oiiq-ips-exam-guide"
+   },
+   {
+    "source": "source:ca-qc:oiiq-ips-exam-form-2020"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  },
  {
@@ -39,6 +47,8 @@
   "about": [
    "credential:ca-qc:pharmacist"
   ],
+  "answer": "Students pay $352.44 (taxes included) to join the Ordre's student register for the whole program. The permit fee varies with the month the permit is issued and is charged with the first dues and insurance; the Ordre's tariff list could not be read.",
+  "answered": "2026-12-07",
   "askOf": "issuer:ca-qc:ordre-pharmaciens",
   "checked": "2026-12-04",
   "id": "question:ca-qc:pharmacist-entry-verify",
@@ -48,9 +58,12 @@
   "sources": [
    {
     "source": "source:ca-qc:qc-pharm-dues"
+   },
+   {
+    "source": "source:ca-qc:opq-students"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  }
 ]

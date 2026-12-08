@@ -49,7 +49,7 @@
   "checked": "2026-12-04",
   "id": "question:us-pr:pharm-license-fee-verify",
   "name": "Does the pharmacy board charge a separate license fee after the reválida, and how much?",
-  "notes": "The practice application form on the board page is a scanned image with no readable text.",
+  "notes": "Parked Dec 7, 2026: the statute sets a $100 pharmacist license fee only until the board sets fees by regulation, and the board's current exam and renewal fees differ from the statute's, so the $100 may be superseded. The board's practice application is a scanned image.",
   "place": "place:us-pr",
   "sources": [
    {
@@ -57,15 +57,20 @@
    },
    {
     "source": "source:us-pr:pr-farm-exam"
+   },
+   {
+    "source": "source:us-pr:pr-20-lpra-409n"
    }
   ],
-  "status": "open",
+  "status": "parked",
   "type": "question"
  },
  {
   "about": [
    "credential:us-pr:psychologist"
   ],
+  "answer": "The board's 2018 exam and licensing manual lists $100 for the license and $30 to register it; no newer amount was found.",
+  "answered": "2026-12-07",
   "askOf": "issuer:us-pr:jep",
   "checked": "2026-12-04",
   "id": "question:us-pr:psy-license-fee-verify",
@@ -78,9 +83,12 @@
    },
    {
     "source": "source:us-pr:pr-psy-exam"
+   },
+   {
+    "source": "source:us-pr:pucpr-psy-costs"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  }
 ]

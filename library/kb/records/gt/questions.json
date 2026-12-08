@@ -20,6 +20,8 @@
   "about": [
    "credential:gt:medico"
   ],
+  "answer": "Not published. The college's pages list payment channels but no amounts; the record keeps the 2017 figures, marked as such.",
+  "answered": "2026-12-07",
   "askOf": "issuer:gt:cmcg",
   "checked": "2026-12-07",
   "id": "question:gt:cmcg-fees-verify",
@@ -31,13 +33,15 @@
     "source": "source:gt:cmcg-fees-2017"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  },
  {
   "about": [
    "credential:gt:farmaceutico"
   ],
+  "answer": "Not published. COFAQUI's statutes leave the entry fee to its General Assembly; the 2017 figure of Q1,370 is the latest found.",
+  "answered": "2026-12-07",
   "askOf": "issuer:gt:cofaqui",
   "checked": "2026-12-07",
   "id": "question:gt:cofaqui-fees-verify",
@@ -49,7 +53,7 @@
     "source": "source:gt:cofaqui-fees-2017"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  },
  {

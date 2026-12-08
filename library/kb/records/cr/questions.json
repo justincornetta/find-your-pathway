@@ -37,6 +37,8 @@
   "about": [
    "credential:cr:psicologo"
   ],
+  "answer": "Not published. The CPPCR's incorporation procedure says the executive director sets the course fee each year; the service portal lists only the ₡45,000 incorporation fee.",
+  "answered": "2026-12-07",
   "askOf": "issuer:cr:cppcr",
   "checked": "2026-12-07",
   "id": "question:cr:cppcr-ethics-fee-verify",
@@ -46,15 +48,20 @@
   "sources": [
    {
     "source": "source:cr:cppcr-incorporation"
+   },
+   {
+    "source": "source:cr:cppcr-portal-incorporacion"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  },
  {
   "about": [
    "credential:cr:medico"
   ],
+  "answer": "Not published for 2026-2027: the college says the amount is on its service platform. The first call in 2023 charged ₡125,000 for new graduates. Specialty registration fees are set by the governing board and not published.",
+  "answered": "2026-12-07",
   "askOf": "issuer:cr:cmc",
   "checked": "2026-12-07",
   "id": "question:cr:ecom-fee-verify",
@@ -64,9 +71,12 @@
   "sources": [
    {
     "source": "source:cr:cmc-incorporacion"
+   },
+   {
+    "source": "source:cr:ecom-2023"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  },
  {

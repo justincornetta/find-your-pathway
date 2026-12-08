@@ -13,12 +13,15 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def main():
-    rows, checks = {}, {}
+    rows, checks, parked = {}, {}, {}
     for path in sorted(glob.glob(os.path.join(ROOT, "records", "**", "*questions.json"), recursive=True)):
         for q in json.load(open(path)):
+            place = q["id"].split(":")[1]
+            if q.get("status") == "parked" and q["id"].endswith(("-fees", "-verify")):
+                parked.setdefault(place, []).append(q)
+                continue
             if q.get("status") != "open":
                 continue
-            place = q["id"].split(":")[1]
             if q["id"].endswith("-fees"):
                 rows.setdefault(place, []).append(q)
             elif q["id"].endswith("-verify"):
@@ -46,9 +49,20 @@ def main():
             about = ", ".join(q.get("about", []))
             out.append(f"- **{q['name']}** ({about}): {q.get('notes', '')}")
         out.append("")
+    nparked = sum(len(v) for v in parked.values())
+    out += ["# Parked: needs a direct inquiry", "",
+            "Checked in the final pass and still unresolved from published sources; answer by asking the named body. Generated from parked questions.", "",
+            f"{nparked} parked across {len(parked)} places.", ""]
+    for place in sorted(parked):
+        out.append(f"## {place}")
+        out.append("")
+        for q in sorted(parked[place], key=lambda r: r["id"]):
+            about = ", ".join(q.get("about", []))
+            out.append(f"- **{q['name']}** ({about}): {q.get('notes', '')}")
+        out.append("")
     with open(os.path.join(ROOT, "FEE-GAPS.md"), "w") as f:
         f.write("\n".join(out))
-    print(f"{total} fee gaps across {len(rows)} places; {nchecks} other checks")
+    print(f"{total} fee gaps across {len(rows)} places; {nchecks} other checks; {nparked} parked")
 
 
 if __name__ == "__main__":

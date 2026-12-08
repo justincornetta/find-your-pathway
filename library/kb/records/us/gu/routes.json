@@ -62,6 +62,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-gu:lcsw",
+  "fees": [
+   "fee:us-gu:lcsw-application",
+   "fee:us-gu:lcsw-renewal"
+  ],
   "id": "route:us-gu:lcsw",
   "kind": "original",
   "name": "Licensed Clinical Social Worker (LCSW)",

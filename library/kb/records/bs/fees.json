@@ -66,11 +66,15 @@
   "for": "credential:bs:clinical-psychologist",
   "id": "fee:bs:psy-licence",
   "name": "Annual licence",
+  "notes": "Plus a $10 licence identification fee (BS$210 in all).",
   "per": "year",
   "place": "place:bs",
   "sources": [
    {
     "source": "source:bs:hpc-regs"
+   },
+   {
+    "source": "source:bs:gov-hpc-annual"
    }
   ],
   "stage": "renewal",

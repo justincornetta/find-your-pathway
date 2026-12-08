@@ -45,6 +45,8 @@
    "rule:ca-ab:psychedelic-treatment-services",
    "credential:ca-ab:pdts-licence"
   ],
+  "answer": "The Standards (January 16, 2023) name no course or hours. Section 23 requires personnel to be qualified or trained in whatever the medical director requires; the regulation itself requires prescribers to be psychiatrists (or physicians consulting one) and therapists to hold a regulated psychosocial-intervention licence plus a clinical master's or five years' experience.",
+  "answered": "2026-12-07",
   "askOf": "issuer:ca-ab:mha",
   "checked": "2026-12-04",
   "id": "question:ca-ab:pdts-standards-verify",
@@ -58,9 +60,12 @@
    },
    {
     "source": "source:ca-ab:ab-mhspr"
+   },
+   {
+    "source": "source:ca-ab:ab-pdts-standards"
    }
   ],
-  "status": "open",
+  "status": "answered",
   "type": "question"
  }
 ]

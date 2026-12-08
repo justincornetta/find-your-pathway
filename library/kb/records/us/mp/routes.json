@@ -2,6 +2,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-mp:aprn",
+  "fees": [
+   "fee:us-mp:aprn-application",
+   "fee:us-mp:aprn-renewal"
+  ],
   "id": "route:us-mp:aprn",
   "kind": "original",
   "name": "Advanced Practice Registered Nurse (APRN)",

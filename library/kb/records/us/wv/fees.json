@@ -140,10 +140,13 @@
   "for": "credential:us-wv:licsw",
   "id": "fee:us-wv:licsw-renewal",
   "name": "Biennial renewal",
-  "notes": "Amount in the July 2022 rule version.",
+  "notes": "Unchanged in the rule effective October 9, 2026.",
   "per": "period",
   "place": "place:us-wv",
   "sources": [
+   {
+    "source": "source:us-wv:wv-25csr3-2026"
+   },
    {
     "source": "source:us-wv:wv-sw-fees-2022"
    }

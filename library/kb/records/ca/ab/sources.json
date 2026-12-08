@@ -251,5 +251,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.alberta.ca/psychedelic-drug-treatment-service-provider-licensing"
+ },
+ {
+  "id": "source:ca-ab:ab-pdts-standards",
+  "kind": "standard_doc",
+  "name": "Psychedelic Drug Treatment Services Standards (January 16, 2023)",
+  "place": "place:ca-ab",
+  "publisher": "Alberta Mental Health and Addiction",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://open.alberta.ca/dataset/a9adf7fa-bc51-414b-9230-dde265220ee9/resource/36ab2f25-cf94-4957-b07a-a421fcad960f/download/mha-psychedelic-drug-treatment-services-standards.pdf"
  }
 ]

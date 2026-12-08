@@ -218,7 +218,8 @@
   "credential": "credential:us-vi:pharmacist",
   "fees": [
    "fee:us-vi:pharm-application",
-   "fee:us-vi:pharm-license"
+   "fee:us-vi:pharm-license",
+   "fee:us-vi:pharm-renewal"
   ],
   "id": "route:us-vi:pharmacist",
   "kind": "original",
@@ -300,7 +301,9 @@
   "checked": "2026-12-04",
   "credential": "credential:us-vi:psychologist",
   "fees": [
-   "fee:us-vi:psy-application"
+   "fee:us-vi:psy-application",
+   "fee:us-vi:psy-license",
+   "fee:us-vi:psy-renewal"
   ],
   "id": "route:us-vi:psychologist",
   "kind": "original",

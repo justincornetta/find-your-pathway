@@ -1,5 +1,38 @@
 [
  {
+  "id": "source:ca-qc:oiiq-ips-exam-form-2020",
+  "kind": "form",
+  "name": "OIIQ: IPS exam registration form (March 2020 session; $735.84)",
+  "place": "place:ca-qc",
+  "publisher": "Ordre des infirmières et infirmiers du Québec",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.oiiq.org/w/formulaires/3003-ips-exam-insc-dem.pdf"
+ },
+ {
+  "id": "source:ca-qc:oiiq-ips-exam-guide",
+  "kind": "exam_bulletin",
+  "name": "OIIQ: information on the IPS professional exam (2024 update)",
+  "place": "place:ca-qc",
+  "publisher": "Ordre des infirmières et infirmiers du Québec",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.oiiq.org/documents/20147/11925201/guide-ips-ex-maj-2024-fr-vf-pre-pdf.pdf/14f95cab-81ae-35af-b01f-bfb119a6123a?t=1720189612516"
+ },
+ {
+  "id": "source:ca-qc:opq-students",
+  "kind": "agency_page",
+  "name": "Ordre des pharmaciens du Québec: students trained in Quebec (student register $352.44)",
+  "place": "place:ca-qc",
+  "publisher": "Ordre des pharmaciens du Québec",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.opq.org/devenir-pharmacien-au-quebec/admission/etudiants-quebec/"
+ },
+ {
   "id": "source:ca-qc:qc-cmq-fees",
   "kind": "fee_schedule",
   "name": "Collège des médecins du Québec: fee schedule (from April 1, 2026; 2026-2027 dues)",

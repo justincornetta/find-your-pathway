@@ -44,6 +44,17 @@
   "url": "https://law.justia.com/codes/virgin-islands/2019/title-27/chapter-1/subchapter-vi/146/"
  },
  {
+  "id": "source:us-vi:vi-27-148",
+  "kind": "statute",
+  "name": "27 V.I.C. § 148, expiration of license; annual renewal; fee ($80)",
+  "place": "place:us-vi",
+  "publisher": "Justia",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://law.justia.com/codes/virgin-islands/title-27/chapter-1/subchapter-vi/148/"
+ },
+ {
   "id": "source:us-vi:vi-27-4a",
   "kind": "statute",
   "name": "27 V.I.C. ch. 4A, The Practice of Professional Counseling Services (§§ 207-209 qualifications; § 211 fees and renewal)",
@@ -141,6 +152,28 @@
   "tier": "primary",
   "type": "source",
   "url": "https://doh.vi.gov/sites/default/files/Psychology%20Application.pdf"
+ },
+ {
+  "id": "source:us-vi:vi-psy-board-faq",
+  "kind": "agency_page",
+  "name": "USVI Board of Psychology Examiners: FAQ (license fees and biennial renewal)",
+  "place": "place:us-vi",
+  "publisher": "USVI Board of Psychology Examiners",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.usvipsychologyboard.com/faq/"
+ },
+ {
+  "id": "source:us-vi:vi-psy-board-renew",
+  "kind": "agency_page",
+  "name": "USVI Board of Psychology Examiners: renew a license ($300)",
+  "place": "place:us-vi",
+  "publisher": "USVI Board of Psychology Examiners",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.usvipsychologyboard.com/renew/"
  },
  {
   "id": "source:us-vi:vi-sw-req",
