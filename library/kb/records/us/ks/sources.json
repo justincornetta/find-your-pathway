@@ -262,5 +262,16 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.triadhq.com/path-to-licensure/kansas"
+ },
+ {
+  "id": "source:us-ks:kumc-psych-studies",
+  "kind": "agency_page",
+  "name": "University of Kansas Medical Center Psychiatry: clinical research studies (REKINDLE psychedelic study)",
+  "place": "place:us-ks",
+  "publisher": "University of Kansas Medical Center",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.kumc.edu/school-of-medicine/academics/departments/psychiatry-and-behavioral-sciences/research/clinical-research-studies.html"
  }
 ]

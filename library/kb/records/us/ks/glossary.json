@@ -127,6 +127,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "Kansas's flagship public university.",
+  "id": "term:us-ks:ku",
+  "name": "KU",
+  "place": "place:us-ks",
+  "refs": [
+   "organization:us-ks:kumc-psychedelic-trials"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ks:kumc-psych-studies"
+   }
+  ],
+  "stands": "University of Kansas",
+  "type": "term",
+  "url": "https://www.ku.edu"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Kansas's bachelor's-level addiction counselor license.",
   "id": "term:us-ks:lac",
   "name": "LAC",

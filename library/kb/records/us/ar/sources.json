@@ -339,5 +339,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://healthy.arkansas.gov/programs-services/topics/arkansas-social-work-licensing-board"
+ },
+ {
+  "id": "source:us-ar:uams-fantegrossi",
+  "kind": "agency_page",
+  "name": "UAMS Pharmacology and Toxicology: Fantegrossi Laboratory",
+  "place": "place:us-ar",
+  "publisher": "University of Arkansas for Medical Sciences",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://medicine.uams.edu/pharmtox/faculty/primary-faculty/william-e-fantegrossi-ph-d/fantegrossi-research/"
  }
 ]
