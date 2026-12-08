@@ -1,5 +1,27 @@
 [
  {
+  "id": "source:us-pr:cpi-pr-2026",
+  "kind": "agency_page",
+  "name": "Centro de Periodismo Investigativo: Puerto Rico weighs psychedelic drug trials, but funding remains uncertain (Oct 29, 2026)",
+  "place": "place:us-pr",
+  "publisher": "Centro de Periodismo Investigativo",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://periodismoinvestigativo.com/en/2026/10/puerto-rico-psychedelic-drug-clinical-trials-funding/"
+ },
+ {
+  "id": "source:us-pr:nct07369102",
+  "kind": "dataset",
+  "name": "ClinicalTrials.gov NCT07369102: esketamine with or without psychedelic integration therapy (University of Puerto Rico)",
+  "place": "place:us-pr",
+  "publisher": "ClinicalTrials.gov",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://clinicaltrials.gov/study/NCT07369102"
+ },
+ {
   "id": "source:us-pr:pr-20-lpra-409n",
   "kind": "statute",
   "name": "20 L.P.R.A. § 409n, pharmacy fees (pharmacist license $100 until the board sets fees by regulation)",
@@ -473,6 +495,17 @@
   "url": "https://www.salud.pr.gov/CMS/DOWNLOAD/7295"
  },
  {
+  "id": "source:us-pr:pr-salud-comite",
+  "kind": "agency_page",
+  "name": "Departamento de Salud: Comité Asesor Científico y Regulatorio para el Fortalecimiento de la Investigación Clínica en Terapias Emergentes (OE-2026-037)",
+  "place": "place:us-pr",
+  "publisher": "Departamento de Salud de Puerto Rico",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.salud.pr.gov/CMS/579"
+ },
+ {
   "id": "source:us-pr:pr-sw-masters",
   "kind": "form",
   "name": "Licencia permanente por maestría del profesional de trabajo social ($100; $25 more from July 1, 2026)",
@@ -526,6 +559,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://dts.poderjudicial.pr/ta/2026/TA2025CE00709-21012026.PDF"
+ },
+ {
+  "id": "source:us-pr:prisma-pr",
+  "kind": "agency_page",
+  "name": "PRISMA: psychedelic research, education and early-career mentorship in Puerto Rico",
+  "place": "place:us-pr",
+  "publisher": "PRISMA",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://prismapr.org/"
  },
  {
   "id": "source:us-pr:pucpr-psy-costs",

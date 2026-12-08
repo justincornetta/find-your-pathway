@@ -142,5 +142,41 @@
   "stands": "Professional Credential Services",
   "type": "term",
   "url": "https://pr.pcshq.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A Puerto Rico psychedelic science research and education group.",
+  "id": "term:us-pr:prisma",
+  "name": "PRISMA",
+  "place": "place:us-pr",
+  "refs": [
+   "organization:us-pr:prisma"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pr:prisma-pr"
+   }
+  ],
+  "stands": "PRISMA",
+  "type": "term",
+  "url": "https://prismapr.org/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Puerto Rico's public university system.",
+  "id": "term:us-pr:upr",
+  "name": "UPR",
+  "place": "place:us-pr",
+  "refs": [
+   "organization:us-pr:upr-pravan-research"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pr:nct07369102"
+   }
+  ],
+  "stands": "University of Puerto Rico",
+  "type": "term",
+  "url": "https://www.upr.edu"
  }
 ]

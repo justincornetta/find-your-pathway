@@ -1,0 +1,61 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:ca-on:uhn-pprg",
+  "kind": "research_center",
+  "name": "UHN Psychedelic Psychotherapy Research Group (Toronto) and Michener certificate",
+  "notes": "Also offers fellowships and electives for medical students and residents.",
+  "place": "place:ca-on",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:trial-session-therapist",
+   "role:world:psychiatrist",
+   "role:world:psychologist",
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-coordinator"
+  ],
+  "role": "A Toronto hospital research group running psychedelic-assisted psychotherapy trials and training, including the Michener Foundations of Psychedelic Psychotherapy certificate with supervised apprenticeship cases.",
+  "sources": [
+   {
+    "source": "source:ca-on:uhn-pprg"
+   },
+   {
+    "source": "source:ca-on:uhn-pprg-edu"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.uhn.ca/MentalHealth/Research/Psychedelic-Psychotherapy-Research"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:ca-on:uottawa-psychedelic-studies",
+  "kind": "school",
+  "name": "University of Ottawa MA in Psychedelics and Consciousness Studies",
+  "notes": "About 30,000 Canadian dollars for three full-time semesters; needs an honours bachelor's with a B average plus prior graduate coursework in cultural diversity and ethics. Graduate microprograms and a planned graduate diploma (100-hour practicum) are other entry points.",
+  "place": "place:ca-on",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:chaplain",
+   "role:world:spiritual-director",
+   "role:world:psychedelic-researcher",
+   "role:world:ketamine-assisted-clinician",
+   "role:world:integration-coach"
+  ],
+  "role": "A one-year master's (English or French, online or on campus) with clinical, spiritual care and research tracks, practicums in clinical psychedelic work, and fieldwork with traditional healers.",
+  "sources": [
+   {
+    "source": "source:ca-on:uottawa-ma-pcs"
+   },
+   {
+    "source": "source:ca-on:uottawa-psych-studies"
+   },
+   {
+    "source": "source:ca-on:uottawa-ma-costs"
+   }
+  ],
+  "type": "organization",
+  "url": "https://psychedelicstudies.ca/masters-program.php"
+ }
+]

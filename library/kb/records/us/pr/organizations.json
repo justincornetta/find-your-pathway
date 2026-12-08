@@ -1,0 +1,78 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-pr:emerging-therapies-committee",
+  "kind": "government",
+  "name": "Puerto Rico emerging therapies research committee (Department of Health)",
+  "notes": "Preliminary report due November 2026; no funding identified yet, and the order does not authorize clinical use.",
+  "place": "place:us-pr",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:policy-analyst",
+   "role:world:government-regulator",
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-coordinator"
+  ],
+  "role": "A 16-member advisory committee created by executive order in August 2026 to assess a pilot clinical research program on emerging therapies such as ibogaine, MDMA and psilocybin, with veterans as a priority.",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-salud-comite"
+   },
+   {
+    "source": "source:us-pr:cpi-pr-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.salud.pr.gov/CMS/579"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-pr:prisma",
+  "kind": "research",
+  "name": "PRISMA psychedelic science research and mentorship (UPR Río Piedras)",
+  "notes": "Mentorship cohorts and seminars have run at UPR Río Piedras (fall 2025 and spring 2026).",
+  "place": "place:us-pr",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-social-scientist",
+   "role:world:psychedelic-researcher",
+   "role:world:science-communicator",
+   "role:world:student-organizer"
+  ],
+  "role": "Studies ceremonial entheogen use in Puerto Rico, builds a Spanish-language psychedelic research database, and runs an early-career mentorship program with research placements.",
+  "sources": [
+   {
+    "source": "source:us-pr:prisma-pr"
+   }
+  ],
+  "type": "organization",
+  "url": "https://prismapr.org/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-pr:upr-pravan-research",
+  "kind": "research",
+  "name": "University of Puerto Rico psychiatry and Pravan Foundation psychedelic research and training",
+  "notes": "About 25 mental health professionals were trained in the fundamentals of psychedelic medicine in November 2025; Pravan also runs the Puerto Rico Psychedelic Summit.",
+  "place": "place:us-pr",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:ketamine-assisted-clinician",
+   "role:world:integration-coach",
+   "role:world:psychologist",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychiatrist"
+  ],
+  "role": "UPR's Department of Psychiatry and Pravan Foundation are testing whether psychedelic-style preparation and integration sessions improve esketamine treatment for depression, and run training in psychedelic medicine for local clinicians.",
+  "sources": [
+   {
+    "source": "source:us-pr:nct07369102"
+   },
+   {
+    "source": "source:us-pr:cpi-pr-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://clinicaltrials.gov/study/NCT07369102"
+ }
+]

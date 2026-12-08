@@ -152,5 +152,60 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.ontario.ca/laws/statute/91r18"
+ },
+ {
+  "id": "source:ca-on:uhn-pprg",
+  "kind": "agency_page",
+  "name": "UHN Psychedelic Psychotherapy Research Group",
+  "place": "place:ca-on",
+  "publisher": "University Health Network",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.uhn.ca/MentalHealth/Research/Psychedelic-Psychotherapy-Research"
+ },
+ {
+  "id": "source:ca-on:uhn-pprg-edu",
+  "kind": "agency_page",
+  "name": "UHN Psychedelic Psychotherapy Research Group: education and training (Michener certificate)",
+  "place": "place:ca-on",
+  "publisher": "University Health Network",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.uhn.ca/MentalHealth/Research/Psychedelic-Psychotherapy-Research/Pages/education-and-training.aspx"
+ },
+ {
+  "id": "source:ca-on:uottawa-ma-costs",
+  "kind": "agency_page",
+  "name": "uOttawa: master's program in psychedelics and consciousness studies (tracks and costs)",
+  "place": "place:ca-on",
+  "publisher": "University of Ottawa",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychedelicstudies.ca/masters-program.php"
+ },
+ {
+  "id": "source:ca-on:uottawa-ma-pcs",
+  "kind": "agency_page",
+  "name": "uOttawa: Master of Arts in Psychedelics and Consciousness Studies",
+  "place": "place:ca-on",
+  "publisher": "University of Ottawa",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://catalogue.uottawa.ca/en/graduate/master-arts-psychedelics-consciousness-studies/"
+ },
+ {
+  "id": "source:ca-on:uottawa-psych-studies",
+  "kind": "agency_page",
+  "name": "uOttawa graduate programs in psychedelic studies (MA, microprograms, planned graduate diploma)",
+  "place": "place:ca-on",
+  "publisher": "University of Ottawa",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "http://www.psychedelicstudies.ca/"
  }
 ]

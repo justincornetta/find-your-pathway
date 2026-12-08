@@ -109,6 +109,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "A graduate degree.",
+  "id": "term:ca-on:ma",
+  "name": "MA",
+  "place": "place:ca-on",
+  "refs": [
+   "organization:ca-on:uottawa-psychedelic-studies"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-on:uottawa-ma-pcs"
+   }
+  ],
+  "stands": "Master of Arts",
+  "type": "term",
+  "url": "https://catalogue.uottawa.ca"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Regulates pharmacists in Ontario.",
   "id": "term:ca-on:ocp",
   "name": "OCP",
@@ -196,5 +214,23 @@
   "stands": "Registered Psychotherapist",
   "type": "term",
   "url": "https://crpo.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A group of Toronto teaching hospitals.",
+  "id": "term:ca-on:uhn",
+  "name": "UHN",
+  "place": "place:ca-on",
+  "refs": [
+   "organization:ca-on:uhn-pprg"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-on:uhn-pprg"
+   }
+  ],
+  "stands": "University Health Network",
+  "type": "term",
+  "url": "https://www.uhn.ca"
  }
 ]

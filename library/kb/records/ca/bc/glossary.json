@@ -196,5 +196,23 @@
   "stands": "Registered Clinical Counsellor",
   "type": "term",
   "url": "https://bcacc.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A public university in Nanaimo, British Columbia.",
+  "id": "term:ca-bc:viu",
+  "name": "VIU",
+  "place": "place:ca-bc",
+  "refs": [
+   "organization:ca-bc:viu-pat-certificate"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-bc:viu-pat"
+   }
+  ],
+  "stands": "Vancouver Island University",
+  "type": "term",
+  "url": "https://www.viu.ca"
  }
 ]
