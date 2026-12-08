@@ -70,6 +70,9 @@ def main():
     expect(any("missing rule:zz-test:baseline-legal-status" in e for e in errs), "coverage catches a missing baseline rule", failures)
     expect(any("question:zz-test:missing, which does not exist" in e for e in errs), "coverage rejects an exception with no record", failures)
 
+    import test_engine  # noqa: E402
+    test_engine.run(expect, failures)
+
     print(f"\n{len(failures)} failure(s)")
     return 1 if failures else 0
 

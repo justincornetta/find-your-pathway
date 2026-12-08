@@ -1,0 +1,689 @@
+#!/usr/bin/env python3
+"""Pathway engine: turns a student's answers into a route, following the rules in
+"Find Your Pathway: how the engine builds a route" (Claude Doc, signed off 2026-12-08).
+
+The engine adds no facts. Every line it returns names the record it came from, and every
+record names its sources.
+
+  python3 library/kb/tools/engine.py --role psilocybin-facilitator --place us-or
+  python3 library/kb/tools/engine.py --role mental-health-counselor --place us-co \
+      --degree bachelors:psychology --holds credential:us:example --format md
+
+Standard library only.
+"""
+import argparse
+import datetime as dt
+import glob
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+KB = os.path.dirname(HERE)
+
+KIND_ORDER = ["typical", "original", "alternative", "career_change", "provisional", "military",
+              "waiver", "grandfather", "endorsement", "reciprocity", "upgrade"]
+SHORTCUT_KINDS = {"endorsement", "reciprocity", "upgrade", "career_change"}
+WAIVER_KINDS = {"waiver", "military", "provisional"}
+ONE_TIME_STAGES = {"application", "exam", "training", "initial_license"}
+ONGOING_STAGES = {"renewal"}
+ZERO_TIME_KINDS = {"exam", "application", "background_check", "age", "first_aid"}
+ONGOING_KINDS = {"continuing_education"}
+DEGREE_LEVELS = {"high_school": 1, "associate": 2, "bachelors": 3, "masters": 4, "doctorate": 5}
+DEGREE_WORDS = [  # checked in order: the highest level named in a requirement wins
+    ("doctorate", r"\b(doctor|doctoral|doctorate|ph\.?d|psy\.?d|m\.?d\.?|juris doctor|j\.?d\.?|medical degree|law degree|pharm\.?d)\b"),
+    ("masters", r"\bmaster"),
+    ("bachelors", r"\bbachelor|\bundergraduate degree|\bfirst degree|\bhonours degree"),
+    ("associate", r"\bassociate degree|\bassociate's"),
+    ("high_school", r"\bhigh school|\bsecondary school|\bdiploma or equivalent|\bged\b"),
+]
+STOP = {"a", "an", "the", "in", "of", "or", "and", "related", "field", "degree", "any", "with", "for", "to", "from",
+        "accredited", "approved", "program", "programme", "science", "sciences", "studies", "equivalent"}
+OPP_STEP_KINDS = {
+    "school": {"degree", "coursework", "training_program"},
+    "training_program": {"training_program", "coursework", "practicum", "continuing_education"},
+    "accreditor": {"degree", "coursework", "training_program"},
+    "research": {"research_experience", "position", "experience_hours", "fellowship", "publication"},
+    "research_center": {"research_experience", "position", "experience_hours", "fellowship", "publication"},
+    "employer": {"position", "experience_hours", "supervised_hours", "practicum", "volunteer"},
+    "clinic": {"position", "experience_hours", "supervised_hours", "practicum", "research_experience"},
+    "company": {"position", "experience_hours"},
+    "funder": {"fellowship", "research_experience"},
+}
+REPLACED_KINDS = {"supervised_hours", "experience_hours", "practicum", "supervision"}
+SHOW_FIRST = 5
+OTHER_ROUTES = 2
+
+
+# ---------------------------------------------------------------- loading
+
+def load(records_dir=None, tools_dir=None):
+    """Load every record into {id: record}, plus the recheck cycles and researched places."""
+    records_dir = records_dir or os.path.join(KB, "records")
+    tools_dir = tools_dir or HERE
+    recs = {}
+    for f in sorted(glob.glob(os.path.join(records_dir, "**", "*.json"), recursive=True)):
+        with open(f, encoding="utf-8") as fh:
+            data = json.load(fh)
+        for r in (data if isinstance(data, list) else [data]):
+            recs[r["id"]] = r
+    recheck = _json(os.path.join(os.path.dirname(records_dir), "recheck.json"), {"days": {}})
+    checked = _json(os.path.join(tools_dir, "opportunities-checked.json"), {"places": [], "asOf": None})
+    return {"records": recs, "recheck": recheck, "oppsChecked": checked}
+
+
+def _json(path, default):
+    try:
+        with open(path, encoding="utf-8") as fh:
+            return json.load(fh)
+    except OSError:
+        return default
+
+
+# ---------------------------------------------------------------- helpers
+
+def seg(place_id):
+    return place_id.split(":", 1)[1]
+
+
+def chain(recs, place_id):
+    """Deepest place first, up to world; an EU member also reads the EU layer."""
+    out, cur = [], place_id
+    while cur and cur in recs:
+        out.append(cur)
+        cur = recs[cur].get("parent")
+    if "place:world" not in out and "place:world" in recs:
+        out.append("place:world")
+    eu = recs.get("place:eu")
+    if eu and any(p in (eu.get("members") or []) for p in out):
+        out.insert(len(out) - 1, "place:eu")
+    return out
+
+
+def depth(ch, place_id):
+    return len(ch) - ch.index(place_id) if place_id in ch else -1
+
+
+def stale(rec, kb, today):
+    """True when the record is past its recheck date."""
+    if not rec.get("checked"):
+        return False
+    days = rec.get("recheckDays")
+    if days is None:
+        cyc = kb["recheck"].get("days", {})
+        days = cyc.get("psychedelic") if rec.get("psychedelic") else cyc.get(rec.get("type"))
+    if not days:
+        return False
+    return dt.date.fromisoformat(rec["checked"]) + dt.timedelta(days=days) < today
+
+
+def cite(recs, rec):
+    """The record's sources as {id, name, url, tier}."""
+    out = []
+    for c in rec.get("sources") or []:
+        s = recs.get(c.get("source"))
+        if s:
+            out.append({"id": s["id"], "name": s.get("name"), "url": s.get("url"), "tier": s.get("tier"),
+                        "locator": c.get("locator")})
+    return out
+
+
+def line(recs, kb, today, rec, **extra):
+    """One output line: always tied to a record and its sources."""
+    d = {"record": rec["id"], "name": rec.get("name"), "sources": cite(recs, rec),
+         "checked": rec.get("checked"), "stale": stale(rec, kb, today)}
+    d["secondary"] = any(s["tier"] == "secondary" for s in d["sources"])
+    d.update(extra)
+    return d
+
+
+def degree_level(text):
+    t = text.lower()
+    for level, pat in DEGREE_WORDS:
+        if re.search(pat, t):
+            return level
+    return None
+
+
+def field_words(text):
+    t = text.lower()
+    m = re.search(r"\b(?:in|of)\s+(.+)$", t)
+    if not m:
+        return set()
+    return {w for w in re.findall(r"[a-z]+", m.group(1)) if w not in STOP and len(w) > 2}
+
+
+# ---------------------------------------------------------------- the engine
+
+def breakdown(kb, role, place, degrees=(), holds=(), today=None):
+    """Build the breakdown for a role in a place.
+
+    degrees: list of (level, field) with level in DEGREE_LEVELS; field may be ''.
+    holds:   credential ids the student already holds.
+    """
+    recs = kb["records"]
+    today = dt.date.fromisoformat(today) if isinstance(today, str) else (today or dt.date.today())
+    role_id = role if role.startswith("role:") else f"role:world:{role}"
+    place_id = place if place.startswith("place:") else f"place:{place}"
+    if role_id not in recs:
+        raise KeyError(f"no role {role_id}")
+    R = recs[role_id]
+    holds = set(holds)
+    notes = []
+
+    # Place not built: fall back to its nearest built parent, and say so (Gaps).
+    asked = place_id
+    if place_id not in recs:
+        parent = _parent_of_unbuilt(recs, place_id)
+        notes.append({"kind": "unbuilt", "text": f"{_unbuilt_name(place_id)} hasn't been added yet. "
+                      f"Only the steps and opportunities for {recs[parent]['name']} are shown.", "record": parent})
+        place_id = parent
+    ch = chain(recs, place_id)
+
+    # 1-3. Collect usable routes along the chain.
+    creds = set(R.get("credentials") or [])
+    cands, hidden = [], []
+    for r in recs.values():
+        if r.get("type") != "route" or r.get("place") not in ch:
+            continue
+        if r.get("role") != role_id and r.get("credential") not in creds:
+            continue
+        need = set(r.get("from") or [])
+        if need - holds:
+            hidden.append({"record": r["id"], "why": "needs " + ", ".join(sorted(need - holds))})
+            continue
+        if r.get("kind") == "grandfather" and _expired(recs, r):
+            hidden.append({"record": r["id"], "why": "grandfather window closed"})
+            continue
+        cands.append(r)
+    if not cands:
+        notes.append({"kind": "no_route", "text": f"No route to {R['name']} is recorded for this place yet."})
+
+    def rank(r):
+        k = r.get("kind")
+        return (KIND_ORDER.index(k) if k in KIND_ORDER else 99, -depth(ch, r["place"]), r["id"])
+
+    # 4. Base route: deepest typical route; a deeper place's own license route replaces the
+    # general license step (or the whole base when the base has no license step).
+    typical = sorted([r for r in cands if r.get("kind") == "typical"], key=lambda r: (-depth(ch, r["place"]), r["id"]))
+    base = typical[0] if typical else (sorted(cands, key=rank)[0] if cands else None)
+    local = []
+    if base:
+        deeper = [r for r in cands if r is not base and r.get("kind") == "original"
+                  and depth(ch, r["place"]) > depth(ch, base["place"]) and r.get("role") == role_id]
+        if deeper:
+            dmax = max(depth(ch, r["place"]) for r in deeper)
+            local = sorted([r for r in deeper if depth(ch, r["place"]) == dmax], key=lambda r: r["id"])
+    main_routes = [base] if base else []
+    steps = []
+    if base:
+        steps = [dict(s, route=base["id"]) for s in base["steps"]]
+        if local:
+            loc = local[0]
+            main_routes.append(loc)
+            lic = [s for s in steps if recs.get(s["requirement"], {}).get("kind") == "holds_credential"
+                   and not (recs[s["requirement"]].get("refs") or recs[s["requirement"]].get("anyOf"))]
+            have = {s["requirement"] for s in steps}
+            # The place's own hours or practice requirement replaces the general one.
+            loc_kinds = {recs.get(s["requirement"], {}).get("kind") for s in loc["steps"]} & REPLACED_KINDS
+            steps = [s for s in steps if not (recs.get(s["requirement"], {}).get("kind") in loc_kinds
+                     and s["requirement"] not in {x["requirement"] for x in loc["steps"]})]
+            add = [dict(s, route=loc["id"]) for s in loc["steps"] if s["requirement"] not in have]
+            if lic:
+                at = lic[0]["order"]
+                span = max(s["order"] for s in add) - min(s["order"] for s in add) + 1 if add else 0
+                lo = min((s["order"] for s in add), default=0)
+                new = [s for s in steps if s is not lic[0]]
+                for s in new:
+                    if s["order"] > at:
+                        s["order"] += span - 1
+                for s in add:
+                    s["order"] = at + s["order"] - lo
+                steps = new + add
+            else:
+                steps = [dict(s, route=loc["id"]) for s in loc["steps"]]
+        steps.sort(key=lambda s: (s["order"], s["requirement"]))
+
+    # Already hold what the main route earns?
+    earned = [r.get("credential") for r in main_routes if r.get("credential")]
+    already = [c for c in earned if c in holds]
+
+    # 5 + Skipping steps.
+    out_steps = []
+    for s in steps:
+        q = recs.get(s["requirement"])
+        if not q:
+            continue
+        status, why = _status(q, degrees, holds)
+        out_steps.append(line(recs, kb, today, q, order=s["order"], optional=bool(s.get("optional")),
+                              kind=q.get("kind"), summary=q.get("summary"), status=status, statusNote=why,
+                              route=s["route"], conditions=_student_note(q.get("conditions")),
+                              time=_time(q), questions=[], opportunities=[], changes=[]))
+
+    # Open questions and coming changes on each step.
+    route_ids = {r["id"] for r in main_routes}
+    for qn in recs.values():
+        if qn.get("type") != "question" or qn.get("status") != "open":
+            continue
+        about = set(qn.get("about") or [])
+        for st in out_steps:
+            if st["record"] in about:
+                st["questions"].append(line(recs, kb, today, qn, askOf=qn.get("askOf"), askOfName=(recs.get(qn.get("askOf") or "") or {}).get("name")))
+    pending = [r for r in recs.values() if r.get("type") == "rule" and r.get("status") in ("proposed", "adopted_pending")
+               and r.get("place") in ch]
+    for rule in pending:
+        gov = set(rule.get("governs") or [])
+        for st in out_steps:
+            if st["record"] in gov or st["route"] in gov:
+                st["changes"].append(line(recs, kb, today, rule, status=rule.get("status"), effective=rule.get("effective")))
+
+    # Waivers: shown, never applied.
+    waivers = [line(recs, kb, today, r, kind=r.get("kind"), summary=r.get("summary"))
+               for r in cands if r.get("kind") in WAIVER_KINDS]
+
+    # Fees and time.
+    fees = _fees(recs, kb, today, main_routes, out_steps, holds, ch)
+    time = _total_time(out_steps)
+
+    # Opportunities.
+    opps = _opportunities(recs, kb, today, R, ch, out_steps)
+    researched = set(kb["oppsChecked"].get("places") or [])
+    local_places = [p for p in ch if p not in ("place:world", "place:eu")]
+    if not opps["all"]:
+        if seg(local_places[0]) in researched if local_places else False:
+            notes.append({"kind": "no_opportunities", "text": (
+                f"We found no psychedelic research centers, courses, trials or state programs based in "
+                f"{recs[local_places[0]]['name']} as of {kb['oppsChecked'].get('asOf')}. The steps above still apply, "
+                f"and national trials sometimes add local sites."), "record": local_places[0]})
+        elif local_places:
+            notes.append({"kind": "opportunities_pending", "text": (
+                f"Opportunities for {recs[local_places[0]]['name']} haven't been researched yet."), "record": local_places[0]})
+
+    # Law first, once.
+    law = []
+    for p in ch:
+        b = recs.get(f"rule:{seg(p)}:baseline-legal-status")
+        if b:
+            law.append(line(recs, kb, today, b, summary=b.get("summary"), status=b.get("status")))
+            break
+    gov_rules = [r for r in recs.values() if r.get("type") == "rule" and r.get("place") in ch
+                 and set(r.get("governs") or []) & (route_ids | set(earned)) and r not in pending]
+    for r in sorted(gov_rules, key=lambda r: r["id"]):
+        law.append(line(recs, kb, today, r, summary=r.get("summary"), status=r.get("status")))
+    if R.get("licensed") and not local and not any(r.get("credential") for r in cands):
+        notes.append({"kind": "no_license_here", "text": (
+            f"{R['name']} needs a license in some places, but no license for it is recorded in "
+            f"{recs[place_id]['name']}."), "record": place_id})
+
+    # Other ways in.
+    others = [r for r in sorted(cands, key=rank) if r not in main_routes and r.get("kind") not in WAIVER_KINDS]
+    others += [r for r in local[1:] if r not in others]
+    other_lines = [line(recs, kb, today, r, kind=r.get("kind"), summary=r.get("summary"),
+                        credential=r.get("credential"), steps=len(r["steps"]))
+                   for r in others[:OTHER_ROUTES]]
+
+    return {
+        "asked": {"role": role_id, "place": asked, "degrees": [list(d) for d in degrees], "holds": sorted(holds)},
+        "role": line(recs, kb, today, R, summary=R.get("summary"), field=R.get("field")),
+        "place": line(recs, kb, today, recs[place_id]),
+        "chain": ch,
+        "opportunities": opps,
+        "law": law,
+        "routes": [line(recs, kb, today, r, kind=r.get("kind"), credential=r.get("credential")) for r in main_routes],
+        "alreadyHeld": already,
+        "steps": out_steps,
+        "totals": {"time": time, "fees": fees},
+        "waivers": waivers,
+        "otherRoutes": other_lines,
+        "hiddenRoutes": hidden,
+        "notes": notes,
+        "dataAsOf": max((r.get("checked") or "") for r in recs.values()),
+    }
+
+
+def _student_note(text):
+    """Drop the sentences that describe the data model ("the place layer adds...") rather than the step."""
+    if not text:
+        return None
+    keep = [x for x in re.split(r"(?<=[.])\s+", text) if "place layer" not in x]
+    return " ".join(keep).strip() or None
+
+
+def _parent_of_unbuilt(recs, place_id):
+    s = seg(place_id)
+    while "-" in s:
+        s = s.rsplit("-", 1)[0]
+        if f"place:{s}" in recs:
+            return f"place:{s}"
+    return "place:world"
+
+
+UNBUILT_NAMES = {"ca-sk": "Saskatchewan", "ca-nl": "Newfoundland and Labrador", "ca-nt": "Northwest Territories",
+                 "ca-nu": "Nunavut", "ca-yt": "Yukon"}
+
+
+def _unbuilt_name(place_id):
+    return UNBUILT_NAMES.get(seg(place_id), seg(place_id).upper())
+
+
+def _expired(recs, route):
+    for r in recs.values():
+        if r.get("type") == "rule" and route["id"] in (r.get("governs") or []) and r.get("status") in ("expired", "repealed", "struck_down"):
+            return True
+    return False
+
+
+def _status(q, degrees, holds):
+    """'done', 'open' or 'check' (looks met but needs the issuer to confirm; stays open)."""
+    kind = q.get("kind")
+    text = " ".join(filter(None, [q.get("name"), q.get("summary")]))
+    if kind == "degree":
+        need = degree_level(q.get("name") or "") or degree_level(text)
+        if not need:
+            return "open", None
+        best = [d for d in degrees if DEGREE_LEVELS.get(d[0], 0) >= DEGREE_LEVELS[need]]
+        if not best:
+            return "open", None
+        want = field_words(q.get("name") or "")
+        if not want or need == "high_school":
+            return "done", None
+        if any(want & field_words("in " + (d[1] or "")) for d in best if d[1]):
+            return "done", None
+        if any(DEGREE_LEVELS[d[0]] > DEGREE_LEVELS[need] for d in best) and need in ("high_school", "associate"):
+            return "done", None
+        return "check", "You have a degree at this level. Check with the issuer that its field counts."
+    if kind == "holds_credential":
+        opts = set(q.get("refs") or []) | set(q.get("anyOf") or [])
+        if opts & holds:
+            return "done", None
+        return "open", None
+    return "open", None
+
+
+def _time(q):
+    """{'months': n} or {'varies': True} or {'none': True} or {'ongoing': True}."""
+    kind = q.get("kind")
+    if kind in ONGOING_KINDS:
+        return {"ongoing": True}
+    qt = q.get("quantity") or {}
+    unit, val = qt.get("unit"), qt.get("value")
+    months = None
+    if unit == "years":
+        months = val * 12
+    elif unit == "months":
+        months = val
+    elif unit == "hours" and qt.get("cap"):
+        cap = qt["cap"]
+        per = {"week": 52 / 12, "month": 1, "year": 1 / 12}.get(cap.get("per"))
+        if per:
+            months = val / (cap["value"] * per)
+    span = qt.get("minimumSpan")
+    if span:
+        floor = span["value"] * (12 if span["unit"] == "years" else 1)
+        months = max(months or 0, floor)
+    if months is not None:
+        return {"months": round(months, 1)}
+    if kind in ZERO_TIME_KINDS or unit in ("age", "score"):
+        return {"none": True}
+    return {"varies": True}
+
+
+def _total_time(steps):
+    by_order = {}
+    varies = []
+    for s in steps:
+        if s["status"] == "done" or s["optional"]:
+            continue
+        t = s["time"]
+        if t.get("varies"):
+            varies.append(s["record"])
+        elif "months" in t:
+            by_order[s["order"]] = max(by_order.get(s["order"], 0), t["months"])
+    months = round(sum(by_order.values()), 1)
+    return {"atLeastMonths": months, "atLeastYears": round(months / 12, 1),
+            "plusVaries": varies, "excludes": "done and optional steps"}
+
+
+def _fees(recs, kb, today, main_routes, steps, holds, ch):
+    open_exam_refs, done_exam_refs = set(), set()
+    for s in steps:
+        q = recs[s["record"]]
+        target = open_exam_refs if s["status"] != "done" else done_exam_refs
+        for r in q.get("refs") or []:
+            if r.startswith("exam:"):
+                target.add(r)
+    targets = set()
+    for r in main_routes:
+        targets.add(r["id"])
+        if r.get("credential") and r["credential"] not in holds:
+            targets.add(r["credential"])
+    targets |= open_exam_refs
+    ids = set()
+    for r in main_routes:
+        ids |= set(r.get("fees") or [])
+    for f in recs.values():
+        if f.get("type") == "fee" and f.get("for") in targets:
+            ids.add(f["id"])
+    groups = {}
+    for fid in sorted(ids):
+        f = recs.get(fid)
+        if not f or f.get("for") in done_exam_refs or f.get("for") in holds:
+            continue
+        groups.setdefault((f.get("for"), f.get("stage"), f.get("per")), []).append(f)
+    one_time, ongoing, other = [], [], []
+    totals = {}
+    for (for_, stage, per), fs in sorted(groups.items(), key=lambda kv: tuple(str(x) for x in kv[0])):
+        amts = sorted(f["amount"] for f in fs)
+        cur = fs[0].get("currency")
+        item = line(recs, kb, today, fs[0], stage=stage, per=per, currency=cur, low=amts[0], high=amts[-1],
+                    records=[f["id"] for f in fs], waivedIf=[f["waivedIf"] for f in fs if f.get("waivedIf")],
+                    audiences=sorted({f.get("audience") or "everyone" for f in fs}),
+                    retakeNote=(per == "attempt"))
+        item["stale"] = any(stale(f, kb, today) for f in fs)
+        if stage in ONE_TIME_STAGES and per in ("once", "attempt", None):
+            one_time.append(item)
+            t = totals.setdefault(cur, [0, 0])
+            t[0] += amts[0]
+            t[1] += amts[-1]
+        elif stage in ONGOING_STAGES or per in ("year", "period"):
+            ongoing.append(item)
+        else:
+            other.append(item)
+    unpublished = []
+    for qn in recs.values():
+        if qn.get("type") == "question" and qn.get("status") == "open" and set(qn.get("about") or []) & targets \
+                and re.search(r"fee|cost|dues|price", (qn["id"] + " " + qn.get("name", "")).lower()):
+            unpublished.append(line(recs, kb, today, qn, askOf=qn.get("askOf"), askOfName=(recs.get(qn.get("askOf") or "") or {}).get("name")))
+    return {"oneTime": one_time, "ongoing": ongoing, "other": other,
+            "atLeast": {c: {"low": v[0], "high": v[1]} for c, v in totals.items()},
+            "unpublished": unpublished}
+
+
+def _opportunities(recs, kb, today, R, ch, steps):
+    local = [p for p in ch if p not in ("place:world", "place:eu")]
+    related = set(R.get("related") or [])
+    field = R.get("field")
+
+    def fld(rid):
+        return (recs.get(rid) or {}).get("field")
+
+    def tier(o):
+        rel = set(o.get("relatedTo") or [])
+        if R["id"] in rel:
+            return 1
+        if rel & related:
+            return 2
+        if any(fld(x) == field for x in rel):
+            return 3
+        return 4
+
+    orgs = [o for o in recs.values() if o.get("type") == "organization" and o.get("psychedelic")
+            and o.get("place") in local]
+    orgs.sort(key=lambda o: (local.index(o["place"]), tier(o), o["name"].lower()))
+    all_ = []
+    for o in orgs:
+        fits = [recs[x]["name"] for x in (o.get("relatedTo") or []) if x in recs and x.startswith("role:")]
+        all_.append(line(recs, kb, today, o, kind=o.get("kind"), url=o.get("url"), tier=tier(o),
+                         placeOf=o["place"], fits=fits, does=o.get("role")))
+    for o in all_:
+        if o["tier"] > 3:
+            continue
+        kinds = OPP_STEP_KINDS.get(o["kind"], set())
+        for s in steps:
+            if s["kind"] in kinds and s["status"] != "done":
+                s["opportunities"].append(o["record"])
+                break
+    lead = [o for o in all_ if o["tier"] <= 3]
+    return {"show": lead[:SHOW_FIRST], "more": lead[SHOW_FIRST:], "elsewhereInPlace": [o for o in all_ if o["tier"] == 4],
+            "all": all_}
+
+
+# ---------------------------------------------------------------- rendering
+
+def money(cur, lo, hi):
+    sym = {"USD": "$", "CAD": "CA$", "AUD": "A$", "GBP": "£", "EUR": "€"}.get(cur, cur + " ")
+    f = lambda v: f"{sym}{v:,.0f}" if float(v).is_integer() else f"{sym}{v:,.2f}"
+    return f(lo) if lo == hi else f"{f(lo)} to {f(hi)}"
+
+
+def dur(months):
+    if months >= 12:
+        y = months / 12
+        return f"{y:.1f}".rstrip("0").rstrip(".") + (" year" if y == 1 else " years")
+    return f"{months:.1f}".rstrip("0").rstrip(".") + (" month" if months == 1 else " months")
+
+
+def to_markdown(b):
+    L, refs = [], []
+
+    def ref(item):
+        for s in item.get("sources") or []:
+            if s["id"] not in [r["id"] for r in refs]:
+                refs.append(s)
+        n = [i + 1 for i, r in enumerate(refs) if r["id"] in {s["id"] for s in item.get("sources") or []}]
+        tag = "".join(f"[{x}]" for x in n) or "[no source]"
+        if item.get("secondary"):
+            tag += " (secondary source)"
+        if item.get("stale"):
+            tag += f" (last checked {item.get('checked')}, may have changed)"
+        return tag
+
+    L.append(f"# {b['role']['name']} in {b['place']['name']}")
+    a = b["asked"]
+    have = [f"{lvl.replace('_', ' ')}{(' in ' + fld) if fld else ''}" for lvl, fld in a["degrees"]] + a["holds"]
+    L.append(f"What you told us: {', '.join(have) if have else 'nothing yet'}.")
+    for n in b["notes"]:
+        if n["kind"] in ("unbuilt", "no_license_here", "no_route"):
+            L.append(f"\n> {n['text']}")
+
+    L.append("\n## Opportunities that fit you")
+    o = b["opportunities"]
+    if o["show"]:
+        for x in o["show"]:
+            L.append(f"- **{x['name']}** ({x['kind'].replace('_', ' ')}). {x['does'] or ''} Fits: {', '.join(x['fits'][:4])}. {ref(x)}")
+        if o["more"]:
+            L.append(f"- Show more: {len(o['more'])} more")
+    for n in b["notes"]:
+        if n["kind"] in ("no_opportunities", "opportunities_pending"):
+            L.append(n["text"])
+    if o["elsewhereInPlace"]:
+        L.append(f"- More in {b['place']['name']}: {len(o['elsewhereInPlace'])} other organizations")
+
+    if b["law"]:
+        L.append("\n## The law here")
+        for x in b["law"]:
+            L.append(f"- {x['summary'] or x['name']} {ref(x)}")
+
+    L.append("\n## Your route")
+    if b["alreadyHeld"]:
+        L.append("You already hold what this route earns.")
+    for x in b["routes"]:
+        L.append(f"Route: {x['name']} ({x['kind']}) {ref(x)}")
+    names = {x["record"]: x["name"] for x in b["opportunities"]["all"]}
+    for s in b["steps"]:
+        mark = {"done": "Done", "check": "Check", "open": ""}[s["status"]]
+        t = s["time"]
+        tt = dur(t["months"]) if "months" in t else "length varies" if t.get("varies") else "ongoing" if t.get("ongoing") else ""
+        bits = [f"{s['order']}. {('[' + mark + '] ') if mark else ''}{s['name']}"]
+        if s["optional"]:
+            bits.append("(optional)")
+        if tt and s["status"] != "done":
+            bits.append(f"· {tt}")
+        bits.append(ref(s))
+        L.append(" ".join(bits))
+        if s["statusNote"]:
+            L.append(f"    - {s['statusNote']}")
+        if s["conditions"]:
+            L.append(f"    - Note: {s['conditions']}")
+        for q in s["questions"]:
+            L.append(f"    - Open question: {q['name']} Ask: {q.get('askOfName') or q['askOf']}. {ref(q)}")
+        for c in s["changes"]:
+            L.append(f"    - A change is coming: {c['name']} ({c['status'].replace('_', ' ')}) {ref(c)}")
+        for oid in s["opportunities"]:
+            L.append(f"    - Where you can do this: {names[oid]}")
+
+    L.append("\n## Totals")
+    t = b["totals"]["time"]
+    tl = f"At least {dur(t['atLeastMonths'])}" if t["atLeastMonths"] else "No step with a recorded length"
+    if t["plusVaries"]:
+        tl += f", plus {len(t['plusVaries'])} step(s) whose length varies (often a degree)"
+    L.append(f"- Time: {tl}. Done and optional steps are left out.")
+    f = b["totals"]["fees"]
+    if f["atLeast"]:
+        parts = [money(c, v["low"], v["high"]) for c, v in f["atLeast"].items()]
+        tail = ", plus fees the issuer doesn't publish" if f["unpublished"] else ""
+        L.append(f"- One-time fees: at least {' and '.join(parts)}{tail}.")
+    elif f["unpublished"]:
+        L.append("- One-time fees: not published by the issuer.")
+    else:
+        L.append("- One-time fees: none recorded for this route.")
+    for x in f["oneTime"]:
+        extra = " (each attempt; a retake costs it again)" if x["retakeNote"] else ""
+        aud = " (member to non-member)" if len(x["audiences"]) > 1 else ""
+        L.append(f"    - {x['name']}: {money(x['currency'], x['low'], x['high'])}{aud}{extra} {ref(x)}")
+        for w in x["waivedIf"]:
+            L.append(f"        - You may qualify for a waiver if: {w}")
+    for x in f["ongoing"]:
+        L.append(f"- Ongoing: {x['name']}: {money(x['currency'], x['low'], x['high'])} per {x['per'] or 'period'} {ref(x)}")
+    for q in f["unpublished"]:
+        L.append(f"- Not published: {q['name']} Ask: {q.get('askOfName') or q['askOf']}. {ref(q)}")
+
+    if b["waivers"]:
+        L.append("\n## You may qualify for")
+        for w in b["waivers"]:
+            L.append(f"- {w['name']} ({w['kind']}). {w['summary'] or ''} {ref(w)}")
+    if b["otherRoutes"]:
+        L.append("\n## Other ways in")
+        for r in b["otherRoutes"]:
+            L.append(f"- {r['name']} ({r['kind'].replace('_', ' ')}, {r['steps']} steps) {ref(r)}")
+
+    L.append("\n## Sources")
+    for i, s in enumerate(refs, 1):
+        tier = " (secondary)" if s["tier"] == "secondary" else ""
+        L.append(f"{i}. [{s['name']}]({s['url']}){tier}")
+    L.append(f"\nData last checked {b['dataAsOf']}. Not legal or licensing advice.")
+    return "\n".join(L)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--role", required=True)
+    ap.add_argument("--place", required=True)
+    ap.add_argument("--degree", action="append", default=[], help="level[:field], e.g. bachelors:psychology")
+    ap.add_argument("--holds", action="append", default=[])
+    ap.add_argument("--today")
+    ap.add_argument("--format", choices=["json", "md"], default="md")
+    a = ap.parse_args(argv)
+    kb = load()
+    degrees = [tuple((d.split(":", 1) + [""])[:2]) for d in a.degree]
+    for lvl, _ in degrees:
+        if lvl not in DEGREE_LEVELS:
+            ap.error(f"degree level must be one of {', '.join(DEGREE_LEVELS)}")
+    b = breakdown(kb, a.role, a.place, degrees, a.holds, a.today)
+    print(json.dumps(b, indent=1, ensure_ascii=False) if a.format == "json" else to_markdown(b))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,132 @@
+"""Engine tests: one check per rule in "how the engine builds a route", on invented places (zz).
+Called from run_tests.py; real data changes can't break these."""
+import engine
+
+TODAY = "2026-12-08"
+
+
+def S(i, url="https://example.org"):
+    return {"id": i, "type": "source", "name": i, "url": url, "tier": "primary"}
+
+
+def rec(i, **kw):
+    t = i.split(":")[0]
+    d = {"id": i, "type": t, "name": kw.pop("name", i), "place": kw.pop("place", "place:zz"),
+         "checked": kw.pop("checked", "2026-12-01"), "sources": [{"source": "source:zz:s"}]}
+    d.update(kw)
+    return d
+
+
+def kb():
+    recs = [
+        {"id": "place:world", "type": "place", "name": "World", "level": "world"},
+        {"id": "place:zz", "type": "place", "name": "Zedland", "level": "country", "parent": "place:world"},
+        {"id": "place:zz-n", "type": "place", "name": "North Zed", "level": "state", "parent": "place:zz"},
+        {"id": "place:zz-e", "type": "place", "name": "East Zed", "level": "state", "parent": "place:zz"},
+        S("source:zz:s"),
+        rec("role:world:helper", place="place:world", field="clinical", licensed=True, related=["role:world:aide"]),
+        rec("role:world:aide", place="place:world", field="clinical"),
+        rec("requirement:world:bachelors", place="place:world", kind="degree", name="Bachelor's degree in psychology"),
+        rec("requirement:world:masters", place="place:world", kind="degree", name="Master's degree in counseling"),
+        rec("requirement:world:hours", place="place:world", kind="supervised_hours", name="Supervised practice"),
+        rec("requirement:world:license", place="place:world", kind="holds_credential", name="License where you practice"),
+        rec("requirement:zz:exam", kind="exam", name="Zed exam", refs=["exam:zz:x"]),
+        rec("requirement:zz:course", kind="training_program", name="Course", quantity={"value": 6, "unit": "months"}),
+        rec("requirement:zz:intern", kind="practicum", name="Internship", quantity={"value": 12, "unit": "months"}),
+        rec("requirement:zz-n:hours", place="place:zz-n", kind="supervised_hours", name="2,000 hours",
+            quantity={"value": 2000, "unit": "hours", "cap": {"value": 40, "per": "week"}}),
+        rec("requirement:zz:any-license", kind="holds_credential", name="Hold a nursing or counseling license",
+            anyOf=["credential:zz:nurse", "credential:zz:counselor"]),
+        rec("exam:zz:x", kind="national"),
+        rec("credential:zz:nurse"), rec("credential:zz:counselor"),
+        rec("credential:zz-n:helper", place="place:zz-n"),
+        rec("route:world:helper-typical", place="place:world", kind="typical", role="role:world:helper", steps=[
+            {"order": 1, "requirement": "requirement:world:bachelors"},
+            {"order": 2, "requirement": "requirement:world:masters"},
+            {"order": 3, "requirement": "requirement:world:hours"},
+            {"order": 4, "requirement": "requirement:world:license"}]),
+        rec("route:zz-n:helper", place="place:zz-n", kind="original", role="role:world:helper",
+            credential="credential:zz-n:helper", fees=["fee:zz-n:app", "fee:zz-n:renew"], steps=[
+                {"order": 1, "requirement": "requirement:world:masters"},
+                {"order": 2, "requirement": "requirement:zz:exam"},
+                {"order": 3, "requirement": "requirement:zz-n:hours"}]),
+        rec("route:zz:helper-endorse", kind="endorsement", role="role:world:helper", from_=None,
+            steps=[{"order": 1, "requirement": "requirement:zz:exam"}]),
+        rec("route:zz:helper-waiver", kind="waiver", role="role:world:helper", summary="For veterans",
+            steps=[{"order": 1, "requirement": "requirement:zz:exam"}]),
+        rec("fee:zz-n:app", place="place:zz-n", stage="application", amount=100, currency="USD", per="once",
+            **{"for": "credential:zz-n:helper"}, waivedIf="You are a veteran"),
+        rec("fee:zz-n:renew", place="place:zz-n", stage="renewal", amount=50, currency="USD", per="year",
+            **{"for": "credential:zz-n:helper"}),
+        rec("fee:zz:exam-m", stage="exam", amount=200, currency="USD", per="attempt", audience="member",
+            **{"for": "exam:zz:x"}),
+        rec("fee:zz:exam-n", stage="exam", amount=300, currency="USD", per="attempt", audience="nonmember",
+            **{"for": "exam:zz:x"}),
+        rec("question:zz-n:license-fees", place="place:zz-n", status="open", about=["credential:zz-n:helper"],
+            name="What does the license cost to renew?", askOf="issuer:zz-n:board"),
+        rec("organization:zz-n:clinic", place="place:zz-n", kind="clinic", psychedelic=True,
+            relatedTo=["role:world:helper"], role="Runs trials"),
+        # second role: same-time steps and an any-of step
+        rec("role:world:aide2", place="place:world", field="research"),
+        rec("route:zz:aide2", kind="typical", role="role:world:aide2", steps=[
+            {"order": 1, "requirement": "requirement:zz:course"},
+            {"order": 1, "requirement": "requirement:zz:intern"},
+            {"order": 2, "requirement": "requirement:zz:any-license"}]),
+    ]
+    for r in recs:  # 'from' is a Python keyword: set it here
+        if r["id"] == "route:zz:helper-endorse":
+            r.pop("from_")
+            r["from"] = ["credential:zz:counselor"]
+    return {"records": {r["id"]: r for r in recs}, "recheck": {"days": {"fee": 90, "psychedelic": 30}},
+            "oppsChecked": {"asOf": TODAY, "places": ["zz", "zz-n", "zz-e"]}}
+
+
+def step(b, rid):
+    return next(s for s in b["steps"] if s["record"] == rid)
+
+
+def run(expect, failures):
+    K = kb()
+    b = engine.breakdown(K, "helper", "zz-n", degrees=[("bachelors", "psychology")], today=TODAY)
+    ids = [s["record"] for s in b["steps"]]
+    expect("requirement:zz:exam" in ids and "requirement:world:license" not in ids,
+           "engine: the place's own license route replaces the general license step", failures)
+    expect("requirement:world:hours" not in ids and "requirement:zz-n:hours" in ids,
+           "engine: the place's own hours replace the general hours step", failures)
+    expect(step(b, "requirement:world:bachelors")["status"] == "done", "engine: a matching degree marks the step done", failures)
+    expect(step(b, "requirement:world:masters")["status"] == "open", "engine: a bachelor's doesn't meet a master's step", failures)
+    expect([r["record"] for r in b["hiddenRoutes"]] == ["route:zz:helper-endorse"],
+           "engine: a route needing a credential they don't hold is hidden", failures)
+    b2 = engine.breakdown(K, "helper", "zz-n", holds=["credential:zz:counselor"], today=TODAY)
+    expect(any(r["record"] == "route:zz:helper-endorse" for r in b2["otherRoutes"]),
+           "engine: holding the credential unlocks the shortcut route", failures)
+    f = b["totals"]["fees"]
+    expect(f["atLeast"] == {"USD": {"low": 300, "high": 400}}, "engine: member and non-member prices total as a range", failures)
+    expect(any(x["record"] == "fee:zz-n:renew" for x in f["ongoing"]) and all(x["record"] != "fee:zz-n:renew" for x in f["oneTime"]),
+           "engine: renewal fees are ongoing, not one-time", failures)
+    expect(len(f["unpublished"]) == 1, "engine: an unpublished fee is flagged, not guessed", failures)
+    expect(any(x["waivedIf"] for x in f["oneTime"]) and f["atLeast"]["USD"]["low"] == 300,
+           "engine: a fee waiver is shown but not applied", failures)
+    expect([w["record"] for w in b["waivers"]] == ["route:zz:helper-waiver"], "engine: waiver routes are shown, never applied", failures)
+    t = b["totals"]["time"]
+    expect(abs(t["atLeastMonths"] - 2000 / (40 * 52 / 12)) < 0.2, "engine: capped hours become a minimum time", failures)
+    expect("requirement:world:masters" in t["plusVaries"], "engine: a degree with no length is 'length varies'", failures)
+    expect(step(b, "requirement:world:masters")["opportunities"] == [] and
+           any("organization:zz-n:clinic" in s["opportunities"] for s in b["steps"]),
+           "engine: a clinic sits beside a practice step, not a degree", failures)
+    expect(b["opportunities"]["show"][0]["tier"] == 1, "engine: an opportunity naming the role is tier 1", failures)
+
+    a = engine.breakdown(K, "aide2", "zz", holds=["credential:zz:nurse"], today=TODAY)
+    expect(step(a, "requirement:zz:any-license")["status"] == "done", "engine: any one of several options meets a step", failures)
+    expect(a["totals"]["time"]["atLeastMonths"] == 12, "engine: same-time steps count once, at the longest", failures)
+    a2 = engine.breakdown(K, "aide2", "zz", today=TODAY)
+    expect(a2["totals"]["time"]["atLeastMonths"] == 12 and step(a2, "requirement:zz:any-license")["status"] == "open",
+           "engine: an unmet any-of step stays open", failures)
+
+    e = engine.breakdown(K, "helper", "zz-e", today=TODAY)
+    expect(any(n["kind"] == "no_opportunities" for n in e["notes"]), "engine: a researched place with no programs says so", failures)
+    u = engine.breakdown(K, "helper", "zz-w", today=TODAY)
+    expect(any(n["kind"] == "unbuilt" for n in u["notes"]) and u["place"]["record"] == "place:zz",
+           "engine: an unbuilt place falls back to its country and says so", failures)
+    m = engine.to_markdown(b)
+    expect("[no source]" not in m and "## Sources" in m, "engine: every printed line cites a source", failures)

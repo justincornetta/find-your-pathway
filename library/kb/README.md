@@ -124,3 +124,14 @@ Errors fail the run. Warnings (pending rule changes) and due re-checks are liste
 ## Review before a region counts as done
 
 From the concept doc's decisions: Joseph walks Justin and Luke through it on a screen share, they review the pull request for structure and readability, then an independent check re-verifies every cited fact against its source, as many times as needed through a verifier agent or skill. Each pass is logged in the record's `verified` list.
+
+## The engine
+
+`tools/engine.py` turns a student's answers (role, place, degrees, credentials held) into a route, following the signed-off rules in the Claude Doc *Find Your Pathway: how the engine builds a route*. It adds no facts: every line names its record, and every record names its sources.
+
+```
+python3 library/kb/tools/engine.py --role psilocybin-facilitator --place us-or --degree high_school
+python3 library/kb/tools/engine.py --role mental-health-counselor --place us-co --degree bachelors:psychology --format json
+```
+
+`tools/opportunities-checked.json` lists the places whose opportunities have been researched, so the engine can tell "none found" from "not researched yet". `tests/test_engine.py` checks each rule on invented places and runs with the other tests. `samples/` holds the six sample breakdowns for sign-off.
