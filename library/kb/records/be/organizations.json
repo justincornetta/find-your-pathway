@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:be:belgian-psilocybin-trials",
+  "kind": "research",
+  "name": "Belgian hospital psilocybin trials (Ghent University Hospital and CHU Brugmann)",
+  "notes": "Ghent closed recruitment in July 2026; Ghent University also has a related implementation study in residential care to 2027.",
+  "place": "place:be",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:trial-session-therapist",
+   "role:world:psychiatrist",
+   "role:world:psychologist",
+   "role:world:clinical-research-coordinator",
+   "role:world:addiction-counselor"
+  ],
+  "role": "Ghent University Hospital runs a psilocybin-assisted psychotherapy study for inpatients with treatment-resistant depression (two trained therapists per patient), and CHU Brugmann in Brussels runs a psilocybin trial for severe alcohol use disorder.",
+  "sources": [
+   {
+    "source": "source:be:nct06378229"
+   },
+   {
+    "source": "source:be:psyaccess-belgium"
+   }
+  ],
+  "type": "organization",
+  "url": "https://clinicaltrials.gov/study/NCT06378229"
+ }
+]

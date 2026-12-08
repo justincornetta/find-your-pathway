@@ -1,0 +1,25 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:si:ljubljana-psychedelic-law-project",
+  "kind": "research",
+  "name": "University of Ljubljana research project on psychedelic therapy and the law",
+  "notes": "Ran October 2023 to September 2026; relevant for law, policy and social science paths.",
+  "place": "place:si",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:drug-policy-researcher",
+   "role:world:drug-policy-attorney",
+   "role:world:psychedelic-social-scientist",
+   "role:world:policy-analyst"
+  ],
+  "role": "A state-funded project of the Faculty of Law, the Institute of Criminology and the University Psychiatric Clinic studying how Slovenian law handles therapeutic and ceremonial psychedelic use and harm reduction.",
+  "sources": [
+   {
+    "source": "source:si:inst-krim-psychedelics"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.inst-krim.si/en/project/unofficial-psychedelic-assisted-therapy-in-slovenian-legal-framework/"
+ }
+]

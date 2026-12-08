@@ -33,6 +33,17 @@
   "url": "https://www.compsy.be/frais-d-inscription"
  },
  {
+  "id": "source:be:nct06378229",
+  "kind": "dataset",
+  "name": "ClinicalTrials.gov NCT06378229: psilocybin for hospitalized patients with treatment-resistant depression (Ghent University Hospital)",
+  "place": "place:be",
+  "publisher": "ClinicalTrials.gov",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://clinicaltrials.gov/study/NCT06378229"
+ },
+ {
   "id": "source:be:ordomedic-visa",
   "kind": "agency_page",
   "name": "Order of Physicians: visa",
@@ -53,6 +64,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://ordredespharmaciens.be/lordre-mission-et-historique/demande-dinscription-lordre-des-pharmaciens"
+ },
+ {
+  "id": "source:be:psyaccess-belgium",
+  "kind": "agency_page",
+  "name": "PsyAccess: psychedelic therapy in Belgium, every legal route (Sept 2026; Brugmann alcohol use disorder trial)",
+  "place": "place:be",
+  "publisher": "PsyAccess",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://psyaccess.health/guides/access-belgium/"
  },
  {
   "id": "source:be:spf-psychologist",
