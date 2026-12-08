@@ -196,5 +196,41 @@
   "stands": "Michigan Department of Health and Human Services",
   "type": "term",
   "url": "https://www.michigan.gov/mdhhs"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A University of Michigan student group.",
+  "id": "term:us-mi:saps",
+  "name": "SAPS",
+  "place": "place:us-mi",
+  "refs": [
+   "organization:us-mi:um-student-groups"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mi:mpsyc-students"
+   }
+  ],
+  "stands": "Student Association for Psychedelic Studies",
+  "type": "term",
+  "url": "https://michiganpsychedelic.med.umich.edu/student-involvement/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Michigan's flagship public university, in Ann Arbor.",
+  "id": "term:us-mi:u-m",
+  "name": "U-M",
+  "place": "place:us-mi",
+  "refs": [
+   "organization:us-mi:um-student-groups"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mi:mpsyc-students"
+   }
+  ],
+  "stands": "University of Michigan",
+  "type": "term",
+  "url": "https://umich.edu"
  }
 ]

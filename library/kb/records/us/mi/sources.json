@@ -240,5 +240,60 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.michigan.gov/documents/lara/Social_Work_FAQs__538230_7.pdf"
+ },
+ {
+  "id": "source:us-mi:mpsyc-home",
+  "kind": "agency_page",
+  "name": "Michigan Psychedelic Center, University of Michigan",
+  "place": "place:us-mi",
+  "publisher": "University of Michigan",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://michiganpsychedelic.med.umich.edu/"
+ },
+ {
+  "id": "source:us-mi:mpsyc-research",
+  "kind": "agency_page",
+  "name": "Michigan Psychedelic Center: research",
+  "place": "place:us-mi",
+  "publisher": "University of Michigan",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://michiganpsychedelic.med.umich.edu/research/"
+ },
+ {
+  "id": "source:us-mi:mpsyc-students",
+  "kind": "agency_page",
+  "name": "Michigan Psychedelic Center: student involvement (Student Association for Psychedelic Studies)",
+  "place": "place:us-mi",
+  "publisher": "University of Michigan",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://michiganpsychedelic.med.umich.edu/student-involvement/"
+ },
+ {
+  "id": "source:us-mi:um-ccs-research",
+  "kind": "agency_page",
+  "name": "University of Michigan Center for Consciousness Science: research",
+  "place": "place:us-mi",
+  "publisher": "University of Michigan Medical School",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "http://medresearch.umich.edu/labs-departments/centers/consciousness-science/research"
+ },
+ {
+  "id": "source:us-mi:umms-spm",
+  "kind": "agency_page",
+  "name": "University of Michigan Medical School: Students for Psychedelic Medicine",
+  "place": "place:us-mi",
+  "publisher": "University of Michigan Medical School",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://medschool.umich.edu/student-organizations/students-psychedelic-medicine"
  }
 ]

@@ -1,0 +1,59 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-mi:um-mpsyc",
+  "kind": "research_center",
+  "name": "Michigan Psychedelic Center (University of Michigan)",
+  "notes": "Graduate students in neuroscience and biological chemistry work on its studies; contact MichiganPsychedelic@med.umich.edu.",
+  "place": "place:us-mi",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-neuroscientist",
+   "role:world:psychedelic-researcher",
+   "role:world:public-health-researcher",
+   "role:world:research-technician",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychedelic-social-scientist"
+  ],
+  "role": "A cross-campus center (with 13 schools and centers, including the Center for Consciousness Science) researching psychedelics for chronic pain and fibromyalgia, naturalistic use, DMT neuroscience and consciousness, plus ketamine treatment of depression.",
+  "sources": [
+   {
+    "source": "source:us-mi:mpsyc-home"
+   },
+   {
+    "source": "source:us-mi:mpsyc-research"
+   },
+   {
+    "source": "source:us-mi:um-ccs-research"
+   }
+  ],
+  "type": "organization",
+  "url": "https://michiganpsychedelic.med.umich.edu/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-mi:um-student-groups",
+  "kind": "network",
+  "name": "University of Michigan psychedelic student groups (SAPS and Students for Psychedelic Medicine)",
+  "notes": "SAPS founders went on to psychedelic therapy and integration careers; contact SAPSeboard@umich.edu.",
+  "place": "place:us-mi",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:student-organizer",
+   "role:world:clinical-social-worker",
+   "role:world:integration-coach",
+   "role:world:psychedelic-social-scientist"
+  ],
+  "role": "Two student groups: the Student Association for Psychedelic Studies (founded in the School of Social Work, open to all U-M students, with monthly speakers and published research) and the medical school's Students for Psychedelic Medicine.",
+  "sources": [
+   {
+    "source": "source:us-mi:mpsyc-students"
+   },
+   {
+    "source": "source:us-mi:umms-spm"
+   }
+  ],
+  "type": "organization",
+  "url": "https://michiganpsychedelic.med.umich.edu/student-involvement/"
+ }
+]

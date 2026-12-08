@@ -1,5 +1,71 @@
 [
  {
+  "id": "source:us-ga:ehvp-fellowship",
+  "kind": "agency_page",
+  "name": "Emory Healthcare Veterans Program: postdoctoral fellowships (dual psychedelic therapy clinical research fellowship)",
+  "place": "place:us-ga",
+  "publisher": "Emory Healthcare",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.emoryhealthcare.org/centers-programs/veterans-program/training"
+ },
+ {
+  "id": "source:us-ga:emory-ecps",
+  "kind": "agency_page",
+  "name": "Emory Center for Psychedelics and Spirituality",
+  "place": "place:us-ga",
+  "publisher": "Emory University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychedelics.emory.edu/"
+ },
+ {
+  "id": "source:us-ga:emory-ecps-about",
+  "kind": "agency_page",
+  "name": "Emory Center for Psychedelics and Spirituality: about",
+  "place": "place:us-ga",
+  "publisher": "Emory University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychedelics.emory.edu/about-us/index.html"
+ },
+ {
+  "id": "source:us-ga:emory-ecps-research",
+  "kind": "agency_page",
+  "name": "Emory Center for Psychedelics and Spirituality: participate in research",
+  "place": "place:us-ga",
+  "publisher": "Emory University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychedelics.emory.edu/research/index.html"
+ },
+ {
+  "id": "source:us-ga:emory-eptec",
+  "kind": "agency_page",
+  "name": "Emory Psychedelic Training and Education Center (foundational trainings from early 2027)",
+  "place": "place:us-ga",
+  "publisher": "Emory School of Medicine",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://med.emory.edu/departments/psychiatry/education/eptec/index.html"
+ },
+ {
+  "id": "source:us-ga:emory-inspire-2026",
+  "kind": "agency_page",
+  "name": "Emory News: Emory joins $21 million NIH INSPIRE study of psychedelics for chronic pain in older adults (Apr 29, 2026)",
+  "place": "place:us-ga",
+  "publisher": "Emory University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://news.emory.edu/stories/2026/04/emory-joins-landmark-21-million-nih-study-psychedelics-chronic-pain-older-adults"
+ },
+ {
   "id": "source:us-ga:ga-135-3-03",
   "kind": "regulation",
   "name": "Ga. Comp. R. & Regs. 135-3-.03, Licensure by Examination",

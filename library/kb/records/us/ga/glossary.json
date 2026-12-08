@@ -127,6 +127,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "Emory's psychedelic clinical training program.",
+  "id": "term:us-ga:eptec",
+  "name": "EPTEC",
+  "place": "place:us-ga",
+  "refs": [
+   "organization:us-ga:emory-eptec"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ga:emory-eptec"
+   }
+  ],
+  "stands": "Emory Psychedelic Training and Education Center",
+  "type": "term",
+  "url": "https://med.emory.edu"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Licenses Georgia physicians and PAs.",
   "id": "term:us-ga:gcmb",
   "name": "GCMB",
@@ -160,6 +178,24 @@
   "stands": "Georgia Mental Health Consumer Network",
   "type": "term",
   "url": "https://www.gmhcn.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A National Institutes of Health network studying psychedelics in adults 65 and older.",
+  "id": "term:us-ga:inspire",
+  "name": "INSPIRE",
+  "place": "place:us-ga",
+  "refs": [
+   "organization:us-ga:emory-ecps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ga:emory-ecps"
+   }
+  ],
+  "stands": "INnovative Science of Psychedelic Inclusive Research in Elders",
+  "type": "term",
+  "url": "https://news.emory.edu"
  },
  {
   "checked": "2026-12-04",
