@@ -1,5 +1,38 @@
 [
  {
+  "id": "source:us-md:jh-cpcr",
+  "kind": "agency_page",
+  "name": "Johns Hopkins Center for Psychedelic and Consciousness Research",
+  "place": "place:us-md",
+  "publisher": "Johns Hopkins University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.hopkinspsychedelic.org/"
+ },
+ {
+  "id": "source:us-md:jh-cpcr-interns",
+  "kind": "agency_page",
+  "name": "Johns Hopkins CPCR: student internships",
+  "place": "place:us-md",
+  "publisher": "Johns Hopkins University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.hopkinspsychedelic.org/student-internships"
+ },
+ {
+  "id": "source:us-md:jh-cpcr-who",
+  "kind": "agency_page",
+  "name": "Johns Hopkins CPCR: who we are (postdoctoral training)",
+  "place": "place:us-md",
+  "publisher": "Johns Hopkins University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.hopkinspsychedelic.org/who-we-are"
+ },
+ {
   "id": "source:us-md:md-10-27-01-02",
   "kind": "fee_schedule",
   "name": "COMAR 10.27.01.02, Fees (nursing)",
@@ -141,6 +174,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gcr/5-601.pdf"
+ },
+ {
+  "id": "source:us-md:md-hb427-2026",
+  "kind": "statute",
+  "name": "Maryland HB 427 (2026), Chapter 207: task force extended to Dec 31, 2027",
+  "place": "place:us-md",
+  "publisher": "Maryland General Assembly",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/HB0427?ys=2026RS"
  },
  {
   "id": "source:us-md:md-hb427-fn",
@@ -286,6 +330,17 @@
   "url": "https://health.maryland.gov/bswe/Documents/OnlineLicApplications/OA-SupervisionVerif-Form.pdf"
  },
  {
+  "id": "source:us-md:md-task-force",
+  "kind": "agency_page",
+  "name": "Maryland Cannabis Administration: Task Force on Responsible Use of Natural Psychedelic Substances",
+  "place": "place:us-md",
+  "publisher": "Maryland Cannabis Administration",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cannabis.maryland.gov/Pages/Natural_Psychedelic_Substances.aspx"
+ },
+ {
   "id": "source:us-md:md-umd-prs-training",
   "kind": "fee_schedule",
   "name": "University of Maryland School of Medicine Training Center: Peer Recovery Specialist training",
@@ -295,5 +350,27 @@
   "tier": "primary",
   "type": "source",
   "url": "https://trainingcenter.umaryland.edu/training-and-education/peer-recovery-specialist/"
+ },
+ {
+  "id": "source:us-md:umb-elm-2025",
+  "kind": "agency_page",
+  "name": "University of Maryland, Baltimore: interprofessional psychedelic education (Nov 28, 2025)",
+  "place": "place:us-md",
+  "publisher": "University of Maryland, Baltimore",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://elm.umaryland.edu/elm-stories/2025/From-Policy-to-Practice-UMBs-Interprofessional-Leadership-in-Psychedelic-Education.php"
+ },
+ {
+  "id": "source:us-md:umsop-mcst618",
+  "kind": "agency_page",
+  "name": "University of Maryland School of Pharmacy: MCST 618 Medical Psychedelic Science and Therapeutics",
+  "place": "place:us-md",
+  "publisher": "University of Maryland School of Pharmacy",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://catalog.pharmacy.umaryland.edu/courses/graduate/"
  }
 ]

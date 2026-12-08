@@ -1,5 +1,38 @@
 [
  {
+  "id": "source:us-ma:cswr-program",
+  "kind": "agency_page",
+  "name": "Harvard Divinity School CSWR: Program on Psychedelics, Spirituality, and Religion (2021-2026)",
+  "place": "place:us-ma",
+  "publisher": "Harvard Divinity School",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cswr.hds.harvard.edu/research-programming/transcendence-transformation/psychedelics-spirituality-and-religion"
+ },
+ {
+  "id": "source:us-ma:harvard-study",
+  "kind": "agency_page",
+  "name": "Harvard Study of Psychedelics in Society and Culture: cross-Harvard partners",
+  "place": "place:us-ma",
+  "publisher": "Harvard University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychedelics-study.harvard.edu/about/"
+ },
+ {
+  "id": "source:us-ma:hls-poplar",
+  "kind": "agency_page",
+  "name": "Petrie-Flom Center, Harvard Law School: Project on Psychedelics Law and Regulation",
+  "place": "place:us-ma",
+  "publisher": "Harvard Law School",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://petrieflom.law.harvard.edu/the-project-on-psychedelics-law-and-regulation-poplar/"
+ },
+ {
   "id": "source:us-ma:ma-244-4-07",
   "kind": "regulation",
   "name": "244 CMR 4.07, APRNs eligible to engage in prescriptive practice",
@@ -229,5 +262,27 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.mass.gov/info-details/fees-and-license-renewal-schedules-for-social-workers"
+ },
+ {
+  "id": "source:us-ma:mgh-atai",
+  "kind": "agency_page",
+  "name": "Mass General Brigham: atai Fellowship in Psychedelic Neuroscience",
+  "place": "place:us-ma",
+  "publisher": "Mass General Brigham",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://research.massgeneralbrigham.org/en/education-and-training/graduate-medical-education/psychiatry/atai-fellowship-in-psychedelic-neuroscience"
+ },
+ {
+  "id": "source:us-ma:mgh-cnp",
+  "kind": "agency_page",
+  "name": "Mass General Brigham: MGH Center for the Neuroscience of Psychedelics",
+  "place": "place:us-ma",
+  "publisher": "Mass General Brigham",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://research.massgeneralbrigham.org/en/institutes-centers/department-of-psychiatry/mgh-center-for-the-neuroscience-of-psychedelics"
  }
 ]

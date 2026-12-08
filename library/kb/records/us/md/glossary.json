@@ -19,6 +19,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "Johns Hopkins' psychedelic research center.",
+  "id": "term:us-md:cpcr",
+  "name": "CPCR",
+  "place": "place:us-md",
+  "refs": [
+   "organization:us-md:jh-cpcr"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:jh-cpcr"
+   }
+  ],
+  "stands": "Center for Psychedelic and Consciousness Research",
+  "type": "term",
+  "url": "https://www.hopkinspsychedelic.org/"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Maryland's IC&RC peer credential.",
   "id": "term:us-md:cprs",
   "name": "CPRS",
@@ -214,6 +232,24 @@
   "stands": "Maryland Board of Nursing",
   "type": "term",
   "url": "https://health.maryland.gov/mbon"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A University of Maryland School of Pharmacy master's program.",
+  "id": "term:us-md:mcst",
+  "name": "MCST",
+  "place": "place:us-md",
+  "refs": [
+   "organization:us-md:umb-psychedelic-education"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:umb-elm-2025"
+   }
+  ],
+  "stands": "Medical Cannabis Science and Therapeutics",
+  "type": "term",
+  "url": "https://catalog.pharmacy.umaryland.edu"
  },
  {
   "checked": "2026-12-04",

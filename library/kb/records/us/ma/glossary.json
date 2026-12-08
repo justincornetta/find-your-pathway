@@ -91,6 +91,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "A short-acting psychedelic.",
+  "id": "term:us-ma:dmt",
+  "name": "DMT",
+  "place": "place:us-ma",
+  "refs": [
+   "organization:us-ma:mgh-cnp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ma:mgh-cnp"
+   }
+  ],
+  "stands": "N,N-dimethyltryptamine",
+  "type": "term",
+  "url": "https://research.massgeneralbrigham.org"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Massachusetts' addiction counselor license (levels I, II and Assistant).",
   "id": "term:us-ma:ladc",
   "name": "LADC",
@@ -142,5 +160,23 @@
   "stands": "Licensed Mental Health Counselor",
   "type": "term",
   "url": "https://www.mass.gov/orgs/board-of-registration-of-allied-mental-health-and-human-services-professions"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Harvard's largest teaching hospital, in Boston.",
+  "id": "term:us-ma:mgh",
+  "name": "MGH",
+  "place": "place:us-ma",
+  "refs": [
+   "organization:us-ma:mgh-cnp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ma:mgh-cnp"
+   }
+  ],
+  "stands": "Massachusetts General Hospital",
+  "type": "term",
+  "url": "https://www.massgeneral.org"
  }
 ]
