@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-mo:wustl-chirp",
+  "kind": "research_center",
+  "name": "WashU Center for Holistic Interdisciplinary Research in Psychedelics",
+  "notes": "Social work faculty lead implementation research; the University of Missouri-Columbia has also run a psychedelic anxiety study. Missouri psilocybin research bills were filed in 2026 but not passed.",
+  "place": "place:us-mo",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:psychedelic-researcher",
+   "role:world:regulatory-affairs-specialist",
+   "role:world:clinical-social-worker",
+   "role:world:trial-session-therapist"
+  ],
+  "role": "Missouri's first clinical psychedelic research group: psilocybin depression trials, research on bringing psychedelic therapy into routine care, and protocol and regulatory support for other researchers.",
+  "sources": [
+   {
+    "source": "source:us-mo:wustl-chirp-research"
+   },
+   {
+    "source": "source:us-mo:wustl-chirp-services"
+   }
+  ],
+  "type": "organization",
+  "url": "https://sites.wustl.edu/centerforpsychedelics/"
+ }
+]

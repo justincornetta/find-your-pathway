@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-fl:usf-psychedelic-trials",
+  "kind": "research",
+  "name": "USF Health psychedelic clinical trials (Tampa)",
+  "notes": "Each trial lists a named study coordinator; a common entry point for clinical research coordinator and research assistant roles.",
+  "place": "place:us-fl",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:clinical-research-associate",
+   "role:world:psychiatrist",
+   "role:world:trial-session-therapist",
+   "role:world:clinical-research-nurse"
+  ],
+  "role": "USF's psychiatry department runs a series of industry psychedelic trials, including psilocybin for PTSD and depression and new psychedelic compounds for anxiety and adjustment disorder.",
+  "sources": [
+   {
+    "source": "source:us-fl:usf-psych-trials"
+   },
+   {
+    "source": "source:us-fl:usf-news-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://health.usf.edu/medicine/psychiatry/clinical-trials/"
+ }
+]

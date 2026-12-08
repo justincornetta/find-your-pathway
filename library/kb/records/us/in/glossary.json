@@ -109,6 +109,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "Indiana's flagship public university system.",
+  "id": "term:us-in:iu",
+  "name": "IU",
+  "place": "place:us-in",
+  "refs": [
+   "organization:us-in:iu-psilocybin-trial"
+  ],
+  "sources": [
+   {
+    "source": "source:us-in:nct07499583"
+   }
+  ],
+  "stands": "Indiana University",
+  "type": "term",
+  "url": "https://www.iu.edu"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Indiana's bachelor's-level addiction counselor license.",
   "id": "term:us-in:lac",
   "name": "LAC",

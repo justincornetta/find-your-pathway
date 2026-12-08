@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:us-in:axios-in-2026",
+  "kind": "agency_page",
+  "name": "Axios Indianapolis: Indiana funding research into psychedelics for PTSD and depression (Aug 14, 2026)",
+  "place": "place:us-in",
+  "publisher": "Axios",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.axios.com/local/indianapolis/2026/08/14/indiana-funding-research-magic-mushrooms-psilocybin-ptsd-depression"
+ },
+ {
   "id": "source:us-in:in-839-1-2-5",
   "kind": "fee_schedule",
   "name": "839 IAC 1-2-5, Fees (Behavioral Health and Human Services Licensing Board)",
@@ -75,6 +86,17 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.axios.com/local/indianapolis/2026/08/14/indiana-funding-research-magic-mushrooms-psilocybin-ptsd-depression"
+ },
+ {
+  "id": "source:us-in:in-code-12-21-9",
+  "kind": "statute",
+  "name": "Indiana Code 12-21-9: therapeutic psilocybin and ibogaine research fund",
+  "place": "place:us-in",
+  "publisher": "Indiana General Assembly",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://iga.in.gov/ic/2026/Title_12/Article_21/Chapter_9.pdf"
  },
  {
   "id": "source:us-in:in-cpa-sample",
@@ -317,5 +339,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://secure.in.gov/pla/files/FULL-FILLABLE-PDF-HERE.pdf"
+ },
+ {
+  "id": "source:us-in:nct07499583",
+  "kind": "dataset",
+  "name": "ClinicalTrials.gov NCT07499583: psilocybin-assisted psychotherapy for treatment-resistant depression and substance use disorder (Indiana University)",
+  "place": "place:us-in",
+  "publisher": "ClinicalTrials.gov",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://clinicaltrials.gov/study/NCT07499583"
  }
 ]

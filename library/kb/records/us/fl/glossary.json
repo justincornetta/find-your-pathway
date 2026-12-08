@@ -124,5 +124,23 @@
   "stands": "Registered Mental Health Counselor Intern",
   "type": "term",
   "url": "https://floridasmentalhealthprofessions.gov/licensed-mental-health-counselor/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A public research university in Tampa.",
+  "id": "term:us-fl:usf",
+  "name": "USF",
+  "place": "place:us-fl",
+  "refs": [
+   "organization:us-fl:usf-psychedelic-trials"
+  ],
+  "sources": [
+   {
+    "source": "source:us-fl:usf-psych-trials"
+   }
+  ],
+  "stands": "University of South Florida",
+  "type": "term",
+  "url": "https://www.usf.edu"
  }
 ]

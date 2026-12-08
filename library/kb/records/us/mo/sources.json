@@ -262,5 +262,27 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.sos.mo.gov/adrules/csr/current/20csr/20c2231-2.pdf"
+ },
+ {
+  "id": "source:us-mo:wustl-chirp-research",
+  "kind": "agency_page",
+  "name": "WashU Center for Holistic Interdisciplinary Research in Psychedelics: clinical research",
+  "place": "place:us-mo",
+  "publisher": "Washington University in St. Louis",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://sites.wustl.edu/centerforpsychedelics/washu-clinical-research-psychedelics/"
+ },
+ {
+  "id": "source:us-mo:wustl-chirp-services",
+  "kind": "agency_page",
+  "name": "WashU Center for Holistic Interdisciplinary Research in Psychedelics: services",
+  "place": "place:us-mo",
+  "publisher": "Washington University in St. Louis",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://sites.wustl.edu/centerforpsychedelics/chirp-services/"
  }
 ]

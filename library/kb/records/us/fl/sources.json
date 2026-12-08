@@ -262,5 +262,27 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.marijuanamoment.net/desantis-signs-bill-to-criminalize-psychedelic-mushroom-spores-in-florida"
+ },
+ {
+  "id": "source:us-fl:usf-news-2026",
+  "kind": "agency_page",
+  "name": "USF Health: psychedelic research examines new treatment options (Apr 2, 2026)",
+  "place": "place:us-fl",
+  "publisher": "University of South Florida",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.usf.edu/health/news/2026/psychedelic-research-psychiatry.aspx"
+ },
+ {
+  "id": "source:us-fl:usf-psych-trials",
+  "kind": "agency_page",
+  "name": "USF Health Psychiatry and Behavioral Neurosciences: clinical trials (psilocybin, RE104 and other psychedelic studies)",
+  "place": "place:us-fl",
+  "publisher": "University of South Florida",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://health.usf.edu/medicine/psychiatry/clinical-trials/"
  }
 ]

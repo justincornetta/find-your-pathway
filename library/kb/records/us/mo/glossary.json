@@ -124,5 +124,23 @@
   "stands": "Provisional Licensed Professional Counselor",
   "type": "term",
   "url": "https://pr.mo.gov/counselors.asp"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A private research university in St. Louis.",
+  "id": "term:us-mo:washu",
+  "name": "WashU",
+  "place": "place:us-mo",
+  "refs": [
+   "organization:us-mo:wustl-chirp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mo:wustl-chirp-research"
+   }
+  ],
+  "stands": "Washington University in St. Louis",
+  "type": "term",
+  "url": "https://wustl.edu"
  }
 ]

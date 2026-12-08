@@ -1,0 +1,55 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-in:iu-psilocybin-trial",
+  "kind": "research",
+  "name": "Indiana University psilocybin trial for depression with substance use disorder",
+  "notes": "Expected to start February 2027 at Goodman Hall in Indianapolis; seven therapy sessions per participant.",
+  "place": "place:us-in",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:trial-session-therapist",
+   "role:world:clinical-research-coordinator",
+   "role:world:addiction-counselor",
+   "role:world:psychiatrist",
+   "role:world:psychedelic-neuroscientist"
+  ],
+  "role": "A planned 50-person IU psychiatry trial of psilocybin-assisted psychotherapy for treatment-resistant depression with co-occurring substance use, with brain scans and a focus on veterans and first responders.",
+  "sources": [
+   {
+    "source": "source:us-in:nct07499583"
+   },
+   {
+    "source": "source:us-in:axios-in-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://clinicaltrials.gov/study/NCT07499583"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-in:psilocybin-ibogaine-fund",
+  "kind": "government",
+  "name": "Indiana therapeutic psilocybin and ibogaine research fund",
+  "notes": "The 2025 budget put $300,000 into the fund for two years; it helps pay for Indiana University's psilocybin research.",
+  "place": "place:us-in",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-coordinator",
+   "role:world:foundation-program-officer",
+   "role:world:policy-analyst"
+  ],
+  "role": "A state fund (created 2024, extended to ibogaine in 2025) that pays Indiana research institutions to study psilocybin and ibogaine for PTSD, depression, addiction, pain and more, with veterans and first responders included.",
+  "sources": [
+   {
+    "source": "source:us-in:in-code-12-21-9"
+   },
+   {
+    "source": "source:us-in:axios-in-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://iga.in.gov/ic/2026/Title_12/Article_21/Chapter_9.pdf"
+ }
+]
