@@ -23,6 +23,17 @@
   "url": "https://magic-mushrooms.eu/countries"
  },
  {
+  "id": "source:gr:nct06793397",
+  "kind": "dataset",
+  "name": "ClinicalTrials.gov NCT06793397: EMBRACE phase 3 trial of CYB003 (deuterated psilocin) in major depression; Greek sites recruiting",
+  "place": "place:gr",
+  "publisher": "ClinicalTrials.gov",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://clinicaltrials.gov/study/NCT06793397"
+ },
+ {
   "id": "source:gr:pste-psych",
   "kind": "agency_page",
   "name": "Region of Central Greece: notification of starting practice as a psychologist (8-euro fee)",
@@ -32,17 +43,6 @@
   "tier": "primary",
   "type": "source",
   "url": "https://eservices.pste.gov.gr/case/anangelia-enarxis-epangelmatos-psychologou/description/"
- },
- {
-  "id": "source:gr:psyaccess-psilocybin-gr",
-  "kind": "dataset",
-  "name": "PsyAccess: recruiting psilocybin trials in Europe (Greek sites: Eginitio, Attikon, Papageorgiou hospitals)",
-  "place": "place:gr",
-  "publisher": "PsyAccess",
-  "retrieved": "2026-12-07",
-  "tier": "secondary",
-  "type": "source",
-  "url": "https://psyaccess.health/trials/participate/psilocybin/"
  },
  {
   "id": "source:gr:seps",

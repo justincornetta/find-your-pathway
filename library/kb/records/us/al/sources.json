@@ -352,6 +352,17 @@
   "url": "https://copelandcenter.com/content/alabama"
  },
  {
+  "id": "source:us-al:nct06793397-al",
+  "kind": "dataset",
+  "name": "ClinicalTrials.gov NCT06793397: EMBRACE phase 3 psilocin-analog depression trial (UAB Psychiatry site recruiting)",
+  "place": "place:us-al",
+  "publisher": "ClinicalTrials.gov",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://clinicaltrials.gov/study/NCT06793397"
+ },
+ {
   "id": "source:us-al:psilorecord-recruiting",
   "kind": "dataset",
   "name": "The Psilocybin Record: recruiting psilocybin trials by state (Alabama: UAB and VA sites)",

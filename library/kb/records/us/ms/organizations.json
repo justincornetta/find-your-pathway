@@ -4,7 +4,7 @@
   "id": "organization:us-ms:ibogaine-consortium",
   "kind": "government",
   "name": "Mississippi ibogaine drug development trial program",
-  "notes": "Reported to be funded with $5 million for fiscal 2027 from opioid settlement money to the University of Mississippi Medical Center, released only with matching outside funds; check UMMC for study roles.",
+  "notes": "Funded with $5 million for fiscal 2027 from the Opioid Settlement Fund to the University of Mississippi Medical Center (SB 3061, approved April 9, 2026); state money is released only with matching outside funds. Check UMMC for study roles.",
   "place": "place:us-ms",
   "psychedelic": true,
   "relatedTo": [
@@ -20,7 +20,7 @@
     "source": "source:us-ms:ms-hb314-2026"
    },
    {
-    "source": "source:us-ms:ibogaineprograms-laws"
+    "source": "source:us-ms:ms-sb3061-2026"
    }
   ],
   "type": "organization",

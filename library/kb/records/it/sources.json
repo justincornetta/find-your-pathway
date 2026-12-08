@@ -11,6 +11,28 @@
   "url": "https://www.oaslazio.it/avvisi/contributo-annuale-per-il-2026/"
  },
  {
+  "id": "source:it:ctis-2024-519844",
+  "kind": "dataset",
+  "name": "EU Clinical Trials register (CTIS): 2024-519844-34-03, psilocybin versus personalized neuromodulation in treatment-resistant depression",
+  "place": "place:it",
+  "publisher": "European Medicines Agency",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://euclinicaltrials.eu/ctis-public/view/2024-519844-34-03"
+ },
+ {
+  "id": "source:it:ctis-2025-523346",
+  "kind": "dataset",
+  "name": "EU Clinical Trials register (CTIS): 2025-523346-27-00, trazodone before psilocybin in treatment-resistant depression (Chieti)",
+  "place": "place:it",
+  "publisher": "European Medicines Agency",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://euclinicaltrials.eu/ctis-public/view/2025-523346-27-00"
+ },
+ {
   "id": "source:it:ctis-psilo-modulation",
   "kind": "dataset",
   "name": "CTIS.eu: PSILO-MODULATION psilocybin versus personalized neuromodulation trial (EU CT 2024-519844-34-03)",
@@ -141,16 +163,5 @@
   "tier": "primary",
   "type": "source",
   "url": "https://ordinepsicologilazio.it/quota"
- },
- {
-  "id": "source:it:psyaccess-psilocybin-eu",
-  "kind": "dataset",
-  "name": "PsyAccess: recruiting psilocybin trials in Europe (Nov 2026), incl. Chieti trazodone study",
-  "place": "place:it",
-  "publisher": "PsyAccess",
-  "retrieved": "2026-12-07",
-  "tier": "secondary",
-  "type": "source",
-  "url": "https://psyaccess.health/trials/participate/psilocybin/"
  }
 ]

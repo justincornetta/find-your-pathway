@@ -1,16 +1,5 @@
 [
  {
-  "id": "source:us-ok:ibogaineprograms-laws-ok",
-  "kind": "dataset",
-  "name": "Ibogaine laws and funding by state (2026): Oklahoma HB 3834, Chapter 319 (Oklahoma Breakthrough Therapy Act)",
-  "place": "place:us-ok",
-  "publisher": "ibogaineprograms.com",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
-  "type": "source",
-  "url": "https://ibogaineprograms.com/guides/ibogaine-laws-by-state/"
- },
- {
   "id": "source:us-ok:ok-bon-rules",
   "kind": "fee_schedule",
   "name": "Oklahoma Board of Nursing rules, Title 485 (unofficial agency copy, 2026), including 485:10-1-3 fees",
@@ -64,6 +53,28 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.oklegislature.gov/cf_pdf/2025-26 INT/hB/HB3834 INT.PDF"
+ },
+ {
+  "id": "source:us-ok:ok-hb3834-enrolled",
+  "kind": "statute",
+  "name": "Oklahoma HB 3834 (2026), enrolled: Oklahoma Breakthrough Therapy Act (approved May 12, 2026; effective Nov 1, 2026)",
+  "place": "place:us-ok",
+  "publisher": "Oklahoma Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://legiscan.com/OK/text/HB3834/id/3432916/Oklahoma-2026-HB3834-Enrolled.pdf"
+ },
+ {
+  "id": "source:us-ok:ok-hb3834-info",
+  "kind": "agency_page",
+  "name": "Oklahoma Legislature: bill information for HB 3834 (2026)",
+  "place": "place:us-ok",
+  "publisher": "Oklahoma Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://oklegislature.gov/BillInfo.aspx?Bill=HB3834&Session=2600"
  },
  {
   "id": "source:us-ok:ok-hb3834-news",

@@ -1,0 +1,31 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:lt:lithuania-psynet",
+  "kind": "network",
+  "name": "Lithuanian partners in the EU psychedelic research network (Kaunas University of Technology, Vilnius University)",
+  "notes": "COST networks fund short research visits and training schools that early-career researchers and students can apply for.",
+  "place": "place:lt",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:medicinal-chemist",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:psychedelic-researcher",
+   "role:world:policy-analyst"
+  ],
+  "role": "Kaunas University of Technology's organic chemistry department and Vilnius University's brain-recording researchers take part in PSY-NET, an EU network (2025-2029) linking psychedelic chemistry, preclinical, clinical, imaging, data and policy work across Europe.",
+  "sources": [
+   {
+    "source": "source:lt:ktu-psynet"
+   },
+   {
+    "source": "source:lt:cost-ca24130"
+   },
+   {
+    "source": "source:lt:vu-griskova"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.cost.eu/actions/CA24130/"
+ }
+]

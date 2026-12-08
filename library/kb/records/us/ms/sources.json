@@ -1,16 +1,5 @@
 [
  {
-  "id": "source:us-ms:ibogaineprograms-laws",
-  "kind": "dataset",
-  "name": "Ibogaine laws and funding by state (2026): Mississippi $5 million FY2027 to UMMC under SB 3061",
-  "place": "place:us-ms",
-  "publisher": "ibogaineprograms.com",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
-  "type": "source",
-  "url": "https://ibogaineprograms.com/guides/ibogaine-laws-by-state/"
- },
- {
   "id": "source:us-ms:ms-1902-4-3",
   "kind": "fee_schedule",
   "name": "30 Miss. Code R. 1902-4.3, Fees and costs (social work)",
@@ -284,6 +273,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.psychologyboard.ms.gov/sites/psyboard/files/Psych%20Files/Annual%20Reports/AR2GOVFY21.pdf"
+ },
+ {
+  "id": "source:us-ms:ms-sb3061-2026",
+  "kind": "statute",
+  "name": "Mississippi SB 3061 (2026), as sent to the Governor: UMMC appropriation, Section 26 ($5 million for ibogaine trials)",
+  "place": "place:us-ms",
+  "publisher": "Mississippi Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://billstatus.ls.state.ms.us/documents/2026/html/SB/3000-3099/SB3061SG.htm"
  },
  {
   "id": "source:us-ms:ms-sw-renewal-form",

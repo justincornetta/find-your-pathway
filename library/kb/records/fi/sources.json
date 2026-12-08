@@ -43,5 +43,27 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.paihdepolitiikka.fi/kieltolakiopas/huumausaineen-kayttorikos"
+ },
+ {
+  "id": "source:fi:uh-kasvu-2026",
+  "kind": "agency_page",
+  "name": "University of Helsinki: Kasvu Therapeutics develops a novel way to treat depression (psychedelics and TrkB, Castrén lab; Sept 24, 2026)",
+  "place": "place:fi",
+  "publisher": "University of Helsinki",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.helsinki.fi/en/news/innovations/kasvu-therapeutics-develops-novel-way-treat-depression"
+ },
+ {
+  "id": "source:fi:uh-tsupari-2026",
+  "kind": "agency_page",
+  "name": "University of Helsinki: doctoral research on self-directed psychedelic use in Finland (April 8, 2026)",
+  "place": "place:fi",
+  "publisher": "University of Helsinki",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.helsinki.fi/fi/uutiset/yhteiskunta-ja-oppiminen/psykedeelien-vaikutukset-ovat-kytkoksissa-kayttajan-mielenmaisemaan-ja-kayttoymparistoon"
  }
 ]

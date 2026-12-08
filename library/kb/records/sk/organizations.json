@@ -1,0 +1,28 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:sk:comenius-cogsci-psychedelics",
+  "kind": "research",
+  "name": "Comenius University Bratislava cognitive science psychedelic projects",
+  "notes": "Part of the Middle European interdisciplinary master's in cognitive science; open to Erasmus students.",
+  "place": "place:sk",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:data-scientist",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:psychedelic-social-scientist",
+   "role:world:software-engineer"
+  ],
+  "role": "Supervises a PhD (2025-2028) on computational modelling of psychedelic effects on cognition, Erasmus student projects on psychedelic therapy and perception models, and student research on public attitudes to psychedelics.",
+  "sources": [
+   {
+    "source": "source:sk:uniba-takac-theses"
+   },
+   {
+    "source": "source:sk:meicogsci-2025"
+   }
+  ],
+  "type": "organization",
+  "url": "https://dai.fmph.uniba.sk/~takac/theses.html"
+ }
+]

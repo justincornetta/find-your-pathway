@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:lt:cost-ca24130",
+  "kind": "agency_page",
+  "name": "COST Action: Psychedelic renaissance (PSY-NET)",
+  "place": "place:lt",
+  "publisher": "COST Association",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cost.eu/actions/CA24130/"
+ },
+ {
   "id": "source:lt:euda-penalties",
   "kind": "dataset",
   "name": "EUDA: Penalties for drug law offences at a glance (possession for personal use; updated Sept 4, 2024)",
@@ -10,6 +21,17 @@
   "tier": "official_aggregator",
   "type": "source",
   "url": "https://www.euda.europa.eu/publications/topic-overviews/content/drug-law-penalties-at-a-glance_en"
+ },
+ {
+  "id": "source:lt:ktu-psynet",
+  "kind": "agency_page",
+  "name": "Kaunas University of Technology: PSY-NET, the EU COST psychedelic research network (2025-2029)",
+  "place": "place:lt",
+  "publisher": "Kaunas University of Technology",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://fct.ktu.edu/projects/psychedelic-renaissance-turn-on-tune-in-and-drop-in-psy-net/"
  },
  {
   "id": "source:lt:magic-mushrooms-eu",
@@ -32,5 +54,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://e-seimas.lrs.lt/rs/legalact/TAP/fcd89860cb6811e782d4fd2c44cc67af/"
+ },
+ {
+  "id": "source:lt:vu-griskova",
+  "kind": "agency_page",
+  "name": "Vilnius University Life Sciences Center: Dr Inga Griškova-Bulanova (pharmaco-EEG; psilocybin versus ketamine trial)",
+  "place": "place:lt",
+  "publisher": "Vilnius University",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.gmc.vu.lt/en/research/researcher-profiles/dr-inga-griskova-bulanova"
  }
 ]

@@ -35,6 +35,17 @@
   "url": "https://magic-mushrooms.eu/countries"
  },
  {
+  "id": "source:sk:meicogsci-2025",
+  "kind": "dataset",
+  "name": "MEi:CogSci proceedings: Slovak attitudes toward medicalization of natural psychedelics (Comenius University, 2025)",
+  "place": "place:sk",
+  "publisher": "University of Vienna",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://journals.phl.univie.ac.at/meicogsci/article/view/935"
+ },
+ {
   "id": "source:sk:prouctovnik",
   "kind": "agency_page",
   "name": "ProÚčtovník: private psychological practice 2026 (health-sector licence 66 euros)",
@@ -77,5 +88,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.lekom.sk/pre-lekarov/prispevky-a-poplatky"
+ },
+ {
+  "id": "source:sk:uniba-takac-theses",
+  "kind": "agency_page",
+  "name": "Comenius University Bratislava, Martin Takáč: supervised PhD and Erasmus projects (computational modelling of psychedelics)",
+  "place": "place:sk",
+  "publisher": "Comenius University Bratislava",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dai.fmph.uniba.sk/~takac/theses.html"
  }
 ]
