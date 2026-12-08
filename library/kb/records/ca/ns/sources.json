@@ -11,6 +11,17 @@
   "url": "https://cpsns.ns.ca/registrants/physicians/your-practice/licensing-fees/"
  },
  {
+  "id": "source:ca-ns:ns-ct-act",
+  "kind": "statute",
+  "name": "Counselling Therapists Act, S.N.S. 2008, c. 37 (proclaimed October 11, 2011)",
+  "place": "place:ca-ns",
+  "publisher": "Nova Scotia Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nslegislature.ca/sites/default/files/legc/statutes/counther.htm"
+ },
+ {
   "id": "source:ca-ns:ns-nscct-canadian",
   "kind": "agency_page",
   "name": "NSCCT: Graduate of a Canadian counselling therapy master's program (application requirements)",
@@ -24,7 +35,7 @@
  {
   "id": "source:ca-ns:ns-nscct-faq",
   "kind": "handbook",
-  "name": "NSCCT frequently asked questions (July 2026; 2,000 candidacy hours)",
+  "name": "NSCCT frequently asked questions (January 5, 2026; 2,000 candidacy hours)",
   "place": "place:ca-ns",
   "publisher": "Nova Scotia College of Counselling Therapists",
   "retrieved": "2026-12-04",

@@ -7,7 +7,7 @@
   "for": "credential:cr:farmaceutico",
   "id": "fee:cr:far-dues",
   "name": "Monthly dues",
-  "notes": "Monthly; the first month is paid with incorporation.",
+  "notes": "The college states this as the first monthly payment due at incorporation; no current schedule of ongoing dues was found, so later months are assumed to match.",
   "per": "period",
   "place": "place:cr",
   "sources": [

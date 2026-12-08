@@ -37,17 +37,20 @@
   "about": [
    "credential:ca-mb:rsw"
   ],
-  "answer": "Only for some applicants. Since January 1, 2021, graduates of MCSW-approved programs that are not CASWE or CSWE accredited must pass the ASWB bachelors exam, as must substantial-equivalency applicants; graduates of accredited programs do not. All applicants need a criminal record check, abuse registry checks, a reference and, if practising, liability insurance.",
+  "answer": "Only for some applicants. Since January 1, 2021, graduates of MCSW-approved programs that are not CASWE or CSWE accredited must pass the ASWB bachelors exam; graduates of accredited programs do not. MCSW's substantial-equivalency page also describes an ASWB exam step for that route. All applicants need a criminal record check, abuse registry checks, a reference and, if practising, liability insurance.",
   "answered": "2026-12-07",
   "askOf": "issuer:ca-mb:mcsw",
   "checked": "2026-12-04",
   "id": "question:ca-mb:rsw-exam-verify",
   "name": "Does MCSW require the ASWB exam, and what are its full registration requirements?",
-  "notes": "Only the fee schedule was confirmed; check the registration requirements page.",
+  "notes": "Final pass Dec 7, 2026: registration requirements confirmed from MCSW's policies.",
   "place": "place:ca-mb",
   "sources": [
    {
     "source": "source:ca-mb:mb-mcsw-fees"
+   },
+   {
+    "source": "source:ca-mb:mcsw-se-route"
    },
    {
     "source": "source:ca-mb:mcsw-registration-policy"

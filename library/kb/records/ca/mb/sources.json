@@ -130,5 +130,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://mcsw.ca/wp-content/uploads/2024/12/Application-for-Registration-Policy-Degree-Sept-2022-revision.pdf"
+ },
+ {
+  "id": "source:ca-mb:mcsw-se-route",
+  "kind": "agency_page",
+  "name": "MCSW: other degree, substantial equivalency route (includes the ASWB exam step)",
+  "place": "place:ca-mb",
+  "publisher": "Manitoba College of Social Workers",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://mcsw.ca/applicants/other-degree-substantial-equivalency/"
  }
 ]

@@ -26,6 +26,7 @@
   "for": "credential:ch:physician",
   "id": "fee:ch:md-bab-renewal",
   "name": "Licence renewal after ten years (Zurich)",
+  "notes": "Licences run ten years or until age 70; after 70, at most three years.",
   "per": "period",
   "place": "place:ch",
   "sources": [

@@ -47,13 +47,13 @@
   "about": [
    "credential:ca-qc:pharmacist"
   ],
-  "answer": "Students pay $352.44 (taxes included) to join the Ordre's student register for the whole program. The permit fee varies with the month the permit is issued and is charged with the first dues and insurance; the Ordre's tariff list could not be read.",
+  "answer": "Students pay $352.44 (taxes included) to join the Ordre's student register, covering the whole program and 30 days after it. The permit fee varies with the month the permit is issued and is charged with the first dues and insurance; the Ordre's tariff list could not be read.",
   "answered": "2026-12-07",
   "askOf": "issuer:ca-qc:ordre-pharmaciens",
   "checked": "2026-12-04",
   "id": "question:ca-qc:pharmacist-entry-verify",
   "name": "What are the Ordre des pharmaciens' permit application and internship fees for new graduates?",
-  "notes": "Only annual dues were found.",
+  "notes": "Final pass Dec 7, 2026: student register and permit fee rules found on the Ordre's pages.",
   "place": "place:ca-qc",
   "sources": [
    {
@@ -61,6 +61,9 @@
    },
    {
     "source": "source:ca-qc:opq-students"
+   },
+   {
+    "source": "source:ca-qc:opq-permis"
    }
   ],
   "status": "answered",
