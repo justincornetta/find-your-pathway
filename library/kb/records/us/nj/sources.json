@@ -1,5 +1,27 @@
 [
  {
+  "id": "source:us-nj:dpw-nj-2026",
+  "kind": "agency_page",
+  "name": "Drug Policy Watch: New Jersey 2026 brief (no hospitals or board announced as of Nov 20, 2026)",
+  "place": "place:us-nj",
+  "publisher": "Drug Policy Watch",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://drugpolicywatch.info/states/new-jersey.html"
+ },
+ {
+  "id": "source:us-nj:hmh-compass-2024",
+  "kind": "agency_page",
+  "name": "Hackensack Meridian Health: research collaboration with Compass Pathways on a COMP360 psilocybin care model (Jan 16, 2024)",
+  "place": "place:us-nj",
+  "publisher": "Hackensack Meridian Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.hackensackmeridianhealth.org/en/news/2024/01/16/compass-pathways-enters-into-research-collaboration-agreement-with-hmh"
+ },
+ {
   "id": "source:us-nj:nj-adc-fees",
   "kind": "fee_schedule",
   "name": "N.J.A.C. 13:34C-1.11, Fees (alcohol and drug counselors)",
@@ -209,6 +231,17 @@
   "url": "https://pub.njleg.gov/Bills/2024/PL25/296_.HTM"
  },
  {
+  "id": "source:us-nj:nj-pl2025-c296-text",
+  "kind": "statute",
+  "name": "P.L.2025, c.296: Psilocybin Behavioral Health Access and Therapy Pilot Program (approved Jan 20, 2026)",
+  "place": "place:us-nj",
+  "publisher": "New Jersey Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://pub.njleg.state.nj.us/Bills/2024/PL25/296_.HTM"
+ },
+ {
   "id": "source:us-nj:nj-pl2026-c6",
   "kind": "statute",
   "name": "N.J. P.L.2026, c.6: Eliminates certain practice restrictions for advanced practice nurses",
@@ -240,5 +273,49 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-44g/subchapter-14/section-13-44g-14-1"
+ },
+ {
+  "id": "source:us-nj:rarc-annual-2025",
+  "kind": "agency_page",
+  "name": "Rutgers Addiction Research Center annual report 2024-2025 (psychedelic science session; paid undergraduate internships)",
+  "place": "place:us-nj",
+  "publisher": "Rutgers University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.addiction.rutgers.edu/wp-content/uploads/2025/05/24-25-RARC-Annual-Report.pdf"
+ },
+ {
+  "id": "source:us-nj:rarc-training",
+  "kind": "agency_page",
+  "name": "Rutgers Addiction Research Center: training programs and courses (TRUE RARC, GREAT)",
+  "place": "place:us-nj",
+  "publisher": "Rutgers University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.addiction.rutgers.edu/training-opportunities-2/"
+ },
+ {
+  "id": "source:us-nj:rwnj-engel",
+  "kind": "dataset",
+  "name": "Research with New Jersey: CRCNS project on inter-area interactions during psychedelic states (Engel, Princeton; NIH, 2026-2031)",
+  "place": "place:us-nj",
+  "publisher": "Research with New Jersey",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.researchwithnj.com/en/projects/"
+ },
+ {
+  "id": "source:us-nj:stockton-hughes-2024",
+  "kind": "agency_page",
+  "name": "Stockton University: Hughes Center research on medicinal mushrooms with student researchers (May 29, 2024)",
+  "place": "place:us-nj",
+  "publisher": "Stockton University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://stockton.edu/news/2024/hughes-center-medicinal-mushrooms.html"
  }
 ]

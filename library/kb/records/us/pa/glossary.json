@@ -91,6 +91,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "A nonprofit for student professional development in the psychedelic field.",
+  "id": "term:us-pa:ipn",
+  "name": "IPN",
+  "place": "place:us-pa",
+  "refs": [
+   "organization:us-pa:penn-psychedelics-collaborative"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pa:ppc-mission"
+   }
+  ],
+  "stands": "Intercollegiate Psychedelics Network",
+  "type": "term",
+  "url": "https://www.intercollegiatepsychedelics.net"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Pennsylvania's master's-level social work license.",
   "id": "term:us-pa:lsw",
   "name": "LSW",
@@ -143,5 +161,23 @@
   "stands": "Pennsylvania Certification Board",
   "type": "term",
   "url": "https://www.pacertboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A student psychedelic science collective at Temple University.",
+  "id": "term:us-pa:psyche",
+  "name": "PSYCHE",
+  "place": "place:us-pa",
+  "refs": [
+   "organization:us-pa:temple-psyche"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pa:temple-psyche"
+   }
+  ],
+  "stands": "The PSYCHE",
+  "type": "term",
+  "url": "https://www.thepsyche.org/"
  }
 ]

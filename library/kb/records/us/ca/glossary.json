@@ -109,6 +109,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "UC Berkeley's psychedelic research center.",
+  "id": "term:us-ca:bcsp",
+  "name": "BCSP",
+  "place": "place:us-ca",
+  "refs": [
+   "organization:us-ca:berkeley-bcsp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:bcsp-home"
+   }
+  ],
+  "stands": "Berkeley Center for the Science of Psychedelics",
+  "type": "term",
+  "url": "https://psychedelics.berkeley.edu/"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "The California code that governs licensed professions.",
   "id": "term:us-ca:bpc",
   "name": "BPC",
@@ -232,6 +250,24 @@
   "stands": "California Code of Regulations",
   "type": "term",
   "url": "https://oal.ca.gov/publications/ccr/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A private university in San Francisco.",
+  "id": "term:us-ca:ciis",
+  "name": "CIIS",
+  "place": "place:us-ca",
+  "refs": [
+   "organization:us-ca:ciis-cert"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:ciis-cert"
+   }
+  ],
+  "stands": "California Institute of Integral Studies",
+  "type": "term",
+  "url": "https://www.ciis.edu"
  },
  {
   "checked": "2026-12-04",
@@ -379,6 +415,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "UCSF's psychedelic research program.",
+  "id": "term:us-ca:trpr",
+  "name": "TrPR",
+  "place": "place:us-ca",
+  "refs": [
+   "organization:us-ca:ucsf-trpr"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:ucsf-trpr"
+   }
+  ],
+  "stands": "Translational Psychedelic Research Program",
+  "type": "term",
+  "url": "https://psychedelics.ucsf.edu/"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "The 4,600 hours a California NP needs before 103 NP status.",
   "id": "term:us-ca:ttp",
   "name": "TTP",
@@ -394,5 +448,41 @@
   "stands": "Transition to practice",
   "type": "term",
   "url": "https://rn.ca.gov/practice/ab890.shtml"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "California's public research university system.",
+  "id": "term:us-ca:uc",
+  "name": "UC",
+  "place": "place:us-ca",
+  "refs": [
+   "organization:us-ca:berkeley-bcsp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:bcsp-home"
+   }
+  ],
+  "stands": "University of California",
+  "type": "term",
+  "url": "https://www.universityofcalifornia.edu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "UC's health sciences campus.",
+  "id": "term:us-ca:ucsf",
+  "name": "UCSF",
+  "place": "place:us-ca",
+  "refs": [
+   "organization:us-ca:ucsf-trpr"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:ucsf-trpr"
+   }
+  ],
+  "stands": "University of California, San Francisco",
+  "type": "term",
+  "url": "https://www.ucsf.edu"
  }
 ]

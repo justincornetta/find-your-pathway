@@ -37,6 +37,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "Mount Sinai's model of MDMA-assisted therapy for PTSD.",
+  "id": "term:us-ny:imap",
+  "name": "IMAP",
+  "place": "place:us-ny",
+  "refs": [
+   "organization:us-ny:sinai-parsons"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ny:sinai-parsons"
+   }
+  ],
+  "stands": "Integrative MDMA-Assisted Psychotherapy",
+  "type": "term",
+  "url": "https://icahn.mssm.edu/research/center-psychedelic-parsons-research/training-education"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "New York's independent counselor license.",
   "id": "term:us-ny:lmhc",
   "name": "LMHC",
@@ -88,6 +106,24 @@
   "stands": "New York State Education Department",
   "type": "term",
   "url": "https://www.op.nysed.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A private research university in New York City.",
+  "id": "term:us-ny:nyu",
+  "name": "NYU",
+  "place": "place:us-ny",
+  "refs": [
+   "organization:us-ny:nyu-cpm"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ny:nyu-cpm"
+   }
+  ],
+  "stands": "New York University",
+  "type": "term",
+  "url": "https://www.nyu.edu"
  },
  {
   "checked": "2026-12-04",

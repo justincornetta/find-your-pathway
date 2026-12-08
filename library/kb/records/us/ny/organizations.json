@@ -1,0 +1,110 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ny:columbia-pttp",
+  "kind": "school",
+  "name": "Psychedelic Therapy Training Program, Columbia School of Social Work",
+  "notes": "Competitive; open only to admitted Columbia MSW students in Advanced Clinical Practice, at no extra cost for full-time students. An online three-course minor (from September 2026) is open to all final-year MSW students, and working clinicians can take the online Fundamentals of Psychedelic-Assisted Therapy course through Columbia+.",
+  "place": "place:us-ny",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-social-worker",
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:ketamine-assisted-clinician",
+   "role:world:trial-session-therapist"
+  ],
+  "role": "The first psychedelic-assisted therapy training built into a degree: four courses (112 classroom hours) and a 600-hour ketamine or psychedelic practicum during the final MSW year.",
+  "sources": [
+   {
+    "source": "source:us-ny:columbia-pttp"
+   },
+   {
+    "source": "source:us-ny:columbia-pttp-faq"
+   }
+  ],
+  "type": "organization",
+  "url": "https://pttp.socialwork.columbia.edu/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ny:nyu-cpm",
+  "kind": "research_center",
+  "name": "NYU Langone Center for Psychedelic Medicine",
+  "notes": "Offers a few competitive second-year internships for MSW and mental health counseling students from affiliated graduate programs (apply through your program's placement director with a résumé and letter). NYU medical students can do summer projects; psychiatry residents can train as study therapists.",
+  "place": "place:us-ny",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:trial-session-therapist",
+   "role:world:clinical-social-worker",
+   "role:world:mental-health-counselor",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychiatrist",
+   "role:world:psychedelic-neuroscientist"
+  ],
+  "role": "Runs psilocybin, MDMA and other psychedelic studies from animal research to phase 3 trials, for addiction, depression, PTSD and cancer-related distress, and trains study therapists.",
+  "sources": [
+   {
+    "source": "source:us-ny:nyu-cpm"
+   },
+   {
+    "source": "source:us-ny:nyu-cpm-research"
+   },
+   {
+    "source": "source:us-ny:nyu-cpm-training"
+   }
+  ],
+  "type": "organization",
+  "url": "https://med.nyu.edu/departments-institutes/psychiatry/research/psychedelic-medicine"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ny:nyu-research-training",
+  "kind": "training_program",
+  "name": "NYU Psychedelic Medicine Research Training Program (postdoctoral)",
+  "notes": "For PhDs or MDs within two years of the degree (postdoc) or four years (junior faculty). Apply with a résumé and statement to CPMResearchTraining@NYULangone.org.",
+  "place": "place:us-ny",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:clinical-pharmacologist"
+  ],
+  "role": "Pays postdoctoral researchers and junior faculty for up to five years to build independent careers studying psychedelic treatments.",
+  "sources": [
+   {
+    "source": "source:us-ny:nyu-cpm-rtp"
+   }
+  ],
+  "type": "organization",
+  "url": "https://med.nyu.edu/departments-institutes/psychiatry/research/center-psychedelic-medicine/education-training/research-training-program"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ny:sinai-parsons",
+  "kind": "research_center",
+  "name": "Parsons Research Center for Psychedelic Healing (Mount Sinai and the Bronx VA)",
+  "notes": "Runs an Integrative MDMA-Assisted Therapy training for clinicians; the 2026 session ran November 1 to 5 in Ellenville, with applications due in September. Watch for the next cohort.",
+  "place": "place:us-ny",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:trial-session-therapist",
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:psychologist",
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychedelic-neuroscientist"
+  ],
+  "role": "Studies MDMA and psilocybin for PTSD, with a focus on veterans, using trials, brain imaging and molecular biology, and has trained about 250 therapists.",
+  "sources": [
+   {
+    "source": "source:us-ny:sinai-parsons"
+   },
+   {
+    "source": "source:us-ny:sinai-parsons-training"
+   }
+  ],
+  "type": "organization",
+  "url": "https://icahn.mssm.edu/research/center-psychedelic-parsons-research"
+ }
+]

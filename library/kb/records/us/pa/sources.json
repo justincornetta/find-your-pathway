@@ -306,5 +306,71 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/social-workers-marriage-family-therapists-professional-counselors/renewal-information"
+ },
+ {
+  "id": "source:us-pa:penntoday-2026",
+  "kind": "agency_page",
+  "name": "Penn Today: How Penn researchers are advancing knowledge of psychedelics (Aug 27, 2026)",
+  "place": "place:us-pa",
+  "publisher": "University of Pennsylvania",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://penntoday.upenn.edu/news/how-penn-researchers-are-advancing-knowledge-psychedelics"
+ },
+ {
+  "id": "source:us-pa:philadelic-about",
+  "kind": "agency_page",
+  "name": "PhilaDelic: vision and history (Penn conference series)",
+  "place": "place:us-pa",
+  "publisher": "Penn Psychedelics Collaborative",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.philadelic.org/about"
+ },
+ {
+  "id": "source:us-pa:pitt-psyx",
+  "kind": "agency_page",
+  "name": "Pitt Psychedelics and Christianity Project",
+  "place": "place:us-pa",
+  "publisher": "University of Pittsburgh",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.psyx.pitt.edu/"
+ },
+ {
+  "id": "source:us-pa:ppc-mission",
+  "kind": "agency_page",
+  "name": "Penn Psychedelics Collaborative: about",
+  "place": "place:us-pa",
+  "publisher": "Penn Psychedelics Collaborative",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.pennpsychedelicscollaborative.org/mission"
+ },
+ {
+  "id": "source:us-pa:snf-paideia-course",
+  "kind": "agency_page",
+  "name": "SNF Paideia Program: Psychedelic Paradigms and Practices (spring 2026)",
+  "place": "place:us-pa",
+  "publisher": "University of Pennsylvania",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://snfpaideia.upenn.edu/course/spring/2026/psychedelic-paradigms-and-practices/"
+ },
+ {
+  "id": "source:us-pa:temple-psyche",
+  "kind": "agency_page",
+  "name": "The PSYCHE (Temple University psychedelic science student collective)",
+  "place": "place:us-pa",
+  "publisher": "The PSYCHE",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.thepsyche.org/"
  }
 ]

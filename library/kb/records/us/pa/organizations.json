@@ -1,0 +1,128 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-pa:penn-paideia-course",
+  "kind": "school",
+  "name": "Psychedelic Paradigms and Practices (Penn course)",
+  "notes": "Open to Penn undergraduates and graduate students from all schools; Penn Nursing has also taught a course on psychedelic-assisted therapy for nursing students.",
+  "place": "place:us-pa",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-studies-professor",
+   "role:world:psychedelic-social-scientist",
+   "role:world:psychiatric-nurse",
+   "role:world:bioethicist"
+  ],
+  "role": "A cross-disciplinary seminar where scholars from neuroscience, anthropology, art, law, ethics, nursing and medicine discuss psychedelics with students.",
+  "sources": [
+   {
+    "source": "source:us-pa:snf-paideia-course"
+   },
+   {
+    "source": "source:us-pa:penntoday-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://snfpaideia.upenn.edu/course/spring/2026/psychedelic-paradigms-and-practices/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-pa:penn-psilocybin-oud",
+  "kind": "research",
+  "name": "Penn Medicine psilocybin trial for opioid use disorder (Philadelphia)",
+  "notes": "Penn also has lab research on psilocybin for chronic pain (Cichon lab) and bioethics work on psychedelic therapy (Sisti); ask about research assistant roles.",
+  "place": "place:us-pa",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:trial-session-therapist",
+   "role:world:psychologist",
+   "role:world:addiction-counselor",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:bioethicist"
+  ],
+  "role": "An enrolling Perelman School of Medicine trial of psilocybin, with two facilitators including a clinical psychologist, for people with opioid use disorder.",
+  "sources": [
+   {
+    "source": "source:us-pa:penntoday-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://penntoday.upenn.edu/news/how-penn-researchers-are-advancing-knowledge-psychedelics"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-pa:penn-psychedelics-collaborative",
+  "kind": "network",
+  "name": "Penn Psychedelics Collaborative",
+  "notes": "Open to students from Penn, local universities and the Philadelphia region: reading groups, mentorship, research connections and conference volunteering. IPN itself grew out of the 2019 Intercollegiate Psychedelics Summit at Penn.",
+  "place": "place:us-pa",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:student-organizer",
+   "role:world:psychedelic-researcher",
+   "role:world:event-producer",
+   "role:world:bioethicist",
+   "role:world:psychedelic-social-scientist",
+   "role:world:network-coordinator"
+  ],
+  "role": "A multi-school group of Penn faculty, staff and students across medicine, nursing, social policy, law, business, arts and design, building toward a psychedelic studies program; it runs the PhilaDelic conferences.",
+  "sources": [
+   {
+    "source": "source:us-pa:ppc-mission"
+   },
+   {
+    "source": "source:us-pa:penntoday-2026"
+   },
+   {
+    "source": "source:us-pa:philadelic-about"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.pennpsychedelicscollaborative.org/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-pa:pitt-psyx",
+  "kind": "research",
+  "name": "Pitt Psychedelics and Christianity Project",
+  "notes": "University of Pittsburgh; relevant for religious studies, psychology and chaplaincy paths.",
+  "place": "place:us-pa",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-social-scientist",
+   "role:world:chaplain",
+   "role:world:spiritual-director",
+   "role:world:psychedelic-researcher"
+  ],
+  "role": "Studies how Christian faith shapes psychedelic experiences and how those experiences affect faith, using psychology and theology.",
+  "sources": [
+   {
+    "source": "source:us-pa:pitt-psyx"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.psyx.pitt.edu/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-pa:temple-psyche",
+  "kind": "network",
+  "name": "The PSYCHE, Temple University psychedelic science collective",
+  "notes": "Recruiting members; contact info@thepsyche.org.",
+  "place": "place:us-pa",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:student-organizer",
+   "role:world:science-communicator"
+  ],
+  "role": "A student group at Temple exploring psychedelic neuroscience, therapy, anthropology and policy through meetings and partnerships with other campuses.",
+  "sources": [
+   {
+    "source": "source:us-pa:temple-psyche"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.thepsyche.org/"
+ }
+]

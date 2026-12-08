@@ -66,6 +66,39 @@
   "url": "https://www.bbs.ca.gov/pdf/forms/lpc/lpc_app_st.pdf"
  },
  {
+  "id": "source:us-ca:bcsp-home",
+  "kind": "agency_page",
+  "name": "UC Berkeley Center for the Science of Psychedelics",
+  "place": "place:us-ca",
+  "publisher": "University of California, Berkeley",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychedelics.berkeley.edu/"
+ },
+ {
+  "id": "source:us-ca:bcsp-research",
+  "kind": "agency_page",
+  "name": "UC Berkeley Center for the Science of Psychedelics: research",
+  "place": "place:us-ca",
+  "publisher": "University of California, Berkeley",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychedelics.berkeley.edu/research/"
+ },
+ {
+  "id": "source:us-ca:bcsp-staff",
+  "kind": "agency_page",
+  "name": "UC Berkeley Center for the Science of Psychedelics: leadership and staff (undergraduate research assistants)",
+  "place": "place:us-ca",
+  "publisher": "University of California, Berkeley",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychedelics.berkeley.edu/leadership-staff/"
+ },
+ {
   "id": "source:us-ca:brn-ab890",
   "kind": "agency_page",
   "name": "California Board of Registered Nursing: Assembly Bill 890 (103 and 104 NPs)",
@@ -163,6 +196,28 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.camft.org/Membership/About-Us/Who-are-LMFTs/Supervised-Experience"
+ },
+ {
+  "id": "source:us-ca:ciis-bs",
+  "kind": "agency_page",
+  "name": "CIIS Bachelor of Science in Psychedelic Studies (online degree completion)",
+  "place": "place:us-ca",
+  "publisher": "California Institute of Integral Studies",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ciis.edu/academics/continuing-undergraduate-programs/bachelor-science-psychedelic-studies"
+ },
+ {
+  "id": "source:us-ca:ciis-cert",
+  "kind": "agency_page",
+  "name": "CIIS Certificate in Psychedelic-Assisted Therapies and Research (2027-2028 applications open Jan 15, 2027)",
+  "place": "place:us-ca",
+  "publisher": "California Institute of Integral Studies",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ciis.edu/continuing-education/center-for-psychedelic-therapies-and-research/about-the-certificate"
  },
  {
   "id": "source:us-ca:dhcs-cos",
@@ -350,5 +405,27 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260sb751"
+ },
+ {
+  "id": "source:us-ca:ucsd-mindful",
+  "kind": "agency_page",
+  "name": "UC San Diego Center for Mindfulness: Psychedelics and Mindfulness course",
+  "place": "place:us-ca",
+  "publisher": "University of California, San Diego",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cih-stage.ucsd.edu/mindfulness/programs/psychedelics-mindfulness"
+ },
+ {
+  "id": "source:us-ca:ucsf-trpr",
+  "kind": "agency_page",
+  "name": "UCSF Translational Psychedelic Research Program",
+  "place": "place:us-ca",
+  "publisher": "University of California, San Francisco",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychedelics.ucsf.edu/"
  }
 ]

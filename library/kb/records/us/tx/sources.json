@@ -1,5 +1,60 @@
 [
  {
+  "id": "source:us-tx:dell-mcgill",
+  "kind": "agency_page",
+  "name": "Dell Medical School: Charmaine and Gordon McGill Center for Psychedelic Research and Therapy",
+  "place": "place:us-tx",
+  "publisher": "The University of Texas at Austin",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dellmed.utexas.edu/units/charmaine-and-gordon-mcgill-center-for-psychedelic-research-and-therapy"
+ },
+ {
+  "id": "source:us-tx:fonzo-lab",
+  "kind": "agency_page",
+  "name": "Fonzo Lab, UT Austin: psychedelics",
+  "place": "place:us-tx",
+  "publisher": "The University of Texas at Austin",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://sites.utexas.edu/fonzolab/psychedelics/"
+ },
+ {
+  "id": "source:us-tx:hhsc-ibogaine",
+  "kind": "agency_page",
+  "name": "Texas HHSC: ibogaine clinical trials (SB 2308)",
+  "place": "place:us-tx",
+  "publisher": "Texas Health and Human Services Commission",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.hhs.texas.gov/services/mental-health-substance-use/mental-health-substance-use-resources/ibogaine-clinical-trials"
+ },
+ {
+  "id": "source:us-tx:mulva-trials",
+  "kind": "agency_page",
+  "name": "Mulva Clinic for the Neurosciences: clinical trials (ibogaine, ayahuasca, prolonged grief)",
+  "place": "place:us-tx",
+  "publisher": "The University of Texas at Austin",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://sites.utexas.edu/mulva-clinic-for-the-neurosciences/clinical-trials/"
+ },
+ {
+  "id": "source:us-tx:teta",
+  "kind": "agency_page",
+  "name": "Texas Emerging Therapies Association: ibogaine timeline (trials not yet enrolling)",
+  "place": "place:us-tx",
+  "publisher": "Texas Emerging Therapies Association",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://txemergingtherapies.org/"
+ },
+ {
   "id": "source:us-tx:tx-aprn-app",
   "kind": "fee_schedule",
   "name": "Texas Board of Nursing: APRN application forms and fees",
@@ -339,5 +394,27 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.tmb.texas.gov/apply-renew/physician/physician-renewal"
+ },
+ {
+  "id": "source:us-tx:uthealth-impact",
+  "kind": "agency_page",
+  "name": "UTHealth Houston: awarded $50 million to lead ibogaine trials with UTMB Health (Dec 12, 2025)",
+  "place": "place:us-tx",
+  "publisher": "UTHealth Houston",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.uth.edu/news/story/uthealth-houston-in-collaboration-with-utmb-health-awarded-50-million-by-the-state-of-texas-to-lead-ibogaine-clinical-trials"
+ },
+ {
+  "id": "source:us-tx:utsw-lunch-learn",
+  "kind": "agency_page",
+  "name": "UT Austin Steve Hicks School of Social Work: psychedelic-assisted therapy lunch and learn (Oct 30, 2025)",
+  "place": "place:us-tx",
+  "publisher": "The University of Texas at Austin",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://socialwork.utexas.edu/clinical-sessions-lunch-and-learn-debuts-with-discussion-on-psychedelic-assisted-therapy/"
  }
 ]

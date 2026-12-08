@@ -1,5 +1,27 @@
 [
  {
+  "id": "source:us-ny:columbia-pttp",
+  "kind": "agency_page",
+  "name": "Columbia School of Social Work: Psychedelic Therapy Training Program",
+  "place": "place:us-ny",
+  "publisher": "Columbia University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://pttp.socialwork.columbia.edu/"
+ },
+ {
+  "id": "source:us-ny:columbia-pttp-faq",
+  "kind": "agency_page",
+  "name": "Columbia School of Social Work: Psychedelic Therapy Training Program FAQ (minor launched Sept 2026)",
+  "place": "place:us-ny",
+  "publisher": "Columbia University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://pttp.socialwork.columbia.edu/content/frequently-asked-questions"
+ },
+ {
   "id": "source:us-ny:ny-casac-app",
   "kind": "agency_page",
   "name": "NYS OASAS: CASAC application instructions and forms",
@@ -196,5 +218,71 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.nysenate.gov/legislation/bills/2025/S5303"
+ },
+ {
+  "id": "source:us-ny:nyu-cpm",
+  "kind": "agency_page",
+  "name": "NYU Langone Center for Psychedelic Medicine: overview",
+  "place": "place:us-ny",
+  "publisher": "NYU Langone Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://med.nyu.edu/departments-institutes/psychiatry/research/psychedelic-medicine"
+ },
+ {
+  "id": "source:us-ny:nyu-cpm-research",
+  "kind": "agency_page",
+  "name": "NYU Langone Center for Psychedelic Medicine: research and recruiting studies",
+  "place": "place:us-ny",
+  "publisher": "NYU Langone Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://med.nyu.edu/departments-institutes/psychiatry/research/psychedelic-medicine/research"
+ },
+ {
+  "id": "source:us-ny:nyu-cpm-rtp",
+  "kind": "agency_page",
+  "name": "NYU Langone: Psychedelic Medicine Research Training Program",
+  "place": "place:us-ny",
+  "publisher": "NYU Langone Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://med.nyu.edu/departments-institutes/psychiatry/research/center-psychedelic-medicine/education-training/research-training-program"
+ },
+ {
+  "id": "source:us-ny:nyu-cpm-training",
+  "kind": "agency_page",
+  "name": "NYU Langone Center for Psychedelic Medicine: education and training (internships, CE course)",
+  "place": "place:us-ny",
+  "publisher": "NYU Langone Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://med.nyu.edu/departments-institutes/psychiatry/research/psychedelic-medicine/education-training"
+ },
+ {
+  "id": "source:us-ny:sinai-parsons",
+  "kind": "agency_page",
+  "name": "Icahn School of Medicine at Mount Sinai: Parsons Research Center for Psychedelic Healing",
+  "place": "place:us-ny",
+  "publisher": "Icahn School of Medicine at Mount Sinai",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://icahn.mssm.edu/research/center-psychedelic-parsons-research"
+ },
+ {
+  "id": "source:us-ny:sinai-parsons-training",
+  "kind": "agency_page",
+  "name": "Mount Sinai Parsons Center: training and education (IMAP training, Nov 1-5, 2026)",
+  "place": "place:us-ny",
+  "publisher": "Icahn School of Medicine at Mount Sinai",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://icahn.mssm.edu/research/center-psychedelic-parsons-research/training-education"
  }
 ]

@@ -1,6 +1,24 @@
 [
  {
   "checked": "2026-12-04",
+  "definition": "Part of the name of Texas A&M University.",
+  "id": "term:us-tx:a-m",
+  "name": "A&M",
+  "place": "place:us-tx",
+  "refs": [
+   "organization:us-tx:impact-ibogaine"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tx:uthealth-impact"
+   }
+  ],
+  "stands": "Agricultural and Mechanical",
+  "type": "term",
+  "url": "https://www.tamu.edu"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Texas's umbrella agency for counselor, social work, MFT and psychology boards.",
   "id": "term:us-tx:bhec",
   "name": "BHEC",
@@ -35,6 +53,24 @@
   "stands": "Health and Human Services Commission",
   "type": "term",
   "url": "https://www.hhs.texas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Texas's state-funded ibogaine trial consortium.",
+  "id": "term:us-tx:impact",
+  "name": "IMPACT",
+  "place": "place:us-tx",
+  "refs": [
+   "organization:us-tx:impact-ibogaine"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tx:uthealth-impact"
+   }
+  ],
+  "stands": "Ibogaine Medicine for PTSD, Addiction, and Cognitive Trauma",
+  "type": "term",
+  "url": "https://www.uth.edu"
  },
  {
   "checked": "2026-12-04",
@@ -89,5 +125,41 @@
   "stands": "Texas Certification Board",
   "type": "term",
   "url": "https://www.tcbap.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The University of Texas System.",
+  "id": "term:us-tx:ut",
+  "name": "UT",
+  "place": "place:us-tx",
+  "refs": [
+   "organization:us-tx:ut-mcgill-center"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tx:dell-mcgill"
+   }
+  ],
+  "stands": "University of Texas",
+  "type": "term",
+  "url": "https://www.utsystem.edu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "UT's medical campus in Galveston.",
+  "id": "term:us-tx:utmb",
+  "name": "UTMB",
+  "place": "place:us-tx",
+  "refs": [
+   "organization:us-tx:impact-ibogaine"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tx:uthealth-impact"
+   }
+  ],
+  "stands": "University of Texas Medical Branch",
+  "type": "term",
+  "url": "https://www.utmb.edu"
  }
 ]

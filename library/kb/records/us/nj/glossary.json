@@ -55,6 +55,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "A joint National Science Foundation and National Institutes of Health grant program.",
+  "id": "term:us-nj:crcns",
+  "name": "CRCNS",
+  "place": "place:us-nj",
+  "refs": [
+   "organization:us-nj:princeton-engel-lab"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nj:rwnj-engel"
+   }
+  ],
+  "stands": "Collaborative Research in Computational Neuroscience",
+  "type": "term",
+  "url": "https://www.nsf.gov"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "New Jersey's pre-licensure counselor license.",
   "id": "term:us-nj:lac",
   "name": "LAC",
@@ -142,5 +160,23 @@
   "stands": "Pamphlet Laws",
   "type": "term",
   "url": "https://pub.njleg.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Rutgers' hub for addiction research.",
+  "id": "term:us-nj:rarc",
+  "name": "RARC",
+  "place": "place:us-nj",
+  "refs": [
+   "organization:us-nj:rutgers-rarc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nj:rarc-training"
+   }
+  ],
+  "stands": "Rutgers Addiction Research Center",
+  "type": "term",
+  "url": "https://www.addiction.rutgers.edu"
  }
 ]
