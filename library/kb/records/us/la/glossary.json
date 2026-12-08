@@ -145,6 +145,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "Louisiana's public university system.",
+  "id": "term:us-la:lsu",
+  "name": "LSU",
+  "place": "place:us-la",
+  "refs": [
+   "organization:us-la:lsuhs-psychedelic-trials"
+  ],
+  "sources": [
+   {
+    "source": "source:us-la:lsuhs-trial-suite"
+   }
+  ],
+  "stands": "Louisiana State University",
+  "type": "term",
+  "url": "https://www.lsu.edu"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Louisiana's prescribing psychologist license.",
   "id": "term:us-la:mp",
   "name": "MP",

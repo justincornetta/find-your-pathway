@@ -124,5 +124,23 @@
   "stands": "Provisional Licensed Professional Counselor",
   "type": "term",
   "url": "https://www.lpc.ms.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mississippi's academic health center, in Jackson.",
+  "id": "term:us-ms:ummc",
+  "name": "UMMC",
+  "place": "place:us-ms",
+  "refs": [
+   "organization:us-ms:ibogaine-consortium"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ms:ms-hb314-2026"
+   }
+  ],
+  "stands": "University of Mississippi Medical Center",
+  "type": "term",
+  "url": "https://www.umc.edu"
  }
 ]

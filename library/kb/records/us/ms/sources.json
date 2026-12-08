@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:us-ms:ibogaineprograms-laws",
+  "kind": "dataset",
+  "name": "Ibogaine laws and funding by state (2026): Mississippi $5 million FY2027 to UMMC under SB 3061",
+  "place": "place:us-ms",
+  "publisher": "ibogaineprograms.com",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://ibogaineprograms.com/guides/ibogaine-laws-by-state/"
+ },
+ {
   "id": "source:us-ms:ms-1902-4-3",
   "kind": "fee_schedule",
   "name": "30 Miss. Code R. 1902-4.3, Fees and costs (social work)",
@@ -130,6 +141,17 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.law.cornell.edu/regulations/mississippi/24-Miss-Code-R-SS-3-17-1"
+ },
+ {
+  "id": "source:us-ms:ms-hb314-2026",
+  "kind": "statute",
+  "name": "Mississippi HB 314 (2026): ibogaine drug development clinical trial consortium",
+  "place": "place:us-ms",
+  "publisher": "Mississippi Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0300-0399/HB0314PS.pdf"
  },
  {
   "id": "source:us-ms:ms-hb314-funding",

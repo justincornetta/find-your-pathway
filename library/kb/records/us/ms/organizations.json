@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ms:ibogaine-consortium",
+  "kind": "government",
+  "name": "Mississippi ibogaine drug development trial program",
+  "notes": "Reported to be funded with $5 million for fiscal 2027 from opioid settlement money to the University of Mississippi Medical Center, released only with matching outside funds; check UMMC for study roles.",
+  "place": "place:us-ms",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:addiction-counselor",
+   "role:world:psychiatrist",
+   "role:world:regulatory-affairs-specialist",
+   "role:world:clinical-research-nurse"
+  ],
+  "role": "A 2026 framework for a state-selected consortium (drug developer, university and hospital) to run FDA ibogaine trials for opioid use disorder, coordinated with another state's trials.",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-hb314-2026"
+   },
+   {
+    "source": "source:us-ms:ibogaineprograms-laws"
+   }
+  ],
+  "type": "organization",
+  "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0300-0399/HB0314PS.pdf"
+ }
+]

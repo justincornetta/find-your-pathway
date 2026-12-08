@@ -361,5 +361,27 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://regulations.justia.com/states/louisiana/title-46/part-xxv/chapter-5/section-xxv-503"
+ },
+ {
+  "id": "source:us-la:lsuhs-murnane-lab",
+  "kind": "agency_page",
+  "name": "LSU Health Shreveport: Kevin S. Murnane lab (Louisiana Addiction Research Center)",
+  "place": "place:us-la",
+  "publisher": "LSU Health Shreveport",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://schoolofgradstudies.lsuhs.edu/academics/pharmacology-toxicology-and-neuroscience/research/kevin-s-murnane"
+ },
+ {
+  "id": "source:us-la:lsuhs-trial-suite",
+  "kind": "agency_page",
+  "name": "LSU Health Shreveport: clinical trial suite for psychedelic therapeutics",
+  "place": "place:us-la",
+  "publisher": "LSU Health Shreveport",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://research.lsuhs.edu/tools/innovation-tech-transfer/advancing-military-medicine/advanced-clinical-trial-suite-for-psychedelic-therapeutics-and-behavioral-health-research"
  }
 ]

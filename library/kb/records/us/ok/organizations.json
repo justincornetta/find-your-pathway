@@ -1,0 +1,24 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ok:breakthrough-therapy-act",
+  "kind": "government",
+  "name": "Oklahoma Breakthrough Therapy Act (ibogaine trial framework)",
+  "notes": "Effective November 1, 2026, but the fund has no appropriation yet, so contracts depend on future money. A policy pathway to watch.",
+  "place": "place:us-ok",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:policy-analyst",
+   "role:world:regulatory-affairs-specialist",
+   "role:world:clinical-research-coordinator"
+  ],
+  "role": "A 2026 law creating a framework for state contracts on ibogaine clinical trials and an Ibogaine Development Revolving Fund.",
+  "sources": [
+   {
+    "source": "source:us-ok:ibogaineprograms-laws-ok"
+   }
+  ],
+  "type": "organization",
+  "url": "https://ibogaineprograms.com/guides/ibogaine-laws-by-state/"
+ }
+]
