@@ -9,6 +9,12 @@
   "psychedelic": true,
   "sources": [
    {
+    "source": "source:ee:rt-npals"
+   },
+   {
+    "source": "source:ee:euda-penalties"
+   },
+   {
     "source": "source:ee:magic-mushrooms-eu"
    }
   ],

@@ -11,6 +11,29 @@
   "url": "https://www.businessincyprus.gov.cy/business-sectors/psychologist/"
  },
  {
+  "id": "source:cy:cylaw-29-1977-s30",
+  "kind": "statute",
+  "name": "Narcotic Drugs and Psychotropic Substances Law 29/1977, s. 30 (as amended by 159(I)/2020)",
+  "place": "place:cy",
+  "publisher": "CyLaw",
+  "retrieved": "2026-12-07",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://cylaw.org/nomoi/enop/ind/1977_1_29/section-sc194b6dda-05a2-43bd-969c-366e353eb197-lnfdf2354e-e9c6-48ae-b933-a17253980f99.html"
+ },
+ {
+  "id": "source:cy:euda-penalties",
+  "kind": "dataset",
+  "name": "EUDA: Penalties for drug law offences at a glance (possession for personal use; updated Sept 4, 2024)",
+  "notes": "Data submitted by national legal correspondents; amounts may predate later amendments.",
+  "place": "place:cy",
+  "publisher": "European Union Drugs Agency",
+  "retrieved": "2026-12-07",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://www.euda.europa.eu/publications/topic-overviews/content/drug-law-penalties-at-a-glance_en"
+ },
+ {
   "id": "source:cy:magic-mushrooms-eu",
   "kind": "agency_page",
   "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",

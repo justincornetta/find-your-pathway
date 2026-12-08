@@ -1,13 +1,16 @@
 [
  {
   "checked": "2026-12-07",
-  "citation": "Dangerous Drugs Act (Jamaica)",
+  "citation": "Dangerous Drugs Act, Part IV and s. 10",
   "id": "rule:jm:baseline-legal-status",
   "kind": "statute",
   "name": "Baseline legal status of psychedelics",
   "place": "place:jm",
   "psychedelic": true,
   "sources": [
+   {
+    "source": "source:jm:moj-dda"
+   },
    {
     "source": "source:jm:hs-jamaica"
    },

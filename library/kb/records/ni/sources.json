@@ -9,5 +9,27 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://leyesdenicaragua.com/codigos/penal/articulo-358"
+ },
+ {
+  "id": "source:ni:ni-cp-358-reform",
+  "kind": "statute",
+  "name": "Código Penal art. 358 as reformed by Ley 1216 (La Gaceta No. 166, Sept 6, 2024)",
+  "place": "place:ni",
+  "publisher": "LeyesNicaragua",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://leyesdenicaragua.com/codigos/penal/articulo-358"
+ },
+ {
+  "id": "source:ni:ni-cp-consolidado",
+  "kind": "statute",
+  "name": "Ley 641, Código Penal, consolidated text (La Gaceta No. 32, Feb 20, 2024)",
+  "place": "place:ni",
+  "publisher": "Asamblea Nacional de Nicaragua",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "http://legislacion.asamblea.gob.ni/Normaweb.nsf/3133c0d121ea3897062568a1005e0f89/c666a96aa982330c0625736100623636?OpenDocument="
  }
 ]

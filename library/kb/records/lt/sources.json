@@ -1,5 +1,17 @@
 [
  {
+  "id": "source:lt:euda-penalties",
+  "kind": "dataset",
+  "name": "EUDA: Penalties for drug law offences at a glance (possession for personal use; updated Sept 4, 2024)",
+  "notes": "Data submitted by national legal correspondents; amounts may predate later amendments.",
+  "place": "place:lt",
+  "publisher": "European Union Drugs Agency",
+  "retrieved": "2026-12-07",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://www.euda.europa.eu/publications/topic-overviews/content/drug-law-penalties-at-a-glance_en"
+ },
+ {
   "id": "source:lt:magic-mushrooms-eu",
   "kind": "agency_page",
   "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",

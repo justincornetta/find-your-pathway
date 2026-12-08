@@ -1,13 +1,19 @@
 [
  {
   "checked": "2026-12-07",
-  "citation": "Código Penal (Ley 641), art. 358",
+  "citation": "Código Penal (Ley 641), arts. 358 (as reformed by Ley 1216) and 561",
   "id": "rule:ni:baseline-legal-status",
   "kind": "statute",
   "name": "Baseline legal status of psychedelics",
   "place": "place:ni",
   "psychedelic": true,
   "sources": [
+   {
+    "source": "source:ni:ni-cp-consolidado"
+   },
+   {
+    "source": "source:ni:ni-cp-358-reform"
+   },
    {
     "source": "source:ni:codigo-penal-358"
    }
@@ -20,7 +26,7 @@
    "lsd",
    "mdma"
   ],
-  "summary": "Illegal. Possessing one to five psychoactive plants, or one to five grams of a controlled substance other than cannabis, is punished by six months to three years in prison; larger amounts carry three to eight years. There is no psychedelic exemption.",
+  "summary": "Illegal. Under 1 g of a controlled substance other than cannabis is a minor offence punished by day fines and community service. One to five psychoactive plants, or 1 to 5 g of such a substance, carries six months to three years; larger amounts carry three to eight years. There is no psychedelic exemption.",
   "type": "rule"
  }
 ]
