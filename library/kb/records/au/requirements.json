@@ -1,0 +1,44 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:au:national-psychology-exam",
+  "kind": "exam",
+  "name": "Pass the National Psychology Exam (for general registration)",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:pba-fees"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:au:pacfa-hours",
+  "kind": "supervised_hours",
+  "name": "750 client contact hours and 75 supervision hours after qualifying",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:pacfa-renewal"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:au:treatment-protocol",
+  "kind": "other",
+  "name": "Clinical treatment protocol approved by a registered ethics committee",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:tga-ap-guidance"
+   }
+  ],
+  "summary": "Approval must be renewed to keep the authority beyond 24 months.",
+  "type": "requirement"
+ }
+]

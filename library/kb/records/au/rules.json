@@ -1,0 +1,59 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Poisons Standard Appendix D; Therapeutic Goods Regulations 1990 reg. 47B",
+  "id": "rule:au:authorised-prescriber-psychedelics",
+  "kind": "regulation",
+  "name": "Psilocybine for treatment-resistant depression and MDMA for PTSD (Schedule 8, since July 1, 2023)",
+  "place": "place:au",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:au:tga-ap-guidance"
+   },
+   {
+    "source": "source:au:tga-ap-foi"
+   },
+   {
+    "source": "source:au:tga-ap-review"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma"
+  ],
+  "summary": "Only specialist psychiatrists who hold ethics committee approval and TGA Authorised Prescriber status may prescribe, for these two indications, with no take-home doses. Approvals usually last 24 months and need six-monthly reports. As of August 18, 2026, 61 psychiatrists were active prescribers for each drug. The TGA published tighter guidance on competency, therapy teams and treatment sites in May 2026.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "Poisons Standard Schedules 8 and 9; Criminal Code (Cth) Part 9.1; state and territory drug Acts",
+  "id": "rule:au:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:au",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:au:au-states-psilocybin"
+   },
+   {
+    "source": "source:au:act-reform"
+   },
+   {
+    "source": "source:au:tga-ap-guidance"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal outside a narrow medical pathway, and penalties are set state by state. Psilocybin and MDMA stay prohibited (Schedule 9) except in psychiatrist-prescribed treatment under the Authorised Prescriber scheme; psilocin has no medical entry. Possession penalties vary widely: the ACT treats up to 1.5 g of psilocybin as a $100 fine or diversion (since October 2023), South Australia must refer simple possession to an assessment service and is the only state that lists the mushrooms themselves, NSW offers a $400 on-the-spot fine for some first or second low-level offences, and Queensland's maximum is 15 years. Most other states carry up to two years.",
+  "type": "rule"
+ }
+]

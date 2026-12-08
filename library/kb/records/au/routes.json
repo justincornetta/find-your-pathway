@@ -1,0 +1,193 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:au:aca-counsellor",
+  "fees": [
+   "fee:au:aca-l1"
+  ],
+  "id": "route:au:aca-counsellor",
+  "kind": "original",
+  "name": "ACA Registered Counsellor (self-regulated)",
+  "place": "place:au",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:au:aca-levels"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:au:authorised-prescriber",
+  "id": "route:au:authorised-prescriber",
+  "kind": "original",
+  "name": "TGA Authorised Prescriber of psilocybine or MDMA",
+  "place": "place:au",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:au:tga-ap-guidance"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:au:treatment-protocol"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:au:nurse-practitioner",
+  "fees": [
+   "fee:au:np-endorse",
+   "fee:au:rn-reg"
+  ],
+  "id": "route:au:nurse-practitioner",
+  "kind": "original",
+  "name": "Registered nurse with nurse practitioner endorsement",
+  "place": "place:au",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:au:nmba-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:au:pacfa-counsellor",
+  "fees": [
+   "fee:au:pacfa-app",
+   "fee:au:pacfa-renew"
+  ],
+  "id": "route:au:pacfa-counsellor",
+  "kind": "original",
+  "name": "PACFA Registered Clinical Counsellor (self-regulated)",
+  "place": "place:au",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:au:pacfa-renewal"
+   },
+   {
+    "source": "source:au:pacfa-application"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:au:pacfa-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:au:pharmacist",
+  "fees": [
+   "fee:au:ph-app",
+   "fee:au:ph-reg"
+  ],
+  "id": "route:au:pharmacist",
+  "kind": "original",
+  "name": "Registered pharmacist",
+  "place": "place:au",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:au:pharm-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:au:psychiatrist",
+  "fees": [
+   "fee:au:md-app",
+   "fee:au:md-reg"
+  ],
+  "id": "route:au:psychiatrist",
+  "kind": "original",
+  "name": "Medical practitioner with specialist registration in psychiatry",
+  "place": "place:au",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:au:mba-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:au:psychologist",
+  "fees": [
+   "fee:au:psy-app",
+   "fee:au:psy-reg",
+   "fee:au:psy-exam",
+   "fee:au:psy-endorse"
+  ],
+  "id": "route:au:psychologist",
+  "kind": "original",
+  "name": "Registered psychologist with clinical psychology endorsement",
+  "place": "place:au",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:au:pba-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:au:national-psychology-exam"
+   }
+  ],
+  "type": "route"
+ }
+]

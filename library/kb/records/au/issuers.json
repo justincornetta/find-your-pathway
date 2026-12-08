@@ -1,0 +1,62 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:au:aca",
+  "kind": "certifying_body",
+  "name": "Australian Counselling Association (ACA)",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:aca-levels"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://theaca.net.au"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:au:ahpra",
+  "kind": "regulator",
+  "name": "Australian Health Practitioner Regulation Agency (Ahpra) and the National Boards",
+  "notes": "One national registration covers every state and territory; NSW registrants pay a slightly different fee because NSW runs its own complaints system.",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:pba-fees"
+   },
+   {
+    "source": "source:au:mba-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ahpra.gov.au"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:au:pacfa",
+  "kind": "certifying_body",
+  "name": "Psychotherapy and Counselling Federation of Australia (PACFA)",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:pacfa-renewal"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://pacfa.org.au"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:au:tga",
+  "kind": "agency",
+  "name": "Therapeutic Goods Administration (TGA)",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:tga-ap-guidance"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.tga.gov.au"
+ }
+]

@@ -1,0 +1,145 @@
+[
+ {
+  "id": "source:au:aca-levels",
+  "kind": "fee_schedule",
+  "name": "Australian Counselling Association: registration categories and fees",
+  "place": "place:au",
+  "publisher": "Australian Counselling Association",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://theaca.net.au/registration/registration-categories"
+ },
+ {
+  "id": "source:au:act-reform",
+  "kind": "agency_page",
+  "name": "ACT Government: drug law reform (in effect October 28, 2023)",
+  "place": "place:au",
+  "publisher": "ACT Government",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.act.gov.au/health/drugs-alcohol-smoking-and-vaping/drug-law-reform"
+ },
+ {
+  "id": "source:au:au-states-psilocybin",
+  "kind": "agency_page",
+  "name": "Psychedelic Retreats Australia: psilocybin law by state and territory, read from the legislation registers (reviewed Nov 10, 2026)",
+  "place": "place:au",
+  "publisher": "Psychedelic Retreats Australia",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://psychedelicretreats.com.au/guides/is-psilocybin-legal-in-australia-state-by-state/"
+ },
+ {
+  "id": "source:au:mba-fees",
+  "kind": "fee_schedule",
+  "name": "Medical Board of Australia: schedule of fees effective August 1, 2026",
+  "place": "place:au",
+  "publisher": "Medical Board of Australia",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.medicalboard.gov.au/Registration/Fees.aspx"
+ },
+ {
+  "id": "source:au:nmba-fees",
+  "kind": "fee_schedule",
+  "name": "Nursing and Midwifery Board of Australia: schedule of fees effective October 9, 2026",
+  "place": "place:au",
+  "publisher": "Nursing and Midwifery Board of Australia",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nursingmidwiferyboard.gov.au/registration-and-endorsement/fees.aspx"
+ },
+ {
+  "id": "source:au:pacfa-application",
+  "kind": "fee_schedule",
+  "name": "PACFA: application fees 2026-27",
+  "place": "place:au",
+  "publisher": "Psychotherapy and Counselling Federation of Australia",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://pacfa.org.au/portal/portal/For-Members/application-fees.aspx"
+ },
+ {
+  "id": "source:au:pacfa-renewal",
+  "kind": "fee_schedule",
+  "name": "PACFA: registration and membership renewal fees 2026-27",
+  "place": "place:au",
+  "publisher": "Psychotherapy and Counselling Federation of Australia",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://pacfa.org.au/portal/portal/For-Members/membership-fees.aspx"
+ },
+ {
+  "id": "source:au:pba-fees",
+  "kind": "fee_schedule",
+  "name": "Psychology Board of Australia: schedule of fees effective October 1, 2026",
+  "place": "place:au",
+  "publisher": "Psychology Board of Australia",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.psychologyboard.gov.au/Registration/Fees"
+ },
+ {
+  "id": "source:au:pharm-fees",
+  "kind": "fee_schedule",
+  "name": "Pharmacy Board of Australia: schedule of fees effective October 1, 2026",
+  "place": "place:au",
+  "publisher": "Pharmacy Board of Australia",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.pharmacyboard.gov.au/Registration/Fees"
+ },
+ {
+  "id": "source:au:sa-swrb-cancel",
+  "kind": "agency_page",
+  "name": "SA Department for Child Protection: government will not commence social worker registration (June 19, 2026)",
+  "place": "place:au",
+  "publisher": "Government of South Australia",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://childprotection.sa.gov.au/news-and-events/dcp-news/update-on-social-workers-registration-scheme"
+ },
+ {
+  "id": "source:au:tga-ap-foi",
+  "kind": "dataset",
+  "name": "TGA FOI 27-3566: MDMA and psilocybine Authorised Prescriber data to August 18, 2026",
+  "place": "place:au",
+  "publisher": "Therapeutic Goods Administration",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.tga.gov.au/sites/default/files/2026-09/FOI%2027-3566%20-%20Documents.pdf"
+ },
+ {
+  "id": "source:au:tga-ap-guidance",
+  "kind": "agency_page",
+  "name": "TGA: accessing MDMA and psilocybine as a psychiatrist (updated June 22, 2026)",
+  "place": "place:au",
+  "publisher": "Therapeutic Goods Administration",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.tga.gov.au/resources/guidance/accessing-mdma-34-methylenedioxy-methamphetamine-and-psilocybine-psychiatrist"
+ },
+ {
+  "id": "source:au:tga-ap-review",
+  "kind": "agency_page",
+  "name": "TGA: updates to Authorised Prescriber requirements for MDMA and psilocybine (May 26, 2026)",
+  "place": "place:au",
+  "publisher": "Therapeutic Goods Administration",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.tga.gov.au/news/news-articles/updates-authorised-prescriber-ap-scheme-requirements-when-accessing-mdma-and-psilocybine"
+ }
+]

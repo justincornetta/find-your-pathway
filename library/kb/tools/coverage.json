@@ -103,7 +103,8 @@
     "gr",
     "cy",
     "lu",
-    "mt"
+    "mt",
+    "au"
   ],
   "core_roles": {
     "professional counselor": [
@@ -533,6 +534,13 @@
       "physician": "question:mt:physician-credential",
       "pharmacist": "question:mt:pharmacist-credential",
       "professional counselor": "question:mt:counselor-credential"
+    },
+    "au": {
+      "clinical social worker": "question:au:social-work-credential",
+      "marriage and family therapist": "question:au:mft-credential",
+      "addiction counselor": "question:au:addiction-credential",
+      "peer specialist": "question:au:peer-credential",
+      "physician assistant": "question:au:pa-credential"
     }
   }
 }

@@ -1,0 +1,244 @@
+[
+ {
+  "amount": 310,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "AUD",
+  "for": "credential:au:aca-counsellor",
+  "id": "fee:au:aca-l1",
+  "name": "Annual registration, level 1",
+  "notes": "330, 350 and 375 for levels 2 to 4.",
+  "per": "year",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:aca-levels"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 1661,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "AUD",
+  "for": "credential:au:psychiatrist",
+  "id": "fee:au:md-app",
+  "name": "Application fee, specialist registration",
+  "per": "once",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:mba-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 1102,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "AUD",
+  "for": "credential:au:psychiatrist",
+  "id": "fee:au:md-reg",
+  "name": "Annual registration fee",
+  "notes": "925 for NSW registrants.",
+  "per": "year",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:mba-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 196,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "AUD",
+  "for": "credential:au:nurse-practitioner",
+  "id": "fee:au:np-endorse",
+  "name": "Application fee for endorsement",
+  "per": "once",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:nmba-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 185,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "AUD",
+  "for": "credential:au:pacfa-counsellor",
+  "id": "fee:au:pacfa-app",
+  "name": "Application, Registered Clinical Counsellor from an accredited background",
+  "notes": "285 from a non-accredited background.",
+  "per": "once",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:pacfa-application"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 473,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "AUD",
+  "for": "credential:au:pacfa-counsellor",
+  "id": "fee:au:pacfa-renew",
+  "name": "Annual registration",
+  "notes": "Includes GST; 665 for Registered Clinical Psychotherapist.",
+  "per": "year",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:pacfa-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 252,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "AUD",
+  "for": "credential:au:pharmacist",
+  "id": "fee:au:ph-app",
+  "name": "Application fee, general registration",
+  "per": "once",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:pharm-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 504,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "AUD",
+  "for": "credential:au:pharmacist",
+  "id": "fee:au:ph-reg",
+  "name": "Annual registration fee",
+  "notes": "531 for NSW registrants.",
+  "per": "year",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:pharm-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 604,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "AUD",
+  "for": "credential:au:psychologist",
+  "id": "fee:au:psy-app",
+  "name": "Application fee, general registration",
+  "per": "once",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:pba-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 303,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "AUD",
+  "for": "credential:au:psychologist",
+  "id": "fee:au:psy-endorse",
+  "name": "Application for endorsement (e.g. clinical psychology)",
+  "notes": "Plus an endorsement qualification assessment fee of 388.",
+  "per": "once",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:pba-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 450,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "AUD",
+  "for": "credential:au:psychologist",
+  "id": "fee:au:psy-exam",
+  "name": "National Psychology Exam",
+  "per": "once",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:pba-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 493,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "AUD",
+  "for": "credential:au:psychologist",
+  "id": "fee:au:psy-reg",
+  "name": "Annual registration fee",
+  "notes": "492 for NSW registrants; paid with the application the first time.",
+  "per": "year",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:pba-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 201,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "AUD",
+  "for": "credential:au:nurse-practitioner",
+  "id": "fee:au:rn-reg",
+  "name": "Annual registration fee, registered nurse",
+  "notes": "193 for NSW registrants.",
+  "per": "year",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:nmba-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]
