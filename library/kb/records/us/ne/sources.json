@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:us-ne:emory-inspire-ne",
+  "kind": "agency_page",
+  "name": "Emory News: INSPIRE network sites include the University of Nebraska Medical Center (Apr 29, 2026)",
+  "place": "place:us-ne",
+  "publisher": "Emory University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://news.emory.edu/stories/2026/04/emory-joins-landmark-21-million-nih-study-psychedelics-chronic-pain-older-adults"
+ },
+ {
   "id": "source:us-ne:ne-38-151",
   "kind": "statute",
   "name": "Neb. Rev. Stat. §38-151, Credentialing fees including the patient safety fee",
@@ -262,5 +273,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://dhhs.ne.gov/licensure/Documents/PsychReinstatement.pdf"
+ },
+ {
+  "id": "source:us-ne:unmc-psych-studies",
+  "kind": "agency_page",
+  "name": "University of Nebraska Medical Center Psychiatry: studies (psilocybin palliative care pilot)",
+  "place": "place:us-ne",
+  "publisher": "University of Nebraska Medical Center",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.unmc.edu/psychiatry/research/studies.html"
  }
 ]

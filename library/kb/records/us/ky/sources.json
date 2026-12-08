@@ -275,6 +275,17 @@
   "url": "https://apps.legislature.ky.gov/RECORD/26rs/SB77.html"
  },
  {
+  "id": "source:us-ky:ky-sb77-ch158",
+  "kind": "statute",
+  "name": "Kentucky Acts 2026, Chapter 158 (SB 77): ibogaine research and intellectual property fund",
+  "place": "place:us-ky",
+  "publisher": "Kentucky General Assembly",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://apps.legislature.ky.gov/law/acts/26RS/documents/0158.pdf"
+ },
+ {
   "id": "source:us-ky:ky-sb77-votes",
   "kind": "statute",
   "name": "2026 SB 77 vote history (veto override April 14, 2026)",
@@ -284,5 +295,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://apps.legislature.ky.gov/record/26rs/sb77/vote_history.pdf"
+ },
+ {
+  "id": "source:us-ky:loubar-sb77",
+  "kind": "agency_page",
+  "name": "Louisville Bar Briefs: General Assembly overrides veto on ibogaine research bill (Nov 2026; appropriation removed)",
+  "place": "place:us-ky",
+  "publisher": "Louisville Bar Association",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.loubar.org/wp-content/uploads/2026/11/Bar-Briefs_November26_KY-General-Assembly-Overrides-Veto-on-Psychedelic-Drug-Research-Bill_Schell.pdf"
  }
 ]

@@ -127,6 +127,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "A classic psychedelic.",
+  "id": "term:us-ne:lsd",
+  "name": "LSD",
+  "place": "place:us-ne",
+  "refs": [
+   "organization:us-ne:unmc-psychedelic-research"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ne:unmc-psych-studies"
+   }
+  ],
+  "stands": "lysergic acid diethylamide",
+  "type": "term",
+  "url": "https://www.unmc.edu"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Nebraska's pre-licensure addiction counselor license.",
   "id": "term:us-ne:pladc",
   "name": "PLADC",
@@ -160,5 +178,23 @@
   "stands": "Provisionally Licensed Mental Health Practitioner",
   "type": "term",
   "url": "https://dhhs.ne.gov/licensure/Pages/Mental-Health-and-Social-Work-Practice.aspx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Nebraska's public academic health center, in Omaha.",
+  "id": "term:us-ne:unmc",
+  "name": "UNMC",
+  "place": "place:us-ne",
+  "refs": [
+   "organization:us-ne:unmc-psychedelic-research"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ne:unmc-psych-studies"
+   }
+  ],
+  "stands": "University of Nebraska Medical Center",
+  "type": "term",
+  "url": "https://www.unmc.edu"
  }
 ]

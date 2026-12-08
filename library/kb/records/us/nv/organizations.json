@@ -1,0 +1,28 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-nv:unlv-psychedelic-education",
+  "kind": "school",
+  "name": "UNLV psychedelic science in nursing and research",
+  "notes": "Nevada's 2024 working group recommended a regulated psychedelic therapy program; none exists yet.",
+  "place": "place:us-nv",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychiatric-nurse-practitioner",
+   "role:world:psychiatric-nurse",
+   "role:world:psychedelic-researcher",
+   "role:world:policy-analyst"
+  ],
+  "role": "UNLV's School of Nursing is adding psychedelic science to its psychiatric nurse practitioner program through electives, case discussions and simulations; a UNLV researcher with a federal Schedule I license served on the state working group.",
+  "sources": [
+   {
+    "source": "source:us-nv:unlv-nursing-upep-2026"
+   },
+   {
+    "source": "source:us-nv:nv-pmwg-report"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.unlv.edu/announcement/school-nursing/faculty-fellowship-brings-psychedelic-science-pmhnp-curriculum"
+ }
+]

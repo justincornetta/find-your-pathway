@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ne:unmc-psychedelic-research",
+  "kind": "research",
+  "name": "University of Nebraska Medical Center psychedelic research",
+  "notes": "The palliative pilot built a training manual for guides; good fit for palliative care, nursing and research coordination.",
+  "place": "place:us-ne",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:trial-session-therapist",
+   "role:world:clinical-research-nurse",
+   "role:world:psychedelic-researcher",
+   "role:world:chaplain"
+  ],
+  "role": "UNMC has piloted psilocybin therapy for distress in patients with pancreatic and bile duct cancer in palliative care, and is a site in a national federally funded study of psilocybin and LSD in adults over 65.",
+  "sources": [
+   {
+    "source": "source:us-ne:unmc-psych-studies"
+   },
+   {
+    "source": "source:us-ne:emory-inspire-ne"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.unmc.edu/psychiatry/research/studies.html"
+ }
+]
