@@ -91,6 +91,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "Illinois's state grant tracking system.",
+  "id": "term:us-il:gata",
+  "name": "GATA",
+  "place": "place:us-il",
+  "refs": [
+   "organization:us-il:breakthrough-therapies-veterans"
+  ],
+  "sources": [
+   {
+    "source": "source:us-il:il-btvsp-council"
+   }
+  ],
+  "stands": "Grant Accountability and Transparency Act",
+  "type": "term",
+  "url": "https://omb.illinois.gov"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Legal name of the Illinois Certification Board.",
   "id": "term:us-il:iaodapca",
   "name": "IAODAPCA",
@@ -178,6 +196,24 @@
   "stands": "Licensed Clinical Professional Counselor",
   "type": "term",
   "url": "https://idfpr.illinois.gov/profs/profcounselor.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A classic psychedelic.",
+  "id": "term:us-il:lsd",
+  "name": "LSD",
+  "place": "place:us-il",
+  "refs": [
+   "organization:us-il:uchicago-psychedelic-research"
+  ],
+  "sources": [
+   {
+    "source": "source:us-il:uchicago-crown-pat"
+   }
+  ],
+  "stands": "lysergic acid diethylamide",
+  "type": "term",
+  "url": "https://lsd.com"
  },
  {
   "checked": "2026-12-04",

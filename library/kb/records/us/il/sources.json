@@ -187,6 +187,28 @@
   "url": "https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/core/dpr/277-qualifications-for-licensure.pdf"
  },
  {
+  "id": "source:us-il:il-btvsp-council",
+  "kind": "agency_page",
+  "name": "Illinois HFS: Breakthrough Therapies for Veteran Suicide Prevention Program Advisory Council",
+  "place": "place:us-il",
+  "publisher": "Illinois Department of Healthcare and Family Services",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://hfs.illinois.gov/about/boardsandcommisions/btfvsppac.html"
+ },
+ {
+  "id": "source:us-il:il-btvsp-gata",
+  "kind": "dataset",
+  "name": "Illinois GATA: Breakthrough Therapies for Veteran Suicide Prevention Program ($6 million award, FY2026-27)",
+  "place": "place:us-il",
+  "publisher": "Illinois Governor's Office of Management and Budget",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://omb.illinois.gov/public/gata/csfa/Program.aspx?csfa=3771"
+ },
+ {
   "id": "source:us-il:il-btvsp-grant",
   "kind": "agency_page",
   "name": "Illinois GATA: Breakthrough Therapies for Veteran Suicide Prevention Program",
@@ -372,5 +394,38 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://legiscan.com/IL/bill/SB2772"
+ },
+ {
+  "id": "source:us-il:il-sb3926-2026",
+  "kind": "agency_page",
+  "name": "Gov. Pritzker signs SB 3926 moving the breakthrough therapies council to the Department of Public Health (July 15, 2026)",
+  "place": "place:us-il",
+  "publisher": "Office of the Governor of Illinois",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://gov-pritzker-newsroom.prezly.com/gov-pritzker-signs-legislation-strengthening-support-for-illinois-service-members-and-veterans"
+ },
+ {
+  "id": "source:us-il:lsdcom-il",
+  "kind": "dataset",
+  "name": "LSD.com: psychedelic clinical trials in Illinois (registry summary)",
+  "place": "place:us-il",
+  "publisher": "LSD.com",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://lsd.com/where/illinois"
+ },
+ {
+  "id": "source:us-il:uchicago-crown-pat",
+  "kind": "agency_page",
+  "name": "UChicago Crown Family School: Foundations of Psychedelic Assisted Therapy course",
+  "place": "place:us-il",
+  "publisher": "University of Chicago",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://crownschool.uchicago.edu/academic-programs/course-catalog/foundations-psychedelic-assisted-therapy-62005"
  }
 ]

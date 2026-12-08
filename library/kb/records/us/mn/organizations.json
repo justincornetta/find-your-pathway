@@ -1,0 +1,50 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-mn:psilocybin-program-planning",
+  "kind": "government",
+  "name": "Minnesota psychedelic medicine planning (task force and Office of Cannabis Management)",
+  "notes": "No program exists yet; this is a policy pathway to watch.",
+  "place": "place:us-mn",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:policy-analyst",
+   "role:world:government-regulator",
+   "role:world:legislative-staffer",
+   "role:world:policy-advocate"
+  ],
+  "role": "Minnesota's task force studied legalizing psilocybin, MDMA and LSD and recommended a regulated psychedelic therapy program; a 2026 law asks the Office of Cannabis Management to recommend how to run a psilocybin therapeutic program.",
+  "sources": [
+   {
+    "source": "source:us-mn:mdh-pmtf"
+   },
+   {
+    "source": "source:us-mn:lrl-pmtf"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.health.state.mn.us/people/psychmed/index.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-mn:umn-northern-lights",
+  "kind": "network",
+  "name": "Northern Lights Psychedelic Research Collaborative (University of Minnesota)",
+  "notes": "Open to anyone interested; join through its interest form and newsletter.",
+  "place": "place:us-mn",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:student-organizer",
+   "role:world:psychedelic-researcher",
+   "role:world:network-coordinator"
+  ],
+  "role": "An academic interest group with open monthly meetings, guest speakers and workshops on psychedelic science, equity and community.",
+  "sources": [
+   {
+    "source": "source:us-mn:umn-northern-lights"
+   }
+  ],
+  "type": "organization",
+  "url": "https://sites.google.com/umn.edu/northernlightspsychedelic/home"
+ }
+]

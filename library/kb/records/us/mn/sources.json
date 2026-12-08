@@ -1,5 +1,27 @@
 [
  {
+  "id": "source:us-mn:lrl-pmtf",
+  "kind": "agency_page",
+  "name": "Minnesota Legislative Reference Library: Psychedelic Medicine Task Force (2026 Office of Cannabis Management report mandate)",
+  "place": "place:us-mn",
+  "publisher": "Minnesota Legislative Reference Library",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.lrl.mn.gov/agencies/detail?AgencyID=2566"
+ },
+ {
+  "id": "source:us-mn:mdh-pmtf",
+  "kind": "agency_page",
+  "name": "Minnesota Department of Health: Psychedelic Medicine Task Force",
+  "place": "place:us-mn",
+  "publisher": "Minnesota Department of Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.health.state.mn.us/people/psychmed/index.html"
+ },
+ {
   "id": "source:us-mn:mn-148b-53",
   "kind": "fee_schedule",
   "name": "Minn. Stat. §148B.53, Fees (professional counseling)",
@@ -262,5 +284,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.lrl.mn.gov/agencies/detail?AgencyID=2566"
+ },
+ {
+  "id": "source:us-mn:umn-northern-lights",
+  "kind": "agency_page",
+  "name": "Northern Lights Psychedelic Research Collaborative (University of Minnesota)",
+  "place": "place:us-mn",
+  "publisher": "University of Minnesota",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://sites.google.com/umn.edu/northernlightspsychedelic/home"
  }
 ]
