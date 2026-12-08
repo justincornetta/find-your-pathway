@@ -127,6 +127,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "The founding clinical research lab of the Yale Program for Psychedelic Science.",
+  "id": "term:us-ct:enact",
+  "name": "ENACT",
+  "place": "place:us-ct",
+  "refs": [
+   "organization:us-ct:yale-ypps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ct:yale-ypps"
+   }
+  ],
+  "stands": "ENACT lab",
+  "type": "term",
+  "url": "https://enactresearch.com/"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Connecticut's master's-level addiction counselor license.",
   "id": "term:us-ct:ladc",
   "name": "LADC",
@@ -142,6 +160,24 @@
   "stands": "Licensed Alcohol and Drug Counselor",
   "type": "term",
   "url": "https://portal.ct.gov/dph/practitioner-licensing--investigations"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A mental health condition of intrusive thoughts and repeated behaviors.",
+  "id": "term:us-ct:ocd",
+  "name": "OCD",
+  "place": "place:us-ct",
+  "refs": [
+   "organization:us-ct:yale-ypps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ct:yale-ypps"
+   }
+  ],
+  "stands": "obsessive-compulsive disorder",
+  "type": "term",
+  "url": "https://medicine.yale.edu"
  },
  {
   "checked": "2026-12-04",

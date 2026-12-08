@@ -251,5 +251,60 @@
   "tier": "primary",
   "type": "source",
   "url": "https://prdext3.cga.ct.gov/2026/JFR/S/PDF/2026SB-00191-R00PH-JFR.PDF"
+ },
+ {
+  "id": "source:us-ct:yale-cnru",
+  "kind": "agency_page",
+  "name": "Yale Clinical Neuroscience Research Unit at the Connecticut Mental Health Center",
+  "place": "place:us-ct",
+  "publisher": "Yale School of Medicine",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://medicine.yale.edu/psychiatry/research/clinics-and-programs/clinical-neuroscience-research-unit/"
+ },
+ {
+  "id": "source:us-ct:yale-enact",
+  "kind": "agency_page",
+  "name": "ENACT lab, Yale Program for Psychedelic Science",
+  "place": "place:us-ct",
+  "publisher": "Yale School of Medicine",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://enactresearch.com/"
+ },
+ {
+  "id": "source:us-ct:yale-enact-about",
+  "kind": "agency_page",
+  "name": "ENACT lab: about and partners (Connecticut DMHAS-funded study)",
+  "place": "place:us-ct",
+  "publisher": "Yale School of Medicine",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://enactresearch.com/about"
+ },
+ {
+  "id": "source:us-ct:yale-ypps",
+  "kind": "agency_page",
+  "name": "Yale Program for Psychedelic Science",
+  "place": "place:us-ct",
+  "publisher": "Yale School of Medicine",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://medicine.yale.edu/psychiatry/research/clinics-and-programs/psychedelic/"
+ },
+ {
+  "id": "source:us-ct:yale-ypps-research",
+  "kind": "agency_page",
+  "name": "Yale Program for Psychedelic Science: ongoing research",
+  "place": "place:us-ct",
+  "publisher": "Yale School of Medicine",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://medicine.yale.edu/psychiatry/research/clinics-and-programs/psychedelic/research/"
  }
 ]

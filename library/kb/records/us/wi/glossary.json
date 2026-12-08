@@ -91,6 +91,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "A measure of academic grades.",
+  "id": "term:us-wi:gpa",
+  "name": "GPA",
+  "place": "place:us-wi",
+  "refs": [
+   "organization:us-wi:uw-madison-ppi"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wi:uwm-ppi-ms"
+   }
+  ],
+  "stands": "grade point average",
+  "type": "term",
+  "url": "https://pdc.wisc.edu"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Wisconsin's board for counselors, MFTs and social workers.",
   "id": "term:us-wi:mpsw",
   "name": "MPSW",
@@ -124,6 +142,24 @@
   "stands": "National Certified Addiction Counselor",
   "type": "term",
   "url": "https://www.naadac.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "UW-Madison's online master's and certificate program.",
+  "id": "term:us-wi:ppi",
+  "name": "PPI",
+  "place": "place:us-wi",
+  "refs": [
+   "organization:us-wi:uw-madison-ppi"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wi:uwm-ppi-ms"
+   }
+  ],
+  "stands": "Psychoactive Pharmaceutical Investigation",
+  "type": "term",
+  "url": "https://pdc.wisc.edu"
  },
  {
   "checked": "2026-12-04",

@@ -1,5 +1,60 @@
 [
  {
+  "id": "source:us-wi:usona-faq",
+  "kind": "agency_page",
+  "name": "Usona Institute: FAQs",
+  "place": "place:us-wi",
+  "publisher": "Usona Institute",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.usonainstitute.org/faqs"
+ },
+ {
+  "id": "source:us-wi:uwm-cpre",
+  "kind": "agency_page",
+  "name": "UW-Madison Center for Psychedelic Research and Education",
+  "place": "place:us-wi",
+  "publisher": "University of Wisconsin-Madison",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://research.pharmacy.wisc.edu/cpre/"
+ },
+ {
+  "id": "source:us-wi:uwm-cpre-edu",
+  "kind": "agency_page",
+  "name": "UW-Madison Center for Psychedelic Research and Education: education",
+  "place": "place:us-wi",
+  "publisher": "University of Wisconsin-Madison",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://research.pharmacy.wisc.edu/cpre/education/"
+ },
+ {
+  "id": "source:us-wi:uwm-ppi-ms",
+  "kind": "agency_page",
+  "name": "UW-Madison: Pharmaceutical Sciences: Psychoactive Pharmaceutical Investigation MS (deadlines, requirements)",
+  "place": "place:us-wi",
+  "publisher": "University of Wisconsin-Madison",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://pdc.wisc.edu/degrees/ms-psychoactive-pharmaceutical-investigation/"
+ },
+ {
+  "id": "source:us-wi:uwm-ppi-programs",
+  "kind": "agency_page",
+  "name": "UW-Madison: Psychoactive Pharmaceutical Investigation programs (MS and capstone certificate)",
+  "place": "place:us-wi",
+  "publisher": "University of Wisconsin-Madison",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://pdc.wisc.edu/psychoactive-pharmaceutical-investigation/"
+ },
+ {
   "id": "source:us-wi:wi-448-05",
   "kind": "statute",
   "name": "Wis. Stat. § 448.05(2), License to practice medicine and surgery (24 months of postgraduate training)",
