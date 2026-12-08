@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:pl:psinapse-trial",
+  "kind": "research",
+  "name": "PSINAPSE psilocybin trial (Warsaw Medical University and KeyClinic)",
+  "notes": "Recruiting September 2026 to March 2029 in Warsaw.",
+  "place": "place:pl",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychiatrist",
+   "role:world:trial-session-therapist",
+   "role:world:psychologist",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychedelic-researcher"
+  ],
+  "role": "Poland's first publicly funded psilocybin trial: 248 people with treatment-resistant depression, testing psilocybin therapy alongside or after SSRI antidepressants.",
+  "sources": [
+   {
+    "source": "source:pl:keyclinic-psinapse"
+   },
+   {
+    "source": "source:pl:psinapse-synopsis"
+   }
+  ],
+  "type": "organization",
+  "url": "https://fundacjakeyclinic.pl/badanie-psinapse/"
+ }
+]

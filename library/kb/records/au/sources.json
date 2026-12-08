@@ -44,6 +44,50 @@
   "url": "https://www.medicalboard.gov.au/Registration/Fees.aspx"
  },
  {
+  "id": "source:au:mma-cpat",
+  "kind": "agency_page",
+  "name": "Mind Medicine Australia: Certificate in Psychedelic-Assisted Therapies (2027 intakes, fees)",
+  "place": "place:au",
+  "publisher": "Mind Medicine Australia",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cpat.mindmedicineaustralia.org.au/"
+ },
+ {
+  "id": "source:au:monash-cpl",
+  "kind": "agency_page",
+  "name": "Monash University Clinical Psychedelic Lab",
+  "place": "place:au",
+  "publisher": "Monash University",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.monash.edu/medicine/scs/clinical-psychedelic-lab"
+ },
+ {
+  "id": "source:au:monash-edu",
+  "kind": "agency_page",
+  "name": "Monash Psychedelic Education Program (short courses; planned Graduate Certificate in Psychedelic Therapies)",
+  "place": "place:au",
+  "publisher": "Monash University",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.monash.edu/medicine/scs/clinical-psychedelic-lab/education-program"
+ },
+ {
+  "id": "source:au:monash-psd2002",
+  "kind": "agency_page",
+  "name": "Monash handbook 2027: PSD2002 Introduction to psychedelic therapies",
+  "place": "place:au",
+  "publisher": "Monash University",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://handbook.monash.edu/2027/units/PSD2002"
+ },
+ {
   "id": "source:au:nmba-fees",
   "kind": "fee_schedule",
   "name": "Nursing and Midwifery Board of Australia: schedule of fees effective October 9, 2026",
@@ -108,6 +152,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://childprotection.sa.gov.au/news-and-events/dcp-news/update-on-social-workers-registration-scheme"
+ },
+ {
+  "id": "source:au:swinburne-trd-2025",
+  "kind": "agency_page",
+  "name": "Swinburne: Australia's first psychedelic trial for depression produces promising findings (Oct 14, 2025)",
+  "place": "place:au",
+  "publisher": "Swinburne University of Technology",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.swinburne.edu.au/news/2025/10/australias-first-research-trial-using-psychedelics-to-treat-depression-produces-promising-findings/"
  },
  {
   "id": "source:au:tga-ap-foi",

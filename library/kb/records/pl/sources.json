@@ -23,6 +23,17 @@
   "url": "https://www.gov.pl/web/rodzina/zawod-psycholog"
  },
  {
+  "id": "source:pl:keyclinic-psinapse",
+  "kind": "agency_page",
+  "name": "Fundacja KeyClinic: PSINAPSE, Poland's first non-commercial psilocybin trial in treatment-resistant depression",
+  "place": "place:pl",
+  "publisher": "Fundacja KeyClinic",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://fundacjakeyclinic.pl/badanie-psinapse/"
+ },
+ {
   "id": "source:pl:nipip-dues",
   "kind": "fee_schedule",
   "name": "Supreme Chamber of Nurses and Midwives: membership fee (89 PLN a month from March 2026)",
@@ -43,6 +54,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://izba-lekarska.pl/dla-lekarzy/skladka"
+ },
+ {
+  "id": "source:pl:psinapse-synopsis",
+  "kind": "dataset",
+  "name": "PSINAPSE trial protocol synopsis (Warsaw Medical University; recruitment Sept 2026 to March 2029)",
+  "place": "place:pl",
+  "publisher": "KeyClinic",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.keyclinic.pl/wp-content/uploads/2025/11/Appendix-No.-2-Synopsis-of-the-PSINAPSE-Study.pdf"
  },
  {
   "id": "source:pl:psych-act-2026",

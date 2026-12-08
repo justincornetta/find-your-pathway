@@ -109,6 +109,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "A Paris psychiatric hospital group.",
+  "id": "term:fr:ghu",
+  "name": "GHU",
+  "place": "place:fr",
+  "refs": [
+   "organization:fr:ghu-paris-neuromodulation"
+  ],
+  "sources": [
+   {
+    "source": "source:fr:ghu-psilotraz"
+   }
+  ],
+  "stands": "Groupe Hospitalier Universitaire Paris psychiatrie & neurosciences",
+  "type": "term",
+  "url": "https://www.ghu-paris.fr"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "French advanced practice nursing role.",
   "id": "term:fr:ipa",
   "name": "IPA",
@@ -178,6 +196,24 @@
   "stands": "Portail d'accompagnement des professionnels de santé",
   "type": "term",
   "url": "https://www.paps.sante.fr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A French psilocybin and trazodone trial for treatment-resistant depression.",
+  "id": "term:fr:psilotraz",
+  "name": "PSILOTRAZ",
+  "place": "place:fr",
+  "refs": [
+   "organization:fr:ghu-paris-neuromodulation"
+  ],
+  "sources": [
+   {
+    "source": "source:fr:ghu-psilotraz"
+   }
+  ],
+  "stands": "PSILOTRAZ",
+  "type": "term",
+  "url": "https://www.ghu-paris.fr"
  },
  {
   "checked": "2026-12-04",

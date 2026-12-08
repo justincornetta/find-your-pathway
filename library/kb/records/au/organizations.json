@@ -1,0 +1,79 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:au:mma-cpat",
+  "kind": "training_program",
+  "name": "Mind Medicine Australia Certificate in Psychedelic-Assisted Therapies",
+  "notes": "For qualified mental health professionals; students training for the field may join for a participation certificate. 2027 cohorts start February 21 and July 25; course fee 9,950 to 10,950 Australian dollars plus a 250 dollar application fee.",
+  "place": "place:au",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychiatrist",
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:psychologist",
+   "role:world:mental-health-counselor",
+   "role:world:psychiatric-nurse",
+   "role:world:ketamine-assisted-clinician"
+  ],
+  "role": "A four-month professional training (online sessions plus a six-day residential) for prescribers and therapists delivering psilocybin, MDMA and ketamine therapy under Australia's legal pathway; 750+ clinicians have completed it.",
+  "sources": [
+   {
+    "source": "source:au:mma-cpat"
+   }
+  ],
+  "type": "organization",
+  "url": "https://cpat.mindmedicineaustralia.org.au/"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:au:monash-clinical-psychedelic-lab",
+  "kind": "research_center",
+  "name": "Monash Clinical Psychedelic Lab and Psychedelic Education Program",
+  "notes": "Undergraduates can take the unit Introduction to psychedelic therapies (online, semester 2, 2027); online postgraduate short courses start March and July 2027 and count toward a planned Graduate Certificate in Psychedelic Therapies. Open to students worldwide.",
+  "place": "place:au",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:trial-session-therapist",
+   "role:world:psychologist",
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:clinical-research-coordinator"
+  ],
+  "role": "Australia's first psychedelic lab, running trials and therapist training, and offering university courses in psychedelic science and therapies at undergraduate and postgraduate level.",
+  "sources": [
+   {
+    "source": "source:au:monash-cpl"
+   },
+   {
+    "source": "source:au:monash-edu"
+   },
+   {
+    "source": "source:au:monash-psd2002"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.monash.edu/medicine/scs/clinical-psychedelic-lab"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:au:swinburne-psilocybin",
+  "kind": "research",
+  "name": "Swinburne University psilocybin research (Melbourne)",
+  "notes": "A route for psychology and mental health research students in Melbourne.",
+  "place": "place:au",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychologist"
+  ],
+  "role": "Led Australia's first psychedelic trial for depression (psilocybin-assisted psychotherapy for treatment-resistant depression) and continues psychedelic research on other conditions.",
+  "sources": [
+   {
+    "source": "source:au:swinburne-trd-2025"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.swinburne.edu.au/news/2025/10/australias-first-research-trial-using-psychedelics-to-treat-depression-produces-promising-findings/"
+ }
+]

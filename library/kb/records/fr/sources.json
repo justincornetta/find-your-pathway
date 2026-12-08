@@ -77,6 +77,17 @@
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038914192"
  },
  {
+  "id": "source:fr:ghu-psilotraz",
+  "kind": "agency_page",
+  "name": "GHU Paris: PSILOTRAZ psilocybin study in treatment-resistant depression (Institut de Neuromodulation)",
+  "place": "place:fr",
+  "publisher": "GHU Paris psychiatrie & neurosciences",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ghu-paris.fr/fr/etude-psilotraz-recherche-sur-la-psilocybine-dans-la-depression-resistante"
+ },
+ {
   "id": "source:fr:loi-2004-art52",
   "kind": "statute",
   "name": "Law 2004-806, art. 52: use of the psychotherapist title",
@@ -97,6 +108,17 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.medicazen.fr/guide-dinstallation-psychologue-liberal/"
+ },
+ {
+  "id": "source:fr:nct07210112",
+  "kind": "dataset",
+  "name": "ClinicalTrials.gov NCT07210112: PSILOTRAZ (recruiting since June 30, 2026)",
+  "place": "place:fr",
+  "publisher": "ClinicalTrials.gov",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://clinicaltrials.gov/study/NCT07210112"
  },
  {
   "id": "source:fr:oni-dues",

@@ -73,6 +73,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "Mind Medicine Australia's clinician training.",
+  "id": "term:au:cpat",
+  "name": "CPAT",
+  "place": "place:au",
+  "refs": [
+   "organization:au:mma-cpat"
+  ],
+  "sources": [
+   {
+    "source": "source:au:mma-cpat"
+   }
+  ],
+  "stands": "Certificate in Psychedelic-Assisted Therapies",
+  "type": "term",
+  "url": "https://cpat.mindmedicineaustralia.org.au/"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Australia's 10 percent consumption tax.",
   "id": "term:au:gst",
   "name": "GST",
