@@ -143,5 +143,23 @@
   "stands": "Substance Use Disorder Counselor",
   "type": "term",
   "url": "https://commerce.utah.gov/dopl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A research group at Huntsman Mental Health Institute.",
+  "id": "term:us-ut:u-psi",
+  "name": "U-PSI",
+  "place": "place:us-ut",
+  "refs": [
+   "organization:us-ut:uu-upsi"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ut:uu-upsi"
+   }
+  ],
+  "stands": "University of Utah Psychedelic Science Initiative",
+  "type": "term",
+  "url": "https://medicine.utah.edu/psychiatry/research/labs/upsi"
  }
 ]

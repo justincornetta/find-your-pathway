@@ -1,0 +1,56 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-va:uva-psychedelic-research",
+  "kind": "research",
+  "name": "University of Virginia psychedelic research (Division of Perceptual Studies and Finan Lab)",
+  "notes": "Study staff run preparation and integration sessions; ask about research coordinator and assistant roles.",
+  "place": "place:us-va",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:psychedelic-researcher",
+   "role:world:psychologist",
+   "role:world:trial-session-therapist",
+   "role:world:research-technician"
+  ],
+  "role": "UVA runs a psilocybin trial for prolonged grief with brain scans, and its anesthesiology department has studied psilocybin for chronic low back pain and depression.",
+  "sources": [
+   {
+    "source": "source:us-va:uva-grief-trial"
+   },
+   {
+    "source": "source:us-va:uva-finan-lab"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.uvahealth.com/clinical-trials/trial/301921"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-va:vcu-psychedelic-pharmacology",
+  "kind": "research",
+  "name": "VCU psychedelic pharmacology and medicinal chemistry",
+  "notes": "A route for PhD students in pharmacology, toxicology and medicinal chemistry.",
+  "place": "place:us-va",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:medicinal-chemist",
+   "role:world:pharmacologist",
+   "role:world:drug-development-scientist",
+   "role:world:toxicologist",
+   "role:world:research-technician"
+  ],
+  "role": "Virginia Commonwealth University labs design new psychedelic-like compounds with fewer side effects and study psilocybin for nicotine and opioid dependence in animal models.",
+  "sources": [
+   {
+    "source": "source:us-va:vcu-dukat-2026"
+   },
+   {
+    "source": "source:us-va:vcu-buzzi-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://healthpolicy.pharmacy.vcu.edu/about/news/newsroom/pharmacy-news/dukats-research-featured-in-royal-society-of-chemistry-publication.html"
+ }
+]

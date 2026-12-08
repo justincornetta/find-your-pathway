@@ -11,6 +11,17 @@
   "url": "https://storage.aanp.org/www/documents/no-index/state-fact-sheets/Arizona.pdf"
  },
  {
+  "id": "source:us-az:abrc-ibogaine-rfga",
+  "kind": "agency_page",
+  "name": "AZBio: Arizona Biomedical Research Centre request for applications, ibogaine clinical trials ($5 million)",
+  "place": "place:us-az",
+  "publisher": "AZBio",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.azbio.org/request-for-grant-applications-ibogaine-research-clinical-trials"
+ },
+ {
   "id": "source:us-az:ahcccs-963",
   "kind": "regulation",
   "name": "AHCCCS Medical Policy Manual 963, Peer and recovery support services",
@@ -108,6 +119,28 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://news.asu.edu/20260831-health-and-medicine-barrow-asu-embark-one-first-clinical-trials-ibogaine-us"
+ },
+ {
+  "id": "source:us-az:asu-ibogaine-2026",
+  "kind": "agency_page",
+  "name": "ASU News: Barrow and ASU embark on one of the first US ibogaine clinical trials (Aug 31, 2026)",
+  "place": "place:us-az",
+  "publisher": "Arizona State University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://news.asu.edu/20260831-health-and-medicine-barrow-asu-embark-one-first-clinical-trials-ibogaine-us"
+ },
+ {
+  "id": "source:us-az:asu-psychedelics",
+  "kind": "agency_page",
+  "name": "Psychedelics at ASU",
+  "place": "place:us-az",
+  "publisher": "Arizona State University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychedelics.asu.edu/"
  },
  {
   "id": "source:us-az:az-azbn-fees",

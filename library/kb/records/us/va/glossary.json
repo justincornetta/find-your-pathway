@@ -124,5 +124,41 @@
   "stands": "TRICARE",
   "type": "term",
   "url": "https://www.tricare.mil"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Virginia's flagship public university, in Charlottesville.",
+  "id": "term:us-va:uva",
+  "name": "UVA",
+  "place": "place:us-va",
+  "refs": [
+   "organization:us-va:uva-psychedelic-research"
+  ],
+  "sources": [
+   {
+    "source": "source:us-va:uva-grief-trial"
+   }
+  ],
+  "stands": "University of Virginia",
+  "type": "term",
+  "url": "https://www.virginia.edu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A public research university in Richmond.",
+  "id": "term:us-va:vcu",
+  "name": "VCU",
+  "place": "place:us-va",
+  "refs": [
+   "organization:us-va:vcu-psychedelic-pharmacology"
+  ],
+  "sources": [
+   {
+    "source": "source:us-va:vcu-dukat-2026"
+   }
+  ],
+  "stands": "Virginia Commonwealth University",
+  "type": "term",
+  "url": "https://www.vcu.edu"
  }
 ]

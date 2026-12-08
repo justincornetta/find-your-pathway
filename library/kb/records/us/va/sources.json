@@ -1,5 +1,27 @@
 [
  {
+  "id": "source:us-va:uva-finan-lab",
+  "kind": "agency_page",
+  "name": "UVA School of Medicine: Finan Lab (psilocybin and chronic low back pain grant)",
+  "place": "place:us-va",
+  "publisher": "University of Virginia School of Medicine",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://med.virginia.edu/clinical/anesthesiology/labs/finan"
+ },
+ {
+  "id": "source:us-va:uva-grief-trial",
+  "kind": "agency_page",
+  "name": "UVA Health: psilocybin and prolonged grief disorder study (Division of Perceptual Studies)",
+  "place": "place:us-va",
+  "publisher": "UVA Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.uvahealth.com/clinical-trials/trial/301921"
+ },
+ {
   "id": "source:us-va:va-18-2-250",
   "kind": "statute",
   "name": "Va. Code § 18.2-250, Possession of controlled substances unlawful",
@@ -383,5 +405,27 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.vacertboard.org/sites/default/files/VCB-recert-application-2025.pdf"
+ },
+ {
+  "id": "source:us-va:vcu-buzzi-2026",
+  "kind": "dataset",
+  "name": "VCU dissertation: psychedelics as smoking cessation therapeutics (Pharmacology and Toxicology, 2026)",
+  "place": "place:us-va",
+  "publisher": "Virginia Commonwealth University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://scholarscompass.vcu.edu/etd/8246/"
+ },
+ {
+  "id": "source:us-va:vcu-dukat-2026",
+  "kind": "agency_page",
+  "name": "VCU School of Pharmacy: Dukat research on a redesigned psychedelic compound (Aug 4, 2026)",
+  "place": "place:us-va",
+  "publisher": "Virginia Commonwealth University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://healthpolicy.pharmacy.vcu.edu/about/news/newsroom/pharmacy-news/dukats-research-featured-in-royal-society-of-chemistry-publication.html"
  }
 ]

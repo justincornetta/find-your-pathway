@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:us-nc:duke-psy362s",
+  "kind": "agency_page",
+  "name": "Duke Psychology and Neuroscience: PSY 362S Psychedelics and Other Illegal Psychoactive Drugs as Medicines",
+  "place": "place:us-nc",
+  "publisher": "Duke University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychandneuro.duke.edu/courses/psychedelics-and-other-illegal-psychoactive-drugs-medicines-2"
+ },
+ {
   "id": "source:us-nc:nc-cpss",
   "kind": "fee_schedule",
   "name": "UNC Peer Support Specialist Program: NC certified peer support specialist certification",
@@ -328,5 +339,16 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://regulations.justia.com/states/north-carolina/title-21/chapter-63/section-0400/section-63-0403"
+ },
+ {
+  "id": "source:us-nc:unc-trd-pilot",
+  "kind": "agency_page",
+  "name": "UNC Research for Me: psilocybin-assisted therapy pilot for treatment-resistant depression",
+  "place": "place:us-nc",
+  "publisher": "University of North Carolina at Chapel Hill",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://researchforme.unc.edu/study-details?rcid=4477"
  }
 ]

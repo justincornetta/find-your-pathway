@@ -1,0 +1,48 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-nc:duke-psychedelics-course",
+  "kind": "school",
+  "name": "Duke course: Psychedelics and Other Illegal Psychoactive Drugs as Medicines",
+  "notes": "Offered occasionally; intro neuroscience or psychology recommended first.",
+  "place": "place:us-nc",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-neuroscientist",
+   "role:world:pharmacologist",
+   "role:world:drug-development-scientist",
+   "role:world:regulatory-affairs-specialist"
+  ],
+  "role": "An undergraduate seminar on the neuroscience and clinical evidence for cannabis, MDMA and psilocybin, with guest speakers on FDA approval, therapy and legislation.",
+  "sources": [
+   {
+    "source": "source:us-nc:duke-psy362s"
+   }
+  ],
+  "type": "organization",
+  "url": "https://psychandneuro.duke.edu/courses/psychedelics-and-other-illegal-psychoactive-drugs-medicines-2"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-nc:unc-psilocybin-trd",
+  "kind": "research",
+  "name": "UNC psilocybin-assisted therapy pilot for treatment-resistant depression",
+  "notes": "At the North Carolina Neurosciences Hospital in Chapel Hill; ask the psychiatry team about coordinator and research assistant roles.",
+  "place": "place:us-nc",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:psychiatrist",
+   "role:world:trial-session-therapist",
+   "role:world:psychiatric-nurse"
+  ],
+  "role": "A UNC Hospitals study comparing one or two psilocybin-assisted therapy sessions for treatment-resistant depression, with a year of follow-up.",
+  "sources": [
+   {
+    "source": "source:us-nc:unc-trd-pilot"
+   }
+  ],
+  "type": "organization",
+  "url": "https://researchforme.unc.edu/study-details?rcid=4477"
+ }
+]

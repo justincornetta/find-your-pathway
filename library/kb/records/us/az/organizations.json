@@ -1,0 +1,56 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-az:asu-psychedelics",
+  "kind": "research",
+  "name": "Psychedelics at ASU",
+  "notes": "Good fit for data science and genomics students as well as psychology and neuroscience.",
+  "place": "place:us-az",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-neuroscientist",
+   "role:world:data-scientist",
+   "role:world:psychedelic-researcher",
+   "role:world:research-technician",
+   "role:world:software-engineer"
+  ],
+  "role": "A multidisciplinary ASU effort spanning neuroscience, psychology, psychiatry, engineering, AI and genomics to study who benefits from psychedelics, ibogaine, MDMA and ketamine, and the workforce needed to deliver them.",
+  "sources": [
+   {
+    "source": "source:us-az:asu-psychedelics"
+   },
+   {
+    "source": "source:us-az:asu-ibogaine-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://psychedelics.asu.edu/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-az:ibogaine-trial",
+  "kind": "government",
+  "name": "Arizona state-funded ibogaine trial (Barrow Neurological Institute with ASU)",
+  "notes": "First participant expected in 2027; uses brain imaging and lab tests to assess safety and benefit.",
+  "place": "place:us-az",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:clinical-research-nurse",
+   "role:world:psychedelic-researcher",
+   "role:world:regulatory-affairs-specialist"
+  ],
+  "role": "A $5 million Arizona Department of Health Services grant funding one of the first controlled US clinical trials of ibogaine, led by Barrow Neurological Institute with Arizona State University.",
+  "sources": [
+   {
+    "source": "source:us-az:asu-ibogaine-2026"
+   },
+   {
+    "source": "source:us-az:abrc-ibogaine-rfga"
+   }
+  ],
+  "type": "organization",
+  "url": "https://news.asu.edu/20260831-health-and-medicine-barrow-asu-embark-one-first-clinical-trials-ibogaine-us"
+ }
+]

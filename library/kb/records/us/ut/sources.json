@@ -110,6 +110,28 @@
   "url": "https://www.dopl.utah.gov/wp-content/uploads/2022/11/endorsement-to-utah-advanced-substance-use-disorder-counselor-application.pdf"
  },
  {
+  "id": "source:us-ut:ut-code-26b-7-126",
+  "kind": "statute",
+  "name": "Utah Code 26B-7-126: psychedelic-assisted therapy for veterans clinical study",
+  "place": "place:us-ut",
+  "publisher": "Utah State Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://le.utah.gov/xcode/Title26B/Chapter7/26B-7-S126.html"
+ },
+ {
+  "id": "source:us-ut:ut-code-58-37-309",
+  "kind": "statute",
+  "name": "Utah Code 58-37-309: drugs for behavioral health treatment (health system psilocybin and MDMA programs)",
+  "place": "place:us-ut",
+  "publisher": "Utah State Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://le.utah.gov/xcode/Title58/Chapter37/C58-37-S309_2026050620260506.html"
+ },
+ {
   "id": "source:us-ut:ut-dopl-fees",
   "kind": "fee_schedule",
   "name": "DOPL fee schedule (current fiscal year)",
@@ -306,5 +328,27 @@
   "tier": "primary",
   "type": "source",
   "url": "https://commerce.utah.gov/?p=21196"
+ },
+ {
+  "id": "source:us-ut:uu-hb390-news",
+  "kind": "agency_page",
+  "name": "U of U Health: Utah authorizes state-funded psychedelic research for veterans with PTSD (Apr 24, 2026)",
+  "place": "place:us-ut",
+  "publisher": "University of Utah Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://healthcare.utah.edu/hmhi/news/2026/04/utah-authorizes-state-funded-psychedelic-research-veterans-ptsd"
+ },
+ {
+  "id": "source:us-ut:uu-upsi",
+  "kind": "agency_page",
+  "name": "University of Utah Psychedelic Science Initiative (Huntsman Mental Health Institute)",
+  "place": "place:us-ut",
+  "publisher": "University of Utah School of Medicine",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://medicine.utah.edu/psychiatry/research/labs/upsi"
  }
 ]

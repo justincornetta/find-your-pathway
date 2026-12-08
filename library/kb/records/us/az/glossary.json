@@ -55,6 +55,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "Computer systems that perform tasks like prediction and pattern recognition.",
+  "id": "term:us-az:ai",
+  "name": "AI",
+  "place": "place:us-az",
+  "refs": [
+   "organization:us-az:asu-psychedelics"
+  ],
+  "sources": [
+   {
+    "source": "source:us-az:asu-psychedelics"
+   }
+  ],
+  "stands": "artificial intelligence",
+  "type": "term",
+  "url": "https://psychedelics.asu.edu/"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Arizona's written laws.",
   "id": "term:us-az:ars",
   "name": "ARS",
@@ -70,6 +88,24 @@
   "stands": "Arizona Revised Statutes",
   "type": "term",
   "url": "https://www.azleg.gov/arstitle/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A public research university in the Phoenix area.",
+  "id": "term:us-az:asu",
+  "name": "ASU",
+  "place": "place:us-az",
+  "refs": [
+   "organization:us-az:asu-psychedelics"
+  ],
+  "sources": [
+   {
+    "source": "source:us-az:asu-psychedelics"
+   }
+  ],
+  "stands": "Arizona State University",
+  "type": "term",
+  "url": "https://www.asu.edu"
  },
  {
   "checked": "2026-12-04",

@@ -179,5 +179,23 @@
   "stands": "North Carolina Social Work Certification and Licensure Board",
   "type": "term",
   "url": "https://www.ncswboard.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "North Carolina's public university system; here, the Chapel Hill campus.",
+  "id": "term:us-nc:unc",
+  "name": "UNC",
+  "place": "place:us-nc",
+  "refs": [
+   "organization:us-nc:unc-psilocybin-trd"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nc:unc-trd-pilot"
+   }
+  ],
+  "stands": "University of North Carolina",
+  "type": "term",
+  "url": "https://www.unc.edu"
  }
 ]
