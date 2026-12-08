@@ -142,5 +142,23 @@
   "stands": "Licensed Social Worker",
   "type": "term",
   "url": "https://cswmft.ohio.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A US nonprofit that funds psychedelic research and runs clinical and harm reduction training.",
+  "id": "term:us-oh:maps",
+  "name": "MAPS",
+  "place": "place:us-oh",
+  "refs": [
+   "organization:us-oh:peace-program"
+  ],
+  "sources": [
+   {
+    "source": "source:us-oh:cpdre-peace"
+   }
+  ],
+  "stands": "Multidisciplinary Association for Psychedelic Studies",
+  "type": "term",
+  "url": "https://maps.org"
  }
 ]

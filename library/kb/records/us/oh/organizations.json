@@ -1,0 +1,366 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-oh:cleveland-clinic",
+  "kind": "clinic",
+  "name": "Cleveland Clinic psychedelic research",
+  "notes": "Joined a 50-site psilocybin trial for treatment-resistant depression in 2024 after an earlier LSD trial for anxiety.",
+  "place": "place:us-oh",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:trial-session-therapist",
+   "role:world:psychiatrist",
+   "role:world:clinical-research-nurse"
+  ],
+  "role": "A trial site for company-run psilocybin and LSD studies of depression and anxiety in Northeast Ohio.",
+  "sources": [
+   {
+    "source": "source:us-oh:ccf-psilocybin-2024"
+   }
+  ],
+  "type": "organization",
+  "url": "https://newsroom.clevelandclinic.org/2024/03/06/cleveland-clinic-expands-psychedelic-research-and-launches-first-psilocybin-trial-in-northeast-ohio"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-oh:cwru-psychedelic-elective",
+  "kind": "school",
+  "name": "Introduction to Psychedelic Medicine elective (Case Western Reserve medical school, Cleveland Clinic campus)",
+  "notes": "For medical students in the program; listed in the course catalog as an elective.",
+  "place": "place:us-oh",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychiatrist",
+   "role:world:ketamine-assisted-clinician",
+   "role:world:psychedelic-researcher"
+  ],
+  "role": "A self-paced elective for medical students on the history, biology, clinical uses and politics of psychedelic medicine, with a facilitator training module or a scholarly project.",
+  "sources": [
+   {
+    "source": "source:us-oh:cwru-psyy-4013c"
+   }
+  ],
+  "type": "organization",
+  "url": "https://med-ed.case.edu/RegistrarCatalog/Home/CourseDetailsExtended/4013C?course_type=TYPE+B&mcat=Nonclinical&subject=PSYY"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-oh:miami-jones-lab",
+  "kind": "research",
+  "name": "Jones Lab, Miami University (psychedelic biosynthesis)",
+  "notes": "Undergraduates in microbiology, engineering and psychology run their own projects in the lab.",
+  "place": "place:us-oh",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:process-chemist",
+   "role:world:drug-development-scientist",
+   "role:world:natural-products-chemist",
+   "role:world:research-technician",
+   "role:world:medicinal-chemist"
+  ],
+  "role": "Engineers bacteria to make psilocybin, DMT, 5-MeO-DMT and related compounds, and shares them with University of Cincinnati researchers for testing.",
+  "sources": [
+   {
+    "source": "source:us-oh:miami-jones-lab"
+   },
+   {
+    "source": "source:us-oh:uc-wohleb"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.jajoneslab.com/members"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-oh:miami-mcmurray-lab",
+  "kind": "research",
+  "name": "McMurray Lab, Miami University (psilocybin-like compounds)",
+  "notes": "Undergraduates have led projects here; contact matthew.mcmurray@MiamiOH.edu about joining.",
+  "place": "place:us-oh",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:pharmacologist",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:research-technician"
+  ],
+  "role": "Studies psilocybin and related tryptamines for depression in animal models, including compounds without hallucinogenic effects.",
+  "sources": [
+   {
+    "source": "source:us-oh:miami-mcmurray"
+   }
+  ],
+  "type": "organization",
+  "url": "https://miamioh.edu/cas/news/2022/12/psychology-senior-explores-the-efficacy-of-psilocybin-for-depression-treatment.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-oh:osu-cips",
+  "kind": "training_program",
+  "name": "Certificate in Interdisciplinary Psychedelic Studies (Ohio State, online)",
+  "notes": "$250; about 15 to 20 hours; pass each unit's quiz at 80 percent. The current section takes enrolments until April 1, 2027 and must be finished by June 30, 2027. Open to anyone, from any state.",
+  "place": "place:us-oh",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:psychedelic-studies-professor",
+   "role:world:harm-reduction-educator",
+   "role:world:science-communicator",
+   "role:world:student-organizer",
+   "role:world:health-education-specialist"
+  ],
+  "role": "A self-paced online introduction to psychedelic studies in five units (biology, therapeutic uses, history, ethics, diverse populations), open to students and anyone interested.",
+  "sources": [
+   {
+    "source": "source:us-oh:osu-cips-course"
+   },
+   {
+    "source": "source:us-oh:cpdre-education"
+   }
+  ],
+  "type": "organization",
+  "url": "https://reg-continuinged.osu.edu/search/publicCourseSearchDetails.do?courseId=1147014&courseTitle=cpdre-interdisciplinary-psychedelic-studies-cips&method=load"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-oh:osu-cpdre",
+  "kind": "research_center",
+  "name": "Ohio State Center for Psychedelic Drug Research and Education",
+  "notes": "Students can take its online certificate, join its trainee society, attend its seminar series, and ask about field and practicum placements in behavioral health. Research inquiries: csw-research@osu.edu.",
+  "place": "place:us-oh",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:psychedelic-social-scientist",
+   "role:world:clinical-research-coordinator",
+   "role:world:clinical-social-worker",
+   "role:world:trial-session-therapist",
+   "role:world:harm-reduction-educator",
+   "role:world:research-program-manager"
+  ],
+  "role": "The Midwest's main psychedelic research center, based in Ohio State's College of Social Work: psilocybin trials for cancer patients and veterans, ibogaine research, and training for clinicians, students and first responders.",
+  "sources": [
+   {
+    "source": "source:us-oh:osu-cpdre-csw"
+   },
+   {
+    "source": "source:us-oh:cpdre-education"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.cpdre.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-oh:osu-mindfulness-lab",
+  "kind": "research",
+  "name": "Mindfulness & Psychedelics Mental Health Lab (Ohio State)",
+  "notes": "Takes undergraduate volunteers (ideally for two years, with training provided) and full-time research assistants (email a résumé to MindfulnessLab@osumc.edu). Not taking new graduate students as of December 2026.",
+  "place": "place:us-oh",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:research-technician",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:data-scientist"
+  ],
+  "role": "Runs brain-imaging studies of psilocybin and mindfulness therapy, including a recruiting trial for PTSD.",
+  "sources": [
+   {
+    "source": "source:us-oh:osu-mindfulness-lab"
+   },
+   {
+    "source": "source:us-oh:ct-nct07104916"
+   }
+  ],
+  "type": "organization",
+  "url": "https://u.osu.edu/mindfulnesslab/join-the-lab/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-oh:osu-psilocybin-workshop",
+  "kind": "training_program",
+  "name": "Psilocybin-assisted Psychotherapy workshop (Ohio State, 3 days, in person)",
+  "notes": "For licensed behavioral health professionals and students in clinical training. Expected in 2027; no date or fee published yet.",
+  "place": "place:us-oh",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:trial-session-therapist",
+   "role:world:mental-health-counselor",
+   "role:world:clinical-social-worker",
+   "role:world:psychologist",
+   "role:world:integration-coach"
+  ],
+  "role": "A three-day skills workshop on preparing clients for psilocybin sessions, supporting them during the acute effects, and helping them integrate the experience.",
+  "sources": [
+   {
+    "source": "source:us-oh:cpdre-education"
+   },
+   {
+    "source": "source:us-oh:osu-cpdre-csw"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.cpdre.org/education"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-oh:osu-psts",
+  "kind": "network",
+  "name": "Psychedelic Studies Trainee Society (Ohio State)",
+  "notes": "The center invites students to join by form or at pstsosu@gmail.com, but Ohio State's student-organization registry listed the group as inactive when checked on December 8, 2026; ask before counting on it.",
+  "place": "place:us-oh",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:student-organizer",
+   "role:world:psychedelic-researcher",
+   "role:world:network-coordinator"
+  ],
+  "role": "A free, student-led group inside the center for undergraduates, graduate students, postdocs and medical trainees: journal clubs, workshops and mentoring.",
+  "sources": [
+   {
+    "source": "source:us-oh:cpdre-education"
+   },
+   {
+    "source": "source:us-oh:osu-psts-registry"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.cpdre.org/education"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-oh:peace-program",
+  "kind": "training_program",
+  "name": "P.E.A.C.E. Program: psychedelic crisis training for Ohio responders",
+  "notes": "Funded by the Ohio Department of Behavioral Health. The police course earns 3.25 credits from the Ohio Peace Officer Training Academy; the emergency medical course earns 4 continuing education hours.",
+  "place": "place:us-oh",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:harm-reduction-educator",
+   "role:world:event-harm-reduction-worker",
+   "role:world:overdose-response-trainer",
+   "role:world:peer-support-specialist",
+   "role:world:outreach-worker",
+   "role:world:harm-reduction-program-manager"
+  ],
+  "role": "State-funded training from Ohio State and MAPS on caring for people in a psychedelic crisis, with separate courses for behavioral health workers, police, and emergency medical staff.",
+  "sources": [
+   {
+    "source": "source:us-oh:cpdre-peace"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.cpdre.org/peace-program"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-oh:trial-compass-ptsd-oh",
+  "kind": "research",
+  "name": "Trial site: COMP360 psilocybin for PTSD (North Canton, Ohio)",
+  "notes": "Sponsored by COMPASS Pathways; started September 2026. The registry names the city but not the site.",
+  "place": "place:us-oh",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:clinical-research-associate",
+   "role:world:trial-session-therapist"
+  ],
+  "role": "One of 23 sites recruiting for a phase 2b/3 company trial of psilocybin for PTSD.",
+  "sources": [
+   {
+    "source": "source:us-oh:ct-nct07570654"
+   }
+  ],
+  "type": "organization",
+  "url": "https://clinicaltrials.gov/study/NCT07570654"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-oh:trial-osu-lung-cancer",
+  "kind": "research",
+  "name": "Trial: psilocybin for depression in lung cancer (Ohio State Comprehensive Cancer Center)",
+  "notes": "10 participants; open only to patients of Ohio State's cancer center.",
+  "place": "place:us-oh",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:clinical-research-nurse",
+   "role:world:trial-session-therapist"
+  ],
+  "role": "A recruiting proof-of-concept study of psilocybin for depression in people with non-small cell lung cancer, the first psychedelic trial in this group.",
+  "sources": [
+   {
+    "source": "source:us-oh:ct-nct07216404"
+   }
+  ],
+  "type": "organization",
+  "url": "https://clinicaltrials.gov/study/NCT07216404"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-oh:trial-osu-ptsd",
+  "kind": "research",
+  "name": "Trial: psilocybin with mindfulness-based therapy for PTSD (Ohio State, Columbus)",
+  "notes": "Recruiting since September 2026; 30 participants; runs to 2029. Shows where research coordinator, therapist and imaging roles exist in Columbus.",
+  "place": "place:us-oh",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:trial-session-therapist",
+   "role:world:psychedelic-neuroscientist"
+  ],
+  "role": "A recruiting phase 2 study of one psilocybin dose with either standard support or mindfulness-based cognitive therapy, measured with brain imaging.",
+  "sources": [
+   {
+    "source": "source:us-oh:ct-nct07104916"
+   }
+  ],
+  "type": "organization",
+  "url": "https://clinicaltrials.gov/study/NCT07104916"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-oh:uc-psychedelic-research-club",
+  "kind": "network",
+  "name": "Psychedelic Research Club (University of Cincinnati)",
+  "notes": "Meets Thursdays at 6 p.m. in Swift Hall 716; no public events listed when checked.",
+  "place": "place:us-oh",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:student-organizer",
+   "role:world:science-communicator"
+  ],
+  "role": "A student club holding open forums on psychedelic science, therapy and culture.",
+  "sources": [
+   {
+    "source": "source:us-oh:uc-prc"
+   }
+  ],
+  "type": "organization",
+  "url": "https://campuslink.uc.edu/organization/--groupme-com-join_group-92023139-qseo0e98"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-oh:uc-wohleb-lab",
+  "kind": "research",
+  "name": "Wohleb Lab, University of Cincinnati College of Medicine",
+  "notes": "Pharmacology and systems physiology lab; ask about research assistant and graduate positions.",
+  "place": "place:us-oh",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:pharmacologist",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:research-technician"
+  ],
+  "role": "Tests lab-made psilocybin compounds from Miami University in animal models of mental illness.",
+  "sources": [
+   {
+    "source": "source:us-oh:uc-wohleb"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.uc.edu/news/articles/2023/06/wvxu--researchers-look-to-variations-of-psychedelic-drugs-as-the-future-of-mental-health-treatment.html"
+ }
+]

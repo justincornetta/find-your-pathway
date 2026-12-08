@@ -1,5 +1,104 @@
 [
  {
+  "id": "source:us-oh:ccf-psilocybin-2024",
+  "kind": "agency_page",
+  "name": "Cleveland Clinic: expands psychedelic research and launches first psilocybin trial in Northeast Ohio (March 6, 2024)",
+  "place": "place:us-oh",
+  "publisher": "Cleveland Clinic",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://newsroom.clevelandclinic.org/2024/03/06/cleveland-clinic-expands-psychedelic-research-and-launches-first-psilocybin-trial-in-northeast-ohio"
+ },
+ {
+  "id": "source:us-oh:cpdre-education",
+  "kind": "agency_page",
+  "name": "CPDRE: education (certificate, psilocybin therapy workshop, trainee society)",
+  "place": "place:us-oh",
+  "publisher": "The Ohio State University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cpdre.org/education"
+ },
+ {
+  "id": "source:us-oh:cpdre-peace",
+  "kind": "agency_page",
+  "name": "CPDRE: P.E.A.C.E. Program (funded by the Ohio Department of Behavioral Health, with MAPS)",
+  "place": "place:us-oh",
+  "publisher": "The Ohio State University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cpdre.org/peace-program"
+ },
+ {
+  "id": "source:us-oh:ct-nct07104916",
+  "kind": "dataset",
+  "name": "ClinicalTrials.gov NCT07104916: psilocybin with mindfulness-based therapy for PTSD (Ohio State; recruiting)",
+  "place": "place:us-oh",
+  "publisher": "ClinicalTrials.gov",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://clinicaltrials.gov/study/NCT07104916"
+ },
+ {
+  "id": "source:us-oh:ct-nct07216404",
+  "kind": "dataset",
+  "name": "ClinicalTrials.gov NCT07216404: psilocybin for depression in non-small cell lung cancer (Ohio State; recruiting)",
+  "place": "place:us-oh",
+  "publisher": "ClinicalTrials.gov",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://clinicaltrials.gov/study/NCT07216404"
+ },
+ {
+  "id": "source:us-oh:ct-nct07570654",
+  "kind": "dataset",
+  "name": "ClinicalTrials.gov NCT07570654: COMP360 psilocybin for PTSD (multisite, incl. North Canton, Ohio; recruiting)",
+  "place": "place:us-oh",
+  "publisher": "ClinicalTrials.gov",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://clinicaltrials.gov/study/NCT07570654"
+ },
+ {
+  "id": "source:us-oh:cwru-psyy-4013c",
+  "kind": "agency_page",
+  "name": "Case Western Reserve School of Medicine (Cleveland Clinic Lerner): PSYY 4013C Introduction to Psychedelic Medicine elective",
+  "place": "place:us-oh",
+  "publisher": "Case Western Reserve University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://med-ed.case.edu/RegistrarCatalog/Home/CourseDetailsExtended/4013C?course_type=TYPE+B&mcat=Nonclinical&subject=PSYY"
+ },
+ {
+  "id": "source:us-oh:miami-jones-lab",
+  "kind": "agency_page",
+  "name": "Jones Lab, Miami University: members and projects (psilocybin and tryptamine biosynthesis)",
+  "place": "place:us-oh",
+  "publisher": "Miami University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.jajoneslab.com/members"
+ },
+ {
+  "id": "source:us-oh:miami-mcmurray",
+  "kind": "agency_page",
+  "name": "Miami University: psychology senior studies psilocybin-like compounds in the McMurray lab",
+  "place": "place:us-oh",
+  "publisher": "Miami University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://miamioh.edu/cas/news/2022/12/psychology-senior-explores-the-efficacy-of-psilocybin-for-depression-treatment.html"
+ },
+ {
   "id": "source:us-oh:oh-cdp-fees",
   "kind": "fee_schedule",
   "name": "LSC: Chemical Dependency Professionals Board agency fees (November 8, 2024)",
@@ -251,5 +350,71 @@
   "tier": "primary",
   "type": "source",
   "url": "https://codes.ohio.gov/ohio-revised-code/section-4723.431"
+ },
+ {
+  "id": "source:us-oh:osu-cips-course",
+  "kind": "fee_schedule",
+  "name": "Ohio State Professional and Continuing Education: Certificate in Interdisciplinary Psychedelic Studies ($250; enrolment to April 1, 2027)",
+  "place": "place:us-oh",
+  "publisher": "The Ohio State University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://reg-continuinged.osu.edu/search/publicCourseSearchDetails.do?courseId=1147014&courseTitle=cpdre-interdisciplinary-psychedelic-studies-cips&method=load"
+ },
+ {
+  "id": "source:us-oh:osu-cpdre-csw",
+  "kind": "agency_page",
+  "name": "Ohio State College of Social Work: Center for Psychedelic Drug Research and Education",
+  "place": "place:us-oh",
+  "publisher": "The Ohio State University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://csw.osu.edu/research-center/center-for-psychedelic-research-and-education/"
+ },
+ {
+  "id": "source:us-oh:osu-mindfulness-lab",
+  "kind": "agency_page",
+  "name": "Mindfulness & Psychedelics Mental Health Lab: join the lab",
+  "place": "place:us-oh",
+  "publisher": "The Ohio State University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://u.osu.edu/mindfulnesslab/join-the-lab/"
+ },
+ {
+  "id": "source:us-oh:osu-psts-registry",
+  "kind": "agency_page",
+  "name": "Ohio State student activities: Psychedelic Studies Trainee Society (listed inactive)",
+  "place": "place:us-oh",
+  "publisher": "The Ohio State University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://activities.osu.edu/involvement/student_organizations/find_a_student_org?c=Columbus&i=f6e885d7-3d1b-4866-ba0c-b8778f85284c&l=P&page=7"
+ },
+ {
+  "id": "source:us-oh:uc-prc",
+  "kind": "agency_page",
+  "name": "University of Cincinnati: Psychedelic Research Club (student organization)",
+  "place": "place:us-oh",
+  "publisher": "University of Cincinnati",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://campuslink.uc.edu/organization/--groupme-com-join_group-92023139-qseo0e98"
+ },
+ {
+  "id": "source:us-oh:uc-wohleb",
+  "kind": "agency_page",
+  "name": "University of Cincinnati: researchers test lab-made psilocybin compounds with Miami University (June 6, 2023)",
+  "place": "place:us-oh",
+  "publisher": "University of Cincinnati",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.uc.edu/news/articles/2023/06/wvxu--researchers-look-to-variations-of-psychedelic-drugs-as-the-future-of-mental-health-treatment.html"
  }
 ]
