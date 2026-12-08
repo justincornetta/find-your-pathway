@@ -127,16 +127,34 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "A research-focused master's degree.",
+  "id": "term:gb:mres",
+  "name": "MRes",
+  "place": "place:gb",
+  "refs": [
+   "organization:gb:imperial-cippres"
+  ],
+  "sources": [
+   {
+    "source": "source:gb:imperial-cippres"
+   }
+  ],
+  "stands": "Master of Research",
+  "type": "term",
+  "url": "https://www.imperial.ac.uk"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "The UK's public health service.",
   "id": "term:gb:nhs",
   "name": "NHS",
   "place": "place:gb",
   "refs": [
-   "credential:gb:bacp-registered"
+   "organization:gb:kcl-psychoactive-trials"
   ],
   "sources": [
    {
-    "source": "source:gb:bacp-registered"
+    "source": "source:gb:kcl-ptg"
    }
   ],
   "stands": "National Health Service",
@@ -163,6 +181,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "A shorter graduate qualification.",
+  "id": "term:gb:pgcert",
+  "name": "PGCert",
+  "place": "place:gb",
+  "refs": [
+   "organization:gb:exeter-epic"
+  ],
+  "sources": [
+   {
+    "source": "source:gb:exeter-epic"
+   }
+  ],
+  "stands": "Postgraduate Certificate",
+  "type": "term",
+  "url": "https://www.exeter.ac.uk"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "England, Scotland, Wales and Northern Ireland.",
   "id": "term:gb:uk",
   "name": "UK",
@@ -178,5 +214,23 @@
   "stands": "United Kingdom",
   "type": "term",
   "url": "https://www.gov.uk"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Imperial's paid summer research placements.",
+  "id": "term:gb:urop",
+  "name": "UROP",
+  "place": "place:gb",
+  "refs": [
+   "organization:gb:imperial-cippres"
+  ],
+  "sources": [
+   {
+    "source": "source:gb:imperial-cippres"
+   }
+  ],
+  "stands": "Undergraduate Research Opportunities Programme",
+  "type": "term",
+  "url": "https://www.imperial.ac.uk"
  }
 ]

@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:cr:apcr",
+  "kind": "agency_page",
+  "name": "Asociación Psicodélica de Costa Rica",
+  "place": "place:cr",
+  "publisher": "Asociación Psicodélica de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.asociacionpsicodelicacr.org/"
+ },
+ {
   "id": "source:cr:cmc-colegiatura",
   "kind": "fee_schedule",
   "name": "Colegio de Médicos y Cirujanos: monthly dues (₡21,035)",
@@ -142,5 +153,27 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.tni.org/es/publicacion/reforma-de-la-ley-de-drogas-en-costa-rica-guia-basica"
+ },
+ {
+  "id": "source:cr:ucr-c5990",
+  "kind": "dataset",
+  "name": "Universidad de Costa Rica SIGPRO: project C5990, psychoactive fungi from biology to mental health (2025-2026)",
+  "place": "place:cr",
+  "publisher": "Universidad de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://vinv.ucr.ac.cr/sigpro/web/projects/C5990"
+ },
+ {
+  "id": "source:cr:ucr-symposium-2026",
+  "kind": "agency_page",
+  "name": "Universidad de Costa Rica: psychoactive fungi symposium and open lecture on psychedelics and mental health (Nov 6, 2026)",
+  "place": "place:cr",
+  "publisher": "Universidad de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ucr.ac.cr/actividades/2026/11/03/hongos-psicoactivos-proyecto-c5990-y-conferencia-abierta-psicodelicos-y-salud-mental-evidencia-cientifica-y-potencial-terapeutico.html"
  }
 ]

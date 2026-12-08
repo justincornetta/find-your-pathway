@@ -106,5 +106,23 @@
   "stands": "Instituto sobre Alcoholismo y Farmacodependencia",
   "type": "term",
   "url": "https://www.iafa.go.cr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Costa Rica's largest public university.",
+  "id": "term:cr:ucr",
+  "name": "UCR",
+  "place": "place:cr",
+  "refs": [
+   "organization:cr:ucr-psilocybe-project"
+  ],
+  "sources": [
+   {
+    "source": "source:cr:ucr-c5990"
+   }
+  ],
+  "stands": "Universidad de Costa Rica",
+  "type": "term",
+  "url": "https://www.ucr.ac.cr"
  }
 ]
