@@ -1,6 +1,24 @@
 [
  {
   "checked": "2026-12-04",
+  "definition": "Sweden's first randomized psilocybin trial for depression.",
+  "id": "term:se:psipet",
+  "name": "PSIPET",
+  "place": "place:se",
+  "refs": [
+   "organization:se:karolinska-psychedelics"
+  ],
+  "sources": [
+   {
+    "source": "source:se:ki-psychedelics-2024"
+   }
+  ],
+  "stands": "PSIPET",
+  "type": "term",
+  "url": "https://news.ki.se"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Supervised year required before a psychologist licence.",
   "id": "term:se:ptp",
   "name": "PTP",

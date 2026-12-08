@@ -1,6 +1,24 @@
 [
  {
   "checked": "2026-12-04",
+  "definition": "Sant Joan de Déu's psychedelic research program.",
+  "id": "term:es:anima",
+  "name": "ANIMA",
+  "place": "place:es",
+  "refs": [
+   "organization:es:sjd-anima"
+  ],
+  "sources": [
+   {
+    "source": "source:es:irsjd-anima"
+   }
+  ],
+  "stands": "Advanced New Interventions for the Mind and Awareness",
+  "type": "term",
+  "url": "https://www.irsjd.org"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Regional college of psychologists.",
   "id": "term:es:cop",
   "name": "COP",
@@ -34,6 +52,24 @@
   "stands": "Enfermero interno residente",
   "type": "term",
   "url": "https://www.sanidad.gob.es"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A Barcelona-based nonprofit.",
+  "id": "term:es:iceers",
+  "name": "ICEERS",
+  "place": "place:es",
+  "refs": [
+   "organization:es:iceers"
+  ],
+  "sources": [
+   {
+    "source": "source:es:iceers-research"
+   }
+  ],
+  "stands": "International Center for Ethnobotanical Education, Research and Service",
+  "type": "term",
+  "url": "https://www.iceers.org"
  },
  {
   "checked": "2026-12-04",

@@ -1,0 +1,30 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:ie:trinity-psychedelic-research",
+  "kind": "research",
+  "name": "Trinity College Dublin and Tallaght University Hospital Psychedelic Research Group",
+  "notes": "Aims to bring psychedelic medicine into the Irish public health system; work spans neuroscience, public health, health economics and harm reduction.",
+  "place": "place:ie",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:trial-session-therapist",
+   "role:world:clinical-research-coordinator",
+   "role:world:event-harm-reduction-worker",
+   "role:world:public-health-researcher",
+   "role:world:psychiatrist"
+  ],
+  "role": "Runs publicly funded psilocybin research, including a trial for cocaine use disorder, immune and epigenetic studies, industry depression trials, and research on peer-led support at Irish music events.",
+  "sources": [
+   {
+    "source": "source:ie:tcd-ttprg"
+   },
+   {
+    "source": "source:ie:tcd-ttprg-clinical"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.tcd.ie/medicine/psychiatry/research/psychedelic-research-group/"
+ }
+]

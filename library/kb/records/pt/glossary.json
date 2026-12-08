@@ -16,5 +16,23 @@
   "stands": "Ordem dos Psicólogos Portugueses (Order of Portuguese Psychologists)",
   "type": "term",
   "url": "https://www.ordemdospsicologos.pt"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "An EU-funded psilocybin therapy trial in palliative care.",
+  "id": "term:pt:psypal",
+  "name": "PsyPal",
+  "place": "place:pt",
+  "refs": [
+   "organization:pt:champalimaud-neuropsychiatry"
+  ],
+  "sources": [
+   {
+    "source": "source:pt:champalimaud-psypal"
+   }
+  ],
+  "stands": "PsyPal",
+  "type": "term",
+  "url": "https://www.fchampalimaud.org"
  }
 ]

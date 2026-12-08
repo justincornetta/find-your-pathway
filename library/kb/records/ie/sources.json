@@ -130,5 +130,27 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.irishstatutebook.ie/eli/2006/si/55/made/en/print"
+ },
+ {
+  "id": "source:ie:tcd-ttprg",
+  "kind": "agency_page",
+  "name": "Trinity College Dublin and Tallaght University Hospital Psychedelic Research Group",
+  "place": "place:ie",
+  "publisher": "Trinity College Dublin",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.tcd.ie/medicine/psychiatry/research/psychedelic-research-group/"
+ },
+ {
+  "id": "source:ie:tcd-ttprg-clinical",
+  "kind": "agency_page",
+  "name": "Trinity Psychedelic Research Group: clinical projects (POSITRON, EMBRACE)",
+  "place": "place:ie",
+  "publisher": "Trinity College Dublin",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.tcd.ie/medicine/psychiatry/research/psychedelic-research-group/clinical-projects/"
  }
 ]

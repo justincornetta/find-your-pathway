@@ -1,0 +1,25 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:at:apsta",
+  "kind": "professional_association",
+  "name": "Association for Psychedelic Science and Therapy Austria",
+  "notes": "Based in Vienna; includes University of Vienna faculty.",
+  "place": "place:at",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:psychologist",
+   "role:world:psychiatrist",
+   "role:world:psychedelic-researcher"
+  ],
+  "role": "Austria's professional network for doctors, psychotherapists and psychologists working in psychedelic research and therapy, setting ethical guidelines and running education.",
+  "sources": [
+   {
+    "source": "source:at:apsta"
+   }
+  ],
+  "type": "organization",
+  "url": "https://apsta.at/en/"
+ }
+]
