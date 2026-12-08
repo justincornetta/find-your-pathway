@@ -1,0 +1,28 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:it:chieti-psilocybin-trials",
+  "kind": "research",
+  "name": "University of Chieti-Pescara psilocybin trials",
+  "notes": "Recruiting since January 2026; sponsored by the University G. d'Annunzio of Chieti-Pescara with national health ministry funding.",
+  "place": "place:it",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:psychiatrist",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:clinical-research-coordinator"
+  ],
+  "role": "Italy's academic psilocybin trials: one compares psilocybin with personalized brain stimulation for treatment-resistant depression across Chieti, Foggia and Colleferro; another tests trazodone before psilocybin.",
+  "sources": [
+   {
+    "source": "source:it:ctis-psilo-modulation"
+   },
+   {
+    "source": "source:it:psyaccess-psilocybin-eu"
+   }
+  ],
+  "type": "organization",
+  "url": "https://ctis.eu/trial/2024-519844-34-03"
+ }
+]

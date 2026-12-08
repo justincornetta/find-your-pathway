@@ -1,0 +1,25 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:gr:greek-psilocin-trial-sites",
+  "kind": "research",
+  "name": "Greek university hospital sites in a phase 3 psilocin-analog depression trial",
+  "notes": "University hospital psychiatry departments are the contact for coordinator and research roles.",
+  "place": "place:gr",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:psychiatrist",
+   "role:world:trial-session-therapist",
+   "role:world:clinical-research-associate"
+  ],
+  "role": "Eginitio and Attikon hospitals in Athens and Papageorgiou hospital in Thessaloniki are recruiting sites in an industry phase 3 trial of a psilocin analog for major depression.",
+  "sources": [
+   {
+    "source": "source:gr:psyaccess-psilocybin-gr"
+   }
+  ],
+  "type": "organization",
+  "url": "https://psyaccess.health/trials/participate/psilocybin/"
+ }
+]

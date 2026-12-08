@@ -11,6 +11,17 @@
   "url": "https://www.oaslazio.it/avvisi/contributo-annuale-per-il-2026/"
  },
  {
+  "id": "source:it:ctis-psilo-modulation",
+  "kind": "dataset",
+  "name": "CTIS.eu: PSILO-MODULATION psilocybin versus personalized neuromodulation trial (EU CT 2024-519844-34-03)",
+  "place": "place:it",
+  "publisher": "CTIS.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://ctis.eu/trial/2024-519844-34-03"
+ },
+ {
   "id": "source:it:dpr-309",
   "kind": "statute",
   "name": "DPR 309/1990, consolidated drug law (updated Oct 16, 2026)",
@@ -130,5 +141,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://ordinepsicologilazio.it/quota"
+ },
+ {
+  "id": "source:it:psyaccess-psilocybin-eu",
+  "kind": "dataset",
+  "name": "PsyAccess: recruiting psilocybin trials in Europe (Nov 2026), incl. Chieti trazodone study",
+  "place": "place:it",
+  "publisher": "PsyAccess",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://psyaccess.health/trials/participate/psilocybin/"
  }
 ]
