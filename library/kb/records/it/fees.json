@@ -1,5 +1,24 @@
 [
  {
+  "amount": 16,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:it:psicoterapeuta",
+  "id": "fee:it:annotation-stamp",
+  "name": "Revenue stamp on the annotation request",
+  "notes": "Tuscany's order; Lazio takes the request online and charges no extra dues for the annotation.",
+  "per": "once",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:opt-annotazione"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
   "amount": 163,
   "audience": "everyone",
   "checked": "2026-12-07",

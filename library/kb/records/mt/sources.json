@@ -32,5 +32,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://family.gov.mt/frequently-asked-questions-mppb/"
+ },
+ {
+  "id": "source:mt:therapyroute-mt",
+  "kind": "agency_page",
+  "name": "TherapyRoute: mental health licensing in Malta, citing servizz.gov.mt (30-euro warrant application; reviewed July 2026)",
+  "place": "place:mt",
+  "publisher": "TherapyRoute",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.therapyroute.com/article/mental-health-licensing-regulation-in-malta-2025-guide-by-therapyroute"
  }
 ]

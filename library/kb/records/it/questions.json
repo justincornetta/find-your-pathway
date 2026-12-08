@@ -83,23 +83,5 @@
   ],
   "status": "open",
   "type": "question"
- },
- {
-  "about": [
-   "credential:it:psicoterapeuta"
-  ],
-  "askOf": "issuer:it:ordine-psicologi",
-  "checked": "2026-12-07",
-  "id": "question:it:psicoterapeuta-fees",
-  "name": "What does the Psychotherapist (annotation on the psychologists' or physicians' register) cost to apply for and renew?",
-  "notes": "Each order sets its own form and any fee for the annotation; Lazio's was not published.",
-  "place": "place:it",
-  "sources": [
-   {
-    "source": "source:it:fuoriseduta-albo"
-   }
-  ],
-  "status": "open",
-  "type": "question"
  }
 ]

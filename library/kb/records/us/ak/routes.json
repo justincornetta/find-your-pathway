@@ -46,6 +46,10 @@
  {
   "checked": "2026-12-04",
   "credential": "credential:us-ak:cdc-ii",
+  "fees": [
+   "fee:us-ak:cdc-ii-initial",
+   "fee:us-ak:cdc-ii-recert"
+  ],
   "id": "route:us-ak:cdc-ii",
   "kind": "original",
   "name": "Chemical Dependency Counselor II (CDC II)",

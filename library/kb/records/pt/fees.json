@@ -57,6 +57,44 @@
   "type": "fee"
  },
  {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:pt:assistente-social",
+  "id": "fee:pt:oas-dues",
+  "name": "Annual dues",
+  "notes": "10 percent off by direct debit; half for the first year after graduation; waived for unemployed members.",
+  "per": "year",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:oas-quotas-2025"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:pt:assistente-social",
+  "id": "fee:pt:oas-registration",
+  "name": "Registration and enrolment",
+  "notes": "25 percent refunded if refused.",
+  "per": "once",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:oas-quotas-2025"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
   "amount": 148.08,
   "audience": "everyone",
   "checked": "2026-12-07",

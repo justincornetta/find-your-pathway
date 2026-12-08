@@ -56,6 +56,44 @@
   "type": "fee"
  },
  {
+  "amount": 210,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:cdc-ii",
+  "id": "fee:us-ak:cdc-ii-initial",
+  "name": "Initial certification",
+  "notes": "From the Commission's certification matrix as summarized in September 2026; the Commission's own fee schedule page was unavailable.",
+  "per": "once",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:ak-acbhc-matrix-summary"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 195,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ak:cdc-ii",
+  "id": "fee:us-ak:cdc-ii-recert",
+  "name": "Recertification every two years",
+  "notes": "With 40 hours of continuing education.",
+  "per": "period",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:ak-acbhc-matrix-summary"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 325,
   "audience": "everyone",
   "checked": "2026-12-04",

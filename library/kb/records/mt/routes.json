@@ -2,6 +2,9 @@
  {
   "checked": "2026-12-07",
   "credential": "credential:mt:psychologist",
+  "fees": [
+   "fee:mt:warrant-application"
+  ],
   "id": "route:mt:psychologist",
   "kind": "original",
   "name": "Warranted psychologist",

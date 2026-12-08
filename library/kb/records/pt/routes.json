@@ -2,6 +2,10 @@
  {
   "checked": "2026-12-07",
   "credential": "credential:pt:assistente-social",
+  "fees": [
+   "fee:pt:oas-registration",
+   "fee:pt:oas-dues"
+  ],
   "id": "route:pt:assistente-social",
   "kind": "original",
   "name": "Social worker (member of the Order of Social Workers)",

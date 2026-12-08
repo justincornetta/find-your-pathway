@@ -56,6 +56,25 @@
   "type": "fee"
  },
  {
+  "amount": 240.68,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:es:psiquiatra",
+  "id": "fee:es:md-dues",
+  "name": "Madrid college dues, more than eight years since graduation",
+  "notes": "Billed quarterly at 60.17 euros (college plus national council); 55.15, 27.08 or 20.94 a quarter for more recent graduates. A voluntary 25-euro quarterly foundation fee is separate.",
+  "per": "year",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:icomem-tipo-cuota"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 218.28,
   "audience": "everyone",
   "checked": "2026-12-07",

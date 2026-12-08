@@ -18,24 +18,6 @@
  },
  {
   "about": [
-   "credential:au:authorised-prescriber"
-  ],
-  "askOf": "issuer:au:tga",
-  "checked": "2026-12-07",
-  "id": "question:au:authorised-prescriber-fees",
-  "name": "What does the TGA Authorised Prescriber of psilocybine or MDMA cost to apply for and renew?",
-  "notes": "No TGA application fee was found; ethics committee review fees vary by committee.",
-  "place": "place:au",
-  "sources": [
-   {
-    "source": "source:au:tga-ap-guidance"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
    "issuer:au:pacfa"
   ],
   "checked": "2026-12-07",

@@ -137,24 +137,6 @@
  },
  {
   "about": [
-   "credential:mt:psychologist"
-  ],
-  "askOf": "issuer:mt:mppb",
-  "checked": "2026-12-07",
-  "id": "question:mt:psychologist-fees",
-  "name": "What does the Warranted psychologist cost to apply for and renew?",
-  "notes": "The board's warrant fee was not found on the pages read.",
-  "place": "place:mt",
-  "sources": [
-   {
-    "source": "source:mt:mppb-faq"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
    "issuer:mt:mppb"
   ],
   "checked": "2026-12-07",

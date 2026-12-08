@@ -83,23 +83,5 @@
   ],
   "status": "open",
   "type": "question"
- },
- {
-  "about": [
-   "credential:es:psiquiatra"
-  ],
-  "askOf": "issuer:es:medicos",
-  "checked": "2026-12-07",
-  "id": "question:es:psiquiatra-fees",
-  "name": "What does the Physician specialist in psychiatry with college membership cost to apply for and renew?",
-  "notes": "The Madrid college publishes its dues as a downloadable table that was not readable; a voluntary 25-euro quarterly foundation fee is separate.",
-  "place": "place:es",
-  "sources": [
-   {
-    "source": "source:es:icomem-cuotas"
-   }
-  ],
-  "status": "open",
-  "type": "question"
  }
 ]

@@ -55,5 +55,24 @@
   ],
   "stage": "initial_license",
   "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:fr:psychologue",
+  "id": "fee:fr:rpps-registration",
+  "name": "Registration of the title with the regional health agency (RPPS)",
+  "notes": "Free under article 44 of Law 85-772 of July 25, 1985; done online through eRPPS.",
+  "per": "once",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:medicazen-psy"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
  }
 ]

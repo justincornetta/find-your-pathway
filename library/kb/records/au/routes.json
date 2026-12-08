@@ -26,6 +26,9 @@
  {
   "checked": "2026-12-07",
   "credential": "credential:au:authorised-prescriber",
+  "fees": [
+   "fee:au:ap-application"
+  ],
   "id": "route:au:authorised-prescriber",
   "kind": "original",
   "name": "TGA Authorised Prescriber of psilocybine or MDMA",

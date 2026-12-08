@@ -102,26 +102,5 @@
   ],
   "status": "open",
   "type": "question"
- },
- {
-  "about": [
-   "credential:fr:psychologue"
-  ],
-  "askOf": "issuer:fr:ars",
-  "checked": "2026-12-07",
-  "id": "question:fr:psychologue-fees",
-  "name": "What does the Psychologist (titre de psychologue, RPPS) cost to apply for and renew?",
-  "notes": "The agencies' pages describe registration without mentioning a fee; the psychotherapist registration is stated to be free.",
-  "place": "place:fr",
-  "sources": [
-   {
-    "source": "source:fr:ars-na-psy"
-   },
-   {
-    "source": "source:fr:ars-paca-rpps"
-   }
-  ],
-  "status": "open",
-  "type": "question"
  }
 ]

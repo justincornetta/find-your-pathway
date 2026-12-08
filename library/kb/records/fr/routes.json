@@ -106,6 +106,9 @@
  {
   "checked": "2026-12-07",
   "credential": "credential:fr:psychologue",
+  "fees": [
+   "fee:fr:rpps-registration"
+  ],
   "id": "route:fr:psychologue",
   "kind": "original",
   "name": "Psychologist (titre de psychologue, RPPS)",

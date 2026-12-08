@@ -18,24 +18,6 @@
  },
  {
   "about": [
-   "credential:pt:assistente-social"
-  ],
-  "askOf": "issuer:pt:oas",
-  "checked": "2026-12-07",
-  "id": "question:pt:assistente-social-fees",
-  "name": "What does the Social worker (member of the Order of Social Workers) cost to apply for and renew?",
-  "notes": "The order's fee regulation was not found on its site.",
-  "place": "place:pt",
-  "sources": [
-   {
-    "source": "source:pt:oas"
-   }
-  ],
-  "status": "open",
-  "type": "question"
- },
- {
-  "about": [
    "issuer:pt:opp"
   ],
   "checked": "2026-12-07",

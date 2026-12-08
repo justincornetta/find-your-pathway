@@ -19,6 +19,28 @@
   "type": "fee"
  },
  {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "AUD",
+  "for": "credential:au:authorised-prescriber",
+  "id": "fee:au:ap-application",
+  "name": "TGA Authorised Prescriber application",
+  "notes": "The TGA charges no fee; ethics committee review fees vary by committee.",
+  "per": "once",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:tga-ap-guidance"
+   },
+   {
+    "source": "source:au:tga-cris-2026"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
   "amount": 1661,
   "audience": "everyone",
   "checked": "2026-12-07",

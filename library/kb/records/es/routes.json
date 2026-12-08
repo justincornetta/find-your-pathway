@@ -91,6 +91,9 @@
  {
   "checked": "2026-12-07",
   "credential": "credential:es:psiquiatra",
+  "fees": [
+   "fee:es:md-dues"
+  ],
   "id": "route:es:psiquiatra",
   "kind": "original",
   "name": "Physician specialist in psychiatry with college membership",

@@ -77,6 +77,17 @@
   "url": "https://www.icomem.es/seccion/acceso-profesion-medica-y-ejercicio/cuotas-colegiacion"
  },
  {
+  "id": "source:es:icomem-tipo-cuota",
+  "kind": "fee_schedule",
+  "name": "ICOMEM: quarterly membership dues by years since graduation (from Q2 2025)",
+  "place": "place:es",
+  "publisher": "Ilustre Colegio Oficial de Médicos de Madrid",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.icomem.es/seccion/Recuperacion-de-impagos/tipo-cuota"
+ },
+ {
   "id": "source:es:lo-4-2015",
   "kind": "statute",
   "name": "Organic Law 4/2015 on public safety, arts. 36.16 and 39 (consolidated)",
