@@ -1,0 +1,46 @@
+[
+ {
+  "id": "source:ee:epl-clinical",
+  "kind": "agency_page",
+  "name": "Estonian Psychologists' Association: clinical psychology professional qualifications 2026",
+  "place": "place:ee",
+  "publisher": "Eesti Psühholoogide Liit",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.epl.org.ee/wb/pages/kutsete-andmine/kliinilise-psuehholoogia-kutsed.php"
+ },
+ {
+  "id": "source:ee:epl-kord",
+  "kind": "standard_doc",
+  "name": "Procedure for awarding clinical psychology qualifications (certificates valid seven years; fee set by the awarding body)",
+  "place": "place:ee",
+  "publisher": "Tervishoiu Kutsenõukogu",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.kutseregister.ee/ctrl/et/KAO_Fail/downloadFile/10742096"
+ },
+ {
+  "id": "source:ee:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:ee",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:ee:terviseamet-reg",
+  "kind": "fee_schedule",
+  "name": "Health Board: registration of health care professionals (state fee 15 euros for Estonian-trained)",
+  "place": "place:ee",
+  "publisher": "Terviseamet",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.terviseamet.ee/tervishoiukorraldus/tervishoiutootajale/tervishoiutootajate-registreerimine"
+ }
+]

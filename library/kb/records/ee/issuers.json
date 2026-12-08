@@ -1,0 +1,31 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:ee:epl",
+  "kind": "certifying_body",
+  "name": "Estonian Psychologists' Association (awarding body for clinical psychologist qualifications)",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:ee:epl-clinical"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.epl.org.ee"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:ee:terviseamet",
+  "kind": "agency",
+  "name": "Health Board (Terviseamet)",
+  "notes": "Registers physicians, nurses, midwives and pharmacists.",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:ee:terviseamet-reg"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.terviseamet.ee"
+ }
+]

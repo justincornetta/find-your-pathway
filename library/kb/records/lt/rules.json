@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Health Ministry order No. 5 (List I, point 65); Criminal Code art. 259",
+  "id": "rule:lt:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:lt",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:lt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal and a criminal misdemeanour to possess. List I names Psilocybe fruiting bodies, mycelium and spores, so mushrooms, truffles and grow kits are all covered. Possession is punished by community service, a fine, restriction of liberty or arrest; undeclared border crossing is smuggling.",
+  "type": "rule"
+ }
+]

@@ -1,0 +1,75 @@
+[
+ {
+  "amount": 15,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:ee:physician",
+  "id": "fee:ee:md-reg",
+  "name": "Registration (Estonian-trained)",
+  "notes": "260 euros for foreign-trained applicants.",
+  "per": "once",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:ee:terviseamet-reg"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 15,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:ee:physician",
+  "id": "fee:ee:md-specialty",
+  "name": "Specialty registration",
+  "per": "once",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:ee:terviseamet-reg"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 15,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:ee:pharmacist",
+  "id": "fee:ee:pharm-reg",
+  "name": "Registration (Estonian-trained)",
+  "per": "once",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:ee:terviseamet-reg"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 15,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:ee:nurse",
+  "id": "fee:ee:rn-reg",
+  "name": "Registration (Estonian-trained)",
+  "per": "once",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:ee:terviseamet-reg"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Narcotic Drugs and Psychotropic Substances Act, ss. 3 and 15-1; Regulation 73, List I",
+  "id": "rule:ee:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:ee",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:ee:magic-mushrooms-eu"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal, with small-amount possession treated as a misdemeanour. List I names psilocybin and psilocin including mushrooms containing them, and growing them is banned. Possessing a small amount is punished by a fine of up to 300 fine units or detention; larger amounts are crimes.",
+  "type": "rule"
+ }
+]

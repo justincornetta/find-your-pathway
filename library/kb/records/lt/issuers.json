@@ -1,0 +1,16 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:lt:lps",
+  "kind": "certifying_body",
+  "name": "Lithuanian Psychological Association (licensing body)",
+  "place": "place:lt",
+  "sources": [
+   {
+    "source": "source:lt:psych-law"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.lps.lt"
+ }
+]

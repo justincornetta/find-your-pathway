@@ -1,0 +1,95 @@
+[
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:lv:physician",
+  "id": "fee:lv:md-reg",
+  "name": "Initial registration",
+  "notes": "Free; valid five years.",
+  "per": "once",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:latvija-reg"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 10,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:lv:psychologist",
+  "id": "fee:lv:psy-cert",
+  "name": "Certificate issue per field (state fee)",
+  "notes": "Also charged at recertification every seven years.",
+  "per": "once",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:ikvd-cert"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:lv:psychologist",
+  "id": "fee:lv:psy-exam",
+  "name": "Certification exam",
+  "per": "attempt",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:ikvd-cert"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 10,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:lv:psychologist",
+  "id": "fee:lv:psy-reg",
+  "name": "Register entry (state fee)",
+  "per": "once",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:ikvd-psych-reg"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:lv:nurse",
+  "id": "fee:lv:rn-reg",
+  "name": "Initial registration",
+  "notes": "Free.",
+  "per": "once",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:latvija-reg"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

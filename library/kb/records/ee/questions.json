@@ -1,0 +1,125 @@
+[
+ {
+  "about": [
+   "issuer:ee:terviseamet"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ee:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Estonia?",
+  "notes": "None found.",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:ee:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ee:clinical-psychologist"
+  ],
+  "askOf": "issuer:ee:epl",
+  "checked": "2026-12-07",
+  "id": "question:ee:clinical-psychologist-fees",
+  "name": "What does the Clinical psychologist, level 7 (professional qualification) cost to apply for and renew?",
+  "notes": "The awarding body sets the fee, approved by the health professions council; the amount was not published on the pages read.",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:ee:epl-clinical"
+   },
+   {
+    "source": "source:ee:epl-kord"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ee:terviseamet"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ee:counselor-credential",
+  "name": "Is there a licence for counsellors in Estonia?",
+  "notes": "Not regulated; psychotherapist qualifications are professional certificates.",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:ee:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ee:terviseamet"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ee:mft-credential",
+  "name": "Is there a licence for family therapists in Estonia?",
+  "notes": "None.",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:ee:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ee:terviseamet"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ee:pa-credential",
+  "name": "Does Estonia have physician assistants?",
+  "notes": "No.",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:ee:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ee:terviseamet"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ee:peer-credential",
+  "name": "Is there a credential for peer workers in Estonia?",
+  "notes": "None found.",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:ee:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ee:terviseamet"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ee:social-work-credential",
+  "name": "Is there a licence for social workers in Estonia?",
+  "notes": "Professional qualifications exist but no health-board licence.",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:ee:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

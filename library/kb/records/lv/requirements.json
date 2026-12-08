@@ -1,0 +1,30 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:lv:psych-cert-exam",
+  "kind": "exam",
+  "name": "Supervised practice and certification exam",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:ikvd-cert"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:lv:psych-masters",
+  "kind": "degree",
+  "name": "Master's in psychology",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:ikvd-psych-reg"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

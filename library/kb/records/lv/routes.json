@@ -1,0 +1,93 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:lv:nurse",
+  "fees": [
+   "fee:lv:rn-reg"
+  ],
+  "id": "route:lv:nurse",
+  "kind": "original",
+  "name": "Registered nurse (mental health)",
+  "place": "place:lv",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:lv:vi-reg"
+   },
+   {
+    "source": "source:lv:latvija-reg"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:lv:physician",
+  "fees": [
+   "fee:lv:md-reg"
+  ],
+  "id": "route:lv:physician",
+  "kind": "original",
+  "name": "Registered physician, specialist in psychiatry",
+  "place": "place:lv",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:lv:vi-reg"
+   },
+   {
+    "source": "source:lv:latvija-reg"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:lv:psychologist",
+  "fees": [
+   "fee:lv:psy-reg",
+   "fee:lv:psy-exam",
+   "fee:lv:psy-cert"
+  ],
+  "id": "route:lv:psychologist",
+  "kind": "original",
+  "name": "Registered and certified psychologist",
+  "place": "place:lv",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:lv:ikvd-psych-reg"
+   },
+   {
+    "source": "source:lv:ikvd-cert"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:lv:psych-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:lv:psych-cert-exam"
+   }
+  ],
+  "type": "route"
+ }
+]

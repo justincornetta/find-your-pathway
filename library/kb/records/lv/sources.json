@@ -1,0 +1,57 @@
+[
+ {
+  "id": "source:lv:ikvd-cert",
+  "kind": "fee_schedule",
+  "name": "State Service for Education Quality: psychologist certification (exam 200 euros; certificate 10 euros; valid seven years)",
+  "place": "place:lv",
+  "publisher": "Izglītības kvalitātes valsts dienests",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ikvd.gov.lv/lv/psihologu-sertifikacija-un-resertifikacija"
+ },
+ {
+  "id": "source:lv:ikvd-psych-reg",
+  "kind": "fee_schedule",
+  "name": "State Service for Education Quality: psychologist registration (state fee 10 euros)",
+  "place": "place:lv",
+  "publisher": "Izglītības kvalitātes valsts dienests",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ikvd.gov.lv/lv/pakalpojumi/psihologa-registracija"
+ },
+ {
+  "id": "source:lv:latvija-reg",
+  "kind": "agency_page",
+  "name": "State services portal: initial registration of medical practitioners (free; five years)",
+  "place": "place:lv",
+  "publisher": "Veselības inspekcija",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://latvija.gov.lv/Services/11003?lang=en"
+ },
+ {
+  "id": "source:lv:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:lv",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:lv:vi-reg",
+  "kind": "agency_page",
+  "name": "Health Inspectorate: registration of medical practitioners (free; automatic for Latvian graduates)",
+  "place": "place:lv",
+  "publisher": "Veselības inspekcija",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.vi.gov.lv/lv/arstniecibas-personu-un-arstniecibas-atbalsta-personu-registracija"
+ }
+]
