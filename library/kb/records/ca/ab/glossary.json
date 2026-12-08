@@ -145,6 +145,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "A University of Calgary lab.",
+  "id": "term:ca-ab:pact",
+  "name": "PaCT",
+  "place": "place:ca-ab",
+  "refs": [
+   "organization:ca-ab:ucalgary-psychedelic-research"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ucalgary-pact"
+   }
+  ],
+  "stands": "Psychedelics and Cannabinoid Therapeutics",
+  "type": "term",
+  "url": "https://www.pactlab.ca/"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "A psychiatric disorder that can follow trauma.",
   "id": "term:ca-ab:ptsd",
   "name": "PTSD",
@@ -196,5 +214,23 @@
   "stands": "Registered Social Worker",
   "type": "term",
   "url": "https://acsw.ab.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A public research university in Vancouver.",
+  "id": "term:ca-ab:ubc",
+  "name": "UBC",
+  "place": "place:ca-ab",
+  "refs": [
+   "organization:ca-ab:ucalgary-psychedelic-research"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ucalgary-pact"
+   }
+  ],
+  "stands": "University of British Columbia",
+  "type": "term",
+  "url": "https://www.ubc.ca"
  }
 ]

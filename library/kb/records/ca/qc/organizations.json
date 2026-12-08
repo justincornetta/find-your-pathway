@@ -1,0 +1,48 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:ca-qc:mcgill-gobbi-lab",
+  "kind": "research",
+  "name": "McGill Neurobiological Psychiatry Unit (Gobbi lab)",
+  "notes": "Trains MSc and PhD students in McGill psychiatry and postdocs in pharmacology and toxicology.",
+  "place": "place:ca-qc",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-neuroscientist",
+   "role:world:pharmacologist",
+   "role:world:research-technician",
+   "role:world:clinical-research-associate"
+  ],
+  "role": "A lab studying how LSD, psilocybin, DMT and 5-MeO-DMT act on brain circuits, with projects on depression, pain, addiction and psilocybin in healthy volunteers.",
+  "sources": [
+   {
+    "source": "source:ca-qc:mcgill-nbpu"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.mcgill.ca/nbpu/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:ca-qc:mcgill-psychedelics-contemplation",
+  "kind": "research",
+  "name": "McGill Psychedelics and Contemplation Lab",
+  "notes": "Part of McGill's social and transcultural psychiatry division in Montreal.",
+  "place": "place:ca-qc",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-social-scientist",
+   "role:world:psychedelic-researcher",
+   "role:world:psychiatrist",
+   "role:world:spiritual-director"
+  ],
+  "role": "Studies non-ordinary states, spiritual practice and psychedelic therapy in real patients and contemplative communities, combining psychiatry, neuroscience, phenomenology and anthropology.",
+  "sources": [
+   {
+    "source": "source:ca-qc:mcgill-pcl"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.mcgill.ca/tcpsych/research/psychedelics-and-contemplation-lab"
+ }
+]

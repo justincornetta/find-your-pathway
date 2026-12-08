@@ -55,6 +55,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "A graduate degree.",
+  "id": "term:ca-qc:msc",
+  "name": "MSc",
+  "place": "place:ca-qc",
+  "refs": [
+   "organization:ca-qc:mcgill-gobbi-lab"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-qc:mcgill-nbpu"
+   }
+  ],
+  "stands": "Master of Science",
+  "type": "term",
+  "url": "https://www.mcgill.ca"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Quebec's nursing order.",
   "id": "term:ca-qc:oiiq",
   "name": "OIIQ",

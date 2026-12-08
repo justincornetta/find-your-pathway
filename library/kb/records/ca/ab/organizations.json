@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:ca-ab:ucalgary-psychedelic-research",
+  "kind": "research",
+  "name": "University of Calgary psychedelic research (Mathison Centre, PaCT Lab)",
+  "notes": "The PaCT Lab has advertised for clinical research therapists for its psilocybin trial; graduate students in clinical neuroscience and psychiatry work on the trials.",
+  "place": "place:ca-ab",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:trial-session-therapist",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychedelic-researcher",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:psychologist"
+  ],
+  "role": "Calgary runs psilocybin trials for alcohol use disorder, post-concussion symptoms, and PTSD in survivors of intimate partner violence (with Vancouver Island University and UBC), led in part by the Parker Research Chair in Psychedelics.",
+  "sources": [
+   {
+    "source": "source:ca-ab:ucalgary-pact"
+   },
+   {
+    "source": "source:ca-ab:ucalgary-mayo"
+   },
+   {
+    "source": "source:ca-ab:ucalgary-hancock"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.pactlab.ca/"
+ }
+]

@@ -1,5 +1,27 @@
 [
  {
+  "id": "source:ca-qc:mcgill-nbpu",
+  "kind": "agency_page",
+  "name": "McGill Neurobiological Psychiatry Unit (Gobbi lab): research interests and members",
+  "place": "place:ca-qc",
+  "publisher": "McGill University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.mcgill.ca/nbpu/research-interests"
+ },
+ {
+  "id": "source:ca-qc:mcgill-pcl",
+  "kind": "agency_page",
+  "name": "McGill Division of Social and Transcultural Psychiatry: Psychedelics and Contemplation Lab",
+  "place": "place:ca-qc",
+  "publisher": "McGill University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.mcgill.ca/tcpsych/research/psychedelics-and-contemplation-lab"
+ },
+ {
   "id": "source:ca-qc:oiiq-ips-exam-form-2020",
   "kind": "form",
   "name": "OIIQ: IPS exam registration form (March 2020 session; $735.84)",
