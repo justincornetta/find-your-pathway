@@ -1,6 +1,30 @@
 [
  {
   "checked": "2026-12-07",
+  "id": "organization:de:charite-psychedelic-group",
+  "kind": "research",
+  "name": "Charité Berlin Psychedelic Substances Research Group",
+  "notes": "A good fit for harm reduction and integration paths as well as clinical research.",
+  "place": "place:de",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:harm-reduction-educator",
+   "role:world:integration-coach",
+   "role:world:psychiatrist",
+   "role:world:psychedelic-social-scientist"
+  ],
+  "role": "Studies therapeutic uses, recreational use, harm reduction, integration and the treatment of post-psychedelic problems such as HPPD.",
+  "sources": [
+   {
+    "source": "source:de:charite-psrg"
+   }
+  ],
+  "type": "organization",
+  "url": "https://psy.charite.de/en/research/substance_related_and_addictive_disorders/psychedelic_substances_research_group/"
+ },
+ {
+  "checked": "2026-12-07",
   "id": "organization:de:drv",
   "kind": "government",
   "name": "German Pension Insurance (Deutsche Rentenversicherung)",
@@ -29,5 +53,56 @@
   ],
   "type": "organization",
   "url": "https://www.ex-in.de"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:de:mind-foundation",
+  "kind": "research",
+  "name": "MIND Foundation (Berlin)",
+  "notes": "Also runs education programs and community events; volunteering and survey participation are open entry points.",
+  "place": "place:de",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:event-producer",
+   "role:world:science-communicator",
+   "role:world:nonprofit-director",
+   "role:world:facilitator-trainer"
+  ],
+  "role": "A European psychedelic research and education nonprofit that partners on major German psilocybin trials and runs public surveys and studies.",
+  "sources": [
+   {
+    "source": "source:de:mind-research"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.mind-foundation.org/research"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:de:zi-mannheim-psychedelics",
+  "kind": "clinic",
+  "name": "Central Institute of Mental Health (Mannheim) psychedelic trials and compassionate use",
+  "notes": "Part of the planned 700-patient DiMension phase 3 psilocybin trial with the MIND Foundation and Usona.",
+  "place": "place:de",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychiatrist",
+   "role:world:psychologist",
+   "role:world:trial-session-therapist",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychedelic-researcher"
+  ],
+  "role": "Led the large EPIsoDE psilocybin depression trial, runs LSD and psilocin trials, and since July 2025 offers psilocybin for treatment-resistant depression under a compassionate use program (with a Berlin day clinic).",
+  "sources": [
+   {
+    "source": "source:de:zi-psychedelics"
+   },
+   {
+    "source": "source:de:mind-research"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.zi-mannheim.de/en/patient-care/department-of-psychiatry-and-psychotherapy/psychedelics-in-psychiatry-and-psychotherapy.html"
  }
 ]

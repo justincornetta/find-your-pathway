@@ -55,6 +55,28 @@
   "url": "https://www.fedlex.admin.ch/eli/cc/2012/268/de"
  },
  {
+  "id": "source:ch:unibas-kfs-about",
+  "kind": "agency_page",
+  "name": "University of Basel KFS: clinical research on substance-assisted therapy (team)",
+  "place": "place:ch",
+  "publisher": "University of Basel",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://kfs.medizin.unibas.ch/en/about-us/"
+ },
+ {
+  "id": "source:ch:unibas-kfs-projects",
+  "kind": "agency_page",
+  "name": "University of Basel KFS: projects (LSD, DMT, therapist training study)",
+  "place": "place:ch",
+  "publisher": "University of Basel",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://kfs.medizin.unibas.ch/en/projects/"
+ },
+ {
   "id": "source:ch:zh-bab",
   "kind": "fee_schedule",
   "name": "Canton of Zurich: apply for a practice licence (1,000 francs for physicians and psychotherapists; 800 for other health professions)",

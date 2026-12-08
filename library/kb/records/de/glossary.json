@@ -91,6 +91,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "A planned European phase 3 psilocybin trial.",
+  "id": "term:de:dimension",
+  "name": "DiMension",
+  "place": "place:de",
+  "refs": [
+   "organization:de:zi-mannheim-psychedelics"
+  ],
+  "sources": [
+   {
+    "source": "source:de:zi-psychedelics"
+   }
+  ],
+  "stands": "DiMension study",
+  "type": "term",
+  "url": "https://www.mind-foundation.org/research"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Funds addiction rehabilitation and recognises addiction therapist training.",
   "id": "term:de:drv",
   "name": "DRV",
@@ -106,6 +124,24 @@
   "stands": "Deutsche Rentenversicherung (German Pension Insurance)",
   "type": "term",
   "url": "https://www.deutsche-rentenversicherung.de"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A German phase 2b psilocybin trial for treatment-resistant depression.",
+  "id": "term:de:episode",
+  "name": "EPIsoDE",
+  "place": "place:de",
+  "refs": [
+   "organization:de:zi-mannheim-psychedelics"
+  ],
+  "sources": [
+   {
+    "source": "source:de:zi-psychedelics"
+   }
+  ],
+  "stands": "EPIsoDE study",
+  "type": "term",
+  "url": "https://www.mind-foundation.org/research"
  },
  {
   "checked": "2026-12-04",
@@ -145,6 +181,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "Lasting visual changes after hallucinogen use.",
+  "id": "term:de:hppd",
+  "name": "HPPD",
+  "place": "place:de",
+  "refs": [
+   "organization:de:charite-psychedelic-group"
+  ],
+  "sources": [
+   {
+    "source": "source:de:charite-psrg"
+   }
+  ],
+  "stands": "hallucinogen persisting perception disorder",
+  "type": "term",
+  "url": "https://psy.charite.de"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Grants Approbation in Berlin.",
   "id": "term:de:lageso",
   "name": "LAGeSo",
@@ -160,6 +214,24 @@
   "stands": "Landesamt für Gesundheit und Soziales (Berlin State Office for Health and Social Affairs)",
   "type": "term",
   "url": "https://www.berlin.de/lageso/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A European psychedelic research and education nonprofit.",
+  "id": "term:de:mind",
+  "name": "MIND",
+  "place": "place:de",
+  "refs": [
+   "organization:de:mind-foundation"
+  ],
+  "sources": [
+   {
+    "source": "source:de:mind-research"
+   }
+  ],
+  "stands": "MIND Foundation",
+  "type": "term",
+  "url": "https://www.mind-foundation.org"
  },
  {
   "checked": "2026-12-04",

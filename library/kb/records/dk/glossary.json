@@ -16,5 +16,23 @@
   "stands": "Danish krone",
   "type": "term",
   "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The University of Copenhagen's psychedelic research clinic.",
+  "id": "term:dk:noesis",
+  "name": "NOESIS",
+  "place": "place:dk",
+  "refs": [
+   "organization:dk:noesis"
+  ],
+  "sources": [
+   {
+    "source": "source:dk:ku-noesis"
+   }
+  ],
+  "stands": "NOESIS",
+  "type": "term",
+  "url": "https://psy.ku.dk/noesis/"
  }
 ]

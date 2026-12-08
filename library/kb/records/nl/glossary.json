@@ -37,6 +37,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "A European scientific association.",
+  "id": "term:nl:ecnp",
+  "name": "ECNP",
+  "place": "place:nl",
+  "refs": [
+   "organization:nl:ecnp-psychedelic-course"
+  ],
+  "sources": [
+   {
+    "source": "source:nl:ecnp-course"
+   }
+  ],
+  "stands": "European College of Neuropsychopharmacology",
+  "type": "term",
+  "url": "https://www.ecnp.eu"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Dutch term for mental health services.",
   "id": "term:nl:ggz",
   "name": "GGZ",

@@ -121,6 +121,17 @@
   "url": "https://www.gesetze-im-internet.de/btmg_1981/anlage_i.html"
  },
  {
+  "id": "source:de:charite-psrg",
+  "kind": "agency_page",
+  "name": "Charité Berlin: Psychedelic Substances Research Group",
+  "place": "place:de",
+  "publisher": "Charité – Universitätsmedizin Berlin",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psy.charite.de/en/research/substance_related_and_addictive_disorders/psychedelic_substances_research_group/"
+ },
+ {
   "id": "source:de:dbfk-apn",
   "kind": "agency_page",
   "name": "DBfK magazine 11/2026: the Advanced Practice Nursing law is still pending",
@@ -207,6 +218,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://las.sachsen-anhalt.de/themen/landespruefungsamt-fuer-gesundheitsberufe/akademische-gesundheitsberufe/approbation-1"
+ },
+ {
+  "id": "source:de:mind-research",
+  "kind": "agency_page",
+  "name": "MIND Foundation: psychedelic research (EPIsoDE, DiMension)",
+  "place": "place:de",
+  "publisher": "MIND Foundation",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.mind-foundation.org/research"
  },
  {
   "id": "source:de:nizza-approbation",
@@ -317,5 +339,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://dgpft.de/wp-content/uploads/2025/07/20250731-Pressemitteilung-Arzneimittel-Haertefallprogramm-fuer-Psilocybin-erstmals-in-Deutschland-moeglich.pdf"
+ },
+ {
+  "id": "source:de:zi-psychedelics",
+  "kind": "agency_page",
+  "name": "Central Institute of Mental Health Mannheim: psychedelics in psychiatry and psychotherapy (trials, compassionate use)",
+  "place": "place:de",
+  "publisher": "Central Institute of Mental Health",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.zi-mannheim.de/en/patient-care/department-of-psychiatry-and-psychotherapy/psychedelics-in-psychiatry-and-psychotherapy.html"
  }
 ]

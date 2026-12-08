@@ -1,0 +1,48 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:nl:ecnp-psychedelic-course",
+  "kind": "training_program",
+  "name": "ECNP free online course on psychedelic research (European College of Neuropsychopharmacology)",
+  "notes": "Aimed at early-career clinicians and researchers; open to anyone with a free account. Organised from the Netherlands.",
+  "place": "place:nl",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:psychiatrist",
+   "role:world:psychologist",
+   "role:world:pharmacologist"
+  ],
+  "role": "Twelve free video lectures from leading European researchers on psychedelic pharmacology, brain imaging, therapy and trial design, with a certificate of completion.",
+  "sources": [
+   {
+    "source": "source:nl:ecnp-course"
+   }
+  ],
+  "type": "organization",
+  "url": "https://knowledge-hub.ecnp.eu/all-courses/psychedelic-research-science-therapy-and-future-directions-mental-health"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:nl:maastricht-psychopharmacology",
+  "kind": "research",
+  "name": "Maastricht University psychopharmacology (psychedelic research)",
+  "notes": "Psychedelic science students take part in the department's research; Maastricht is a common route for European master's students.",
+  "place": "place:nl",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-neuroscientist",
+   "role:world:psychedelic-researcher",
+   "role:world:research-technician",
+   "role:world:pharmacologist"
+  ],
+  "role": "Studies LSD microdosing, psilocybin creativity and brain effects, MDMA and memory, and psilocybin for fibromyalgia pain, with frequent volunteer studies.",
+  "sources": [
+   {
+    "source": "source:nl:um-psychopharm"
+   }
+  ],
+  "type": "organization",
+  "url": "http://pimaastricht.com/"
+ }
+]

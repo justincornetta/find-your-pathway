@@ -109,6 +109,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "The University of Basel's clinical research unit for substance-assisted therapy.",
+  "id": "term:ch:kfs",
+  "name": "KFS",
+  "place": "place:ch",
+  "refs": [
+   "organization:ch:basel-substance-assisted-therapy"
+  ],
+  "sources": [
+   {
+    "source": "source:ch:unibas-kfs-about"
+   }
+  ],
+  "stands": "Klinischer Forschungsbereich für substanzgestützte Therapie",
+  "type": "term",
+  "url": "https://kfs.medizin.unibas.ch"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Swiss law on psychology professions.",
   "id": "term:ch:psyg",
   "name": "PsyG",

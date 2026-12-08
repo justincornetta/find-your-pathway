@@ -66,6 +66,17 @@
   "url": "https://magic-mushrooms.eu/countries"
  },
  {
+  "id": "source:cz:nudz-prc",
+  "kind": "agency_page",
+  "name": "National Institute of Mental Health (Czechia): Psychedelic Research Center",
+  "place": "place:cz",
+  "publisher": "National Institute of Mental Health, Czech Republic",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nudz.cz/en/research/psychedelic-research-center"
+ },
+ {
   "id": "source:cz:nv-552-2025",
   "kind": "regulation",
   "name": "Government Regulation 552/2025 on prescribing and using psilocybin for therapy (in force Jan 1, 2026)",
