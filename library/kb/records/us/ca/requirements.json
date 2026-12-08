@@ -283,6 +283,10 @@
   "kind": "supervised_hours",
   "name": "1,500 hours of pharmacy practice experience as an intern",
   "place": "place:us-ca",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
   "sources": [
    {
     "source": "source:us-ca:cabop-4209"
@@ -311,6 +315,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised professional experience, 1,500 postdoctoral",
   "place": "place:us-ca",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-ca:psych-faq"

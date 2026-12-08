@@ -64,6 +64,10 @@
   "kind": "supervised_hours",
   "name": "6,000 hours of supervised alcohol and drug treatment work",
   "place": "place:us-hi",
+  "quantity": {
+   "unit": "hours",
+   "value": 6000
+  },
   "sources": [
    {
     "source": "source:us-hi:hi-11-177-1-16"
@@ -109,6 +113,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised clinical social work with 100 hours of face-to-face supervision",
   "place": "place:us-hi",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-hi:hi-lcsw-app"
@@ -126,6 +134,10 @@
   "kind": "supervised_hours",
   "name": "1,000 hours of post-graduate MFT practice with 200 hours of supervision",
   "place": "place:us-hi",
+  "quantity": {
+   "unit": "hours",
+   "value": 1000
+  },
   "sources": [
    {
     "source": "source:us-hi:hi-aamft"
@@ -140,6 +152,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of post-graduate counseling with 100 hours of face-to-face supervision",
   "place": "place:us-hi",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-hi:hi-453d-7"
@@ -199,6 +215,10 @@
   "kind": "supervised_hours",
   "name": "1,500 hours of practical pharmacy experience",
   "place": "place:us-hi",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
   "sources": [
    {
     "source": "source:us-hi:hi-pharmacist-app"

@@ -81,6 +81,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised clinical experience (client-therapist contact)",
   "place": "place:us-tn",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-tn:tn-sw-newsletter"
@@ -154,6 +158,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised post-master's experience, 1,500 of them clinical, with 150 hours of supervision",
   "place": "place:us-tn",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-tn:tn-lpc-app"

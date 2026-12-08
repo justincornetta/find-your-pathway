@@ -67,6 +67,14 @@
   "kind": "supervised_hours",
   "name": "4,000 hours over two years of supervised clinical social work, 3,000 of them direct client contact",
   "place": "place:us-ok",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 4000
+  },
   "sources": [
    {
     "source": "source:us-ok:ok-lcsw-req"
@@ -95,6 +103,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised experience, including 1,000 hours of direct client counseling",
   "place": "place:us-ok",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-ok:ok-lpc-guide"

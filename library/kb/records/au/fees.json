@@ -41,6 +41,26 @@
   "type": "fee"
  },
  {
+  "amount": 340,
+  "audience": "nonmember",
+  "checked": "2026-12-08",
+  "currency": "AUD",
+  "for": "route:au:coordinator-typical",
+  "id": "fee:au:gcp-course-nonmember",
+  "name": "Good Clinical Practice course from a provider Queensland Health lists, non-member price",
+  "notes": "One of several accepted providers; prices differ by provider and membership.",
+  "per": "once",
+  "place": "place:au",
+  "sources": [
+   {
+    "quote": "$340 Non-member",
+    "source": "source:au:metronorth-gcp"
+   }
+  ],
+  "stage": "training",
+  "type": "fee"
+ },
+ {
   "amount": 1661,
   "audience": "everyone",
   "checked": "2026-12-07",

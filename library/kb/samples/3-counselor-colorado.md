@@ -12,21 +12,21 @@ What you told us: bachelors in psychology.
 ## Your route
 Route: Licensed professional counselor in the US (typical) [9]
 Route: Licensed Professional Counselor (LPC) (original) [10][11][12] (secondary source)
-1. [Done] Bachelor's degree in a related science [13][14]
-2. Master's in clinical mental health counseling · length varies [15]
+1. [Done] Bachelor's degree in a related science [14][15]
+2. Master's in clinical mental health counseling · about 2–3 years [16][17] (secondary source) [18]
 3. Pass the NCE (or the NCMHCE where your state requires it) [9]
-4. Pass the Colorado Mental Health Jurisprudence Examination [10][16] (secondary source)
+4. Pass the Colorado Mental Health Jurisprudence Examination [10][19] (secondary source)
 5. Register as a Licensed Professional Counselor Candidate (LPCC) [10][12]
-6. 2,000 hours of supervised post-degree experience · length varies [10]
+6. 2,000 hours of supervised post-degree experience · about 1–2 years [20] [10]
 
 ## Totals
-- Time: No step with a recorded length, plus 2 step(s) whose length varies (often a degree). Done and optional steps are left out.
+- Time: About 3–5 years. Full-time study is assumed where noted; done and optional steps are left out.
 - One-time fees: at least $275, plus fees the issuer doesn't publish.
-    - NCE exam fee: $275 (each attempt; a retake costs it again) [17] (secondary source)
+    - NCE exam fee: $275 (each attempt; a retake costs it again) [21] (secondary source)
 - Not published: What does the Licensed Professional Counselor (LPC) cost to apply for and renew? Ask: State Board of Licensed Professional Counselor Examiners. [10][11][12] (secondary source)
 
 ## Other ways in
-- Typical road to professional counseling (typical, 5 steps) [15]
+- Typical road to professional counseling (typical, 5 steps) [18]
 
 ## Sources
 1. [Colorado Division of Professions and Occupations: Natural Medicine](https://dpo.colorado.gov/NaturalMedicine)
@@ -41,10 +41,14 @@ Route: Licensed Professional Counselor (LPC) (original) [10][11][12] (secondary 
 10. [My Colorado Journey: Licensed Professional Counselor](https://www.mycoloradojourney.gov/careers/135)
 11. [4 CCR 737-1, Rule 1.14: Licensure by examination (professional counselors)](https://www.law.cornell.edu/regulations/colorado/4-CCR-737-1.14) (secondary)
 12. [DORA: Colorado Professional Counselor homepage](https://dpo.colorado.gov/ProfessionalCounselor)
-13. [O*NET OnLine: 11-9121.01 Clinical Research Coordinators](https://www.onetonline.org/link/details/11-9121.01)
-14. [BLS Occupational Outlook Handbook: Medical Scientists](https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm)
-15. [BLS Occupational Outlook Handbook: Substance Abuse, Behavioral Disorder, and Mental Health Counselors](https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm)
-16. [MSU Denver: Colorado social work licensure flowchart (April 2025)](https://www.msudenver.edu/sw-licensure-flowchart-4-2025) (secondary)
-17. [PracticeTestGeeks: NCE registration timeline 2026 (fee)](https://practicetestgeeks.com/nce/nce-test-dates/amp) (secondary)
+13. [University of Kansas Admissions: how long it takes to get a bachelor's degree](https://admissions.ku.edu/blog/How-Long-Does-It-Take-to-Get-a-Bachelors-Degree) (secondary)
+14. [O*NET OnLine: 11-9121.01 Clinical Research Coordinators](https://www.onetonline.org/link/details/11-9121.01)
+15. [BLS Occupational Outlook Handbook: Medical Scientists](https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm)
+16. [2024 CACREP Standards (Standard 1.G: entry-level degrees of at least 60 semester credit hours)](https://www.cacrep.org/wp-content/uploads/2023/12/2024-CACREP-Standards.pdf)
+17. [Boston University Mental Health Counseling and Behavioral Medicine Program: annual report 2024-2025 (a two-year program)](https://www.bumc.bu.edu/gms/files/2026/10/Comprehensive-Assessment-Plan-2024-2025-Final-Report.pdf) (secondary)
+18. [BLS Occupational Outlook Handbook: Substance Abuse, Behavioral Disorder, and Mental Health Counselors](https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm)
+19. [MSU Denver: Colorado social work licensure flowchart (April 2025)](https://www.msudenver.edu/sw-licensure-flowchart-4-2025) (secondary)
+20. [US Office of Personnel Management: computing hourly rates with the 2,087-hour work year](https://www.opm.gov/policy-data-oversight/pay-leave/pay-administration/fact-sheets/computing-hourly-rates-of-pay-using-the-2087-hour-divisor/)
+21. [PracticeTestGeeks: NCE registration timeline 2026 (fee)](https://practicetestgeeks.com/nce/nce-test-dates/amp) (secondary)
 
-Data last checked 2026-12-07. Not legal or licensing advice.
+Data last checked 2026-12-08. Not legal or licensing advice.

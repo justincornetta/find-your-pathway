@@ -48,6 +48,51 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-08",
+  "fees": [
+   "fee:au:gcp-course-nonmember"
+  ],
+  "id": "route:au:coordinator-typical",
+  "kind": "typical",
+  "name": "Typical road to clinical research coordinator in Australia",
+  "place": "place:au",
+  "role": "role:world:clinical-research-coordinator",
+  "sources": [
+   {
+    "source": "source:au:slhd-gcp-training"
+   },
+   {
+    "source": "source:world:onet-crc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:au:gcp-training"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:crc-experience"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "summary": "A science bachelor's, Good Clinical Practice training to the standard Australian sites require, then a research assistant or trial site role. Certification is optional.",
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:au:nurse-practitioner",
   "fees": [

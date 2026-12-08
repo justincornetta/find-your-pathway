@@ -78,6 +78,10 @@
   "kind": "supervised_hours",
   "name": "100 hours of clinical supervision (at least 25 direct) with two references",
   "place": "place:ca-bc",
+  "quantity": {
+   "unit": "hours",
+   "value": 100
+  },
   "sources": [
    {
     "source": "source:ca-bc:bc-bcacc-guide"
@@ -95,6 +99,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised post-degree clinical social work over two to four years, with 100 hours of supervision",
   "place": "place:ca-bc",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:ca-bc:bc-bccsw-clinical"

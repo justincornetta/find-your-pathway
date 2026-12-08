@@ -123,6 +123,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised counseling experience",
   "place": "place:us-al",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-al:abec-lpc-app"

@@ -112,6 +112,10 @@
   "kind": "supervised_hours",
   "name": "1,600 hours of supervised and evaluated practice plus 107 hours of supervision",
   "place": "place:ca-ab",
+  "quantity": {
+   "unit": "hours",
+   "value": 1600
+  },
   "sources": [
    {
     "source": "source:ca-ab:ab-cap-process"
@@ -126,6 +130,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of post-MSW clinical practice (1,600 direct client contact) and 100 hours of clinical supervision",
   "place": "place:ca-ab",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:ca-ab:ab-acsw-clinical"

@@ -92,6 +92,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of postgraduate supervised experience, 1,500 with clients",
   "place": "place:us-ks",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-ks:ks-102-3-7a"
@@ -106,6 +110,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of postgraduate supervised clinical practice over two to six years",
   "place": "place:us-ks",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-ks:ks-102-2-12"

@@ -33,6 +33,10 @@
   "kind": "supervised_hours",
   "name": "1,120 hours of post-master's clinical experience and supervision in addiction counseling",
   "place": "place:us-sc",
+  "quantity": {
+   "unit": "hours",
+   "value": 1120
+  },
   "sources": [
    {
     "source": "source:us-sc:sc-lac-page"
@@ -50,6 +54,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of post-master's clinical practice over two to four years, with 100 hours of supervision",
   "place": "place:us-sc",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-sc:sc-lisw-req"
@@ -64,6 +76,14 @@
   "kind": "supervised_hours",
   "name": "1,500 hours of post-master's clinical experience and supervision in MFT over at least two years",
   "place": "place:us-sc",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 1500
+  },
   "sources": [
    {
     "source": "source:us-sc:sc-mft-pkg"
@@ -81,6 +101,14 @@
   "kind": "supervised_hours",
   "name": "1,500 hours of post-master's supervised clinical experience over at least two years, as an associate",
   "place": "place:us-sc",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 1500
+  },
   "sources": [
    {
     "source": "source:us-sc:sc-lpc-page"

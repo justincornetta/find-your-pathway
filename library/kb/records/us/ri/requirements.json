@@ -36,6 +36,10 @@
   "kind": "supervised_hours",
   "name": "500 hours of field work",
   "place": "place:us-ri",
+  "quantity": {
+   "unit": "hours",
+   "value": 500
+  },
   "sources": [
    {
     "source": "source:us-ri:ri-peer-faq"
@@ -64,6 +68,10 @@
   "kind": "supervised_hours",
   "name": "6,000 hours of supervised chemical dependency counseling within the 60 months before applying",
   "place": "place:us-ri",
+  "quantity": {
+   "unit": "hours",
+   "value": 6000
+  },
   "sources": [
    {
     "source": "source:us-ri:ri-lcdp-rule"

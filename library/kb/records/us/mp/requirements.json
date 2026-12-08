@@ -33,6 +33,10 @@
   "kind": "supervised_hours",
   "name": "6,000 hours of supervised work (or three years full time) with 600 hours of direct client work",
   "place": "place:us-mp",
+  "quantity": {
+   "unit": "hours",
+   "value": 6000
+  },
   "sources": [
    {
     "source": "source:us-mp:mp-addiction"
@@ -75,6 +79,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of post-graduate practice over two to four years, with 100 hours of face-to-face supervision",
   "place": "place:us-mp",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-mp:mp-4600"

@@ -11,7 +11,41 @@
    }
   ],
   "summary": "Most school counselors need a master's in school counseling; career and academic advisors often hold a master's in counseling or higher education.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "quote": "second cycle (typically 90- 120 ECTS credits, with a minimum of 60 credits",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -25,7 +59,41 @@
    }
   ],
   "summary": "Usually a master's in education or curriculum and instruction, sometimes paired with subject expertise.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "quote": "second cycle (typically 90- 120 ECTS credits, with a minimum of 60 credits",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -39,7 +107,71 @@
    }
   ],
   "summary": "At least a bachelor's; for the CHES, a degree with a health education major or enough health education coursework.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:ku-bachelors-length"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Three years in England, Wales and Northern Ireland; four in Scotland.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "locator": "Annex D",
+      "quote": "full-time honours degrees usually take place over three years; in Scotland, they take place over four years",
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:qld-qualifications"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Bachelor's degrees in Europe are typically three or four years of full-time study.",
+    "sources": [
+     {
+      "quote": "first cycle (typically 180-240 ECTS credits)",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "quote": "60 ECTS credits are the equivalent of a full year of study",
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

@@ -75,6 +75,10 @@
   "kind": "supervised_hours",
   "name": "1,000 hours of supervised work experience",
   "place": "place:us-co",
+  "quantity": {
+   "unit": "hours",
+   "value": 1000
+  },
   "sources": [
    {
     "source": "source:us-co:bha-cac-handbook"
@@ -176,6 +180,10 @@
   "kind": "supervised_hours",
   "name": "3,360 hours of supervised clinical social work",
   "place": "place:us-co",
+  "quantity": {
+   "unit": "hours",
+   "value": 3360
+  },
   "sources": [
    {
     "source": "source:us-co:ccr-726-1-14"
@@ -207,6 +215,10 @@
   "kind": "supervised_hours",
   "name": "2,000 hours of supervised post-degree experience",
   "place": "place:us-co",
+  "quantity": {
+   "unit": "hours",
+   "value": 2000
+  },
   "sources": [
    {
     "source": "source:us-co:mycoloradojourney-lpc"
@@ -311,6 +323,10 @@
   "kind": "supervised_hours",
   "name": "1,500 hours of supervised postdoctoral experience",
   "place": "place:us-co",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
   "sources": [
    {
     "source": "source:us-co:odu-psy-disclosure"

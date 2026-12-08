@@ -103,6 +103,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised professional practice, at least 2,000 of them direct counseling",
   "place": "place:us-nc",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-nc:nc-lcmhca-page"
@@ -134,6 +138,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of post-MSW paid clinical social work over two to six years",
   "place": "place:us-nc",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-nc:nc-sw-cert"
@@ -148,6 +160,10 @@
   "kind": "supervised_hours",
   "name": "1,500 hours of supervised clinical experience with 200 hours of supervision",
   "place": "place:us-nc",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
   "sources": [
    {
     "source": "source:us-nc:nc-mft-supervision"

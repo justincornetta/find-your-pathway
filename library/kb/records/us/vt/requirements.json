@@ -47,6 +47,10 @@
   "kind": "supervised_hours",
   "name": "2,000 hours of supervised practice",
   "place": "place:us-vt",
+  "quantity": {
+   "unit": "hours",
+   "value": 2000
+  },
   "sources": [
    {
     "source": "source:us-vt:vt-ladc-statute"
@@ -75,6 +79,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised post-master's practice over at least two years, 2,000 of them direct",
   "place": "place:us-vt",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-vt:vt-cmhc-statute"
@@ -109,6 +121,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised clinical social work practice",
   "place": "place:us-vt",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-vt:vt-sw-statute"
@@ -213,6 +229,10 @@
   "kind": "supervised_hours",
   "name": "4,000 hours of supervised practice, at least 2,000 after the doctorate",
   "place": "place:us-vt",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
   "sources": [
    {
     "source": "source:us-vt:vt-psy-rules"

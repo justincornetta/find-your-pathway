@@ -5,6 +5,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised post-master's experience over two to four years, 1,380 of them face-to-face with clients",
   "place": "place:us-va",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-va:va-lcsw-exp"
@@ -154,6 +162,10 @@
   "kind": "supervised_hours",
   "name": "1,500 hours of practical experience",
   "place": "place:us-va",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
   "sources": [
    {
     "source": "source:us-va:va-pharm-exp"

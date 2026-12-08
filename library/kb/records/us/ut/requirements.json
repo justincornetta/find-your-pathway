@@ -5,6 +5,10 @@
   "kind": "supervised_hours",
   "name": "4,000 hours of psychiatric mental health nursing education and clinical practice",
   "place": "place:us-ut",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
   "sources": [
    {
     "source": "source:us-ut:ut-aprn-rule"
@@ -47,6 +51,10 @@
   "kind": "supervised_hours",
   "name": "4,000 hours of supervised substance use disorder treatment experience",
   "place": "place:us-ut",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
   "sources": [
    {
     "source": "source:us-ut:ut-sud-exp"
@@ -78,6 +86,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of clinical supervision (or two years), including 1,200 direct client care hours",
   "place": "place:us-ut",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-ut:ut-58-60-405"
@@ -112,6 +124,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of clinical supervision, including 1,200 direct client care hours and 100 hours of direct clinical supervision",
   "place": "place:us-ut",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-ut:ut-58-60-205"
@@ -143,6 +159,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of clinical supervision, including 1,200 direct client care hours and 100 hours of direct clinical supervision",
   "place": "place:us-ut",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-ut:ut-58-60-305"
@@ -160,6 +180,10 @@
   "kind": "supervised_hours",
   "name": "4,000 hours in collaboration with a physician, then a collaborative agreement up to 8,500 hours",
   "place": "place:us-ut",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
   "sources": [
    {
     "source": "source:us-ut:ut-58-70a-307"
@@ -174,6 +198,10 @@
   "kind": "supervised_hours",
   "name": "1,740 hours of pharmacy internship",
   "place": "place:us-ut",
+  "quantity": {
+   "unit": "hours",
+   "value": 1740
+  },
   "sources": [
    {
     "source": "source:us-ut:ut-pharm-intern"
@@ -191,6 +219,14 @@
   "kind": "supervised_hours",
   "name": "4,000 hours of supervised clinical training over at least two years",
   "place": "place:us-ut",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 4000
+  },
   "sources": [
    {
     "source": "source:us-ut:ut-58-61-304"

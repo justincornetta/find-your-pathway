@@ -50,6 +50,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised post-master's clinical experience over two to four years",
   "place": "place:us-dc",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-dc:dc-3-1208-04"
@@ -98,6 +106,10 @@
   "kind": "supervised_hours",
   "name": "3,500 hours of supervised post-master's experience",
   "place": "place:us-dc",
+  "quantity": {
+   "unit": "hours",
+   "value": 3500
+  },
   "sources": [
    {
     "source": "source:us-dc:dc-lgpc-regs"
@@ -129,6 +141,10 @@
   "kind": "supervised_hours",
   "name": "1,500 hours of supervised pre-licensure practice",
   "place": "place:us-dc",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
   "sources": [
    {
     "source": "source:us-dc:dc-pharm-checklist"
@@ -157,6 +173,10 @@
   "kind": "supervised_hours",
   "name": "4,000 hours of psychological practice experience, at least one year postdoctoral",
   "place": "place:us-dc",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
   "sources": [
    {
     "source": "source:us-dc:dc-psy-ppe"

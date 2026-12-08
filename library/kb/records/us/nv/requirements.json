@@ -33,6 +33,10 @@
   "kind": "supervised_hours",
   "name": "500 hours of peer work experience with 25 hours of supervision",
   "place": "place:us-nv",
+  "quantity": {
+   "unit": "hours",
+   "value": 500
+  },
   "sources": [
    {
     "source": "source:us-nv:nv-prss-pamphlet"
@@ -89,6 +93,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of postgraduate counseling",
   "place": "place:us-nv",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-nv:nv-nrs-641c-330"
@@ -117,6 +125,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised postgraduate clinical social work",
   "place": "place:us-nv",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-nv:nv-nac-641b-150"

@@ -363,7 +363,28 @@
    }
   ],
   "summary": "Every state accepts it for the bar exam; 46 states limit bar eligibility to graduates of ABA-approved schools.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "At least 83 credits; usually three years full-time.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "quote": "83 credits",
+      "source": "source:us:aba-accreditation-students"
+     },
+     {
+      "source": "source:us:loyno-jd-residency"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

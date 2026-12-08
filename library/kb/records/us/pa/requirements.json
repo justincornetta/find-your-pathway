@@ -95,6 +95,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of post-MSW supervised clinical experience over 2 to 6 years",
   "place": "place:us-pa",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-pa:pa-lcsw-snapshot"
@@ -112,6 +120,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of post-master's supervised clinical experience",
   "place": "place:us-pa",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-pa:pa-lmft-reg"
@@ -143,6 +155,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of post-master's supervised clinical experience over 2 to 6 years",
   "place": "place:us-pa",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-pa:pa-lpc-snapshot"

@@ -64,6 +64,10 @@
   "kind": "supervised_hours",
   "name": "2,000 hours of supervised work experience (4,000 with a Tier II degree)",
   "place": "place:us-fl",
+  "quantity": {
+   "unit": "hours",
+   "value": 2000
+  },
   "sources": [
    {
     "source": "source:us-fl:fcb-cap"
@@ -106,6 +110,10 @@
   "kind": "supervised_hours",
   "name": "500 hours of relevant work with 16 hours of supervision",
   "place": "place:us-fl",
+  "quantity": {
+   "unit": "hours",
+   "value": 500
+  },
   "sources": [
    {
     "source": "source:us-fl:fcb-crps"
@@ -238,6 +246,10 @@
   "kind": "supervised_hours",
   "name": "2,080 hours of supervised experience",
   "place": "place:us-fl",
+  "quantity": {
+   "unit": "hours",
+   "value": 2080
+  },
   "sources": [
    {
     "source": "source:us-fl:fl-pharmacist"
@@ -252,6 +264,10 @@
   "kind": "supervised_hours",
   "name": "4,000 hours of supervised experience, 2,000 postdoctoral",
   "place": "place:us-fl",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
   "sources": [
    {
     "source": "source:us-fl:fl-64b19-11-005"

@@ -1,5 +1,39 @@
 [
  {
+  "checked": "2026-12-08",
+  "id": "requirement:au:gcp-training",
+  "kind": "training_program",
+  "name": "Good Clinical Practice training accepted by Australian trial sites",
+  "place": "place:au",
+  "sources": [
+   {
+    "quote": "Core trial staff should receive TransCelerate accredited GCP training",
+    "source": "source:au:slhd-gcp-training"
+   },
+   {
+    "source": "source:au:tga-ich-e6r3"
+   },
+   {
+    "source": "source:au:metronorth-gcp"
+   }
+  ],
+  "summary": "Australian trial sites expect investigators and core trial staff to complete TransCelerate-accredited Good Clinical Practice training, with a refresher about every three years. Australia adopted the latest international guideline in January 2026; sites expect staff to train to it before 13 January 2027.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 1,
+    "low": 0,
+    "note": "An online course; most people finish it within weeks.",
+    "sources": [
+     {
+      "source": "source:au:metronorth-gcp"
+     }
+    ],
+    "unit": "months"
+   }
+  ]
+ },
+ {
   "checked": "2026-12-07",
   "id": "requirement:au:national-psychology-exam",
   "kind": "exam",

@@ -44,7 +44,41 @@
    }
   ],
   "summary": "A master's in art therapy from an accredited program, with supervised practicum and internship hours.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "quote": "second cycle (typically 90- 120 ECTS credits, with a minimum of 60 credits",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -113,7 +147,41 @@
    }
   ],
   "summary": "A master's from an approved dance/movement therapy program, or a related master's plus alternate-route coursework and internship.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "quote": "second cycle (typically 90- 120 ECTS credits, with a minimum of 60 credits",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -128,7 +196,41 @@
    }
   ],
   "summary": "A master's or PhD in drama therapy from an approved program, or a related degree plus alternative-track education.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "quote": "second cycle (typically 90- 120 ECTS credits, with a minimum of 60 credits",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

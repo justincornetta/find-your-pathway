@@ -126,6 +126,10 @@
   "kind": "supervised_hours",
   "name": "4,000 hours of supervised clinical practice",
   "place": "place:us-mn",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
   "sources": [
    {
     "source": "source:us-mn:mn-licsw"
@@ -140,6 +144,10 @@
   "kind": "supervised_hours",
   "name": "4,000 hours of supervised postgraduate experience, 1,000 in clinical client contact",
   "place": "place:us-mn",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
   "sources": [
    {
     "source": "source:us-mn:mn-5300-0150"
@@ -171,6 +179,10 @@
   "kind": "supervised_hours",
   "name": "4,000 hours of supervised post-master's clinical practice with 200 hours of supervision",
   "place": "place:us-mn",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
   "sources": [
    {
     "source": "source:us-mn:mn-apply-lpc"

@@ -168,6 +168,10 @@
   "kind": "supervised_hours",
   "name": "3,200 hours, 1,600 under supervision",
   "place": "place:us-de",
+  "quantity": {
+   "unit": "hours",
+   "value": 3200
+  },
   "sources": [
    {
     "source": "source:us-de:de-3000-5"
@@ -185,6 +189,14 @@
   "kind": "supervised_hours",
   "name": "3,200 hours over two to four years, 1,600 under direct supervision",
   "place": "place:us-de",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3200
+  },
   "sources": [
    {
     "source": "source:us-de:de-3000-2023"
@@ -213,6 +225,10 @@
   "kind": "supervised_hours",
   "name": "1,500 hours of board-approved pre-licensure experience",
   "place": "place:us-de",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
   "sources": [
    {
     "source": "source:us-de:dpr-pharmacist"

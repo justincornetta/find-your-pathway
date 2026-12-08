@@ -61,6 +61,10 @@
   "kind": "supervised_hours",
   "name": "2,000 hours of supervised counseling work with people with addictive disorders",
   "place": "place:us-la",
+  "quantity": {
+   "unit": "hours",
+   "value": 2000
+  },
   "sources": [
    {
     "source": "source:us-la:la-lxxx-701"
@@ -75,6 +79,10 @@
   "kind": "supervised_hours",
   "name": "300 hours of supervised practical training in the 12 core functions",
   "place": "place:us-la",
+  "quantity": {
+   "unit": "hours",
+   "value": 300
+  },
   "sources": [
    {
     "source": "source:us-la:la-lxxx-701"
@@ -89,6 +97,10 @@
   "kind": "supervised_hours",
   "name": "5,760 hours of post-master's practice, 3,840 under a board-approved clinical supervisor",
   "place": "place:us-la",
+  "quantity": {
+   "unit": "hours",
+   "value": 5760
+  },
   "sources": [
    {
     "source": "source:us-la:la-xxv-503"
@@ -103,6 +115,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised post-master's experience, 2,000 in direct client contact",
   "place": "place:us-la",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-la:la-lpc-application"
@@ -131,6 +147,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised post-master's experience over two to six years",
   "place": "place:us-la",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-la:la-lpc-application"
@@ -229,6 +253,14 @@
   "kind": "supervised_hours",
   "name": "4,000 hours (two years) of supervised experience",
   "place": "place:us-la",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 4000
+  },
   "sources": [
    {
     "source": "source:us-la:la-lxiii-703"

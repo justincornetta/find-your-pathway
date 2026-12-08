@@ -11,25 +11,25 @@ What you told us: masters in neuroscience.
 
 ## Your route
 Route: Typical road to leading psychedelic research (typical) [10]
-1. [Done] Bachelor's degree in a related science [10][11]
-2. Good Clinical Practice and human-subjects training · length varies [12]
+1. [Done] Bachelor's degree in a related science [10][12]
+2. Good Clinical Practice and human-subjects training · length not counted [13]
     - Note: Which courses count, and how often to refresh, is set by funders and countries; in the US, NIH requires it every three years for NIH-funded trials.
     - Where you can do this: Exeter Psychedelic Interdisciplinary Centre and MSc Psychedelics
-2. Research assistant or lab position · length varies [11]
+2. Research assistant or lab position · length not counted [12]
     - Where you can do this: Imperial College London Centre for Interventional Psychiatry and Psychedelic Research
     - Where you can do this: King's College London Psychoactive Trials Group
-3. Graduate research degree · length varies [10]
+3. Graduate research degree · about 3 years [14] (secondary source) [10]
     - Note: Medical scientists typically need a doctoral or professional degree.
-4. Postdoctoral or research training fellowship · length varies [10]
-5. Authority to handle the substance you study · length varies [10]
+4. Postdoctoral or research training fellowship · length not counted [10]
+5. Authority to handle the substance you study · length not counted [10]
 
 ## Totals
-- Time: No step with a recorded length, plus 5 step(s) whose length varies (often a degree). Done and optional steps are left out.
+- Time: About 3 years, not counting: Good Clinical Practice and human-subjects training; Research assistant or lab position; Postdoctoral or research training fellowship; Authority to handle the substance you study. Full-time study is assumed where noted; done and optional steps are left out.
 - One-time fees: none recorded for this route.
 
 ## Other ways in
-- ACRP CPI certification (original, 2 steps) [13]
-- Into research through coordinating trials (alternative, 6 steps) [11]
+- ACRP CPI certification (original, 2 steps) [15]
+- Into research through coordinating trials (alternative, 6 steps) [12]
 
 ## Sources
 1. [University of Exeter: Exeter Psychedelic Interdisciplinary Centre](https://www.exeter.ac.uk/research-centres/psychedelic-interdisciplinary-centre/)
@@ -42,8 +42,10 @@ Route: Typical road to leading psychedelic research (typical) [10]
 8. [Drugs Act 2005, s. 21: mushrooms containing psilocin as Class A drugs](https://www.legislation.gov.uk/ukpga/2005/17/section/21)
 9. [Misuse of Drugs Regulations 2001, reg. 4A (uncultivated fungus exceptions)](https://www.legislation.gov.uk/uksi/2001/3998/regulation/4A)
 10. [BLS Occupational Outlook Handbook: Medical Scientists](https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm)
-11. [O*NET OnLine: 11-9121.01 Clinical Research Coordinators](https://www.onetonline.org/link/details/11-9121.01)
-12. [ICH E6(R3) Guideline for Good Clinical Practice (EMA page)](https://www.ema.europa.eu/en/scientific-guidelines/ich-e6-good-clinical-practice)
-13. [ACRP: Principal Investigator Certification (CPI)](https://acrpnet.org/certification/pi-certification)
+11. [QAA: The Frameworks for Higher Education Qualifications of UK Degree-Awarding Bodies (2024), Annex D](https://www.qaa.ac.uk/docs/qaa/quality-code/the-frameworks-for-higher-education-qualifications-of-uk-degree-awarding-bodies-2024.pdf)
+12. [O*NET OnLine: 11-9121.01 Clinical Research Coordinators](https://www.onetonline.org/link/details/11-9121.01)
+13. [ICH E6(R3) Guideline for Good Clinical Practice (EMA page)](https://www.ema.europa.eu/en/scientific-guidelines/ich-e6-good-clinical-practice)
+14. [University of Glasgow: qualifications at each level of higher education (PhD of about three years full-time)](https://www.gla.ac.uk/myglasgow/apg/qea/progdesignapproval/scqf/detailsofthequalificationsateachlevelofhighereducation-appendix2/) (secondary)
+15. [ACRP: Principal Investigator Certification (CPI)](https://acrpnet.org/certification/pi-certification)
 
-Data last checked 2026-12-07. Not legal or licensing advice.
+Data last checked 2026-12-08. Not legal or licensing advice.

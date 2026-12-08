@@ -19,6 +19,10 @@
   "kind": "supervised_hours",
   "name": "4,000 hours of supervised addiction counselling, 270 education hours and 300 hours of supervision",
   "place": "place:ca",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
   "sources": [
    {
     "source": "source:ca:caccf-certs"
@@ -50,6 +54,10 @@
   "kind": "experience_hours",
   "name": "500 hours of peer support work and approved training",
   "place": "place:ca",
+  "quantity": {
+   "unit": "hours",
+   "value": 500
+  },
   "sources": [
    {
     "source": "source:ca:caccf-certs"
@@ -118,6 +126,10 @@
   "kind": "experience_hours",
   "name": "200 hours of formalized peer support, then written and verbal assessments",
   "place": "place:ca",
+  "quantity": {
+   "unit": "hours",
+   "value": 200
+  },
   "sources": [
    {
     "source": "source:ca:psc-faq"

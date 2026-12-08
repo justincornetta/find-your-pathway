@@ -47,6 +47,10 @@
   "kind": "supervised_hours",
   "name": "6,000 hours of work experience",
   "place": "place:us-ak",
+  "quantity": {
+   "unit": "hours",
+   "value": 6000
+  },
   "sources": [
    {
     "source": "source:us-ak:post-disclosure"
@@ -75,6 +79,10 @@
   "kind": "supervised_hours",
   "name": "1,500 hours of internship or pharmacy experience",
   "place": "place:us-ak",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
   "sources": [
    {
     "source": "source:us-ak:ttuhsc-pharm"
@@ -109,6 +117,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised post-degree counseling",
   "place": "place:us-ak",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-ak:pco-exam-app"
@@ -140,6 +152,10 @@
   "kind": "supervised_hours",
   "name": "1,700 hours of clinical contact and 200 hours of supervision",
   "place": "place:us-ak",
+  "quantity": {
+   "unit": "hours",
+   "value": 1700
+  },
   "sources": [
    {
     "source": "source:us-ak:mft-exams"
@@ -230,6 +246,10 @@
   "kind": "supervised_hours",
   "name": "1,500 hours of supervised experience",
   "place": "place:us-ak",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
   "sources": [
    {
     "source": "source:us-ak:aac-60-080"

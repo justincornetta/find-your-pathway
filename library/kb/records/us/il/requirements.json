@@ -81,6 +81,10 @@
   "kind": "supervised_hours",
   "name": "2,000 hours of paid or volunteer peer work with 100 hours of supervision",
   "place": "place:us-il",
+  "quantity": {
+   "unit": "hours",
+   "value": 2000
+  },
   "sources": [
    {
     "source": "source:us-il:il-govst-icb"
@@ -112,6 +116,10 @@
   "kind": "supervised_hours",
   "name": "3,360 hours of supervised clinical experience, 1,920 of them face to face",
   "place": "place:us-il",
+  "quantity": {
+   "unit": "hours",
+   "value": 3360
+  },
   "sources": [
    {
     "source": "source:us-il:il-imhca-guide"
@@ -129,6 +137,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised clinical experience after the MSW",
   "place": "place:us-il",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-il:il-lcsw-quals"
@@ -143,6 +155,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of experience with 1,000 hours of direct client contact",
   "place": "place:us-il",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-il:il-lmft-quals"

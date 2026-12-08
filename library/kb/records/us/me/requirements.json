@@ -120,6 +120,14 @@
   "kind": "supervised_hours",
   "name": "3,200 hours of social work over at least two years, with 96 hours of supervision",
   "place": "place:us-me",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3200
+  },
   "sources": [
    {
     "source": "source:us-me:me-416-13-5"
@@ -165,6 +173,10 @@
   "kind": "supervised_hours",
   "name": "1,500 hours of predoctoral and 1,500 hours of postdoctoral supervised experience",
   "place": "place:us-me",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
   "sources": [
    {
     "source": "source:us-me:me-psy-app"

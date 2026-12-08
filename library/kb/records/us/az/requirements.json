@@ -33,6 +33,14 @@
   "kind": "supervised_hours",
   "name": "3,200 hours of supervised work experience over at least 24 months",
   "place": "place:us-az",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "months",
+    "value": 24
+   },
+   "unit": "hours",
+   "value": 3200
+  },
   "sources": [
    {
     "source": "source:us-az:r4-6-403"
@@ -64,6 +72,14 @@
   "kind": "supervised_hours",
   "name": "3,200 hours over at least 24 months, 1,000 with couples or families",
   "place": "place:us-az",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "months",
+    "value": 24
+   },
+   "unit": "hours",
+   "value": 3200
+  },
   "sources": [
    {
     "source": "source:us-az:bbhe-mft"
@@ -92,6 +108,14 @@
   "kind": "supervised_hours",
   "name": "3,200 hours of supervised work experience over at least 24 months",
   "place": "place:us-az",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "months",
+    "value": 24
+   },
+   "unit": "hours",
+   "value": 3200
+  },
   "sources": [
    {
     "source": "source:us-az:bbhe-counseling"
@@ -137,6 +161,10 @@
   "kind": "supervised_hours",
   "name": "1,500 hours of intern training",
   "place": "place:us-az",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
   "sources": [
    {
     "source": "source:us-az:r4-23-202"
@@ -196,6 +224,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised professional experience",
   "place": "place:us-az",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-az:psychboard-spe"

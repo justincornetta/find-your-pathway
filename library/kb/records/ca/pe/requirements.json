@@ -47,6 +47,10 @@
   "kind": "supervised_hours",
   "name": "1,700 hours of approved supervised post-degree practice",
   "place": "place:ca-pe",
+  "quantity": {
+   "unit": "hours",
+   "value": 1700
+  },
   "sources": [
    {
     "source": "source:ca-pe:pe-psych"

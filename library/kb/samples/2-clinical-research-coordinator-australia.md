@@ -10,24 +10,24 @@ What you told us: bachelors in biomedical-science.
 - Illegal outside a narrow medical pathway, and penalties are set state by state. Psilocybin and MDMA stay prohibited (Schedule 9) except in psychiatrist-prescribed treatment under the Authorised Prescriber scheme; psilocin has no medical entry. Possession penalties vary widely: the ACT treats up to 1.5 g of psilocybin as a $100 fine or diversion (since October 2023), South Australia must refer simple possession to an assessment service and is the only state that lists the mushrooms themselves, NSW offers a $400 on-the-spot fine for some first or second low-level offences, and Queensland's maximum is 15 years. Most other states carry up to two years. [5][6][7] (secondary source)
 
 ## Your route
-Route: Typical road to clinical research coordinator (typical) [8][9]
-1. [Done] Bachelor's degree in a related science [8][10]
-2. Good Clinical Practice and human-subjects training · length varies [11]
-    - Note: Which courses count, and how often to refresh, is set by funders and countries; in the US, NIH requires it every three years for NIH-funded trials.
-2. Research assistant or lab position · length varies [8]
+Route: Typical road to clinical research coordinator in Australia (typical) [8][9]
+1. [Done] Bachelor's degree in a related science [9][11]
+2. Good Clinical Practice training accepted by Australian trial sites · about a month [12] [8][12][13]
+2. Research assistant or lab position · length not counted [9]
     - Where you can do this: Monash Clinical Psychedelic Lab and Psychedelic Education Program
     - Where you can do this: Swinburne University psilocybin research (Melbourne)
-3. Paid clinical research experience for certification (optional) · length varies [9][12]
+3. Paid clinical research experience for certification (optional) · about 1.5–3 years [14] [15][16]
     - Note: ACRP can waive up to 1,500 hours for some applicants; unpaid internships and degree coursework don't count toward ACRP hours.
-4. Pass a coordinator certification exam (optional) [13][14]
+4. Pass a coordinator certification exam (optional) [17][18]
 
 ## Totals
-- Time: No step with a recorded length, plus 2 step(s) whose length varies (often a degree). Done and optional steps are left out.
-- One-time fees: none recorded for this route.
+- Time: About a month, not counting: Research assistant or lab position. Full-time study is assumed where noted; done and optional steps are left out.
+- One-time fees: at least A$340.
+    - Good Clinical Practice course from a provider Queensland Health lists, non-member price: A$340 [12]
 
 ## Other ways in
-- ACRP CCRC certification (original, 2 steps) [9]
-- ACRP-CP certification (original, 2 steps) [15]
+- Typical road to clinical research coordinator (typical, 5 steps) [9][15]
+- ACRP CCRC certification (original, 2 steps) [15]
 
 ## Sources
 1. [Monash University Clinical Psychedelic Lab](https://www.monash.edu/medicine/scs/clinical-psychedelic-lab)
@@ -37,13 +37,16 @@ Route: Typical road to clinical research coordinator (typical) [8][9]
 5. [Psychedelic Retreats Australia: psilocybin law by state and territory, read from the legislation registers (reviewed Nov 10, 2026)](https://psychedelicretreats.com.au/guides/is-psilocybin-legal-in-australia-state-by-state/) (secondary)
 6. [ACT Government: drug law reform (in effect October 28, 2023)](https://www.act.gov.au/health/drugs-alcohol-smoking-and-vaping/drug-law-reform)
 7. [TGA: accessing MDMA and psilocybine as a psychiatrist (updated June 22, 2026)](https://www.tga.gov.au/resources/guidance/accessing-mdma-34-methylenedioxy-methamphetamine-and-psilocybine-psychiatrist)
-8. [O*NET OnLine: 11-9121.01 Clinical Research Coordinators](https://www.onetonline.org/link/details/11-9121.01)
-9. [ACRP: Clinical Research Coordinator Certification (CCRC)](https://acrpnet.org/certification/crc-certification)
-10. [BLS Occupational Outlook Handbook: Medical Scientists](https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm)
-11. [ICH E6(R3) Guideline for Good Clinical Practice (EMA page)](https://www.ema.europa.eu/en/scientific-guidelines/ich-e6-good-clinical-practice)
-12. [SOCRA: CCRP Candidate Eligibility](https://socra.org/certification/ccrp-certification-exam/candidate-eligibility/)
-13. [ACRP Certification Handbook (2024)](https://acrpnet.org/wp-content/uploads/2024/06/ACRP_Cert_Handbook_r2.pdf)
-14. [SOCRA CCRP Candidate Handbook 2026](https://www.socra.org/assets/Uploads/SOCRA-CCRP-Candidate-Handbook-2026.pdf)
-15. [ACRP: The ACRP Certified Professional (ACRP-CP), Requirements, Cost and Renewal 2026](https://careers.acrpnet.org/career-resources/on-the-job-3/the-acrp-certified-professional-acrp-cp-requirements-cost-and-renewal-2026-92)
+8. [Sydney Local Health District: Good Clinical Practice training requirements for trial staff (Clinical Trials Governance Framework)](https://www.slhd.nsw.gov.au/RPA/Research/gcp.html)
+9. [O*NET OnLine: 11-9121.01 Clinical Research Coordinators](https://www.onetonline.org/link/details/11-9121.01)
+10. [Queensland Government: skills and qualifications (a bachelor degree may take 3-4 years)](https://www.qld.gov.au/youth/education-employment/going-to-school/skills-and-qualifications2)
+11. [BLS Occupational Outlook Handbook: Medical Scientists](https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm)
+12. [Metro North Health (Queensland): Good Clinical Practice course requirements and providers](https://metronorth.health.qld.gov.au/research/gcp)
+13. [Therapeutic Goods Administration: ICH E6(R3) Guideline for Good Clinical Practice, adopted in Australia (transition 13 January 2026 to 13 January 2027)](https://www.tga.gov.au/resources/resources/international-scientific-guidelines-adopted-australia/ich-e6r3-guideline-good-clinical-practice)
+14. [US Office of Personnel Management: computing hourly rates with the 2,087-hour work year](https://www.opm.gov/policy-data-oversight/pay-leave/pay-administration/fact-sheets/computing-hourly-rates-of-pay-using-the-2087-hour-divisor/)
+15. [ACRP: Clinical Research Coordinator Certification (CCRC)](https://acrpnet.org/certification/crc-certification)
+16. [SOCRA: CCRP Candidate Eligibility](https://socra.org/certification/ccrp-certification-exam/candidate-eligibility/)
+17. [ACRP Certification Handbook (2024)](https://acrpnet.org/wp-content/uploads/2024/06/ACRP_Cert_Handbook_r2.pdf)
+18. [SOCRA CCRP Candidate Handbook 2026](https://www.socra.org/assets/Uploads/SOCRA-CCRP-Candidate-Handbook-2026.pdf)
 
-Data last checked 2026-12-07. Not legal or licensing advice.
+Data last checked 2026-12-08. Not legal or licensing advice.

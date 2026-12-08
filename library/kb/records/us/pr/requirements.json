@@ -148,6 +148,10 @@
   "kind": "supervised_hours",
   "name": "500 hours of practice supervised by a Certified Mentor on the provisional license",
   "place": "place:us-pr",
+  "quantity": {
+   "unit": "hours",
+   "value": 500
+  },
   "sources": [
    {
     "source": "source:us-pr:pr-ley-147"
@@ -193,6 +197,10 @@
   "kind": "supervised_hours",
   "name": "1,500 hours of pharmacy internship",
   "place": "place:us-pr",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
   "sources": [
    {
     "source": "source:us-pr:pr-farm-guide"

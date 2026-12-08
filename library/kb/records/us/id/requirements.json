@@ -19,6 +19,10 @@
   "kind": "supervised_hours",
   "name": "4,000 hours of supervised work with a bachelor's (6,000 with a high school diploma)",
   "place": "place:us-id",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
   "sources": [
    {
     "source": "source:us-id:icrc-adc"
@@ -36,6 +40,10 @@
   "kind": "supervised_hours",
   "name": "200 hours of peer support experience (100 with a human services bachelor's)",
   "place": "place:us-id",
+  "quantity": {
+   "unit": "hours",
+   "value": 200
+  },
   "sources": [
    {
     "source": "source:us-id:id-16-07-19-200"
@@ -78,6 +86,14 @@
   "kind": "supervised_hours",
   "name": "2,000 hours of supervised direct client contact over at least two years",
   "place": "place:us-id",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 2000
+  },
   "sources": [
    {
     "source": "source:us-id:id-cou-zbr"
@@ -95,6 +111,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised clinical experience with 100 hours of face-to-face supervision",
   "place": "place:us-id",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-id:id-24-14-01-100"
@@ -112,6 +132,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised MFT experience with 2,000 direct client hours",
   "place": "place:us-id",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-id:id-mft-app"

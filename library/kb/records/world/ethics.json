@@ -29,7 +29,41 @@
    }
   ],
   "summary": "A master's in bioethics for many applied roles; a PhD for university teaching and research posts.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "quote": "second cycle (typically 90- 120 ECTS credits, with a minimum of 60 credits",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "alsoIn": [

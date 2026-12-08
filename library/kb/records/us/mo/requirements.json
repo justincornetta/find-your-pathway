@@ -78,6 +78,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised experience over 24 to 48 months",
   "place": "place:us-mo",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "months",
+    "value": 24
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-mo:mo-lcsw-app"
@@ -92,6 +100,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised MFT experience, 1,500 in direct client contact",
   "place": "place:us-mo",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-mo:mo-2233-2-020"
@@ -109,6 +121,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised counseling experience, 1,200 in direct client contact",
   "place": "place:us-mo",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-mo:mo-2095-2-020"

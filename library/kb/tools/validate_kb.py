@@ -87,6 +87,7 @@ def acronym_check(records):
         if rec.get("type") in ("source", "place"):
             continue
         texts = [rec.get(k) for k in MEMBER_TEXT if isinstance(rec.get(k), str)]
+        texts += [e["note"] for e in rec.get("typicalTime") or [] if isinstance(e, dict) and e.get("note")]
         texts += [d.get("difference", "") for d in rec.get("distinctions", []) if isinstance(d, dict)]
         found = set()
         for t in texts:
@@ -236,6 +237,25 @@ def iter_refs(rec):
         elif isinstance(val, list):
             for i, v in enumerate(val):
                 yield f"{field}[{i}]", v, allowed
+
+
+def typical_time_check(records, by_id):
+    """typicalTime entries: sources must be source records, places must exist, low <= high."""
+    errors = []
+    for where, rec in records:
+        for i, e in enumerate(rec.get("typicalTime") or []):
+            at = f"{where}.typicalTime[{i}]"
+            for c in e.get("sources") or []:
+                tgt = by_id.get(c.get("source"))
+                tgt = tgt[-1] if isinstance(tgt, tuple) else tgt
+                if not tgt or tgt.get("type") != "source":
+                    errors.append(f"{at}: {c.get('source')} is not a source record")
+            for p in e.get("places") or []:
+                if p not in by_id:
+                    errors.append(f"{at}: {p} does not exist")
+            if e.get("low", 0) > e.get("high", 0):
+                errors.append(f"{at}: low is more than high")
+    return errors
 
 
 def place_segment(place_id):
@@ -433,6 +453,7 @@ def main(argv=None):
     cross, by_id = cross_check(records)
     errors.extend(cross)
     errors.extend(acronym_check(records))
+    errors.extend(typical_time_check(records, by_id))
     if os.path.abspath(args.records) == os.path.abspath(DEFAULT_RECORDS):
         errors.extend(coverage_check(records, by_id))
     due, warnings = upkeep(records, by_id, recheck, today)

@@ -1,0 +1,35 @@
+[
+ {
+  "id": "source:world:ec-ects-year",
+  "kind": "agency_page",
+  "name": "European Commission: European credit system (60 credits equal a full year of study)",
+  "place": "place:world",
+  "publisher": "European Commission",
+  "retrieved": "2026-12-08",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://education.ec.europa.eu/node/1523"
+ },
+ {
+  "id": "source:world:ehea-qualifications-frameworks",
+  "kind": "agency_page",
+  "name": "European Higher Education Area: qualification frameworks (first cycle typically 180-240 credits, second cycle 90-120)",
+  "place": "place:world",
+  "publisher": "European Higher Education Area",
+  "retrieved": "2026-12-08",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ehea.info/bologna-policy/qualification-frameworks/"
+ },
+ {
+  "id": "source:world:opm-2087-hours",
+  "kind": "agency_page",
+  "name": "US Office of Personnel Management: computing hourly rates with the 2,087-hour work year",
+  "place": "place:world",
+  "publisher": "US Office of Personnel Management",
+  "retrieved": "2026-12-08",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.opm.gov/policy-data-oversight/pay-leave/pay-administration/fact-sheets/computing-hourly-rates-of-pay-using-the-2087-hour-divisor/"
+ }
+]

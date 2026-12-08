@@ -180,7 +180,71 @@
    }
   ],
   "summary": "A bachelor's for most entry roles; an MBA or master's for many investment and leadership roles.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:ku-bachelors-length"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Three years in England, Wales and Northern Ireland; four in Scotland.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "locator": "Annex D",
+      "quote": "full-time honours degrees usually take place over three years; in Scotland, they take place over four years",
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:qld-qualifications"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Bachelor's degrees in Europe are typically three or four years of full-time study.",
+    "sources": [
+     {
+      "quote": "first cycle (typically 180-240 ECTS credits)",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "quote": "60 ECTS credits are the equivalent of a full year of study",
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -211,7 +275,71 @@
    }
   ],
   "summary": "Usually a bachelor's in computer science, data science or a related field, though bootcamps and portfolios also open doors.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:ku-bachelors-length"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Three years in England, Wales and Northern Ireland; four in Scotland.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "locator": "Annex D",
+      "quote": "full-time honours degrees usually take place over three years; in Scotland, they take place over four years",
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:qld-qualifications"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Bachelor's degrees in Europe are typically three or four years of full-time study.",
+    "sources": [
+     {
+      "quote": "first cycle (typically 180-240 ECTS credits)",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "quote": "60 ECTS credits are the equivalent of a full year of study",
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

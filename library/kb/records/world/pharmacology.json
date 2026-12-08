@@ -95,7 +95,71 @@
    }
   ],
   "summary": "At least a bachelor's in chemistry or a related field; many research and development jobs need a master's or PhD.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:ku-bachelors-length"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Three years in England, Wales and Northern Ireland; four in Scotland.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "locator": "Annex D",
+      "quote": "full-time honours degrees usually take place over three years; in Scotland, they take place over four years",
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:qld-qualifications"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Bachelor's degrees in Europe are typically three or four years of full-time study.",
+    "sources": [
+     {
+      "quote": "first cycle (typically 180-240 ECTS credits)",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "quote": "60 ECTS credits are the equivalent of a full year of study",
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -158,7 +222,72 @@
    }
   ],
   "summary": "Most pharmacologists hold a PhD in pharmacology, biology or a related life science; some also hold a medical degree.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 5,
+    "note": "Median of 5.6 years from starting a doctoral program (2023).",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "locator": "All fields, since starting doctoral program",
+      "quote": "5.6",
+      "source": "source:us:ncses-sed-2023-time-to-degree"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:glasgow-scqf-levels"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 3,
+    "note": "Three to four years in the UK and Australia; longer in the US.",
+    "sources": [
+     {
+      "source": "source:us:ncses-sed-2023-time-to-degree"
+     },
+     {
+      "source": "source:gb:glasgow-scqf-levels"
+     },
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -187,7 +316,25 @@
    }
   ],
   "summary": "A professional pharmacy degree (a Doctor of Pharmacy in the US; a master's-level pharmacy degree in many other countries).",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4,
+    "note": "Four professional years, plus at least two years of pre-pharmacy study if not done already.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "quote": "at least 2-years of specific pre-professional (undergraduate) coursework followed by 4-academic years",
+      "source": "source:us:aacp-pharmd-length"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

@@ -92,6 +92,10 @@
   "kind": "supervised_hours",
   "name": "6,000 hours of supervised alcohol and drug counseling work",
   "place": "place:us-ma",
+  "quantity": {
+   "unit": "hours",
+   "value": 6000
+  },
   "sources": [
    {
     "source": "source:us-ma:ma-ladc-info"
@@ -106,6 +110,14 @@
   "kind": "supervised_hours",
   "name": "3,500 hours of post-graduate clinical social work over at least two years",
   "place": "place:us-ma",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3500
+  },
   "sources": [
    {
     "source": "source:us-ma:ma-258-9-03"
@@ -134,6 +146,10 @@
   "kind": "supervised_hours",
   "name": "3,360 hours of supervised post-master's experience, 960 in direct client contact",
   "place": "place:us-ma",
+  "quantity": {
+   "unit": "hours",
+   "value": 3360
+  },
   "sources": [
    {
     "source": "source:us-ma:ma-lmhc-lesley"

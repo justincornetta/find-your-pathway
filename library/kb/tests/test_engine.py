@@ -109,8 +109,8 @@ def run(expect, failures):
            "engine: a fee waiver is shown but not applied", failures)
     expect([w["record"] for w in b["waivers"]] == ["route:zz:helper-waiver"], "engine: waiver routes are shown, never applied", failures)
     t = b["totals"]["time"]
-    expect(abs(t["atLeastMonths"] - 2000 / (40 * 52 / 12)) < 0.2, "engine: capped hours become a minimum time", failures)
-    expect("requirement:world:masters" in t["plusVaries"], "engine: a degree with no length is 'length varies'", failures)
+    expect(abs(t["lowMonths"] - 2000 / (40 * 52 / 12)) < 0.2, "engine: capped hours become a minimum time", failures)
+    expect("requirement:world:masters" in t["notCounted"], "engine: a degree with no length and no typical time is not counted", failures)
     expect(step(b, "requirement:world:masters")["opportunities"] == [] and
            any("organization:zz-n:clinic" in s["opportunities"] for s in b["steps"]),
            "engine: a clinic sits beside a practice step, not a degree", failures)
@@ -118,9 +118,9 @@ def run(expect, failures):
 
     a = engine.breakdown(K, "aide2", "zz", holds=["credential:zz:nurse"], today=TODAY)
     expect(step(a, "requirement:zz:any-license")["status"] == "done", "engine: any one of several options meets a step", failures)
-    expect(a["totals"]["time"]["atLeastMonths"] == 12, "engine: same-time steps count once, at the longest", failures)
+    expect(a["totals"]["time"]["lowMonths"] == 12, "engine: same-time steps count once, at the longest", failures)
     a2 = engine.breakdown(K, "aide2", "zz", today=TODAY)
-    expect(a2["totals"]["time"]["atLeastMonths"] == 12 and step(a2, "requirement:zz:any-license")["status"] == "open",
+    expect(a2["totals"]["time"]["lowMonths"] == 12 and step(a2, "requirement:zz:any-license")["status"] == "open",
            "engine: an unmet any-of step stays open", failures)
 
     e = engine.breakdown(K, "helper", "zz-e", today=TODAY)
@@ -128,5 +128,24 @@ def run(expect, failures):
     u = engine.breakdown(K, "helper", "zz-w", today=TODAY)
     expect(any(n["kind"] == "unbuilt" for n in u["notes"]) and u["place"]["record"] == "place:zz",
            "engine: an unbuilt place falls back to its country and says so", failures)
+    K2 = kb()
+    R2 = K2["records"]
+    R2["source:zz:s"]["tier"] = "primary"
+    R2["requirement:world:masters"]["typicalTime"] = [
+        {"low": 2, "high": 3, "unit": "years", "places": ["place:zz-n"], "sources": [{"source": "source:zz:s"}]},
+        {"low": 1, "high": 2, "unit": "years", "sources": [{"source": "source:zz:s"}]}]
+    R2["requirement:world:hours"]["quantity"] = {"value": 2087, "unit": "hours"}
+    n = engine.breakdown(K2, "helper", "zz-n", today=TODAY)
+    st = step(n, "requirement:world:masters")["time"]
+    expect((st["low"], st["high"]) == (24, 36), "engine: the deepest place's typical time wins", failures)
+    e2 = engine.breakdown(K2, "helper", "zz-e", today=TODAY)
+    st = step(e2, "requirement:world:masters")["time"]
+    expect((st["low"], st["high"]) == (12, 24), "engine: the default typical time applies elsewhere", failures)
+    h = step(e2, "requirement:world:hours")["time"]
+    expect((h["low"], h["high"]) == (12, 24) and h["basis"] == "hours", "engine: hours with no weekly limit become full- to half-time years", failures)
+    expect(engine.about(48, 48) == "about 4 years" and engine.about(66, 90) == "about 5.5–7.5 years",
+           "engine: totals read 'about X years' or 'about X–Y years'", failures)
+    expect(engine.lowest_degree_level("A bachelor's for entry roles; a master's or PhD for research roles.") == "bachelors",
+           "engine: a degree step with no level in its name takes the entry level its summary names", failures)
     m = engine.to_markdown(b)
     expect("[no source]" not in m and "## Sources" in m, "engine: every printed line cites a source", failures)

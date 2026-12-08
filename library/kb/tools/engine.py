@@ -32,7 +32,7 @@ ZERO_TIME_KINDS = {"exam", "application", "background_check", "age", "first_aid"
 ONGOING_KINDS = {"continuing_education"}
 DEGREE_LEVELS = {"high_school": 1, "associate": 2, "bachelors": 3, "masters": 4, "doctorate": 5}
 DEGREE_WORDS = [  # checked in order: the highest level named in a requirement wins
-    ("doctorate", r"\b(doctor|doctoral|doctorate|ph\.?d|psy\.?d|m\.?d\.?|juris doctor|j\.?d\.?|medical degree|law degree|pharm\.?d)\b"),
+    ("doctorate", r"\b(doctor|doctoral|doctorate|ph\.?d|psy\.?d|m\.?d\.?|juris doctor|j\.?d\.?|medical degree|law degree|pharm\.?d|pharmacy degree|research degree)\b"),
     ("masters", r"\bmaster"),
     ("bachelors", r"\bbachelor|\bundergraduate degree|\bfirst degree|\bhonours degree"),
     ("associate", r"\bassociate degree|\bassociate's"),
@@ -144,6 +144,13 @@ def degree_level(text):
         if re.search(pat, t):
             return level
     return None
+
+
+def lowest_degree_level(text):
+    """The entry level a summary names ("A bachelor's for entry roles; a master's for...") -> 'bachelors'."""
+    t = text.lower()
+    found = [lvl for lvl, pat in DEGREE_WORDS if re.search(pat, t)]
+    return min(found, key=lambda l: DEGREE_LEVELS[l]) if found else None
 
 
 def field_words(text):
@@ -259,7 +266,7 @@ def breakdown(kb, role, place, degrees=(), holds=(), today=None):
         out_steps.append(line(recs, kb, today, q, order=s["order"], optional=bool(s.get("optional")),
                               kind=q.get("kind"), summary=q.get("summary"), status=status, statusNote=why,
                               route=s["route"], conditions=_student_note(q.get("conditions")),
-                              time=_time(q), questions=[], opportunities=[], changes=[]))
+                              time=_time(q, ch), questions=[], opportunities=[], changes=[]))
 
     # Open questions and coming changes on each step.
     route_ids = {r["id"] for r in main_routes}
@@ -339,6 +346,8 @@ def breakdown(kb, role, place, degrees=(), holds=(), today=None):
         "hiddenRoutes": hidden,
         "notes": notes,
         "dataAsOf": max((r.get("checked") or "") for r in recs.values()),
+        "timeSources": {i: {"id": i, "name": recs[i].get("name"), "url": recs[i].get("url"), "tier": recs[i].get("tier")}
+                        for st in out_steps for i in st["time"].get("sources") or [] if i in recs},
     }
 
 
@@ -379,7 +388,7 @@ def _status(q, degrees, holds):
     kind = q.get("kind")
     text = " ".join(filter(None, [q.get("name"), q.get("summary")]))
     if kind == "degree":
-        need = degree_level(q.get("name") or "") or degree_level(text)
+        need = degree_level(q.get("name") or "") or lowest_degree_level(q.get("summary") or "")
         if not need:
             return "open", None
         best = [d for d in degrees if DEGREE_LEVELS.get(d[0], 0) >= DEGREE_LEVELS[need]]
@@ -401,29 +410,63 @@ def _status(q, degrees, holds):
     return "open", None
 
 
-def _time(q):
-    """{'months': n} or {'varies': True} or {'none': True} or {'ongoing': True}."""
+WORK_YEAR_HOURS = 2087  # US Office of Personnel Management work year (source:world:opm-2087-hours)
+WORK_YEAR_SOURCE = "source:world:opm-2087-hours"
+
+
+def _typical(q, ch):
+    """The typicalTime entry for the deepest place in the chain, else the default entry."""
+    best, best_d = None, -1
+    for e in q.get("typicalTime") or []:
+        places = e.get("places")
+        if not places:
+            if best_d < 0:
+                best, best_d = e, 0
+            continue
+        for p in places:
+            if p in ch:
+                d = len(ch) - ch.index(p)
+                if d > best_d:
+                    best, best_d = e, d
+    return best
+
+
+def _time(q, ch=()):
+    """{'low','high'} in months with 'basis' and 'sources', or {'varies'}, {'none'} or {'ongoing'}."""
     kind = q.get("kind")
     if kind in ONGOING_KINDS:
         return {"ongoing": True}
     qt = q.get("quantity") or {}
     unit, val = qt.get("unit"), qt.get("value")
-    months = None
+    out = None
     if unit == "years":
-        months = val * 12
+        out = {"low": val * 12, "high": val * 12, "basis": "record"}
     elif unit == "months":
-        months = val
+        out = {"low": val, "high": val, "basis": "record"}
     elif unit == "hours" and qt.get("cap"):
         cap = qt["cap"]
         per = {"week": 52 / 12, "month": 1, "year": 1 / 12}.get(cap.get("per"))
         if per:
-            months = val / (cap["value"] * per)
+            m = val / (cap["value"] * per)
+            out = {"low": m, "high": max(m, val / WORK_YEAR_HOURS * 24), "basis": "hours_cap",
+                   "sources": [WORK_YEAR_SOURCE]}
+    elif unit == "hours" and kind in ("supervised_hours", "experience_hours", "practicum", "volunteer"):
+        out = {"low": val / WORK_YEAR_HOURS * 12, "high": val / WORK_YEAR_HOURS * 24, "basis": "hours",
+               "sources": [WORK_YEAR_SOURCE], "note": "Assumes full-time to half-time work."}
     span = qt.get("minimumSpan")
     if span:
         floor = span["value"] * (12 if span["unit"] == "years" else 1)
-        months = max(months or 0, floor)
-    if months is not None:
-        return {"months": round(months, 1)}
+        out = out or {"low": floor, "high": floor, "basis": "record"}
+        out["low"], out["high"] = max(out["low"], floor), max(out["high"], floor)
+    if not out:
+        e = _typical(q, ch)
+        if e:
+            k = 12 if e["unit"] == "years" else 1
+            out = {"low": e["low"] * k, "high": e["high"] * k, "basis": "typical",
+                   "sources": [c["source"] for c in e["sources"]], "note": e.get("note")}
+    if out:
+        out["low"], out["high"] = round(out["low"], 1), round(out["high"], 1)
+        return out
     if kind in ZERO_TIME_KINDS or unit in ("age", "score"):
         return {"none": True}
     return {"varies": True}
@@ -431,18 +474,42 @@ def _time(q):
 
 def _total_time(steps):
     by_order = {}
-    varies = []
+    not_counted = []
     for s in steps:
         if s["status"] == "done" or s["optional"]:
             continue
         t = s["time"]
         if t.get("varies"):
-            varies.append(s["record"])
-        elif "months" in t:
-            by_order[s["order"]] = max(by_order.get(s["order"], 0), t["months"])
-    months = round(sum(by_order.values()), 1)
-    return {"atLeastMonths": months, "atLeastYears": round(months / 12, 1),
-            "plusVaries": varies, "excludes": "done and optional steps"}
+            not_counted.append(s["record"])
+        elif "low" in t:
+            lo, hi = by_order.get(s["order"], (0, 0))
+            by_order[s["order"]] = (max(lo, t["low"]), max(hi, t["high"]))
+    low = round(sum(v[0] for v in by_order.values()), 1)
+    high = round(sum(v[1] for v in by_order.values()), 1)
+    return {"lowMonths": low, "highMonths": high, "text": about(low, high) if high else None,
+            "notCounted": not_counted, "excludes": "done and optional steps"}
+
+
+def _half(x):
+    return round(x * 2) / 2
+
+
+def _yr(x):
+    return f"{x:g}"
+
+
+def about(low_m, high_m):
+    """'about 4 years', 'about 6-8 years', 'about 3 months'."""
+    if high_m < 12:
+        lo, hi = round(low_m), round(high_m)
+        if hi <= 1:
+            return "under a month" if hi < 1 else "about a month"
+        return f"about {hi} months" if lo == hi else f"about {max(lo, 1)}–{hi} months"
+    lo, hi = _half(low_m / 12), _half(high_m / 12)
+    lo = max(lo, 0.5)
+    if lo == hi:
+        return f"about {_yr(hi)} year" + ("" if hi == 1 else "s")
+    return f"about {_yr(lo)}–{_yr(hi)} years"
 
 
 def _fees(recs, kb, today, main_routes, steps, holds, ch):
@@ -556,6 +623,7 @@ def dur(months):
 
 def to_markdown(b):
     L, refs = [], []
+    srcs = b.get("timeSources", {})
 
     def ref(item):
         for s in item.get("sources") or []:
@@ -604,7 +672,11 @@ def to_markdown(b):
     for s in b["steps"]:
         mark = {"done": "Done", "check": "Check", "open": ""}[s["status"]]
         t = s["time"]
-        tt = dur(t["months"]) if "months" in t else "length varies" if t.get("varies") else "ongoing" if t.get("ongoing") else ""
+        tt = about(t["low"], t["high"]) if "low" in t else "length not counted" if t.get("varies") else "ongoing" if t.get("ongoing") else ""
+        if t.get("sources"):
+            ts = [srcs[x] for x in t["sources"] if x in srcs]
+            if ts:
+                tt += " " + ref({"sources": ts, "secondary": any(x["tier"] == "secondary" for x in ts)})
         bits = [f"{s['order']}. {('[' + mark + '] ') if mark else ''}{s['name']}"]
         if s["optional"]:
             bits.append("(optional)")
@@ -625,10 +697,11 @@ def to_markdown(b):
 
     L.append("\n## Totals")
     t = b["totals"]["time"]
-    tl = f"At least {dur(t['atLeastMonths'])}" if t["atLeastMonths"] else "No step with a recorded length"
-    if t["plusVaries"]:
-        tl += f", plus {len(t['plusVaries'])} step(s) whose length varies (often a degree)"
-    L.append(f"- Time: {tl}. Done and optional steps are left out.")
+    tl = t["text"].capitalize() if t["text"] else "Not enough recorded to estimate"
+    stepnames = {x["record"]: x["name"] for x in b["steps"]}
+    if t["notCounted"]:
+        tl += ", not counting: " + "; ".join(stepnames[r] for r in t["notCounted"])
+    L.append(f"- Time: {tl}. Full-time study is assumed where noted; done and optional steps are left out.")
     f = b["totals"]["fees"]
     if f["atLeast"]:
         parts = [money(c, v["low"], v["high"]) for c, v in f["atLeast"].items()]

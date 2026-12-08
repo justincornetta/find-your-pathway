@@ -36,6 +36,10 @@
   "kind": "supervised_hours",
   "name": "500 hours of paid or volunteer work experience",
   "place": "place:us-nh",
+  "quantity": {
+   "unit": "hours",
+   "value": 500
+  },
   "sources": [
    {
     "source": "source:us-nh:nh-alc-rules"
@@ -148,6 +152,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of post-master's clinically supervised counseling",
   "place": "place:us-nh",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-nh:nh-alc-rules"

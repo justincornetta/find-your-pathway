@@ -61,6 +61,10 @@
   "kind": "supervised_hours",
   "name": "450 hours of direct client contact and 100 hours of clinical supervision",
   "place": "place:ca-on",
+  "quantity": {
+   "unit": "hours",
+   "value": 450
+  },
   "sources": [
    {
     "source": "source:ca-on:on-crpo-exam"

@@ -44,6 +44,17 @@
   "url": "https://www.medicalboard.gov.au/Registration/Fees.aspx"
  },
  {
+  "id": "source:au:metronorth-gcp",
+  "kind": "agency_page",
+  "name": "Metro North Health (Queensland): Good Clinical Practice course requirements and providers",
+  "place": "place:au",
+  "publisher": "Metro North Health, Queensland Health",
+  "retrieved": "2026-12-08",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://metronorth.health.qld.gov.au/research/gcp"
+ },
+ {
   "id": "source:au:mma-cpat",
   "kind": "agency_page",
   "name": "Mind Medicine Australia: Certificate in Psychedelic-Assisted Therapies (2027 intakes, fees)",
@@ -154,6 +165,17 @@
   "url": "https://childprotection.sa.gov.au/news-and-events/dcp-news/update-on-social-workers-registration-scheme"
  },
  {
+  "id": "source:au:slhd-gcp-training",
+  "kind": "agency_page",
+  "name": "Sydney Local Health District: Good Clinical Practice training requirements for trial staff (Clinical Trials Governance Framework)",
+  "place": "place:au",
+  "publisher": "NSW Health, Sydney Local Health District",
+  "retrieved": "2026-12-08",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.slhd.nsw.gov.au/RPA/Research/gcp.html"
+ },
+ {
   "id": "source:au:swinburne-trd-2025",
   "kind": "agency_page",
   "name": "Swinburne: Australia's first psychedelic trial for depression produces promising findings (Oct 14, 2025)",
@@ -207,5 +229,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.tga.gov.au/sites/default/files/2026-06/cost-recovery-implementation-statement-2026-27.pdf"
+ },
+ {
+  "id": "source:au:tga-ich-e6r3",
+  "kind": "agency_page",
+  "name": "Therapeutic Goods Administration: ICH E6(R3) Guideline for Good Clinical Practice, adopted in Australia (transition 13 January 2026 to 13 January 2027)",
+  "place": "place:au",
+  "publisher": "Therapeutic Goods Administration",
+  "retrieved": "2026-12-08",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.tga.gov.au/resources/resources/international-scientific-guidelines-adopted-australia/ich-e6r3-guideline-good-clinical-practice"
  }
 ]

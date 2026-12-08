@@ -89,6 +89,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised clinical social work within four years of the master's degree",
   "place": "place:us-nd",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-nd:nd-sw-rules"
@@ -176,6 +180,10 @@
   "kind": "supervised_hours",
   "name": "1,500 hours of supervised predoctoral internship plus 1,500 more supervised hours",
   "place": "place:us-nd",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
   "sources": [
    {
     "source": "source:us-nd:nd-psy-rules"

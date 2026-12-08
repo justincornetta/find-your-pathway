@@ -5,6 +5,10 @@
   "kind": "supervised_hours",
   "name": "2,000 hours under a transition-to-practice agreement",
   "place": "place:us-ne",
+  "quantity": {
+   "unit": "hours",
+   "value": 2000
+  },
   "sources": [
    {
     "source": "source:us-ne:ne-aprn-app"
@@ -22,6 +26,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of MFT experience within the last five years",
   "place": "place:us-ne",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-ne:ne-mhp-app"
@@ -36,6 +44,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of post-degree social work experience",
   "place": "place:us-ne",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-ne:ne-mhp-app"
@@ -106,6 +118,10 @@
   "kind": "supervised_hours",
   "name": "6,000 hours of supervised paid clinical work",
   "place": "place:us-ne",
+  "quantity": {
+   "unit": "hours",
+   "value": 6000
+  },
   "sources": [
    {
     "source": "source:us-ne:ne-ladc-316"
@@ -134,6 +150,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised post-master's practice",
   "place": "place:us-ne",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-ne:ne-mhp-app"

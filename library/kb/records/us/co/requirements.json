@@ -135,6 +135,10 @@
   "name": "40 hours of supervised practicum",
   "place": "place:us-co",
   "psychedelic": true,
+  "quantity": {
+   "unit": "hours",
+   "value": 40
+  },
   "sources": [
    {
     "source": "source:us-co:ccr-755-1-3"

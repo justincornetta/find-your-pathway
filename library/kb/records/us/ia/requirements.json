@@ -5,6 +5,10 @@
   "kind": "supervised_hours",
   "name": "1,000 hours of supervised experience with 24 college credits (3,000 hours without)",
   "place": "place:us-ia",
+  "quantity": {
+   "unit": "hours",
+   "value": 1000
+  },
   "sources": [
    {
     "source": "source:us-ia:ia-ibc-counselor-handbook"
@@ -47,6 +51,14 @@
   "kind": "supervised_hours",
   "name": "4,000 hours of supervised practice over two to six years",
   "place": "place:us-ia",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 4000
+  },
   "sources": [
    {
     "source": "source:us-ia:ia-lisw-guide"
@@ -165,6 +177,10 @@
   "kind": "supervised_hours",
   "name": "500 hours of peer work or volunteering with 25 hours of supervision",
   "place": "place:us-ia",
+  "quantity": {
+   "unit": "hours",
+   "value": 500
+  },
   "sources": [
    {
     "source": "source:us-ia:ia-ibc-prs-handbook"

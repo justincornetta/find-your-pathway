@@ -50,6 +50,10 @@
   "kind": "supervised_hours",
   "name": "2,000 hours of post-master's counseling with people with substance use disorders",
   "place": "place:us-mi",
+  "quantity": {
+   "unit": "hours",
+   "value": 2000
+  },
   "sources": [
    {
     "source": "source:us-mi:mi-mcbap-req"
@@ -120,6 +124,10 @@
   "kind": "supervised_hours",
   "name": "4,000 hours of supervised clinical social work on a limited license",
   "place": "place:us-mi",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
   "sources": [
    {
     "source": "source:us-mi:mi-sw-faq"
@@ -151,6 +159,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours over at least two years under an LPC",
   "place": "place:us-mi",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-mi:mi-r338-1774"

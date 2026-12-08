@@ -22,6 +22,10 @@
   "kind": "supervised_hours",
   "name": "500 hours of work experience and a 25-hour supervised practicum",
   "place": "place:us-nj",
+  "quantity": {
+   "unit": "hours",
+   "value": 500
+  },
   "sources": [
    {
     "source": "source:us-nj:nj-cprs-dhs"
@@ -78,6 +82,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised addiction counseling work",
   "place": "place:us-nj",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-nj:nj-lcadc-faq"
@@ -106,6 +114,14 @@
   "kind": "supervised_hours",
   "name": "4,500 hours of supervised experience at up to 1,500 hours a year",
   "place": "place:us-nj",
+  "quantity": {
+   "cap": {
+    "per": "year",
+    "value": 1500
+   },
+   "unit": "hours",
+   "value": 4500
+  },
   "sources": [
    {
     "source": "source:us-nj:nj-mft-faq"
@@ -120,6 +136,14 @@
   "kind": "supervised_hours",
   "name": "4,500 hours of supervised counseling experience over three years",
   "place": "place:us-nj",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 3
+   },
+   "unit": "hours",
+   "value": 4500
+  },
   "sources": [
    {
     "source": "source:us-nj:nj-pc-faq"

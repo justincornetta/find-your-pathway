@@ -1,0 +1,167 @@
+[
+ {
+  "id": "source:us:aacp-pharmd-length",
+  "kind": "agency_page",
+  "name": "American Association of Colleges of Pharmacy: Doctor of Pharmacy program structure (2 years pre-pharmacy, 4 academic years professional)",
+  "place": "place:us",
+  "publisher": "American Association of Colleges of Pharmacy",
+  "retrieved": "2026-12-08",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.aacp.org/node?page=69"
+ },
+ {
+  "id": "source:us:aamc-road-to-doctor",
+  "kind": "agency_page",
+  "name": "Association of American Medical Colleges: how the federal government helps pave the road to becoming a doctor",
+  "place": "place:us",
+  "publisher": "Association of American Medical Colleges",
+  "retrieved": "2026-12-08",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.aamc.org/advocacy-policy/publication/how-federal-government-helps-pave-road-becoming-doctor"
+ },
+ {
+  "id": "source:us:aapa-pa-education",
+  "kind": "agency_page",
+  "name": "American Academy of Physician Associates: PA education, preparation for excellence (programs typically last 27 months)",
+  "place": "place:us",
+  "publisher": "American Academy of Physician Associates",
+  "retrieved": "2026-12-08",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.aapa.org/download/95921"
+ },
+ {
+  "id": "source:us:aba-accreditation-students",
+  "kind": "agency_page",
+  "name": "American Bar Association: what accreditation means for law students (83 credits)",
+  "place": "place:us",
+  "publisher": "American Bar Association",
+  "retrieved": "2026-12-08",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.americanbar.org/groups/legal_education/resources/law-students/what-accreditation-means-for-law-students"
+ },
+ {
+  "id": "source:us:acgme-psychiatry-length",
+  "kind": "standard_doc",
+  "name": "ACGME Program Requirements for Psychiatry, crosswalk: the program must be 48 months",
+  "place": "place:us",
+  "publisher": "Accreditation Council for Graduate Medical Education",
+  "retrieved": "2026-12-08",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://acgme.org/globalassets/pfassets/programrequirements/crosswalk-documents/psychiatrycrosswalk.pdf"
+ },
+ {
+  "id": "source:us:apa-monitor-2017-time",
+  "kind": "agency_page",
+  "name": "American Psychological Association, Monitor on Psychology (February 2017): psychology doctorates took seven years from starting graduate school",
+  "place": "place:us",
+  "publisher": "American Psychological Association",
+  "retrieved": "2026-12-08",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.apa.org/monitor/2017/02/datapoint"
+ },
+ {
+  "id": "source:us:bu-mhcbm-2025",
+  "kind": "agency_page",
+  "name": "Boston University Mental Health Counseling and Behavioral Medicine Program: annual report 2024-2025 (a two-year program)",
+  "place": "place:us",
+  "publisher": "Boston University",
+  "retrieved": "2026-12-08",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.bumc.bu.edu/gms/files/2026/10/Comprehensive-Assessment-Plan-2024-2025-Final-Report.pdf"
+ },
+ {
+  "id": "source:us:cacrep-2024-standards",
+  "kind": "standard_doc",
+  "name": "2024 CACREP Standards (Standard 1.G: entry-level degrees of at least 60 semester credit hours)",
+  "place": "place:us",
+  "publisher": "Council for Accreditation of Counseling and Related Educational Programs",
+  "retrieved": "2026-12-08",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cacrep.org/wp-content/uploads/2023/12/2024-CACREP-Standards.pdf"
+ },
+ {
+  "id": "source:us:colostate-msw",
+  "kind": "agency_page",
+  "name": "Colorado State University catalog: Master of Social Work (two-year full-time program; advanced standing over three semesters)",
+  "place": "place:us",
+  "publisher": "Colorado State University",
+  "retrieved": "2026-12-08",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://catalog.colostate.edu/general-catalog/colleges/health-human-sciences/school-of-social-work/msw"
+ },
+ {
+  "id": "source:us:fmarion-bsn",
+  "kind": "agency_page",
+  "name": "Francis Marion University nursing programs (about 2 years of prerequisites, then 2 years of nursing courses)",
+  "place": "place:us",
+  "publisher": "Francis Marion University",
+  "retrieved": "2026-12-08",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.fmarion.edu/healthsciences/nursing/programs/"
+ },
+ {
+  "id": "source:us:ku-bachelors-length",
+  "kind": "agency_page",
+  "name": "University of Kansas Admissions: how long it takes to get a bachelor's degree",
+  "place": "place:us",
+  "publisher": "University of Kansas",
+  "retrieved": "2026-12-08",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://admissions.ku.edu/blog/How-Long-Does-It-Take-to-Get-a-Bachelors-Degree"
+ },
+ {
+  "id": "source:us:loyno-jd-residency",
+  "kind": "agency_page",
+  "name": "Loyola University New Orleans College of Law: residency requirements and course loads (three academic years full-time)",
+  "place": "place:us",
+  "publisher": "Loyola University New Orleans",
+  "retrieved": "2026-12-08",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://law.loyno.edu/residency-requirements-course-loads"
+ },
+ {
+  "id": "source:us:ncses-sed-2023-time-to-degree",
+  "kind": "dataset",
+  "name": "National Center for Science and Engineering Statistics, Survey of Earned Doctorates 2023, Table 1-12: median years to research doctorate",
+  "place": "place:us",
+  "publisher": "National Science Foundation",
+  "retrieved": "2026-12-08",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ncses.nsf.gov/pubs/nsf24336/assets/data-tables/tables/nsf24336-tab001-012.pdf"
+ },
+ {
+  "id": "source:us:northwestern-clinical-grad",
+  "kind": "agency_page",
+  "name": "Northwestern University Psychology: what clinical graduate school is like (about five years including internship)",
+  "place": "place:us",
+  "publisher": "Northwestern University",
+  "retrieved": "2026-12-08",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://psychology.northwestern.edu/undergraduate/graduate-studies/areas-of-specialization/considering-clinical-psychology/what-is-graduate-school-like.html"
+ },
+ {
+  "id": "source:us:rochester-np-masters",
+  "kind": "agency_page",
+  "name": "University of Rochester School of Nursing: nurse practitioner master's over 2-3 years full-time",
+  "place": "place:us",
+  "publisher": "University of Rochester",
+  "retrieved": "2026-12-08",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://son.rochester.edu/academics/masters/ampnn/index.html"
+ }
+]

@@ -19,6 +19,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of post-master's clinical social work experience",
   "place": "place:us-gu",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-gu:gu-10gca-12-p2"
@@ -61,6 +65,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of post-graduate clinical experience, with 100 hours of supervision",
   "place": "place:us-gu",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-gu:gu-10gca-12-p2"
@@ -103,6 +111,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of post-graduate clinical experience, with 100 hours of supervision",
   "place": "place:us-gu",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-gu:gu-10gca-12-p2"
@@ -145,6 +157,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of post-graduate clinical experience, with 100 hours of supervision",
   "place": "place:us-gu",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-gu:gu-10gca-12-p2"
@@ -159,6 +175,10 @@
   "kind": "supervised_hours",
   "name": "1,500 hours of practical pharmacy experience",
   "place": "place:us-gu",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
   "sources": [
    {
     "source": "source:us-gu:gu-pharm-exam"

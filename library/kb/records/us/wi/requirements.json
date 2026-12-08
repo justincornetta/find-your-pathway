@@ -5,6 +5,10 @@
   "kind": "experience_hours",
   "name": "3,840 hours of APRN practice working with a physician before independent practice",
   "place": "place:us-wi",
+  "quantity": {
+   "unit": "hours",
+   "value": 3840
+  },
   "sources": [
    {
     "source": "source:us-wi:wi-act17-hall"
@@ -50,6 +54,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised clinical social work (2,000 with a doctorate), 1,000 of them face-to-face",
   "place": "place:us-wi",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-wi:wi-457-08"
@@ -67,6 +75,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised marriage and family therapy, including 1,000 hours of face-to-face client contact",
   "place": "place:us-wi",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-wi:wi-457-10"
@@ -95,6 +107,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised counseling practice, including 1,000 hours of face-to-face client contact",
   "place": "place:us-wi",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-wi:wi-mpsw-12"
@@ -202,6 +218,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised work experience within five years, 1,000 in counseling",
   "place": "place:us-wi",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-wi:wi-sps-161"

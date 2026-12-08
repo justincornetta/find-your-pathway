@@ -41,7 +41,61 @@
     "why": "Psychedelics-focused MA; read its licensure note before choosing it for a counseling path"
    }
   ],
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 2,
+    "note": "At least 60 semester credits; about two years full-time, longer part-time.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "locator": "Section 1, Standard G",
+      "quote": "a minimum of 60 semester credit hours",
+      "source": "source:us:cacrep-2024-standards"
+     },
+     {
+      "source": "source:us:bu-mhcbm-2025"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "quote": "second cycle (typically 90- 120 ECTS credits, with a minimum of 60 credits",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -109,7 +163,53 @@
    }
   ],
   "summary": "A medical degree (MD or DO in the US; MBBS, MBChB or the national equivalent elsewhere), usually after an undergraduate degree with pre-medical science.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "quote": "The majority of medical school programs are four-year programs.",
+      "source": "source:us:aamc-road-to-doctor"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 5,
+    "low": 5,
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:glasgow-degree-lengths"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 5,
+    "low": 4,
+    "note": "Four years in the US after a bachelor's; five or more where medicine is a first degree.",
+    "sources": [
+     {
+      "source": "source:us:aamc-road-to-doctor"
+     },
+     {
+      "source": "source:gb:glasgow-degree-lengths"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -124,7 +224,41 @@
    }
   ],
   "summary": "A master's in marriage and family therapy or a related field, with supervised clinical work with couples and families.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "quote": "second cycle (typically 90- 120 ECTS credits, with a minimum of 60 credits",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -149,7 +283,56 @@
     "why": "Interdisciplinary psychedelic studies certificate"
    }
   ],
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 2,
+    "note": "One year with advanced standing after an accredited social work bachelor's.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:colostate-msw"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "quote": "second cycle (typically 90- 120 ECTS credits, with a minimum of 60 credits",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -164,7 +347,25 @@
    }
   ],
   "summary": "A master's-level physician assistant program; psychiatry experience comes through rotations and later practice.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 2,
+    "note": "About 27 months on average.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "quote": "Programs typically last 27 months",
+      "source": "source:us:aapa-pa-education"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -185,7 +386,23 @@
     "why": "Psychedelic education program for nurses"
    }
   ],
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 2,
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:rochester-np-masters"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -274,7 +491,40 @@
     "why": "Psychedelic research training open to psychiatry residents and fellows"
    }
   ],
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "quote": "must be 48 months in length",
+      "source": "source:us:acgme-psychiatry-length"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 5,
+    "low": 5,
+    "note": "Minimum; many trainees take longer.",
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "quote": "a minimum of 60 months FTE",
+      "source": "source:au:ranzcp-time-fees"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -299,7 +549,27 @@
     "why": "Graduate psychedelic studies alongside psychology training"
    }
   ],
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 7,
+    "low": 5,
+    "note": "Includes the one-year internship.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:apa-monitor-2017-time"
+     },
+     {
+      "source": "source:us:northwestern-clinical-grad"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

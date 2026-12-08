@@ -89,6 +89,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised MFT experience over at least two years (1,500 over one year with a doctorate)",
   "place": "place:us-wv",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-wv:wv-aamft"
@@ -117,6 +125,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised counseling after the master's degree (1,500 after a doctorate), at least half direct client contact",
   "place": "place:us-wv",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-wv:wv-lpc-rule"
@@ -204,6 +216,10 @@
   "kind": "supervised_hours",
   "name": "500 hours of paid or volunteer peer work",
   "place": "place:us-wv",
+  "quantity": {
+   "unit": "hours",
+   "value": 500
+  },
   "sources": [
    {
     "source": "source:us-wv:wv-cbapp-apps"

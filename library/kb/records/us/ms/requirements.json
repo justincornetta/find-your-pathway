@@ -106,6 +106,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours over at least 18 months, 1,200 in direct services",
   "place": "place:us-ms",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "months",
+    "value": 18
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-ms:ms-2201-4-3"

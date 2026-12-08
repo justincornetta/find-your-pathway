@@ -19,6 +19,10 @@
   "kind": "supervised_hours",
   "name": "4,000 hours of supervised work experience as a registered counselor intern",
   "place": "place:us-tx",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
   "sources": [
    {
     "source": "source:us-tx:tx-lcdc-intern"
@@ -33,6 +37,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of post-graduate supervised experience within 24 to 48 consecutive months",
   "place": "place:us-tx",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "months",
+    "value": 24
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-tx:tx-lcsw-req"
@@ -47,6 +59,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised practice over at least 24 months, 1,500 direct (500 with couples or families)",
   "place": "place:us-tx",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "months",
+    "value": 24
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-tx:tx-mft-faq"
@@ -64,6 +84,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised experience over at least 18 months, 1,500 of them direct counseling",
   "place": "place:us-tx",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "months",
+    "value": 18
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-tx:tx-bhec-supervision"
@@ -92,6 +120,10 @@
   "kind": "supervised_hours",
   "name": "250 hours of supervised work experience during a six-month initial certification",
   "place": "place:us-tx",
+  "quantity": {
+   "unit": "hours",
+   "value": 250
+  },
   "sources": [
    {
     "source": "source:us-tx:tx-peer-tac"

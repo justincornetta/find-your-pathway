@@ -5,6 +5,10 @@
   "kind": "supervised_hours",
   "name": "1,000 hours of supervised peer support as a certified trainee",
   "place": "place:us-wa",
+  "quantity": {
+   "unit": "hours",
+   "value": 1000
+  },
   "sources": [
    {
     "source": "source:us-wa:wa-peer-page"
@@ -36,6 +40,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised experience over at least two years, 1,000 of them direct client contact",
   "place": "place:us-wa",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-wa:wa-18-225-090"
@@ -50,6 +62,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised experience, 1,000 of them direct client contact and 500 with couples and families",
   "place": "place:us-wa",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-wa:wa-lmft-page"
@@ -78,6 +94,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised postgraduate counseling (or 36 months full time), 1,200 of them direct",
   "place": "place:us-wa",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-wa:wa-18-225-090"
@@ -143,6 +163,10 @@
   "kind": "supervised_hours",
   "name": "3,300 hours of supervised experience: 300 practicum, a 1,500-hour internship and 1,500 more",
   "place": "place:us-wa",
+  "quantity": {
+   "unit": "hours",
+   "value": 3300
+  },
   "sources": [
    {
     "source": "source:us-wa:wa-psy-page"
@@ -202,6 +226,10 @@
   "kind": "supervised_hours",
   "name": "2,500 hours of supervised substance use disorder counseling with an associate degree",
   "place": "place:us-wa",
+  "quantity": {
+   "unit": "hours",
+   "value": 2500
+  },
   "sources": [
    {
     "source": "source:us-wa:wa-sudp-page"

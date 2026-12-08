@@ -12,22 +12,22 @@ What you told us: bachelors in political-science.
 
 ## Your route
 Route: Attorney in the US (typical) [7]
-1. Degree in public policy, political science or a related field (optional) · length varies [8]
-2. Take the LSAT [9]
-3. JD from an ABA-approved law school · length varies [7]
-4. Pass the MPRE [10]
-5. Pass a state bar exam [11]
-6. Knowledge of drug control law · length varies [12]
+1. [Done] Degree in public policy, political science or a related field (optional) [9]
+2. Take the LSAT [10]
+3. JD from an ABA-approved law school · about 3 years [11][12] (secondary source) [7]
+4. Pass the MPRE [13]
+5. Pass a state bar exam [14]
+6. Knowledge of drug control law · length not counted [15]
 
 ## Totals
-- Time: No step with a recorded length, plus 2 step(s) whose length varies (often a degree). Done and optional steps are left out.
+- Time: About 3 years, not counting: Knowledge of drug control law. Full-time study is assumed where noted; done and optional steps are left out.
 - One-time fees: at least $657.
-    - LSAC Credential Assembly Service: $219 [9]
-    - LSAT registration: $253 (each attempt; a retake costs it again) [9]
-    - MPRE test fee: $185 (each attempt; a retake costs it again) [10]
+    - LSAC Credential Assembly Service: $219 [10]
+    - LSAT registration: $253 (each attempt; a retake costs it again) [10]
+    - MPRE test fee: $185 (each attempt; a retake costs it again) [13]
 
 ## Other ways in
-- Typical road to practicing law (typical, 3 steps) [13]
+- Typical road to practicing law (typical, 3 steps) [16]
 
 ## Sources
 1. [UC Berkeley Center for the Science of Psychedelics](https://psychedelics.berkeley.edu/)
@@ -37,11 +37,14 @@ Route: Attorney in the US (typical) [7]
 5. [Health and Safety Code 11377, Possession of controlled substances (as amended by Prop. 47)](https://law.justia.com/codes/california/code-hsc/division-10/chapter-6/article-5/section-11377) (secondary)
 6. [Stats. 2023, ch. 274 (AB 1021): Health and Safety Code 11150.3, prescribing after federal rescheduling](https://www.naturopathic.ca.gov/meetings/materials/20231214_8e.pdf)
 7. [ABA Section of Legal Education: Accreditation](https://www.americanbar.org/groups/legal_education/about_us/accreditation/)
-8. [BLS Occupational Outlook Handbook: Political Scientists](https://www.bls.gov/ooh/life-physical-and-social-science/political-scientists.htm)
-9. [LSAC: LSAT and CAS fees](https://www.lsac.org/lsat/lsat-dates-deadlines-score-release-dates/lsat-cas-fees)
-10. [NCBE: Registering for the MPRE](https://www.ncbex.org/EXAMS/MPRE/REGISTRATION)
-11. [NCBE: Registering for the MBE (NextGen transition)](https://www.ncbex.org/exams/mbe/registering-mbe)
-12. [UN Convention on Psychotropic Substances, 1971 (UNODC text)](https://www.unodc.org/pdf/convention_1971_en.pdf)
-13. [BLS Occupational Outlook Handbook: Lawyers](https://www.bls.gov/ooh/legal/lawyers.htm)
+8. [University of Kansas Admissions: how long it takes to get a bachelor's degree](https://admissions.ku.edu/blog/How-Long-Does-It-Take-to-Get-a-Bachelors-Degree) (secondary)
+9. [BLS Occupational Outlook Handbook: Political Scientists](https://www.bls.gov/ooh/life-physical-and-social-science/political-scientists.htm)
+10. [LSAC: LSAT and CAS fees](https://www.lsac.org/lsat/lsat-dates-deadlines-score-release-dates/lsat-cas-fees)
+11. [American Bar Association: what accreditation means for law students (83 credits)](https://www.americanbar.org/groups/legal_education/resources/law-students/what-accreditation-means-for-law-students)
+12. [Loyola University New Orleans College of Law: residency requirements and course loads (three academic years full-time)](https://law.loyno.edu/residency-requirements-course-loads) (secondary)
+13. [NCBE: Registering for the MPRE](https://www.ncbex.org/EXAMS/MPRE/REGISTRATION)
+14. [NCBE: Registering for the MBE (NextGen transition)](https://www.ncbex.org/exams/mbe/registering-mbe)
+15. [UN Convention on Psychotropic Substances, 1971 (UNODC text)](https://www.unodc.org/pdf/convention_1971_en.pdf)
+16. [BLS Occupational Outlook Handbook: Lawyers](https://www.bls.gov/ooh/legal/lawyers.htm)
 
-Data last checked 2026-12-07. Not legal or licensing advice.
+Data last checked 2026-12-08. Not legal or licensing advice.

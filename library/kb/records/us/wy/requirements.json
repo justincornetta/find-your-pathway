@@ -19,6 +19,10 @@
   "kind": "supervised_hours",
   "name": "500 hours of peer work within two years, with 25 hours of supervision",
   "place": "place:us-wy",
+  "quantity": {
+   "unit": "hours",
+   "value": 500
+  },
   "sources": [
    {
     "source": "source:us-wy:wy-peer-app"
@@ -61,6 +65,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised addictions therapy after the degree, 1,200 of them direct client contact",
   "place": "place:us-wy",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-wy:wy-lat-rule"
@@ -75,6 +83,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised clinical experience after the degree, 1,200 of them direct client contact",
   "place": "place:us-wy",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-wy:wy-lcsw-rule"
@@ -89,6 +101,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised clinical experience, 1,200 direct and 500 of those with couples and families",
   "place": "place:us-wy",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-wy:wy-lmft-rule"
@@ -103,6 +119,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised clinical experience after the degree, 1,200 of them direct client contact",
   "place": "place:us-wy",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-wy:wy-lpc-rule"
@@ -131,6 +151,10 @@
   "kind": "supervised_hours",
   "name": "1,200 hours of practical experience as a licensed pharmacy intern",
   "place": "place:us-wy",
+  "quantity": {
+   "unit": "hours",
+   "value": 1200
+  },
   "sources": [
    {
     "source": "source:us-wy:wy-pharm-faq"
@@ -145,6 +169,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of supervised experience over at least two years",
   "place": "place:us-wy",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-wy:wy-psy-exp"

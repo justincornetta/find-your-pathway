@@ -154,6 +154,10 @@
   "kind": "supervised_hours",
   "name": "3,000 hours of post-graduate clinical experience with 100 hours of face-to-face supervision",
   "place": "place:us-in",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-in:in-lmhc-exp-form"

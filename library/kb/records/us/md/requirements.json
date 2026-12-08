@@ -5,6 +5,10 @@
   "kind": "supervised_hours",
   "name": "500 hours of supervised peer work with 30 hours of supervision",
   "place": "place:us-md",
+  "quantity": {
+   "unit": "hours",
+   "value": 500
+  },
   "sources": [
    {
     "source": "source:us-md:md-cprs"
@@ -61,6 +65,14 @@
   "kind": "supervised_hours",
   "name": "2,000 hours over two years of supervised alcohol and drug counseling",
   "place": "place:us-md",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 2000
+  },
   "sources": [
    {
     "source": "source:us-md:md-lcadc-app"
@@ -89,6 +101,14 @@
   "kind": "supervised_hours",
   "name": "2,000 hours over two years of supervised MFT experience after the master's degree",
   "place": "place:us-md",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 2000
+  },
   "sources": [
    {
     "source": "source:us-md:md-lcmft-req"
@@ -103,6 +123,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours over three years of supervised clinical experience",
   "place": "place:us-md",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 3
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-md:md-lcpc-app"
@@ -120,6 +148,14 @@
   "kind": "supervised_hours",
   "name": "3,000 hours over at least two years (104 weeks) of supervised clinical social work",
   "place": "place:us-md",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
   "sources": [
    {
     "source": "source:us-md:md-sw-paper-app"
@@ -165,6 +201,14 @@
   "kind": "supervised_hours",
   "name": "3,250 hours (two years) of supervised professional experience",
   "place": "place:us-md",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3250
+  },
   "sources": [
    {
     "source": "source:us-md:md-10-36-01-04"

@@ -19,6 +19,10 @@
   "kind": "supervised_hours",
   "name": "1,500 hours of supervised practice within two years",
   "place": "place:lt",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
   "sources": [
    {
     "source": "source:lt:psych-law"

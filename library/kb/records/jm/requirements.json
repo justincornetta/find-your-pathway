@@ -5,6 +5,10 @@
   "kind": "supervised_hours",
   "name": "2,500 hours of post-degree supervised practice",
   "place": "place:jm",
+  "quantity": {
+   "unit": "hours",
+   "value": 2500
+  },
   "sources": [
    {
     "source": "source:jm:cpsm-services"
