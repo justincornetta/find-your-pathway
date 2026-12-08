@@ -1,5 +1,71 @@
 [
  {
+  "id": "source:us-or:oha-active-programs",
+  "kind": "agency_page",
+  "name": "Oregon Psilocybin Services: current active psilocybin training programs (updated Oct 22, 2026)",
+  "place": "place:us-or",
+  "publisher": "Oregon Health Authority",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/Active-Psilocybin-Training-Programs.pdf"
+ },
+ {
+  "id": "source:us-or:oha-fac-fact",
+  "kind": "agency_page",
+  "name": "Oregon Psilocybin Services: how to become a licensed facilitator",
+  "place": "place:us-or",
+  "publisher": "Oregon Health Authority",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/Facilitator-License-Fact-Sheet.pdf"
+ },
+ {
+  "id": "source:us-or:oha-mcap",
+  "kind": "agency_page",
+  "name": "Oregon Health Authority: Medical Cannabis and Psilocybin Section (psilocybin program)",
+  "place": "place:us-or",
+  "publisher": "Oregon Health Authority",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.oregon.gov/oha/ph/preventionwellness/pages/oregon-psilocybin-services.aspx"
+ },
+ {
+  "id": "source:us-or:oha-ship",
+  "kind": "agency_page",
+  "name": "Oregon Psilocybin Services and the State Health Improvement Plan (OHSU NIDA-funded study)",
+  "place": "place:us-or",
+  "publisher": "Oregon Health Authority",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/OPS-SHIP-Fact-Sheet.pdf"
+ },
+ {
+  "id": "source:us-or:oha-training",
+  "kind": "agency_page",
+  "name": "Oregon Psilocybin Services: training program information",
+  "place": "place:us-or",
+  "publisher": "Oregon Health Authority",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.oregon.gov/oha/ph/preventionwellness/pages/psilocybin-training-program-approval.aspx"
+ },
+ {
+  "id": "source:us-or:ohsu-open-2024",
+  "kind": "agency_page",
+  "name": "OHSU News: best practices for supervised psilocybin; OPEN research group (June 19, 2024)",
+  "place": "place:us-or",
+  "publisher": "Oregon Health & Science University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://news.ohsu.edu/2024/06/19/new-study-establishes-best-practices-for-supervised-psilocybin"
+ },
+ {
   "id": "source:us-or:or-amh-peer",
   "kind": "agency_page",
   "name": "OHA Behavioral Health: Peer-delivered services",

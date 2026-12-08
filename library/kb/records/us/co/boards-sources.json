@@ -79,6 +79,39 @@
   "url": "https://cdphe.colorado.gov/prevention-and-wellness/colorado-public-health-harm-reduction-legislation"
  },
  {
+  "id": "source:us-co:co-dpo-nm",
+  "kind": "agency_page",
+  "name": "Colorado Division of Professions and Occupations: Natural Medicine",
+  "place": "place:us-co",
+  "publisher": "Colorado Department of Regulatory Agencies",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dpo.colorado.gov/NaturalMedicine"
+ },
+ {
+  "id": "source:us-co:co-dpo-nm-faq",
+  "kind": "agency_page",
+  "name": "Colorado Division of Professions and Occupations: Natural Medicine FAQ (training, clinical facilitator)",
+  "place": "place:us-co",
+  "publisher": "Colorado Department of Regulatory Agencies",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dpo.colorado.gov/NaturalMedicine/FAQ"
+ },
+ {
+  "id": "source:us-co:co-nmd",
+  "kind": "agency_page",
+  "name": "Colorado Department of Revenue: Natural Medicine Division (business licenses)",
+  "place": "place:us-co",
+  "publisher": "Colorado Department of Revenue",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nmd.colorado.gov/"
+ },
+ {
   "id": "source:us-co:copa-cpfs",
   "kind": "handbook",
   "name": "Colorado Providers Association: Certified Peer and Family Specialist credential (packet to the Commission on Medicaid)",
@@ -154,6 +187,28 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://colorado.public.law/statutes/crs_18-18-203"
+ },
+ {
+  "id": "source:us-co:cud-cpr",
+  "kind": "agency_page",
+  "name": "CU Denver Center for Psychedelic Research",
+  "place": "place:us-co",
+  "publisher": "University of Colorado Denver",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://clas.ucdenver.edu/psychedelic-research/"
+ },
+ {
+  "id": "source:us-co:cud-cpr-ftp",
+  "kind": "agency_page",
+  "name": "CU Denver Center for Psychedelic Research: Facilitator Training Program (spring and summer 2027)",
+  "place": "place:us-co",
+  "publisher": "University of Colorado Denver",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://clas.ucdenver.edu/psychedelic-research/education-and-training-psychedelic-science-and-facilitation"
  },
  {
   "id": "source:us-co:dpo-addiction",
@@ -277,6 +332,17 @@
   "url": "https://hcpf.colorado.gov/peerservices"
  },
  {
+  "id": "source:us-co:memoru-pft",
+  "kind": "agency_page",
+  "name": "Memoru Center for Visionary Healing Arts: Psychedelic Facilitator Training",
+  "place": "place:us-co",
+  "publisher": "Memoru Center for Visionary Healing Arts",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://memorucenter.org/training-program/psychedelic-facilitator-training/"
+ },
+ {
   "id": "source:us-co:msud-sw-flowchart",
   "kind": "handbook",
   "name": "MSU Denver: Colorado social work licensure flowchart (April 2025)",
@@ -298,6 +364,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.mycoloradojourney.gov/careers/135"
+ },
+ {
+  "id": "source:us-co:naropa-separation",
+  "kind": "agency_page",
+  "name": "Naropa University: separation of Center for Psychedelic Studies (psychedelic studies minor stays at Naropa)",
+  "place": "place:us-co",
+  "publisher": "Naropa University",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.naropa.edu/media-resources/press-releases/separation-of-center-for-psychedelic-studies/"
  },
  {
   "id": "source:us-co:odu-psy-disclosure",

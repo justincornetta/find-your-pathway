@@ -1,0 +1,86 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-or:approved-training-programs",
+  "kind": "training_program",
+  "name": "Oregon-approved psilocybin facilitator training programs",
+  "notes": "As of October 2026 the list includes InnerTrek, Changa Institute, Oregon Psychedelic Institute, Acadia Professional Learning and others; programs must also be licensed by the Higher Education Coordinating Commission. Ask each program about cost and practicum.",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psilocybin-facilitator",
+   "role:world:facilitator-trainer",
+   "role:world:integration-coach"
+  ],
+  "role": "The state's list of active training programs whose curriculum qualifies graduates for an Oregon facilitator license, including Oregon-based schools in Portland, Eugene, Ashland and elsewhere.",
+  "sources": [
+   {
+    "source": "source:us-or:oha-active-programs"
+   },
+   {
+    "source": "source:us-or:oha-training"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/Active-Psilocybin-Training-Programs.pdf"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-or:ohsu-open",
+  "kind": "research",
+  "name": "OHSU psilocybin services research (Open Psilocybin Evaluation Nexus)",
+  "notes": "Good fit for public health, addiction medicine and implementation research; ask about research assistant roles.",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:public-health-researcher",
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-coordinator",
+   "role:world:data-scientist",
+   "role:world:drug-policy-researcher"
+  ],
+  "role": "Oregon Health and Science University researchers study the safety and outcomes of Oregon's legal psilocybin services, including a National Institute on Drug Abuse study of substance use after services.",
+  "sources": [
+   {
+    "source": "source:us-or:ohsu-open-2024"
+   },
+   {
+    "source": "source:us-or:oha-ship"
+   }
+  ],
+  "type": "organization",
+  "url": "https://news.ohsu.edu/2024/06/19/new-study-establishes-best-practices-for-supervised-psilocybin"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-or:psilocybin-services",
+  "kind": "government",
+  "name": "Oregon Psilocybin Services (Oregon Health Authority)",
+  "notes": "Facilitators must be 21 or older with a high school diploma, complete an approved training program, pass the state exam and a background check, and pay a $2,000 annual license fee; four hours of continuing education a year from 2026.",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psilocybin-facilitator",
+   "role:world:clinic-manager",
+   "role:world:mycologist-cultivator",
+   "role:world:analytical-chemist",
+   "role:world:compliance-officer",
+   "role:world:government-regulator",
+   "role:world:retreat-center-operator"
+  ],
+  "role": "The first US state program for legal supervised psilocybin: licenses facilitators, service centers, manufacturers and testing labs. Merged into the Medical Cannabis and Psilocybin Section in September 2026.",
+  "sources": [
+   {
+    "source": "source:us-or:oha-mcap"
+   },
+   {
+    "source": "source:us-or:oha-fac-fact"
+   },
+   {
+    "source": "source:us-or:oha-training"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.oregon.gov/oha/ph/preventionwellness/pages/oregon-psilocybin-services.aspx"
+ }
+]

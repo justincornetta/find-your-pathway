@@ -194,6 +194,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "Oregon's public academic health center.",
+  "id": "term:us-or:ohsu",
+  "name": "OHSU",
+  "place": "place:us-or",
+  "refs": [
+   "organization:us-or:ohsu-open"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:ohsu-open-2024"
+   }
+  ],
+  "stands": "Oregon Health and Science University",
+  "type": "term",
+  "url": "https://www.ohsu.edu"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Oregon agency that licenses cannabis businesses and issues marijuana worker permits.",
   "id": "term:us-or:olcc",
   "name": "OLCC",
@@ -209,6 +227,24 @@
   "stands": "Oregon Liquor and Cannabis Commission",
   "type": "term",
   "url": "https://www.oregon.gov/olcc"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "An OHSU-based research group studying psilocybin services.",
+  "id": "term:us-or:open",
+  "name": "OPEN",
+  "place": "place:us-or",
+  "refs": [
+   "organization:us-or:ohsu-open"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:ohsu-open-2024"
+   }
+  ],
+  "stands": "Open Psilocybin Evaluation Nexus",
+  "type": "term",
+  "url": "https://news.ohsu.edu"
  },
  {
   "checked": "2026-12-04",

@@ -13,5 +13,91 @@
   ],
   "type": "organization",
   "url": "https://coprovidersassociation.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-co:cu-denver-cpr",
+  "kind": "research_center",
+  "name": "CU Denver Center for Psychedelic Research",
+  "notes": "The 18-week, 160-hour virtual training costs $7,500 plus materials; practicum is separate. Spring 2027 applications are due December 10, 2026; summer 2027 by April 16, 2027.",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psilocybin-facilitator",
+   "role:world:psychedelic-researcher",
+   "role:world:public-health-researcher",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:facilitator-trainer"
+  ],
+  "role": "A research center (founded 2024) studying psychedelic effects, mechanisms and public health impact, which also runs a state-approved facilitator training program.",
+  "sources": [
+   {
+    "source": "source:us-co:cud-cpr"
+   },
+   {
+    "source": "source:us-co:cud-cpr-ftp"
+   }
+  ],
+  "type": "organization",
+  "url": "https://clas.ucdenver.edu/psychedelic-research/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-co:memoru",
+  "kind": "training_program",
+  "name": "Memoru Center for Visionary Healing Arts (Boulder)",
+  "notes": "Tuition $7,955; open to anyone 21 or older with relevant experience. The 2026 cohort is closed. Naropa University keeps a bachelor's minor in psychedelic studies.",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psilocybin-facilitator",
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:chaplain",
+   "role:world:ketamine-assisted-clinician",
+   "role:world:facilitator-trainer"
+  ],
+  "role": "A training, research and clinical center (formerly Naropa's Center for Psychedelic Studies) offering an eight-month, 150-hour state-approved facilitator training with a practicum at its own healing center.",
+  "sources": [
+   {
+    "source": "source:us-co:memoru-pft"
+   },
+   {
+    "source": "source:us-co:naropa-separation"
+   }
+  ],
+  "type": "organization",
+  "url": "https://memorucenter.org/training-program/psychedelic-facilitator-training/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-co:natural-medicine-program",
+  "kind": "government",
+  "name": "Colorado Natural Medicine Program (facilitator and business licensing)",
+  "notes": "Facilitators need 150 hours of state-approved training, a 40-hour practicum, 40 hours of consultation and Basic Life Support, and must be 21 or older. Licensed clinicians (counselors, social workers, psychologists, nurses, doctors) can add a clinical facilitator license. Jobs exist at healing centers and licensed businesses.",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psilocybin-facilitator",
+   "role:world:clinic-manager",
+   "role:world:mycologist-cultivator",
+   "role:world:analytical-chemist",
+   "role:world:compliance-officer",
+   "role:world:government-regulator",
+   "role:world:mental-health-counselor"
+  ],
+  "role": "Colorado's legal psilocybin program: the regulatory division licenses facilitators and clinical facilitators, and the revenue department licenses healing centers, cultivators, manufacturers and testing labs.",
+  "sources": [
+   {
+    "source": "source:us-co:co-dpo-nm"
+   },
+   {
+    "source": "source:us-co:co-dpo-nm-faq"
+   },
+   {
+    "source": "source:us-co:co-nmd"
+   }
+  ],
+  "type": "organization",
+  "url": "https://dpo.colorado.gov/NaturalMedicine"
  }
 ]

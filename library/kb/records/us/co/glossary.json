@@ -127,6 +127,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "Colorado's public university system.",
+  "id": "term:us-co:cu",
+  "name": "CU",
+  "place": "place:us-co",
+  "refs": [
+   "organization:us-co:cu-denver-cpr"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:cud-cpr"
+   }
+  ],
+  "stands": "University of Colorado",
+  "type": "term",
+  "url": "https://www.cu.edu"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "The part of Colorado's Department of Regulatory Agencies (DORA) that licenses professionals, including natural medicine facilitators.",
   "id": "term:us-co:dpo",
   "name": "DPO",
