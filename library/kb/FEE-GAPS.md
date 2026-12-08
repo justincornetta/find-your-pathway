@@ -227,8 +227,8 @@ Facts recorded on partial evidence, to confirm before the pull request. Generate
 
 ## us
 
-- **Where does the paused DEA rulemaking on moving all marijuana to Schedule III stand?** (rule:us:marijuana-full-rescheduling, rule:us:schedule-i): Validator recheck flagged Dec 6, 2026. The hearing was paused in late September 2026; at the final pass, check for a resumed hearing, a final rule or a withdrawal, and update the Schedule I record if anything changed.
-- **Did the DEA telemedicine special registration rule take effect Jan 1, 2027 as published?** (rule:us:telemedicine-special-registration, credential:us:dea-practitioner, credential:us:dea-telemedicine-registration): Validator recheck flagged Dec 6, 2026. At the final pass, confirm the effective date held (no delay notice), then mark the rule in force and the 2026 telemedicine flexibilities expired, and recheck both DEA credentials against it.
+- **Where does the paused DEA rulemaking on moving all marijuana to Schedule III stand?** (rule:us:marijuana-full-rescheduling, rule:us:schedule-i): Checked Dec 7, 2026: briefing closed Nov 5, 2026 and the judge's recommended decision is pending; the regulations set no deadline. The April 28, 2026 medical order is also under challenge in the D.C. Circuit. Recheck before the pull request; nothing has changed the Schedule I record yet.
+- **Did the DEA telemedicine special registration rule take effect Jan 1, 2027 as published?** (rule:us:telemedicine-special-registration, credential:us:dea-practitioner, credential:us:dea-telemedicine-registration): Checked Dec 7, 2026: DEA's Dec 2 press release and the Federal Register still give Jan 1, 2027, with no delay notice. It cannot be confirmed in force until that date; on or after Jan 2, 2027, mark the rule in force and the 2026 telemedicine flexibilities expired, and recheck both DEA credentials.
 
 ## us-as
 

@@ -65,7 +65,7 @@
   "type": "rule"
  },
  {
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "citation": "DEA rulemaking on rescheduling marijuana (formal hearing began June 29, 2026)",
   "governs": [
    "rule:us:schedule-i"
@@ -81,13 +81,16 @@
    },
    {
     "source": "source:us:marijuana-hearing-paused"
+   },
+   {
+    "source": "source:us:mm-rescheduling-final-briefs"
    }
   ],
   "status": "proposed",
   "substances": [
    "cannabis"
   ],
-  "summary": "A separate rulemaking on moving all marijuana to Schedule III. The hearing began June 29, 2026; DEA's chief administrative law judge paused the proceeding in late September 2026. Until a final rule, adult-use marijuana remains Schedule I.",
+  "summary": "A separate rulemaking on moving all marijuana to Schedule III. The hearing ran from June 29, 2026; after a pause to admit a federal watchdog report on scheduling, final briefs were filed November 5, 2026 and DEA asked the judge to recommend Schedule III. No recommended decision or final rule had been published as of December 7, 2026. Until a final rule, adult-use marijuana remains Schedule I.",
   "type": "rule"
  },
  {
@@ -252,7 +255,7 @@
   "type": "rule"
  },
  {
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "citation": "91 FR 77660 (Dec 2, 2026), FR Doc. 2026-24421",
   "effective": "2027-01-01",
   "governs": [
@@ -267,13 +270,16 @@
   "sources": [
    {
     "source": "source:us:fr-2026-24421"
+   },
+   {
+    "source": "source:us:dea-telemedicine-press"
    }
   ],
   "status": "adopted_pending",
   "substances": [
    "ketamine"
   ],
-  "summary": "Takes effect Jan 1, 2027. Current audio-video prescribing carries on through Aug 15, 2027; to keep prescribing controlled medications to patients never seen in person after that, a practitioner needs a new DEA special registration plus a state telemedicine registration for each state where patients are located. Applications filed by Aug 15, 2027 allow prescribing to continue while DEA reviews them.",
+  "summary": "Takes effect Jan 1, 2027. Current audio-video prescribing carries on through Aug 15, 2027; to keep prescribing controlled medications to patients never seen in person after that, a practitioner needs a new DEA special registration plus a state telemedicine registration for each state where patients are located. Applications filed by Aug 15, 2027 allow prescribing to continue while DEA reviews them; DEA expects to open online applications by June 15, 2027.",
   "type": "rule"
  }
 ]

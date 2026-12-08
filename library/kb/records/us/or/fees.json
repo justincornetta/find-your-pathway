@@ -1,7 +1,7 @@
 [
  {
   "amount": 10000,
-  "checked": "2026-12-03",
+  "checked": "2026-12-07",
   "currency": "USD",
   "for": "credential:us-or:psilocybin-service-center",
   "id": "fee:us-or:business-annual",
@@ -12,6 +12,9 @@
   "psychedelic": true,
   "sources": [
    {
+    "source": "source:us-or:ops-2026-statement"
+   },
+   {
     "source": "source:us-or:ops-rules-guidance"
    },
    {
@@ -21,11 +24,11 @@
   ],
   "stage": "initial_license",
   "type": "fee",
-  "waivedIf": "Reduced to $5,000 for qualifying service centers and manufacturers under current rules; the 2026 proposed rules would end reduced fees."
+  "waivedIf": "Reduced to $5,000 for qualifying service centers and manufacturers. The 2026 proposal to end reduced fees was dropped in September 2026."
  },
  {
   "amount": 500,
-  "checked": "2026-12-03",
+  "checked": "2026-12-07",
   "currency": "USD",
   "for": "credential:us-or:psilocybin-service-center",
   "id": "fee:us-or:business-application",
@@ -36,6 +39,9 @@
   "psychedelic": true,
   "sources": [
    {
+    "source": "source:us-or:ops-2026-statement"
+   },
+   {
     "locator": "333-333-4060(1)(a)",
     "source": "source:us-or:oar-333-333"
    }
@@ -45,7 +51,7 @@
  },
  {
   "amount": 2000,
-  "checked": "2026-12-03",
+  "checked": "2026-12-07",
   "currency": "USD",
   "for": "credential:us-or:psilocybin-facilitator",
   "id": "fee:us-or:facilitator-annual",
@@ -54,6 +60,9 @@
   "place": "place:us-or",
   "psychedelic": true,
   "sources": [
+   {
+    "source": "source:us-or:ops-2026-statement"
+   },
    {
     "source": "source:us-or:ops-facilitator-fact-sheet"
    },
@@ -71,7 +80,7 @@
  },
  {
   "amount": 150,
-  "checked": "2026-12-03",
+  "checked": "2026-12-07",
   "currency": "USD",
   "for": "credential:us-or:psilocybin-facilitator",
   "id": "fee:us-or:facilitator-application",
@@ -80,6 +89,9 @@
   "place": "place:us-or",
   "psychedelic": true,
   "sources": [
+   {
+    "source": "source:us-or:ops-2026-statement"
+   },
    {
     "locator": "333-333-4060(1)(b)",
     "source": "source:us-or:oar-333-333"

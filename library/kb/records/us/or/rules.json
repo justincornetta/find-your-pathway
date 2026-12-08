@@ -53,30 +53,31 @@
   "type": "rule"
  },
  {
-  "checked": "2026-12-03",
-  "citation": "OAR 333-333 (2026 annual rulemaking)",
+  "checked": "2026-12-07",
+  "citation": "OAR 333-333 (2026 annual rulemaking, part two)",
+  "effective": "2027-01-15",
   "governs": [
    "credential:us-or:psilocybin-facilitator",
-   "fee:us-or:facilitator-annual",
-   "fee:us-or:business-annual",
-   "fee:us-or:facilitator-application",
-   "fee:us-or:business-application"
+   "credential:us-or:psilocybin-service-center"
   ],
   "id": "rule:us-or:oar-333-333-2026-proposed",
   "kind": "regulation",
-  "name": "2026 proposed amendments to OAR 333-333",
+  "name": "2026 proposed amendments to OAR 333-333 (part two, no fee changes)",
   "place": "place:us-or",
   "psychedelic": true,
   "replaces": "rule:us-or:oar-333-333",
   "sources": [
    {
-    "source": "source:us-or:ops-2026-nprm"
+    "source": "source:us-or:ops-2026-rulemaking-page"
    },
    {
-    "source": "source:us-or:ops-2026-rac-message"
+    "source": "source:us-or:ops-2026-statement"
    },
    {
     "source": "source:us-or:ops-rules-page"
+   },
+   {
+    "source": "source:us-or:ops-2026-nprm"
    },
    {
     "source": "source:us-or:lucid-ops-fees-2026"
@@ -86,7 +87,7 @@
   "substances": [
    "psilocybin"
   ],
-  "summary": "Proposed in June 2026 to implement HB 4040 and to double license fees and end reduced fees. On September 22, 2026 the Oregon Health Authority shelved the fee increases, so the current fees and reduced rates stay; it began a new rulemaking for the non-fee changes, with a planned effective date of January 15, 2027.",
+  "summary": "The first 2026 proposal would have doubled license fees and ended reduced fees; on September 22, 2026 the Oregon Health Authority dropped it and will not adopt the fee increases. A second proposal without fee changes, including revised client rights and informed consent rules, was open for comment December 1 to 21, 2026, with a planned effective date of January 15, 2027.",
   "type": "rule"
  },
  {
