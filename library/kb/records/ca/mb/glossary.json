@@ -55,6 +55,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "An organization working with 63 First Nations in Manitoba.",
+  "id": "term:ca-mb:fnhssm",
+  "name": "FNHSSM",
+  "place": "place:ca-mb",
+  "refs": [
+   "organization:ca-mb:fnhssm-pat-education"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-mb:nct07806786"
+   }
+  ],
+  "stands": "First Nations Health and Social Secretariat of Manitoba",
+  "type": "term",
+  "url": "https://clinicaltrials.gov/study/NCT07806786"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Regulates social workers in Manitoba.",
   "id": "term:ca-mb:mcsw",
   "name": "MCSW",

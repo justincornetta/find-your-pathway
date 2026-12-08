@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:ca-mb:can-pact-2025",
+  "kind": "dataset",
+  "name": "Current Oncology: the Canadian Network for Psychedelic-Assisted Cancer Therapy program overview (2025)",
+  "place": "place:ca-mb",
+  "publisher": "Current Oncology",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.mdpi.com/1718-7729/33/1/7"
+ },
+ {
   "id": "source:ca-mb:mb-cphm-fees",
   "kind": "fee_schedule",
   "name": "CPhM 2026 fee schedule (Schedule A to the bylaws)",
@@ -141,5 +152,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://mcsw.ca/applicants/other-degree-substantial-equivalency/"
+ },
+ {
+  "id": "source:ca-mb:nct07806786",
+  "kind": "dataset",
+  "name": "ClinicalTrials.gov NCT07806786: Building Capacity and Healing, a First Nations-led study of education for psychedelic-assisted therapy (FNHSSM)",
+  "place": "place:ca-mb",
+  "publisher": "ClinicalTrials.gov",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://clinicaltrials.gov/study/NCT07806786"
  }
 ]

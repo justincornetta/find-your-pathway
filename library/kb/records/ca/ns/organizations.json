@@ -1,0 +1,25 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:ca-ns:dalhousie-psychedelic-research",
+  "kind": "research",
+  "name": "Dalhousie University psychiatry psychedelic research",
+  "notes": "A starting point for students in Halifax interested in psychedelic clinical research.",
+  "place": "place:ca-ns",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:psychologist",
+   "role:world:psychiatrist",
+   "role:world:clinical-research-coordinator"
+  ],
+  "role": "Dalhousie's psychiatry department hosts postdoctoral research on psilocybin-assisted treatment for eating disorders and public events on psychedelics in psychiatry; its annual research day is mostly student work.",
+  "sources": [
+   {
+    "source": "source:ca-ns:dal-psych-ar-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/faculty/medicine/departments/department-sites/psychiatry/dalhousie-department-of-psychiatry-2025-26-annual-report.pdf"
+ }
+]

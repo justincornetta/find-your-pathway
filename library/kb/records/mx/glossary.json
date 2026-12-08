@@ -250,5 +250,23 @@
   "stands": "Secretaría de Educación Pública",
   "type": "term",
   "url": "https://www.gob.mx/sep"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mexico's national public university.",
+  "id": "term:mx:unam",
+  "name": "UNAM",
+  "place": "place:mx",
+  "refs": [
+   "organization:mx:unam-neuroplastogens"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:infobae-unam-2026"
+   }
+  ],
+  "stands": "Universidad Nacional Autónoma de México",
+  "type": "term",
+  "url": "https://www.unam.mx"
  }
 ]

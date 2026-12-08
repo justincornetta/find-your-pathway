@@ -1,0 +1,49 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:mx:inprf-psilocybin-protocol",
+  "kind": "research",
+  "name": "National Institute of Psychiatry psilocybin protocol (Mexico City)",
+  "notes": "Was awaiting regulatory authorization and funding as of the last report.",
+  "place": "place:mx",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:psychiatrist",
+   "role:world:clinical-research-coordinator",
+   "role:world:mycologist-cultivator"
+  ],
+  "role": "Mexico's first published psychedelic research protocol (2023), testing Psilocybe cubensis for major depression at the Instituto Nacional de Psiquiatría Ramón de la Fuente Muñiz.",
+  "sources": [
+   {
+    "source": "source:mx:tecscience-inprf-2023"
+   }
+  ],
+  "type": "organization",
+  "url": "https://tecscience.tec.mx/en/health/psychedelic-medicine-in-mexico/"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:mx:unam-neuroplastogens",
+  "kind": "research",
+  "name": "UNAM neuroplastogen research initiative (Seminario de Estudios sobre la Globalidad)",
+  "notes": "Early stage: a first workshop in November 2026 invited research groups to propose studies.",
+  "place": "place:mx",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:psychiatrist",
+   "role:world:psychedelic-social-scientist",
+   "role:world:ethnobotanist",
+   "role:world:drug-policy-attorney"
+  ],
+  "role": "Mexico's national university, with its medical school and the National Institute of Psychiatry, began an interdisciplinary program on psychedelic and other neuroplastogen therapies in November 2026, covering ibogaine, ethics, law and Indigenous biocultural heritage.",
+  "sources": [
+   {
+    "source": "source:mx:infobae-unam-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.infobae.com/mexico/2026/11/29/unam-estudia-sustancias-psicodelicas-que-podrian-ayudar-a-pacientes-con-depresion-resistente-a-tratamientos/"
+ }
+]

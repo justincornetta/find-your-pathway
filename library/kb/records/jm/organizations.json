@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:jm:uwi-psilocybin-lab",
+  "kind": "research",
+  "name": "UWI Mona psilocybin research lab",
+  "notes": "Jamaica's law leaves psilocybin mushrooms unrestricted, which makes this one of few legal university cultivation labs; it employs Jamaican scientists and doctoral students.",
+  "place": "place:jm",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:mycologist-cultivator",
+   "role:world:natural-products-chemist",
+   "role:world:analytical-chemist",
+   "role:world:gmp-quality-specialist",
+   "role:world:pharmacologist"
+  ],
+  "role": "A GMP-certified lab at the University of the West Indies cultivating psilocybin mushrooms, setting potency and safety standards, and developing psilocybin extracts for clinical research.",
+  "sources": [
+   {
+    "source": "source:jm:uwi-fst-2024"
+   },
+   {
+    "source": "source:jm:uwi-mori-psilocybin"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.mona.uwi.edu/fst/uwi-fst-mona-leading-research-use-mushrooms-mental-health-treatment"
+ }
+]

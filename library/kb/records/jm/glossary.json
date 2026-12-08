@@ -73,6 +73,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "Quality standards for making medicines.",
+  "id": "term:jm:gmp",
+  "name": "GMP",
+  "place": "place:jm",
+  "refs": [
+   "organization:jm:uwi-psilocybin-lab"
+  ],
+  "sources": [
+   {
+    "source": "source:jm:uwi-fst-2024"
+   }
+  ],
+  "stands": "good manufacturing practice",
+  "type": "term",
+  "url": "https://www.mona.uwi.edu"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Professional association for Jamaican social workers.",
   "id": "term:jm:jasw",
   "name": "JASW",
@@ -181,16 +199,16 @@
  },
  {
   "checked": "2026-12-04",
-  "definition": "Regional university with medical and psychiatry training.",
+  "definition": "A regional public university serving the Caribbean.",
   "id": "term:jm:uwi",
   "name": "UWI",
   "place": "place:jm",
   "refs": [
-   "credential:jm:physician"
+   "organization:jm:uwi-psilocybin-lab"
   ],
   "sources": [
    {
-    "source": "source:jm:mcj-existing"
+    "source": "source:jm:uwi-fst-2024"
    }
   ],
   "stands": "University of the West Indies",

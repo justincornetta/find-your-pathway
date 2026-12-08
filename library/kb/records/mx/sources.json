@@ -78,6 +78,17 @@
   "url": "https://cifrhs.salud.gob.mx/site1/enarm/2026/site/docs/50-ENARM_Convocatoria.pdf"
  },
  {
+  "id": "source:mx:infobae-unam-2026",
+  "kind": "agency_page",
+  "name": "Infobae: UNAM studies psychedelic substances for treatment-resistant depression (Nov 29, 2026)",
+  "place": "place:mx",
+  "publisher": "Infobae",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.infobae.com/mexico/2026/11/29/unam-estudia-sustancias-psicodelicas-que-podrian-ayudar-a-pacientes-con-depresion-resistente-a-tratamientos/"
+ },
+ {
   "id": "source:mx:lfd-185",
   "kind": "fee_schedule",
   "name": "Ley Federal de Derechos, art. 185 (registration and professional practice fees), 2026 amounts per RMF Annex 4 (DOF Dec 28, 2025)",
@@ -153,5 +164,16 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.cadena3.com/noticia/mundo/la-suprema-corte-de-mexico-remite-a-nuevos-ministros-el-caso-de-los-hongos-alucinogenos_454169"
+ },
+ {
+  "id": "source:mx:tecscience-inprf-2023",
+  "kind": "agency_page",
+  "name": "TecScience: psychedelic medicine in Mexico, the National Institute of Psychiatry psilocybin protocol (Nov 14, 2023)",
+  "place": "place:mx",
+  "publisher": "Tecnológico de Monterrey",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://tecscience.tec.mx/en/health/psychedelic-medicine-in-mexico/"
  }
 ]
