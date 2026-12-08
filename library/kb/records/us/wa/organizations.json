@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-wa:hca-psilocybin-task-force",
+  "kind": "government",
+  "name": "Washington psilocybin task force and policy work (Health Care Authority)",
+  "notes": "Finished in December 2023; no legal access program has passed since. Relevant for policy and legislative careers following future bills.",
+  "place": "place:us-wa",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:policy-analyst",
+   "role:world:legislative-staffer",
+   "role:world:policy-advocate",
+   "role:world:equity-advocate"
+  ],
+  "role": "The state task force that reviewed psilocybin evidence and Oregon's rules and recommended how a Washington program could work, with a focus on equity and affordable access.",
+  "sources": [
+   {
+    "source": "source:us-wa:hca-psilo-taskforce"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.hca.wa.gov/assets/program/psilocybin-task-force-leg-report-2023.pdf"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-wa:uw-ntap",
+  "kind": "research_center",
+  "name": "UW Center for Novel Therapeutics in Addiction Psychiatry",
+  "notes": "The pilot trial closed recruitment in June 2026 and the state law behind it runs to June 30, 2027. The center is building a clinical rotation in psychedelic-assisted psychotherapy for trainees and a curriculum for Washington health care providers. Under the pilot law, sessions are run by licensed social workers, mental health counselors, physicians or psychiatric nurse practitioners.",
+  "place": "place:us-wa",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychiatrist",
+   "role:world:addiction-counselor",
+   "role:world:clinical-social-worker",
+   "role:world:mental-health-counselor",
+   "role:world:psychiatric-nurse-practitioner",
+   "role:world:clinical-research-coordinator",
+   "role:world:harm-reduction-educator",
+   "role:world:psychedelic-researcher"
+  ],
+  "role": "Runs Washington's state-mandated psilocybin pilot (a trial for veterans and first responders with PTSD and alcohol use disorder), a psychedelic education and harm reduction clinic at UW Medical Center, and lab collaborations on psilocybin, ketamine and MDMA.",
+  "sources": [
+   {
+    "source": "source:us-wa:uw-ntap-projects"
+   },
+   {
+    "source": "source:us-wa:uw-psilostudy"
+   },
+   {
+    "source": "source:us-wa:rcw-19-410-010"
+   }
+  ],
+  "type": "organization",
+  "url": "https://ntap.psychiatry.uw.edu/current-projects/"
+ }
+]

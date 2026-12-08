@@ -91,6 +91,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "A University of Washington psychiatry center.",
+  "id": "term:us-wa:ntap",
+  "name": "NTAP",
+  "place": "place:us-wa",
+  "refs": [
+   "organization:us-wa:uw-ntap"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wa:uw-ntap-projects"
+   }
+  ],
+  "stands": "Center for Novel Therapeutics in Addiction Psychiatry",
+  "type": "term",
+  "url": "https://ntap.psychiatry.uw.edu"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Washington's compiled statutes.",
   "id": "term:us-wa:rcw",
   "name": "RCW",
@@ -127,16 +145,16 @@
  },
  {
   "checked": "2026-12-04",
-  "definition": "Washington's flagship public university.",
+  "definition": "Washington's flagship public university, in Seattle.",
   "id": "term:us-wa:uw",
   "name": "UW",
   "place": "place:us-wa",
   "refs": [
-   "rule:us-wa:sb5263-psilocybin"
+   "organization:us-wa:uw-ntap"
   ],
   "sources": [
    {
-    "source": "source:us-wa:wa-5263-fbr"
+    "source": "source:us-wa:uw-ntap-projects"
    }
   ],
   "stands": "University of Washington",

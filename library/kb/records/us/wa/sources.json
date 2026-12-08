@@ -1,5 +1,49 @@
 [
  {
+  "id": "source:us-wa:hca-psilo-taskforce",
+  "kind": "agency_page",
+  "name": "Washington Health Care Authority: Psilocybin Task Force final report (Dec 1, 2023)",
+  "place": "place:us-wa",
+  "publisher": "Washington State Health Care Authority",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.hca.wa.gov/assets/program/psilocybin-task-force-leg-report-2023.pdf"
+ },
+ {
+  "id": "source:us-wa:rcw-19-410-010",
+  "kind": "statute",
+  "name": "RCW 19.410.010: psilocybin therapy services pilot program (effective until June 30, 2027)",
+  "place": "place:us-wa",
+  "publisher": "Washington State Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://lawfilesext.leg.wa.gov/law/rcw/RCW%20%2019%20%20TITLE/RCW%20%2019%20.410%20%20CHAPTER/RCW%20%2019%20.410%20.010.htm"
+ },
+ {
+  "id": "source:us-wa:uw-ntap-projects",
+  "kind": "agency_page",
+  "name": "UW Center for Novel Therapeutics in Addiction Psychiatry: current projects and training",
+  "place": "place:us-wa",
+  "publisher": "University of Washington",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ntap.psychiatry.uw.edu/current-projects/"
+ },
+ {
+  "id": "source:us-wa:uw-psilostudy",
+  "kind": "agency_page",
+  "name": "UW PsiloStudy: psilocybin trial for alcohol use disorder and PTSD (recruitment closed June 26, 2026)",
+  "place": "place:us-wa",
+  "publisher": "University of Washington",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ntap.psychiatry.uw.edu/psilostudy/"
+ },
+ {
   "id": "source:us-wa:wa-18-225-090",
   "kind": "statute",
   "name": "RCW 18.225.090, Issuance of license requirements (effective October 1, 2025)",

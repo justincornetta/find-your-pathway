@@ -19,6 +19,24 @@
  },
  {
   "checked": "2026-12-04",
+  "definition": "A UNM study of group-format psilocybin therapy for PTSD.",
+  "id": "term:us-nm:gpat",
+  "name": "GPAT",
+  "place": "place:us-nm",
+  "refs": [
+   "organization:us-nm:unm-gpat"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nm:unm-gpat"
+   }
+  ],
+  "stands": "Group Psilocybin-Assisted Therapy",
+  "type": "term",
+  "url": "https://hsc.unm.edu"
+ },
+ {
+  "checked": "2026-12-04",
   "definition": "Runs Medicaid and behavioral health services, including peer support training.",
   "id": "term:us-nm:hca",
   "name": "HCA",
@@ -196,5 +214,23 @@
   "stands": "New Mexico Regulation and Licensing Department",
   "type": "term",
   "url": "https://www.rld.nm.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New Mexico's flagship public university.",
+  "id": "term:us-nm:unm",
+  "name": "UNM",
+  "place": "place:us-nm",
+  "refs": [
+   "organization:us-nm:unm-gpat"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nm:unm-gpat"
+   }
+  ],
+  "stands": "University of New Mexico",
+  "type": "term",
+  "url": "https://www.unm.edu"
  }
 ]

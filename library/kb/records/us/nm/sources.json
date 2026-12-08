@@ -66,6 +66,17 @@
   "url": "https://www.recordinglaw.com/us-laws/psilocybin-mushroom-laws/new-mexico-psilocybin-mushroom-laws/"
  },
  {
+  "id": "source:us-nm:nm-sb219-2025",
+  "kind": "statute",
+  "name": "New Mexico SB 219 (2025): Medical Psilocybin Act",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Legislature",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nmlegis.gov/Sessions/25%20Regular/final/SB0219.pdf"
+ },
+ {
   "id": "source:us-nm:nmac-16-10-15",
   "kind": "regulation",
   "name": "16.10.15 NMAC, Physician assistants: licensure and practice requirements",
@@ -264,6 +275,39 @@
   "url": "https://www.nmhealth.org/publication/view/rules/9742/"
  },
  {
+  "id": "source:us-nm:nmdoh-mpab-training-2026",
+  "kind": "agency_page",
+  "name": "Medical Psilocybin Advisory Board: Training and Education Committee minutes (April 10, 2026)",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Department of Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nmhealth.org/publication/view/meeting/9728/"
+ },
+ {
+  "id": "source:us-nm:nmdoh-mpp",
+  "kind": "agency_page",
+  "name": "New Mexico Department of Health: Medical Psilocybin Program",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Department of Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nmhealth.org/about/mcpp/mpp/"
+ },
+ {
+  "id": "source:us-nm:nmdoh-mpp-faq",
+  "kind": "agency_page",
+  "name": "New Mexico Department of Health: Medical Psilocybin Program FAQ (first patients targeted by end of December 2026)",
+  "place": "place:us-nm",
+  "publisher": "New Mexico Department of Health",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nmhealth.org/publication/view/guide/9603"
+ },
+ {
   "id": "source:us-nm:nmmb-licensing",
   "kind": "agency_page",
   "name": "New Mexico Medical Board: licensing and renewal",
@@ -328,5 +372,16 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://sourcenm.com/2025/12/08/new-mexico-health-officials-plan-to-kick-off-medical-psilocybin-program-a-year-early/"
+ },
+ {
+  "id": "source:us-nm:unm-gpat",
+  "kind": "agency_page",
+  "name": "UNM School of Medicine: GPAT study, group psilocybin-assisted therapy for PTSD",
+  "place": "place:us-nm",
+  "publisher": "University of New Mexico Health Sciences Center",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://hsc.unm.edu/medicine/departments/family-community/research/psychedelic_studies/gpat.html"
  }
 ]
