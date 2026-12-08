@@ -1,0 +1,16 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:lu:msss",
+  "kind": "ministry",
+  "name": "Ministry of Health and Social Security",
+  "place": "place:lu",
+  "sources": [
+   {
+    "source": "source:lu:guichet-psychotherapist"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://sante.public.lu"
+ }
+]

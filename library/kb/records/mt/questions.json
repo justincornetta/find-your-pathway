@@ -1,0 +1,173 @@
+[
+ {
+  "about": [
+   "issuer:mt:mppb"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:mt:addiction-credential",
+  "name": "Is tin Malta a credential for addiction counsellors in Malta?",
+  "notes": "None found.",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:mt:mppb"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:mt:counselor-credential",
+  "name": "What does the Council for the Counselling Profession charge for a warrant in Malta?",
+  "notes": "Counsellors are warranted by a separate council; fees were not checked.",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:mt:mppb"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:mt:mft-credential",
+  "name": "Is tin Malta a licence for family therapists in Malta?",
+  "notes": "None found.",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:mt:mppb"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:mt:np-credential",
+  "name": "Is tin Malta a nurse practitioner licence in Malta?",
+  "notes": "None found.",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:mt:mppb"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:mt:pa-credential",
+  "name": "Are tin Malta physician assistants in Malta?",
+  "notes": "None found.",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:mt:mppb"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:mt:peer-credential",
+  "name": "Is tin Malta a credential for peer workers in Malta?",
+  "notes": "None found.",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:mt:mppb"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:mt:pharmacist-credential",
+  "name": "What does pharmacist registration cost in Malta?",
+  "notes": "Not checked.",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:mt:mppb"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:mt:physician-credential",
+  "name": "What does physician registration cost in Malta?",
+  "notes": "Not checked.",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:mt:psychologist"
+  ],
+  "askOf": "issuer:mt:mppb",
+  "checked": "2026-12-07",
+  "id": "question:mt:psychologist-fees",
+  "name": "What does the Warranted psychologist cost to apply for and renew?",
+  "notes": "The board's warrant fee was not found on the pages read.",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:mppb-faq"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:mt:mppb"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:mt:social-work-credential",
+  "name": "Is tin Malta a licence for social workers in Malta?",
+  "notes": "Not checked.",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

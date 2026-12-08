@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Narcotic Drugs and Psychotropic Substances Law 29/1977, First Schedule Class A",
+  "id": "rule:cy:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:cy",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:cy:magic-mushrooms-eu"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal and severely punished. Psilocin and psilocybin are Class A, including products containing them. Possession carries up to twelve years; a first personal-use offence by someone under 25 carries up to two.",
+  "type": "rule"
+ }
+]

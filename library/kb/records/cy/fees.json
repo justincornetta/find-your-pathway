@@ -1,0 +1,39 @@
+[
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:cy:licensed-psychologist",
+  "id": "fee:cy:psy-reg",
+  "name": "Registration in the licensed register",
+  "notes": "250 euros for both registers at once.",
+  "per": "once",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:cy-psych"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:cy:licensed-psychologist",
+  "id": "fee:cy:psy-renewal",
+  "name": "Annual licence renewal",
+  "per": "year",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:cy-psych"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

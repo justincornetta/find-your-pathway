@@ -1,0 +1,16 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:mt:mppb",
+  "kind": "regulator",
+  "name": "Malta Psychology Profession Board (MPPB)",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:mppb-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.mppb.gov.mt"
+ }
+]

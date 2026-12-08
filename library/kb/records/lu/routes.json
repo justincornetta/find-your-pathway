@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:lu:psychotherapist",
+  "fees": [
+   "fee:lu:pt-licence"
+  ],
+  "id": "route:lu:psychotherapist",
+  "kind": "original",
+  "name": "Psychotherapist (authorisation to practise)",
+  "place": "place:lu",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:lu:guichet-psychotherapist"
+   },
+   {
+    "source": "source:lu:loi-2015"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:lu:psychotherapy-training"
+   }
+  ],
+  "type": "route"
+ }
+]

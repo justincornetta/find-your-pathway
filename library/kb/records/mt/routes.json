@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:mt:psychologist",
+  "id": "route:mt:psychologist",
+  "kind": "original",
+  "name": "Warranted psychologist",
+  "place": "place:mt",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:mt:mppb-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:mt:psych-masters"
+   }
+  ],
+  "type": "route"
+ }
+]

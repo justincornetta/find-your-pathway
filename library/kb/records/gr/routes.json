@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:gr:psychologist",
+  "fees": [
+   "fee:gr:psy-licence"
+  ],
+  "id": "route:gr:psychologist",
+  "kind": "original",
+  "name": "Psychologist (licence to practise from the regional health directorate)",
+  "place": "place:gr",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:gr:pste-psych"
+   },
+   {
+    "source": "source:gr:seps"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:gr:psych-degree"
+   }
+  ],
+  "type": "route"
+ }
+]

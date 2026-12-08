@@ -1,0 +1,24 @@
+[
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:lu:psychotherapist",
+  "id": "fee:lu:pt-licence",
+  "name": "Authorisation to practise",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:lu",
+  "sources": [
+   {
+    "source": "source:lu:guichet-psychotherapist"
+   },
+   {
+    "source": "source:lu:loi-2015"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "University credits.",
+  "id": "term:mt:ects",
+  "name": "ECTS",
+  "place": "place:mt",
+  "refs": [
+   "credential:mt:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:mt:mppb-faq"
+   }
+  ],
+  "stands": "European Credit Transfer and Accumulation System",
+  "type": "term",
+  "url": "https://education.ec.europa.eu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Malta's psychology regulator.",
+  "id": "term:mt:mppb",
+  "name": "MPPB",
+  "place": "place:mt",
+  "refs": [
+   "issuer:mt:mppb"
+  ],
+  "sources": [
+   {
+    "source": "source:mt:mppb-faq"
+   }
+  ],
+  "stands": "Malta Psychology Profession Board",
+  "type": "term",
+  "url": "https://www.mppb.gov.mt"
+ }
+]

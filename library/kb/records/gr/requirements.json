@@ -1,0 +1,16 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:gr:psych-degree",
+  "kind": "degree",
+  "name": "University degree in psychology",
+  "place": "place:gr",
+  "sources": [
+   {
+    "source": "source:gr:pste-psych"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

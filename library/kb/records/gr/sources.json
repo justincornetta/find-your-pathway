@@ -1,0 +1,35 @@
+[
+ {
+  "id": "source:gr:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:gr",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:gr:pste-psych",
+  "kind": "agency_page",
+  "name": "Region of Central Greece: notification of starting practice as a psychologist (8-euro fee)",
+  "place": "place:gr",
+  "publisher": "Περιφέρεια Στερεάς Ελλάδας",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://eservices.pste.gov.gr/case/anangelia-enarxis-epangelmatos-psychologou/description/"
+ },
+ {
+  "id": "source:gr:seps",
+  "kind": "agency_page",
+  "name": "Association of Greek Psychologists: licence to practise as a psychologist",
+  "place": "place:gr",
+  "publisher": "Σύλλογος Ελλήνων Ψυχολόγων",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://seps.gr/epaggelmatika/adeia-askiseos-epaggelmatos-psychologoy/"
+ }
+]

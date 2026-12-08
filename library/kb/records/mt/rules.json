@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Medical and Kindred Professions Ordinance (Cap. 31); Drug Dependence (Treatment not Imprisonment) Act (Cap. 537)",
+  "id": "rule:mt:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:mt",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:mt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal, with small amounts handled outside court. Psilocybin and psilocin are controlled. Under 2 g is dealt with by a 75 to 125 euro penalty before the Commissioner for Justice; larger personal-use amounts carry three to twelve months and/or a fine.",
+  "type": "rule"
+ }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "id": "source:cy:cy-psych",
+  "kind": "fee_schedule",
+  "name": "Business in Cyprus: psychologist registration (licensed register 150 euros; renewal 100 euros a year)",
+  "place": "place:cy",
+  "publisher": "Government of Cyprus",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.businessincyprus.gov.cy/business-sectors/psychologist/"
+ },
+ {
+  "id": "source:cy:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:cy",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ }
+]

@@ -1,0 +1,35 @@
+[
+ {
+  "id": "source:lu:guichet-psychotherapist",
+  "kind": "fee_schedule",
+  "name": "Guichet.lu: psychotherapists (licence fee 75 euros)",
+  "place": "place:lu",
+  "publisher": "Guichet.lu",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://guichet.public.lu/en/entreprises/creation-developpement/profession/autres-professions-liberales/psychotherapeutes.html"
+ },
+ {
+  "id": "source:lu:loi-2015",
+  "kind": "statute",
+  "name": "Amended law of July 14, 2015 creating the profession of psychotherapist",
+  "place": "place:lu",
+  "publisher": "Legilux",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://legilux.public.lu/eli/etat/leg/loi/2015/07/14/n1/consolide/20180910"
+ },
+ {
+  "id": "source:lu:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:lu",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ }
+]

@@ -1,0 +1,27 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:cy:licensed-psychologist",
+  "fees": [
+   "fee:cy:psy-reg",
+   "fee:cy:psy-renewal"
+  ],
+  "id": "route:cy:licensed-psychologist",
+  "kind": "original",
+  "name": "Licensed psychologist (Register of Licensed Psychologists)",
+  "place": "place:cy",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:cy:cy-psych"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:cy:applied-masters"
+   }
+  ],
+  "type": "route"
+ }
+]

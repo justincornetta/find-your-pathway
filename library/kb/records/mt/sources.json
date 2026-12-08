@@ -1,0 +1,24 @@
+[
+ {
+  "id": "source:mt:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:mt",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:mt:mppb-faq",
+  "kind": "agency_page",
+  "name": "Malta Psychology Profession Board: FAQ (warrant requirements)",
+  "place": "place:mt",
+  "publisher": "Ministry for Social Policy",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://family.gov.mt/frequently-asked-questions-mppb/"
+ }
+]
