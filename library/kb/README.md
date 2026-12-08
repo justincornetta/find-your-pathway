@@ -135,3 +135,7 @@ python3 library/kb/tools/engine.py --role mental-health-counselor --place us-co 
 ```
 
 `tools/opportunities-checked.json` lists the places whose opportunities have been researched, so the engine can tell "none found" from "not researched yet". `tests/test_engine.py` checks each rule on invented places and runs with the other tests. `samples/` holds the six sample breakdowns for sign-off.
+
+`tools/engine.js` is the same engine in JavaScript, used by the explorer's "Build my route" page. It must give the same output as `engine.py`; on December 8, 2026 the two matched on all 1,848 role and place combinations checked.
+
+Typical lengths: requirements can carry `typicalTime` (a sourced low and high, by place), and hours with no weekly limit are converted at full-time to half-time on a 2,087-hour work year. Totals read "about X years" or "about X–Y years" and list any step whose length is not recorded.
