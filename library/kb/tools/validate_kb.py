@@ -457,6 +457,14 @@ def main(argv=None):
     if os.path.abspath(args.records) == os.path.abspath(DEFAULT_RECORDS):
         errors.extend(coverage_check(records, by_id))
     due, warnings = upkeep(records, by_id, recheck, today)
+    opps_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "opportunities-checked.json")
+    if os.path.abspath(args.records) == os.path.abspath(DEFAULT_RECORDS) and os.path.exists(opps_path):
+        with open(opps_path, encoding="utf-8") as fh:
+            opps = json.load(fh)
+        when = parse_date(opps.get("asOf")) + dt.timedelta(days=recheck.get("placeOpportunitySearch", 90))
+        if when <= today:
+            due.append((when, "opportunities-checked", f"search {len(opps.get('places', []))} places again for new opportunities"))
+            due.sort()
 
     counts = {}
     for _, rec in records:

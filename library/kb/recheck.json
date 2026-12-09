@@ -19,5 +19,7 @@
  "applicationRequirementKinds": [
   "application",
   "exam"
- ]
+ ],
+ "placeOpportunitySearch": 90,
+ "_aboutPlaceSearch": "Every researched place is searched again for new opportunities this many days after the asOf date in tools/opportunities-checked.json."
 }

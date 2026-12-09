@@ -108,8 +108,13 @@ From the concept doc's upkeep table, encoded in `recheck.json`:
 | Fees, exams, and application requirements | 3 months |
 | Credentials, other requirements, routes, rules, issuers | 12 months, and whenever a rule change is announced |
 | Organizations and standards | 6 months |
+| Each researched place, searched again for new opportunities (`asOf` in `tools/opportunities-checked.json`) | 3 months |
 
 A rule with status `proposed` or `adopted_pending` puts every record it `governs` on the due list until the change lands.
+
+Counts that keep growing, such as a trial's number of sites, aren't written into records; the record links the registry instead.
+
+The checker only flags what is due when someone runs it. Whether and how it runs on a schedule is for Justin and Luke to decide.
 
 ## Running the checks
 
