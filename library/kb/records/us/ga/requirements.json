@@ -36,6 +36,10 @@
   "kind": "coursework",
   "name": "300 hours of alcohol and drug education",
   "place": "place:us-ga",
+  "quantity": {
+   "unit": "hours",
+   "value": 300
+  },
   "sources": [
    {
     "source": "source:us-ga:ga-adacbga-cadc-ii"

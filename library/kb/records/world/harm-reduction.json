@@ -44,7 +44,21 @@
    }
   ],
   "summary": "Training in harm reduction principles, overdose response and naloxone, safer use supplies and nonjudgmental engagement, usually from the employing program.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 1,
+    "low": 0,
+    "note": "Core harm reduction training is usually a day or a few days.",
+    "sources": [
+     {
+      "quote": "This one-day training",
+      "source": "source:world:nhrc-harm-reduction-approach"
+     }
+    ],
+    "unit": "months"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

@@ -12,23 +12,23 @@ What you told us: masters in neuroscience.
 ## Your route
 Route: Typical road to leading psychedelic research (typical) [10]
 1. [Done] Bachelor's degree in a related science [10][12]
-2. Good Clinical Practice and human-subjects training · length not counted [13]
+2. Good Clinical Practice and human-subjects training · about a month [13] (secondary source) [14]
     - Note: Which courses count, and how often to refresh, is set by funders and countries; in the US, NIH requires it every three years for NIH-funded trials.
     - Where you can do this: Exeter Psychedelic Interdisciplinary Centre and MSc Psychedelics
-2. Research assistant or lab position · length not counted [12]
+2. Research assistant or lab position · about 1–2 years [15] [12]
     - Where you can do this: Imperial College London Centre for Interventional Psychiatry and Psychedelic Research
     - Where you can do this: King's College London Psychoactive Trials Group
-3. Graduate research degree · about 3 years [14] (secondary source) [10]
+3. Graduate research degree · about 3 years [16] (secondary source) [10]
     - Note: Medical scientists typically need a doctoral or professional degree.
-4. Postdoctoral or research training fellowship · length not counted [10]
+4. Postdoctoral or research training fellowship · about 2–3 years [17][18] [10]
 5. Authority to handle the substance you study · length not counted [10]
 
 ## Totals
-- Time: About 3 years, not counting: Good Clinical Practice and human-subjects training; Research assistant or lab position; Postdoctoral or research training fellowship; Authority to handle the substance you study. Full-time study is assumed where noted; done and optional steps are left out.
+- Time: About 6–8 years, not counting: Authority to handle the substance you study. Full-time study is assumed where noted; done and optional steps are left out.
 - One-time fees: none recorded for this route.
 
 ## Other ways in
-- ACRP CPI certification (original, 2 steps) [15]
+- ACRP CPI certification (original, 2 steps) [19]
 - Into research through coordinating trials (alternative, 6 steps) [12]
 
 ## Sources
@@ -44,8 +44,12 @@ Route: Typical road to leading psychedelic research (typical) [10]
 10. [BLS Occupational Outlook Handbook: Medical Scientists](https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm)
 11. [QAA: The Frameworks for Higher Education Qualifications of UK Degree-Awarding Bodies (2024), Annex D](https://www.qaa.ac.uk/docs/qaa/quality-code/the-frameworks-for-higher-education-qualifications-of-uk-degree-awarding-bodies-2024.pdf)
 12. [O*NET OnLine: 11-9121.01 Clinical Research Coordinators](https://www.onetonline.org/link/details/11-9121.01)
-13. [ICH E6(R3) Guideline for Good Clinical Practice (EMA page)](https://www.ema.europa.eu/en/scientific-guidelines/ich-e6-good-clinical-practice)
-14. [University of Glasgow: qualifications at each level of higher education (PhD of about three years full-time)](https://www.gla.ac.uk/myglasgow/apg/qea/progdesignapproval/scqf/detailsofthequalificationsateachlevelofhighereducation-appendix2/) (secondary)
-15. [ACRP: Principal Investigator Certification (CPI)](https://acrpnet.org/certification/pi-certification)
+13. [University of Washington Human Subjects Division: Good Clinical Practice training (free 4-6 hour courses)](https://www.washington.edu/research/?p=21970) (secondary)
+14. [ICH E6(R3) Guideline for Good Clinical Practice (EMA page)](https://www.ema.europa.eu/en/scientific-guidelines/ich-e6-good-clinical-practice)
+15. [NIH Office of Intramural Training and Education: Postbac program (one or two years of full-time research)](https://www.training.nih.gov/programs/postbac_irta)
+16. [University of Glasgow: qualifications at each level of higher education (PhD of about three years full-time)](https://www.gla.ac.uk/myglasgow/apg/qea/progdesignapproval/scqf/detailsofthequalificationsateachlevelofhighereducation-appendix2/) (secondary)
+17. [NIH Grants Policy Statement 11.2.6: period of support (no more than 3 years of postdoctoral NRSA support)](https://grants.nih.gov/grants/policy/nihgps/html5/section_11/11.2.6_period_of_support.htm)
+18. [HRSA FAQ: Kirschstein NRSA institutional research training grant (at least two and up to three years)](https://bhw.hrsa.gov/es/node/2710)
+19. [ACRP: Principal Investigator Certification (CPI)](https://acrpnet.org/certification/pi-certification)
 
 Data last checked 2026-12-08. Not legal or licensing advice.

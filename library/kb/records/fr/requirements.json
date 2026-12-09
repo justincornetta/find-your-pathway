@@ -47,6 +47,10 @@
   "kind": "training_program",
   "name": "400 hours of clinical psychopathology training and a placement",
   "place": "place:fr",
+  "quantity": {
+   "unit": "hours",
+   "value": 400
+  },
   "sources": [
    {
     "source": "source:fr:paps-psychotherapeute"

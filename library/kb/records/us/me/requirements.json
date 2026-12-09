@@ -75,6 +75,10 @@
   "kind": "coursework",
   "name": "12 hours of training on family or intimate partner violence",
   "place": "place:us-me",
+  "quantity": {
+   "unit": "hours",
+   "value": 12
+  },
   "sources": [
    {
     "source": "source:us-me:me-13858"

@@ -333,6 +333,60 @@
      }
     ],
     "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4,
+    "note": "Four years of pharmacy school, after at least two years of university study.",
+    "places": [
+     "place:ca"
+    ],
+    "sources": [
+     {
+      "source": "source:ca:cpha-pharmd-position"
+     },
+     {
+      "source": "source:ca:ubc-pharmd"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 5,
+    "low": 5,
+    "note": "A four-year degree and a foundation training year.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:prospects-pharmacy"
+     },
+     {
+      "source": "source:gb:sheffield-health-programmes"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4,
+    "note": "Four to five years of pharmacy study, plus any required pre-pharmacy years.",
+    "sources": [
+     {
+      "source": "source:us:aacp-pharmd-length"
+     },
+     {
+      "source": "source:ca:cpha-pharmd-position"
+     },
+     {
+      "source": "source:gb:prospects-pharmacy"
+     }
+    ],
+    "unit": "years"
    }
   ]
  },

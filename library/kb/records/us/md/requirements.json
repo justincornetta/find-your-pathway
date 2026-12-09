@@ -23,6 +23,10 @@
   "kind": "training_program",
   "name": "50 hours of approved peer training",
   "place": "place:us-md",
+  "quantity": {
+   "unit": "hours",
+   "value": 50
+  },
   "sources": [
    {
     "source": "source:us-md:md-cprs"

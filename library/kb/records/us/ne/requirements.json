@@ -76,6 +76,10 @@
   "kind": "training_program",
   "name": "Complete the 60-hour Peer Support Core Curriculum",
   "place": "place:us-ne",
+  "quantity": {
+   "unit": "hours",
+   "value": 60
+  },
   "sources": [
    {
     "source": "source:us-ne:ne-cpss-guide"
@@ -90,6 +94,10 @@
   "kind": "training_program",
   "name": "270 hours of alcohol and drug counseling education and a 300-hour practicum",
   "place": "place:us-ne",
+  "quantity": {
+   "unit": "hours",
+   "value": 570
+  },
   "sources": [
    {
     "source": "source:us-ne:ne-ladc-314"

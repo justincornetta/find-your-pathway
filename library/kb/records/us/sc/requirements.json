@@ -5,6 +5,10 @@
   "kind": "training_program",
   "name": "Complete a 46-hour approved peer support specialist training and pass the certification test",
   "place": "place:us-sc",
+  "quantity": {
+   "unit": "hours",
+   "value": 46
+  },
   "sources": [
    {
     "source": "source:us-sc:sc-cpss-training"

@@ -23,6 +23,10 @@
   "kind": "coursework",
   "name": "Bachelor's degree and 300 hours of substance use disorder education",
   "place": "place:us-ut",
+  "quantity": {
+   "unit": "hours",
+   "value": 300
+  },
   "sources": [
    {
     "source": "source:us-ut:ut-asudc-endorse"
@@ -107,6 +111,10 @@
   "kind": "training_program",
   "name": "Complete the 40-hour certified peer support specialist training and pass the exam",
   "place": "place:us-ut",
+  "quantity": {
+   "unit": "hours",
+   "value": 40
+  },
   "sources": [
    {
     "source": "source:us-ut:ut-peer-rule"

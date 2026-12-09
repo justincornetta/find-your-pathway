@@ -36,6 +36,10 @@
   "kind": "coursework",
   "name": "270 hours of substance abuse education",
   "place": "place:us-hi",
+  "quantity": {
+   "unit": "hours",
+   "value": 270
+  },
   "sources": [
    {
     "source": "source:us-hi:hi-11-177-1-16"

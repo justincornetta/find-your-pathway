@@ -5,6 +5,10 @@
   "kind": "training_program",
   "name": "Addiction-specific education: 150 hours (CADC I) or 300 hours (CADC II and III)",
   "place": "place:us-or",
+  "quantity": {
+   "unit": "hours",
+   "value": 150
+  },
   "sources": [
    {
     "source": "source:us-or:or-mhacbo-levels"
@@ -123,6 +127,10 @@
   "kind": "training_program",
   "name": "Complete a 40-hour state-approved peer support specialist training",
   "place": "place:us-or",
+  "quantity": {
+   "unit": "hours",
+   "value": 40
+  },
   "sources": [
    {
     "source": "source:us-or:or-amh-peer"

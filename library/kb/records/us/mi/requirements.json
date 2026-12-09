@@ -36,6 +36,10 @@
   "kind": "coursework",
   "name": "186 hours of education, 180 specific to substance use disorders",
   "place": "place:us-mi",
+  "quantity": {
+   "unit": "hours",
+   "value": 186
+  },
   "sources": [
    {
     "source": "source:us-mi:mi-mcbap-req"

@@ -674,7 +674,21 @@
    }
   ],
   "summary": "Training in Good Clinical Practice, the international standard for running trials with people (ICH E6), and in protecting research participants. Nearly every research site requires it before you can work on a study, and it is usually refreshed every few years.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 1,
+    "low": 0,
+    "note": "An online course of about 4 to 6 hours.",
+    "sources": [
+     {
+      "quote": "free, 4-6 hour course",
+      "source": "source:us:uw-gcp-training"
+     }
+    ],
+    "unit": "months"
+   }
+  ]
  },
  {
   "checked": "2026-12-03",
@@ -1007,6 +1021,54 @@
      }
     ],
     "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "places": [
+     "place:ca"
+    ],
+    "sources": [
+     {
+      "source": "source:ca:casn-baccalaureate"
+     },
+     {
+      "source": "source:ca:usask-bsn"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:sheffield-health-programmes"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "sources": [
+     {
+      "source": "source:us:fmarion-bsn"
+     },
+     {
+      "source": "source:ca:usask-bsn"
+     },
+     {
+      "source": "source:gb:sheffield-health-programmes"
+     }
+    ],
+    "unit": "years"
    }
   ]
  },
@@ -1187,7 +1249,22 @@
     "why": "Research centers outside the US"
    }
   ],
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "note": "One to two years is the usual length of a research job between college and graduate school.",
+    "sources": [
+     {
+      "quote": "spend one or two years performing full-time research",
+      "source": "source:us:nih-postbac-irta"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-03",
@@ -1212,7 +1289,24 @@
     "why": "Psychedelic research training programs"
    }
   ],
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 2,
+    "note": "US federal fellowships fund up to three years.",
+    "sources": [
+     {
+      "source": "source:us:nih-gps-nrsa-period"
+     },
+     {
+      "source": "source:us:hrsa-nrsa-faq"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-03",

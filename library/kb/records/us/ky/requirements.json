@@ -33,6 +33,10 @@
   "kind": "training_program",
   "name": "Approved peer support specialist training (30 hours now; 60 from July 2027)",
   "place": "place:us-ky",
+  "quantity": {
+   "unit": "hours",
+   "value": 30
+  },
   "sources": [
    {
     "source": "source:us-ky:ky-dbhdid-cap"

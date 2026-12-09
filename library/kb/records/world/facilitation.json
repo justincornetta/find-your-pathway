@@ -201,7 +201,24 @@
    }
   ],
   "summary": "A facilitator training program covering preparation, safety, session support, ethics and integration. Regulated programs set the minimum (Oregon: 120 hours plus a 40-hour practicum).",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 2,
+    "low": 1,
+    "note": "Oregon's minimum is 128 hours of training plus a 40-hour practicum: about one month full-time or two months half-time.",
+    "sources": [
+     {
+      "quote": "at least 128 hours of instruction",
+      "source": "source:us-or:oar-333-333-3050"
+     },
+     {
+      "source": "source:world:opm-2087-hours"
+     }
+    ],
+    "unit": "months"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

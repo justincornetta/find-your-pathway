@@ -50,6 +50,10 @@
   "kind": "training_program",
   "name": "Complete 765 hours of university psychotherapy training and a 600-hour supervised psychotherapy internship",
   "place": "place:ca-qc",
+  "quantity": {
+   "unit": "hours",
+   "value": 1365
+  },
   "sources": [
    {
     "source": "source:ca-qc:qc-psychotherapy-law"

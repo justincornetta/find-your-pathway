@@ -47,6 +47,10 @@
   "kind": "training_program",
   "name": "300 hours of training, 70 specific to substance use disorder counseling",
   "place": "place:us-wv",
+  "quantity": {
+   "unit": "hours",
+   "value": 300
+  },
   "sources": [
    {
     "source": "source:us-wv:wv-cbapp-apps"

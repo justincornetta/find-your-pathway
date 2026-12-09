@@ -17,11 +17,11 @@ Route: Typical road to psilocybin facilitation (typical) [12]
 Route: Psilocybin facilitator license (original) [10][12]
 1. Be 21 or older [12]
 1. [Done] High school diploma or equivalent [12]
-2. Complete an OPS-approved facilitator training program · length not counted [10][12][13]
+2. Complete an OPS-approved facilitator training program · about a month [13] [10][12][14]
     - Note: Under HB 4040, a program approved by another state with curriculum that meets or exceeds Oregon's can qualify; how OPS will check this is in the 2026 rulemaking.
     - Open question: How will OPS decide whether another state's training program meets Oregon's? Ask: Oregon Psilocybin Services. [8][9]
     - Where you can do this: Oregon-approved psilocybin facilitator training programs
-3. Practicum at a licensed service center · under a month [14] [10][15]
+3. Practicum at a licensed service center · under a month [13] [10][15]
 4. Pass the training program's comprehensive exam [12][16]
 5. Pass the OPS facilitator exam [12]
 6. Apply to OPS [12]
@@ -29,7 +29,7 @@ Route: Psilocybin facilitator license (original) [10][12]
 7. Four hours of continuing facilitator education a year · ongoing [10][17]
 
 ## Totals
-- Time: Under a month, not counting: Complete an OPS-approved facilitator training program. Full-time study is assumed where noted; done and optional steps are left out.
+- Time: About 1–2 months. Full-time study is assumed where noted; done and optional steps are left out.
 - One-time fees: at least $150.
     - Facilitator application fee: $150 [10][12][18]
 - Ongoing: Facilitator annual license fee: $2,000 per year [10][12][18][19] (secondary source)
@@ -47,8 +47,8 @@ Route: Psilocybin facilitator license (original) [10][12]
 10. [OAR Chapter 333, Division 333, Psilocybin (Oregon Secretary of State)](https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=7102)
 11. [ORS Chapter 475A, Psilocybin](https://www.oregonlegislature.gov/bills_laws/ors/ors475A.html)
 12. [OPS Facilitator License Fact Sheet (updated December 2024)](https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/Facilitator-License-Fact-Sheet.pdf)
-13. [OPS Psilocybin Training Program Approval](https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Pages/Psilocybin-Training-Program-Approval.aspx)
-14. [US Office of Personnel Management: computing hourly rates with the 2,087-hour work year](https://www.opm.gov/policy-data-oversight/pay-leave/pay-administration/fact-sheets/computing-hourly-rates-of-pay-using-the-2087-hour-divisor/)
+13. [US Office of Personnel Management: computing hourly rates with the 2,087-hour work year](https://www.opm.gov/policy-data-oversight/pay-leave/pay-administration/fact-sheets/computing-hourly-rates-of-pay-using-the-2087-hour-divisor/)
+14. [OPS Psilocybin Training Program Approval](https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Pages/Psilocybin-Training-Program-Approval.aspx)
 15. [OPS letter to training programs (Dec 10, 2024)](https://oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/OPS-Letter-to-TPs-12-10-2024.pdf)
 16. [OPS Psilocybin Student Information](https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Pages/Psilocybin-Student-Information.aspx)
 17. [OPS Facilitator Scope of Practice Fact Sheet](https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/Facilitator-Scope-of-Practice-Fact-Sheet.pdf)

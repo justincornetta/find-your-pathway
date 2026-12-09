@@ -27,7 +27,24 @@
    "psilocybin"
   ],
   "summary": "The program's curriculum must be approved by OPS, and the program itself licensed by HECC (or told by HECC that no license is needed). Core training is at least 120 hours of instruction.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 2,
+    "low": 1,
+    "note": "At least 128 hours of training plus a 40-hour practicum: about one month full-time or two months half-time.",
+    "sources": [
+     {
+      "quote": "at least 128 hours of instruction",
+      "source": "source:us-or:oar-333-333-3050"
+     },
+     {
+      "source": "source:world:opm-2087-hours"
+     }
+    ],
+    "unit": "months"
+   }
+  ]
  },
  {
   "checked": "2026-12-03",

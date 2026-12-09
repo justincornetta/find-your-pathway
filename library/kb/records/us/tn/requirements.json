@@ -19,6 +19,10 @@
   "kind": "training_program",
   "name": "Attend all of the state's 40-hour CPRS training",
   "place": "place:us-tn",
+  "quantity": {
+   "unit": "hours",
+   "value": 40
+  },
   "sources": [
    {
     "source": "source:us-tn:tn-cprs-part1"

@@ -37,6 +37,10 @@
   "kind": "training_program",
   "name": "46 hours of training in the IC&RC domains",
   "place": "place:us-wy",
+  "quantity": {
+   "unit": "hours",
+   "value": 46
+  },
   "sources": [
    {
     "source": "source:us-wy:wy-peer-app"

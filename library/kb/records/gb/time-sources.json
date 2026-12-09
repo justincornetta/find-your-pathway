@@ -1,5 +1,27 @@
 [
  {
+  "id": "source:gb:bjpsych-training-comparison",
+  "kind": "agency_page",
+  "name": "BJPsych Bulletin (Cambridge University Press): psychiatry training in the UK and Canada (UK postgraduate training is 6-7 years)",
+  "place": "place:gb",
+  "publisher": "Cambridge University Press",
+  "retrieved": "2026-12-09",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.cambridge.org/core/product/237DD6A61779B69265A524E91D0BFA86/core-reader"
+ },
+ {
+  "id": "source:gb:bradford-health-professions",
+  "kind": "agency_page",
+  "name": "University of Bradford: health professions (a 2-year postgraduate physician associate programme)",
+  "place": "place:gb",
+  "publisher": "University of Bradford",
+  "retrieved": "2026-12-09",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://bradford.ac.uk/study/health-professions"
+ },
+ {
   "id": "source:gb:glasgow-degree-lengths",
   "kind": "agency_page",
   "name": "University of Glasgow: degree awarding authority (MB ChB is a five-year degree)",
@@ -22,6 +44,17 @@
   "url": "https://www.gla.ac.uk/myglasgow/apg/qea/progdesignapproval/scqf/detailsofthequalificationsateachlevelofhighereducation-appendix2/"
  },
  {
+  "id": "source:gb:prospects-pharmacy",
+  "kind": "agency_page",
+  "name": "Prospects: pharmacy courses (a four-year MPharm, then a foundation training year)",
+  "place": "place:gb",
+  "publisher": "Prospects (Jisc)",
+  "retrieved": "2026-12-09",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.prospects.ac.uk/jobs-and-work-experience/job-sectors/science-and-pharmaceuticals/pharmacy-courses/"
+ },
+ {
   "id": "source:gb:qaa-fheq-2024",
   "kind": "standard_doc",
   "name": "QAA: The Frameworks for Higher Education Qualifications of UK Degree-Awarding Bodies (2024), Annex D",
@@ -31,5 +64,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.qaa.ac.uk/docs/qaa/quality-code/the-frameworks-for-higher-education-qualifications-of-uk-degree-awarding-bodies-2024.pdf"
+ },
+ {
+  "id": "source:gb:sheffield-health-programmes",
+  "kind": "agency_page",
+  "name": "University of Sheffield: undergraduate nursing (3 years full-time) and pharmacy (4 years)",
+  "place": "place:gb",
+  "publisher": "University of Sheffield",
+  "retrieved": "2026-12-09",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.sheffield.ac.uk/medicine-dentistry-health/study/undergraduate"
  }
 ]

@@ -217,6 +217,10 @@
   "kind": "training_program",
   "name": "Complete the DBHDS 72-hour Peer Recovery Specialist Training",
   "place": "place:us-va",
+  "quantity": {
+   "unit": "hours",
+   "value": 72
+  },
   "sources": [
    {
     "source": "source:us-va:va-dbhds-peer"

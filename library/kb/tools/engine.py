@@ -30,6 +30,7 @@ ONE_TIME_STAGES = {"application", "exam", "training", "initial_license"}
 ONGOING_STAGES = {"renewal"}
 ZERO_TIME_KINDS = {"exam", "application", "background_check", "age", "first_aid"}
 ONGOING_KINDS = {"continuing_education"}
+ALONGSIDE_KINDS = {"skill", "other", "affiliation"}  # built up during the other steps, not a stretch of time of its own
 DEGREE_LEVELS = {"high_school": 1, "associate": 2, "bachelors": 3, "masters": 4, "doctorate": 5}
 DEGREE_WORDS = [  # checked in order: the highest level named in a requirement wins
     ("doctorate", r"\b(doctor|doctoral|doctorate|ph\.?d|psy\.?d|m\.?d\.?|juris doctor|j\.?d\.?|medical degree|law degree|pharm\.?d|pharmacy degree|research degree)\b"),
@@ -450,7 +451,7 @@ def _time(q, ch=()):
             m = val / (cap["value"] * per)
             out = {"low": m, "high": max(m, val / WORK_YEAR_HOURS * 24), "basis": "hours_cap",
                    "sources": [WORK_YEAR_SOURCE]}
-    elif unit == "hours" and kind in ("supervised_hours", "experience_hours", "practicum", "volunteer"):
+    elif unit == "hours" and kind in ("supervised_hours", "experience_hours", "practicum", "volunteer", "training_program", "coursework"):
         out = {"low": val / WORK_YEAR_HOURS * 12, "high": val / WORK_YEAR_HOURS * 24, "basis": "hours",
                "sources": [WORK_YEAR_SOURCE], "note": "Assumes full-time to half-time work."}
     span = qt.get("minimumSpan")
@@ -469,6 +470,8 @@ def _time(q, ch=()):
         return out
     if kind in ZERO_TIME_KINDS or unit in ("age", "score"):
         return {"none": True}
+    if kind in ALONGSIDE_KINDS:
+        return {"alongside": True}
     return {"varies": True}
 
 
@@ -672,7 +675,7 @@ def to_markdown(b):
     for s in b["steps"]:
         mark = {"done": "Done", "check": "Check", "open": ""}[s["status"]]
         t = s["time"]
-        tt = about(t["low"], t["high"]) if "low" in t else "length not counted" if t.get("varies") else "ongoing" if t.get("ongoing") else ""
+        tt = about(t["low"], t["high"]) if "low" in t else "length not counted" if t.get("varies") else "alongside other steps" if t.get("alongside") else "ongoing" if t.get("ongoing") else ""
         if t.get("sources"):
             ts = [srcs[x] for x in t["sources"] if x in srcs]
             if ts:

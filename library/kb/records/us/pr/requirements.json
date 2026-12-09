@@ -36,6 +36,10 @@
   "kind": "coursework",
   "name": "39 hours of addiction continuing education (the JCPAA basic course)",
   "place": "place:us-pr",
+  "quantity": {
+   "unit": "hours",
+   "value": 39
+  },
   "sources": [
    {
     "source": "source:us-pr:pr-jcpaa-cac1"
@@ -64,6 +68,10 @@
   "kind": "coursework",
   "name": "300 hours of education (180 specific to substance use disorders)",
   "place": "place:us-pr",
+  "quantity": {
+   "unit": "hours",
+   "value": 300
+  },
   "sources": [
    {
     "source": "source:us-pr:pr-irbo"
@@ -120,6 +128,10 @@
   "kind": "training_program",
   "name": "46 hours of training and 1,000 hours of supervised recovery support practice",
   "place": "place:us-pr",
+  "quantity": {
+   "unit": "hours",
+   "value": 1046
+  },
   "sources": [
    {
     "source": "source:us-pr:pr-irbo-cprs"

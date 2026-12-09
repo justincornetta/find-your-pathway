@@ -64,6 +64,10 @@
   "kind": "training_program",
   "name": "40 hours of ADMH-approved CRSS training",
   "place": "place:us-al",
+  "quantity": {
+   "unit": "hours",
+   "value": 40
+  },
   "sources": [
    {
     "source": "source:us-al:admh-crss"

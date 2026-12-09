@@ -40,6 +40,10 @@
   "kind": "training_program",
   "name": "46 hours of pre-approved peer recovery training",
   "place": "place:us-nj",
+  "quantity": {
+   "unit": "hours",
+   "value": 46
+  },
   "sources": [
    {
     "source": "source:us-nj:nj-cprs-dhs"

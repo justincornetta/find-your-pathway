@@ -47,6 +47,10 @@
   "kind": "training_program",
   "name": "Pass the 50-hour Professional Ethics and Deontology course",
   "place": "place:cr",
+  "quantity": {
+   "unit": "hours",
+   "value": 50
+  },
   "sources": [
    {
     "source": "source:cr:cppcr-incorporation"

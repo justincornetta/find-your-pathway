@@ -147,5 +147,7 @@ def run(expect, failures):
            "engine: totals read 'about X years' or 'about X–Y years'", failures)
     expect(engine.lowest_degree_level("A bachelor's for entry roles; a master's or PhD for research roles.") == "bachelors",
            "engine: a degree step with no level in its name takes the entry level its summary names", failures)
+    expect(engine._time({"kind": "skill"}) == {"alongside": True} and engine._time({"kind": "position"}) == {"varies": True},
+           "engine: skills count as alongside other steps; a job with no length is not counted", failures)
     m = engine.to_markdown(b)
     expect("[no source]" not in m and "## Sources" in m, "engine: every printed line cites a source", failures)

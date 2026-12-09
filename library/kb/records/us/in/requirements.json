@@ -47,6 +47,10 @@
   "kind": "training_program",
   "name": "48 hours of state training",
   "place": "place:us-in",
+  "quantity": {
+   "unit": "hours",
+   "value": 48
+  },
   "sources": [
    {
     "source": "source:us-in:in-cpsp"

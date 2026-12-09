@@ -252,6 +252,10 @@
   "kind": "training_program",
   "name": "Complete 80 hours of CalMHSA-approved core competency training",
   "place": "place:us-ca",
+  "quantity": {
+   "unit": "hours",
+   "value": 80
+  },
   "sources": [
    {
     "source": "source:us-ca:lac-peer"

@@ -17,10 +17,10 @@ Route: Attorney in the US (typical) [7]
 3. JD from an ABA-approved law school · about 3 years [11][12] (secondary source) [7]
 4. Pass the MPRE [13]
 5. Pass a state bar exam [14]
-6. Knowledge of drug control law · length not counted [15]
+6. Knowledge of drug control law · alongside other steps [15]
 
 ## Totals
-- Time: About 3 years, not counting: Knowledge of drug control law. Full-time study is assumed where noted; done and optional steps are left out.
+- Time: About 3 years. Full-time study is assumed where noted; done and optional steps are left out.
 - One-time fees: at least $657.
     - LSAC Credential Assembly Service: $219 [10]
     - LSAT registration: $253 (each attempt; a retake costs it again) [10]

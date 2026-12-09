@@ -61,6 +61,10 @@
   "kind": "training_program",
   "name": "46 hours of peer recovery specialist training",
   "place": "place:us-de",
+  "quantity": {
+   "unit": "hours",
+   "value": 46
+  },
   "sources": [
    {
     "source": "source:us-de:copeland-de"

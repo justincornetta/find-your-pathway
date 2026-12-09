@@ -19,6 +19,10 @@
   "kind": "training_program",
   "name": "At least 3,200 hours of psychotherapy education and training",
   "place": "place:eu",
+  "quantity": {
+   "unit": "hours",
+   "value": 3200
+  },
   "sources": [
    {
     "source": "source:eu:ecp-doc"

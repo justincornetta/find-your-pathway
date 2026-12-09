@@ -195,6 +195,10 @@
   "kind": "training_program",
   "name": "46 hours of approved training",
   "place": "place:us-ia",
+  "quantity": {
+   "unit": "hours",
+   "value": 46
+  },
   "sources": [
    {
     "source": "source:us-ia:ia-ibc-prs-handbook"

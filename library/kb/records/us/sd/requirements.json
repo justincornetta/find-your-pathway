@@ -19,6 +19,10 @@
   "kind": "training_program",
   "name": "High school diploma and 36 hours of approved peer recovery training",
   "place": "place:us-sd",
+  "quantity": {
+   "unit": "hours",
+   "value": 36
+  },
   "sources": [
    {
     "source": "source:us-sd:sd-bapp-cert-rule"

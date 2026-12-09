@@ -64,6 +64,10 @@
   "kind": "coursework",
   "name": "100 hours of training",
   "place": "place:us-il",
+  "quantity": {
+   "unit": "hours",
+   "value": 100
+  },
   "sources": [
    {
     "source": "source:us-il:il-77-380-130"

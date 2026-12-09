@@ -82,6 +82,10 @@
   "kind": "training_program",
   "name": "150 hours of training (250 with a Tier II degree)",
   "place": "place:us-fl",
+  "quantity": {
+   "unit": "hours",
+   "value": 150
+  },
   "sources": [
    {
     "source": "source:us-fl:fcb-cap"
@@ -128,6 +132,10 @@
   "kind": "training_program",
   "name": "40 hours of content-specific training",
   "place": "place:us-fl",
+  "quantity": {
+   "unit": "hours",
+   "value": 40
+  },
   "sources": [
    {
     "source": "source:us-fl:fcb-crps"
@@ -142,6 +150,10 @@
   "kind": "coursework",
   "name": "Florida laws and rules course (8 hours)",
   "place": "place:us-fl",
+  "quantity": {
+   "unit": "hours",
+   "value": 8
+  },
   "sources": [
    {
     "source": "source:us-fl:fl-491-005"

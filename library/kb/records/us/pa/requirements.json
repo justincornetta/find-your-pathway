@@ -61,6 +61,10 @@
   "kind": "training_program",
   "name": "Complete the 75-hour peer specialist training from an approved vendor",
   "place": "place:us-pa",
+  "quantity": {
+   "unit": "hours",
+   "value": 75
+  },
   "sources": [
    {
     "source": "source:us-pa:pa-pcb-cps"

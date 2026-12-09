@@ -288,7 +288,24 @@
    }
   ],
   "summary": "Personal lived experience of recovery, plus peer recovery support training and supervised peer work; exact hours depend on the credential and place.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 6,
+    "low": 3,
+    "note": "About 40 to 50 hours of training plus about 500 hours of supervised peer work; some places ask for 1,000 hours or more.",
+    "sources": [
+     {
+      "quote": "Complete at least 500 hours of related volunteer or work experience",
+      "source": "source:us-ny:oasas-crpa"
+     },
+     {
+      "source": "source:us-ar:peer-certification"
+     }
+    ],
+    "unit": "months"
+   }
+  ]
  },
  {
   "alsoIn": [

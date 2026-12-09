@@ -79,6 +79,10 @@
   "kind": "coursework",
   "name": "360 hours of approved education, 240 in alcohol and drug counseling",
   "place": "place:us-ct",
+  "quantity": {
+   "unit": "hours",
+   "value": 360
+  },
   "sources": [
    {
     "source": "source:us-ct:dph-ladc"

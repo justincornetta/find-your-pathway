@@ -187,6 +187,10 @@
   "kind": "coursework",
   "name": "360 hours of substance use disorder education",
   "place": "place:us-wi",
+  "quantity": {
+   "unit": "hours",
+   "value": 360
+  },
   "sources": [
    {
     "source": "source:us-wi:wi-sps-161"

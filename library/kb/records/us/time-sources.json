@@ -110,6 +110,17 @@
   "url": "https://www.fmarion.edu/healthsciences/nursing/programs/"
  },
  {
+  "id": "source:us:hrsa-nrsa-faq",
+  "kind": "agency_page",
+  "name": "HRSA FAQ: Kirschstein NRSA institutional research training grant (at least two and up to three years)",
+  "place": "place:us",
+  "publisher": "Health Resources and Services Administration",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://bhw.hrsa.gov/es/node/2710"
+ },
+ {
   "id": "source:us:ku-bachelors-length",
   "kind": "agency_page",
   "name": "University of Kansas Admissions: how long it takes to get a bachelor's degree",
@@ -119,6 +130,17 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://admissions.ku.edu/blog/How-Long-Does-It-Take-to-Get-a-Bachelors-Degree"
+ },
+ {
+  "id": "source:us:llu-mft-catalog",
+  "kind": "agency_page",
+  "name": "Loma Linda University catalog: Marital and Family Therapy, M.S. (2 years full-time on campus)",
+  "place": "place:us",
+  "publisher": "Loma Linda University",
+  "retrieved": "2026-12-09",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://llucatalog.llu.edu/behavioral-health/marital-family-therapy/ms/ms.pdf"
  },
  {
   "id": "source:us:loyno-jd-residency",
@@ -143,6 +165,28 @@
   "url": "https://ncses.nsf.gov/pubs/nsf24336/assets/data-tables/tables/nsf24336-tab001-012.pdf"
  },
  {
+  "id": "source:us:nih-gps-nrsa-period",
+  "kind": "agency_page",
+  "name": "NIH Grants Policy Statement 11.2.6: period of support (no more than 3 years of postdoctoral NRSA support)",
+  "place": "place:us",
+  "publisher": "National Institutes of Health",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://grants.nih.gov/grants/policy/nihgps/html5/section_11/11.2.6_period_of_support.htm"
+ },
+ {
+  "id": "source:us:nih-postbac-irta",
+  "kind": "agency_page",
+  "name": "NIH Office of Intramural Training and Education: Postbac program (one or two years of full-time research)",
+  "place": "place:us",
+  "publisher": "National Institutes of Health",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.training.nih.gov/programs/postbac_irta"
+ },
+ {
   "id": "source:us:northwestern-clinical-grad",
   "kind": "agency_page",
   "name": "Northwestern University Psychology: what clinical graduate school is like (about five years including internship)",
@@ -163,5 +207,27 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://son.rochester.edu/academics/masters/ampnn/index.html"
+ },
+ {
+  "id": "source:us:ucdenver-cft",
+  "kind": "agency_page",
+  "name": "University of Colorado Denver: Couple and Family Therapy accreditation and licensure (2.5 to 3.5 years full-time)",
+  "place": "place:us",
+  "publisher": "University of Colorado Denver",
+  "retrieved": "2026-12-09",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://education.ucdenver.edu/academics/graduate/couple-family-therapy/accreditation---licensure"
+ },
+ {
+  "id": "source:us:uw-gcp-training",
+  "kind": "agency_page",
+  "name": "University of Washington Human Subjects Division: Good Clinical Practice training (free 4-6 hour courses)",
+  "place": "place:us",
+  "publisher": "University of Washington",
+  "retrieved": "2026-12-09",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.washington.edu/research/?p=21970"
  }
 ]

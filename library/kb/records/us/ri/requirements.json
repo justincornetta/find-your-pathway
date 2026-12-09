@@ -5,6 +5,10 @@
   "kind": "training_program",
   "name": "46 hours of education in the peer recovery domains",
   "place": "place:us-ri",
+  "quantity": {
+   "unit": "hours",
+   "value": 46
+  },
   "sources": [
    {
     "source": "source:us-ri:ri-peer-faq"

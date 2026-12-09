@@ -5,6 +5,10 @@
   "kind": "training_program",
   "name": "46 hours of education",
   "place": "place:us-nh",
+  "quantity": {
+   "unit": "hours",
+   "value": 46
+  },
   "sources": [
    {
     "source": "source:us-nh:nh-alc-rules"
@@ -124,6 +128,10 @@
   "kind": "training_program",
   "name": "300 hours of substance use and co-occurring disorders education and 300 hours of supervised practical training",
   "place": "place:us-nh",
+  "quantity": {
+   "unit": "hours",
+   "value": 600
+  },
   "sources": [
    {
     "source": "source:us-nh:nh-alc-rules"

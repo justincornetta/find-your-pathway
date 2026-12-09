@@ -26,6 +26,10 @@
   "kind": "training_program",
   "name": "Complete the Health Care Authority's 80-hour peer specialist training, which includes the exams",
   "place": "place:us-wa",
+  "quantity": {
+   "unit": "hours",
+   "value": 80
+  },
   "sources": [
    {
     "source": "source:us-wa:wa-peer-page"

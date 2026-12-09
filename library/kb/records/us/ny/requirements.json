@@ -83,6 +83,10 @@
   "kind": "training_program",
   "name": "30 hours of approved training plus 16 hours of peer ethics",
   "place": "place:us-ny",
+  "quantity": {
+   "unit": "hours",
+   "value": 46
+  },
   "sources": [
    {
     "source": "source:us-ny:ny-crpa-summary"

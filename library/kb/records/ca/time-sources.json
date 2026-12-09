@@ -1,0 +1,101 @@
+[
+ {
+  "id": "source:ca:capa-pa-education",
+  "kind": "agency_page",
+  "name": "Canadian Association of Physician Assistants: PA education programs (24-month programs)",
+  "place": "place:ca",
+  "publisher": "Canadian Association of Physician Assistants",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://capa-acam.ca/_uploads/6557acb957631.pdf"
+ },
+ {
+  "id": "source:ca:casn-baccalaureate",
+  "kind": "agency_page",
+  "name": "Canadian Association of Schools of Nursing: position on baccalaureate education (required for entry as a registered nurse)",
+  "place": "place:ca",
+  "publisher": "Canadian Association of Schools of Nursing",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.casn.ca/wp-content/uploads/2014/10/Baccalaureate-Position-Statement_English_revision-april-2016_final.pdf"
+ },
+ {
+  "id": "source:ca:cpha-pharmd-position",
+  "kind": "agency_page",
+  "name": "Canadian Pharmacists Association: position on the Doctor of Pharmacy (two years of pre-pharmacy and four years of pharmacy education)",
+  "place": "place:ca",
+  "publisher": "Canadian Pharmacists Association",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.pharmacists.ca/cpha-ca/assets/File/cpha-on-the-issues/PPDoctorOfPharmacyEN.pdf"
+ },
+ {
+  "id": "source:ca:dal-clinical-psych",
+  "kind": "agency_page",
+  "name": "Dalhousie University: PhD Clinical Psychology (typically 6-7 years including a one-year residency)",
+  "place": "place:ca",
+  "publisher": "Dalhousie University",
+  "retrieved": "2026-12-09",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://dal.ca/academics/programs/graduate/psychology-and-neuroscience/program-details/phd-clinical-psychology.html"
+ },
+ {
+  "id": "source:ca:tmu-clinical-psych",
+  "kind": "agency_page",
+  "name": "Toronto Metropolitan University: clinical psychology curriculum (2-year master's, then a 4-year PhD including internship)",
+  "place": "place:ca",
+  "publisher": "Toronto Metropolitan University",
+  "retrieved": "2026-12-09",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://torontomu.ca/psychology/programs/graduate/clinical-psychology/clinical-psychology-curriculum.html"
+ },
+ {
+  "id": "source:ca:ualberta-psychiatry-residency",
+  "kind": "agency_page",
+  "name": "University of Alberta: General Psychiatry Residency Program (a five-year program)",
+  "place": "place:ca",
+  "publisher": "University of Alberta",
+  "retrieved": "2026-12-09",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.ualberta.ca/en/psychiatry/education-programs/md-postgraduate/general-psychiatry-residency-program.html"
+ },
+ {
+  "id": "source:ca:ubc-pharmd",
+  "kind": "agency_page",
+  "name": "University of British Columbia: Entry-to-Practice PharmD (four-year full-time program)",
+  "place": "place:ca",
+  "publisher": "University of British Columbia",
+  "retrieved": "2026-12-09",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://pharmsci.ubc.ca/node/2407"
+ },
+ {
+  "id": "source:ca:ubc-psychiatry-calendar",
+  "kind": "agency_page",
+  "name": "University of British Columbia calendar: psychiatry residency (training to be a general psychiatrist takes five years)",
+  "place": "place:ca",
+  "publisher": "University of British Columbia",
+  "retrieved": "2026-12-09",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://vancouver.calendar.ubc.ca/node/15245"
+ },
+ {
+  "id": "source:ca:usask-bsn",
+  "kind": "agency_page",
+  "name": "University of Saskatchewan College of Nursing: Bachelor of Science in Nursing (a four-year program)",
+  "place": "place:ca",
+  "publisher": "University of Saskatchewan",
+  "retrieved": "2026-12-09",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://nursing.usask.ca/programs/undergraduate/bsn.php"
+ }
+]

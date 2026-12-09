@@ -33,6 +33,10 @@
   "kind": "training_program",
   "name": "20 hours of prerequisite training and the Foundations of Peer Support course, parts 1 and 2",
   "place": "place:us-nc",
+  "quantity": {
+   "unit": "hours",
+   "value": 20
+  },
   "sources": [
    {
     "source": "source:us-nc:nc-cpss"

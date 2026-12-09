@@ -5,6 +5,10 @@
   "kind": "coursework",
   "name": "270 hours of addiction education",
   "place": "place:us-id",
+  "quantity": {
+   "unit": "hours",
+   "value": 270
+  },
   "sources": [
    {
     "source": "source:us-id:icrc-adc"
@@ -58,6 +62,10 @@
   "kind": "training_program",
   "name": "40 hours of peer support specialist training",
   "place": "place:us-id",
+  "quantity": {
+   "unit": "hours",
+   "value": 40
+  },
   "sources": [
    {
     "source": "source:us-id:id-16-07-19-200"

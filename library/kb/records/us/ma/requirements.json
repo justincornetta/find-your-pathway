@@ -33,6 +33,10 @@
   "kind": "training_program",
   "name": "Complete the 60-hour CPS training and pass the certification test",
   "place": "place:us-ma",
+  "quantity": {
+   "unit": "hours",
+   "value": 60
+  },
   "sources": [
    {
     "source": "source:us-ma:ma-cps-copeland"
@@ -64,6 +68,10 @@
   "kind": "coursework",
   "name": "270 hours of BSAS-approved addiction education and 300 hours of supervised practical training",
   "place": "place:us-ma",
+  "quantity": {
+   "unit": "hours",
+   "value": 570
+  },
   "sources": [
    {
     "source": "source:us-ma:ma-ladc-info"

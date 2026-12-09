@@ -257,6 +257,24 @@
      }
     ],
     "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 2,
+    "note": "About two years full-time; some programs take three.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:llu-mft-catalog"
+     },
+     {
+      "source": "source:us:ucdenver-cft"
+     }
+    ],
+    "unit": "years"
    }
   ]
  },
@@ -361,6 +379,35 @@
      {
       "quote": "Programs typically last 27 months",
       "source": "source:us:aapa-pa-education"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 2,
+    "note": "A 24-month program.",
+    "places": [
+     "place:ca"
+    ],
+    "sources": [
+     {
+      "source": "source:ca:capa-pa-education"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 2,
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:bradford-health-professions"
      }
     ],
     "unit": "years"
@@ -523,6 +570,59 @@
      }
     ],
     "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 5,
+    "low": 5,
+    "places": [
+     "place:ca"
+    ],
+    "sources": [
+     {
+      "quote": "Psychiatry is a five-year program.",
+      "source": "source:ca:ualberta-psychiatry-residency"
+     },
+     {
+      "source": "source:ca:ubc-psychiatry-calendar"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 7,
+    "low": 6,
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:bjpsych-training-comparison"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 7,
+    "low": 4,
+    "note": "Four years in the US, five in Canada and Australia, six to seven in the UK.",
+    "sources": [
+     {
+      "source": "source:us:acgme-psychiatry-length"
+     },
+     {
+      "source": "source:ca:ualberta-psychiatry-residency"
+     },
+     {
+      "source": "source:au:ranzcp-time-fees"
+     },
+     {
+      "source": "source:gb:bjpsych-training-comparison"
+     }
+    ],
+    "unit": "years"
    }
   ]
  },
@@ -565,6 +665,24 @@
      },
      {
       "source": "source:us:northwestern-clinical-grad"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 7,
+    "low": 6,
+    "note": "Usually a master's and then a doctorate, including a one-year residency.",
+    "places": [
+     "place:ca"
+    ],
+    "sources": [
+     {
+      "source": "source:ca:dal-clinical-psych"
+     },
+     {
+      "source": "source:ca:tmu-clinical-psych"
      }
     ],
     "unit": "years"

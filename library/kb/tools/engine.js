@@ -8,6 +8,7 @@ const PathEngine = (() => {
   const ONGOING_STAGES = new Set(["renewal"]);
   const ZERO_TIME_KINDS = new Set(["exam", "application", "background_check", "age", "first_aid"]);
   const ONGOING_KINDS = new Set(["continuing_education"]);
+  const ALONGSIDE_KINDS = new Set(["skill", "other", "affiliation"]);
   const DEGREE_LEVELS = { high_school: 1, associate: 2, bachelors: 3, masters: 4, doctorate: 5 };
   const DEGREE_WORDS = [
     ["doctorate", /\b(doctor|doctoral|doctorate|ph\.?d|psy\.?d|m\.?d\.?|juris doctor|j\.?d\.?|medical degree|law degree|pharm\.?d|pharmacy degree|research degree)\b/],
@@ -148,7 +149,7 @@ const PathEngine = (() => {
     else if (unit === "hours" && qt.cap) {
       const per = { week: 52 / 12, month: 1, year: 1 / 12 }[qt.cap.per];
       if (per) { const m = val / (qt.cap.value * per); out = { low: m, high: Math.max(m, val / WORK_YEAR_HOURS * 24), basis: "hours_cap", sources: [WORK_YEAR_SOURCE] }; }
-    } else if (unit === "hours" && ["supervised_hours", "experience_hours", "practicum", "volunteer"].includes(kind)) {
+    } else if (unit === "hours" && ["supervised_hours", "experience_hours", "practicum", "volunteer", "training_program", "coursework"].includes(kind)) {
       out = { low: val / WORK_YEAR_HOURS * 12, high: val / WORK_YEAR_HOURS * 24, basis: "hours", sources: [WORK_YEAR_SOURCE], note: "Assumes full-time to half-time work." };
     }
     const span = qt.minimumSpan;
@@ -163,6 +164,7 @@ const PathEngine = (() => {
     }
     if (out) { out.low = pyRound(out.low, 1); out.high = pyRound(out.high, 1); return out; }
     if (ZERO_TIME_KINDS.has(kind) || unit === "age" || unit === "score") return { none: true };
+    if (ALONGSIDE_KINDS.has(kind)) return { alongside: true };
     return { varies: true };
   }
   const half = x => pyRound(x * 2) / 2;

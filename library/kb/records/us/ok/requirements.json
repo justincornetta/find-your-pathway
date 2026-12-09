@@ -152,6 +152,10 @@
   "kind": "training_program",
   "name": "Complete the five-day (40-hour) state training and pass the exam with 75%",
   "place": "place:us-ok",
+  "quantity": {
+   "unit": "hours",
+   "value": 40
+  },
   "sources": [
    {
     "source": "source:us-ok:ok-prss-page"

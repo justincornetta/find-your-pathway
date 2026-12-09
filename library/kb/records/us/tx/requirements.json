@@ -141,6 +141,10 @@
   "kind": "training_program",
   "name": "Complete core peer training and the mental health or recovery coach supplemental training (at least 46 hours)",
   "place": "place:us-tx",
+  "quantity": {
+   "unit": "hours",
+   "value": 46
+  },
   "sources": [
    {
     "source": "source:us-tx:tx-peer-hhsc"
