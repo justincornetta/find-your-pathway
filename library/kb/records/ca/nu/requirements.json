@@ -1,0 +1,16 @@
+[
+ {
+  "checked": "2026-12-09",
+  "id": "requirement:ca-nu:np-program",
+  "kind": "degree",
+  "name": "Complete an approved nurse practitioner program",
+  "place": "place:ca-nu",
+  "sources": [
+   {
+    "source": "source:ca-nu:nu-nursing-act"
+   }
+  ],
+  "summary": "The college sets which programs qualify.",
+  "type": "requirement"
+ }
+]

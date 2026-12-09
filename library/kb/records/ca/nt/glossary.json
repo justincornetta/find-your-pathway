@@ -1,0 +1,74 @@
+[
+ {
+  "checked": "2026-12-09",
+  "definition": "Regulates nurses, including nurse practitioners, in both territories.",
+  "id": "term:ca-nt:cannn",
+  "name": "CANNN",
+  "place": "place:ca-nt",
+  "refs": [
+   "issuer:ca-nt:cannn"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-cannn"
+   }
+  ],
+  "stands": "College and Association of Nurses of the Northwest Territories and Nunavut",
+  "type": "term",
+  "url": "https://www.rnantnu.ca"
+ },
+ {
+  "checked": "2026-12-09",
+  "definition": "The territorial government, which licenses most health professions itself.",
+  "id": "term:ca-nt:gnwt",
+  "name": "GNWT",
+  "place": "place:ca-nt",
+  "refs": [
+   "issuer:ca-nt:plo"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-professional-licensing"
+   }
+  ],
+  "stands": "Government of the Northwest Territories",
+  "type": "term",
+  "url": "https://www.gov.nt.ca"
+ },
+ {
+  "checked": "2026-12-09",
+  "definition": "A territorial social work registration category.",
+  "id": "term:ca-nt:lsw",
+  "name": "LSW",
+  "place": "place:ca-nt",
+  "refs": [
+   "credential:ca-nt:rsw"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-social-worker-renewal"
+   }
+  ],
+  "stands": "Licensed Social Worker",
+  "type": "term",
+  "url": "https://www.hss.gov.nt.ca/en/services/social-worker-licence"
+ },
+ {
+  "checked": "2026-12-09",
+  "definition": "The protected title for registered social workers.",
+  "id": "term:ca-nt:rsw",
+  "name": "RSW",
+  "place": "place:ca-nt",
+  "refs": [
+   "credential:ca-nt:rsw"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-social-worker-renewal"
+   }
+  ],
+  "stands": "Registered Social Worker",
+  "type": "term",
+  "url": "https://www.hss.gov.nt.ca/en/services/social-worker-licence"
+ }
+]

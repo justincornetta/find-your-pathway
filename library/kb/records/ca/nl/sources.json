@@ -1,0 +1,79 @@
+[
+ {
+  "id": "source:ca-nl:nl-cpsnl-fees",
+  "kind": "fee_schedule",
+  "name": "CPSNL Fee Schedule 2026",
+  "place": "place:ca-nl",
+  "publisher": "College of Physicians and Surgeons of Newfoundland and Labrador",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cpsnl.ca/wp-content/uploads/Fees/CPSNL-Fee-Schedule-2026.pdf"
+ },
+ {
+  "id": "source:ca-nl:nl-frpa-regulators",
+  "kind": "agency_page",
+  "name": "Government of Newfoundland and Labrador: supplemental policies to the Fair Registration Practices Act (list of regulatory bodies), August 2026",
+  "place": "place:ca-nl",
+  "publisher": "Government of Newfoundland and Labrador",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.gov.nl.ca/jgrd/files/Supplemental-Policies-to-Accompany-the-Fair-Registration-Practices-Act-and-Regulations-Aug-2026.pdf"
+ },
+ {
+  "id": "source:ca-nl:nl-nurses-act",
+  "kind": "statute",
+  "name": "Nurses Act (Newfoundland and Labrador, assented December 4, 2024)",
+  "place": "place:ca-nl",
+  "publisher": "House of Assembly of Newfoundland and Labrador",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://assembly.nl.ca/Legislation/sr/statutes/n05-1.htm"
+ },
+ {
+  "id": "source:ca-nl:nl-nurses-regs",
+  "kind": "regulation",
+  "name": "Nurses Regulations, NLR 12/26 (filed April 1, 2026)",
+  "place": "place:ca-nl",
+  "publisher": "House of Assembly of Newfoundland and Labrador",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://assembly.nl.ca/Legislation/sr/Regulations/rc260012.htm"
+ },
+ {
+  "id": "source:ca-nl:nl-pharmacy-regs",
+  "kind": "regulation",
+  "name": "Pharmacy Regulations, 2024, NLR 62/24 (College of Pharmacy of Newfoundland and Labrador)",
+  "place": "place:ca-nl",
+  "publisher": "House of Assembly of Newfoundland and Labrador",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.assembly.nl.ca/Legislation/sr/Regulations/rc240062.htm"
+ },
+ {
+  "id": "source:ca-nl:nl-psychologists-act",
+  "kind": "statute",
+  "name": "Psychologists Act, 2005 (Newfoundland and Labrador)",
+  "place": "place:ca-nl",
+  "publisher": "House of Assembly of Newfoundland and Labrador",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://assembly.nl.ca/Legislation/sr/statutes/p34-1.htm"
+ },
+ {
+  "id": "source:ca-nl:nl-sw-amendments",
+  "kind": "register_notice",
+  "name": "Government of Newfoundland and Labrador: amendments to the Social Workers Act (new Registered Clinical Social Worker category), October 27, 2026",
+  "place": "place:ca-nl",
+  "publisher": "Government of Newfoundland and Labrador",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.gov.nl.ca/releases/?p=63296"
+ }
+]

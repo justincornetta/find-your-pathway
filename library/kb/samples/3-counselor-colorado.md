@@ -51,4 +51,4 @@ Route: Licensed Professional Counselor (LPC) (original) [10][11][12] (secondary 
 20. [US Office of Personnel Management: computing hourly rates with the 2,087-hour work year](https://www.opm.gov/policy-data-oversight/pay-leave/pay-administration/fact-sheets/computing-hourly-rates-of-pay-using-the-2087-hour-divisor/)
 21. [PracticeTestGeeks: NCE registration timeline 2026 (fee)](https://practicetestgeeks.com/nce/nce-test-dates/amp) (secondary)
 
-Data last checked 2026-12-08. Not legal or licensing advice.
+Data last checked 2026-12-09. Not legal or licensing advice.

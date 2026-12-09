@@ -1,0 +1,20 @@
+[
+ {
+  "checked": "2026-12-09",
+  "definition": "Regulates nurses, including nurse practitioners, in both territories.",
+  "id": "term:ca-nu:cannn",
+  "name": "CANNN",
+  "place": "place:ca-nu",
+  "refs": [
+   "issuer:ca-nu:cannn"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-nu:nu-nursing-act"
+   }
+  ],
+  "stands": "College and Association of Nurses of the Northwest Territories and Nunavut",
+  "type": "term",
+  "url": "https://www.rnantnu.ca"
+ }
+]

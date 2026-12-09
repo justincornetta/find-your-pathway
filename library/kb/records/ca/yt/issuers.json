@@ -1,0 +1,44 @@
+[
+ {
+  "checked": "2026-12-09",
+  "id": "issuer:ca-yt:plra",
+  "kind": "agency",
+  "name": "Government of Yukon, Professional Licensing and Regulatory Affairs",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-pharmacist"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://yukon.ca/en/doing-business/professional-licensing"
+ },
+ {
+  "checked": "2026-12-09",
+  "id": "issuer:ca-yt:ymc",
+  "kind": "regulator",
+  "name": "Yukon Medical Council",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-registers"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://yukonmedicalcouncil.ca"
+ },
+ {
+  "checked": "2026-12-09",
+  "id": "issuer:ca-yt:yrna",
+  "kind": "regulator",
+  "name": "Yukon Registered Nurses Association (YRNA)",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-nursing"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.yrna.ca"
+ }
+]

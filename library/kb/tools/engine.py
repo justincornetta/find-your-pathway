@@ -301,7 +301,7 @@ def breakdown(kb, role, place, degrees=(), holds=(), today=None):
     if not opps["all"]:
         if seg(local_places[0]) in researched if local_places else False:
             notes.append({"kind": "no_opportunities", "text": (
-                f"We found no psychedelic research centers, courses, trials or state programs based in "
+                f"We found no psychedelic research centers, courses, trials or government programs based in "
                 f"{recs[local_places[0]]['name']} as of {kb['oppsChecked'].get('asOf')}. The steps above still apply, "
                 f"and national trials sometimes add local sites."), "record": local_places[0]})
         elif local_places:

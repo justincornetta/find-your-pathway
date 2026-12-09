@@ -1,0 +1,92 @@
+[
+ {
+  "checked": "2026-12-09",
+  "definition": "Regulates physicians and physician assistants in Saskatchewan.",
+  "id": "term:ca-sk:cpss",
+  "name": "CPSS",
+  "place": "place:ca-sk",
+  "refs": [
+   "issuer:ca-sk:cpss"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-cpss-bylaws"
+   }
+  ],
+  "stands": "College of Physicians and Surgeons of Saskatchewan",
+  "type": "term",
+  "url": "https://www.cps.sk.ca"
+ },
+ {
+  "checked": "2026-12-09",
+  "definition": "Regulates registered nurses and nurse practitioners in Saskatchewan.",
+  "id": "term:ca-sk:crns",
+  "name": "CRNS",
+  "place": "place:ca-sk",
+  "refs": [
+   "issuer:ca-sk:crns"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-gov-np"
+   }
+  ],
+  "stands": "College of Registered Nurses of Saskatchewan",
+  "type": "term",
+  "url": "https://www.crns.ca"
+ },
+ {
+  "checked": "2026-12-09",
+  "definition": "Regulates social workers in Saskatchewan.",
+  "id": "term:ca-sk:sasw",
+  "name": "SASW",
+  "place": "place:ca-sk",
+  "refs": [
+   "issuer:ca-sk:sasw"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-sasw-registered"
+   }
+  ],
+  "stands": "Saskatchewan Association of Social Workers",
+  "type": "term",
+  "url": "https://www.sasw.ca"
+ },
+ {
+  "checked": "2026-12-09",
+  "definition": "Regulates pharmacists and pharmacy technicians in Saskatchewan.",
+  "id": "term:ca-sk:scpp",
+  "name": "SCPP",
+  "place": "place:ca-sk",
+  "refs": [
+   "issuer:ca-sk:scpp"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-scpp-fees"
+   }
+  ],
+  "stands": "Saskatchewan College of Pharmacy Professionals",
+  "type": "term",
+  "url": "https://saskpharm.ca"
+ },
+ {
+  "checked": "2026-12-09",
+  "definition": "Regulates psychology in Saskatchewan.",
+  "id": "term:ca-sk:skcp",
+  "name": "SKCP",
+  "place": "place:ca-sk",
+  "refs": [
+   "issuer:ca-sk:skcp"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-psychologists-act"
+   }
+  ],
+  "stands": "Saskatchewan College of Psychologists",
+  "type": "term",
+  "url": "https://www.skcp.ca"
+ }
+]

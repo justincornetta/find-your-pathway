@@ -1,0 +1,178 @@
+[
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-sk:np",
+  "id": "route:ca-sk:np",
+  "kind": "original",
+  "name": "Registered Nurse (Nurse Practitioner), RN(NP)",
+  "place": "place:ca-sk",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-gov-np"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-sk:np-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-sk:pa",
+  "id": "route:ca-sk:pa",
+  "kind": "original",
+  "name": "Physician Assistant licence",
+  "place": "place:ca-sk",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-bill-30"
+   },
+   {
+    "source": "source:ca-sk:sk-cpss-bylaws"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:paccc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-sk:pharmacist",
+  "fees": [
+   "fee:ca-sk:pharm-practising"
+  ],
+  "id": "route:ca-sk:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist licence (practising membership)",
+  "place": "place:ca-sk",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-scpp-fees"
+   },
+   {
+    "source": "source:ca-sk:sk-scpp-out-of-province"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:pebc"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca-sk:scpp-jurisprudence"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-sk:physician",
+  "id": "route:ca-sk:physician",
+  "kind": "original",
+  "name": "Physician licence (regular)",
+  "place": "place:ca-sk",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-cpss-bylaws"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:mccqe"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:ca:specialty-certification"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-sk:psychologist",
+  "id": "route:ca-sk:psychologist",
+  "kind": "original",
+  "name": "Registered Psychologist",
+  "place": "place:ca-sk",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-psychologists-act"
+   },
+   {
+    "source": "source:ca-sk:sk-skcp-provisional"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-sk:rsw",
+  "fees": [
+   "fee:ca-sk:rsw-initial"
+  ],
+  "id": "route:ca-sk:rsw",
+  "kind": "original",
+  "name": "Registered Social Worker (RSW)",
+  "place": "place:ca-sk",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-sasw-registered"
+   },
+   {
+    "source": "source:ca-sk:sk-sasw-fee-bylaws"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   }
+  ],
+  "type": "route"
+ }
+]

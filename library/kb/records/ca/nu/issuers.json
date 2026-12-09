@@ -1,0 +1,33 @@
+[
+ {
+  "checked": "2026-12-09",
+  "id": "issuer:ca-nu:cannn",
+  "kind": "regulator",
+  "name": "College and Association of Nurses of the Northwest Territories and Nunavut (CANNN)",
+  "place": "place:ca-nu",
+  "sources": [
+   {
+    "source": "source:ca-nu:nu-nursing-act"
+   },
+   {
+    "source": "source:ca-nu:nu-cannn"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.rnantnu.ca"
+ },
+ {
+  "checked": "2026-12-09",
+  "id": "issuer:ca-nu:registrar",
+  "kind": "agency",
+  "name": "Government of Nunavut, Department of Health (professional registrar)",
+  "place": "place:ca-nu",
+  "sources": [
+   {
+    "source": "source:ca-nu:nu-bill-35"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.gov.nu.ca/health"
+ }
+]

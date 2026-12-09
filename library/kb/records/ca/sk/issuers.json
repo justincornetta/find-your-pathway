@@ -1,0 +1,73 @@
+[
+ {
+  "checked": "2026-12-09",
+  "id": "issuer:ca-sk:cpss",
+  "kind": "regulator",
+  "name": "College of Physicians and Surgeons of Saskatchewan (CPSS)",
+  "notes": "Regulates physicians and physician assistants.",
+  "place": "place:ca-sk",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-cpss-bylaws"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.cps.sk.ca"
+ },
+ {
+  "checked": "2026-12-09",
+  "id": "issuer:ca-sk:crns",
+  "kind": "regulator",
+  "name": "College of Registered Nurses of Saskatchewan (CRNS)",
+  "place": "place:ca-sk",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-gov-np"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.crns.ca"
+ },
+ {
+  "checked": "2026-12-09",
+  "id": "issuer:ca-sk:sasw",
+  "kind": "regulator",
+  "name": "Saskatchewan Association of Social Workers (SASW)",
+  "place": "place:ca-sk",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-sasw-registered"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.sasw.ca"
+ },
+ {
+  "checked": "2026-12-09",
+  "id": "issuer:ca-sk:scpp",
+  "kind": "regulator",
+  "name": "Saskatchewan College of Pharmacy Professionals (SCPP)",
+  "place": "place:ca-sk",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-scpp-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://saskpharm.ca"
+ },
+ {
+  "checked": "2026-12-09",
+  "id": "issuer:ca-sk:skcp",
+  "kind": "regulator",
+  "name": "Saskatchewan College of Psychologists (SKCP)",
+  "place": "place:ca-sk",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-psychologists-act"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.skcp.ca"
+ }
+]

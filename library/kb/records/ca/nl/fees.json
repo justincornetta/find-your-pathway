@@ -1,0 +1,110 @@
+[
+ {
+  "amount": 2300,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-nl:physician",
+  "id": "fee:ca-nl:md-annual",
+  "name": "Annual licence, 2026",
+  "per": "year",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-cpsnl-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 450,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-nl:physician",
+  "id": "fee:ca-nl:md-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-cpsnl-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-nl:physician",
+  "id": "fee:ca-nl:md-registration",
+  "name": "Medical registration",
+  "per": "once",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-cpsnl-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-nl:pa",
+  "id": "fee:ca-nl:pa-annual",
+  "name": "Annual licence, physician assistant, 2026",
+  "per": "year",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-cpsnl-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 450,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-nl:pa",
+  "id": "fee:ca-nl:pa-application",
+  "name": "Application, physician assistant",
+  "per": "once",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-cpsnl-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-nl:pa",
+  "id": "fee:ca-nl:pa-registration",
+  "name": "Physician assistant registration",
+  "per": "once",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-cpsnl-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "checked": "2026-12-09",
+  "id": "requirement:ca-yt:np-program",
+  "kind": "degree",
+  "name": "Complete an approved nurse practitioner program",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-nursing"
+   }
+  ],
+  "summary": "YRNA sets which programs qualify.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-09",
+  "id": "requirement:ca-yt:rpn-education",
+  "kind": "degree",
+  "name": "Complete a psychiatric nursing program",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-rpn"
+   }
+  ],
+  "summary": "A registered psychiatric nursing education program recognized by the territory.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-09",
+  "id": "requirement:ca-yt:rpnce",
+  "kind": "exam",
+  "name": "Pass the Registered Psychiatric Nurse of Canada Examination",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-rpn"
+   }
+  ],
+  "summary": "Proof of completion is part of the application.",
+  "type": "requirement"
+ }
+]

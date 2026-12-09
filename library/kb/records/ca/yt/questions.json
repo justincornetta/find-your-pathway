@@ -1,16 +1,70 @@
 [
  {
   "about": [
-   "place:ca-yt"
+   "credential:ca-yt:np"
   ],
-  "checked": "2026-12-07",
-  "id": "question:ca-yt:not-built",
-  "name": "Yukon's licensing layer has not been built: which regulators license the core roles here, and at what cost?",
-  "notes": "Deferred by design: Yukon adds no licence type beyond those already modelled. Until it is built, use the Canada federal layer and national certifications (CCC, CCAC, Peer Support Canada, MCCQE, PEBC); every regulated profession still needs a territory-level licence here.",
+  "askOf": "issuer:ca-yt:yrna",
+  "checked": "2026-12-09",
+  "id": "question:ca-yt:np-fees",
+  "name": "What does the Nurse practitioner licence cost to apply for and renew?",
+  "notes": "Searched YRNA and Government of Yukon pages; YRNA fees were not found online.",
   "place": "place:ca-yt",
   "sources": [
    {
-    "source": "source:ca:cdsa"
+    "source": "source:ca-yt:yt-nursing"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-yt:pharmacist"
+  ],
+  "askOf": "issuer:ca-yt:plra",
+  "checked": "2026-12-09",
+  "id": "question:ca-yt:pharmacist-fees",
+  "name": "What does the Pharmacist licence (full) cost to apply for and renew?",
+  "notes": "The Government of Yukon pharmacist page lists fees inside its online portal; amounts were not shown publicly.",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-pharmacist"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-yt:physician"
+  ],
+  "askOf": "issuer:ca-yt:ymc",
+  "checked": "2026-12-09",
+  "id": "question:ca-yt:physician-fees",
+  "name": "What does the Medical licence cost to apply for and renew?",
+  "notes": "Searched Government of Yukon pages; Yukon Medical Council fees were not found.",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-registers"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "role:world:clinical-social-worker"
+  ],
+  "checked": "2026-12-09",
+  "id": "question:ca-yt:social-worker-licensing",
+  "name": "Are social workers registered in Yukon?",
+  "notes": "Social work is not on Yukon's list of licensed professions.",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-registers"
    }
   ],
   "status": "open",

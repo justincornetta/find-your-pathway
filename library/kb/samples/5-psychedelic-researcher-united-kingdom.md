@@ -52,4 +52,4 @@ Route: Typical road to leading psychedelic research (typical) [10]
 18. [HRSA FAQ: Kirschstein NRSA institutional research training grant (at least two and up to three years)](https://bhw.hrsa.gov/es/node/2710)
 19. [ACRP: Principal Investigator Certification (CPI)](https://acrpnet.org/certification/pi-certification)
 
-Data last checked 2026-12-08. Not legal or licensing advice.
+Data last checked 2026-12-09. Not legal or licensing advice.

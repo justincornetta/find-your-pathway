@@ -1,0 +1,88 @@
+[
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-nu:np",
+  "id": "route:ca-nu:np",
+  "kind": "original",
+  "name": "Nurse practitioner registration",
+  "place": "place:ca-nu",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:ca-nu:nu-nursing-act"
+   },
+   {
+    "source": "source:ca-nu:nu-cannn"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-nu:np-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-nu:physician",
+  "id": "route:ca-nu:physician",
+  "kind": "original",
+  "name": "Medical licence",
+  "place": "place:ca-nu",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:ca-nu:nu-bill-35"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:mccqe"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:ca:specialty-certification"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-nu:psychologist",
+  "id": "route:ca-nu:psychologist",
+  "kind": "original",
+  "name": "Psychologist registration",
+  "place": "place:ca-nu",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:ca-nu:nu-bill-35"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ }
+]

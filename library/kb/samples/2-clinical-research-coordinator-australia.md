@@ -50,4 +50,4 @@ Route: Typical road to clinical research coordinator in Australia (typical) [8][
 18. [ACRP Certification Handbook (2024)](https://acrpnet.org/wp-content/uploads/2024/06/ACRP_Cert_Handbook_r2.pdf)
 19. [SOCRA CCRP Candidate Handbook 2026](https://www.socra.org/assets/Uploads/SOCRA-CCRP-Candidate-Handbook-2026.pdf)
 
-Data last checked 2026-12-08. Not legal or licensing advice.
+Data last checked 2026-12-09. Not legal or licensing advice.

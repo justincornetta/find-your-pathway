@@ -1,0 +1,57 @@
+[
+ {
+  "id": "source:ca-yt:yt-nursing",
+  "kind": "agency_page",
+  "name": "Government of Yukon: nursing and midwifery (YRNA regulates registered nurses and nurse practitioners)",
+  "place": "place:ca-yt",
+  "publisher": "Government of Yukon",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://yukon.ca/en/nursing-and-midwifery"
+ },
+ {
+  "id": "source:ca-yt:yt-pharmacist",
+  "kind": "agency_page",
+  "name": "Government of Yukon: apply for a pharmacist licence",
+  "place": "place:ca-yt",
+  "publisher": "Government of Yukon",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://yukon.ca/en/doing-business/professional-licensing/apply-pharmacist-licence"
+ },
+ {
+  "id": "source:ca-yt:yt-psychologist",
+  "kind": "fee_schedule",
+  "name": "Government of Yukon: apply for a psychologist certificate (application $50, registration $250, certificate $200)",
+  "place": "place:ca-yt",
+  "publisher": "Government of Yukon",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://yukon.ca/en/doing-business/professional-licensing/psychologists/apply-psychologist-certificate"
+ },
+ {
+  "id": "source:ca-yt:yt-registers",
+  "kind": "agency_page",
+  "name": "Government of Yukon: registers of licensed professionals (physicians: Yukon Medical Council; registered nurses: YRNA)",
+  "place": "place:ca-yt",
+  "publisher": "Government of Yukon",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://yukon.ca/en/registers-licensed-professionals"
+ },
+ {
+  "id": "source:ca-yt:yt-rpn",
+  "kind": "fee_schedule",
+  "name": "Government of Yukon: apply for a registered psychiatric nurse certificate",
+  "place": "place:ca-yt",
+  "publisher": "Government of Yukon",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://yukon.ca/en/doing-business/professional-licensing/apply-registered-psychiatric-nurse-certificate"
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "checked": "2026-12-09",
+  "id": "requirement:ca-nt:np-program",
+  "kind": "degree",
+  "name": "Complete an approved nurse practitioner program",
+  "place": "place:ca-nt",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-cannn"
+   }
+  ],
+  "summary": "CANNN sets which programs qualify for nurse practitioner registration.",
+  "type": "requirement"
+ }
+]

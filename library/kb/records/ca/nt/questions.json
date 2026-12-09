@@ -1,16 +1,34 @@
 [
  {
   "about": [
-   "place:ca-nt"
+   "credential:ca-nt:np"
   ],
-  "checked": "2026-12-07",
-  "id": "question:ca-nt:not-built",
-  "name": "Northwest Territories's licensing layer has not been built: which regulators license the core roles here, and at what cost?",
-  "notes": "Deferred by design: Northwest Territories adds no licence type beyond those already modelled. Until it is built, use the Canada federal layer and national certifications (CCC, CCAC, Peer Support Canada, MCCQE, PEBC); every regulated profession still needs a territory-level licence here.",
+  "askOf": "issuer:ca-nt:cannn",
+  "checked": "2026-12-09",
+  "id": "question:ca-nt:np-fees",
+  "name": "What does the Nurse practitioner registration cost to apply for and renew?",
+  "notes": "Searched CANNN pages; fees are in a registration policy that was not published as a current schedule.",
   "place": "place:ca-nt",
   "sources": [
    {
-    "source": "source:ca:cdsa"
+    "source": "source:ca-nt:nt-cannn"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "role:world:physician-assistant-psychiatry"
+  ],
+  "checked": "2026-12-09",
+  "id": "question:ca-nt:pa-regulation",
+  "name": "Are physician assistants licensed in the Northwest Territories?",
+  "notes": "Physician assistants are not on the territory's list of licensed professions.",
+  "place": "place:ca-nt",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-professional-licensing"
    }
   ],
   "status": "open",

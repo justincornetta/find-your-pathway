@@ -1,16 +1,90 @@
 [
  {
   "about": [
-   "place:ca-nu"
+   "credential:ca-nu:np"
   ],
-  "checked": "2026-12-07",
-  "id": "question:ca-nu:not-built",
-  "name": "Nunavut's licensing layer has not been built: which regulators license the core roles here, and at what cost?",
-  "notes": "Deferred by design: Nunavut adds no licence type beyond those already modelled. Until it is built, use the Canada federal layer and national certifications (CCC, CCAC, Peer Support Canada, MCCQE, PEBC); every regulated profession still needs a territory-level licence here.",
+  "askOf": "issuer:ca-nu:cannn",
+  "checked": "2026-12-09",
+  "id": "question:ca-nu:np-fees",
+  "name": "What does the Nurse practitioner registration cost to apply for and renew?",
+  "notes": "Searched CANNN pages; no current fee schedule was published.",
   "place": "place:ca-nu",
   "sources": [
    {
-    "source": "source:ca:cdsa"
+    "source": "source:ca-nu:nu-nursing-act"
+   },
+   {
+    "source": "source:ca-nu:nu-cannn"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "role:world:pharmacist"
+  ],
+  "checked": "2026-12-09",
+  "id": "question:ca-nu:pharmacist-licensing",
+  "name": "Who licenses pharmacists in Nunavut, and at what cost?",
+  "notes": "No Nunavut pharmacist licensing page was found.",
+  "place": "place:ca-nu",
+  "sources": [
+   {
+    "source": "source:ca-nu:nu-bill-35"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-nu:physician"
+  ],
+  "askOf": "issuer:ca-nu:registrar",
+  "checked": "2026-12-09",
+  "id": "question:ca-nu:physician-fees",
+  "name": "What does the Medical licence cost to apply for and renew?",
+  "notes": "Searched Nunavut legislation and the Department of Health; licence fees are set by regulation and were not found in a published schedule.",
+  "place": "place:ca-nu",
+  "sources": [
+   {
+    "source": "source:ca-nu:nu-bill-35"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-nu:psychologist"
+  ],
+  "askOf": "issuer:ca-nu:registrar",
+  "checked": "2026-12-09",
+  "id": "question:ca-nu:psychologist-fees",
+  "name": "What does the Psychologist registration cost to apply for and renew?",
+  "notes": "Searched Nunavut legislation; no published psychologist fee was found.",
+  "place": "place:ca-nu",
+  "sources": [
+   {
+    "source": "source:ca-nu:nu-bill-35"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "role:world:clinical-social-worker"
+  ],
+  "checked": "2026-12-09",
+  "id": "question:ca-nu:social-worker-licensing",
+  "name": "Are social workers registered in Nunavut?",
+  "notes": "No Nunavut social work registration was found.",
+  "place": "place:ca-nu",
+  "sources": [
+   {
+    "source": "source:ca-nu:nu-bill-35"
    }
   ],
   "status": "open",

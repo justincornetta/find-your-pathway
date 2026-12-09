@@ -368,7 +368,7 @@ const PathEngine = (() => {
     const localPlaces = ch.filter(p => p !== "place:world" && p !== "place:eu");
     if (!opps.all.length) {
       if (localPlaces.length && researched.has(seg(localPlaces[0])))
-        notes.push({ kind: "no_opportunities", text: `We found no psychedelic research centers, courses, trials or state programs based in ${recs[localPlaces[0]].name} as of ${(kb.oppsChecked || {}).asOf}. The steps above still apply, and national trials sometimes add local sites.`, record: localPlaces[0] });
+        notes.push({ kind: "no_opportunities", text: `We found no psychedelic research centers, courses, trials or government programs based in ${recs[localPlaces[0]].name} as of ${(kb.oppsChecked || {}).asOf}. The steps above still apply, and national trials sometimes add local sites.`, record: localPlaces[0] });
       else if (localPlaces.length)
         notes.push({ kind: "opportunities_pending", text: `Opportunities for ${recs[localPlaces[0]].name} haven't been researched yet.`, record: localPlaces[0] });
     }

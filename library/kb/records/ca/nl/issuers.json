@@ -1,0 +1,77 @@
+[
+ {
+  "checked": "2026-12-09",
+  "id": "issuer:ca-nl:cpnl",
+  "kind": "regulator",
+  "name": "College of Pharmacy of Newfoundland and Labrador",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-pharmacy-regs"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.nlpb.ca"
+ },
+ {
+  "checked": "2026-12-09",
+  "id": "issuer:ca-nl:cpsnl",
+  "kind": "regulator",
+  "name": "College of Physicians and Surgeons of Newfoundland and Labrador (CPSNL)",
+  "notes": "Regulates physicians and physician assistants.",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-cpsnl-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cpsnl.ca"
+ },
+ {
+  "checked": "2026-12-09",
+  "id": "issuer:ca-nl:nlcn",
+  "kind": "regulator",
+  "name": "Newfoundland and Labrador College of Nurses",
+  "notes": "Formed under the Nurses Act (2024), which brought licensed practical nurses, registered nurses, registered psychiatric nurses and nurse practitioners under one college.",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-nurses-act"
+   },
+   {
+    "source": "source:ca-nl:nl-frpa-regulators"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.nlcn.ca"
+ },
+ {
+  "checked": "2026-12-09",
+  "id": "issuer:ca-nl:nlcsw",
+  "kind": "regulator",
+  "name": "Newfoundland and Labrador College of Social Workers (NLCSW)",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-frpa-regulators"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://nlcsw.ca"
+ },
+ {
+  "checked": "2026-12-09",
+  "id": "issuer:ca-nl:nlpb",
+  "kind": "regulator",
+  "name": "Newfoundland and Labrador Psychology Board",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-psychologists-act"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.nlpsychboard.ca"
+ }
+]

@@ -55,4 +55,4 @@ Route: Psilocybin facilitator license (original) [10][12]
 18. [OHA statement: agency not moving forward with proposed fee increases for psilocybin licensees (Sept 22, 2026)](https://www.oregon.gov/oha/erd/pages/oha-statement-agency-not-moving-forward-with-proposed-fee-increases-for-psilocybin-licensees-09.22.2026.aspx)
 19. [Lucid News: Oregon U-turns on doubling psilocybin license fees (October 22, 2026)](https://www.lucid.news/oregon-u-turns-on-doubling-psilocybin-license-fees/) (secondary)
 
-Data last checked 2026-12-08. Not legal or licensing advice.
+Data last checked 2026-12-09. Not legal or licensing advice.

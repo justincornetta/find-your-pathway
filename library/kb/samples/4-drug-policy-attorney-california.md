@@ -47,4 +47,4 @@ Route: Attorney in the US (typical) [7]
 15. [UN Convention on Psychotropic Substances, 1971 (UNODC text)](https://www.unodc.org/pdf/convention_1971_en.pdf)
 16. [BLS Occupational Outlook Handbook: Lawyers](https://www.bls.gov/ooh/legal/lawyers.htm)
 
-Data last checked 2026-12-08. Not legal or licensing advice.
+Data last checked 2026-12-09. Not legal or licensing advice.

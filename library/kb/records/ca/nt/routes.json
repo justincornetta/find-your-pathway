@@ -1,0 +1,149 @@
+[
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-nt:np",
+  "id": "route:ca-nt:np",
+  "kind": "original",
+  "name": "Nurse practitioner registration",
+  "place": "place:ca-nt",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-cannn"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-nt:np-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-nt:pharmacist",
+  "fees": [
+   "fee:ca-nt:pharm-licence",
+   "fee:ca-nt:pharm-renewal"
+  ],
+  "id": "route:ca-nt:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist licence",
+  "place": "place:ca-nt",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-pharmacist-licence"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:pebc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-nt:physician",
+  "fees": [
+   "fee:ca-nt:md-registration",
+   "fee:ca-nt:md-annual"
+  ],
+  "id": "route:ca-nt:physician",
+  "kind": "original",
+  "name": "Medical licence",
+  "place": "place:ca-nt",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-medical-licence"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:mccqe"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:ca:specialty-certification"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-nt:psychologist",
+  "fees": [
+   "fee:ca-nt:psy-registration",
+   "fee:ca-nt:psy-annual"
+  ],
+  "id": "route:ca-nt:psychologist",
+  "kind": "original",
+  "name": "Psychologist licence",
+  "place": "place:ca-nt",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-psychologist-licence"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-nt:rsw",
+  "fees": [
+   "fee:ca-nt:rsw-renewal"
+  ],
+  "id": "route:ca-nt:rsw",
+  "kind": "original",
+  "name": "Registered Social Worker (RSW)",
+  "place": "place:ca-nt",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-social-worker-renewal"
+   },
+   {
+    "source": "source:ca-nt:nt-professional-licensing"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   }
+  ],
+  "type": "route"
+ }
+]

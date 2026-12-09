@@ -1,0 +1,38 @@
+[
+ {
+  "checked": "2026-12-09",
+  "definition": "Regulates physicians and physician assistants in Newfoundland and Labrador.",
+  "id": "term:ca-nl:cpsnl",
+  "name": "CPSNL",
+  "place": "place:ca-nl",
+  "refs": [
+   "issuer:ca-nl:cpsnl"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-cpsnl-fees"
+   }
+  ],
+  "stands": "College of Physicians and Surgeons of Newfoundland and Labrador",
+  "type": "term",
+  "url": "https://cpsnl.ca"
+ },
+ {
+  "checked": "2026-12-09",
+  "definition": "Regulates social workers in Newfoundland and Labrador.",
+  "id": "term:ca-nl:nlcsw",
+  "name": "NLCSW",
+  "place": "place:ca-nl",
+  "refs": [
+   "issuer:ca-nl:nlcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-frpa-regulators"
+   }
+  ],
+  "stands": "Newfoundland and Labrador College of Social Workers",
+  "type": "term",
+  "url": "https://nlcsw.ca"
+ }
+]

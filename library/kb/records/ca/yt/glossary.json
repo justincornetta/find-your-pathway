@@ -1,0 +1,56 @@
+[
+ {
+  "checked": "2026-12-09",
+  "definition": "The Government of Yukon office that licenses many professions.",
+  "id": "term:ca-yt:plra",
+  "name": "PLRA",
+  "place": "place:ca-yt",
+  "refs": [
+   "issuer:ca-yt:plra"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-pharmacist"
+   }
+  ],
+  "stands": "Professional Licensing and Regulatory Affairs",
+  "type": "term",
+  "url": "https://yukon.ca/en/doing-business/professional-licensing"
+ },
+ {
+  "checked": "2026-12-09",
+  "definition": "A nurse licensed to practise psychiatric nursing.",
+  "id": "term:ca-yt:rpn",
+  "name": "RPN",
+  "place": "place:ca-yt",
+  "refs": [
+   "credential:ca-yt:psychiatric-nurse"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-rpn"
+   }
+  ],
+  "stands": "Registered psychiatric nurse",
+  "type": "term",
+  "url": "https://yukon.ca/en/doing-business/professional-licensing/apply-registered-psychiatric-nurse-certificate"
+ },
+ {
+  "checked": "2026-12-09",
+  "definition": "Regulates registered nurses and nurse practitioners in Yukon.",
+  "id": "term:ca-yt:yrna",
+  "name": "YRNA",
+  "place": "place:ca-yt",
+  "refs": [
+   "issuer:ca-yt:yrna"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-nursing"
+   }
+  ],
+  "stands": "Yukon Registered Nurses Association",
+  "type": "term",
+  "url": "https://www.yrna.ca"
+ }
+]
