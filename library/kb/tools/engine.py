@@ -298,6 +298,10 @@ def breakdown(kb, role, place, degrees=(), holds=(), today=None):
     opps = _opportunities(recs, kb, today, R, ch, out_steps)
     researched = set(kb["oppsChecked"].get("places") or [])
     local_places = [p for p in ch if p not in ("place:world", "place:eu")]
+    if local_places and any(o["placeOf"] != local_places[0] and o["placeOf"] not in local_places for o in opps["all"]):
+        notes.append({"kind": "opportunities_by_state", "text": (
+            f"These opportunities are spread across {recs[local_places[0]]['name']}. Choose a state, province or "
+            f"territory to see the ones closest to you."), "record": local_places[0]})
     if not opps["all"]:
         if seg(local_places[0]) in researched if local_places else False:
             notes.append({"kind": "no_opportunities", "text": (
@@ -588,9 +592,13 @@ def _opportunities(recs, kb, today, R, ch, steps):
             return 3
         return 4
 
+    # A country with states or provinces under it (the United States, Canada) gathers its
+    # opportunities from every one of them, after anything recorded at the country level itself.
+    kids = [] if not local else sorted(p["id"] for p in recs.values() if p.get("type") == "place" and p.get("parent") == local[0])
+    scope = local + kids
     orgs = [o for o in recs.values() if o.get("type") == "organization" and o.get("psychedelic")
-            and o.get("place") in local]
-    orgs.sort(key=lambda o: (local.index(o["place"]), tier(o), o["name"].lower()))
+            and o.get("place") in scope]
+    orgs.sort(key=lambda o: (min(scope.index(o["place"]), len(local)), tier(o), o["name"].lower()))
     all_ = []
     for o in orgs:
         fits = [recs[x]["name"] for x in (o.get("relatedTo") or []) if x in recs and x.startswith("role:")]
@@ -656,7 +664,7 @@ def to_markdown(b):
         if o["more"]:
             L.append(f"- Show more: {len(o['more'])} more")
     for n in b["notes"]:
-        if n["kind"] in ("no_opportunities", "opportunities_pending"):
+        if n["kind"] in ("no_opportunities", "opportunities_pending", "opportunities_by_state"):
             L.append(n["text"])
     if o["elsewhereInPlace"]:
         L.append(f"- More in {b['place']['name']}: {len(o['elsewhereInPlace'])} other organizations")

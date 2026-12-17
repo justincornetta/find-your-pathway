@@ -115,6 +115,10 @@ def run(expect, failures):
            any("organization:zz-n:clinic" in s["opportunities"] for s in b["steps"]),
            "engine: a clinic sits beside a practice step, not a degree", failures)
     expect(b["opportunities"]["show"][0]["tier"] == 1, "engine: an opportunity naming the role is tier 1", failures)
+    c = engine.breakdown(K, "helper", "zz", today=TODAY)
+    expect(any(o["record"] == "organization:zz-n:clinic" for o in c["opportunities"]["all"])
+           and any(n["kind"] == "opportunities_by_state" for n in c["notes"]),
+           "engine: a country with states gathers their opportunities and says so", failures)
 
     a = engine.breakdown(K, "aide2", "zz", holds=["credential:zz:nurse"], today=TODAY)
     expect(step(a, "requirement:zz:any-license")["status"] == "done", "engine: any one of several options meets a step", failures)

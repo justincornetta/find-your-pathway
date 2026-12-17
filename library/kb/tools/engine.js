@@ -249,8 +249,13 @@ const PathEngine = (() => {
       if (rel.some(x => fld(x) === field)) return 3;
       return 4;
     };
-    const orgs = Object.values(recs).filter(o => o.type === "organization" && o.psychedelic && local.includes(o.place));
-    orgs.sort((a, b) => cmpTuple([local.indexOf(a.place), tier(a), lower(a.name)], [local.indexOf(b.place), tier(b), lower(b.name)]));
+    // A country with states or provinces under it (the United States, Canada) gathers its
+    // opportunities from every one of them, after anything recorded at the country level itself.
+    const kids = !local.length ? [] : Object.values(recs).filter(p => p.type === "place" && p.parent === local[0]).map(p => p.id).sort(cmp);
+    const scope = local.concat(kids);
+    const at = o => Math.min(scope.indexOf(o.place), local.length);
+    const orgs = Object.values(recs).filter(o => o.type === "organization" && o.psychedelic && scope.includes(o.place));
+    orgs.sort((a, b) => cmpTuple([at(a), tier(a), lower(a.name)], [at(b), tier(b), lower(b.name)]));
     const all = orgs.map(o => line(recs, kb, today, o, {
       kind: o.kind ?? null, url: o.url ?? null, tier: tier(o), placeOf: o.place,
       fits: (o.relatedTo || []).filter(x => has(recs, x) && x.startsWith("role:")).map(x => recs[x].name), does: o.role ?? null,
@@ -366,6 +371,8 @@ const PathEngine = (() => {
     const opps = opportunities(recs, kb, today, R, ch, outSteps);
     const researched = new Set((kb.oppsChecked || {}).places || []);
     const localPlaces = ch.filter(p => p !== "place:world" && p !== "place:eu");
+    if (localPlaces.length && opps.all.some(o => !localPlaces.includes(o.placeOf)))
+      notes.push({ kind: "opportunities_by_state", text: `These opportunities are spread across ${recs[localPlaces[0]].name}. Choose a state, province or territory to see the ones closest to you.`, record: localPlaces[0] });
     if (!opps.all.length) {
       if (localPlaces.length && researched.has(seg(localPlaces[0])))
         notes.push({ kind: "no_opportunities", text: `We found no psychedelic research centers, courses, trials or government programs based in ${recs[localPlaces[0]].name} as of ${(kb.oppsChecked || {}).asOf}. The steps above still apply, and national trials sometimes add local sites.`, record: localPlaces[0] });
