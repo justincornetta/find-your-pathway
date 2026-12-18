@@ -28,6 +28,63 @@
   "type": "requirement"
  },
  {
+  "checked": "2026-12-18",
+  "id": "requirement:gb:foundation-programme",
+  "kind": "supervised_hours",
+  "name": "Two-year paid Foundation Programme",
+  "place": "place:gb",
+  "quantity": {
+   "unit": "years",
+   "value": 2
+  },
+  "sources": [
+   {
+    "source": "source:gb:nhs-general-psychiatry"
+   }
+  ],
+  "summary": "Six placements in different settings after medical school.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "requirement:gb:medical-degree",
+  "kind": "degree",
+  "name": "Undergraduate medical degree (usually five years, straight from school)",
+  "place": "place:gb",
+  "quantity": {
+   "unit": "years",
+   "value": 5
+  },
+  "sources": [
+   {
+    "source": "source:gb:nhs-training-doctor"
+   }
+  ],
+  "summary": "Most students go to medical school straight from school; graduates can take a four-year accelerated course.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "requirement:gb:psychiatry-training",
+  "kind": "position",
+  "name": "Psychiatry specialty training (at least six years, paid)",
+  "place": "place:gb",
+  "quantity": {
+   "unit": "years",
+   "value": 6
+  },
+  "sources": [
+   {
+    "source": "source:gb:nhs-general-psychiatry"
+   }
+  ],
+  "summary": "Leads to the Certificate of Completion of Training and entry on the GMC specialist register.",
+  "type": "requirement"
+ },
+ {
   "checked": "2026-12-07",
   "id": "requirement:gb:social-work-degree",
   "kind": "degree",
@@ -39,7 +96,24 @@
    }
   ],
   "summary": "",
-  "type": "requirement"
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "The usual length of a bachelor's degree in England, Wales and Northern Ireland, full-time.",
+    "sources": [
+     {
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-07",

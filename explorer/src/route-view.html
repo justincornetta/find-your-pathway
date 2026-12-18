@@ -18,6 +18,14 @@
 .total div{background:var(--lav);border-radius:12px;padding:14px 16px}
 .total b{display:block;font:700 clamp(20px,2.4vw,26px)/1.15 Poppins,sans-serif;color:var(--head)}
 .total span{font-size:14px;color:var(--mut)}
+.total .sbh{display:block;font-weight:600;color:var(--ink);font-size:15px}
+.sbd{list-style:none;padding:0;margin:6px 0 0}
+.sbd li{display:grid;grid-template-columns:1.6em minmax(0,1fr) auto;gap:8px;padding:5px 0;border-top:1px solid var(--rule)}
+.sbd li:first-child{border-top:0}
+.sbd .o{color:var(--vi);font-weight:700}.sbd .nm{color:var(--ink)}
+.cst{background:var(--lav);border-radius:12px;padding:14px 16px;margin:8px 0 12px}
+.cst b{display:block;font:700 clamp(20px,2.4vw,26px)/1.15 Poppins,sans-serif;color:var(--head)}
+.cst span{font-size:14px;color:var(--mut)}
 .rsteps{list-style:none;padding:0;margin:8px 0 0;counter-reset:none}
 .rsteps>li{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px;padding:12px 0;border-top:1px solid var(--rule)}
 .rsteps>li:first-child{border-top:0}
@@ -120,7 +128,7 @@ function render() {
   const fe = Object.entries(f.atLeast).map(([c, v]) => PathEngine.money(c, v.low, v.high)).join(' and ');
   const nc = t.notCounted.map(r => (b.steps.find(s => s.record === r) || {}).name).filter(Boolean);
   h += `<div class="total"><div><b>${t.text ? escH(t.text.charAt(0).toUpperCase() + t.text.slice(1)) : 'Not enough recorded yet'}</b><span>${nc.length ? 'Not counting: ' + escH(nc.join('; ')) + '. ' : ''}Full-time where noted; steps you have done and optional steps are left out.</span></div>`
-    + `<div><b>${fe ? 'At least ' + escH(fe) : f.unpublished.length ? 'Not published' : 'No fees recorded'}</b><span>One-time fees for the steps still ahead${f.unpublished.length && fe ? ', plus fees the issuer does not publish' : ''}.</span></div></div></div>`;
+    + `<div><span class="sbh">Step by step</span><ol class="sbd">${b.steps.map(s => { const tm = s.time; const tt = s.status === 'done' ? 'done' : s.optional ? 'optional' : tm.low != null ? PathEngine.about(tm.low, tm.high) : tm.varies ? 'length not counted' : tm.alongside ? 'alongside other steps' : tm.ongoing ? 'ongoing' : 'no set time'; return `<li><span class="o">${s.order}</span><span class="nm">${escH(s.name)}</span><span>${escH(tt)}</span></li>`; }).join('')}</ol></div></div></div>`;
   // opportunities
   const o = b.opportunities;
   const info = id => { const r = R[id]; return r && { field: r.field, related: r.related || [] }; };
@@ -170,7 +178,12 @@ function render() {
   }
   h += `</ol></div>`;
   // fees
-  h += `<div class="card"><h3 style="font-size:20px">Costs</h3>`;
+  h += `<div class="card"><h3 style="font-size:20px">Costs</h3><p class="cst"><b>${fe ? 'At least ' + escH(fe) : f.unpublished.length ? 'Not published' : 'No fees recorded'}</b><span>One-time fees for the steps still ahead${f.unpublished.length && fe ? ', plus fees the issuer does not publish' : ''}. Exam, application and license fees only.</span></p>`;
+  const sc = b.totals.school, sa = Object.entries(sc.about).map(([c, v]) => PathEngine.money(c, v.low, v.high)).join(' and ');
+  if (sc.items.length || sc.missing.length) {
+    h += `<p class="cst"><b>${sa ? 'About ' + escH(sa) : sc.items.length ? 'Tuition by the year' : 'Not recorded yet'}</b><span>School: typical tuition for the degrees still ahead${sa ? ', over their typical length' : ''}. Averages from official statistics, not a quote; scholarships, aid and living costs are not included.</span></p>`;
+    h += `<table class="stack"><thead><tr><th>Degree step</th><th>Typical tuition</th></tr></thead><tbody>${sc.items.map(x => `<tr><td data-l="Step">${escH(x.name)}<br><small>${escH(x.tuition[0].basis)} ${escH(x.tuition[0].year)}.</small> ${cite(x.tuition[0])}</td><td class="n" data-l="Tuition">${x.low != null ? 'About ' + escH(PathEngine.money(x.currency, x.low, x.high)) + '<br><small>' + escH(PathEngine.money(x.currency, x.perYear.low, x.perYear.high)) + ' a year</small>' : escH(PathEngine.money(x.currency, x.perYear.low, x.perYear.high)) + ' a year<br><small>No typical length recorded</small>'}</td></tr>`).join('')}${sc.missing.map(x => `<tr><td data-l="Step">${escH(x.name)}</td><td class="n" data-l="Tuition"><small>Not recorded yet for this place or degree</small></td></tr>`).join('')}</tbody></table>`;
+  }
   if (!f.oneTime.length && !f.ongoing.length && !f.unpublished.length) h += `<p class="empty">No fees are recorded for this route.</p>`;
   if (f.oneTime.length) h += `<table class="stack"><thead><tr><th>One-time fee</th><th>Amount</th></tr></thead><tbody>${f.oneTime.map(x => `<tr><td data-l="Fee">${escH(x.name)} ${cite(x)}${x.retakeNote ? '<br><small>Each attempt; a retake costs it again.</small>' : ''}${x.audiences.length > 1 ? '<br><small>Member to non-member price.</small>' : ''}${x.waivedIf.map(w => `<br><small>You may qualify for a waiver if: ${escH(w)}</small>`).join('')}</td><td class="n" data-l="Amount">${escH(PathEngine.money(x.currency, x.low, x.high))}</td></tr>`).join('')}</tbody></table>`;
   if (f.ongoing.length) h += `<table class="stack" style="margin-top:12px"><thead><tr><th>Ongoing</th><th>Amount</th></tr></thead><tbody>${f.ongoing.map(x => `<tr><td data-l="Fee">${escH(x.name)} ${cite(x)}</td><td class="n" data-l="Amount">${escH(PathEngine.money(x.currency, x.low, x.high))} per ${escH(x.per || 'period')}</td></tr>`).join('')}</tbody></table>`;

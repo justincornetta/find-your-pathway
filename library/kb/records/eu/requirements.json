@@ -43,6 +43,24 @@
    }
   ],
   "summary": "The EuroPsy standard totals six years (360 ECTS), usually a bachelor's and master's in psychology followed by supervised practice.",
-  "type": "requirement"
+  "tuitionLevel": [
+   "bachelors",
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 5.0,
+    "low": 5.0,
+    "note": "Its credits at 60 ECTS a year, full-time.",
+    "sources": [
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  }
 ]

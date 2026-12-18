@@ -11,6 +11,9 @@
    }
   ],
   "summary": "Most school counselors need a master's in school counseling; career and academic advisors often hold a master's in counseling or higher education.",
+  "tuitionLevel": [
+   "graduate"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -41,6 +44,85 @@
      },
      {
       "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "requirement:world:bachelors-any",
+  "kind": "degree",
+  "name": "Bachelor's degree (the field depends on the employer)",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-event-planners"
+   },
+   {
+    "source": "source:world:bls-fundraisers"
+   },
+   {
+    "source": "source:world:bls-producers"
+   },
+   {
+    "source": "source:world:bls-service-managers"
+   },
+   {
+    "source": "source:world:bls-top-executives"
+   }
+  ],
+  "summary": "In the US, a bachelor's degree is the typical entry-level education for this work (Bureau of Labor Statistics).",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "The usual length of a bachelor's degree in England, Wales and Northern Ireland, full-time.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:qaa-fheq-2024"
      }
     ],
     "unit": "years"
@@ -59,6 +141,9 @@
    }
   ],
   "summary": "Usually a master's in education or curriculum and instruction, sometimes paired with subject expertise.",
+  "tuitionLevel": [
+   "graduate"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -96,6 +181,87 @@
   ]
  },
  {
+  "checked": "2026-12-18",
+  "id": "requirement:world:forensic-lab-training",
+  "kind": "position",
+  "name": "On-the-job training in a forensic lab",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-forensic"
+   }
+  ],
+  "summary": "New technicians usually train on the job to reach competency (moderate-term training).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "requirement:world:graphic-design-bachelors",
+  "kind": "degree",
+  "name": "Bachelor's degree in graphic design or a related field",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-graphic-designers"
+   }
+  ],
+  "summary": "Usually needed, along with a portfolio that shows creativity and originality.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "The usual length of a bachelor's degree in England, Wales and Northern Ireland, full-time.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
   "checked": "2026-12-04",
   "id": "requirement:world:health-education-degree",
   "kind": "degree",
@@ -107,6 +273,9 @@
    }
   ],
   "summary": "At least a bachelor's; for the CHES, a degree with a health education major or enough health education coursework.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -237,7 +406,7 @@
   "alsoIn": [
    "clinical"
   ],
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "distinctions": [
    {
     "difference": "Clinical supervisors are licensed clinicians supervising clinicians toward licensure; practicum supervisors oversee facilitator students in a facilitation program.",
@@ -247,6 +416,11 @@
   "field": "education",
   "id": "role:world:clinical-supervisor",
   "libraryOutcome": "counselor",
+  "licenseVia": [
+   "role:world:psychologist",
+   "role:world:mental-health-counselor",
+   "role:world:clinical-social-worker"
+  ],
   "licensed": true,
   "name": "Clinical supervisor and educator",
   "place": "place:world",
@@ -496,7 +670,7 @@
   "type": "route"
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "id": "route:world:ce-director-typical",
   "kind": "typical",
   "name": "Typical road to continuing education leadership",
@@ -509,7 +683,6 @@
   ],
   "steps": [
    {
-    "optional": true,
     "order": 1,
     "requirement": "requirement:world:education-degree"
    },

@@ -175,6 +175,14 @@ td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color
 .total div{background:var(--lav);border-radius:12px;padding:14px 16px}
 .total b{display:block;font:700 clamp(20px,2.4vw,26px)/1.15 Poppins,sans-serif;color:var(--head)}
 .total span{font-size:14px;color:var(--mut)}
+.total .sbh{display:block;font-weight:600;color:var(--ink);font-size:15px}
+.sbd{list-style:none;padding:0;margin:6px 0 0}
+.sbd li{display:grid;grid-template-columns:1.6em minmax(0,1fr) auto;gap:8px;padding:5px 0;border-top:1px solid var(--rule)}
+.sbd li:first-child{border-top:0}
+.sbd .o{color:var(--vi);font-weight:700}.sbd .nm{color:var(--ink)}
+.cst{background:var(--lav);border-radius:12px;padding:14px 16px;margin:8px 0 12px}
+.cst b{display:block;font:700 clamp(20px,2.4vw,26px)/1.15 Poppins,sans-serif;color:var(--head)}
+.cst span{font-size:14px;color:var(--mut)}
 .rsteps{list-style:none;padding:0;margin:8px 0 0;counter-reset:none}
 .rsteps>li{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px;padding:12px 0;border-top:1px solid var(--rule)}
 .rsteps>li:first-child{border-top:0}
@@ -225,6 +233,7 @@ sup.c a{font-size:12px;text-decoration:none;color:var(--vi);margin-left:1px}
 .obf .ck{display:flex;flex-direction:column;gap:4px;font-size:14px}
 .obf .ck label{display:flex;gap:8px;align-items:center;font-weight:400;color:var(--body);margin:0}
 .obf .ck input{width:18px;height:18px}
+.obf .ck small{color:var(--mut);font-size:13px;padding-left:26px;line-height:1.35}
 .oc{border:1px solid var(--rule);border-radius:12px;padding:14px 16px;margin-top:12px;background:var(--sf)}
 .oc h4{font:600 18px/1.3 Poppins,sans-serif;color:var(--ink);margin:0}
 .oc .host{color:var(--mut);font-size:14px;margin:2px 0 8px}
@@ -244,13 +253,19 @@ sup.c a{font-size:12px;text-decoration:none;color:var(--vi);margin-left:1px}
 .obform .cks{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
 .obform .cks label{display:flex;gap:6px;align-items:center;font-weight:400;color:var(--body);margin:0}
 .chk li{margin:3px 0;font-size:14px}
+.rework{border:1px dashed var(--rule);border-radius:8px;padding:10px 12px;margin:0 0 14px;font-size:14px;color:var(--mut)}
+.rework b{color:var(--ink)}
 .st{font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px}
 .st.live,.st.soon{background:#DDEFE3;color:#1F5E3A}.st.held,.st.review{background:var(--stint);color:var(--sdeep)}.st.paused,.st.closed{background:var(--lav);color:var(--mut)}
 @media(max-width:900px){.obf{grid-template-columns:1fr 1fr}.obform{grid-template-columns:1fr}}
 @media(max-width:560px){.obf{grid-template-columns:1fr}.oc dl{grid-template-columns:1fr}}
-.comp{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:0 0 14px}
-.comp div{border:1px solid var(--rule);border-radius:8px;padding:10px 12px;background:var(--sf);font-size:13px;line-height:1.4}
-.comp div.h{background:var(--lav)}
+.comp{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.comp>*{display:block;border:1px solid var(--rule);border-radius:8px;padding:10px 12px;background:var(--sf);font-family:inherit;font-size:13px;line-height:1.4;text-align:left;color:inherit;text-decoration:none;cursor:pointer}
+.comp>*:hover{border-color:var(--vi)}
+.comp>[aria-pressed=true]{border-color:var(--vi);box-shadow:inset 0 0 0 1px var(--vi)}
+.comp>.h{background:var(--lav)}
+.comp>.idea{border-style:dashed;background:transparent;cursor:default}
+.comp>.idea:hover{border-color:var(--rule)}
 .comp b{display:block;color:var(--ink);font-size:14px;margin-bottom:2px}.comp span{color:var(--mut)}
 .wt .pri{display:inline-block;padding:0 6px;border-radius:5px;background:var(--stint);color:var(--sdeep);font-size:12px;font-weight:700}
 @media(max-width:900px){.comp{grid-template-columns:1fr 1fr}}
@@ -258,11 +273,12 @@ sup.c a{font-size:12px;text-decoration:none;color:var(--vi);margin-left:1px}
 <section class="view wrap ob" id="v-board">
 <p class="intro">Open projects fills the "get experience" steps of your route. IPN Connect has five parts: three run automatically and two are filled by IPN people. Every listing names the kind of experience it gives, so it shows up inside Build my route on the step that needs it.</p>
 <div class="comp" aria-label="The five parts of IPN Connect">
-<div><b>Career routes</b><span>Automated. Steps, laws and costs for each career, from primary sources.</span></div>
-<div><b>Organizations doing this work</b><span>Automated. Vetted organizations, tagged with the experience they offer.</span></div>
-<div><b>Recently posted jobs</b><span>Automated feed. On hold while a direct partnership with Work in Psychedelics is discussed; the jobs shown are examples read December 7.</span></div>
-<div class="h"><b>IPN live projects</b><span>Filled by IPN. Projects from U-PEP faculty, investigators and IPN teams, checked before they go live.</span></div>
-<div class="h"><b>IPN Labs Fellowship</b><span>Filled by IPN. Shown here when a cohort opens.</span></div>
+<a href="#route"><b>Career routes</b><span>Automated. Steps, laws and costs for each career, from primary sources.</span></a>
+<a href="#explore"><b>Organizations doing this work</b><span>Automated. Vetted organizations, tagged with the experience they offer.</span></a>
+<button type="button" data-c="posted" aria-pressed="false"><b>Recently posted jobs</b><span>Automated feed. On hold while a direct partnership with Work in Psychedelics is discussed; the jobs shown are examples read December 7.</span></button>
+<button type="button" class="h" data-c="project" aria-pressed="false"><b>IPN live projects</b><span>Filled by IPN. Projects from U-PEP faculty, investigators and IPN teams, checked before they go live.</span></button>
+<button type="button" class="h" data-c="fellowship" aria-pressed="false"><b>IPN Labs Fellowship</b><span>Filled by IPN. Shown here when a cohort opens.</span></button>
+<div class="idea"><b>What else could go here?</b><span>For discussion: mentorship, pods, other IPN projects, PsychedelX or similar. Ideas only, nothing decided.</span></div>
 </div>
 <div class="next" style="margin:0 0 14px">Prototype. Every IPN project here is an example, not a real posting, and the Work in Psychedelics feed is on hold while a direct partnership is discussed. Applying will happen through the IPN member portal.</div>
 <div class="obsub" role="group" aria-label="Open projects views"><button data-v="list" aria-pressed="true">Board</button><button data-v="post" aria-pressed="false">Post a project</button><button data-v="wanted" aria-pressed="false">Projects wanted</button><button data-v="coord" aria-pressed="false">Coordinator view <span id="obhc"></span></button></div>
@@ -271,14 +287,16 @@ sup.c a{font-size:12px;text-decoration:none;color:var(--vi);margin-left:1px}
 <div><label for="obfield">Field</label><select id="obfield"></select></div>
 <div><label for="obplace">Place</label><select id="obplace"></select></div>
 <div><label for="obstage">Career stage</label><select id="obstage"><option value="">Any stage</option></select></div>
-<div class="ck"><label><input type="checkbox" id="obremote" checked> Include remote</label><label><input type="checkbox" id="obipn" checked> IPN projects and Fellowship</label><label><input type="checkbox" id="obwip" checked> Recently posted jobs</label><label><input type="checkbox" id="obqual"> Only ones I qualify for</label></div>
+<div class="ck"><label><input type="checkbox" id="obremote" checked> Include remote</label><label><input type="checkbox" id="obipn" checked> IPN projects and Fellowship</label><label><input type="checkbox" id="obwip" checked> Recently posted jobs</label><label><input type="checkbox" id="obqual"> Only ones I qualify for</label><small id="obusing"></small></div>
 </div>
 <p class="empty" id="obcount" style="margin:12px 0 0;font-size:14px"></p>
 <div id="oblist" aria-live="polite"><p class="empty">Loading listings…</p></div>
 </div>
 <div id="ob-post" hidden>
-<div class="card"><h3 style="font-size:20px">Post a project</h3><p class="empty" style="font-size:14px">For labs, student orgs, nonprofits and companies. Every listing is checked against the listing standard and reviewed by the Connections Coordinator before it goes live. In this prototype a posting stays in your browser only.</p>
+<div class="card"><h3 style="font-size:20px">Post a project</h3><p class="empty" style="font-size:14px">For labs, student orgs, nonprofits and companies, and the internal route IPN admins use to post IPN live projects and Fellowship cohorts. Every listing is checked against the listing standard; outside postings are also reviewed by the Connections Coordinator before they go live. In this prototype a posting stays in your browser only.</p>
+<div class="rework"><b>To rework, for the meeting.</b> This form is a placeholder for now. Points to settle: a simple upload or AI intake that adds listings as they come in, in place of a long form; whether IPN admins and outside hosts should share one route; how posting ties into the IPN member portal; and whether this sits with systems and operations rather than this build. Nothing decided.</div>
 <form id="obform" class="obform">
+<div class="full"><label for="pf-who">Posting as</label><select id="pf-who"><option value="host">Outside host: lab, student org, nonprofit or company</option><option value="project">IPN admin: IPN live project</option><option value="fellowship">IPN admin: IPN Labs Fellowship cohort</option></select></div>
 <div class="full"><label for="pf-title">Project title</label><input id="pf-title" required></div>
 <div><label for="pf-host">Host organization</label><input id="pf-host" required></div>
 <div><label for="pf-type">Project type</label><select id="pf-type"></select></div>
@@ -418,6 +436,8 @@ const PathEngine = (() => {
     funder: ["fellowship", "research_experience"],
   };
   const REPLACED_KINDS = new Set(["supervised_hours", "experience_hours", "practicum", "supervision"]);
+  const LEVEL_RANK = { secondary: 0, associate: 1, bachelors: 2, graduate: 3, professional: 4 };
+  const LICENSING_EXAM = /national|clinical|ic&rc|\bnce\b|ncmhce|eppp|aswb|naplex|written|licens|certification exam|state (psychotherapy |licensing )?exam|naadac|\bcap exam|addictions therapist exam/i;
   const SHOW_FIRST = 5, OTHER_ROUTES = 2;
   const WORK_YEAR_HOURS = 2087, WORK_YEAR_SOURCE = "source:world:opm-2087-hours";
   const UNBUILT_NAMES = { "ca-sk": "Saskatchewan", "ca-nl": "Newfoundland and Labrador", "ca-nt": "Northwest Territories", "ca-nu": "Nunavut", "ca-yt": "Yukon" };
@@ -579,6 +599,47 @@ const PathEngine = (() => {
     low = pyRound(low, 1); high = pyRound(high, 1);
     return { lowMonths: low, highMonths: high, text: high ? about(low, high) : null, notCounted, excludes: "done and optional steps" };
   }
+  const r100 = x => Math.floor(x / 100 + 0.5) * 100;
+  // Typical tuition for the open degree steps (see _school in engine.py). Never part of the "at least" fees.
+  function school(recs, kb, today, steps, ch) {
+    const tuition = {};
+    for (const t of Object.values(recs)) if (t.type === "tuition") (tuition[t.level] || (tuition[t.level] = [])).push(t);
+    const items = [], missing = [], byOrder = new Map();
+    for (const s of steps) {
+      const q = recs[s.record];
+      if (s.status === "done" || s.optional || q.kind !== "degree") continue;
+      const tl = q.tuitionLevel || [];
+      if (tl.length === 1 && tl[0] === "secondary") continue;
+      const levels = tl.filter(l => l !== "secondary");
+      const found = levels.map(lv => {
+        let best = null, bestD = -1;
+        for (const t of tuition[lv] || []) if (ch.includes(t.place)) { const d = ch.length - ch.indexOf(t.place); if (d > bestD) { best = t; bestD = d; } }
+        return best;
+      });
+      if (!levels.length || !found.every(Boolean) || new Set(found.map(t => t.currency)).size !== 1) {
+        missing.push(line(recs, kb, today, q, { levels })); continue;
+      }
+      const cur = found[0].currency;
+      const lowY = Math.min(...found.map(t => t.low)), highY = Math.max(...found.map(t => t.high));
+      const tm = s.time; let low = null, high = null;
+      if ("low" in tm) {
+        low = r100(lowY * tm.low / 12); high = r100(highY * tm.high / 12);
+        const k = s.order + "\u0000" + cur; const [lo, hi] = (byOrder.get(k) || { v: [0, 0] }).v;
+        byOrder.set(k, { order: s.order, cur, v: [Math.max(lo, low), Math.max(hi, high)] });
+      }
+      items.push(line(recs, kb, today, q, {
+        levels, currency: cur, perYear: { low: lowY, high: highY },
+        months: "low" in tm ? { low: tm.low, high: tm.high } : null, low, high,
+        tuition: found.map(t => line(recs, kb, today, t, { level: t.level, basis: t.basis, year: t.year })),
+      }));
+    }
+    const totals = {};
+    for (const g of [...byOrder.values()].sort((a, b) => a.order - b.order || (a.cur < b.cur ? -1 : a.cur > b.cur ? 1 : 0))) {
+      const t = totals[g.cur] || (totals[g.cur] = [0, 0]); t[0] += g.v[0]; t[1] += g.v[1];
+    }
+    const about = {}; for (const c of Object.keys(totals).sort()) about[c] = { low: totals[c][0], high: totals[c][1] };
+    return { items, missing, about };
+  }
   function fees(recs, kb, today, mainRoutes, steps, holds) {
     const openExam = new Set(), doneExam = new Set();
     for (const s of steps) {
@@ -712,10 +773,20 @@ const PathEngine = (() => {
       if (deeper.length) {
         const dmax = Math.max(...deeper.map(r => depth(ch, r.place)));
         local = deeper.filter(r => depth(ch, r.place) === dmax).sort((a, b) => cmp(a.id, b.id));
+      } else if ((R.licenseVia || []).length) {
+        // Builds on another role's license: that role's local license routes stand in (see engine.py).
+        const via = R.licenseVia;
+        const vr = Object.values(recs).filter(r => r.type === "route" && via.includes(r.role) && r.kind === "original"
+          && ch.includes(r.place) && depth(ch, r.place) > depth(ch, base.place) && !(r.from || []).some(x => !holds.has(x)));
+        if (vr.length) {
+          const dmax = Math.max(...vr.map(r => depth(ch, r.place)));
+          local = vr.filter(r => depth(ch, r.place) === dmax).sort((a, b) => (via.indexOf(a.role) - via.indexOf(b.role)) || cmp(a.id, b.id));
+        }
       }
     }
     const mainRoutes = base ? [base] : [];
     let steps = [];
+    const droppedRefs = new Set();
     if (base) {
       steps = base.steps.map(s => Object.assign({}, s, { route: base.id }));
       if (local.length) {
@@ -725,7 +796,21 @@ const PathEngine = (() => {
         const have = new Set(steps.map(s => s.requirement));
         const locReqs = new Set(loc.steps.map(x => x.requirement));
         const locKinds = new Set(loc.steps.map(s => kindOf(s.requirement)).filter(k => REPLACED_KINDS.has(k)));
-        steps = steps.filter(s => !(locKinds.has(kindOf(s.requirement)) && !locReqs.has(s.requirement)));
+        // The place's own degree replaces general degree steps at its level or above; its own licensing
+        // exam replaces general exams (a jurisprudence or ethics test alone does not). See engine.py.
+        const lvl = q => q.tuitionLevel.map(l => LEVEL_RANK[l]);
+        const locDeg = loc.steps.map(s => recs[s.requirement] || {}).filter(q => q.kind === "degree" && (q.tuitionLevel || []).length);
+        const locMin = locDeg.length ? Math.min(...locDeg.map(q => Math.min(...lvl(q)))) : null;
+        const locExam = loc.steps.some(s => kindOf(s.requirement) === "exam" && LICENSING_EXAM.test(recs[s.requirement].name || ""));
+        const replaced = s => {
+          const q = recs[s.requirement] || {}, k = q.kind;
+          if (locReqs.has(s.requirement)) return false;
+          if (locKinds.has(k)) return true;
+          if (k === "degree" && locMin !== null && (q.tuitionLevel || []).length) return Math.max(...lvl(q)) >= locMin;
+          return k === "exam" && locExam;
+        };
+        for (const s of steps) if (replaced(s)) ((recs[s.requirement] || {}).refs || []).forEach(x => droppedRefs.add(x));
+        steps = steps.filter(s => !replaced(s));
         const add = loc.steps.filter(s => !have.has(s.requirement)).map(s => Object.assign({}, s, { route: loc.id }));
         if (lic.length && steps.includes(lic[0])) {
           const at = lic[0].order;
@@ -776,8 +861,9 @@ const PathEngine = (() => {
         st.changes.push(line(recs, kb, today, rule, { status: rule.status ?? null, effective: rule.effective ?? null }));
     }
     const waivers = cands.filter(r => WAIVER_KINDS.has(r.kind)).map(r => line(recs, kb, today, r, { kind: r.kind ?? null, summary: r.summary ?? null }));
-    const feeOut = fees(recs, kb, today, mainRoutes, outSteps, holds);
+    const feeOut = fees(recs, kb, today, mainRoutes, outSteps, new Set([...holds, ...droppedRefs]));
     const timeOut = totalTime(outSteps);
+    const schoolOut = school(recs, kb, today, outSteps, ch);
     const opps = opportunities(recs, kb, today, R, ch, outSteps);
     const researched = new Set((kb.oppsChecked || {}).places || []);
     const localPlaces = ch.filter(p => p !== "place:world" && p !== "place:eu");
@@ -815,7 +901,7 @@ const PathEngine = (() => {
       place: line(recs, kb, today, recs[placeId]),
       chain: ch, opportunities: opps, law,
       routes: mainRoutes.map(r => line(recs, kb, today, r, { kind: r.kind ?? null, credential: r.credential ?? null })),
-      alreadyHeld: already, steps: outSteps, totals: { time: timeOut, fees: feeOut }, waivers, otherRoutes: otherLines,
+      alreadyHeld: already, steps: outSteps, totals: { time: timeOut, fees: feeOut, school: schoolOut }, waivers, otherRoutes: otherLines,
       hiddenRoutes: hidden, notes, projectTypes: projectTypeLines, dataAsOf: kb.dataAsOf, timeSources,
     };
   }
@@ -958,13 +1044,27 @@ const $q = s => document.querySelector(s);
 const escH = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const TODAY = new Date().toISOString().slice(0, 10);
 const FL = [['clinical','Clinical'],['research','Research'],['pharmacology','Pharmacology'],['facilitation','Facilitation'],['harm-reduction','Harm reduction'],['law-policy','Law and policy'],['education','Education'],['advocacy','Advocacy'],['industry','Industry'],['media','Media']];
-let FEED = null, KB = null, WANT = null, PTN = {}, results = [], posted = [];
+let FEED = null, KB = null, WANT = null, PTN = {}, results = [], posted = [], COMP = '';
+const COMPN = { posted: 'recently posted jobs', project: 'IPN live projects', fellowship: 'IPN Labs Fellowship listings' };
 try { posted = JSON.parse(localStorage.getItem('fyp-posted') || '[]'); } catch (e) {}
 const roleOf = id => KB.roles.find(r => r.id === id);
 const placeName = id => (KB.places.find(p => p.id === id) || {}).n || id;
 const chainOf = id => { const out = []; let p = KB.places.find(x => x.id === id); while (p) { out.push(p.id); p = p.p ? KB.places.find(x => x.id === p.p) : null; } out.push('world'); return out.concat(KB.places.filter(x => x.p === id).map(x => x.id)); };
+const DEGN = { high_school: 'High school diploma', associate: 'Associate degree', bachelors: "Bachelor's degree", masters: "Master's degree", doctorate: 'Doctorate or professional degree' };
+const STAGEHINT = ['no degree yet', "in or finished a bachelor's", 'in or finished graduate school', 'licensed or working in the field'];
+function routeState() { let st = {}; try { st = JSON.parse(localStorage.getItem('fyp-route') || '{}'); } catch (e) {} return st; }
+let applied = '';
+function carry() {
+  let raw = ''; try { raw = localStorage.getItem('fyp-route') || ''; } catch (e) {}
+  if (!raw || raw === applied) return; applied = raw;
+  const st = routeState();
+  const set = (id, v) => { const s = $q('#' + id); if (v != null && [...s.options].some(o => o.value === String(v))) s.value = String(v); };
+  set('obfield', st.field);
+  set('obplace', String(st.place || '').replace(/^place:/, ''));
+  set('obstage', (st.holds || []).length ? 3 : ['masters', 'doctorate'].includes(st.deg) ? 2 : st.deg === 'bachelors' ? 1 : 0);
+}
 function routeHave() {
-  let st = {}; try { st = JSON.parse(localStorage.getItem('fyp-route') || '{}'); } catch (e) {}
+  const st = routeState();
   return OpenProjects.haveFrom(st.deg || '', (st.holds || []).length > 0);
 }
 function card(r, have) {
@@ -990,8 +1090,9 @@ function list() {
   const have = routeHave(), qual = $q('#obqual').checked, ch = pl ? chainOf(pl) : null;
   const rows = results.filter(r => OpenProjects.visible(r)).filter(r => {
     const x = r.x;
-    if (x.component !== 'posted' && !$q('#obipn').checked) return false;
-    if (x.component === 'posted' && !$q('#obwip').checked) return false;
+    if (COMP && (x.component || 'project') !== COMP) return false;
+    if (!COMP && x.component !== 'posted' && !$q('#obipn').checked) return false;
+    if (!COMP && x.component === 'posted' && !$q('#obwip').checked) return false;
     if (x.mode === 'remote' && !$q('#obremote').checked) return false;
     if (f && !x.roles.some(i => { const r0 = roleOf(i); return r0 && (r0.f === f || (r0.also || []).includes(f)); })) return false;
     if (ch && (x.mode === 'remote' ? (x.remoteIn && !ch.includes(x.remoteIn)) : !ch.includes(x.place))) return false;
@@ -999,8 +1100,11 @@ function list() {
     if (qual && OpenProjects.missing(x, have).length) return false;
     return true;
   }).sort((a, b) => ((a.x.component === 'posted') - (b.x.component === 'posted')) || a.x.title.localeCompare(b.x.title));
-  $q('#obcount').textContent = `${rows.length} open listing${rows.length === 1 ? '' : 's'}${qual ? ', filtered by what you told Build my route' : ''}.`;
-  $q('#oblist').innerHTML = rows.length ? rows.map(r => card(r, qual ? have : null)).join('') : '<p class="empty">Nothing open matches these filters yet. Try another place or include remote.</p>';
+  { let has = false; try { has = !!localStorage.getItem('fyp-route'); } catch (e) {}
+    const st = routeState(), n = (st.holds || []).length;
+    $q('#obusing').textContent = has ? `Using from Build my route: ${st.deg ? DEGN[st.deg] + (st.dfield ? ' in ' + st.dfield : '') : 'no degree yet'}${n ? `, ${n} license${n === 1 ? '' : 's'} or certification${n === 1 ? '' : 's'}` : ''}.` : 'Nothing from Build my route yet; answer step 3 there first.'; }
+  $q('#obcount').textContent = `${rows.length} open listing${rows.length === 1 ? '' : 's'}${qual ? ', filtered by what you told Build my route' : ''}.${COMP ? ` Showing ${COMPN[COMP]} only; click the box again to show everything.` : ''}`;
+  $q('#oblist').innerHTML = rows.length ? rows.map(r => card(r, qual ? have : null)).join('') : `<p class="empty">${COMP === 'fellowship' ? 'No IPN Labs Fellowship cohort is open right now.' : 'Nothing open matches these filters yet. Try another place or include remote.'}</p>`;
 }
 function coord() {
   const hc = results.filter(r => r.need.length || r.status === 'review').length;
@@ -1033,7 +1137,7 @@ function fill() {
   const plo = `<optgroup label="United States"><option value="us">United States (anywhere)</option>${us.map(o).join('')}</optgroup><optgroup label="Canada"><option value="ca">Canada (anywhere)</option>${ca.map(o).join('')}</optgroup><optgroup label="Other countries">${other.map(o).join('')}</optgroup>`;
   $q('#obplace').innerHTML = '<option value="">Anywhere</option>' + plo;
   $q('#pf-place').innerHTML = '<option value="">—</option>' + plo;
-  $q('#obstage').innerHTML += OpenProjects.STAGES.map((s, i) => `<option value="${i}">${escH(s)}</option>`).join('');
+  $q('#obstage').innerHTML += OpenProjects.STAGES.map((s, i) => `<option value="${i}">${escH(s)}: ${escH(STAGEHINT[i])}</option>`).join('');
   $q('#pf-pt').innerHTML = '<option value="">Choose one</option>' + Object.entries(KB.pts || {}).filter(([, p]) => p.su.includes('project')).map(([id, p]) => ({ id, name: p.n })).sort((a, b) => a.name.localeCompare(b.name)).map(r => `<option value="${r.id}">${escH(r.name)}</option>`).join('');
   $q('#pf-type').innerHTML = Object.entries(OpenProjects.TYPES).filter(([k]) => k !== 'job').map(([k, l]) => `<option value="${k}">${escH(l)}</option>`).join('');
   $q('#pf-roles').innerHTML = FL.map(([k, l]) => `<optgroup label="${escH(l)}">${KB.roles.filter(r => r.f === k).sort((a, b) => a.n.localeCompare(b.n)).map(r => `<option value="${r.id}">${escH(r.n)}</option>`).join('')}</optgroup>`).join('');
@@ -1042,11 +1146,20 @@ function fill() {
 $q('#obform').addEventListener('submit', e => {
   e.preventDefault();
   const v = id => $q('#' + id).value.trim();
-  const x = { id: 'u' + Date.now(), src: 'ipn', component: 'project', projectTypes: v('pf-pt') ? [v('pf-pt')] : [], example: false, mine: true, review: 'pending', title: v('pf-title'), host: v('pf-host'), type: v('pf-type'), desc: v('pf-desc'), mode: v('pf-mode'), place: v('pf-place') || null, city: v('pf-city'), hours: +v('pf-hours') || 0, weeks: +v('pf-weeks') || null, pay: v('pf-pay'), roles: [...$q('#pf-roles').selectedOptions].map(o => o.value), stage: [], req: [...document.querySelectorAll('#pf-req input:checked')].map(i => i.value), pref: [], lang: v('pf-lang'), training: v('pf-training'), credit: v('pf-credit'), supervisor: v('pf-sup'), elig: v('pf-elig'), ethics: v('pf-ethics'), posted: TODAY, closes: v('pf-close') || TODAY };
+  const x = { id: 'u' + Date.now(), src: 'ipn', component: v('pf-who') === 'fellowship' ? 'fellowship' : 'project', admin: v('pf-who') !== 'host', projectTypes: v('pf-pt') ? [v('pf-pt')] : [], example: false, mine: true, review: v('pf-who') === 'host' ? 'pending' : 'approved', title: v('pf-title'), host: v('pf-host'), type: v('pf-type'), desc: v('pf-desc'), mode: v('pf-mode'), place: v('pf-place') || null, city: v('pf-city'), hours: +v('pf-hours') || 0, weeks: +v('pf-weeks') || null, pay: v('pf-pay'), roles: [...$q('#pf-roles').selectedOptions].map(o => o.value), stage: [], req: [...document.querySelectorAll('#pf-req input:checked')].map(i => i.value), pref: [], lang: v('pf-lang'), training: v('pf-training'), credit: v('pf-credit'), supervisor: v('pf-sup'), elig: v('pf-elig'), ethics: v('pf-ethics'), posted: TODAY, closes: v('pf-close') || TODAY };
   const r = OpenProjects.check(x, TODAY);
   posted.push(x); try { localStorage.setItem('fyp-posted', JSON.stringify(posted)); } catch (e2) {}
   runChecks(); list();
-  $q('#obpostout').innerHTML = `<div class="next" style="margin-top:14px"><b>Submitted for review.</b> ${r.need.length ? 'Before it can go live: ' + escH(r.need.join('; ')) + '.' : 'It meets the listing standard and waits for the Connections Coordinator.'}${r.fix.length ? '<br>Fixed automatically: ' + escH(r.fix.join('; ')) + '.' : ''}${r.note.length ? '<br>Worth a look: ' + escH(r.note.join('; ')) + '.' : ''}</div>`;
+  $q('#obpostout').innerHTML = `<div class="next" style="margin-top:14px"><b>${x.admin ? 'Posted by IPN admin.' : 'Submitted for review.'}</b> ${r.need.length ? 'Before it can go live: ' + escH(r.need.join('; ')) + '.' : x.admin ? 'It meets the listing standard and is live on the board.' : 'It meets the listing standard and waits for the Connections Coordinator.'}${r.fix.length ? '<br>Fixed automatically: ' + escH(r.fix.join('; ')) + '.' : ''}${r.note.length ? '<br>Worth a look: ' + escH(r.note.join('; ')) + '.' : ''}</div>`;
+});
+document.addEventListener('click', e => {
+  const c = e.target.closest('.comp button[data-c]'); if (!c) return;
+  COMP = COMP === c.dataset.c ? '' : c.dataset.c;
+  document.querySelectorAll('.comp button[data-c]').forEach(x => x.setAttribute('aria-pressed', x.dataset.c === COMP));
+  document.querySelectorAll('.obsub button').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === 'list'));
+  ['list', 'post', 'wanted', 'coord'].forEach(k => $q('#ob-' + k).hidden = k !== 'list');
+  if (FEED) list();
+  $q('#ob-list').scrollIntoView({ block: 'start', behavior: 'smooth' });
 });
 document.addEventListener('click', e => {
   const b = e.target.closest('.obsub button'); if (!b) return;
@@ -1056,7 +1169,7 @@ document.addEventListener('click', e => {
 document.addEventListener('change', e => { if (FEED && e.target.closest && e.target.closest('#ob-list')) list(); });
 let loading = null;
 window.OPload = () => loading || (loading = Promise.all([fetch('listings.json').then(r => r.json()), fetch('kb.json').then(r => r.json()), fetch('wanted.json').then(r => r.json())]).then(([f, k, w]) => { FEED = f; KB = k; WANT = w; Object.entries(k.pts || {}).forEach(([id, p]) => PTN[id] = p.n); runChecks(); wanted(); return results; }));
-const go = () => { if ((location.hash || '') === '#board') OPload().then(() => { if (!$q('#obfield').options.length) fill(); list(); }); };
+const go = () => { if ((location.hash || '') === '#board') OPload().then(() => { if (!$q('#obfield').options.length) fill(); carry(); list(); }); };
 addEventListener('hashchange', go); go();
 }
 </script>
@@ -1126,7 +1239,7 @@ function render() {
   const fe = Object.entries(f.atLeast).map(([c, v]) => PathEngine.money(c, v.low, v.high)).join(' and ');
   const nc = t.notCounted.map(r => (b.steps.find(s => s.record === r) || {}).name).filter(Boolean);
   h += `<div class="total"><div><b>${t.text ? escH(t.text.charAt(0).toUpperCase() + t.text.slice(1)) : 'Not enough recorded yet'}</b><span>${nc.length ? 'Not counting: ' + escH(nc.join('; ')) + '. ' : ''}Full-time where noted; steps you have done and optional steps are left out.</span></div>`
-    + `<div><b>${fe ? 'At least ' + escH(fe) : f.unpublished.length ? 'Not published' : 'No fees recorded'}</b><span>One-time fees for the steps still ahead${f.unpublished.length && fe ? ', plus fees the issuer does not publish' : ''}.</span></div></div></div>`;
+    + `<div><span class="sbh">Step by step</span><ol class="sbd">${b.steps.map(s => { const tm = s.time; const tt = s.status === 'done' ? 'done' : s.optional ? 'optional' : tm.low != null ? PathEngine.about(tm.low, tm.high) : tm.varies ? 'length not counted' : tm.alongside ? 'alongside other steps' : tm.ongoing ? 'ongoing' : 'no set time'; return `<li><span class="o">${s.order}</span><span class="nm">${escH(s.name)}</span><span>${escH(tt)}</span></li>`; }).join('')}</ol></div></div></div>`;
   // opportunities
   const o = b.opportunities;
   const info = id => { const r = R[id]; return r && { field: r.field, related: r.related || [] }; };
@@ -1176,7 +1289,12 @@ function render() {
   }
   h += `</ol></div>`;
   // fees
-  h += `<div class="card"><h3 style="font-size:20px">Costs</h3>`;
+  h += `<div class="card"><h3 style="font-size:20px">Costs</h3><p class="cst"><b>${fe ? 'At least ' + escH(fe) : f.unpublished.length ? 'Not published' : 'No fees recorded'}</b><span>One-time fees for the steps still ahead${f.unpublished.length && fe ? ', plus fees the issuer does not publish' : ''}. Exam, application and license fees only.</span></p>`;
+  const sc = b.totals.school, sa = Object.entries(sc.about).map(([c, v]) => PathEngine.money(c, v.low, v.high)).join(' and ');
+  if (sc.items.length || sc.missing.length) {
+    h += `<p class="cst"><b>${sa ? 'About ' + escH(sa) : sc.items.length ? 'Tuition by the year' : 'Not recorded yet'}</b><span>School: typical tuition for the degrees still ahead${sa ? ', over their typical length' : ''}. Averages from official statistics, not a quote; scholarships, aid and living costs are not included.</span></p>`;
+    h += `<table class="stack"><thead><tr><th>Degree step</th><th>Typical tuition</th></tr></thead><tbody>${sc.items.map(x => `<tr><td data-l="Step">${escH(x.name)}<br><small>${escH(x.tuition[0].basis)} ${escH(x.tuition[0].year)}.</small> ${cite(x.tuition[0])}</td><td class="n" data-l="Tuition">${x.low != null ? 'About ' + escH(PathEngine.money(x.currency, x.low, x.high)) + '<br><small>' + escH(PathEngine.money(x.currency, x.perYear.low, x.perYear.high)) + ' a year</small>' : escH(PathEngine.money(x.currency, x.perYear.low, x.perYear.high)) + ' a year<br><small>No typical length recorded</small>'}</td></tr>`).join('')}${sc.missing.map(x => `<tr><td data-l="Step">${escH(x.name)}</td><td class="n" data-l="Tuition"><small>Not recorded yet for this place or degree</small></td></tr>`).join('')}</tbody></table>`;
+  }
   if (!f.oneTime.length && !f.ongoing.length && !f.unpublished.length) h += `<p class="empty">No fees are recorded for this route.</p>`;
   if (f.oneTime.length) h += `<table class="stack"><thead><tr><th>One-time fee</th><th>Amount</th></tr></thead><tbody>${f.oneTime.map(x => `<tr><td data-l="Fee">${escH(x.name)} ${cite(x)}${x.retakeNote ? '<br><small>Each attempt; a retake costs it again.</small>' : ''}${x.audiences.length > 1 ? '<br><small>Member to non-member price.</small>' : ''}${x.waivedIf.map(w => `<br><small>You may qualify for a waiver if: ${escH(w)}</small>`).join('')}</td><td class="n" data-l="Amount">${escH(PathEngine.money(x.currency, x.low, x.high))}</td></tr>`).join('')}</tbody></table>`;
   if (f.ongoing.length) h += `<table class="stack" style="margin-top:12px"><thead><tr><th>Ongoing</th><th>Amount</th></tr></thead><tbody>${f.ongoing.map(x => `<tr><td data-l="Fee">${escH(x.name)} ${cite(x)}</td><td class="n" data-l="Amount">${escH(PathEngine.money(x.currency, x.low, x.high))} per ${escH(x.per || 'period')}</td></tr>`).join('')}</tbody></table>`;

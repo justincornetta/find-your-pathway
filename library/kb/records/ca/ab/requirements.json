@@ -53,7 +53,27 @@
    }
   ],
   "summary": "Graduates may hold a provisional permit as a graduate nurse practitioner while completing registration requirements.",
-  "type": "requirement"
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 2,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:ca:ubc-mn-np"
+     },
+     {
+      "source": "source:ca:umanitoba-mn-np"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -104,7 +124,24 @@
    }
   ],
   "summary": "Evaluated by CAP against its academic criteria; stricter criteria (72 credits and a 400-hour practicum) apply to applications from January 1, 2030.",
-  "type": "requirement"
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 2,
+    "note": "A master's in clinical psychology usually takes two years; a doctorate takes longer.",
+    "sources": [
+     {
+      "source": "source:ca:tmu-clinical-psych"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

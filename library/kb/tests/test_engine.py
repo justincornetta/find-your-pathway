@@ -190,3 +190,41 @@ def run(expect, failures):
            "engine: a step with nowhere to do it says what counts and who supplies it", failures)
     m = engine.to_markdown(b)
     expect("[no source]" not in m and "## Sources" in m, "engine: every printed line cites a source", failures)
+
+    # School costs: tuition for the step's level in the deepest place, times its typical length; never in the fee total.
+    K4 = kb(); R4 = K4["records"]
+    R4["requirement:world:bachelors"].update(tuitionLevel=["bachelors"], typicalTime=[{"low": 4, "high": 4, "unit": "years", "sources": [{"source": "source:zz:s"}]}])
+    R4["requirement:world:masters"].update(tuitionLevel=["professional"])
+    R4["tuition:zz:bachelors"] = rec("tuition:zz:bachelors", level="bachelors", low=1000, high=3000, currency="USD", per="year", year="2025-26", basis="Public to private.")
+    sc = engine.breakdown(K4, "helper", "zz-n", today=TODAY)["totals"]
+    expect(sc["school"]["about"] == {"USD": {"low": 4000, "high": 12000}}
+           and [x["record"] for x in sc["school"]["missing"]] == ["requirement:world:masters"]
+           and sc["fees"]["atLeast"] == engine.breakdown(K, "helper", "zz-n", today=TODAY)["totals"]["fees"]["atLeast"],
+           "engine: school costs come from tuition by level times typical length, unrecorded levels are listed, fees are unchanged", failures)
+
+    # A place's own degree replaces general degree steps at its level or above; its own licensing exam
+    # replaces general exams, but a jurisprudence test alone does not.
+    K5 = kb(); R5 = K5["records"]
+    for i, lv in (("requirement:world:bachelors", ["bachelors"]), ("requirement:world:masters", ["graduate"])):
+        R5[i]["tuitionLevel"] = lv
+    R5["requirement:zz-e:diploma"] = rec("requirement:zz-e:diploma", place="place:zz-e", kind="degree", name="State diploma", tuitionLevel=["bachelors"])
+    R5["requirement:zz-e:law"] = rec("requirement:zz-e:law", place="place:zz-e", kind="exam", name="Jurisprudence exam")
+    R5["requirement:zz:exam"]["name"] = "Zed licensing exam"
+    R5["requirement:world:natl"] = rec("requirement:world:natl", place="place:world", kind="exam", name="National exam")
+    R5["route:world:helper-typical"]["steps"].insert(3, {"order": 3, "requirement": "requirement:world:natl"})
+    R5["route:zz-e:helper"] = rec("route:zz-e:helper", place="place:zz-e", kind="original", role="role:world:helper", steps=[
+        {"order": 1, "requirement": "requirement:zz-e:diploma"}, {"order": 2, "requirement": "requirement:zz-e:law"}])
+    ids5 = [s["record"] for s in engine.breakdown(K5, "helper", "zz-e", today=TODAY)["steps"]]
+    expect("requirement:zz-e:diploma" in ids5 and "requirement:world:bachelors" not in ids5 and "requirement:world:masters" not in ids5,
+           "engine: a place's own degree replaces general degree steps at its level or above", failures)
+    expect("requirement:world:natl" in ids5, "engine: a jurisprudence exam alone doesn't replace a general licensing exam", failures)
+    ids6 = [s["record"] for s in engine.breakdown(K5, "helper", "zz-n", today=TODAY)["steps"]]
+    expect("requirement:zz:exam" in ids6 and "requirement:world:natl" not in ids6,
+           "engine: a place's own licensing exam replaces the general exam", failures)
+    # A role that builds on another role's license uses that role's local license route.
+    R5["role:world:aide"]["licenseVia"] = ["role:world:helper"]
+    R5["route:world:aide-typical"] = rec("route:world:aide-typical", place="place:world", kind="typical", role="role:world:aide",
+                                         steps=[{"order": 1, "requirement": "requirement:world:license"}])
+    via = engine.breakdown(K5, "aide", "zz-n", today=TODAY)
+    expect([r["record"] for r in via["routes"]] == ["route:world:aide-typical", "route:zz-n:helper"],
+           "engine: a role that builds on another role's license uses that role's local license route", failures)

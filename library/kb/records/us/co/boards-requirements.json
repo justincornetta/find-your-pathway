@@ -39,7 +39,24 @@
    }
   ],
   "summary": "A bachelor's in a behavioral health concentration or human services equivalent.",
-  "type": "requirement"
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -127,6 +144,9 @@
    }
   ],
   "summary": "High school diploma or GED.",
+  "tuitionLevel": [
+   "secondary"
+  ],
   "type": "requirement"
  },
  {

@@ -64,17 +64,41 @@
    }
   ],
   "summary": "Plus 270 hours of addiction counseling education.",
-  "type": "requirement"
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "note": "The usual length of a master's beyond a bachelor's, full-time.",
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "id": "requirement:us-nj:lcadc-exams",
   "kind": "exam",
   "name": "Pass the IC&RC written and oral exams",
   "place": "place:us-nj",
+  "refs": [
+   "exam:us-nj:icrc-adc-oral",
+   "exam:us-nj:icrc-adc-written"
+  ],
   "sources": [
    {
     "source": "source:us-nj:nj-lcadc-faq"
+   },
+   {
+    "source": "source:us-nj:certbd-adc-written"
    }
   ],
   "summary": "Administered by the Certification Board of New Jersey.",

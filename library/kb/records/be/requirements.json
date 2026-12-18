@@ -11,6 +11,24 @@
    }
   ],
   "summary": "",
-  "type": "requirement"
+  "tuitionLevel": [
+   "bachelors",
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 5.0,
+    "low": 5.0,
+    "note": "Its credits at 60 ECTS a year, full-time.",
+    "sources": [
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  }
 ]

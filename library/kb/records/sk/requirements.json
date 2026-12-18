@@ -11,6 +11,27 @@
    }
   ],
   "summary": "",
-  "type": "requirement"
+  "tuitionLevel": [
+   "bachelors",
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4.5,
+    "note": "A bachelor's and a master's together (270 to 360 credits), full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  }
 ]

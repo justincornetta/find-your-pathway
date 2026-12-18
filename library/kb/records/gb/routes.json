@@ -27,11 +27,12 @@
   "type": "route"
  },
  {
-  "checked": "2026-12-07",
+  "checked": "2026-12-18",
   "credential": "credential:gb:doctor",
   "fees": [
-   "fee:gb:md-full",
-   "fee:gb:md-annual"
+   "fee:gb:md-annual",
+   "fee:gb:md-cct",
+   "fee:gb:md-full"
   ],
   "id": "route:gb:doctor",
   "kind": "original",
@@ -41,16 +42,23 @@
   "sources": [
    {
     "source": "source:gb:gmc-doctors"
+   },
+   {
+    "source": "source:gb:nhs-general-psychiatry"
    }
   ],
   "steps": [
    {
     "order": 1,
-    "requirement": "requirement:world:medical-degree"
+    "requirement": "requirement:gb:medical-degree"
    },
    {
     "order": 2,
-    "requirement": "requirement:world:psychiatry-residency"
+    "requirement": "requirement:gb:foundation-programme"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:gb:psychiatry-training"
    }
   ],
   "type": "route"

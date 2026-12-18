@@ -43,7 +43,27 @@
    }
   ],
   "summary": "Including a 100-hour practicum and a 600-hour internship.",
-  "type": "requirement"
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 2,
+    "note": "About two years full-time for a 60-credit master's, longer part-time.",
+    "sources": [
+     {
+      "source": "source:us:cacrep-2024-standards"
+     },
+     {
+      "source": "source:us:bu-mhcbm-2025"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -103,7 +123,24 @@
    }
   ],
   "summary": "Including a 100-hour practicum and a 600-hour internship.",
-  "type": "requirement"
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "note": "The usual length of a master's beyond a bachelor's, full-time.",
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -149,7 +186,27 @@
    }
   ],
   "summary": "The internship includes 240 clock hours of direct service, mostly with couples and families.",
-  "type": "requirement"
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 2,
+    "note": "About two years full-time for a 60-credit master's, longer part-time.",
+    "sources": [
+     {
+      "source": "source:us:cacrep-2024-standards"
+     },
+     {
+      "source": "source:us:bu-mhcbm-2025"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

@@ -11,7 +11,27 @@
    }
   ],
   "summary": "A graduate nurse practitioner program; CRNS sets which programs qualify.",
-  "type": "requirement"
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 2,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:ca:ubc-mn-np"
+     },
+     {
+      "source": "source:ca:umanitoba-mn-np"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-09",

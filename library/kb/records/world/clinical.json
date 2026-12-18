@@ -41,6 +41,9 @@
     "why": "Psychedelics-focused MA; read its licensure note before choosing it for a counseling path"
    }
   ],
+  "tuitionLevel": [
+   "graduate"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -163,6 +166,9 @@
    }
   ],
   "summary": "A medical degree (MD or DO in the US; MBBS, MBChB or the national equivalent elsewhere), usually after an undergraduate degree with pre-medical science.",
+  "tuitionLevel": [
+   "professional"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -224,6 +230,9 @@
    }
   ],
   "summary": "A master's in marriage and family therapy or a related field, with supervised clinical work with couples and families.",
+  "tuitionLevel": [
+   "graduate"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -301,6 +310,9 @@
     "why": "Interdisciplinary psychedelic studies certificate"
    }
   ],
+  "tuitionLevel": [
+   "graduate"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -365,6 +377,9 @@
    }
   ],
   "summary": "A master's-level physician assistant program; psychiatry experience comes through rotations and later practice.",
+  "tuitionLevel": [
+   "graduate"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -432,6 +447,9 @@
     "library": "upep",
     "why": "Psychedelic education program for nurses"
    }
+  ],
+  "tuitionLevel": [
+   "graduate"
   ],
   "type": "requirement",
   "typicalTime": [
@@ -649,6 +667,9 @@
     "why": "Graduate psychedelic studies alongside psychology training"
    }
   ],
+  "tuitionLevel": [
+   "professional"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -816,7 +837,7 @@
   "type": "role"
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "distinctions": [
    {
     "difference": "Ketamine is legal to prescribe today, so ketamine-assisted work happens in ordinary clinics; other psychedelic-assisted therapy happens only in trials, expanded access or state programs.",
@@ -826,6 +847,12 @@
   "field": "clinical",
   "id": "role:world:ketamine-assisted-clinician",
   "libraryOutcome": "counselor",
+  "licenseVia": [
+   "role:world:psychologist",
+   "role:world:mental-health-counselor",
+   "role:world:clinical-social-worker",
+   "role:world:psychiatrist"
+  ],
   "licensed": true,
   "name": "Ketamine-assisted psychotherapy clinician",
   "place": "place:world",
@@ -933,7 +960,7 @@
    "facilitation",
    "research"
   ],
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "distinctions": [
    {
     "difference": "Facilitators hold a state facilitator license that needs no clinical degree and may not diagnose or treat. Psychedelic-assisted therapists are licensed clinicians who add psychedelic training and treat conditions within their clinical scope.",
@@ -947,6 +974,11 @@
   "field": "clinical",
   "id": "role:world:psychedelic-assisted-therapist",
   "libraryOutcome": "counselor",
+  "licenseVia": [
+   "role:world:psychologist",
+   "role:world:mental-health-counselor",
+   "role:world:clinical-social-worker"
+  ],
   "licensed": true,
   "name": "Psychedelic-assisted therapist",
   "place": "place:world",
@@ -1095,10 +1127,15 @@
   "alsoIn": [
    "research"
   ],
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "field": "clinical",
   "id": "role:world:trial-session-therapist",
   "libraryOutcome": "psychologist",
+  "licenseVia": [
+   "role:world:psychologist",
+   "role:world:mental-health-counselor",
+   "role:world:clinical-social-worker"
+  ],
   "licensed": true,
   "name": "Psychedelic trial session therapist or monitor",
   "place": "place:world",

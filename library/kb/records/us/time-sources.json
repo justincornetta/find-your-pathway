@@ -66,6 +66,17 @@
   "url": "https://www.apa.org/monitor/2017/02/datapoint"
  },
  {
+  "id": "source:us:bls-ooh-glossary",
+  "kind": "agency_page",
+  "name": "BLS Occupational Outlook Handbook glossary: education levels (associate's at least 2 years, bachelor's at least 4, master's 1 or 2 beyond a bachelor's)",
+  "place": "place:us",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/about/glossary.htm"
+ },
+ {
   "id": "source:us:bu-mhcbm-2025",
   "kind": "agency_page",
   "name": "Boston University Mental Health Counseling and Behavioral Medicine Program: annual report 2024-2025 (a two-year program)",

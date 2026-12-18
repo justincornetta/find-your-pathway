@@ -521,6 +521,9 @@
    }
   ],
   "summary": "Statisticians typically need a master's degree; leading trial design and analysis usually takes a PhD.",
+  "tuitionLevel": [
+   "graduate"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -745,6 +748,9 @@
     "why": "Postgraduate certificates in psychedelic research and clinic"
    }
   ],
+  "tuitionLevel": [
+   "graduate"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -843,7 +849,28 @@
    }
   ],
   "summary": "Biological technicians typically need a bachelor's in biology or a related field, with hands-on lab coursework.",
-  "type": "requirement"
+  "tuitionLevel": [
+   "associate",
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 2,
+    "note": "The usual length for this level of degree here, full-time.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-03",
@@ -907,6 +934,9 @@
     "library": "stanford",
     "why": "Research networks for early-career scientists"
    }
+  ],
+  "tuitionLevel": [
+   "graduate"
   ],
   "type": "requirement",
   "typicalTime": [
@@ -1005,6 +1035,10 @@
     "why": "Psychedelic therapy trainings open to nurses"
    }
   ],
+  "tuitionLevel": [
+   "associate",
+   "bachelors"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -1085,6 +1119,9 @@
    }
   ],
   "summary": "Epidemiologists typically need at least a master's, usually an MPH; leading studies usually takes a PhD.",
+  "tuitionLevel": [
+   "graduate"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -1376,6 +1413,9 @@
     "why": "Summer schools that add research exposure"
    }
   ],
+  "tuitionLevel": [
+   "bachelors"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -1497,7 +1537,60 @@
     "why": "Field research settings"
    }
   ],
-  "type": "requirement"
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "The usual length of a bachelor's degree in England, Wales and Northern Ireland, full-time.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-03",
@@ -1532,6 +1625,9 @@
    }
   ],
   "summary": "Statistics, mathematics, computer science or another quantitative degree, ideally with biology or health coursework.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
   "type": "requirement",
   "typicalTime": [
    {

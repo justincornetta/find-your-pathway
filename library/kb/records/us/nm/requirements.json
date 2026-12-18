@@ -11,7 +11,24 @@
    }
   ],
   "summary": "Documentation of the program, credentials conferred and supervised clinical hours; experienced out-of-state NPs may substitute two years of practice for a missing preceptorship.",
-  "type": "requirement"
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 2,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:us:rochester-np-masters"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -81,7 +98,26 @@
    }
   ],
   "summary": "Any of these degrees qualifies; the supervised hours required go down as the degree goes up.",
-  "type": "requirement"
+  "tuitionLevel": [
+   "associate",
+   "bachelors",
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 2,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

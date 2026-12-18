@@ -29,7 +29,8 @@ python3 library/kb/tools/build_connect.py --check   # build, then run every chec
 | 4. House format | `validate_kb.py --write-format` | every record file | every record file, formatted |
 | 5. Feed | `connect/feed.py` | `explorer/data/listings-source.json` | `explorer/listings.json` |
 | 6. Projects wanted | `connect/wanted.py` | records, feed | `explorer/wanted.json`, `PROJECTS-WANTED.md` |
-| 7. Explorer | `explorer/src/build.py` | records, `explorer/src/*` | `explorer/engine.json`, `explorer/kb.json`, `explorer/index.html` |
+| 7. Samples | `connect/samples.py` | records | `samples/*.md`, the six sample breakdowns |
+| 8. Explorer | `explorer/src/build.py` | records, `explorer/src/*` | `explorer/engine.json`, `explorer/kb.json`, `explorer/index.html` |
 
 Edit the sources (`records`, the lists in `organizations.py`, `listings-source.json`, `explorer/src/*`), never the built files.
 

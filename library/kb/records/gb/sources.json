@@ -209,6 +209,28 @@
   "url": "https://www.legislation.gov.uk/uksi/2001/3998/regulation/4A"
  },
  {
+  "id": "source:gb:nhs-general-psychiatry",
+  "kind": "agency_page",
+  "name": "NHS Health Careers: general psychiatry (five-year medical degree, two-year foundation programme, at least six years of specialty training)",
+  "place": "place:gb",
+  "publisher": "NHS England",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.healthcareers.nhs.uk/explore-roles/doctors/roles-doctors/psychiatry/general-psychiatry"
+ },
+ {
+  "id": "source:gb:nhs-training-doctor",
+  "kind": "agency_page",
+  "name": "NHS Health Careers: training as a doctor",
+  "place": "place:gb",
+  "publisher": "NHS England",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.healthcareers.nhs.uk/explore-roles/doctors/training-doctor"
+ },
+ {
   "id": "source:gb:nmc-fees-rules",
   "kind": "regulation",
   "name": "NMC (Fees) Rules 2004, consolidated text effective Oct 1, 2026",

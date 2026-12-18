@@ -48,6 +48,9 @@
   },
   {
    "$ref": "#/$defs/projecttype"
+  },
+  {
+   "$ref": "#/$defs/tuition"
   }
  ],
  "$defs": {
@@ -634,6 +637,20 @@
        }
       }
      }
+    },
+    "tuitionLevel": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "enum": [
+       "secondary",
+       "associate",
+       "bachelors",
+       "graduate",
+       "professional"
+      ]
+     },
+     "description": "For degree steps: the level of schooling, so the engine can attach typical tuition. Set by tools/connect/tuition.py. graduate covers master's and research doctorates; professional covers medicine, pharmacy, law and professional psychology doctorates."
     }
    },
    "required": [
@@ -1176,6 +1193,14 @@
        }
       }
      }
+    },
+    "licenseVia": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Roles whose license this role builds on, in order of preference. Where the role has no license route of its own in a place, the engine uses those roles' local license routes."
     }
    }
   },
@@ -1312,6 +1337,58 @@
     "satisfies",
     "does",
     "supplies"
+   ]
+  },
+  "tuition": {
+   "description": "Typical yearly tuition for one level of schooling in one place, from official statistics or government fee rules. The engine multiplies it by a degree step's typical length to estimate school costs.",
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "properties": {
+    "type": {
+     "const": "tuition"
+    },
+    "level": {
+     "enum": [
+      "associate",
+      "bachelors",
+      "graduate"
+     ]
+    },
+    "low": {
+     "type": "number",
+     "minimum": 0
+    },
+    "high": {
+     "type": "number",
+     "minimum": 0
+    },
+    "currency": {
+     "type": "string",
+     "pattern": "^[A-Z]{3}$"
+    },
+    "per": {
+     "const": "year"
+    },
+    "year": {
+     "type": "string",
+     "description": "The academic year the figures are for."
+    },
+    "basis": {
+     "type": "string",
+     "description": "What the low and high figures are, in plain words."
+    }
+   },
+   "required": [
+    "level",
+    "low",
+    "high",
+    "currency",
+    "per",
+    "year",
+    "basis"
    ]
   }
  }

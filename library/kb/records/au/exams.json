@@ -1,0 +1,18 @@
+[
+ {
+  "acceptedFor": [
+   "credential:au:pharmacist"
+  ],
+  "administrator": "issuer:au:ahpra",
+  "checked": "2026-12-18",
+  "id": "exam:au:pharmacy-oral",
+  "name": "Pharmacy oral examination (practice)",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:pharm-provisional-general"
+   }
+  ],
+  "type": "exam"
+ }
+]

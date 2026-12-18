@@ -1,5 +1,27 @@
 [
  {
+  "id": "source:us-nj:certbd-adc-written",
+  "kind": "fee_schedule",
+  "name": "Certification Board: ADC computer-based exam registration (LCADC and CADC written exam)",
+  "place": "place:us-nj",
+  "publisher": "Addiction Professionals Certification Board of New Jersey (Certification Board)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://certbd.org/product/computer-based-exam-registration/"
+ },
+ {
+  "id": "source:us-nj:certbd-oral",
+  "kind": "agency_page",
+  "name": "Certification Board: the oral exam (case presentation method)",
+  "place": "place:us-nj",
+  "publisher": "Addiction Professionals Certification Board of New Jersey (Certification Board)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://certbd.org/oral-test-questions/"
+ },
+ {
   "id": "source:us-nj:dpw-nj-2026",
   "kind": "agency_page",
   "name": "Drug Policy Watch: New Jersey 2026 brief (no hospitals or board announced as of Nov 20, 2026)",
@@ -23,14 +45,15 @@
  },
  {
   "id": "source:us-nj:nj-adc-fees",
-  "kind": "fee_schedule",
-  "name": "N.J.A.C. 13:34C-1.11, Fees (alcohol and drug counselors)",
+  "kind": "regulation",
+  "name": "N.J.A.C. 13:34C, Alcohol and Drug Counselor Committee rules (fee schedule at 13:34C-1.11)",
   "place": "place:us-nj",
-  "publisher": "New Jersey Alcohol and Drug Counselor Committee (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "New Jersey Division of Consumer Affairs, Alcohol and Drug Counselor Committee",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/new-jersey/title-13/chapter-34c/subchapter-1/section-13-34c-1-11"
+  "url": "https://www.njconsumeraffairs.gov/regulations/chapter-34c-alcohol-and-drug-counselors.pdf",
+  "version": "Chapter 34C, last revision 02/22/2022"
  },
  {
   "id": "source:us-nj:nj-apn-page",

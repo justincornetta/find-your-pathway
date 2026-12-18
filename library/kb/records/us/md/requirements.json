@@ -61,7 +61,27 @@
    }
   ],
   "summary": "From a regionally accredited school.",
-  "type": "requirement"
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 2,
+    "note": "About two years full-time for a 60-credit master's, longer part-time.",
+    "sources": [
+     {
+      "source": "source:us:cacrep-2024-standards"
+     },
+     {
+      "source": "source:us:bu-mhcbm-2025"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

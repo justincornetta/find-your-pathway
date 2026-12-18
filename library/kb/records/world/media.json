@@ -101,6 +101,9 @@
    }
   ],
   "summary": "Usually a bachelor's in journalism, communications, English or a related field; science reporting often adds a science background.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -649,7 +652,7 @@
   "type": "role"
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "id": "route:world:designer-typical",
   "kind": "typical",
   "name": "Typical road to graphic design",
@@ -663,6 +666,10 @@
   "steps": [
    {
     "order": 1,
+    "requirement": "requirement:world:graphic-design-bachelors"
+   },
+   {
+    "order": 2,
     "requirement": "requirement:world:portfolio"
    }
   ],
@@ -693,7 +700,7 @@
   "type": "route"
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "credential": "credential:world:cmp",
   "fees": [
    "fee:world:cmp-application",
@@ -712,18 +719,22 @@
   "steps": [
    {
     "order": 1,
+    "requirement": "requirement:world:bachelors-any"
+   },
+   {
+    "order": 2,
     "requirement": "requirement:world:event-experience"
    },
    {
     "optional": true,
-    "order": 2,
+    "order": 3,
     "requirement": "requirement:world:cmp-exam"
    }
   ],
   "type": "route"
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "id": "route:world:filmmaker-typical",
   "kind": "typical",
   "name": "Typical road to documentary filmmaking",
@@ -737,11 +748,15 @@
   "steps": [
    {
     "order": 1,
+    "requirement": "requirement:world:bachelors-any"
+   },
+   {
+    "order": 2,
     "requirement": "requirement:world:production-experience"
    },
    {
     "optional": true,
-    "order": 2,
+    "order": 3,
     "requirement": "requirement:world:access-benefit-sharing"
    }
   ],
@@ -820,7 +835,7 @@
   "type": "route"
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "id": "route:world:scicomm-typical",
   "kind": "typical",
   "name": "Typical road to science communication",
@@ -838,7 +853,6 @@
     "requirement": "requirement:world:science-bachelors"
    },
    {
-    "optional": true,
     "order": 1,
     "requirement": "requirement:world:communications-degree"
    },
@@ -850,7 +864,7 @@
   "type": "route"
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "id": "route:world:social-media-typical",
   "kind": "typical",
   "name": "Typical road to social media and community management",
@@ -863,7 +877,6 @@
   ],
   "steps": [
    {
-    "optional": true,
     "order": 1,
     "requirement": "requirement:world:communications-degree"
    },
@@ -900,7 +913,7 @@
   "type": "route"
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "id": "route:world:writer-typical",
   "kind": "typical",
   "name": "Typical road to writing",
@@ -917,7 +930,6 @@
     "requirement": "requirement:world:portfolio"
    },
    {
-    "optional": true,
     "order": 2,
     "requirement": "requirement:world:communications-degree"
    }

@@ -50,6 +50,7 @@ REF_TARGETS = {
     ("route", "role"): {"role"},
     ("role", "credentials"): {"credential"},
     ("role", "related"): {"role"},
+    ("role", "licenseVia"): {"role"},
     ("role", "distinctions.role"): {"role"},
     ("route", "from"): {"credential"},
     ("route", "steps.requirement"): {"requirement"},
@@ -71,7 +72,7 @@ REF_TARGETS = {
 
 # Text a member reads. Every acronym in these fields must be explained somewhere:
 # a term record, a credential's abbrev, or spelled out in a name as "Full Name (ACR)".
-MEMBER_TEXT = ("name", "does", "deliverable", "hosts", "supervisor", "summary", "scope", "role", "notes", "definition", "difference", "conditions", "stands", "citation")
+MEMBER_TEXT = ("name", "basis", "does", "deliverable", "hosts", "supervisor", "summary", "scope", "role", "notes", "definition", "difference", "conditions", "stands", "citation")
 ACRONYM = re.compile(r"(?<![A-Za-z0-9&-])([A-Z][A-Z0-9&]{1,9})(?:s)?(?![A-Za-z0-9&])")
 ROMAN = {"II", "III", "IV", "VI", "VII", "VIII", "IX", "XI", "XII"}
 

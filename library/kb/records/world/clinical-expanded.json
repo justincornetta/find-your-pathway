@@ -44,6 +44,9 @@
    }
   ],
   "summary": "A master's in art therapy from an accredited program, with supervised practicum and internship hours.",
+  "tuitionLevel": [
+   "graduate"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -96,6 +99,9 @@
    }
   ],
   "summary": "A qualifying master's degree (often a Master of Divinity or a master's in spiritual care); degrees and coursework together must total at least 72 semester credits for board certification.",
+  "tuitionLevel": [
+   "graduate"
+  ],
   "type": "requirement"
  },
  {
@@ -147,6 +153,9 @@
    }
   ],
   "summary": "A master's from an approved dance/movement therapy program, or a related master's plus alternate-route coursework and internship.",
+  "tuitionLevel": [
+   "graduate"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -196,6 +205,9 @@
    }
   ],
   "summary": "A master's or PhD in drama therapy from an approved program, or a related degree plus alternative-track education.",
+  "tuitionLevel": [
+   "graduate"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -259,7 +271,60 @@
    }
   ],
   "summary": "A bachelor's (or equivalency) in music therapy from an approved program, including a supervised clinical internship.",
-  "type": "requirement"
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "The usual length of a bachelor's degree in England, Wales and Northern Ireland, full-time.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -274,6 +339,9 @@
    }
   ],
   "summary": "A master's or doctorate in occupational therapy from an accredited program, with supervised fieldwork.",
+  "tuitionLevel": [
+   "graduate"
+  ],
   "type": "requirement"
  },
  {

@@ -154,7 +154,7 @@
   "type": "route"
  },
  {
-  "checked": "2026-12-07",
+  "checked": "2026-12-18",
   "credential": "credential:au:pharmacist",
   "fees": [
    "fee:au:ph-app",
@@ -168,12 +168,23 @@
   "sources": [
    {
     "source": "source:au:pharm-fees"
+   },
+   {
+    "source": "source:au:pharm-provisional-general"
    }
   ],
   "steps": [
    {
     "order": 1,
     "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:au:pharmacy-internship"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:au:pharmacy-exams"
    }
   ],
   "type": "route"

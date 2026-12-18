@@ -494,7 +494,7 @@
   "type": "route"
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "id": "route:world:fundraiser-typical",
   "kind": "typical",
   "name": "Typical road to fundraising",
@@ -508,13 +508,17 @@
   "steps": [
    {
     "order": 1,
+    "requirement": "requirement:world:bachelors-any"
+   },
+   {
+    "order": 2,
     "requirement": "requirement:world:fundraising-experience"
    }
   ],
   "type": "route"
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "id": "route:world:network-coordinator-typical",
   "kind": "typical",
   "name": "Typical road to network coordination",
@@ -528,18 +532,22 @@
   "steps": [
    {
     "order": 1,
+    "requirement": "requirement:world:bachelors-any"
+   },
+   {
+    "order": 2,
     "requirement": "requirement:world:organizing-experience"
    },
    {
     "optional": true,
-    "order": 2,
+    "order": 3,
     "requirement": "requirement:world:nonprofit-leadership"
    }
   ],
   "type": "route"
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "id": "route:world:nonprofit-director-typical",
   "kind": "typical",
   "name": "Typical road to nonprofit leadership",
@@ -552,17 +560,21 @@
   ],
   "steps": [
    {
-    "optional": true,
     "order": 1,
+    "requirement": "requirement:world:bachelors-any"
+   },
+   {
+    "optional": true,
+    "order": 2,
     "requirement": "requirement:world:organizing-experience"
    },
    {
-    "order": 2,
+    "order": 3,
     "requirement": "requirement:world:nonprofit-leadership"
    },
    {
     "optional": true,
-    "order": 3,
+    "order": 4,
     "requirement": "requirement:world:fundraising-experience"
    }
   ],
@@ -623,7 +635,7 @@
   "type": "route"
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "id": "route:world:program-officer-typical",
   "kind": "typical",
   "name": "Typical road to grantmaking",
@@ -636,12 +648,16 @@
   ],
   "steps": [
    {
-    "optional": true,
     "order": 1,
+    "requirement": "requirement:world:bachelors-any"
+   },
+   {
+    "optional": true,
+    "order": 2,
     "requirement": "requirement:world:graduate-research-degree"
    },
    {
-    "order": 2,
+    "order": 3,
     "requirement": "requirement:world:nonprofit-leadership"
    }
   ],

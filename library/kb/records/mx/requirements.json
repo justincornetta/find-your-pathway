@@ -39,7 +39,24 @@
    }
   ],
   "summary": "The university sends the electronic title to the DGP.",
-  "type": "requirement"
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:mx:sep-glosario-superior"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-07",
@@ -53,6 +70,23 @@
    }
   ],
   "summary": "",
-  "type": "requirement"
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:mx:sep-glosario-superior"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  }
 ]

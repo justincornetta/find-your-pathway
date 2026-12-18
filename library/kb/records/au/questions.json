@@ -86,6 +86,23 @@
  },
  {
   "about": [
+   "credential:au:pharmacist"
+  ],
+  "askOf": "issuer:au:ahpra",
+  "checked": "2026-12-18",
+  "id": "question:au:pharmacy-written-exam-fee",
+  "name": "What does the Australian Pharmacy Council charge for the intern written exam?",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:pharm-provisional-general"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
    "issuer:au:ahpra"
   ],
   "checked": "2026-12-07",

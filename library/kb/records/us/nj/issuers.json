@@ -33,6 +33,20 @@
   "url": "https://certbd.org"
  },
  {
+  "checked": "2026-12-18",
+  "id": "issuer:us-nj:certification-board",
+  "kind": "certifying_body",
+  "name": "Addiction Professionals Certification Board of New Jersey (Certification Board)",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:certbd-oral"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://certbd.org/test-overview/"
+ },
+ {
   "checked": "2026-12-04",
   "id": "issuer:us-nj:medical-board",
   "kind": "board",

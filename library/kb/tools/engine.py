@@ -16,6 +16,7 @@ import datetime as dt
 import glob
 import json
 import os
+import math
 import re
 import sys
 
@@ -53,6 +54,10 @@ OPP_STEP_KINDS = {
     "funder": {"fellowship", "research_experience"},
 }
 REPLACED_KINDS = {"supervised_hours", "experience_hours", "practicum", "supervision"}
+LEVEL_RANK = {"secondary": 0, "associate": 1, "bachelors": 2, "graduate": 3, "professional": 4}
+# A place's exam replaces general exams only when it is itself a licensing exam (not a jurisprudence,
+# law-and-ethics or oral test alone).
+LICENSING_EXAM = re.compile(r"national|clinical|ic&rc|\bnce\b|ncmhce|eppp|aswb|naplex|written|licens|certification exam|state (psychotherapy |licensing )?exam|naadac|\bcap exam|addictions therapist exam", re.I)
 SHOW_FIRST = 5
 OTHER_ROUTES = 2
 
@@ -223,8 +228,20 @@ def breakdown(kb, role, place, degrees=(), holds=(), today=None):
         if deeper:
             dmax = max(depth(ch, r["place"]) for r in deeper)
             local = sorted([r for r in deeper if depth(ch, r["place"]) == dmax], key=lambda r: r["id"])
+        elif R.get("licenseVia"):
+            # No license route of its own here: the role builds on another role's license, so that
+            # role's local license routes stand in (in the order the role lists them; the rest are
+            # shown under "Other ways in").
+            via = R["licenseVia"]
+            vr = [r for r in recs.values() if r.get("type") == "route" and r.get("role") in via
+                  and r.get("kind") == "original" and r.get("place") in ch and depth(ch, r["place"]) > depth(ch, base["place"])
+                  and not (set(r.get("from") or []) - holds)]
+            if vr:
+                dmax = max(depth(ch, r["place"]) for r in vr)
+                local = sorted([r for r in vr if depth(ch, r["place"]) == dmax], key=lambda r: (via.index(r["role"]), r["id"]))
     main_routes = [base] if base else []
     steps = []
+    dropped_refs = set()
     if base:
         steps = [dict(s, route=base["id"]) for s in base["steps"]]
         if local:
@@ -235,8 +252,30 @@ def breakdown(kb, role, place, degrees=(), holds=(), today=None):
             have = {s["requirement"] for s in steps}
             # The place's own hours or practice requirement replaces the general one.
             loc_kinds = {recs.get(s["requirement"], {}).get("kind") for s in loc["steps"]} & REPLACED_KINDS
-            steps = [s for s in steps if not (recs.get(s["requirement"], {}).get("kind") in loc_kinds
-                     and s["requirement"] not in {x["requirement"] for x in loc["steps"]})]
+            loc_reqs = {x["requirement"] for x in loc["steps"]}
+            # The place's own degree replaces general degree steps at its level or above; its own
+            # licensing exam replaces general exams (a jurisprudence or ethics test alone does not).
+            # (Only degree steps with a recorded level take part.)
+            loc_deg = [recs[x["requirement"]] for x in loc["steps"] if recs.get(x["requirement"], {}).get("kind") == "degree"
+                       and recs[x["requirement"]].get("tuitionLevel")]
+            loc_min = min((min(LEVEL_RANK[l] for l in q["tuitionLevel"]) for q in loc_deg), default=None)
+            loc_exam = any(recs.get(x["requirement"], {}).get("kind") == "exam"
+                           and LICENSING_EXAM.search(recs[x["requirement"]].get("name", "")) for x in loc["steps"])
+
+            def replaced(s):
+                q = recs.get(s["requirement"], {})
+                k = q.get("kind")
+                if s["requirement"] in loc_reqs:
+                    return False
+                if k in loc_kinds:
+                    return True
+                if k == "degree" and loc_min is not None and q.get("tuitionLevel"):
+                    return max(LEVEL_RANK[l] for l in q["tuitionLevel"]) >= loc_min
+                return k == "exam" and loc_exam
+            for s in steps:
+                if replaced(s):
+                    dropped_refs.update(recs.get(s["requirement"], {}).get("refs") or [])
+            steps = [s for s in steps if not replaced(s)]
             add = [dict(s, route=loc["id"]) for s in loc["steps"] if s["requirement"] not in have]
             if lic:
                 at = lic[0]["order"]
@@ -292,8 +331,9 @@ def breakdown(kb, role, place, degrees=(), holds=(), today=None):
                for r in cands if r.get("kind") in WAIVER_KINDS]
 
     # Fees and time.
-    fees = _fees(recs, kb, today, main_routes, out_steps, holds, ch)
+    fees = _fees(recs, kb, today, main_routes, out_steps, holds | dropped_refs, ch)
     time = _total_time(out_steps)
+    school = _school(recs, kb, today, out_steps, ch)
 
     # Opportunities.
     opps = _opportunities(recs, kb, today, R, ch, out_steps)
@@ -347,7 +387,7 @@ def breakdown(kb, role, place, degrees=(), holds=(), today=None):
         "routes": [line(recs, kb, today, r, kind=r.get("kind"), credential=r.get("credential")) for r in main_routes],
         "alreadyHeld": already,
         "steps": out_steps,
-        "totals": {"time": time, "fees": fees},
+        "totals": {"time": time, "fees": fees, "school": school},
         "waivers": waivers,
         "otherRoutes": other_lines,
         "hiddenRoutes": hidden,
@@ -580,6 +620,60 @@ def _fees(recs, kb, today, main_routes, steps, holds, ch):
             "unpublished": unpublished}
 
 
+def _r100(x):
+    """Round to the nearest 100, halves up (the same in the JavaScript engine)."""
+    return math.floor(x / 100 + 0.5) * 100
+
+
+def _school(recs, kb, today, steps, ch):
+    """Typical tuition for the open degree steps: a sourced yearly range for the step's level in the
+    deepest place that has one, times the step's typical length when it has one. Never part of the
+    'at least' fee total: these are averages, not fees a member is sure to pay."""
+    tuition = {}
+    for t in recs.values():
+        if t.get("type") == "tuition":
+            tuition.setdefault(t["level"], []).append(t)
+    items, missing, by_order = [], [], {}
+    for s in steps:
+        q = recs[s["record"]]
+        if s["status"] == "done" or s["optional"] or q.get("kind") != "degree":
+            continue
+        levels = [l for l in (q.get("tuitionLevel") or []) if l != "secondary"]
+        if q.get("tuitionLevel") == ["secondary"]:
+            continue
+        found = []
+        for lv in levels:
+            best, best_d = None, -1
+            for t in tuition.get(lv, []):
+                if t["place"] in ch:
+                    d = len(ch) - ch.index(t["place"])
+                    if d > best_d:
+                        best, best_d = t, d
+            found.append(best)
+        if not levels or not all(found) or len({t["currency"] for t in found}) != 1:
+            missing.append(line(recs, kb, today, q, levels=levels))
+            continue
+        cur = found[0]["currency"]
+        low_y, high_y = min(t["low"] for t in found), max(t["high"] for t in found)
+        tm = s["time"]
+        if "low" in tm:
+            low, high = _r100(low_y * tm["low"] / 12), _r100(high_y * tm["high"] / 12)
+            key = (s["order"], cur)
+            lo, hi = by_order.get(key, (0, 0))
+            by_order[key] = (max(lo, low), max(hi, high))
+        else:
+            low = high = None
+        items.append(line(recs, kb, today, q, levels=levels, currency=cur, perYear={"low": low_y, "high": high_y},
+                          months=({"low": tm["low"], "high": tm["high"]} if "low" in tm else None), low=low, high=high,
+                          tuition=[line(recs, kb, today, t, level=t["level"], basis=t["basis"], year=t["year"]) for t in found]))
+    totals = {}
+    for (_, cur), (lo, hi) in sorted(by_order.items(), key=lambda kv: (kv[0][0], kv[0][1])):
+        t = totals.setdefault(cur, [0, 0])
+        t[0] += lo
+        t[1] += hi
+    return {"items": items, "missing": missing, "about": {c: {"low": v[0], "high": v[1]} for c, v in sorted(totals.items())}}
+
+
 _PT_INDEX = {}
 
 
@@ -705,7 +799,8 @@ def to_markdown(b):
     o = b["opportunities"]
     if o["show"]:
         for x in o["show"]:
-            L.append(f"- **{x['name']}** ({x['kind'].replace('_', ' ')}). {x['does'] or ''} Fits: {', '.join(x['fits'][:4])}. {ref(x)}")
+            away = ' Based elsewhere; takes people from here.' if x.get('fromElsewhere') else ''
+            L.append(f"- **{x['name']}** ({x['kind'].replace('_', ' ')}). {x['does'] or ''}{away} Fits: {', '.join(x['fits'][:4])}. {ref(x)}")
         if o["more"]:
             L.append(f"- Show more: {len(o['more'])} more")
     for n in b["notes"]:
@@ -724,7 +819,7 @@ def to_markdown(b):
         L.append("You already hold what this route earns.")
     for x in b["routes"]:
         L.append(f"Route: {x['name']} ({x['kind']}) {ref(x)}")
-    names = {x["record"]: x["name"] for x in b["opportunities"]["all"]}
+    names = {x["record"]: x["name"] + (" (based elsewhere)" if x.get("fromElsewhere") else "") for x in b["opportunities"]["all"]}
     for s in b["steps"]:
         mark = {"done": "Done", "check": "Check", "open": ""}[s["status"]]
         t = s["time"]
@@ -779,6 +874,19 @@ def to_markdown(b):
             L.append(f"        - You may qualify for a waiver if: {w}")
     for x in f["ongoing"]:
         L.append(f"- Ongoing: {x['name']}: {money(x['currency'], x['low'], x['high'])} per {x['per'] or 'period'} {ref(x)}")
+    sc = b["totals"]["school"]
+    if sc["about"]:
+        L.append(f"- School, typical tuition: {' and '.join(money(c, v['low'], v['high']) for c, v in sc['about'].items())}. "
+                 "Averages from official statistics, not a quote; scholarships, aid and living costs are not included.")
+    elif sc["items"] or sc["missing"]:
+        L.append("- School, typical tuition: not enough recorded to total.")
+    for x in sc["items"]:
+        per = money(x["currency"], x["perYear"]["low"], x["perYear"]["high"]) + " a year"
+        tot = f"about {money(x['currency'], x['low'], x['high'])} over the typical length ({per})" if x["low"] is not None \
+            else f"{per}; no typical length recorded"
+        L.append(f"    - {x['name']}: {tot}. {x['tuition'][0]['basis']} {ref(x['tuition'][0])}")
+    for x in sc["missing"]:
+        L.append(f"    - {x['name']}: tuition not recorded yet for this place or level. {ref(x)}")
     for q in f["unpublished"]:
         L.append(f"- Not published: {q['name']} Ask: {q.get('askOfName') or q['askOf']}. {ref(q)}")
 

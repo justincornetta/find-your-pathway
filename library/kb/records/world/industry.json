@@ -149,6 +149,9 @@
    }
   ],
   "summary": "Most medical science liaisons hold a PharmD, PhD, MD or other doctorate.",
+  "tuitionLevel": [
+   "graduate"
+  ],
   "type": "requirement"
  },
  {
@@ -180,6 +183,9 @@
    }
   ],
   "summary": "A bachelor's for most entry roles; an MBA or master's for many investment and leadership roles.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -275,6 +281,9 @@
    }
   ],
   "summary": "Usually a bachelor's in computer science, data science or a related field, though bootcamps and portfolios also open doors.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -790,7 +799,7 @@
   "type": "route"
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "id": "route:world:data-science-typical",
   "kind": "typical",
   "name": "Typical road to data science",
@@ -808,7 +817,6 @@
     "requirement": "requirement:world:computing-degree"
    },
    {
-    "optional": true,
     "order": 1,
     "requirement": "requirement:world:stats-degree"
    }
@@ -816,7 +824,7 @@
   "type": "route"
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "id": "route:world:founder-typical",
   "kind": "typical",
   "name": "Typical road to founding or leading",
@@ -828,6 +836,10 @@
    }
   ],
   "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:bachelors-any"
+   },
    {
     "optional": true,
     "order": 1,
@@ -1013,7 +1025,7 @@
   "type": "route"
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "id": "route:world:sales-typical",
   "kind": "typical",
   "name": "Typical road to pharmaceutical sales",
@@ -1026,7 +1038,6 @@
   ],
   "steps": [
    {
-    "optional": true,
     "order": 1,
     "requirement": "requirement:world:science-bachelors"
    },

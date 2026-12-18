@@ -154,6 +154,28 @@
   "url": "https://www.pharmacyboard.gov.au/Registration/Fees"
  },
  {
+  "id": "source:au:pharm-provisional-general",
+  "kind": "agency_page",
+  "name": "Pharmacy Board of Australia: provisional to general registration for pharmacy interns",
+  "place": "place:au",
+  "publisher": "Pharmacy Board of Australia",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.pharmacyboard.gov.au/Registration/Provisional-to-General-Registration"
+ },
+ {
+  "id": "source:au:pharm-supervised-practice",
+  "kind": "standard_doc",
+  "name": "Pharmacy Board of Australia: registration standard, supervised practice arrangements (1,824 hours and an accredited intern training program)",
+  "place": "place:au",
+  "publisher": "Pharmacy Board of Australia",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.pharmacyboard.gov.au/registration-standards.aspx"
+ },
+ {
   "id": "source:au:sa-swrb-cancel",
   "kind": "agency_page",
   "name": "SA Department for Child Protection: government will not commence social worker registration (June 19, 2026)",

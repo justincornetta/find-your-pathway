@@ -646,7 +646,7 @@
   "type": "route"
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "id": "route:world:hr-manager-typical",
   "kind": "typical",
   "name": "Typical road to harm reduction program management",
@@ -663,14 +663,18 @@
     "requirement": "requirement:world:harm-reduction-training"
    },
    {
-    "optional": true,
     "order": 2,
-    "requirement": "requirement:world:public-health-graduate"
+    "requirement": "requirement:world:bachelors-any"
    },
    {
     "optional": true,
-    "order": 2,
+    "order": 3,
     "requirement": "requirement:world:msw"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:public-health-graduate"
    }
   ],
   "type": "route"

@@ -1,0 +1,81 @@
+[
+ {
+  "id": "source:us:nces-digest-330-10",
+  "kind": "dataset",
+  "name": "NCES Digest of Education Statistics 2024, table 330.10: average undergraduate tuition and fees, by level and control of institution, through 2023-24",
+  "place": "place:us",
+  "publisher": "National Center for Education Statistics",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nces.ed.gov/programs/digest/d24/tables/dt24_330.10.asp"
+ },
+ {
+  "id": "source:us:nces-digest-330-50",
+  "kind": "dataset",
+  "name": "NCES Digest of Education Statistics 2022, table 330.50: average graduate tuition and required fees, by control of institution, through 2021-22",
+  "place": "place:us",
+  "publisher": "National Center for Education Statistics",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_330.50.asp"
+ },
+ {
+  "basis": "Average yearly tuition and required fees at 2-year colleges: public (in-district) to private nonprofit.",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "high": 20772,
+  "id": "tuition:us:associate",
+  "level": "associate",
+  "low": 3670,
+  "name": "Associate degree tuition, United States",
+  "per": "year",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nces-digest-330-10"
+   }
+  ],
+  "type": "tuition",
+  "year": "2023-24"
+ },
+ {
+  "basis": "Average yearly tuition and required fees at 4-year colleges: public (in-state) to private nonprofit.",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "high": 39408,
+  "id": "tuition:us:bachelors",
+  "level": "bachelors",
+  "low": 9872,
+  "name": "Bachelor's degree tuition, United States",
+  "per": "year",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nces-digest-330-10"
+   }
+  ],
+  "type": "tuition",
+  "year": "2023-24"
+ },
+ {
+  "basis": "Average yearly graduate tuition and required fees: public (in-state) to private nonprofit. Excludes professional doctorates such as medicine and law.",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "high": 29931,
+  "id": "tuition:us:graduate",
+  "level": "graduate",
+  "low": 12596,
+  "name": "Graduate degree tuition, United States",
+  "per": "year",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nces-digest-330-50"
+   }
+  ],
+  "type": "tuition",
+  "year": "2021-22"
+ }
+]

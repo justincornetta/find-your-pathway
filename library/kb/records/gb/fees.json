@@ -38,6 +38,24 @@
   "type": "fee"
  },
  {
+  "amount": 516,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "GBP",
+  "for": "credential:gb:doctor",
+  "id": "fee:gb:md-cct",
+  "name": "Specialist register entry with a Certificate of Completion of Training (from April 2026)",
+  "per": "once",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:gmc-doctors"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
   "amount": 481,
   "audience": "everyone",
   "checked": "2026-12-07",

@@ -31,6 +31,8 @@ const PathEngine = (() => {
     funder: ["fellowship", "research_experience"],
   };
   const REPLACED_KINDS = new Set(["supervised_hours", "experience_hours", "practicum", "supervision"]);
+  const LEVEL_RANK = { secondary: 0, associate: 1, bachelors: 2, graduate: 3, professional: 4 };
+  const LICENSING_EXAM = /national|clinical|ic&rc|\bnce\b|ncmhce|eppp|aswb|naplex|written|licens|certification exam|state (psychotherapy |licensing )?exam|naadac|\bcap exam|addictions therapist exam/i;
   const SHOW_FIRST = 5, OTHER_ROUTES = 2;
   const WORK_YEAR_HOURS = 2087, WORK_YEAR_SOURCE = "source:world:opm-2087-hours";
   const UNBUILT_NAMES = { "ca-sk": "Saskatchewan", "ca-nl": "Newfoundland and Labrador", "ca-nt": "Northwest Territories", "ca-nu": "Nunavut", "ca-yt": "Yukon" };
@@ -192,6 +194,47 @@ const PathEngine = (() => {
     low = pyRound(low, 1); high = pyRound(high, 1);
     return { lowMonths: low, highMonths: high, text: high ? about(low, high) : null, notCounted, excludes: "done and optional steps" };
   }
+  const r100 = x => Math.floor(x / 100 + 0.5) * 100;
+  // Typical tuition for the open degree steps (see _school in engine.py). Never part of the "at least" fees.
+  function school(recs, kb, today, steps, ch) {
+    const tuition = {};
+    for (const t of Object.values(recs)) if (t.type === "tuition") (tuition[t.level] || (tuition[t.level] = [])).push(t);
+    const items = [], missing = [], byOrder = new Map();
+    for (const s of steps) {
+      const q = recs[s.record];
+      if (s.status === "done" || s.optional || q.kind !== "degree") continue;
+      const tl = q.tuitionLevel || [];
+      if (tl.length === 1 && tl[0] === "secondary") continue;
+      const levels = tl.filter(l => l !== "secondary");
+      const found = levels.map(lv => {
+        let best = null, bestD = -1;
+        for (const t of tuition[lv] || []) if (ch.includes(t.place)) { const d = ch.length - ch.indexOf(t.place); if (d > bestD) { best = t; bestD = d; } }
+        return best;
+      });
+      if (!levels.length || !found.every(Boolean) || new Set(found.map(t => t.currency)).size !== 1) {
+        missing.push(line(recs, kb, today, q, { levels })); continue;
+      }
+      const cur = found[0].currency;
+      const lowY = Math.min(...found.map(t => t.low)), highY = Math.max(...found.map(t => t.high));
+      const tm = s.time; let low = null, high = null;
+      if ("low" in tm) {
+        low = r100(lowY * tm.low / 12); high = r100(highY * tm.high / 12);
+        const k = s.order + "\u0000" + cur; const [lo, hi] = (byOrder.get(k) || { v: [0, 0] }).v;
+        byOrder.set(k, { order: s.order, cur, v: [Math.max(lo, low), Math.max(hi, high)] });
+      }
+      items.push(line(recs, kb, today, q, {
+        levels, currency: cur, perYear: { low: lowY, high: highY },
+        months: "low" in tm ? { low: tm.low, high: tm.high } : null, low, high,
+        tuition: found.map(t => line(recs, kb, today, t, { level: t.level, basis: t.basis, year: t.year })),
+      }));
+    }
+    const totals = {};
+    for (const g of [...byOrder.values()].sort((a, b) => a.order - b.order || (a.cur < b.cur ? -1 : a.cur > b.cur ? 1 : 0))) {
+      const t = totals[g.cur] || (totals[g.cur] = [0, 0]); t[0] += g.v[0]; t[1] += g.v[1];
+    }
+    const about = {}; for (const c of Object.keys(totals).sort()) about[c] = { low: totals[c][0], high: totals[c][1] };
+    return { items, missing, about };
+  }
   function fees(recs, kb, today, mainRoutes, steps, holds) {
     const openExam = new Set(), doneExam = new Set();
     for (const s of steps) {
@@ -325,10 +368,20 @@ const PathEngine = (() => {
       if (deeper.length) {
         const dmax = Math.max(...deeper.map(r => depth(ch, r.place)));
         local = deeper.filter(r => depth(ch, r.place) === dmax).sort((a, b) => cmp(a.id, b.id));
+      } else if ((R.licenseVia || []).length) {
+        // Builds on another role's license: that role's local license routes stand in (see engine.py).
+        const via = R.licenseVia;
+        const vr = Object.values(recs).filter(r => r.type === "route" && via.includes(r.role) && r.kind === "original"
+          && ch.includes(r.place) && depth(ch, r.place) > depth(ch, base.place) && !(r.from || []).some(x => !holds.has(x)));
+        if (vr.length) {
+          const dmax = Math.max(...vr.map(r => depth(ch, r.place)));
+          local = vr.filter(r => depth(ch, r.place) === dmax).sort((a, b) => (via.indexOf(a.role) - via.indexOf(b.role)) || cmp(a.id, b.id));
+        }
       }
     }
     const mainRoutes = base ? [base] : [];
     let steps = [];
+    const droppedRefs = new Set();
     if (base) {
       steps = base.steps.map(s => Object.assign({}, s, { route: base.id }));
       if (local.length) {
@@ -338,7 +391,21 @@ const PathEngine = (() => {
         const have = new Set(steps.map(s => s.requirement));
         const locReqs = new Set(loc.steps.map(x => x.requirement));
         const locKinds = new Set(loc.steps.map(s => kindOf(s.requirement)).filter(k => REPLACED_KINDS.has(k)));
-        steps = steps.filter(s => !(locKinds.has(kindOf(s.requirement)) && !locReqs.has(s.requirement)));
+        // The place's own degree replaces general degree steps at its level or above; its own licensing
+        // exam replaces general exams (a jurisprudence or ethics test alone does not). See engine.py.
+        const lvl = q => q.tuitionLevel.map(l => LEVEL_RANK[l]);
+        const locDeg = loc.steps.map(s => recs[s.requirement] || {}).filter(q => q.kind === "degree" && (q.tuitionLevel || []).length);
+        const locMin = locDeg.length ? Math.min(...locDeg.map(q => Math.min(...lvl(q)))) : null;
+        const locExam = loc.steps.some(s => kindOf(s.requirement) === "exam" && LICENSING_EXAM.test(recs[s.requirement].name || ""));
+        const replaced = s => {
+          const q = recs[s.requirement] || {}, k = q.kind;
+          if (locReqs.has(s.requirement)) return false;
+          if (locKinds.has(k)) return true;
+          if (k === "degree" && locMin !== null && (q.tuitionLevel || []).length) return Math.max(...lvl(q)) >= locMin;
+          return k === "exam" && locExam;
+        };
+        for (const s of steps) if (replaced(s)) ((recs[s.requirement] || {}).refs || []).forEach(x => droppedRefs.add(x));
+        steps = steps.filter(s => !replaced(s));
         const add = loc.steps.filter(s => !have.has(s.requirement)).map(s => Object.assign({}, s, { route: loc.id }));
         if (lic.length && steps.includes(lic[0])) {
           const at = lic[0].order;
@@ -389,8 +456,9 @@ const PathEngine = (() => {
         st.changes.push(line(recs, kb, today, rule, { status: rule.status ?? null, effective: rule.effective ?? null }));
     }
     const waivers = cands.filter(r => WAIVER_KINDS.has(r.kind)).map(r => line(recs, kb, today, r, { kind: r.kind ?? null, summary: r.summary ?? null }));
-    const feeOut = fees(recs, kb, today, mainRoutes, outSteps, holds);
+    const feeOut = fees(recs, kb, today, mainRoutes, outSteps, new Set([...holds, ...droppedRefs]));
     const timeOut = totalTime(outSteps);
+    const schoolOut = school(recs, kb, today, outSteps, ch);
     const opps = opportunities(recs, kb, today, R, ch, outSteps);
     const researched = new Set((kb.oppsChecked || {}).places || []);
     const localPlaces = ch.filter(p => p !== "place:world" && p !== "place:eu");
@@ -428,7 +496,7 @@ const PathEngine = (() => {
       place: line(recs, kb, today, recs[placeId]),
       chain: ch, opportunities: opps, law,
       routes: mainRoutes.map(r => line(recs, kb, today, r, { kind: r.kind ?? null, credential: r.credential ?? null })),
-      alreadyHeld: already, steps: outSteps, totals: { time: timeOut, fees: feeOut }, waivers, otherRoutes: otherLines,
+      alreadyHeld: already, steps: outSteps, totals: { time: timeOut, fees: feeOut, school: schoolOut }, waivers, otherRoutes: otherLines,
       hiddenRoutes: hidden, notes, projectTypes: projectTypeLines, dataAsOf: kb.dataAsOf, timeSources,
     };
   }

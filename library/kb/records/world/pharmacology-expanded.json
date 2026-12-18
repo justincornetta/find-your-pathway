@@ -95,7 +95,7 @@
   "alsoIn": [
    "clinical"
   ],
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "distinctions": [
    {
     "difference": "Compounding pharmacists are licensed pharmacists who prepare custom medicines; sterile compounding has its own board certification (BCSCP).",
@@ -105,6 +105,9 @@
   "field": "pharmacology",
   "id": "role:world:compounding-pharmacist",
   "libraryOutcome": "drugdev",
+  "licenseVia": [
+   "role:world:pharmacist"
+  ],
   "licensed": true,
   "name": "Compounding pharmacist",
   "place": "place:world",
@@ -366,7 +369,7 @@
   "type": "route"
  },
  {
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "id": "route:world:forensic-chemist-typical",
   "kind": "typical",
   "name": "Typical road to forensic chemistry",
@@ -386,6 +389,10 @@
     "optional": true,
     "order": 2,
     "requirement": "requirement:world:lab-degree"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:forensic-lab-training"
    }
   ],
   "type": "route"

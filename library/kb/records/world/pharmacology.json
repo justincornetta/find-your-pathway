@@ -95,6 +95,9 @@
    }
   ],
   "summary": "At least a bachelor's in chemistry or a related field; many research and development jobs need a master's or PhD.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -222,6 +225,9 @@
    }
   ],
   "summary": "Most pharmacologists hold a PhD in pharmacology, biology or a related life science; some also hold a medical degree.",
+  "tuitionLevel": [
+   "graduate"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -316,6 +322,9 @@
    }
   ],
   "summary": "A professional pharmacy degree (a Doctor of Pharmacy in the US; a master's-level pharmacy degree in many other countries).",
+  "tuitionLevel": [
+   "professional"
+  ],
   "type": "requirement",
   "typicalTime": [
    {
@@ -809,7 +818,7 @@
   "alsoIn": [
    "clinical"
   ],
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "distinctions": [
    {
     "difference": "Psychiatric pharmacists are licensed pharmacists who add psychiatric practice experience and the BCPP board certification.",
@@ -819,6 +828,9 @@
   "field": "pharmacology",
   "id": "role:world:psychiatric-pharmacist",
   "libraryOutcome": "drugdev",
+  "licenseVia": [
+   "role:world:pharmacist"
+  ],
   "licensed": true,
   "name": "Psychiatric pharmacist",
   "place": "place:world",

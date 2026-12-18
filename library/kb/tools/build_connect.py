@@ -7,10 +7,13 @@ Steps (each is a script in tools/connect/ or explorer/src/ and can run on its ow
   1. project_types   kinds of hands-on experience, worked back from every route's experience requirements
   2. organizations   organizations added for IPN Connect, with offers and serves; offers on existing ones
   3. tag_offers      research centers, clinics and drug developers get the experience their work supplies
-  4. validate        validate_kb.py --write-format puts every record file in house format
-  5. feed            explorer/data/listings-source.json -> explorer/listings.json
-  6. wanted          projects wanted for every country -> explorer/wanted.json and PROJECTS-WANTED.md
-  7. explorer        engine.json, kb.json organizations and counts, index.html
+  4. tuition         typical yearly tuition by level and place; each degree step gets its level
+     lengths         sourced typical lengths for degree steps that have none, by level and system
+  5. validate        validate_kb.py --write-format puts every record file in house format
+  6. feed            explorer/data/listings-source.json -> explorer/listings.json
+  7. wanted          projects wanted for every country -> explorer/wanted.json and PROJECTS-WANTED.md
+  8. samples         the six sample breakdowns for sign-off -> library/kb/samples/
+  9. explorer        engine.json, kb.json organizations and counts, index.html
 
 --check then runs the tests, the validator, the Python/JavaScript engine parity check, a syntax check of
 every script in the built page, and a second build
@@ -26,13 +29,16 @@ STEPS = [
     ('project types', [os.path.join(TOOLS, 'connect', 'project_types.py')]),
     ('organizations', [os.path.join(TOOLS, 'connect', 'organizations.py')]),
     ('tag offers', [os.path.join(TOOLS, 'connect', 'tag_offers.py')]),
+    ('tuition', [os.path.join(TOOLS, 'connect', 'tuition.py')]),
+    ('degree lengths', [os.path.join(TOOLS, 'connect', 'lengths.py')]),
     ('house format', [os.path.join(TOOLS, 'validate_kb.py'), '--write-format']),
     ('feed', [os.path.join(TOOLS, 'connect', 'feed.py')]),
     ('projects wanted', [os.path.join(TOOLS, 'connect', 'wanted.py')]),
+    ('samples', [os.path.join(TOOLS, 'connect', 'samples.py')]),
     ('explorer', [os.path.join(REPO, 'explorer', 'src', 'build.py')]),
 ]
 OUTPUTS = ['explorer/engine.json', 'explorer/kb.json', 'explorer/index.html', 'explorer/listings.json',
-           'explorer/wanted.json', 'library/kb/PROJECTS-WANTED.md']
+           'explorer/wanted.json', 'library/kb/PROJECTS-WANTED.md'] + [f'library/kb/samples/{n}' for n in sorted(os.listdir(os.path.join(KB, 'samples')))]
 
 
 def run(name, cmd, quiet=False):
