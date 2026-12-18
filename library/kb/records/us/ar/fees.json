@@ -1,8 +1,8 @@
 [
  {
-  "amount": 25,
+  "amount": 160,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ar:aprn-prescriptive",
   "id": "fee:us-ar:aprn-rx-certificate",
@@ -207,12 +207,12 @@
  {
   "amount": 120,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ar:physician",
   "id": "fee:us-ar:md-application",
   "name": "MD or DO application (with credentials verification assessment)",
-  "notes": "Reduced fee through June 30, 2027; the standard rule fee is $400 plus the $100 credentials verification assessment.",
+  "notes": "$20 application plus $100 credentials verification. The $20 is a temporary reduction to June 30, 2027.",
   "per": "once",
   "place": "place:us-ar",
   "sources": [
@@ -229,12 +229,12 @@
  {
   "amount": 11,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ar:physician",
   "id": "fee:us-ar:md-renewal",
   "name": "MD or DO annual renewal",
-  "notes": "Reduced through June 30, 2027; the standard rule fee is $220 a year.",
+  "notes": "Temporarily reduced from July 2023 to June 30, 2027; may rise after that.",
   "per": "year",
   "place": "place:us-ar",
   "sources": [
@@ -251,12 +251,12 @@
  {
   "amount": 4,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ar:pa",
   "id": "fee:us-ar:pa-application",
   "name": "PA application",
-  "notes": "Reduced through June 30, 2027; the standard rule fee is $80.",
+  "notes": "Temporarily reduced from July 2023 to June 30, 2027; may rise after that.",
   "per": "once",
   "place": "place:us-ar",
   "sources": [
@@ -273,12 +273,12 @@
  {
   "amount": 3,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ar:pa",
   "id": "fee:us-ar:pa-renewal",
   "name": "PA annual renewal",
-  "notes": "Reduced through June 30, 2027; the standard rule fee is $50.",
+  "notes": "Temporarily reduced from July 2023 to June 30, 2027; may rise after that.",
   "per": "year",
   "place": "place:us-ar",
   "sources": [
@@ -295,7 +295,7 @@
  {
   "amount": 25,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ar:pharmacist",
   "id": "fee:us-ar:pharm-exam",
@@ -314,7 +314,7 @@
  {
   "amount": 75,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ar:pharmacist",
   "id": "fee:us-ar:pharm-license",
@@ -332,7 +332,7 @@
  {
   "amount": 75,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ar:pharmacist",
   "id": "fee:us-ar:pharm-renewal",

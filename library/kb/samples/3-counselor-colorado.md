@@ -27,7 +27,7 @@ Route: Licensed Professional Counselor (LPC) (original) [13][14][15] (secondary 
 ## Totals
 - Time: About 3–5 years. Full-time study is assumed where noted; done and optional steps are left out.
 - One-time fees: at least $275, plus fees the issuer doesn't publish.
-    - NCE exam fee: $275 (each attempt; a retake costs it again) [24] (secondary source)
+    - NCE exam fee: $275 (each attempt; a retake costs it again) [24]
 - School, typical tuition: $25,200 to $89,800. Averages from official statistics, not a quote; scholarships, aid and living costs are not included.
     - Master's in clinical mental health counseling: about $25,200 to $89,800 over the typical length ($12,596 to $29,931 a year). Average yearly graduate tuition and required fees: public (in-state) to private nonprofit. Excludes professional doctorates such as medicine and law. [25]
 - Not published: What does the Licensed Professional Counselor (LPC) cost to apply for and renew? Ask: State Board of Licensed Professional Counselor Examiners. [13][14][15] (secondary source)
@@ -57,9 +57,9 @@ Route: Licensed Professional Counselor (LPC) (original) [13][14][15] (secondary 
 19. [2024 CACREP Standards (Standard 1.G: entry-level degrees of at least 60 semester credit hours)](https://www.cacrep.org/wp-content/uploads/2023/12/2024-CACREP-Standards.pdf)
 20. [Boston University Mental Health Counseling and Behavioral Medicine Program: annual report 2024-2025 (a two-year program)](https://www.bumc.bu.edu/gms/files/2026/10/Comprehensive-Assessment-Plan-2024-2025-Final-Report.pdf) (secondary)
 21. [BLS Occupational Outlook Handbook: Substance Abuse, Behavioral Disorder, and Mental Health Counselors](https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm)
-22. [MSU Denver: Colorado social work licensure flowchart (April 2025)](https://www.msudenver.edu/sw-licensure-flowchart-4-2025) (secondary)
+22. [NASW Colorado: LSW and LCSW licensure information (fees as of April 2026)](https://naswco.socialworkers.org/Professional-Development/Licensure/LSW-LCSW-Information) (secondary)
 23. [US Office of Personnel Management: computing hourly rates with the 2,087-hour work year](https://www.opm.gov/policy-data-oversight/pay-leave/pay-administration/fact-sheets/computing-hourly-rates-of-pay-using-the-2087-hour-divisor/)
-24. [PracticeTestGeeks: NCE registration timeline 2026 (fee)](https://practicetestgeeks.com/nce/nce-test-dates/amp) (secondary)
+24. [PracticeTestGeeks: NCE registration timeline 2026 (fee)](https://lpc.ky.gov/Documents/NCE%20Registration%20Form.pdf)
 25. [NCES Digest of Education Statistics 2022, table 330.50: average graduate tuition and required fees, by control of institution, through 2021-22](https://nces.ed.gov/programs/digest/d22/tables/dt22_330.50.asp)
 
 Data last checked 2026-12-18. Not legal or licensing advice.

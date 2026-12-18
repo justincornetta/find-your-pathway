@@ -520,7 +520,7 @@ def _time(q, ch=()):
         return out
     if kind in ZERO_TIME_KINDS or unit in ("age", "score"):
         return {"none": True}
-    if kind in ALONGSIDE_KINDS:
+    if kind in ALONGSIDE_KINDS or q.get("timing") == "alongside":
         return {"alongside": True}
     return {"varies": True}
 

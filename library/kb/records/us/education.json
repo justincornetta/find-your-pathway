@@ -59,14 +59,14 @@
   "type": "fee"
  },
  {
-  "amount": 280,
+  "amount": 360,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us:ches",
   "id": "fee:us:ches",
   "name": "CHES exam, nonstudent (early)",
-  "notes": "October 2026: $280 early, $340 regular, $400 late; students $230, $290, $350. Includes a $100 nonrefundable processing fee. Confirm on nchec.org.",
+  "notes": "Regular registration; early-bird $300; students $250 to $385; late registration $435.",
   "per": "attempt",
   "place": "place:us",
   "sources": [
@@ -216,14 +216,14 @@
  {
   "id": "source:us:ches-guide",
   "kind": "agency_page",
-  "name": "Open Exam Prep: CHES official checklist and PSI logistics (Oct 2026 fees)",
+  "name": "National Commission for Health Education Credentialing: fees and requirements",
   "notes": "Fee figures; confirm on nchec.org.",
   "place": "place:us",
-  "publisher": "Open Exam Prep",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "National Commission for Health Education Credentialing",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://open-exam-prep.com/study-guides/ches/final-review-recertification-career-paths-and-next-steps/official-checklist-and-psi-logistics"
+  "url": "https://www.nchec.org/ches-schedule-fees"
  },
  {
   "id": "source:us:nbcc-acs",

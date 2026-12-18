@@ -51,7 +51,7 @@
  },
  {
   "amount": 2000,
-  "checked": "2026-12-07",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-or:psilocybin-facilitator",
   "id": "fee:us-or:facilitator-annual",
@@ -69,9 +69,6 @@
    {
     "locator": "333-333-4060",
     "source": "source:us-or:oar-333-333"
-   },
-   {
-    "source": "source:us-or:lucid-ops-fees-2026"
    }
   ],
   "stage": "initial_license",

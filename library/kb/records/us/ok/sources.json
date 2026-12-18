@@ -92,11 +92,11 @@
   "kind": "fee_schedule",
   "name": "Okla. Admin. Code 38:10-11-1, Schedule of fees (alcohol and drug counselors)",
   "place": "place:us-ok",
-  "publisher": "Oklahoma Board of Licensed Alcohol and Drug Counselors (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Oklahoma Board of Licensed Alcohol and Drug Counselors (rules, OAC 38:10-11-1)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/oklahoma/title-38/chapter-10/subchapter-11/section-38-10-11-1"
+  "url": "https://www.okdrugcounselors.org/download.php/64/BLADC_rules.pdf"
  },
  {
   "id": "source:us-ok:ok-ladc-req",
@@ -125,11 +125,11 @@
   "kind": "fee_schedule",
   "name": "Okla. Admin. Code 86:10-13-2, Schedule of fees (licensed professional counselors)",
   "place": "place:us-ok",
-  "publisher": "Oklahoma State Board of Behavioral Health Licensure (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Oklahoma State Board of Behavioral Health Licensure (board-published rules, effective September 1, 2026)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/oklahoma/title-86/chapter-10/subchapter-13/section-86-10-13-2"
+  "url": "https://oklahoma.gov/content/dam/ok/en/behavioralhealth/documents/acts-and-regulations/UNOFFICIAL%20PERMANENT%20RULES_LPC_09-01-2026.pdf"
  },
  {
   "id": "source:us-ok:ok-lpc-guide",
@@ -158,11 +158,11 @@
   "kind": "fee_schedule",
   "name": "Okla. Admin. Code 435:1-1-7, Fees (State Board of Medical Licensure and Supervision)",
   "place": "place:us-ok",
-  "publisher": "Oklahoma State Board of Medical Licensure and Supervision (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Oklahoma State Board of Medical Licensure and Supervision (effective rules, September 1, 2026)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/oklahoma/title-435/chapter-1/section-435-1-1-7"
+  "url": "https://oklahoma.gov/content/dam/ok/en/medicalboard/documents/professions/medical-doctor/EFFECTIVE-RULES-MD-Rules_Eff._09.01.2026.pdf"
  },
  {
   "id": "source:us-ok:ok-mft-aamft",
@@ -180,11 +180,11 @@
   "kind": "fee_schedule",
   "name": "Okla. Admin. Code 86:15-11-2, Fees (licensed marital and family therapists)",
   "place": "place:us-ok",
-  "publisher": "Oklahoma State Board of Behavioral Health Licensure (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Oklahoma Behavioral Health Licensure Board (LMFT rules, OAC 86:15-11-2)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/oklahoma/title-86/chapter-15/subchapter-11/section-86-15-11-2"
+  "url": "https://oklahoma.gov/content/dam/ok/en/behavioralhealth/documents/acts-and-regulations/UNOFFICIAL%20PERMANENT%20RULES_LMFT_09-01-2026.pdf"
  },
  {
   "id": "source:us-ok:ok-pa-page",
@@ -202,11 +202,11 @@
   "kind": "fee_schedule",
   "name": "Okla. Admin. Code 535:1-11-2, Pharmacist initial registration and other fees",
   "place": "place:us-ok",
-  "publisher": "Oklahoma State Board of Pharmacy (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Oklahoma State Board of Pharmacy (law book, OAC 535:1-11-2)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/oklahoma/title-535/chapter-1/subchapter-11/section-535-1-11-2/"
+  "url": "https://oklahoma.gov/content/dam/ok/en/pharmacy/documents/laws-rules/2024%20Law%20Book.pdf"
  },
  {
   "id": "source:us-ok:ok-pharm-renewal",
@@ -301,10 +301,10 @@
   "kind": "fee_schedule",
   "name": "Okla. Admin. Code 675:1-1-9, Fee schedule (social workers)",
   "place": "place:us-ok",
-  "publisher": "Oklahoma State Board of Licensed Social Workers (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Oklahoma State Board of Licensed Social Workers (fees per OAC 675:1-1-9)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/oklahoma/title-675/chapter-1/section-675-1-1-9/"
+  "url": "https://oklahoma.gov/socialworkers/resources/frequently-asked-questions.html"
  }
 ]

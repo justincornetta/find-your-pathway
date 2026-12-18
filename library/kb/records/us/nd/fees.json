@@ -350,13 +350,14 @@
   "type": "fee"
  },
  {
-  "amount": 50,
+  "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nd:pa",
   "id": "fee:us-nd:pa-initial",
   "name": "Initial license",
+  "notes": "Plus a $5 processing fee.",
   "per": "year",
   "place": "place:us-nd",
   "sources": [
@@ -368,13 +369,14 @@
   "type": "fee"
  },
  {
-  "amount": 50,
+  "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nd:pa",
   "id": "fee:us-nd:pa-renewal",
   "name": "Annual renewal",
+  "notes": "Annual, plus a $5 processing fee.",
   "per": "period",
   "place": "place:us-nd",
   "sources": [
@@ -407,7 +409,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nd:pharmacist",
   "id": "fee:us-nd:pharm-renewal",

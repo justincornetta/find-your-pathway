@@ -40,7 +40,7 @@ Route: Psilocybin facilitator license (original) [13][15]
 - Time: About 1–2 months. Full-time study is assumed where noted; done and optional steps are left out.
 - One-time fees: at least $150.
     - Facilitator application fee: $150 [13][15][21]
-- Ongoing: Facilitator annual license fee: $2,000 per year [13][15][21][22] (secondary source)
+- Ongoing: Facilitator annual license fee: $2,000 per year [13][15][21]
 
 ## Sources
 1. [Oregon Health Authority: Medical Cannabis and Psilocybin Section (psilocybin program)](https://www.oregon.gov/oha/ph/preventionwellness/pages/oregon-psilocybin-services.aspx)
@@ -64,6 +64,5 @@ Route: Psilocybin facilitator license (original) [13][15]
 19. [OPS Psilocybin Student Information](https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Pages/Psilocybin-Student-Information.aspx)
 20. [OPS Facilitator Scope of Practice Fact Sheet](https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/Facilitator-Scope-of-Practice-Fact-Sheet.pdf)
 21. [OHA statement: agency not moving forward with proposed fee increases for psilocybin licensees (Sept 22, 2026)](https://www.oregon.gov/oha/erd/pages/oha-statement-agency-not-moving-forward-with-proposed-fee-increases-for-psilocybin-licensees-09.22.2026.aspx)
-22. [Lucid News: Oregon U-turns on doubling psilocybin license fees (October 22, 2026)](https://www.lucid.news/oregon-u-turns-on-doubling-psilocybin-license-fees/) (secondary)
 
 Data last checked 2026-12-18. Not legal or licensing advice.

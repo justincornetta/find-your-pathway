@@ -235,11 +235,11 @@
   "kind": "fee_schedule",
   "name": "W. Va. Code R. § 27-2-2, Licensed professional counselor fee schedule",
   "place": "place:us-wv",
-  "publisher": "Legal Information Institute",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "West Virginia Secretary of State (Code of State Rules)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-27-2-2"
+  "url": "https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=55536&Format=PDF"
  },
  {
   "id": "source:us-wv:wv-lpc-rule",
@@ -257,11 +257,11 @@
   "kind": "fee_schedule",
   "name": "W. Va. Code R. § 27-9-2, Marriage and family therapist fee schedule",
   "place": "place:us-wv",
-  "publisher": "Legal Information Institute",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "West Virginia Secretary of State (Code of State Rules)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-27-9-2"
+  "url": "https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=55537&Format=PDF"
  },
  {
   "id": "source:us-wv:wv-prss-recert",
@@ -290,11 +290,11 @@
   "kind": "fee_schedule",
   "name": "W. Va. Code R. § 17-1-2, Summary of fees (psychologists)",
   "place": "place:us-wv",
-  "publisher": "Legal Information Institute",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "West Virginia Secretary of State (Code of State Rules)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-17-1-2"
+  "url": "https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=55133&Format=PDF"
  },
  {
   "id": "source:us-wv:wv-rn-fees",
@@ -343,13 +343,13 @@
  {
   "id": "source:us-wv:wv-sw-fees-2022",
   "kind": "fee_schedule",
-  "name": "W. Va. Code R. § 25-3-3, Social work fee schedule (version effective July 1, 2022)",
+  "name": "W. Va. Code R. § 25-3-3, Social work fee schedule (effective October 9, 2026)",
   "place": "place:us-wv",
-  "publisher": "Legal Information Institute",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "West Virginia Secretary of State (Code of State Rules) (25CSR3, effective October 9, 2026)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-25-3-3"
+  "url": "https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=59606&Format=PDF"
  },
  {
   "id": "source:us-wv:wv-sw-fees-2026",

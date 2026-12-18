@@ -192,7 +192,23 @@
    }
   ],
   "summary": "New technicians usually train on the job to reach competency (moderate-term training).",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 12,
+    "low": 1,
+    "note": "Moderate-term on-the-job training: more than a month and up to a year.",
+    "sources": [
+     {
+      "source": "source:world:bls-forensic"
+     },
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "months"
+   }
+  ]
  },
  {
   "checked": "2026-12-18",
@@ -372,7 +388,23 @@
    }
   ],
   "summary": "Years of teaching, training or program work before leading curriculum or programs.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 5,
+    "low": 5,
+    "note": "Usually five years or more of related work experience.",
+    "sources": [
+     {
+      "source": "source:world:bls-instructional-coordinators"
+     },
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

@@ -19,7 +19,7 @@ KEEP = {
     'place': ['name', 'parent', 'members', 'level'],
     'role': ['name', 'field', 'related', 'licensed', 'credentials', 'summary', 'licenseVia'],
     'route': ['name', 'kind', 'role', 'credential', 'from', 'steps', 'fees', 'summary'],
-    'requirement': ['name', 'kind', 'summary', 'quantity', 'refs', 'anyOf', 'conditions', 'typicalTime', 'tuitionLevel'],
+    'requirement': ['name', 'kind', 'summary', 'quantity', 'refs', 'anyOf', 'conditions', 'typicalTime', 'tuitionLevel', 'timing'],
     'tuition': ['name', 'level', 'low', 'high', 'currency', 'per', 'year', 'basis'],
     'fee': ['name', 'for', 'stage', 'amount', 'currency', 'per', 'audience', 'waivedIf'],
     'question': ['name', 'about', 'askOf', 'status'],

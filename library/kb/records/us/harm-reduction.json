@@ -17,14 +17,14 @@
   "url": "https://ccar.us"
  },
  {
-  "amount": 150,
+  "amount": 149,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us:ccar-rcp",
   "id": "fee:us:ccar-rcp",
   "name": "CCAR Recovery Coach Professional application",
-  "notes": "Training fees are separate and vary by trainer; some health departments offer the academy free.",
+  "notes": "Includes the exam; renewal is $98 for two years.",
   "per": "attempt",
   "place": "place:us",
   "sources": [
@@ -125,11 +125,11 @@
   "name": "Aims Community College: Recovery Professional Program (CCAR RCP steps)",
   "notes": "Describes CCAR's $150 Recovery Coach Professional application; confirm on ccar.us.",
   "place": "place:us",
-  "publisher": "Aims Community College",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "CCAR (Connecticut Community for Addiction Recovery) Training",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.aims.edu/programs/recovery-professional-program"
+  "url": "https://addictionrecoverytraining.org/product/rcp-designation-fee/"
  },
  {
   "id": "source:us:nyc-drug-checking-guide",

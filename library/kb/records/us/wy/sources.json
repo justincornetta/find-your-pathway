@@ -114,22 +114,22 @@
   "kind": "fee_schedule",
   "name": "078-13 Wyo. Code R. § 13-1, Mental Health Professions Board fees (as amended December 17, 2021)",
   "place": "place:us-wy",
-  "publisher": "Legal Information Institute",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Wyoming Secretary of State (Wyoming Administrative Rules)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/wyoming/078-13-Wyo-Code-R-SS-13-1"
+  "url": "https://rules.wyo.gov/AjaxHandler.ashx?RULE_VERSION_ID=25469&handler=GetRuleVersionHTML"
  },
  {
   "id": "source:us-wy:wy-nursing-fees",
   "kind": "fee_schedule",
   "name": "054-5 Wyo. Code R. § 5-4, Board of Nursing fee schedule",
   "place": "place:us-wy",
-  "publisher": "Legal Information Institute",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Wyoming Secretary of State (Wyoming Administrative Rules)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/wyoming/054-5-Wyo-Code-R-SS-5-4"
+  "url": "https://rules.wyo.gov/AjaxHandler.ashx?RULE_VERSION_ID=25449&handler=GetRuleVersionHTML"
  },
  {
   "id": "source:us-wy:wy-pa-app",
@@ -147,11 +147,11 @@
   "kind": "fee_schedule",
   "name": "052-5 Wyo. Code R. § 5-12, Physician assistant fees",
   "place": "place:us-wy",
-  "publisher": "Legal Information Institute",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Wyoming Secretary of State rules system, Board of Medicine chapter 5 (fees)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/wyoming/052-5-Wyo-Code-R-SS-5-12"
+  "url": "https://rules.wyo.gov/AjaxHandler.ashx?RULE_VERSION_ID=24719&handler=GetRuleVersionHTML"
  },
  {
   "id": "source:us-wy:wy-peer-app",
@@ -202,11 +202,11 @@
   "kind": "fee_schedule",
   "name": "059-21 Wyo. Code R. § 21-3, Board of Pharmacy fees",
   "place": "place:us-wy",
-  "publisher": "Legal Information Institute",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Wyoming State Board of Pharmacy",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/wyoming/059-21-Wyo-Code-R-SS-21-3"
+  "url": "https://pharmacyboard.wyo.gov/fees"
  },
  {
   "id": "source:us-wy:wy-psy-exam",
@@ -235,11 +235,11 @@
   "kind": "fee_schedule",
   "name": "068-9 Wyo. Code R. § 9-2, Board of Psychology fees",
   "place": "place:us-wy",
-  "publisher": "Legal Information Institute",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Wyoming Board of Psychology (rules, chapter 9 fees)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/wyoming/068-9-Wyo-Code-R-SS-9-2"
+  "url": "https://psychology.wyo.gov/rules"
  },
  {
   "id": "source:us-wy:wy-recordinglaw",

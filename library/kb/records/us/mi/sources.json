@@ -24,13 +24,13 @@
  {
   "id": "source:us-mi:mi-cpss-copeland",
   "kind": "fee_schedule",
-  "name": "Copeland Center: Michigan peer specialist certification",
+  "name": "Michigan Department of Health and Human Services: fees and requirements",
   "place": "place:us-mi",
-  "publisher": "Copeland Center for Wellness and Recovery",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Michigan Department of Health and Human Services (training application)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://copelandcenter.com/peer-specialists/michigan"
+  "url": "https://www.michigan.gov/-/media/Project/Websites/mdhhs/Folder2/Folder1/Peer_Support_Specialist_Certification_Training_Application.pdf"
  },
  {
   "id": "source:us-mi:mi-detroit-prop-e",
@@ -189,13 +189,13 @@
  {
   "id": "source:us-mi:mi-psych-mynextmove",
   "kind": "fee_schedule",
-  "name": "My Next Move (CareerOneStop data): Michigan psychologist license",
+  "name": "Michigan Department of Licensing and Regulatory Affairs: fees and requirements",
   "place": "place:us-mi",
-  "publisher": "U.S. Department of Labor (CareerOneStop)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Michigan Department of Licensing and Regulatory Affairs (psychologist licensing guide)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.mynextmove.org/profile/licenseinfo?id=26-6300193031"
+  "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/bpl/Psychology/Licensing-Info-and-Forms/Psychologist-Licensing-Guide-FAQ-12626.pdf"
  },
  {
   "id": "source:us-mi:mi-r338-119",

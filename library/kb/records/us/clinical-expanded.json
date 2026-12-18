@@ -345,12 +345,12 @@
  {
   "amount": 235,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us:ncac",
   "id": "fee:us:ncac",
   "name": "NCAC credential application",
-  "notes": "Per exam; test-center and state fees can be separate. Renewal $200 every two years.",
+  "notes": "Plus a $150 testing fee; renewal is $200 every two years.",
   "per": "attempt",
   "place": "place:us",
   "sources": [
@@ -1127,14 +1127,14 @@
  {
   "id": "source:us:ncac-fee-guide",
   "kind": "agency_page",
-  "name": "Open Exam Prep: NCAC exam structure and fees (summarizing NCC AP)",
+  "name": "NAADAC / National Certification Commission for Addiction Professionals: fees and requirements",
   "notes": "NAADAC's NCAC pages blocked automated reading on 2026-12-04. The $235 matches NCC AP's own NCPRSS application; the $200 renewal still needs confirming on naadac.org.",
   "place": "place:us",
-  "publisher": "Open Exam Prep",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "NAADAC / National Certification Commission for Addiction Professionals",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://open-exam-prep.com/study-guides/ncac/introduction-overview/exam-structure"
+  "url": "https://www.naadac.org/Applications-fees"
  },
  {
   "id": "source:us:nccpa-become-certified",

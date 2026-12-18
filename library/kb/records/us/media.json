@@ -36,7 +36,7 @@
  {
   "amount": 495,
   "audience": "member",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us:apr",
   "id": "fee:us:apr-member",
@@ -50,6 +50,24 @@
    }
   ],
   "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 745,
+  "audience": "member",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us:apr",
+  "id": "fee:us:apr-nonmember",
+  "name": "APR application and exam fee (nonmember)",
+  "per": "once",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:apr-fees"
+   }
+  ],
+  "stage": "exam",
   "type": "fee"
  },
  {
@@ -202,11 +220,11 @@
   "name": "PRSA Chicago: APR fee updates effective July 1, 2026",
   "notes": "Chapter announcement of Universal Accreditation Board fees; confirm on prsa.org.",
   "place": "place:us",
-  "publisher": "PRSA Chicago",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Universal Accreditation Board (PRSA)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://prsachicago.starchapter.com/blog/id/102"
+  "url": "https://accreditation.prsa.org/MyAPR/Content/Apply/APR/APR.aspx"
  },
  {
   "id": "source:us:ata-exam",

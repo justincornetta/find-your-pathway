@@ -4,11 +4,11 @@
   "kind": "fee_schedule",
   "name": "30 Miss. Code R. 1902-4.3, Fees and costs (social work)",
   "place": "place:us-ms",
-  "publisher": "Mississippi Board of Examiners for Social Workers and Marriage and Family Therapists (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Mississippi Secretary of State (Mississippi Administrative Code)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/mississippi/30-Miss-Code-R-SS-1902-4-3"
+  "url": "https://www.sos.ms.gov/adminsearch/ACCode/00000134c.pdf"
  },
  {
   "id": "source:us-ms:ms-1902-rules-update",
@@ -37,11 +37,11 @@
   "kind": "fee_schedule",
   "name": "30 Miss. Code R. 2201-2.1, Fee schedule (counselors)",
   "place": "place:us-ms",
-  "publisher": "Mississippi Board of Examiners for Licensed Professional Counselors (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Mississippi State Board of Examiners for Licensed Professional Counselors (Part 2201 rules)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/mississippi/30-Miss-Code-R-SS-2201-2-1"
+  "url": "https://www.lpc.ms.gov/secure/pdf/Part_2201_Rules_and_Regulations_Current.pdf"
  },
  {
   "id": "source:us-ms:ms-2201-4-3",
@@ -81,11 +81,11 @@
   "kind": "fee_schedule",
   "name": "24 Miss. Code R. Part 5, ch. 8, Fees (peer support)",
   "place": "place:us-ms",
-  "publisher": "Mississippi Department of Mental Health (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Mississippi Department of Mental Health (peer support standards and requirements)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/mississippi/title-24/part-5/chapter-eight"
+  "url": "https://www.dmh.ms.gov/wp-content/uploads/2022/01/DMH-Peer-Support-Specialist-Professional-Standards-Requirements.pdf"
  },
  {
   "id": "source:us-ms:ms-cpss-general",
@@ -125,11 +125,11 @@
   "kind": "fee_schedule",
   "name": "24 Miss. Code R. 3-17.1, Fee schedule (DMH professional credentialing)",
   "place": "place:us-ms",
-  "publisher": "Mississippi Department of Mental Health (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Mississippi Department of Mental Health (Professional Credentialing Rules, effective July 28, 2026)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/mississippi/24-Miss-Code-R-SS-3-17-1"
+  "url": "https://www.dmh.ms.gov/wp-content/uploads/2026/08/DMH-Professional-Credentialing-Rules-and-Requirements-document-effective-7.28.2026.pdf"
  },
  {
   "id": "source:us-ms:ms-hb314-2026",
@@ -211,13 +211,13 @@
  {
   "id": "source:us-ms:ms-pharm-harbor",
   "kind": "fee_schedule",
-  "name": "Harbor Compliance: Mississippi Board of Pharmacy licenses",
+  "name": "Mississippi Board of Pharmacy: fees and requirements",
   "place": "place:us-ms",
-  "publisher": "Harbor Compliance",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Mississippi Board of Pharmacy",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.harborcompliance.com/agency/mississippi-board-of-pharmacy"
+  "url": "https://www.mbp.ms.gov/licensing/application-%26-Fees"
  },
  {
   "id": "source:us-ms:ms-pharm-renewal",

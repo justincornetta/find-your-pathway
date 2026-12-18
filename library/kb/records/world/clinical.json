@@ -531,7 +531,20 @@
     "why": "Shorter foundations courses in psychedelic science and medicine"
    }
   ],
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 12,
+    "low": 12,
+    "note": "A leading university certificate takes 12 months (about 150 hours of instruction); other trainings vary.",
+    "sources": [
+     {
+      "source": "source:us:ciis-psychedelic-certificate"
+     }
+    ],
+    "unit": "months"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

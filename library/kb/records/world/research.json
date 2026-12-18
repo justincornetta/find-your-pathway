@@ -572,7 +572,20 @@
    }
   ],
   "summary": "For the CCDM: a bachelor's or higher plus two years full-time clinical data management work, an associate's degree plus three years, or four years with no degree. Part-time work counts at its full-time equivalent. The entry-level CCDA has no such experience bar.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 4,
+    "low": 2,
+    "note": "Two years with a bachelor's, three with an associate's, four with no degree.",
+    "sources": [
+     {
+      "source": "source:world:scdm-ccdm-handbook"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-03",
@@ -1373,6 +1386,7 @@
    }
   ],
   "summary": "Running a study with a controlled psychedelic needs government permission where the work happens, usually tied to an approved research protocol.",
+  "timing": "alongside",
   "type": "requirement"
  },
  {

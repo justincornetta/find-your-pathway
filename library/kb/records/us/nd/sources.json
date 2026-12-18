@@ -92,11 +92,11 @@
   "kind": "fee_schedule",
   "name": "N.D. Admin. Code 50-03-01-13, Fees (physician assistants)",
   "place": "place:us-nd",
-  "publisher": "North Dakota Board of Medicine (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "North Dakota Board of Medicine",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/north-dakota/title-50/article-50-03/chapter-50-03-01/section-50-03-01-13"
+  "url": "http://ndbomex.org/practitioners/pa/faqs.asp"
  },
  {
   "id": "source:us-nd:nd-peer-page",
@@ -136,11 +136,11 @@
   "kind": "statute",
   "name": "N.D. Cent. Code 43-15-25, Term of license, renewal, fee",
   "place": "place:us-nd",
-  "publisher": "North Dakota Legislative Assembly (via FindLaw)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "North Dakota Legislative Branch, N.D. Admin. Code 61-11-01-01 (Board of Pharmacy fees)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://codes.findlaw.com/nd/title-43-occupations-and-professions/nd-cent-code-sect-43-15-25/"
+  "url": "https://ndlegis.gov/api/acdata/pdf/61-11-01.pdf"
  },
  {
   "id": "source:us-nd:nd-psilocybin-summary",

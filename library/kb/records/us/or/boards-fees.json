@@ -64,7 +64,7 @@
  {
   "amount": 150,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-or:lcsw",
   "id": "fee:us-or:lcsw-application",
@@ -86,7 +86,7 @@
  {
   "amount": 260,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-or:lcsw",
   "id": "fee:us-or:lcsw-initial",
@@ -104,7 +104,7 @@
  {
   "amount": 343,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-or:lcsw",
   "id": "fee:us-or:lcsw-renewal",
@@ -126,7 +126,7 @@
  {
   "amount": 175,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-or:lmft",
   "id": "fee:us-or:lmft-application",
@@ -166,7 +166,7 @@
  {
   "amount": 290,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-or:lmft",
   "id": "fee:us-or:lmft-renewal",
@@ -187,7 +187,7 @@
  {
   "amount": 175,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-or:lpc",
   "id": "fee:us-or:lpc-application",
@@ -227,7 +227,7 @@
  {
   "amount": 290,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-or:lpc",
   "id": "fee:us-or:lpc-renewal",
@@ -249,7 +249,7 @@
  {
   "amount": 375,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-or:physician",
   "id": "fee:us-or:md-application",
@@ -331,7 +331,7 @@
  {
   "amount": 245,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-or:pa",
   "id": "fee:us-or:pa-application",
@@ -425,7 +425,7 @@
  {
   "amount": 325,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-or:psychologist",
   "id": "fee:us-or:psy-application",
@@ -443,7 +443,7 @@
  {
   "amount": 155,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-or:psychologist",
   "id": "fee:us-or:psy-oje",
@@ -459,14 +459,15 @@
   "type": "fee"
  },
  {
-  "amount": 780,
+  "amount": 600,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
+  "effective": "2027-01-01",
   "for": "credential:us-or:psychologist",
   "id": "fee:us-or:psy-renewal",
   "name": "Biennial renewal (active)",
-  "notes": "Delinquency fee $210.",
+  "notes": "Delinquency fee $210. $600 from January 1, 2027 (it was $780 before).",
   "per": "period",
   "place": "place:us-or",
   "sources": [

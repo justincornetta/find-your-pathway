@@ -46,13 +46,13 @@
  {
   "id": "source:us-nc:nc-lcas-fees",
   "kind": "fee_schedule",
-  "name": "Wake Tech: North Carolina Addictions Specialist Professional Practice Board fee schedule",
+  "name": "North Carolina Addictions Specialist Professional Practice Board: fees and requirements",
   "place": "place:us-nc",
-  "publisher": "Wake Technical Community College",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "North Carolina Addictions Specialist Professional Practice Board",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.waketech.edu/sites/default/files/program-page-files/CPM-Fee-Schedule.pdf"
+  "url": "https://www.ncsappb.org/wp-content/uploads/2021/02/CPM-Fee-Schedule.pdf"
  },
  {
   "id": "source:us-nc:nc-lcas-period",
@@ -81,11 +81,11 @@
   "kind": "fee_schedule",
   "name": "21 NCAC 53 .0501, Application fee",
   "place": "place:us-nc",
-  "publisher": "North Carolina Board of Licensed Clinical Mental Health Counselors (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "North Carolina Office of Administrative Hearings (NC Administrative Code)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/north-carolina/title-21/chapter-53/section-0500/section-53-0501"
+  "url": "http://reports.oah.state.nc.us/ncac/title%2021%20-%20occupational%20licensing%20boards%20and%20commissions/chapter%2053%20-%20clinical%20mental%20health%20counselors/21%20ncac%2053%20.0501.html"
  },
  {
   "id": "source:us-nc:nc-lcmhc-applying",
@@ -114,11 +114,11 @@
   "kind": "fee_schedule",
   "name": "21 NCAC 53 .0503, Renewal and other fees",
   "place": "place:us-nc",
-  "publisher": "North Carolina Board of Licensed Clinical Mental Health Counselors (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "North Carolina Office of Administrative Hearings (NC Administrative Code)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/north-carolina/title-21/chapter-53/section-0500/section-53-0503"
+  "url": "http://reports.oah.state.nc.us/ncac/title%2021%20-%20occupational%20licensing%20boards%20and%20commissions/chapter%2053%20-%20clinical%20mental%20health%20counselors/21%20ncac%2053%20.0503.html"
  },
  {
   "id": "source:us-nc:nc-lcmhca-page",
@@ -147,11 +147,11 @@
   "kind": "fee_schedule",
   "name": "21 NCAC 31 .1001, Fees (marriage and family therapy)",
   "place": "place:us-nc",
-  "publisher": "North Carolina Marriage and Family Therapy Licensure Board (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "North Carolina Office of Administrative Hearings (NC Administrative Code)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/north-carolina/21-N-C-Admin-Code-31-1001"
+  "url": "http://reports.oah.state.nc.us/ncac/title%2021%20-%20occupational%20licensing%20boards%20and%20commissions/chapter%2031%20-%20marriage%20and%20family%20therapy%20licensure/21%20ncac%2031%20.1001.pdf"
  },
  {
   "id": "source:us-nc:nc-mft-renewal",
@@ -191,11 +191,11 @@
   "kind": "fee_schedule",
   "name": "21 NCAC 32M .0115, Fees (approval of nurse practitioners)",
   "place": "place:us-nc",
-  "publisher": "North Carolina Medical Board (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "North Carolina Office of Administrative Hearings (NC Administrative Code)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/north-carolina/title-21/chapter-32/subchapter-m/section-32m-0115"
+  "url": "http://reports.oah.state.nc.us/ncac/title%2021%20-%20occupational%20licensing%20boards%20and%20commissions/chapter%2032%20-%20north%20carolina%20medical%20board/subchapter%20m/21%20ncac%2032m%20.0115.pdf"
  },
  {
   "id": "source:us-nc:nc-np-renewal",
@@ -268,11 +268,11 @@
   "kind": "fee_schedule",
   "name": "21 NCAC 54 .1605, Fees (psychology)",
   "place": "place:us-nc",
-  "publisher": "North Carolina Psychology Board (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "North Carolina Office of Administrative Hearings (NC Administrative Code)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/north-carolina/title-21/chapter-54/section-1600/section-54-1605"
+  "url": "http://reports.oah.state.nc.us/ncac/title%2021%20-%20occupational%20licensing%20boards%20and%20commissions/chapter%2054%20-%20psychology/21%20ncac%2054%20.1605.pdf"
  },
  {
   "id": "source:us-nc:nc-psy-statute",
@@ -312,11 +312,11 @@
   "kind": "fee_schedule",
   "name": "21 NCAC 63 .0208, Application fee",
   "place": "place:us-nc",
-  "publisher": "North Carolina Social Work Certification and Licensure Board (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "North Carolina Office of Administrative Hearings (NC Administrative Code)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/north-carolina/title-21/chapter-63/section-0200/section-63-0208"
+  "url": "http://reports.oah.state.nc.us/ncac/title%2021%20-%20occupational%20licensing%20boards%20and%20commissions/chapter%2063%20-%20social%20work%20certification/21%20ncac%2063%20.0208.pdf"
  },
  {
   "id": "source:us-nc:nc-sw-cert",
@@ -334,11 +334,11 @@
   "kind": "fee_schedule",
   "name": "21 NCAC 63 .0403, Renewal fees",
   "place": "place:us-nc",
-  "publisher": "North Carolina Social Work Certification and Licensure Board (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "North Carolina Office of Administrative Hearings (NC Administrative Code)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/north-carolina/title-21/chapter-63/section-0400/section-63-0403"
+  "url": "http://reports.oah.state.nc.us/ncac/title%2021%20-%20occupational%20licensing%20boards%20and%20commissions/chapter%2063%20-%20social%20work%20certification/21%20ncac%2063%20.0403.pdf"
  },
  {
   "id": "source:us-nc:unc-trd-pilot",

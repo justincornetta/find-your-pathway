@@ -2,7 +2,7 @@
  {
   "amount": 50,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mt:aprn",
   "id": "fee:us-mt:aprn-renewal",
@@ -24,7 +24,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mt:aprn",
   "id": "fee:us-mt:aprn-rx",
@@ -42,7 +42,7 @@
  {
   "amount": 75,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mt:aprn",
   "id": "fee:us-mt:aprn-specialty",
@@ -60,7 +60,7 @@
  {
   "amount": 125,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mt:cbhpss",
   "id": "fee:us-mt:cbhpss-application",
@@ -78,7 +78,7 @@
  {
   "amount": 93,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mt:cbhpss",
   "id": "fee:us-mt:cbhpss-renewal",
@@ -96,7 +96,7 @@
  {
   "amount": 250,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mt:lac",
   "id": "fee:us-mt:lac-application",
@@ -115,7 +115,7 @@
  {
   "amount": 128,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mt:lac",
   "id": "fee:us-mt:lac-renewal",
@@ -136,7 +136,7 @@
  {
   "amount": 200,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mt:lcpc",
   "id": "fee:us-mt:lcpc-application",
@@ -155,7 +155,7 @@
  {
   "amount": 149,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mt:lcpc",
   "id": "fee:us-mt:lcpc-renewal",
@@ -173,7 +173,7 @@
  {
   "amount": 200,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mt:lcsw",
   "id": "fee:us-mt:lcsw-application",
@@ -192,7 +192,7 @@
  {
   "amount": 149,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mt:lcsw",
   "id": "fee:us-mt:lcsw-renewal",
@@ -210,7 +210,7 @@
  {
   "amount": 200,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mt:lmft",
   "id": "fee:us-mt:lmft-application",
@@ -229,7 +229,7 @@
  {
   "amount": 149,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mt:lmft",
   "id": "fee:us-mt:lmft-renewal",
@@ -247,7 +247,7 @@
  {
   "amount": 375,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mt:physician",
   "id": "fee:us-mt:md-application",
@@ -265,7 +265,7 @@
  {
   "amount": 375,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mt:physician",
   "id": "fee:us-mt:md-renewal",
@@ -322,7 +322,7 @@
  {
   "amount": 60,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mt:pharmacist",
   "id": "fee:us-mt:pharm-exam",

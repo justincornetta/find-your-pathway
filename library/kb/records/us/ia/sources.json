@@ -35,24 +35,24 @@
  {
   "id": "source:us-ia:ia-5-16",
   "kind": "fee_schedule",
-  "name": "Iowa Admin. Code r. 645-5.16, Psychology license fees",
+  "name": "Iowa Admin. Code r. 481-507.16, Psychology license fees",
   "place": "place:us-ia",
-  "publisher": "Iowa Board of Psychology (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Iowa Legislative Services Agency (Iowa Administrative Code, 481 chapter 507)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/iowa/Iowa-Admin-Code-r-645-5-16"
+  "url": "https://www.legis.iowa.gov/docs/iac/rule/02-05-2025.481.507.16.pdf"
  },
  {
   "id": "source:us-ia:ia-5-3",
   "kind": "fee_schedule",
-  "name": "Iowa Admin. Code r. 645-5.3, Behavioral science license fees",
+  "name": "Iowa Admin. Code 481 chapter 507, behavioral science license fees (mental health counselors and marital and family therapists)",
   "place": "place:us-ia",
-  "publisher": "Iowa Board of Behavioral Science (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Iowa Legislative Services Agency (Iowa Administrative Code, 481 chapter 507)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/iowa/Iowa-Admin-Code-r-645-5-3"
+  "url": "https://www.legis.iowa.gov/docs/iac/chapter/06-25-2025.481.507.pdf"
  },
  {
   "id": "source:us-ia:ia-507-14",
@@ -70,11 +70,11 @@
   "kind": "fee_schedule",
   "name": "Iowa Admin. Code r. 481-551.4, Pharmacists (effective July 16, 2025)",
   "place": "place:us-ia",
-  "publisher": "Iowa Board of Pharmacy (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Iowa Legislature, Iowa Administrative Code 481 chapter 551",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/iowa/Iowa-Admin-Code-r-481-551-4"
+  "url": "https://www.legis.iowa.gov/docs/iac/chapter/481.551.pdf"
  },
  {
   "id": "source:us-ia:ia-617-2",

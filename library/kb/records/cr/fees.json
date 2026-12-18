@@ -115,7 +115,7 @@
  {
   "amount": 12235,
   "audience": "everyone",
-  "checked": "2026-12-07",
+  "checked": "2026-12-18",
   "currency": "CRC",
   "for": "credential:cr:trabajador-social",
   "id": "fee:cr:ts-dues",
@@ -134,12 +134,12 @@
  {
   "amount": 60000,
   "audience": "everyone",
-  "checked": "2026-12-07",
+  "checked": "2026-12-18",
   "currency": "CRC",
   "for": "credential:cr:trabajador-social",
   "id": "fee:cr:ts-ethics",
   "name": "Ethics course enrolment",
-  "notes": "La Gaceta 153 (Aug 14, 2026) lists ₡45,000; confirm before paying.",
+  "notes": "COLTRAS lists ₡60,000; the rates published in La Gaceta 153 (Aug 14, 2026) give ₡45,000.",
   "per": "once",
   "place": "place:cr",
   "sources": [
@@ -156,7 +156,7 @@
  {
   "amount": 20000,
   "audience": "everyone",
-  "checked": "2026-12-07",
+  "checked": "2026-12-18",
   "currency": "CRC",
   "for": "credential:cr:trabajador-social",
   "id": "fee:cr:ts-incorporation",

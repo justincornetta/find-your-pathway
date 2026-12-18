@@ -2,12 +2,12 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ny:casac",
   "id": "fee:us-ny:casac-application",
   "name": "Application processing",
-  "notes": "From a university guide for the trainee application; OASAS names the fee without stating it.",
+  "notes": "$150 for a paper application.",
   "per": "once",
   "place": "place:us-ny",
   "sources": [
@@ -16,6 +16,24 @@
    }
   ],
   "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 245,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ny:casac",
+  "id": "fee:us-ny:casac-exam",
+  "name": "CASAC examination",
+  "per": "attempt",
+  "place": "place:us-ny",
+  "sources": [
+   {
+    "source": "source:us-ny:ny-casac-rochester"
+   }
+  ],
+  "stage": "exam",
   "type": "fee"
  },
  {

@@ -31,10 +31,10 @@ Route: Typical road to leading psychedelic research (typical) [12]
     - Note: Medical scientists typically need a doctoral or professional degree.
 4. Postdoctoral or research training fellowship · about 2–3 years [19][20] [12]
     - What counts: Funded research fellowship. A funded, mentored research year after a doctorate, building your own line of work in a psychedelic lab. Who supplies it: the IPN Labs Fellowship, recently posted jobs, organizations doing this work, a degree, residency or training program.
-5. Authority to handle the substance you study · length not counted [12]
+5. Authority to handle the substance you study · alongside other steps [12]
 
 ## Totals
-- Time: About 6–8 years, not counting: Authority to handle the substance you study. Full-time study is assumed where noted; done and optional steps are left out.
+- Time: About 6–8 years. Full-time study is assumed where noted; done and optional steps are left out.
 - One-time fees: none recorded for this route.
 - School, typical tuition: not enough recorded to total.
     - Graduate research degree: tuition not recorded yet for this place or level. [12]

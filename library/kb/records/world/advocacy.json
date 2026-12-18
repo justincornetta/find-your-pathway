@@ -25,7 +25,23 @@
    }
   ],
   "summary": "Years of program, staff and budget responsibility in a nonprofit or community organization.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 5,
+    "low": 0,
+    "note": "Usually less than five years of related work experience.",
+    "sources": [
+     {
+      "source": "source:world:bls-service-managers"
+     },
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -39,6 +55,7 @@
    }
   ],
   "summary": "Leading a chapter, running events, recruiting volunteers or working on a campaign; most advocacy careers start here.",
+  "timing": "alongside",
   "type": "requirement"
  },
  {

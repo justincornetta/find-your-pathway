@@ -167,7 +167,7 @@
  {
   "amount": 50,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ks:lcpc",
   "id": "fee:us-ks:lcpc-application",
@@ -188,7 +188,7 @@
  {
   "amount": 150,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ks:lcpc",
   "id": "fee:us-ks:lcpc-license",
@@ -206,7 +206,7 @@
  {
   "amount": 125,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ks:lcpc",
   "id": "fee:us-ks:lcpc-renewal",
@@ -225,7 +225,7 @@
  {
   "amount": 50,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ks:lscsw",
   "id": "fee:us-ks:lscsw-application",
@@ -243,7 +243,7 @@
  {
   "amount": 150,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ks:lscsw",
   "id": "fee:us-ks:lscsw-license",
@@ -334,7 +334,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ks:pharmacist",
   "id": "fee:us-ks:pharm-exam-application",
@@ -352,7 +352,7 @@
  {
   "amount": 150,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ks:pharmacist",
   "id": "fee:us-ks:pharm-renewal",
@@ -370,7 +370,7 @@
  {
   "amount": 175,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ks:psychologist",
   "id": "fee:us-ks:psy-application",
@@ -388,7 +388,7 @@
  {
   "amount": 50,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ks:psychologist",
   "id": "fee:us-ks:psy-license",
@@ -406,7 +406,7 @@
  {
   "amount": 150,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ks:psychologist",
   "id": "fee:us-ks:psy-renewal",

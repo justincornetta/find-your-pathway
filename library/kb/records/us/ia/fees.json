@@ -97,7 +97,7 @@
  {
   "amount": 120,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ia:lmft",
   "id": "fee:us-ia:lmft-license",
@@ -115,7 +115,7 @@
  {
   "amount": 120,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ia:lmft",
   "id": "fee:us-ia:lmft-renewal",
@@ -133,7 +133,7 @@
  {
   "amount": 120,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ia:lmhc",
   "id": "fee:us-ia:lmhc-license",
@@ -152,7 +152,7 @@
  {
   "amount": 120,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ia:lmhc",
   "id": "fee:us-ia:lmhc-renewal",
@@ -225,7 +225,7 @@
  {
   "amount": 180,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ia:pharmacist",
   "id": "fee:us-ia:pharm-license",
@@ -281,7 +281,7 @@
  {
   "amount": 120,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ia:psychologist",
   "id": "fee:us-ia:psy-license",
@@ -299,7 +299,7 @@
  {
   "amount": 170,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ia:psychologist",
   "id": "fee:us-ia:psy-renewal",

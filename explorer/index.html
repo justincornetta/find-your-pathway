@@ -571,7 +571,7 @@ const PathEngine = (() => {
     }
     if (out) { out.low = pyRound(out.low, 1); out.high = pyRound(out.high, 1); return out; }
     if (ZERO_TIME_KINDS.has(kind) || unit === "age" || unit === "score") return { none: true };
-    if (ALONGSIDE_KINDS.has(kind)) return { alongside: true };
+    if (ALONGSIDE_KINDS.has(kind) || q.timing === "alongside") return { alongside: true };
     return { varies: true };
   }
   const half = x => pyRound(x * 2) / 2;

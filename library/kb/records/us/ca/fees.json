@@ -1,8 +1,8 @@
 [
  {
-  "amount": 75,
+  "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ca:aod-counselor",
   "id": "fee:us-ca:aod-registration",
@@ -21,7 +21,7 @@
  {
   "amount": 25,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ca:aod-counselor",
   "id": "fee:us-ca:aod-registration-renewal",
@@ -39,7 +39,7 @@
  {
   "amount": 350,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ca:aod-counselor",
   "id": "fee:us-ca:aod-sudcc",

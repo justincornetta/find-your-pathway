@@ -22,7 +22,7 @@
  {
   "amount": 375,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:world:cmp",
   "id": "fee:world:cmp-application",
@@ -41,7 +41,7 @@
  {
   "amount": 535,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:world:cmp",
   "id": "fee:world:cmp-exam",
@@ -224,7 +224,23 @@
    }
   ],
   "summary": "Work on shoots, edits or shows, often starting as an assistant or on independent projects.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 5,
+    "low": 0,
+    "note": "Usually less than five years of related work experience.",
+    "sources": [
+     {
+      "source": "source:world:bls-producers"
+     },
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -1027,13 +1043,13 @@
  {
   "id": "source:world:cmp-guide",
   "kind": "agency_page",
-  "name": "Open Exam Prep: CMP study guide (fees)",
+  "name": "Events Industry Council: fees and requirements",
   "notes": "Fee figures; confirm on eventscouncil.org.",
   "place": "place:world",
-  "publisher": "Open Exam Prep",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Events Industry Council (CMP program)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://open-exam-prep.com/study-guides/cmp"
+  "url": "https://cmp.eventscouncil.org/apply/"
  }
 ]

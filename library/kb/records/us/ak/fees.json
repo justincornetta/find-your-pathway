@@ -94,9 +94,27 @@
   "type": "fee"
  },
  {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ak:lcsw",
+  "id": "fee:us-ak:lcsw-application",
+  "name": "Application for initial license",
+  "per": "once",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:aac-02-155"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
   "amount": 325,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ak:lcsw",
   "id": "fee:us-ak:lcsw-license",
@@ -115,7 +133,7 @@
  {
   "amount": 325,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ak:lcsw",
   "id": "fee:us-ak:lcsw-renewal",
@@ -319,7 +337,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ak:pharmacist",
   "id": "fee:us-ak:pharm-application",
@@ -338,7 +356,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ak:pharmacist",
   "id": "fee:us-ak:pharm-license",
@@ -356,7 +374,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ak:pharmacist",
   "id": "fee:us-ak:pharm-renewal",
@@ -408,9 +426,9 @@
   "type": "fee"
  },
  {
-  "amount": 200,
+  "amount": 400,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ak:psychologist",
   "id": "fee:us-ak:psy-application",
@@ -426,9 +444,9 @@
   "type": "fee"
  },
  {
-  "amount": 500,
+  "amount": 1100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ak:psychologist",
   "id": "fee:us-ak:psy-license",
@@ -444,9 +462,9 @@
   "type": "fee"
  },
  {
-  "amount": 500,
+  "amount": 1100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ak:psychologist",
   "id": "fee:us-ak:psy-renewal",

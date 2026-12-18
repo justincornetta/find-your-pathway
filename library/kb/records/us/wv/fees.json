@@ -116,7 +116,7 @@
  {
   "amount": 90,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wv:licsw",
   "id": "fee:us-wv:licsw-license",
@@ -135,7 +135,7 @@
  {
   "amount": 76,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wv:licsw",
   "id": "fee:us-wv:licsw-renewal",
@@ -157,7 +157,7 @@
  {
   "amount": 250,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wv:lmft",
   "id": "fee:us-wv:lmft-application",
@@ -176,7 +176,7 @@
  {
   "amount": 145,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wv:lmft",
   "id": "fee:us-wv:lmft-renewal",
@@ -198,7 +198,7 @@
  {
   "amount": 250,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wv:lpc",
   "id": "fee:us-wv:lpc-application",
@@ -217,7 +217,7 @@
  {
   "amount": 145,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wv:lpc",
   "id": "fee:us-wv:lpc-renewal",
@@ -402,7 +402,7 @@
  {
   "amount": 120,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wv:psychologist",
   "id": "fee:us-wv:psy-application",
@@ -420,7 +420,7 @@
  {
   "amount": 405,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wv:psychologist",
   "id": "fee:us-wv:psy-oral",
@@ -439,7 +439,7 @@
  {
   "amount": 405,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wv:psychologist",
   "id": "fee:us-wv:psy-renewal",
@@ -457,7 +457,7 @@
  {
   "amount": 120,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wv:psychologist",
   "id": "fee:us-wv:psy-supervision",

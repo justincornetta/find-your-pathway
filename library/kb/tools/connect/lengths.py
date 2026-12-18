@@ -20,6 +20,9 @@ NEW_SOURCES = {
            {'id': 'source:ca:umanitoba-mn-np', 'kind': 'agency_page', 'publisher': 'University of Manitoba',
             'name': 'University of Manitoba: Master of Nursing, Nurse Practitioner stream (2 years full-time, 4 part-time)',
             'url': 'https://umanitoba.ca/graduate-studies/admissions/programs-of-study/nursing-nurse-practitioner-mn'}],
+    'us_extra': [{'id': 'source:us:ciis-psychedelic-certificate', 'kind': 'agency_page', 'publisher': 'California Institute of Integral Studies',
+            'name': 'CIIS: Certificate in Psychedelic-Assisted Therapies and Research (12 months, 140-150 hours of instruction)',
+            'url': 'https://www.ciis.edu/continuing-education/center-for-psychedelic-therapies-and-research/about-the-certificate'}],
     'mx': [{'id': 'source:mx:sep-glosario-superior', 'kind': 'agency_page', 'publisher': 'Secretaría de Educación Pública',
             'name': 'SEP: glossary of higher education terms, 2025-2026 (a licenciatura lasts four to six years)',
             'url': 'https://f911.sep.gob.mx/2025-2026/Documento/Glosarios/Glosario_S.pdf'}],
@@ -30,6 +33,30 @@ S = lambda *ids: [{'source': i} for i in ids]
 BLS, CACREP, NP_US = S('source:us:bls-ooh-glossary'), S('source:us:cacrep-2024-standards', 'source:us:bu-mhcbm-2025'), S('source:us:rochester-np-masters')
 EHEA_SRC = S('source:world:ehea-qualifications-frameworks', 'source:world:ec-ects-year')
 NOTE = 'The usual length for this level of degree here, full-time.'
+
+# World steps whose length a source states outright (not by degree level). Each entry: (low, high, unit, sources, note).
+WORLD = {
+    'requirement:world:forensic-lab-training': (1, 12, 'months', S('source:world:bls-forensic', 'source:us:bls-ooh-glossary'),
+        'Moderate-term on-the-job training: more than a month and up to a year.'),
+    'requirement:world:nonprofit-leadership': (0, 5, 'years', S('source:world:bls-service-managers', 'source:us:bls-ooh-glossary'),
+        'Usually less than five years of related work experience.'),
+    'requirement:world:production-experience': (0, 5, 'years', S('source:world:bls-producers', 'source:us:bls-ooh-glossary'),
+        'Usually less than five years of related work experience.'),
+    'requirement:world:teaching-experience': (5, 5, 'years', S('source:world:bls-instructional-coordinators', 'source:us:bls-ooh-glossary'),
+        'Usually five years or more of related work experience.'),
+    'requirement:world:cdm-experience': (2, 4, 'years', S('source:world:scdm-ccdm-handbook'),
+        "Two years with a bachelor's, three with an associate's, four with no degree."),
+    'requirement:world:hb-training': (2, 2, 'years', S('source:world:gtt-info-pack'), 'At least two years.'),
+    'requirement:world:spiritual-direction-formation': (0.75, 3, 'years', S('source:world:sdi-portrait'), 'Usually nine months to three years.'),
+    'requirement:world:pharmacy-tech-training': (1, 2, 'years', S('source:world:bls-pharmacy-technicians', 'source:us:bls-ooh-glossary'),
+        "Certificate programs usually take a year or less; some lead to a two-year associate's degree."),
+    'requirement:world:psychedelic-therapy-training': (12, 12, 'months', S('source:us:ciis-psychedelic-certificate'),
+        'A leading university certificate takes 12 months (about 150 hours of instruction); other trainings vary.'),
+}
+# Steps with no set length of their own: built up alongside the other steps.
+ALONGSIDE = {'requirement:world:organizing-experience', 'requirement:world:event-volunteer-training',
+             'requirement:world:own-practice-experience', 'requirement:world:policy-experience',
+             'requirement:world:schedule-i-authority', 'requirement:world:controlled-substance-handling'}
 
 
 def entry(low, high, sources, note=NOTE, places=None):
@@ -64,7 +91,7 @@ def rule(q, region):
             return entry(2, 3, NP_US)
         if re.search(r'\b60\b', text):
             return entry(2, 3, CACREP, 'About two years full-time for a 60-credit master\'s, longer part-time.')
-        if q['place'] != 'place:world' and (re.search(r'master', text.lower()) or q['id'].endswith(('-masters', 'lsatp-degree', 'lat-degree'))):
+        if (re.search(r'master', text.lower()) or (q['place'] == 'place:world' and re.search(r"master", (q.get('summary') or '').lower()) and 'doctor' not in text.lower()) or q['id'].endswith(('-masters', 'lsatp-degree', 'lat-degree'))):
             return entry(1, 2, BLS, "The usual length of a master's beyond a bachelor's, full-time.")
         return None
     if region == 'ca':
@@ -83,6 +110,12 @@ def rule(q, region):
         return None
     if region == 'gb' and lv == ['bachelors']:
         return entry(3, 3, S('source:gb:qaa-fheq-2024'), "The usual length of a bachelor's degree in England, Wales and Northern Ireland, full-time.")
+    if region == 'au':
+        if lv == ['bachelors']:
+            return entry(3, 4, S('source:au:qld-qualifications'))
+        if lv == ['graduate'] and re.search(r'master', (text + ' ' + (q.get('summary') or '')).lower()):
+            return entry(1, 2, S('source:au:studyaustralia-postgraduate'), "The usual length of a master's, full-time.")
+        return None
     if region == 'mx' and lv == ['bachelors']:
         return entry(4, 6, S('source:mx:sep-glosario-superior'))
     return None
@@ -101,6 +134,7 @@ def region_of(place):
 
 def main():
     for country, srcs in NEW_SOURCES.items():
+        country = country.replace('_extra', '')
         path = os.path.join(KB, 'records', country, 'time-sources.json')
         data = json.load(open(path)) if os.path.exists(path) else []
         have = {s['id'] for s in data}
@@ -116,12 +150,17 @@ def main():
             path = os.path.join(root, fn)
             data = json.load(open(path)); changed = False
             for q in data:
+                if q.get('id') in WORLD and not q.get('typicalTime'):
+                    lo, hi, unit, src, note = WORLD[q['id']]
+                    q['typicalTime'] = [{'low': lo, 'high': hi, 'unit': unit, 'sources': src, 'note': note}]; changed = True; n += 1
+                if q.get('id') in ALONGSIDE and q.get('timing') != 'alongside':
+                    q['timing'] = 'alongside'; changed = True
                 if q.get('type') != 'requirement' or q.get('kind') != 'degree' or q.get('typicalTime') \
                         or (q.get('quantity') or {}).get('unit') in ('years', 'months'):
                     continue
                 if q['place'] == 'place:world':
                     # A world step gets one entry per system that has a source for its level.
-                    es = [dict(e, places=[pl]) for pl, reg in (('place:us', 'us'), ('place:eu', 'eu'), ('place:gb', 'gb'))
+                    es = [dict(e, places=[pl]) for pl, reg in (('place:us', 'us'), ('place:eu', 'eu'), ('place:gb', 'gb'), ('place:au', 'au'), ('place:mx', 'mx'))
                           for e in [rule(q, reg)] if e]
                 else:
                     e = rule(q, region_of(q['place']))

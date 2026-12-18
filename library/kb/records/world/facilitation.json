@@ -232,7 +232,20 @@
    }
   ],
   "summary": "Seven six-day modules, an ethics module, at least 10 workshops with certified facilitators, over a minimum of two years.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 2,
+    "low": 2,
+    "note": "At least two years.",
+    "sources": [
+     {
+      "source": "source:world:gtt-info-pack"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -246,6 +259,7 @@
    }
   ],
   "summary": "Ongoing supervision and your own practice, such as receiving direction or sessions yourself, to keep your work grounded and ethical.",
+  "timing": "alongside",
   "type": "requirement"
  },
  {
@@ -281,7 +295,20 @@
    }
   ],
   "summary": "A formation and training program, usually nine months to three years; SDI sets guidelines but does not certify individuals.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 3,
+    "low": 0.75,
+    "note": "Usually nine months to three years.",
+    "sources": [
+     {
+      "source": "source:world:sdi-portrait"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

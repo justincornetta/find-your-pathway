@@ -48,11 +48,11 @@
   "kind": "fee_schedule",
   "name": "NAC 641B.115, Fees (social workers)",
   "place": "place:us-nv",
-  "publisher": "Nevada Board of Examiners for Social Workers (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Nevada Legislative Counsel Bureau (Nevada Administrative Code)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/nevada/NAC-641B-115"
+  "url": "https://www.leg.state.nv.us/NAC/NAC-641B.html#NAC641BSec115"
  },
  {
   "id": "source:us-nv:nv-nac-641b-150",
@@ -70,11 +70,11 @@
   "kind": "fee_schedule",
   "name": "NAC 641C.240, Fees (alcohol, drug and gambling counselors)",
   "place": "place:us-nv",
-  "publisher": "Nevada Board of Examiners for Alcohol, Drug and Gambling Counselors (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Nevada Legislative Counsel Bureau (Nevada Administrative Code)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/nevada/chapter-641c/licensing-and-certification-supervision/section-641c-240"
+  "url": "https://www.leg.state.nv.us/NAC/NAC-641C.html#NAC641CSec240"
  },
  {
   "id": "source:us-nv:nv-nrs-641c-330",
@@ -103,11 +103,11 @@
   "kind": "fee_schedule",
   "name": "NAC 639.220, Schedule of fees (pharmacy)",
   "place": "place:us-nv",
-  "publisher": "Nevada State Board of Pharmacy (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Nevada Legislative Counsel Bureau (Nevada Administrative Code)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/nevada/chapter-639/certificates-licenses-and-permits/section-639-220"
+  "url": "https://www.leg.state.nv.us/NAC/NAC-639.html#NAC639Sec220"
  },
  {
   "id": "source:us-nv:nv-pmwg-report",
@@ -123,13 +123,13 @@
  {
   "id": "source:us-nv:nv-prss-pamphlet",
   "kind": "fee_schedule",
-  "name": "Foundation for Recovery: Peer Recovery Support Specialist training and certification program (NCB requirements)",
+  "name": "Nevada Certification Board: fees and requirements",
   "place": "place:us-nv",
-  "publisher": "Foundation for Recovery",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Nevada Certification Board",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://nvbh.org/wp-content/uploads/2022/05/PRSS-Training-Program-Pamphlet-2022.pdf"
+  "url": "https://nevadacertboard.org/certs/prss/"
  },
  {
   "id": "source:us-nv:nv-prss-sab",
@@ -180,11 +180,11 @@
   "kind": "fee_schedule",
   "name": "NAC 641.019, Fees (psychologists)",
   "place": "place:us-nv",
-  "publisher": "Nevada Board of Psychological Examiners (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Nevada Legislative Counsel Bureau (Nevada Administrative Code)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/nevada/chapter-641/fees/section-641-019"
+  "url": "https://www.leg.state.nv.us/NAC/NAC-641.html#NAC641Sec019"
  },
  {
   "id": "source:us-nv:nv-psy-r084-24",

@@ -70,11 +70,11 @@
   "kind": "regulation",
   "name": "Arkansas State Board of Nursing rules, chapter 10: assessment of fees",
   "place": "place:us-ar",
-  "publisher": "Arkansas State Board of Nursing (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Arkansas State Board of Nursing (Arkansas Department of Health)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/arkansas/agency-067/rule-067-00-96-003"
+  "url": "https://healthy.arkansas.gov/boards-commissions/boards/nursing-arkansas-state-board/fees/"
  },
  {
   "id": "source:us-ar:ar-asmb-fees",
@@ -92,11 +92,11 @@
   "kind": "regulation",
   "name": "Arkansas State Medical Board Rule 46, administrative fees",
   "place": "place:us-ar",
-  "publisher": "Arkansas State Medical Board (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Arkansas State Medical Board (fee schedule, reduced July 2023 to June 2027)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/arkansas/239-02-22-Ark-Code-R-002"
+  "url": "https://armedicalboard.org/Professionals/pdf/Fees.pdf"
  },
  {
   "id": "source:us-ar:ar-dhs-naadac",
@@ -114,11 +114,11 @@
   "kind": "regulation",
   "name": "Arkansas State Board of Pharmacy regulation 01-00-0007, fees",
   "place": "place:us-ar",
-  "publisher": "Arkansas State Board of Pharmacy (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Code of Arkansas Rules (17 CAR § 160-107)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/arkansas/agency-070/rule-070-00-14-001/"
+  "url": "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=174&levelType=section&partID=770&sectionID=36045&subChapterID=217&subPartID=5542&titleID=17"
  },
  {
   "id": "source:us-ar:ar-psych-licensure-steps",

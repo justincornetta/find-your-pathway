@@ -38,7 +38,7 @@
  {
   "amount": 25,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nc:lcas",
   "id": "fee:us-nc:lcas-application",
@@ -57,7 +57,7 @@
  {
   "amount": 150,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nc:lcas",
   "id": "fee:us-nc:lcas-exam",
@@ -75,7 +75,7 @@
  {
   "amount": 200,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nc:lcas",
   "id": "fee:us-nc:lcas-registration",
@@ -93,7 +93,7 @@
  {
   "amount": 150,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nc:lcas",
   "id": "fee:us-nc:lcas-renewal",
@@ -112,7 +112,7 @@
  {
   "amount": 238,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nc:lcmhc",
   "id": "fee:us-nc:lcmhc-application",
@@ -156,7 +156,7 @@
  {
   "amount": 200,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nc:lcmhc",
   "id": "fee:us-nc:lcmhc-renewal",
@@ -175,7 +175,7 @@
  {
   "amount": 145,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nc:lcsw",
   "id": "fee:us-nc:lcsw-application",
@@ -196,7 +196,7 @@
  {
   "amount": 150,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nc:lcsw",
   "id": "fee:us-nc:lcsw-renewal",
@@ -218,7 +218,7 @@
  {
   "amount": 200,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nc:lmft",
   "id": "fee:us-nc:lmft-application",
@@ -237,7 +237,7 @@
  {
   "amount": 50,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nc:lmft",
   "id": "fee:us-nc:lmft-exam",
@@ -256,7 +256,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nc:lmft",
   "id": "fee:us-nc:lmft-renewal",
@@ -315,7 +315,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nc:np",
   "id": "fee:us-nc:np-application",
@@ -333,7 +333,7 @@
  {
   "amount": 50,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nc:np",
   "id": "fee:us-nc:np-renewal",
@@ -428,7 +428,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nc:psychologist",
   "id": "fee:us-nc:psy-application",
@@ -446,7 +446,7 @@
  {
   "amount": 50,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nc:psychologist",
   "id": "fee:us-nc:psy-national-exam",
@@ -465,7 +465,7 @@
  {
   "amount": 250,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nc:psychologist",
   "id": "fee:us-nc:psy-renewal",
@@ -487,7 +487,7 @@
  {
   "amount": 200,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-nc:psychologist",
   "id": "fee:us-nc:psy-state-exam",

@@ -21,7 +21,7 @@
  {
   "amount": 54,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tx:aprn",
   "id": "fee:us-tx:aprn-renewal",
@@ -40,11 +40,12 @@
  {
   "amount": 25,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tx:lcdc",
   "id": "fee:us-tx:lcdc-application",
   "name": "Initial LCDC application",
+  "notes": "Plus a $40 background check fee (paid as one $65 payment).",
   "per": "once",
   "place": "place:us-tx",
   "sources": [
@@ -58,7 +59,7 @@
  {
   "amount": 75,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tx:lcdc",
   "id": "fee:us-tx:lcdc-license",
@@ -75,14 +76,14 @@
   "type": "fee"
  },
  {
-  "amount": 115,
+  "amount": 125,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tx:lcdc",
   "id": "fee:us-tx:lcdc-renewal",
   "name": "Renewal and renewal application",
-  "notes": "Plus the $10 surcharge.",
+  "notes": "$128 online, including the Texas Online fee.",
   "per": "period",
   "place": "place:us-tx",
   "sources": [
@@ -281,12 +282,12 @@
  {
   "amount": 535,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tx:pa",
   "id": "fee:us-tx:pa-renewal",
   "name": "Subsequent biennial registration",
-  "notes": "Agency fee; with statutory and processing fees the total is $565.48.",
+  "notes": "Plus about $41 in data bank, monitoring and other fees.",
   "per": "period",
   "place": "place:us-tx",
   "sources": [
@@ -322,7 +323,7 @@
  {
   "amount": 60,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tx:peer-specialist",
   "id": "fee:us-tx:peer-renewal",

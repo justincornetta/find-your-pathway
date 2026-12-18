@@ -71,14 +71,14 @@
   "type": "fee"
  },
  {
-  "amount": 350,
+  "amount": 400,
   "audience": "member",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us:cva",
   "id": "fee:us:cva-member",
   "name": "CVA exam, partner member",
-  "notes": "Confirm on cvacert.org.",
+  "notes": "The exam fee is $400; no separate member price is listed.",
   "per": "attempt",
   "place": "place:us",
   "sources": [
@@ -92,7 +92,7 @@
  {
   "amount": 400,
   "audience": "nonmember",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us:cva",
   "id": "fee:us:cva-nonmember",
@@ -294,11 +294,11 @@
   "name": "Ohio Volunteer Management Association: professional certification chart (CVA fees)",
   "notes": "CVA fees; confirm on cvacert.org.",
   "place": "place:us",
-  "publisher": "Ohio Volunteer Management Association",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Council for Certification in Volunteer Administration",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://ohvma.wildapricot.org/resources/Documents/Professional%20Certification%20Chart%20(As%20of%20April%202024).pdf"
+  "url": "https://www.cvacert.org/certification"
  },
  {
   "id": "source:us:cfre-pearson",

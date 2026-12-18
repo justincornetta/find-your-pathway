@@ -4,11 +4,11 @@
   "kind": "fee_schedule",
   "name": "12 AAC 02.155, Board of Social Work Examiners fees",
   "place": "place:us-ak",
-  "publisher": "Alaska Department of Commerce (via Justia, current through Feb 24, 2025)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Alaska Division of Corporations, Business and Professional Licensing (12 AAC 02, compiled November 2026)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/alaska/title-12/part-1/chapter-02/article-2/section-12-aac-02-155"
+  "url": "https://www.commerce.alaska.gov/web/Portals/5/pub/Centralized_Licensing_Regs.pdf"
  },
  {
   "id": "source:us-ak:aac-60-080",
@@ -37,22 +37,22 @@
   "kind": "regulation",
   "name": "12 AAC 02.310, fees for the Board of Pharmacy",
   "place": "place:us-ak",
-  "publisher": "Alaska DCCED (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Alaska Division of Corporations, Business and Professional Licensing (12 AAC 02, compiled November 2026)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/alaska/12-AAC-02.310"
+  "url": "https://www.commerce.alaska.gov/web/Portals/5/pub/Centralized_Licensing_Regs.pdf"
  },
  {
   "id": "source:us-ak:ak-12-aac-02-330",
   "kind": "regulation",
   "name": "12 AAC 02.330, fees for the Board of Psychologist and Psychological Associate Examiners",
   "place": "place:us-ak",
-  "publisher": "Alaska DCCED (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Alaska Division of Corporations, Business and Professional Licensing (12 AAC 02, compiled November 2026)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/alaska/12-AAC-02.330"
+  "url": "https://www.commerce.alaska.gov/web/Portals/5/pub/Centralized_Licensing_Regs.pdf"
  },
  {
   "id": "source:us-ak:ak-acbhc-matrix-summary",

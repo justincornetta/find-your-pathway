@@ -427,7 +427,23 @@
    }
   ],
   "summary": "A recognized education or training program, or equivalent on-the-job experience; rules differ by country and state.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 2,
+    "low": 1,
+    "note": "Certificate programs usually take a year or less; some lead to a two-year associate's degree.",
+    "sources": [
+     {
+      "source": "source:world:bls-pharmacy-technicians"
+     },
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

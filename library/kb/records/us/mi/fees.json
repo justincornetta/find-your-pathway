@@ -78,12 +78,12 @@
  {
   "amount": 300,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mi:cpss",
   "id": "fee:us-mi:cpss-training",
   "name": "Certification training",
-  "notes": "Paid by the employing agency; scholarships exist for veterans not yet working as peers.",
+  "notes": "Paid by the employing agency, not the trainee.",
   "per": "once",
   "place": "place:us-mi",
   "sources": [
@@ -325,9 +325,9 @@
   "type": "fee"
  },
  {
-  "amount": 159.05,
+  "amount": 204,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-mi:psychologist",
   "id": "fee:us-mi:psy-license",

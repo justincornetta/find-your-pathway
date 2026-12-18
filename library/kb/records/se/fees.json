@@ -20,7 +20,7 @@
  {
   "amount": 990,
   "audience": "everyone",
-  "checked": "2026-12-07",
+  "checked": "2026-12-18",
   "currency": "SEK",
   "for": "credential:se:physician",
   "id": "fee:se:md-licence",
@@ -42,7 +42,7 @@
  {
   "amount": 3300,
   "audience": "everyone",
-  "checked": "2026-12-07",
+  "checked": "2026-12-18",
   "currency": "SEK",
   "for": "credential:se:physician",
   "id": "fee:se:md-specialist",
@@ -64,7 +64,7 @@
  {
   "amount": 990,
   "audience": "everyone",
-  "checked": "2026-12-07",
+  "checked": "2026-12-18",
   "currency": "SEK",
   "for": "credential:se:pharmacist",
   "id": "fee:se:pharm-licence",
@@ -86,7 +86,7 @@
  {
   "amount": 3300,
   "audience": "everyone",
-  "checked": "2026-12-07",
+  "checked": "2026-12-18",
   "currency": "SEK",
   "for": "credential:se:psychologist",
   "id": "fee:se:psy-licence",
@@ -126,7 +126,7 @@
  {
   "amount": 990,
   "audience": "everyone",
-  "checked": "2026-12-07",
+  "checked": "2026-12-18",
   "currency": "SEK",
   "for": "credential:se:specialist-nurse",
   "id": "fee:se:rn-licence",
@@ -148,7 +148,7 @@
  {
   "amount": 990,
   "audience": "everyone",
-  "checked": "2026-12-07",
+  "checked": "2026-12-18",
   "currency": "SEK",
   "for": "credential:se:specialist-nurse",
   "id": "fee:se:sn-certificate",

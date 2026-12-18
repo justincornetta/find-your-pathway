@@ -38,9 +38,9 @@
   "type": "fee"
  },
  {
-  "amount": 75,
+  "amount": 90,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ms:cat",
   "id": "fee:us-ms:cat-application",
@@ -56,13 +56,13 @@
   "type": "fee"
  },
  {
-  "amount": 50,
+  "amount": 60,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ms:cat",
   "id": "fee:us-ms:cat-exam",
-  "name": "DMH Addictions Therapist exam",
+  "name": "DMH Substance Use Therapist exam (formerly Addictions Therapist)",
   "notes": "Retakes are $25.",
   "per": "attempt",
   "place": "place:us-ms",
@@ -77,12 +77,12 @@
  {
   "amount": 60,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ms:cat",
   "id": "fee:us-ms:cat-renewal",
   "name": "Renewal (two years)",
-  "notes": "Subject to change at renewal.",
+  "notes": "The July 2026 rules rename the program the DMH Substance Use Therapist program; the renewal fee is set at renewal.",
   "per": "period",
   "place": "place:us-ms",
   "sources": [
@@ -96,12 +96,12 @@
  {
   "amount": 30,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ms:cpssp",
   "id": "fee:us-ms:cpssp-application",
   "name": "Application (one time)",
-  "notes": "The training fee is set by DMH and not published.",
+  "notes": "The state CPSS training also costs $50; renewal is $40.",
   "per": "once",
   "place": "place:us-ms",
   "sources": [
@@ -115,7 +115,7 @@
  {
   "amount": 27,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ms:lcsw",
   "id": "fee:us-ms:lcsw-application",
@@ -134,7 +134,7 @@
  {
   "amount": 110,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ms:lcsw",
   "id": "fee:us-ms:lcsw-license",
@@ -152,7 +152,7 @@
  {
   "amount": 110,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ms:lcsw",
   "id": "fee:us-ms:lcsw-renewal",
@@ -228,7 +228,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ms:lpc",
   "id": "fee:us-ms:lpc-application",
@@ -247,7 +247,7 @@
  {
   "amount": 220,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ms:lpc",
   "id": "fee:us-ms:lpc-license",
@@ -265,7 +265,7 @@
  {
   "amount": 220,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ms:lpc",
   "id": "fee:us-ms:lpc-renewal",
@@ -355,12 +355,12 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-ms:pharmacist",
   "id": "fee:us-ms:pharm-license",
   "name": "Initial license",
-  "notes": "Plus a $40 background check; the rule caps the initial fee at $200.",
+  "notes": "Plus $40 background check, and $50 controlled substance registration if needed.",
   "per": "once",
   "place": "place:us-ms",
   "sources": [

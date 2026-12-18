@@ -123,13 +123,13 @@
  {
   "id": "source:us-ca:ca-cadtp-flyer",
   "kind": "fee_schedule",
-  "name": "San Diego County BHS: CADTP certification process flyer",
+  "name": "California Association of DUI Treatment Programs (CADTP), DHCS-approved certifying organization: fees and requirements",
   "place": "place:us-ca",
-  "publisher": "County of San Diego",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "California Association of DUI Treatment Programs (CADTP), DHCS-approved certifying organization",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.sandiegocounty.gov/content/dam/sdc/hhsa/programs/bhs/documents/cadpt_flyer.pdf"
+  "url": "https://cadtpcounselors.org/new-counselors/"
  },
  {
   "id": "source:us-ca:ca-calmhsa-fees",
@@ -409,7 +409,7 @@
  {
   "id": "source:us-ca:ucsd-mindful",
   "kind": "agency_page",
-  "name": "UC San Diego Center for Mindfulness: Psychedelics and Mindfulness course",
+  "name": "University of California, San Diego: fees and requirements",
   "place": "place:us-ca",
   "publisher": "University of California, San Diego",
   "retrieved": "2026-12-04",

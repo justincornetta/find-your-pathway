@@ -242,7 +242,7 @@
  {
   "amount": 118,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "exam:us:patent-bar",
   "id": "fee:us:patent-bar-application",
@@ -261,7 +261,7 @@
  {
   "amount": 226,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "exam:us:patent-bar",
   "id": "fee:us:patent-bar-exam",
@@ -818,10 +818,10 @@
   "kind": "regulation",
   "name": "37 CFR 1.21: Miscellaneous fees (registration of patent attorneys and agents)",
   "place": "place:us",
-  "publisher": "organization:us:uspto",
-  "retrieved": "2026-12-04",
-  "tier": "official_copy",
+  "publisher": "United States Patent and Trademark Office",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/cfr/text/37/1.21"
+  "url": "https://www.uspto.gov/learning-and-resources/patent-and-trademark-practitioners/becoming-patent-practitioner"
  }
 ]

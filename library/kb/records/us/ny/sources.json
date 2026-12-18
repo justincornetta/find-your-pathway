@@ -46,13 +46,13 @@
  {
   "id": "source:us-ny:ny-casac-rochester",
   "kind": "fee_schedule",
-  "name": "University of Rochester: CASAC-Trainee certification (application fee)",
+  "name": "New York State Office of Addiction Services and Supports: fees and requirements",
   "place": "place:us-ny",
-  "publisher": "University of Rochester",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "New York State Office of Addiction Services and Supports",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.warner.rochester.edu/degree/casac-trainee-certification"
+  "url": "https://oasas.ny.gov/credentialing/casac"
  },
  {
   "id": "source:us-ny:ny-crpa-oasas",

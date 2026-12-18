@@ -170,7 +170,7 @@
  {
   "amount": 175,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-al:physician",
   "id": "fee:us-al:md-coq-application",
@@ -207,7 +207,7 @@
  {
   "amount": 200,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-al:pa",
   "id": "fee:us-al:pa-application",
@@ -225,7 +225,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-al:pa",
   "id": "fee:us-al:pa-renewal",
@@ -243,7 +243,7 @@
  {
   "amount": 300,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-al:pharmacist",
   "id": "fee:us-al:pharm-exam",
@@ -260,9 +260,9 @@
   "type": "fee"
  },
  {
-  "amount": 100,
+  "amount": 125,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-al:pharmacist",
   "id": "fee:us-al:pharm-initial",
@@ -275,6 +275,24 @@
    }
   ],
   "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-al:pharmacist",
+  "id": "fee:us-al:pharm-renewal",
+  "name": "Pharmacist biennial license renewal",
+  "per": "period",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-680-x-2-34"
+   }
+  ],
+  "stage": "renewal",
   "type": "fee"
  },
  {

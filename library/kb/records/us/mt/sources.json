@@ -5,7 +5,7 @@
   "name": "Mont. Admin. R. 24.219.604, LCPC supervised work experience requirements",
   "place": "place:us-mt",
   "publisher": "Montana Board of Behavioral Health (via Cornell LII)",
-  "retrieved": "2026-12-04",
+  "retrieved": "2026-12-18",
   "tier": "secondary",
   "type": "source",
   "url": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-24.219.604"
@@ -37,11 +37,11 @@
   "kind": "fee_schedule",
   "name": "Mont. Admin. R. 24.219.401, Fee schedule (Board of Behavioral Health)",
   "place": "place:us-mt",
-  "publisher": "Montana Board of Behavioral Health (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Montana Board of Behavioral Health (application packet; fees per ARM 24.219.401)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/montana/department-24/chapter-24-219/subchapter-24-219-4/rule-24-219-401"
+  "url": "https://boards.bsd.dli.mt.gov/_docs/bbh/Application-Packet-2025.pdf"
  },
  {
   "id": "source:us-mt:mt-bbh-renewal-dates",
@@ -136,11 +136,11 @@
   "kind": "fee_schedule",
   "name": "Mont. Admin. R. 24.156.409, Fee schedule (Board of Medical Examiners)",
   "place": "place:us-mt",
-  "publisher": "Montana Board of Medical Examiners (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Montana Board of Medical Examiners (ARM 24.156.409 as amended, MAR 2026-207)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/montana/department-24/chapter-24-156/subchapter-24-156-4/rule-24-156-409"
+  "url": "https://dli.mt.gov/_docs/rules/2026-207pro-arm.pdf"
  },
  {
   "id": "source:us-mt:mt-med-fees-2026",
@@ -158,11 +158,11 @@
   "kind": "fee_schedule",
   "name": "Mont. Admin. R. 24.159.401, Fees (Board of Nursing)",
   "place": "place:us-mt",
-  "publisher": "Montana Board of Nursing (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Montana Board of Nursing (ARM chapter 24.159, fees in 24.159.401)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/montana/department-24/chapter-24-159/subchapter-24-159-4/rule-24-159-401"
+  "url": "https://boards.bsd.dli.mt.gov/_docs/arm/CH-159-NUR-as-of-06-30-2021.pdf"
  },
  {
   "id": "source:us-mt:mt-pa-app",
@@ -180,11 +180,11 @@
   "kind": "fee_schedule",
   "name": "Mont. Admin. R. 24.174.401 (exam processing lines)",
   "place": "place:us-mt",
-  "publisher": "Montana Board of Pharmacy (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Montana Board of Pharmacy",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/montana/department-24/chapter-24-174/subchapter-24-174-4/rule-24-174-401"
+  "url": "https://boards.bsd.dli.mt.gov/pharmacy/license-information/pharmacist"
  },
  {
   "id": "source:us-mt:mt-pharm-fees",

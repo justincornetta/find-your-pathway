@@ -92,11 +92,11 @@
   "kind": "fee_schedule",
   "name": "22 Tex. Admin. Code § 223.1, Fees (Board of Nursing)",
   "place": "place:us-tx",
-  "publisher": "Texas Board of Nursing (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Texas Board of Nursing (schedule of fees)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/texas/22-Tex-Admin-Code-SS-223-1"
+  "url": "https://www.bon.texas.gov/forms_fees.asp.html"
  },
  {
   "id": "source:us-tx:tx-hs491",
@@ -136,11 +136,11 @@
   "kind": "fee_schedule",
   "name": "26 Tex. Admin. Code § 562.4, Fees (licensed chemical dependency counselors)",
   "place": "place:us-tx",
-  "publisher": "Texas Health and Human Services Commission (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Texas Health and Human Services Commission (LCDC program)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/texas/title-26/part-1/chapter-562/section-562-4"
+  "url": "https://www.hhs.texas.gov/business/licensing-credentialing-regulation/professional-licensing-certification-compliance/licensed-chemical-dependency-counselor-program"
  },
  {
   "id": "source:us-tx:tx-lcdc-intern",
@@ -202,11 +202,11 @@
   "kind": "fee_schedule",
   "name": "22 Tex. Admin. Code § 175.2, Registration and renewal fees",
   "place": "place:us-tx",
-  "publisher": "Texas Medical Board (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Texas Medical Board",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/texas/title-22/part-9/chapter-175/section-175-2/"
+  "url": "https://www.tmb.texas.gov/apply-renew/physician-assistant/physician-assistant-renewal"
  },
  {
   "id": "source:us-tx:tx-pa-renewal",
@@ -246,11 +246,11 @@
   "kind": "regulation",
   "name": "1 Tex. Admin. Code § 354.3161, Peer specialist certification renewal training",
   "place": "place:us-tx",
-  "publisher": "Texas Health and Human Services Commission (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Texas Certification Board of Addiction Professionals",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/texas/title-1/part-15/chapter-354/subchapter-n/division-5/section-354-3161"
+  "url": "https://www.tcbap.org/page/45"
  },
  {
   "id": "source:us-tx:tx-peer-tac",

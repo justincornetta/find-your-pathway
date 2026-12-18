@@ -182,7 +182,7 @@
  {
   "amount": 350,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "effective": "2027-04-01",
   "for": "exam:us:mpje",
@@ -202,7 +202,7 @@
  {
   "amount": 170,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "exam:us:mpje",
   "id": "fee:us:mpje-current",
@@ -221,7 +221,7 @@
  {
   "amount": 520,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "exam:us:naplex",
   "id": "fee:us:naplex",
@@ -634,11 +634,11 @@
   "name": "Oregon Board of Pharmacy: Div 110/115 UMPJE notice, NABP exam fees",
   "notes": "States the NABP NAPLEX and MPJE purchase fees, including the April 2027 MPJE change.",
   "place": "place:us",
-  "publisher": "Oregon Board of Pharmacy",
-  "retrieved": "2026-12-04",
-  "tier": "official_copy",
+  "publisher": "National Association of Boards of Pharmacy (NAPLEX/MPJE candidate bulletin)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.oregon.gov/pharmacy/Documents/Div-110-115-UMPJE_NoticeFilingTrackedChanges.pdf"
+  "url": "https://read.nxtbook.com/nabp/bulletin/naplex_mpje_bulletin/exam_fees.html"
  },
  {
   "id": "source:us:ptcb-billing-terms",

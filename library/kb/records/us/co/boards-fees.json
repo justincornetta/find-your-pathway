@@ -38,9 +38,9 @@
   "type": "fee"
  },
  {
-  "amount": 84,
+  "amount": 146,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-co:lcsw",
   "id": "fee:us-co:lcsw-application",
@@ -59,7 +59,7 @@
  {
   "amount": 20,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-co:lcsw",
   "id": "fee:us-co:mh-jurisprudence",
@@ -150,9 +150,9 @@
   "type": "fee"
  },
  {
-  "amount": 47,
+  "amount": 72,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-co:lcsw",
   "id": "fee:us-co:swc-application",

@@ -62,7 +62,7 @@
  {
   "amount": 250,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:ladac-ii",
   "id": "fee:us-tn:ladac-application",
@@ -81,7 +81,7 @@
  {
   "amount": 50,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:ladac-ii",
   "id": "fee:us-tn:ladac-license",
@@ -99,12 +99,12 @@
  {
   "amount": 325,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:ladac-ii",
   "id": "fee:us-tn:ladac-renewal",
   "name": "Biennial renewal",
-  "notes": "Plus the $10 biennial state regulatory fee.",
+  "notes": "A proposed rule would raise the biennial renewal fee to $375 from March 9, 2027.",
   "per": "period",
   "place": "place:us-tn",
   "sources": [
@@ -118,7 +118,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:lcsw",
   "id": "fee:us-tn:lcsw-application",
@@ -136,7 +136,7 @@
  {
   "amount": 125,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:lcsw",
   "id": "fee:us-tn:lcsw-license",
@@ -154,7 +154,7 @@
  {
   "amount": 95,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:lcsw",
   "id": "fee:us-tn:lcsw-renewal",
@@ -173,7 +173,7 @@
  {
   "amount": 200,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:lmft",
   "id": "fee:us-tn:lmft-application",
@@ -191,7 +191,7 @@
  {
   "amount": 115,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:lmft",
   "id": "fee:us-tn:lmft-renewal",
@@ -210,7 +210,7 @@
  {
   "amount": 200,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:lpc-mhsp",
   "id": "fee:us-tn:lpc-application",
@@ -229,7 +229,7 @@
  {
   "amount": 115,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:lpc-mhsp",
   "id": "fee:us-tn:lpc-renewal",
@@ -248,7 +248,7 @@
  {
   "amount": 500,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:physician",
   "id": "fee:us-tn:md-application",
@@ -266,7 +266,7 @@
  {
   "amount": 300,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:physician",
   "id": "fee:us-tn:md-renewal",
@@ -285,7 +285,7 @@
  {
   "amount": 335,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:pa",
   "id": "fee:us-tn:pa-application",
@@ -307,7 +307,7 @@
  {
   "amount": 175,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:pa",
   "id": "fee:us-tn:pa-renewal",
@@ -329,7 +329,7 @@
  {
   "amount": 50,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:pharmacist",
   "id": "fee:us-tn:pharm-exam",
@@ -348,7 +348,7 @@
  {
   "amount": 125,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:pharmacist",
   "id": "fee:us-tn:pharm-registration",
@@ -366,7 +366,7 @@
  {
   "amount": 125,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:pharmacist",
   "id": "fee:us-tn:pharm-renewal",
@@ -384,7 +384,7 @@
  {
   "amount": 175,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:psychologist",
   "id": "fee:us-tn:psy-application",
@@ -402,7 +402,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:psychologist",
   "id": "fee:us-tn:psy-exam",
@@ -420,7 +420,7 @@
  {
   "amount": 200,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:psychologist",
   "id": "fee:us-tn:psy-license",
@@ -438,7 +438,7 @@
  {
   "amount": 225,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-tn:psychologist",
   "id": "fee:us-tn:psy-renewal",

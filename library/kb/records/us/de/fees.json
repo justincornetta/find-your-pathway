@@ -37,14 +37,14 @@
   "type": "fee"
  },
  {
-  "amount": 0,
+  "amount": 150,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-de:cprs",
   "id": "fee:us-de:cprs-application",
-  "name": "CPRS application",
-  "notes": "Waived since May 1, 2023 through SAMHSA funding, as are recertification fees (secondary source); the IC&RC exam is separate.",
+  "name": "CPRS application and exam",
+  "notes": "Includes the IC&RC peer recovery exam.",
   "per": "once",
   "place": "place:us-de",
   "sources": [

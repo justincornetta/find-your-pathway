@@ -114,7 +114,7 @@
  {
   "amount": 81,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-pa:crnp",
   "id": "fee:us-pa:crnp-renewal",
@@ -136,7 +136,7 @@
  {
   "amount": 90,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-pa:lcsw",
   "id": "fee:us-pa:lcsw-application",
@@ -154,7 +154,7 @@
  {
   "amount": 95,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-pa:lcsw",
   "id": "fee:us-pa:lcsw-renewal",
@@ -175,7 +175,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-pa:lmft",
   "id": "fee:us-pa:lmft-application",
@@ -193,7 +193,7 @@
  {
   "amount": 95,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-pa:lmft",
   "id": "fee:us-pa:lmft-renewal",
@@ -214,7 +214,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-pa:lpc",
   "id": "fee:us-pa:lpc-application",
@@ -235,7 +235,7 @@
  {
   "amount": 95,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-pa:lpc",
   "id": "fee:us-pa:lpc-renewal",
@@ -257,7 +257,7 @@
  {
   "amount": 35,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-pa:physician",
   "id": "fee:us-pa:md-application",
@@ -276,7 +276,7 @@
  {
   "amount": 360,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-pa:physician",
   "id": "fee:us-pa:md-renewal",
@@ -297,7 +297,7 @@
  {
   "amount": 30,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-pa:pa",
   "id": "fee:us-pa:pa-application",
@@ -316,7 +316,7 @@
  {
   "amount": 40,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-pa:pa",
   "id": "fee:us-pa:pa-renewal",
@@ -355,7 +355,7 @@
  {
   "amount": 190,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-pa:pharmacist",
   "id": "fee:us-pa:pharm-renewal",
@@ -376,7 +376,7 @@
  {
   "amount": 105,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-pa:psychologist",
   "id": "fee:us-pa:psy-application",
@@ -397,7 +397,7 @@
  {
   "amount": 300,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-pa:psychologist",
   "id": "fee:us-pa:psy-renewal",

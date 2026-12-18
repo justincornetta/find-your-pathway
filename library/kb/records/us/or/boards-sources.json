@@ -81,11 +81,11 @@
   "kind": "fee_schedule",
   "name": "Or. Admin. Code 877-001-0020, Fees (social workers)",
   "place": "place:us-or",
-  "publisher": "Oregon Board of Licensed Social Workers (via Oregon Public Law)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Oregon Secretary of State (Oregon Administrative Rules)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://oregon.public.law/rules/oar_877-001-0020"
+  "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=877-001-0020"
  },
  {
   "id": "source:us-or:or-blsw-lcsw",
@@ -180,11 +180,11 @@
   "kind": "fee_schedule",
   "name": "Or. Admin. Code 833-070-0011, Fees (counselors and therapists)",
   "place": "place:us-or",
-  "publisher": "Oregon Board of Licensed Professional Counselors and Therapists (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Oregon Secretary of State (Oregon Administrative Rules, OAR 833-070)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-833-070-0011"
+  "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=3737"
  },
  {
   "id": "source:us-or:or-lpct-hours-qa",
@@ -279,11 +279,11 @@
   "kind": "fee_schedule",
   "name": "Or. Admin. Code 847-005-0005, Licensure fees (Oregon Medical Board)",
   "place": "place:us-or",
-  "publisher": "Oregon Medical Board (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Oregon Secretary of State (Oregon Administrative Rules, OAR 847-005)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-847-005-0005"
+  "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=3878"
  },
  {
   "id": "source:us-or:or-omb-renewal",
@@ -356,11 +356,11 @@
   "kind": "fee_schedule",
   "name": "Or. Admin. Code 858-030-0005, Application, examination and licensing fees (psychology)",
   "place": "place:us-or",
-  "publisher": "Oregon Board of Psychology (via Oregon Public Law)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Oregon Secretary of State (Oregon Administrative Rules)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://oregon.public.law/rules/oar_858-030-0005"
+  "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=858-030-0005"
  },
  {
   "id": "source:us-or:or-psy-residency",

@@ -2,7 +2,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-la:aprn",
   "id": "fee:us-la:aprn-application",
@@ -20,7 +20,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-la:aprn",
   "id": "fee:us-la:aprn-renewal",
@@ -38,7 +38,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-la:aprn",
   "id": "fee:us-la:aprn-rx",
@@ -93,7 +93,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-la:lcsw",
   "id": "fee:us-la:lcsw-application",
@@ -110,9 +110,9 @@
   "type": "fee"
  },
  {
-  "amount": 75,
+  "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-la:lcsw",
   "id": "fee:us-la:lcsw-renewal",
@@ -246,9 +246,9 @@
   "type": "fee"
  },
  {
-  "amount": 250,
+  "amount": 275,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-la:medical-psychologist",
   "id": "fee:us-la:mp-license",
@@ -283,9 +283,9 @@
   "type": "fee"
  },
  {
-  "amount": 250,
+  "amount": 275,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-la:pa",
   "id": "fee:us-la:pa-application",
@@ -303,7 +303,7 @@
  {
   "amount": 150,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-la:pa",
   "id": "fee:us-la:pa-renewal",
@@ -321,7 +321,7 @@
  {
   "amount": 300,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-la:pharmacist",
   "id": "fee:us-la:pharm-application",
@@ -340,12 +340,12 @@
  {
   "amount": 150,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-la:pharmacist",
   "id": "fee:us-la:pharm-renewal",
   "name": "Annual license renewal",
-  "notes": "The rule also sets a $100 yearly pharmacy education support fee.",
+  "notes": "The renewal form also asks for an optional $100 pharmacy education support fee.",
   "per": "year",
   "place": "place:us-la",
   "sources": [
@@ -384,7 +384,7 @@
  {
   "amount": 200,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-la:psychologist",
   "id": "fee:us-la:psy-application",
@@ -401,9 +401,27 @@
   "type": "fee"
  },
  {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-la:psychologist",
+  "id": "fee:us-la:psy-jurisprudence",
+  "name": "Jurisprudence examination",
+  "per": "attempt",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lxiii-601"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
   "amount": 250,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-la:psychologist",
   "id": "fee:us-la:psy-oral",
@@ -421,7 +439,7 @@
  {
   "amount": 400,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-la:psychologist",
   "id": "fee:us-la:psy-renewal",

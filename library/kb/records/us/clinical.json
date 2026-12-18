@@ -150,7 +150,7 @@
  {
   "amount": 275,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "exam:us:nce",
   "id": "fee:us:nce",
@@ -210,7 +210,7 @@
  {
   "amount": 295,
   "audience": "member",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us:pmhnp-bc",
   "id": "fee:us:pmhnp-member",
@@ -232,7 +232,7 @@
  {
   "amount": 395,
   "audience": "nonmember",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us:pmhnp-bc",
   "id": "fee:us:pmhnp-nonmember",
@@ -880,11 +880,11 @@
   "name": "PracticeTestGeeks: NCE registration timeline 2026 (fee)",
   "notes": "Fee figure only; confirm on NBCC's application page.",
   "place": "place:us",
-  "publisher": "PracticeTestGeeks",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Kentucky Board of Licensed Professional Counselors (NCE registration form: $275 for the NCE or NCMHCE)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://practicetestgeeks.com/nce/nce-test-dates/amp"
+  "url": "https://lpc.ky.gov/Documents/NCE%20Registration%20Form.pdf"
  },
  {
   "id": "source:us:nclex-fees",
@@ -914,10 +914,10 @@
   "name": "RegisteredNursing.org: PMHNP-BC costs",
   "notes": "Membership price breakdown; confirm on ANCC's application.",
   "place": "place:us",
-  "publisher": "RegisteredNursing.org",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "American Nurses Credentialing Center",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.registerednursing.org/certification/psychiatric-mental-health-nurse/"
+  "url": "https://www.nursingworld.org/our-certifications/psychiatric-mental-health-nurse-practitioner/"
  }
 ]

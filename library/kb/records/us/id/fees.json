@@ -73,14 +73,14 @@
   "type": "fee"
  },
  {
-  "amount": 500,
+  "amount": 650,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-id:cpss",
   "id": "fee:us-id:cpss-training",
   "name": "CPSS training (typical cost, exam included)",
-  "notes": "Approximate, from a secondary source; trainers set their own prices. IDAPA 16.07.19 sets no certification or renewal fee.",
+  "notes": "One state-recognized trainer's price; other recognized trainers set their own. Certification itself has no separate fee.",
   "per": "once",
   "place": "place:us-id",
   "sources": [

@@ -2,7 +2,7 @@
  {
   "amount": 250,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wy:aprn",
   "id": "fee:us-wy:aprn-application",
@@ -21,7 +21,7 @@
  {
   "amount": 180,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wy:aprn",
   "id": "fee:us-wy:aprn-renewal",
@@ -39,7 +39,7 @@
  {
   "amount": 70,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wy:aprn",
   "id": "fee:us-wy:aprn-rx",
@@ -170,7 +170,7 @@
  {
   "amount": 375,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wy:lpc",
   "id": "fee:us-wy:lpc-application",
@@ -187,6 +187,27 @@
    }
   ],
   "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-wy:lpc",
+  "id": "fee:us-wy:lpc-license",
+  "name": "License (initial discipline)",
+  "per": "once",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lpc-app"
+   },
+   {
+    "source": "source:us-wy:wy-mh-fees-rule"
+   }
+  ],
+  "stage": "initial_license",
   "type": "fee"
  },
  {
@@ -267,12 +288,12 @@
  {
   "amount": 80,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wy:pa",
   "id": "fee:us-wy:pa-renewal",
   "name": "Annual renewal",
-  "notes": "$10 for calendar year 2026.",
+  "notes": "The board cut it to $10 for calendar year 2026 only.",
   "per": "year",
   "place": "place:us-wy",
   "sources": [
@@ -286,7 +307,7 @@
  {
   "amount": 75,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wy:pharmacist",
   "id": "fee:us-wy:pharm-initial",
@@ -305,7 +326,7 @@
  {
   "amount": 100,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wy:pharmacist",
   "id": "fee:us-wy:pharm-renewal",
@@ -324,7 +345,7 @@
  {
   "amount": 275,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wy:psychologist",
   "id": "fee:us-wy:psy-application",
@@ -342,7 +363,7 @@
  {
   "amount": 200,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wy:psychologist",
   "id": "fee:us-wy:psy-initial",
@@ -361,7 +382,7 @@
  {
   "amount": 200,
   "audience": "everyone",
-  "checked": "2026-12-04",
+  "checked": "2026-12-18",
   "currency": "USD",
   "for": "credential:us-wy:psychologist",
   "id": "fee:us-wy:psy-renewal",

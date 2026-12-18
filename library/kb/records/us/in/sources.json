@@ -15,33 +15,33 @@
   "kind": "fee_schedule",
   "name": "839 IAC 1-2-5, Fees (Behavioral Health and Human Services Licensing Board)",
   "place": "place:us-in",
-  "publisher": "Indiana BHHSLB (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Indiana Legislative Services Agency (Indiana Administrative Code)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/indiana/839-IAC-1-2-5"
+  "url": "https://iar.iga.in.gov/latestArticle/839/1"
  },
  {
   "id": "source:us-in:in-856-1-27-1",
   "kind": "fee_schedule",
   "name": "856 IAC 1-27-1, Fees (Board of Pharmacy)",
   "place": "place:us-in",
-  "publisher": "Indiana Board of Pharmacy (via Casetext mirror)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Indiana Administrative Code, 856 IAC 1-27-1 (Indiana Board of Pharmacy)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://d1tvxue8o4w0fl.cloudfront.net/regulation/indiana-administrative-code/title-856-indiana-board-of-pharmacy/article-1-pharmacies-and-pharmacists/rule-856-iac-1-27-fee-structure/section-856-iac-1-27-1-fees"
+  "url": "https://iar.iga.in.gov/latestArticle/856/1"
  },
  {
   "id": "source:us-in:in-868-12-1-5",
   "kind": "fee_schedule",
   "name": "868 IAC 1.1-12-1.5, Fees (State Psychology Board)",
   "place": "place:us-in",
-  "publisher": "Indiana State Psychology Board (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Indiana Administrative Code, 868 IAC 1.1-12-1.5 (State Psychology Board)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/indiana/title-868/article-1-1/rule-1-12/section-5"
+  "url": "https://iar.iga.in.gov/latestArticle/868/1.1"
  },
  {
   "id": "source:us-in:in-aamft",
@@ -266,13 +266,13 @@
  {
   "id": "source:us-in:in-np-guide",
   "kind": "handbook",
-  "name": "NursingLicensure.org: Indiana nurse practitioner requirements (June 2026)",
+  "name": "Indiana Administrative Code, 848 IAC 5-3-1: fees and requirements",
   "place": "place:us-in",
-  "publisher": "NursingLicensure.org",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Indiana Administrative Code, 848 IAC 5-3-1 (Indiana State Board of Nursing)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.nursinglicensure.org/np-state/indiana-nurse-practitioner/"
+  "url": "https://iar.iga.in.gov/latestArticle/848/5"
  },
  {
   "id": "source:us-in:in-pa-app",

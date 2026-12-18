@@ -59,11 +59,11 @@
   "kind": "fee_schedule",
   "name": "La. Admin. Code tit. 46, pt. LIII, §115, Fees (pharmacy)",
   "place": "place:us-la",
-  "publisher": "Louisiana Board of Pharmacy (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Louisiana Board of Pharmacy (LAC 46:LIII.115, Oct 2025 compilation)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/louisiana/title-46/part-liii/chapter-1/section-liii-115"
+  "url": "https://www.pharmacy.la.gov/assets/docs/Regulations/2025-10_46v53-22.pdf"
  },
  {
   "id": "source:us-la:la-lmft-app-form",
@@ -147,11 +147,11 @@
   "kind": "fee_schedule",
   "name": "La. Admin. Code tit. 46, pt. LXIII, §601, Licensing fees (psychologists)",
   "place": "place:us-la",
-  "publisher": "Louisiana State Board of Examiners of Psychologists (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Louisiana Office of the State Register (Louisiana Administrative Code, Title 46, Part LXIII, revised October 2025)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/louisiana/title-46/part-lxiii/subpart-1/chapter-6/section-lxiii-601"
+  "url": "https://wwwcfprd.doa.louisiana.gov/boardsandcommissions/RulesAndRegulations/34_46v63rev%2010-2025.pdf"
  },
  {
   "id": "source:us-la:la-lxiii-703",
@@ -279,33 +279,33 @@
   "kind": "fee_schedule",
   "name": "La. Admin. Code tit. 46, pt. XLV, §149, Physician assistant certification fee",
   "place": "place:us-la",
-  "publisher": "Louisiana State Board of Medical Examiners (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Louisiana State Board of Medical Examiners",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/louisiana/La-Admin-Code-tit-46-SS-XLV-149"
+  "url": "https://www.lsbme.la.gov/content/application-instructions-initial-licensure-physician-assistant"
  },
  {
   "id": "source:us-la:la-xlv-153",
   "kind": "fee_schedule",
   "name": "La. Admin. Code tit. 46, pt. XLV, §153, Physician assistant annual renewal",
   "place": "place:us-la",
-  "publisher": "Louisiana State Board of Medical Examiners (via Casetext)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Louisiana State Board of Medical Examiners, 2026 PA rule notice (LAC 46:XLV.153) filed with the Attorney General",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://d1tvxue8o4w0fl.cloudfront.net/regulation/louisiana-administrative-code/title-46-professional-and-occupational-standards/part-xlv-medical-professions/subpart-1-general/chapter-1-fees-and-costs/subchapter-e-physicians-assistants-fees/section-xlv-153-annual-renewal"
+  "url": "https://www.ag.state.la.us/Files/OLRP/Reviews/Louisiana%20State%20Board%20of%20Medical%20Examiners/2026.08024%20LSBME%20Governing%20Physician%20Assistants/Submission%20Documents/PA%20NOI%20redline.pdf"
  },
  {
   "id": "source:us-la:la-xlv-233",
   "kind": "fee_schedule",
   "name": "La. Admin. Code tit. 46, pt. XLV, §233, Medical psychologist licensure fees",
   "place": "place:us-la",
-  "publisher": "Louisiana State Board of Medical Examiners (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Louisiana State Board of Medical Examiners",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/louisiana/La-Admin-Code-tit-46-SS-XLV-233"
+  "url": "https://lsbme.la.gov/content/application-instructions-initial-licensure-medical-psychology"
  },
  {
   "id": "source:us-la:la-xlv-235",
@@ -334,22 +334,22 @@
   "kind": "fee_schedule",
   "name": "La. Admin. Code tit. 46, pt. XLVII, §3341, Fees (nursing)",
   "place": "place:us-la",
-  "publisher": "Louisiana State Board of Nursing (via Cornell LII)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Louisiana State Board of Nursing (final rule, LAC 46:XLVII.3341)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://www.law.cornell.edu/regulations/louisiana/La-Admin-Code-tit-46-SS-XLVII-3341"
+  "url": "https://www.lsbn.state.la.us/wp-content/uploads/rulemaking/3324finalrulech34.pdf"
  },
  {
   "id": "source:us-la:la-xxv-313",
   "kind": "fee_schedule",
   "name": "La. Admin. Code tit. 46, pt. XXV, §313, Fees (social work)",
   "place": "place:us-la",
-  "publisher": "Louisiana State Board of Social Work Examiners (via Justia)",
-  "retrieved": "2026-12-04",
-  "tier": "secondary",
+  "publisher": "Louisiana State Board of Social Work Examiners rules (LAC 46:XXV.313), Division of Administration, Oct 2025",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
   "type": "source",
-  "url": "https://regulations.justia.com/states/louisiana/title-46/part-xxv/chapter-3/section-xxv-313"
+  "url": "https://wwwcfprd.doa.louisiana.gov/boardsandcommissions/RulesAndRegulations/41_Rules_10-20-25.pdf"
  },
  {
   "id": "source:us-la:la-xxv-503",
