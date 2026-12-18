@@ -74,6 +74,9 @@
   "kind": "government",
   "name": "Colorado Natural Medicine Program (facilitator and business licensing)",
   "notes": "Facilitators need 150 hours of state-approved training, a 40-hour practicum, 40 hours of consultation and Basic Life Support, and must be 21 or older. Licensed clinicians (counselors, social workers, psychologists, nurses, doctors) can add a clinical facilitator license. Jobs exist at healing centers and licensed businesses.",
+  "offers": [
+   "projecttype:world:legal-setting-placement"
+  ],
   "place": "place:us-co",
   "psychedelic": true,
   "relatedTo": [

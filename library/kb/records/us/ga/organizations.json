@@ -62,6 +62,9 @@
   "kind": "training_program",
   "name": "Emory Psychedelic Training and Education Center",
   "notes": "Foundational trainings start in early 2027; psilocybin practitioner trainings will follow regulatory approval of psilocybin, expected in 2027.",
+  "offers": [
+   "projecttype:world:legal-setting-placement"
+  ],
   "place": "place:us-ga",
   "psychedelic": true,
   "relatedTo": [

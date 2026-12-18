@@ -153,5 +153,28 @@ def run(expect, failures):
            "engine: a degree step with no level in its name takes the entry level its summary names", failures)
     expect(engine._time({"kind": "skill"}) == {"alongside": True} and engine._time({"kind": "position"}) == {"varies": True},
            "engine: skills count as alongside other steps; a job with no length is not counted", failures)
+    K3 = kb()
+    R3 = K3["records"]
+    R3["projecttype:world:shifts"] = rec("projecttype:world:shifts", place="place:world", name="Supervised shifts",
+                                         satisfies=["requirement:world:hours"], does="Take supervised shifts.",
+                                         supplies=["project", "organization"])
+    R3["projecttype:world:other"] = rec("projecttype:world:other", place="place:world", name="Something else",
+                                        satisfies=["requirement:world:none"], does="x", supplies=["self"])
+    R3["organization:zz-e:line"] = rec("organization:zz-e:line", place="place:zz-e", kind="network", psychedelic=False,
+                                       offers=["projecttype:world:shifts"], name="Support line")
+    R3["organization:zz-e:club"] = rec("organization:zz-e:club", place="place:zz-e", kind="network", psychedelic=False,
+                                       offers=["projecttype:world:other"], name="Club")
+    w = engine.breakdown(K3, "helper", "zz-e", today=TODAY)
+    hs = step(w, "requirement:world:hours")
+    expect(hs["projectTypes"] == ["projecttype:world:shifts"] and "projecttype:world:shifts" in w["projectTypes"],
+           "engine: a step names the project types that satisfy it", failures)
+    expect("organization:zz-e:line" in hs["opportunities"],
+           "engine: an organization that offers a step's project type goes on that step, psychedelic or not", failures)
+    expect(not any(o["record"] == "organization:zz-e:club" for o in w["opportunities"]["all"]),
+           "engine: a non-psychedelic organization appears only when it offers something the route needs", failures)
+    del R3["organization:zz-e:line"]
+    w2 = engine.breakdown(K3, "helper", "zz-e", today=TODAY)
+    expect("What counts: Supervised shifts." in engine.to_markdown(w2),
+           "engine: a step with nowhere to do it says what counts and who supplies it", failures)
     m = engine.to_markdown(b)
     expect("[no source]" not in m and "## Sources" in m, "engine: every printed line cites a source", failures)

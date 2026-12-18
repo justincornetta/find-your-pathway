@@ -238,14 +238,26 @@ const PathEngine = (() => {
     const atLeast = {}; for (const [c, v] of Object.entries(totals)) atLeast[c] = { low: v[0], high: v[1] };
     return { oneTime, ongoing, other, atLeast, unpublished };
   }
+  // Project types that satisfy a requirement: what hands-on experience counts, and who can supply it.
+  let PT_INDEX = null, PT_RECS = null;
+  function projectTypesFor(recs, reqId) {
+    if (PT_RECS !== recs) {
+      PT_INDEX = {}; PT_RECS = recs;
+      for (const p of Object.values(recs)) if (p.type === "projecttype")
+        for (const q of p.satisfies || []) (PT_INDEX[q] = PT_INDEX[q] || []).push(p.id);
+    }
+    return (PT_INDEX[reqId] || []).slice().sort(cmp);
+  }
   function opportunities(recs, kb, today, R, ch, steps) {
     const local = ch.filter(p => p !== "place:world" && p !== "place:eu");
     const related = new Set(R.related || []); const field = R.field;
+    const wanted = new Set(); for (const s of steps) if (s.status !== "done") for (const pt of s.projectTypes || []) wanted.add(pt);
+    const offersWanted = o => (o.offers || []).some(x => wanted.has(x));
     const fld = rid => (recs[rid] || {}).field;
     const tier = o => {
       const rel = o.relatedTo || [];
       if (rel.includes(R.id)) return 1;
-      if (rel.some(x => related.has(x))) return 2;
+      if (rel.some(x => related.has(x)) || offersWanted(o)) return 2;
       if (rel.some(x => fld(x) === field)) return 3;
       return 4;
     };
@@ -254,14 +266,19 @@ const PathEngine = (() => {
     const kids = !local.length ? [] : Object.values(recs).filter(p => p.type === "place" && p.parent === local[0]).map(p => p.id).sort(cmp);
     const scope = local.concat(kids);
     const at = o => Math.min(scope.indexOf(o.place), local.length);
-    const orgs = Object.values(recs).filter(o => o.type === "organization" && o.psychedelic && scope.includes(o.place));
+    // Psychedelic organizations, plus any other organization that supplies experience one of this route's steps needs.
+    const orgs = Object.values(recs).filter(o => o.type === "organization" && scope.includes(o.place) && (o.psychedelic || offersWanted(o)));
     orgs.sort((a, b) => cmpTuple([at(a), tier(a), lower(a.name)], [at(b), tier(b), lower(b.name)]));
     const all = orgs.map(o => line(recs, kb, today, o, {
       kind: o.kind ?? null, url: o.url ?? null, tier: tier(o), placeOf: o.place,
       fits: (o.relatedTo || []).filter(x => has(recs, x) && x.startsWith("role:")).map(x => recs[x].name), does: o.role ?? null,
+      offers: (o.offers || []).slice().sort(cmp), careers: o.careers ?? null,
     }));
     for (const o of all) {
       if (o.tier > 3) continue;
+      // An organization that offers the project type a step needs goes on every such step.
+      const offered = steps.filter(s => s.status !== "done" && (s.projectTypes || []).some(x => o.offers.includes(x)));
+      if (offered.length) { for (const s of offered) s.opportunities.push(o.record); continue; }
       const kinds = OPP_STEP_KINDS[o.kind] || [];
       for (const s of steps) if (kinds.includes(s.kind) && s.status !== "done") { s.opportunities.push(o.record); break; }
     }
@@ -350,6 +367,7 @@ const PathEngine = (() => {
       outSteps.push(line(recs, kb, today, q, {
         order: s.order, optional: !!s.optional, kind: q.kind ?? null, summary: q.summary ?? null, status: st, statusNote: why,
         route: s.route, conditions: studentNote(q.conditions), time: time(q, ch), questions: [], opportunities: [], changes: [],
+        projectTypes: projectTypesFor(recs, q.id),
       }));
     }
     const routeIds = new Set(mainRoutes.map(r => r.id));
@@ -390,6 +408,12 @@ const PathEngine = (() => {
     let others = byRank(cands).filter(r => !mainRoutes.includes(r) && !WAIVER_KINDS.has(r.kind));
     others = others.concat(local.slice(1).filter(r => !others.includes(r)));
     const otherLines = others.slice(0, OTHER_ROUTES).map(r => line(recs, kb, today, r, { kind: r.kind ?? null, summary: r.summary ?? null, credential: r.credential ?? null, steps: r.steps.length }));
+    const projectTypeLines = {};
+    for (const st of outSteps) for (const pt of st.projectTypes || []) if (!(pt in projectTypeLines)) {
+      const r = recs[pt];
+      projectTypeLines[pt] = line(recs, kb, today, r, { does: r.does ?? null, deliverable: r.deliverable ?? null, supplies: r.supplies ?? null,
+        hosts: r.hosts ?? null, hoursPerWeek: r.hoursPerWeek ?? null, months: r.months ?? null });
+    }
     const timeSources = {};
     for (const st of outSteps) for (const i of st.time.sources || []) if (has(recs, i)) timeSources[i] = { id: i, name: recs[i].name ?? null, url: recs[i].url ?? null, tier: recs[i].tier ?? null };
     return {
@@ -399,7 +423,7 @@ const PathEngine = (() => {
       chain: ch, opportunities: opps, law,
       routes: mainRoutes.map(r => line(recs, kb, today, r, { kind: r.kind ?? null, credential: r.credential ?? null })),
       alreadyHeld: already, steps: outSteps, totals: { time: timeOut, fees: feeOut }, waivers, otherRoutes: otherLines,
-      hiddenRoutes: hidden, notes, dataAsOf: kb.dataAsOf, timeSources,
+      hiddenRoutes: hidden, notes, projectTypes: projectTypeLines, dataAsOf: kb.dataAsOf, timeSources,
     };
   }
   function money(cur, lo, hi) {

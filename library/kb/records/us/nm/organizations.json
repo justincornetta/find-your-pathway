@@ -5,6 +5,9 @@
   "kind": "government",
   "name": "New Mexico Medical Psilocybin Program (Department of Health)",
   "notes": "Being built: the state aims to enroll first patients by the end of December 2026 (legal deadline December 31, 2027). Training rules are still being drafted; licensed clinicians are prioritized at launch, a reciprocity track for Colorado- and Oregon-trained New Mexico residents is proposed, and co-facilitator roles are under discussion. Advisory board meetings are public.",
+  "offers": [
+   "projecttype:world:legal-setting-placement"
+  ],
   "place": "place:us-nm",
   "psychedelic": true,
   "relatedTo": [

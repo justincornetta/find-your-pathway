@@ -194,6 +194,7 @@ sup.c a{font-size:12px;text-decoration:none;color:var(--vi);margin-left:1px}
 .opp b{color:var(--ink)}
 .opp p{margin:4px 0 0;font-size:14px;color:var(--mut)}
 @media(max-width:900px){.qs3{grid-template-columns:1fr}.total{grid-template-columns:1fr}}
+.rsteps .wc{color:var(--muted)}.rsteps .wc b{color:var(--ink);font-weight:600}.rsteps .wanted{display:inline-block;margin-top:2px;padding:0 6px;border-radius:5px;background:var(--sun-tint,#FFF3C4);color:#6B5000;font-size:13px}
 </style>
 <section class="view wrap bm" id="v-route">
 <p class="intro">Answer three questions and see the route from where you are to the career you want: each step, how long it usually takes, what it costs, and the programs, courses, trials and jobs that can help along the way. Every line links to its source.</p>
@@ -247,17 +248,30 @@ sup.c a{font-size:12px;text-decoration:none;color:var(--vi);margin-left:1px}
 .st.live,.st.soon{background:#DDEFE3;color:#1F5E3A}.st.held,.st.review{background:var(--stint);color:var(--sdeep)}.st.paused,.st.closed{background:var(--lav);color:var(--mut)}
 @media(max-width:900px){.obf{grid-template-columns:1fr 1fr}.obform{grid-template-columns:1fr}}
 @media(max-width:560px){.obf{grid-template-columns:1fr}.oc dl{grid-template-columns:1fr}}
+.comp{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.comp div{border:1px solid var(--rule);border-radius:8px;padding:10px 12px;background:var(--sf);font-size:13px;line-height:1.4}
+.comp div.h{background:var(--lav)}
+.comp b{display:block;color:var(--ink);font-size:14px;margin-bottom:2px}.comp span{color:var(--mut)}
+.wt .pri{display:inline-block;padding:0 6px;border-radius:5px;background:var(--stint);color:var(--sdeep);font-size:12px;font-weight:700}
+@media(max-width:900px){.comp{grid-template-columns:1fr 1fr}}
 </style>
 <section class="view wrap ob" id="v-board">
-<p class="intro">Open projects you can join now: short, hands-on projects that IPN Labs checks before they go live, and paid jobs from Work in Psychedelics. The same listings appear inside Build my route and Explore careers, on the steps they help with.</p>
+<p class="intro">Open projects fills the "get experience" steps of your route. IPN Connect has five parts: three run automatically and two are filled by IPN people. Every listing names the kind of experience it gives, so it shows up inside Build my route on the step that needs it.</p>
+<div class="comp" aria-label="The five parts of IPN Connect">
+<div><b>Career routes</b><span>Automated. Steps, laws and costs for each career, from primary sources.</span></div>
+<div><b>Organizations doing this work</b><span>Automated. Vetted organizations, tagged with the experience they offer.</span></div>
+<div><b>Recently posted jobs</b><span>Automated feed. Work in Psychedelics first, then the careers pages of organizations in the library.</span></div>
+<div class="h"><b>IPN live projects</b><span>Filled by IPN. Projects from U-PEP faculty, investigators and IPN teams, checked before they go live.</span></div>
+<div class="h"><b>IPN Labs Fellowship</b><span>Filled by IPN. Shown here when a cohort opens.</span></div>
+</div>
 <div class="next" style="margin:0 0 14px">Prototype. Every IPN project here is an example, not a real posting, and the Work in Psychedelics partnership is proposed, not agreed. Applying will happen through the IPN member portal.</div>
-<div class="obsub" role="group" aria-label="Open projects views"><button data-v="list" aria-pressed="true">Board</button><button data-v="post" aria-pressed="false">Post a project</button><button data-v="coord" aria-pressed="false">Coordinator view <span id="obhc"></span></button></div>
+<div class="obsub" role="group" aria-label="Open projects views"><button data-v="list" aria-pressed="true">Board</button><button data-v="post" aria-pressed="false">Post a project</button><button data-v="wanted" aria-pressed="false">Projects wanted</button><button data-v="coord" aria-pressed="false">Coordinator view <span id="obhc"></span></button></div>
 <div id="ob-list">
 <div class="obf">
 <div><label for="obfield">Field</label><select id="obfield"></select></div>
 <div><label for="obplace">Place</label><select id="obplace"></select></div>
 <div><label for="obstage">Career stage</label><select id="obstage"><option value="">Any stage</option></select></div>
-<div class="ck"><label><input type="checkbox" id="obremote" checked> Include remote</label><label><input type="checkbox" id="obipn" checked> IPN projects</label><label><input type="checkbox" id="obwip" checked> Paid jobs</label><label><input type="checkbox" id="obqual"> Only ones I qualify for</label></div>
+<div class="ck"><label><input type="checkbox" id="obremote" checked> Include remote</label><label><input type="checkbox" id="obipn" checked> IPN live projects</label><label><input type="checkbox" id="obwip" checked> Recently posted jobs</label><label><input type="checkbox" id="obqual"> Only ones I qualify for</label></div>
 </div>
 <p class="empty" id="obcount" style="margin:12px 0 0;font-size:14px"></p>
 <div id="oblist" aria-live="polite"><p class="empty">Loading listings…</p></div>
@@ -268,6 +282,7 @@ sup.c a{font-size:12px;text-decoration:none;color:var(--vi);margin-left:1px}
 <div class="full"><label for="pf-title">Project title</label><input id="pf-title" required></div>
 <div><label for="pf-host">Host organization</label><input id="pf-host" required></div>
 <div><label for="pf-type">Project type</label><select id="pf-type"></select></div>
+<div><label for="pf-pt">Experience it gives</label><select id="pf-pt"></select></div>
 <div class="full"><label for="pf-desc">What the member will do and deliver</label><textarea id="pf-desc" rows="3"></textarea></div>
 <div><label for="pf-mode">Where</label><select id="pf-mode"><option value="remote">Remote</option><option value="in-person">In person</option><option value="hybrid">Hybrid</option></select></div>
 <div><label for="pf-place">Place (for in-person or hybrid)</label><select id="pf-place"></select></div>
@@ -287,6 +302,10 @@ sup.c a{font-size:12px;text-decoration:none;color:var(--vi);margin-left:1px}
 <div class="full"><button type="submit" class="btn" style="height:44px;padding:0 20px;border-radius:8px;border:0;background:var(--vi);color:#fff;font-weight:600;cursor:pointer">Submit for review</button></div>
 </form>
 <div id="obpostout" aria-live="polite"></div></div>
+</div>
+<div id="ob-wanted" hidden>
+<div class="card"><h3 style="font-size:20px">Projects wanted</h3><p class="empty" style="font-size:14px">Worked backwards from every career in the library, at United States scope: the kinds of hands-on experience routes require, what already supplies them, and where IPN live projects are still needed. Marked rows are the recruiting list for U-PEP faculty, investigators and IPN teams.</p>
+<div id="obwanted"></div></div>
 </div>
 <div id="ob-coord" hidden>
 <div class="card"><h3 style="font-size:20px">Coordinator view</h3><p class="empty" style="font-size:14px">The checker runs on every listing when the board loads. It fixes what it safely can, holds anything that breaks the listing standard, and flags what is worth a look.</p>
@@ -602,14 +621,26 @@ const PathEngine = (() => {
     const atLeast = {}; for (const [c, v] of Object.entries(totals)) atLeast[c] = { low: v[0], high: v[1] };
     return { oneTime, ongoing, other, atLeast, unpublished };
   }
+  // Project types that satisfy a requirement: what hands-on experience counts, and who can supply it.
+  let PT_INDEX = null, PT_RECS = null;
+  function projectTypesFor(recs, reqId) {
+    if (PT_RECS !== recs) {
+      PT_INDEX = {}; PT_RECS = recs;
+      for (const p of Object.values(recs)) if (p.type === "projecttype")
+        for (const q of p.satisfies || []) (PT_INDEX[q] = PT_INDEX[q] || []).push(p.id);
+    }
+    return (PT_INDEX[reqId] || []).slice().sort(cmp);
+  }
   function opportunities(recs, kb, today, R, ch, steps) {
     const local = ch.filter(p => p !== "place:world" && p !== "place:eu");
     const related = new Set(R.related || []); const field = R.field;
+    const wanted = new Set(); for (const s of steps) if (s.status !== "done") for (const pt of s.projectTypes || []) wanted.add(pt);
+    const offersWanted = o => (o.offers || []).some(x => wanted.has(x));
     const fld = rid => (recs[rid] || {}).field;
     const tier = o => {
       const rel = o.relatedTo || [];
       if (rel.includes(R.id)) return 1;
-      if (rel.some(x => related.has(x))) return 2;
+      if (rel.some(x => related.has(x)) || offersWanted(o)) return 2;
       if (rel.some(x => fld(x) === field)) return 3;
       return 4;
     };
@@ -618,14 +649,19 @@ const PathEngine = (() => {
     const kids = !local.length ? [] : Object.values(recs).filter(p => p.type === "place" && p.parent === local[0]).map(p => p.id).sort(cmp);
     const scope = local.concat(kids);
     const at = o => Math.min(scope.indexOf(o.place), local.length);
-    const orgs = Object.values(recs).filter(o => o.type === "organization" && o.psychedelic && scope.includes(o.place));
+    // Psychedelic organizations, plus any other organization that supplies experience one of this route's steps needs.
+    const orgs = Object.values(recs).filter(o => o.type === "organization" && scope.includes(o.place) && (o.psychedelic || offersWanted(o)));
     orgs.sort((a, b) => cmpTuple([at(a), tier(a), lower(a.name)], [at(b), tier(b), lower(b.name)]));
     const all = orgs.map(o => line(recs, kb, today, o, {
       kind: o.kind ?? null, url: o.url ?? null, tier: tier(o), placeOf: o.place,
       fits: (o.relatedTo || []).filter(x => has(recs, x) && x.startsWith("role:")).map(x => recs[x].name), does: o.role ?? null,
+      offers: (o.offers || []).slice().sort(cmp), careers: o.careers ?? null,
     }));
     for (const o of all) {
       if (o.tier > 3) continue;
+      // An organization that offers the project type a step needs goes on every such step.
+      const offered = steps.filter(s => s.status !== "done" && (s.projectTypes || []).some(x => o.offers.includes(x)));
+      if (offered.length) { for (const s of offered) s.opportunities.push(o.record); continue; }
       const kinds = OPP_STEP_KINDS[o.kind] || [];
       for (const s of steps) if (kinds.includes(s.kind) && s.status !== "done") { s.opportunities.push(o.record); break; }
     }
@@ -714,6 +750,7 @@ const PathEngine = (() => {
       outSteps.push(line(recs, kb, today, q, {
         order: s.order, optional: !!s.optional, kind: q.kind ?? null, summary: q.summary ?? null, status: st, statusNote: why,
         route: s.route, conditions: studentNote(q.conditions), time: time(q, ch), questions: [], opportunities: [], changes: [],
+        projectTypes: projectTypesFor(recs, q.id),
       }));
     }
     const routeIds = new Set(mainRoutes.map(r => r.id));
@@ -754,6 +791,12 @@ const PathEngine = (() => {
     let others = byRank(cands).filter(r => !mainRoutes.includes(r) && !WAIVER_KINDS.has(r.kind));
     others = others.concat(local.slice(1).filter(r => !others.includes(r)));
     const otherLines = others.slice(0, OTHER_ROUTES).map(r => line(recs, kb, today, r, { kind: r.kind ?? null, summary: r.summary ?? null, credential: r.credential ?? null, steps: r.steps.length }));
+    const projectTypeLines = {};
+    for (const st of outSteps) for (const pt of st.projectTypes || []) if (!(pt in projectTypeLines)) {
+      const r = recs[pt];
+      projectTypeLines[pt] = line(recs, kb, today, r, { does: r.does ?? null, deliverable: r.deliverable ?? null, supplies: r.supplies ?? null,
+        hosts: r.hosts ?? null, hoursPerWeek: r.hoursPerWeek ?? null, months: r.months ?? null });
+    }
     const timeSources = {};
     for (const st of outSteps) for (const i of st.time.sources || []) if (has(recs, i)) timeSources[i] = { id: i, name: recs[i].name ?? null, url: recs[i].url ?? null, tier: recs[i].tier ?? null };
     return {
@@ -763,7 +806,7 @@ const PathEngine = (() => {
       chain: ch, opportunities: opps, law,
       routes: mainRoutes.map(r => line(recs, kb, today, r, { kind: r.kind ?? null, credential: r.credential ?? null })),
       alreadyHeld: already, steps: outSteps, totals: { time: timeOut, fees: feeOut }, waivers, otherRoutes: otherLines,
-      hiddenRoutes: hidden, notes, dataAsOf: kb.dataAsOf, timeSources,
+      hiddenRoutes: hidden, notes, projectTypes: projectTypeLines, dataAsOf: kb.dataAsOf, timeSources,
     };
   }
   function money(cur, lo, hi) {
@@ -825,6 +868,7 @@ const OpenProjects = (() => {
       if (x.type === 'clinical' && HUMAN.test(x.desc || '') && !x.req.includes('license') && !x.supervisor) need.push('Clinical contact needs a license requirement or a licensed supervisor');
       if (!x.pay && (x.req.includes('license') || x.req.includes('grad')) && x.hours > 5) note.push('Asks a lot for unpaid work: consider a stipend or fewer hours');
       if (!x.pay && x.req.length >= 4) note.push('Long requirement list for unpaid work: could shut out newer members');
+      if (!(x.projectTypes || []).length) note.push('Name the kind of experience it gives, so it shows up on the route steps that need it');
       if (!x.desc) need.push('Describe the deliverable');
       if (!x.weeks) need.push('Add a fixed length');
       if (!x.pay && x.hours > 10 && !x.timeText) need.push(`${x.hours} unpaid hours a week is over the 10-hour cap`);
@@ -858,7 +902,13 @@ const OpenProjects = (() => {
   // Listings for one route: in the student's chain of places (or remote and open to it),
   // ranked like the engine's opportunity tiers: names the role, a related role, then the same field.
   // roleInfo(id) -> {field, also, related}; chainIds are bare place ids (us-fl, us, world).
-  function forRoute(results, roleId, chainIds, have, roleInfo) {
+  // The five parts of IPN Connect, plus schooling and the member's own life, in member words.
+  const COMPONENTS = {
+    organization: 'Organizations doing this work', posted: 'Recently posted jobs', project: 'IPN live projects',
+    fellowship: 'IPN Labs Fellowship', school: 'A degree, residency or training program', self: 'Your own life and community',
+  };
+  function forRoute(results, roleId, chainIds, have, roleInfo, wanted) {
+    const want = new Set(wanted || []);
     const role = roleInfo(roleId) || {};
     const rel = new Set(role.related || []), roleField = new Set([role.field, ...(role.also || [])]);
     const ch = chainIds.map(c => String(c).replace(/^place:/, ''));
@@ -867,23 +917,27 @@ const OpenProjects = (() => {
     for (const r of results) {
       if (!visible(r) || !inPlace(r.x)) continue;
       const roles = r.x.roles;
-      const tier = roles.includes(roleId) ? 1 : roles.some(i => rel.has(i)) ? 2 : roles.some(i => roleField.has((roleInfo(i) || {}).field)) ? 3 : 0;
+      const gives = (r.x.projectTypes || []).some(t => want.has(t));
+      const tier = roles.includes(roleId) ? 1 : (roles.some(i => rel.has(i)) || gives) ? 2 : roles.some(i => roleField.has((roleInfo(i) || {}).field)) ? 3 : 0;
       if (!tier) continue;
       out.push({ ...r, tier, missing: missing(r.x, have), confirm: toConfirm(r.x, have) });
     }
     return out.sort((a, b) => a.tier - b.tier || a.missing.length - b.missing.length || (a.x.src === b.x.src ? 0 : a.x.src === 'ipn' ? -1 : 1) || a.x.title.localeCompare(b.x.title));
   }
-  // Attach each listing to the first open step it helps with.
+  // A listing that gives the experience a step needs goes on every such step; otherwise on the first open step of a matching kind.
   function attach(steps, list) {
     const by = {};
     for (const l of list) {
+      const pts = l.x.projectTypes || [];
+      const fit = steps.filter(s => s.status !== 'done' && (s.projectTypes || []).some(t => pts.includes(t)));
+      if (fit.length) { for (const s of fit) (by[s.record] = by[s.record] || []).push(l); continue; }
       const kinds = STEP_KINDS[l.x.type] || [];
       const s = steps.find(s => s.status !== 'done' && kinds.includes(s.kind));
       if (s) (by[s.record] = by[s.record] || []).push(l);
     }
     return by;
   }
-  return { STAGES, TYPES, QUALS, check, visible, haveFrom, missing, toConfirm, forRoute, attach };
+  return { STAGES, TYPES, QUALS, COMPONENTS, check, visible, haveFrom, missing, toConfirm, forRoute, attach };
 })();
 if (typeof module !== 'undefined') module.exports = OpenProjects;
 
@@ -894,7 +948,7 @@ const $q = s => document.querySelector(s);
 const escH = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const TODAY = new Date().toISOString().slice(0, 10);
 const FL = [['clinical','Clinical'],['research','Research'],['pharmacology','Pharmacology'],['facilitation','Facilitation'],['harm-reduction','Harm reduction'],['law-policy','Law and policy'],['education','Education'],['advocacy','Advocacy'],['industry','Industry'],['media','Media']];
-let FEED = null, KB = null, results = [], posted = [];
+let FEED = null, KB = null, WANT = null, PTN = {}, results = [], posted = [];
 try { posted = JSON.parse(localStorage.getItem('fyp-posted') || '[]'); } catch (e) {}
 const roleOf = id => KB.roles.find(r => r.id === id);
 const placeName = id => (KB.places.find(p => p.id === id) || {}).n || id;
@@ -907,12 +961,14 @@ function card(r, have) {
   const x = r.x, miss = have ? OpenProjects.missing(x, have) : [], conf = have ? OpenProjects.toConfirm(x, have) : x.req.filter(q => q !== 'none');
   const where = x.mode === 'remote' ? (x.remoteIn ? 'Remote, ' + placeName(x.remoteIn) + ' only' : 'Remote') : (x.mode === 'hybrid' ? 'Hybrid, ' : '') + (x.city || placeName(x.place));
   const fits = x.roles.filter(roleOf).map(i => roleOf(i).n);
-  let h = `<article class="oc"><div class="row">${x.src === 'wip' ? '<span class="pill paid">Paid job · Work in Psychedelics</span>' : '<span class="pill">IPN project</span>'}${x.example ? '<span class="pill ex">Example listing</span>' : ''}${x.pay === 'stipend' ? '<span class="pill paid">Stipend</span>' : ''}${r.status === 'soon' ? '<span class="pill ex">Closes soon</span>' : ''}<span class="pill">${escH(OpenProjects.TYPES[x.type] || x.type)}</span></div>`
+  let h = `<article class="oc"><div class="row">${x.src === 'wip' ? '<span class="pill paid">Recently posted · Work in Psychedelics</span>' : '<span class="pill">IPN live project</span>'}${x.example ? '<span class="pill ex">Example listing</span>' : ''}${x.pay === 'stipend' ? '<span class="pill paid">Stipend</span>' : ''}${r.status === 'soon' ? '<span class="pill ex">Closes soon</span>' : ''}<span class="pill">${escH(OpenProjects.TYPES[x.type] || x.type)}</span></div>`
     + `<h4>${escH(x.title)}</h4><p class="host">${escH(x.host)} · ${escH(where)}</p>`;
   if (x.desc) h += `<p style="margin:0">${escH(x.desc)}</p>`;
   if (x.src === 'ipn') h += `<dl>${x.trust ? `<dt>Why we trust it</dt><dd>${escH(x.trust)}</dd>` : ''}<dt>Time</dt><dd>${escH(x.timeText || `${x.hours} hours a week for ${x.weeks} weeks`)}</dd>${x.credit ? `<dt>You get back</dt><dd>${escH(x.credit)}</dd>` : ''}${x.training ? `<dt>Training</dt><dd>${escH(x.training)}</dd>` : ''}${x.supervisor ? `<dt>Supervisor</dt><dd>${escH(x.supervisor)}</dd>` : ''}${x.elig ? `<dt>Who can apply</dt><dd>${escH(x.elig)}</dd>` : ''}<dt>Career stage</dt><dd>${escH(x.stage.map(s => OpenProjects.STAGES[s]).join(', '))}</dd><dt>Closes</dt><dd>${escH(x.closes)}</dd></dl>`;
   else h += `<p class="empty" style="font-size:14px;margin:6px 0 0">Listed by Work in Psychedelics (${escH(x.category)}); copy read ${escH(x.readOn)} and may have changed.</p>`;
-  if (fits.length) h += `<p class="empty" style="font-size:14px;margin:8px 0 0">Fits: ${escH(fits.join(', '))}</p>`;
+  const gives = (x.projectTypes || []).map(i => PTN[i]).filter(Boolean);
+  if (gives.length) h += `<p class="empty" style="font-size:14px;margin:8px 0 0">Experience it gives: ${escH(gives.join('; '))}</p>`;
+  if (fits.length) h += `<p class="empty" style="font-size:14px;margin:4px 0 0">Fits: ${escH(fits.join(', '))}</p>`;
   if (miss.length) h += `<p class="miss"><b>You may be missing:</b> ${escH(miss.map(q => OpenProjects.QUALS[q]).join('; '))}</p>`;
   if (conf.length) h += `<p class="miss"><b>${have ? 'You will confirm' : 'Must-haves'}:</b> ${escH(conf.map(q => q === 'lang' && x.lang ? x.lang : OpenProjects.QUALS[q]).join('; '))}</p>`;
   h += `<div class="act">${x.src === 'wip' ? `<a href="${escH(x.apply)}" target="_blank" rel="noopener">Apply on Work in Psychedelics</a>` : `<button type="button" disabled title="Applications open through the IPN member portal">Apply through the member portal</button>`}</div></article>`;
@@ -941,6 +997,15 @@ function coord() {
   $q('#obhc').textContent = hc ? `(${hc})` : '';
   $q('#obcoord').innerHTML = results.map(r => `<tr><td data-l="Listing">${escH(r.x.title)}<br><small>${escH(r.x.host)}</small></td><td data-l="Status"><span class="st ${r.status}">${escH(r.status)}</span></td><td data-l="Fixed"><ul class="chk">${r.fix.map(t => `<li>${escH(t)}</li>`).join('')}</ul></td><td data-l="Needs a person"><ul class="chk">${r.need.map(t => `<li>${escH(t)}</li>`).join('')}</ul></td><td data-l="Worth a look"><ul class="chk">${r.note.map(t => `<li>${escH(t)}</li>`).join('')}</ul></td></tr>`).join('');
 }
+function wanted() {
+  const C = OpenProjects.COMPONENTS;
+  $q('#obwanted').innerHTML = WANT.rows.map(r => `<article class="oc wt">${r.priority ? '<span class="pri">IPN project needed</span>' : ''}<h4>${escH(r.name)}</h4>`
+    + `<p class="host">${r.careers} career${r.careers === 1 ? '' : 's'} need it · ${escH(r.fields.slice(0, 3).join(', '))}</p><p style="margin:0">${escH(r.does)}</p>`
+    + `<dl><dt>Who supplies it</dt><dd>${escH(r.supplies.map(x => C[x]).join(', '))}</dd>`
+    + `<dt>Already on those steps</dt><dd>${r.orgs.length ? r.orgs.length + ' organization' + (r.orgs.length === 1 ? '' : 's') + ', such as ' + escH(r.orgs.slice(0, 3).join('; ')) : 'No organization yet'}</dd>`
+    + `<dt>Open listings</dt><dd>${r.listings.project} real IPN project${r.listings.project === 1 ? '' : 's'}, ${r.listings.projectExamples} example, ${r.listings.posted} posted job${r.listings.posted === 1 ? '' : 's'}</dd>`
+    + `<dt>Hosts to approach</dt><dd>${escH(r.hosts)}</dd></dl></article>`).join('');
+}
 function runChecks() { results = [...FEED.listings, ...posted].map(l => OpenProjects.check(l, TODAY)); window.OPresults = results; coord(); }
 function fill() {
   $q('#obfield').innerHTML = '<option value="">All fields</option>' + FL.map(([k, l]) => `<option value="${k}">${escH(l)}</option>`).join('');
@@ -951,6 +1016,7 @@ function fill() {
   $q('#obplace').innerHTML = '<option value="">Anywhere</option>' + plo;
   $q('#pf-place').innerHTML = '<option value="">—</option>' + plo;
   $q('#obstage').innerHTML += OpenProjects.STAGES.map((s, i) => `<option value="${i}">${escH(s)}</option>`).join('');
+  $q('#pf-pt').innerHTML = '<option value="">Choose one</option>' + WANT.rows.filter(r => r.supplies.includes('project')).map(r => `<option value="${r.id}">${escH(r.name)}</option>`).join('');
   $q('#pf-type').innerHTML = Object.entries(OpenProjects.TYPES).filter(([k]) => k !== 'job').map(([k, l]) => `<option value="${k}">${escH(l)}</option>`).join('');
   $q('#pf-roles').innerHTML = FL.map(([k, l]) => `<optgroup label="${escH(l)}">${KB.roles.filter(r => r.f === k).sort((a, b) => a.n.localeCompare(b.n)).map(r => `<option value="${r.id}">${escH(r.n)}</option>`).join('')}</optgroup>`).join('');
   $q('#pf-req').innerHTML = Object.entries(OpenProjects.QUALS).map(([k, l]) => `<label><input type="checkbox" value="${k}"> ${escH(l)}</label>`).join('');
@@ -958,7 +1024,7 @@ function fill() {
 $q('#obform').addEventListener('submit', e => {
   e.preventDefault();
   const v = id => $q('#' + id).value.trim();
-  const x = { id: 'u' + Date.now(), src: 'ipn', example: false, mine: true, review: 'pending', title: v('pf-title'), host: v('pf-host'), type: v('pf-type'), desc: v('pf-desc'), mode: v('pf-mode'), place: v('pf-place') || null, city: v('pf-city'), hours: +v('pf-hours') || 0, weeks: +v('pf-weeks') || null, pay: v('pf-pay'), roles: [...$q('#pf-roles').selectedOptions].map(o => o.value), stage: [], req: [...document.querySelectorAll('#pf-req input:checked')].map(i => i.value), pref: [], lang: v('pf-lang'), training: v('pf-training'), credit: v('pf-credit'), supervisor: v('pf-sup'), elig: v('pf-elig'), ethics: v('pf-ethics'), posted: TODAY, closes: v('pf-close') || TODAY };
+  const x = { id: 'u' + Date.now(), src: 'ipn', component: 'project', projectTypes: v('pf-pt') ? [v('pf-pt')] : [], example: false, mine: true, review: 'pending', title: v('pf-title'), host: v('pf-host'), type: v('pf-type'), desc: v('pf-desc'), mode: v('pf-mode'), place: v('pf-place') || null, city: v('pf-city'), hours: +v('pf-hours') || 0, weeks: +v('pf-weeks') || null, pay: v('pf-pay'), roles: [...$q('#pf-roles').selectedOptions].map(o => o.value), stage: [], req: [...document.querySelectorAll('#pf-req input:checked')].map(i => i.value), pref: [], lang: v('pf-lang'), training: v('pf-training'), credit: v('pf-credit'), supervisor: v('pf-sup'), elig: v('pf-elig'), ethics: v('pf-ethics'), posted: TODAY, closes: v('pf-close') || TODAY };
   const r = OpenProjects.check(x, TODAY);
   posted.push(x); try { localStorage.setItem('fyp-posted', JSON.stringify(posted)); } catch (e2) {}
   runChecks(); list();
@@ -967,11 +1033,11 @@ $q('#obform').addEventListener('submit', e => {
 document.addEventListener('click', e => {
   const b = e.target.closest('.obsub button'); if (!b) return;
   document.querySelectorAll('.obsub button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  ['list', 'post', 'coord'].forEach(k => $q('#ob-' + k).hidden = k !== b.dataset.v);
+  ['list', 'post', 'wanted', 'coord'].forEach(k => $q('#ob-' + k).hidden = k !== b.dataset.v);
 });
 document.addEventListener('change', e => { if (FEED && e.target.closest && e.target.closest('#ob-list')) list(); });
 let loading = null;
-window.OPload = () => loading || (loading = Promise.all([fetch('listings.json').then(r => r.json()), fetch('kb.json').then(r => r.json())]).then(([f, k]) => { FEED = f; KB = k; runChecks(); return results; }));
+window.OPload = () => loading || (loading = Promise.all([fetch('listings.json').then(r => r.json()), fetch('kb.json').then(r => r.json()), fetch('wanted.json').then(r => r.json())]).then(([f, k, w]) => { FEED = f; KB = k; WANT = w; w.rows.forEach(r => PTN[r.id] = r.name); runChecks(); wanted(); return results; }));
 const go = () => { if ((location.hash || '') === '#board') OPload().then(() => { if (!$q('#obfield').options.length) fill(); list(); }); };
 addEventListener('hashchange', go); go();
 }
@@ -1048,7 +1114,8 @@ function render() {
   const info = id => { const r = R[id]; return r && { field: r.field, related: r.related || [] }; };
   const have = OpenProjects.haveFrom(st.deg, st.holds.some(i => /licen/i.test((R[i] || {}).name || '') || ((R[i] || {}).kind === 'license')));
   const scope = b.chain.concat(Object.values(R).filter(p => p.type === 'place' && p.parent === b.chain[0]).map(p => p.id));
-  const open = window.OPresults ? OpenProjects.forRoute(window.OPresults, st.role, scope, have, info) : [];
+  const wanted = [...new Set(b.steps.filter(s => s.status !== 'done').flatMap(s => s.projectTypes || []))];
+  const open = window.OPresults ? OpenProjects.forRoute(window.OPresults, st.role, scope, have, info, wanted) : [];
   const openBy = OpenProjects.attach(b.steps, open);
   h += `<div class="card"><h3 style="font-size:20px">Opportunities that fit you</h3>`;
   if (open.length) {
@@ -1080,6 +1147,12 @@ function render() {
     s.changes.forEach(c => sub.push(`A change is coming: ${escH(c.name)} (${escH((c.status || '').replace('_', ' '))}) ${cite(c)}`));
     s.opportunities.forEach(id => sub.push('Where you can do this: ' + escH(names[id])));
     (openBy[s.record] || []).forEach(r => sub.push(`Open now: <a href="#board">${escH(r.x.title)}</a> (${escH(r.x.host)}${r.x.example ? ', example listing' : ''})`));
+    if (s.status !== 'done') (s.projectTypes || []).forEach(id => {
+      const p = b.projectTypes[id]; if (!p) return;
+      const empty = !s.opportunities.length && !(openBy[s.record] || []).length;
+      const who = (p.supplies || []).map(x => OpenProjects.COMPONENTS[x]).filter(Boolean).join(', ');
+      sub.push(`<span class="wc">What counts: <b>${escH(p.name)}</b>. ${empty ? escH(p.does) + ' ' : ''}<span class="who">Who supplies it: ${escH(who)}.</span>${empty && (p.supplies || []).includes('project') ? ' <span class="wanted">No IPN project open for this yet; IPN Connect is recruiting hosts.</span>' : ''}</span> ${cite(p)}`);
+    });
     if (sub.length) h += `<ul>${sub.map(x => `<li>${x}</li>`).join('')}</ul>`;
     h += `</div></li>`;
   }

@@ -1,0 +1,694 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us:chacruna",
+  "kind": "network",
+  "name": "Chacruna Institute for Psychedelic Plant Medicines",
+  "notes": "Chacruna Latinoamérica publishes in Spanish.",
+  "offers": [
+   "projecttype:world:benefit-sharing-research",
+   "projecttype:world:published-work",
+   "projecttype:world:translation-project"
+  ],
+  "place": "place:us",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:ethnobotanist",
+   "role:world:equity-advocate",
+   "role:world:religious-freedom-attorney",
+   "role:world:writer-author",
+   "role:world:journalist",
+   "role:world:translator-interpreter",
+   "role:world:psychedelic-social-scientist"
+  ],
+  "role": "Publishes research and essays on psychedelic plant medicines, runs courses and funds Indigenous-led projects through its Indigenous Reciprocity Initiative; offers internships, mentorships and a volunteer program.",
+  "sources": [
+   {
+    "source": "source:us:chacruna-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://chacruna.net/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us:csp",
+  "kind": "network",
+  "name": "Council on Spiritual Practices",
+  "offers": [
+   "projecttype:world:own-practice-supervision"
+  ],
+  "place": "place:us",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:spiritual-director",
+   "role:world:ceremony-facilitator",
+   "role:world:religious-freedom-attorney",
+   "role:world:chaplain"
+  ],
+  "role": "A collaboration of spiritual guides, scientists and religion scholars; publishes a code of ethics for spiritual guides and work on religious freedom.",
+  "sources": [
+   {
+    "source": "source:us:csp-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://csp.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us:dancesafe",
+  "kind": "network",
+  "name": "DanceSafe",
+  "offers": [
+   "projecttype:world:peer-support-volunteer"
+  ],
+  "place": "place:us",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:drug-checking-technician",
+   "role:world:event-harm-reduction-worker",
+   "role:world:outreach-worker"
+  ],
+  "role": "A peer harm reduction nonprofit in music and nightlife: free on-site drug checking, education and test kits.",
+  "sources": [
+   {
+    "source": "source:us:dancesafe-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://dancesafe.org/"
+ },
+ {
+  "careers": "https://mindmed.co/careers/",
+  "checked": "2026-12-17",
+  "id": "organization:us:definium",
+  "kind": "company",
+  "name": "Definium Therapeutics (formerly MindMed)",
+  "notes": "Its careers page is one source for the posted jobs feed.",
+  "offers": [
+   "projecttype:world:regulatory-quality-project"
+  ],
+  "place": "place:us",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-associate",
+   "role:world:regulatory-affairs-specialist",
+   "role:world:pharmacovigilance-specialist",
+   "role:world:drug-development-scientist",
+   "role:world:clinical-pharmacologist"
+  ],
+  "role": "A drug developer running trials of psychedelic medicines for psychiatric conditions; works remote-first.",
+  "sources": [
+   {
+    "source": "source:us:definium-careers"
+   }
+  ],
+  "type": "organization",
+  "url": "https://mindmed.co/careers/"
+ },
+ {
+  "careers": "https://drugpolicy.org/careers/",
+  "checked": "2026-12-17",
+  "id": "organization:us:dpa",
+  "kind": "advocacy",
+  "name": "Drug Policy Alliance",
+  "notes": "Covers psychedelics within broader drug policy; a source of policy jobs and internships for the posted feed.",
+  "offers": [
+   "projecttype:world:policy-research-brief",
+   "projecttype:world:organizing-campaign"
+  ],
+  "place": "place:us",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:policy-advocate",
+   "role:world:policy-analyst",
+   "role:world:lobbyist",
+   "role:world:drug-policy-attorney",
+   "role:world:community-organizer",
+   "role:world:drug-policy-researcher"
+  ],
+  "role": "A national nonprofit working on drug policy reform through policy, organizing and public education.",
+  "sources": [
+   {
+    "source": "source:us:dpa-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://drugpolicy.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us:fireside",
+  "kind": "network",
+  "name": "Fireside Project psychedelic support line",
+  "notes": "More than 100 volunteers and about 43,000 conversations so far.",
+  "offers": [
+   "projecttype:world:peer-support-volunteer"
+  ],
+  "place": "place:us",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:peer-support-line-volunteer",
+   "role:world:integration-coach",
+   "role:world:psychedelic-sitter",
+   "role:world:peer-support-specialist"
+  ],
+  "role": "A free, confidential psychedelic support line answered by trained peer volunteers.",
+  "sources": [
+   {
+    "source": "source:us:fireside-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://firesideproject.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us:fluence",
+  "kind": "training_program",
+  "name": "Fluence",
+  "offers": [
+   "projecttype:world:legal-setting-placement",
+   "projecttype:world:own-practice-supervision"
+  ],
+  "place": "place:us",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:ketamine-assisted-clinician",
+   "role:world:trial-session-therapist",
+   "role:world:clinical-research-coordinator"
+  ],
+  "role": "Trains clinicians, students and research staff in psychedelic care, and trains trial teams for drug developers.",
+  "sources": [
+   {
+    "source": "source:us:fluence-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.fluencetraining.com/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us:lucid-news",
+  "kind": "company",
+  "name": "Lucid News",
+  "offers": [
+   "projecttype:world:published-work"
+  ],
+  "place": "place:us",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:journalist",
+   "role:world:editor",
+   "role:world:science-communicator",
+   "role:world:writer-author"
+  ],
+  "role": "A news outlet covering psychedelic science, policy and business.",
+  "sources": [
+   {
+    "source": "source:us:lucid-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.lucid.news/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us:maps",
+  "kind": "research",
+  "name": "Multidisciplinary Association for Psychedelic Studies (MAPS)",
+  "offers": [
+   "projecttype:world:policy-research-brief",
+   "projecttype:world:published-work"
+  ],
+  "place": "place:us",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:policy-advocate",
+   "role:world:science-communicator",
+   "role:world:fundraiser"
+  ],
+  "role": "A nonprofit, founded in 1986, working on legal, evidence-based pathways to psychedelics through research, education and policy.",
+  "sources": [
+   {
+    "source": "source:us:maps-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://maps.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us:nama",
+  "kind": "network",
+  "name": "North American Mycological Association",
+  "notes": "Local clubs teach identification and cultivation; not psychedelic-specific.",
+  "offers": [
+   "projecttype:world:cultivation-skills"
+  ],
+  "place": "place:us",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:mycologist-cultivator"
+  ],
+  "role": "A nonprofit of professional and amateur mycologists with over 90 affiliated mushroom clubs in the United States, Canada and Mexico.",
+  "sources": [
+   {
+    "source": "source:us:nama-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://namyco.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us:nhrc",
+  "kind": "network",
+  "name": "National Harm Reduction Coalition",
+  "notes": "Not psychedelic-specific; listed because it is the national starting point for harm reduction work.",
+  "offers": [
+   "projecttype:world:peer-support-volunteer",
+   "projecttype:world:organizing-campaign"
+  ],
+  "place": "place:us",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:outreach-worker",
+   "role:world:syringe-services-worker",
+   "role:world:community-organizer",
+   "role:world:recovery-coach"
+  ],
+  "role": "Builds harm reduction programs with and for people who use drugs through training, technical help, grants and advocacy.",
+  "sources": [
+   {
+    "source": "source:us:nhrc-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.harmreduction.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us:pba",
+  "kind": "professional_association",
+  "name": "Psychedelic Bar Association",
+  "notes": "Offers continuing legal education, networking and committee publications.",
+  "offers": [
+   "projecttype:world:policy-research-brief"
+  ],
+  "place": "place:us",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:drug-policy-attorney",
+   "role:world:psychedelic-business-attorney",
+   "role:world:religious-freedom-attorney",
+   "role:world:regulatory-attorney",
+   "role:world:paralegal"
+  ],
+  "role": "An association of attorneys working on psychedelic law, with committees on regulation, religious use, intellectual property, ethics and business; open to law students and paralegals.",
+  "sources": [
+   {
+    "source": "source:us:pba-about"
+   }
+  ],
+  "type": "organization",
+  "url": "https://thepsychedelicbar.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us:pep",
+  "kind": "network",
+  "name": "Psychedelic Education Partnership and its University Psychedelic Education Program (U-PEP)",
+  "notes": "Runs U-PEP for the future workforce and C-PEP for current clinicians. Fellows come from nursing, social work, medicine, counseling and psychology programs. IPN is approaching them about posting projects (Dec 2026).",
+  "offers": [
+   "projecttype:world:teaching-project",
+   "projecttype:world:research-team-project",
+   "projecttype:world:clinical-practicum-site"
+  ],
+  "place": "place:us",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:mental-health-counselor",
+   "role:world:clinical-social-worker",
+   "role:world:psychiatric-nurse-practitioner",
+   "role:world:psychologist",
+   "role:world:psychedelic-studies-professor",
+   "role:world:curriculum-developer"
+  ],
+  "role": "A nonprofit that trains university faculty to teach psychedelic science in health programs; its faculty fellows are the pool IPN Connect hopes to draw live projects from.",
+  "sources": [
+   {
+    "source": "source:us:pep-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://psychedeliceducationpartnership.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us:pmc",
+  "kind": "advocacy",
+  "name": "Psychedelic Medicine Coalition",
+  "offers": [
+   "projecttype:world:policy-research-brief"
+  ],
+  "place": "place:us",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:policy-advocate",
+   "role:world:lobbyist",
+   "role:world:legislative-staffer",
+   "role:world:policy-analyst",
+   "role:world:government-regulator"
+  ],
+  "role": "A nonpartisan Washington, D.C. nonprofit working with businesses, clinicians and lawmakers to bring approved psychedelic medicines into mainstream care.",
+  "sources": [
+   {
+    "source": "source:us:pmc-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://psychedelicmedicinecoalition.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us:psychedelics-today",
+  "kind": "company",
+  "name": "Psychedelics Today",
+  "offers": [
+   "projecttype:world:published-work",
+   "projecttype:world:teaching-project"
+  ],
+  "place": "place:us",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:podcast-video-producer",
+   "role:world:writer-author",
+   "role:world:science-communicator",
+   "role:world:curriculum-developer"
+  ],
+  "role": "A media and education company: articles, a podcast and an online education center on psychedelics.",
+  "sources": [
+   {
+    "source": "source:us:ptoday-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://psychedelicstoday.com/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us:reason-for-hope",
+  "kind": "advocacy",
+  "name": "Reason for Hope",
+  "offers": [
+   "projecttype:world:organizing-campaign",
+   "projecttype:world:policy-research-brief"
+  ],
+  "place": "place:us",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:policy-advocate",
+   "role:world:community-organizer"
+  ],
+  "role": "A nonprofit advocating for access to psychedelic therapies to prevent deaths of despair.",
+  "sources": [
+   {
+    "source": "source:us:rfh-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://reasonforhope.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us:seb",
+  "kind": "professional_association",
+  "name": "Society for Ethnobotany",
+  "notes": "Formerly the Society for Economic Botany.",
+  "offers": [
+   "projecttype:world:benefit-sharing-research"
+  ],
+  "place": "place:us",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:ethnobotanist",
+   "role:world:natural-products-chemist"
+  ],
+  "role": "A professional society for the study of how people use plants; publishes the journal Ethnobotany and Economic Botany and runs student events.",
+  "sources": [
+   {
+    "source": "source:us:seb-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.econbot.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us:ssdp",
+  "kind": "advocacy",
+  "name": "Students for Sensible Drug Policy (SSDP)",
+  "notes": "Chapters are how most students get organizing experience; it also holds regular online trainings.",
+  "offers": [
+   "projecttype:world:organizing-campaign",
+   "projecttype:world:policy-research-brief",
+   "projecttype:world:peer-support-volunteer"
+  ],
+  "place": "place:us",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:student-organizer",
+   "role:world:community-organizer",
+   "role:world:policy-advocate",
+   "role:world:volunteer-coordinator",
+   "role:world:equity-advocate"
+  ],
+  "role": "A youth-led network of campus chapters that change campus and public drug policy and run peer drug education.",
+  "sources": [
+   {
+    "source": "source:us:ssdp-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://ssdp.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us:zendo",
+  "kind": "training_program",
+  "name": "Zendo Project",
+  "notes": "Volunteers are trained before each event; an 8-hour course offers continuing education credits for clinicians.",
+  "offers": [
+   "projecttype:world:peer-support-volunteer"
+  ],
+  "place": "place:us",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:event-harm-reduction-worker",
+   "role:world:psychedelic-sitter",
+   "role:world:peer-support-line-volunteer"
+  ],
+  "role": "Trains peers in psychedelic support and sends trained volunteers to festivals and events to run care spaces.",
+  "sources": [
+   {
+    "source": "source:us:zendo-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://zendoproject.org/"
+ },
+ {
+  "id": "source:us:chacruna-home",
+  "kind": "agency_page",
+  "name": "Chacruna: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://chacruna.net/"
+ },
+ {
+  "id": "source:us:csp-home",
+  "kind": "agency_page",
+  "name": "Council on Spiritual Practices: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://csp.org/"
+ },
+ {
+  "id": "source:us:dancesafe-home",
+  "kind": "agency_page",
+  "name": "DanceSafe: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dancesafe.org/"
+ },
+ {
+  "id": "source:us:definium-careers",
+  "kind": "agency_page",
+  "name": "Definium Therapeutics: careers",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://mindmed.co/careers/"
+ },
+ {
+  "id": "source:us:dpa-home",
+  "kind": "agency_page",
+  "name": "Drug Policy Alliance: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://drugpolicy.org/"
+ },
+ {
+  "id": "source:us:fireside-home",
+  "kind": "agency_page",
+  "name": "Fireside Project: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://firesideproject.org/"
+ },
+ {
+  "id": "source:us:fluence-home",
+  "kind": "agency_page",
+  "name": "Fluence: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.fluencetraining.com/"
+ },
+ {
+  "id": "source:us:lucid-home",
+  "kind": "agency_page",
+  "name": "Lucid News: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.lucid.news/"
+ },
+ {
+  "id": "source:us:maps-home",
+  "kind": "agency_page",
+  "name": "MAPS: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://maps.org/"
+ },
+ {
+  "id": "source:us:nama-home",
+  "kind": "agency_page",
+  "name": "North American Mycological Association: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://namyco.org/"
+ },
+ {
+  "id": "source:us:nhrc-home",
+  "kind": "agency_page",
+  "name": "National Harm Reduction Coalition: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.harmreduction.org/"
+ },
+ {
+  "id": "source:us:pba-about",
+  "kind": "agency_page",
+  "name": "Psychedelic Bar Association: the what, who, why and how",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://thepsychedelicbar.org/the-what-who-why-and-how-of-the-psychedelic-bar-association/"
+ },
+ {
+  "id": "source:us:pep-home",
+  "kind": "agency_page",
+  "name": "Psychedelic Education Partnership: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychedeliceducationpartnership.org/"
+ },
+ {
+  "id": "source:us:pmc-home",
+  "kind": "agency_page",
+  "name": "Psychedelic Medicine Coalition: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychedelicmedicinecoalition.org/"
+ },
+ {
+  "id": "source:us:ptoday-home",
+  "kind": "agency_page",
+  "name": "Psychedelics Today: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychedelicstoday.com/"
+ },
+ {
+  "id": "source:us:rfh-home",
+  "kind": "agency_page",
+  "name": "Reason for Hope: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://reasonforhope.org/"
+ },
+ {
+  "id": "source:us:seb-home",
+  "kind": "agency_page",
+  "name": "Society for Ethnobotany: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.econbot.org/"
+ },
+ {
+  "id": "source:us:ssdp-home",
+  "kind": "agency_page",
+  "name": "Students for Sensible Drug Policy: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ssdp.org/"
+ },
+ {
+  "id": "source:us:zendo-home",
+  "kind": "agency_page",
+  "name": "Zendo Project: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://zendoproject.org/"
+ }
+]

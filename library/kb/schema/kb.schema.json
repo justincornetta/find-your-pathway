@@ -45,6 +45,9 @@
   },
   {
    "$ref": "#/$defs/term"
+  },
+  {
+   "$ref": "#/$defs/projecttype"
   }
  ],
  "$defs": {
@@ -973,6 +976,17 @@
      "items": {
       "$ref": "#/$defs/ref"
      }
+    },
+    "offers": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Project types this organization can supply: the experience a member gets by working with it."
+    },
+    "careers": {
+     "$ref": "#/$defs/url",
+     "description": "Its jobs or internships page, read by the recently posted feed."
     }
    },
    "required": [
@@ -1181,6 +1195,100 @@
    },
    "required": [
     "stands"
+   ]
+  },
+  "projecttype": {
+   "description": "A kind of hands-on experience that satisfies one or more requirements, worked backwards from careers: what the member does, what they come away with, and which IPN Connect component can supply it.",
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "properties": {
+    "type": {
+     "const": "projecttype"
+    },
+    "field": {
+     "type": "string"
+    },
+    "satisfies": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "does": {
+     "type": "string"
+    },
+    "deliverable": {
+     "type": "string"
+    },
+    "hoursPerWeek": {
+     "type": "object",
+     "required": [
+      "low",
+      "high"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "low": {
+       "type": "number",
+       "minimum": 0
+      },
+      "high": {
+       "type": "number",
+       "minimum": 0
+      }
+     }
+    },
+    "months": {
+     "type": "object",
+     "required": [
+      "low",
+      "high"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "low": {
+       "type": "number",
+       "minimum": 0
+      },
+      "high": {
+       "type": "number",
+       "minimum": 0
+      }
+     }
+    },
+    "supervisor": {
+     "type": "string"
+    },
+    "supplies": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "enum": [
+       "organization",
+       "posted",
+       "project",
+       "fellowship",
+       "school",
+       "self"
+      ]
+     },
+     "description": "Which part of IPN Connect fills it. organization: organizations doing this work (automated). posted: recently posted jobs (automated feed). project: IPN live projects from U-PEP faculty, investigators and IPN teams (human in the loop). fellowship: the IPN Labs Fellowship. school: a degree, residency or training program IPN directs to. self: the member does it in their own life."
+    },
+    "hosts": {
+     "type": "string"
+    },
+    "notes": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "satisfies",
+    "does",
+    "supplies"
    ]
   }
  }

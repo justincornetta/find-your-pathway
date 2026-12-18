@@ -41,7 +41,11 @@
    "pay": "",
    "lang": "",
    "elig": "",
-   "timeText": ""
+   "timeText": "",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:research-team-project"
+   ]
   },
   {
    "id": "p2",
@@ -78,7 +82,11 @@
    "lang": "",
    "elig": "",
    "training": "",
-   "timeText": ""
+   "timeText": "",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:research-team-project"
+   ]
   },
   {
    "id": "p3",
@@ -112,7 +120,11 @@
    "lang": "",
    "elig": "",
    "training": "",
-   "timeText": ""
+   "timeText": "",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:research-team-project"
+   ]
   },
   {
    "id": "p4",
@@ -148,7 +160,11 @@
    "pref": [],
    "lang": "",
    "elig": "",
-   "timeText": ""
+   "timeText": "",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:peer-support-volunteer"
+   ]
   },
   {
    "id": "p5",
@@ -186,7 +202,11 @@
    "lang": "",
    "elig": "",
    "training": "",
-   "timeText": ""
+   "timeText": "",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:research-team-project"
+   ]
   },
   {
    "id": "p6",
@@ -220,7 +240,11 @@
    "lang": "",
    "elig": "",
    "training": "",
-   "timeText": ""
+   "timeText": "",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:policy-research-brief"
+   ]
   },
   {
    "id": "p7",
@@ -255,7 +279,11 @@
    "pay": "",
    "pref": [],
    "lang": "",
-   "elig": ""
+   "elig": "",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:peer-support-volunteer"
+   ]
   },
   {
    "id": "p8",
@@ -289,7 +317,9 @@
    "lang": "",
    "elig": "",
    "training": "",
-   "timeText": ""
+   "timeText": "",
+   "component": "project",
+   "projectTypes": []
   },
   {
    "id": "p9",
@@ -328,7 +358,11 @@
    "pref": [],
    "lang": "",
    "elig": "",
-   "timeText": ""
+   "timeText": "",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:published-work"
+   ]
   },
   {
    "id": "p10",
@@ -366,7 +400,11 @@
    "example": true,
    "pay": "",
    "lang": "",
-   "timeText": ""
+   "timeText": "",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:research-team-project"
+   ]
   },
   {
    "id": "p11",
@@ -402,7 +440,11 @@
    "pay": "",
    "pref": [],
    "elig": "",
-   "timeText": ""
+   "timeText": "",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:peer-support-volunteer"
+   ]
   },
   {
    "id": "p12",
@@ -439,7 +481,11 @@
    "example": true,
    "lang": "",
    "elig": "",
-   "timeText": ""
+   "timeText": "",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:research-team-project"
+   ]
   },
   {
    "id": "p13",
@@ -475,7 +521,11 @@
    "pay": "",
    "elig": "",
    "training": "",
-   "timeText": ""
+   "timeText": "",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:published-work"
+   ]
   },
   {
    "id": "p14",
@@ -513,7 +563,11 @@
    "pay": "",
    "lang": "",
    "elig": "",
-   "timeText": ""
+   "timeText": "",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:peer-support-volunteer"
+   ]
   },
   {
    "id": "p15",
@@ -548,7 +602,11 @@
    "pay": "",
    "pref": [],
    "lang": "",
-   "elig": ""
+   "elig": "",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:organizing-campaign"
+   ]
   },
   {
    "id": "p16",
@@ -584,7 +642,11 @@
    "pay": "",
    "pref": [],
    "lang": "",
-   "timeText": ""
+   "timeText": "",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:clinical-practicum-site"
+   ]
   },
   {
    "id": "w0",
@@ -606,7 +668,9 @@
    "req": [],
    "pref": [],
    "apply": "https://workinpsychedelics.com/",
-   "readOn": "2026-12-07"
+   "readOn": "2026-12-07",
+   "component": "posted",
+   "projectTypes": []
   },
   {
    "id": "w1",
@@ -632,7 +696,9 @@
    "req": [],
    "pref": [],
    "apply": "https://workinpsychedelics.com/",
-   "readOn": "2026-12-07"
+   "readOn": "2026-12-07",
+   "component": "posted",
+   "projectTypes": []
   },
   {
    "id": "w2",
@@ -655,7 +721,9 @@
    "req": [],
    "pref": [],
    "apply": "https://workinpsychedelics.com/",
-   "readOn": "2026-12-07"
+   "readOn": "2026-12-07",
+   "component": "posted",
+   "projectTypes": []
   },
   {
    "id": "w3",
@@ -678,7 +746,9 @@
    "req": [],
    "pref": [],
    "apply": "https://workinpsychedelics.com/",
-   "readOn": "2026-12-07"
+   "readOn": "2026-12-07",
+   "component": "posted",
+   "projectTypes": []
   },
   {
    "id": "w4",
@@ -702,7 +772,12 @@
    "req": [],
    "pref": [],
    "apply": "https://workinpsychedelics.com/",
-   "readOn": "2026-12-07"
+   "readOn": "2026-12-07",
+   "component": "posted",
+   "projectTypes": [
+    "projecttype:world:organizing-campaign",
+    "projecttype:world:published-work"
+   ]
   },
   {
    "id": "w5",
@@ -726,7 +801,12 @@
    "req": [],
    "pref": [],
    "apply": "https://workinpsychedelics.com/",
-   "readOn": "2026-12-07"
+   "readOn": "2026-12-07",
+   "component": "posted",
+   "projectTypes": [
+    "projecttype:world:policy-research-brief",
+    "projecttype:world:organizing-campaign"
+   ]
   },
   {
    "id": "w6",
@@ -749,7 +829,9 @@
    "req": [],
    "pref": [],
    "apply": "https://workinpsychedelics.com/",
-   "readOn": "2026-12-07"
+   "readOn": "2026-12-07",
+   "component": "posted",
+   "projectTypes": []
   },
   {
    "id": "w7",
@@ -772,7 +854,12 @@
    "req": [],
    "pref": [],
    "apply": "https://workinpsychedelics.com/",
-   "readOn": "2026-12-07"
+   "readOn": "2026-12-07",
+   "component": "posted",
+   "projectTypes": [
+    "projecttype:world:research-fellowship-placement",
+    "projecttype:world:research-team-project"
+   ]
   }
  ]
 }

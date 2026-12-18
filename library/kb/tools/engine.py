@@ -267,7 +267,8 @@ def breakdown(kb, role, place, degrees=(), holds=(), today=None):
         out_steps.append(line(recs, kb, today, q, order=s["order"], optional=bool(s.get("optional")),
                               kind=q.get("kind"), summary=q.get("summary"), status=status, statusNote=why,
                               route=s["route"], conditions=_student_note(q.get("conditions")),
-                              time=_time(q, ch), questions=[], opportunities=[], changes=[]))
+                              time=_time(q, ch), questions=[], opportunities=[], changes=[],
+                              projectTypes=_project_types(recs, q["id"])))
 
     # Open questions and coming changes on each step.
     route_ids = {r["id"] for r in main_routes}
@@ -350,6 +351,10 @@ def breakdown(kb, role, place, degrees=(), holds=(), today=None):
         "otherRoutes": other_lines,
         "hiddenRoutes": hidden,
         "notes": notes,
+        "projectTypes": {pt: line(recs, kb, today, recs[pt], does=recs[pt].get("does"), deliverable=recs[pt].get("deliverable"),
+                                  supplies=recs[pt].get("supplies"), hosts=recs[pt].get("hosts"),
+                                  hoursPerWeek=recs[pt].get("hoursPerWeek"), months=recs[pt].get("months"))
+                         for st in out_steps for pt in st.get("projectTypes") or []},
         "dataAsOf": max((r.get("checked") or "") for r in recs.values()),
         "timeSources": {i: {"id": i, "name": recs[i].get("name"), "url": recs[i].get("url"), "tier": recs[i].get("tier")}
                         for st in out_steps for i in st["time"].get("sources") or [] if i in recs},
@@ -574,10 +579,28 @@ def _fees(recs, kb, today, main_routes, steps, holds, ch):
             "unpublished": unpublished}
 
 
+_PT_INDEX = {}
+
+
+def _project_types(recs, req_id):
+    """Project types that satisfy a requirement: what hands-on experience counts, and who can supply it."""
+    idx = _PT_INDEX.get(id(recs))
+    if idx is None:
+        idx = {}
+        for p in recs.values():
+            if p.get("type") == "projecttype":
+                for q in p.get("satisfies") or []:
+                    idx.setdefault(q, []).append(p["id"])
+        _PT_INDEX.clear()
+        _PT_INDEX[id(recs)] = idx
+    return sorted(idx.get(req_id, []))
+
+
 def _opportunities(recs, kb, today, R, ch, steps):
     local = [p for p in ch if p not in ("place:world", "place:eu")]
     related = set(R.get("related") or [])
     field = R.get("field")
+    wanted = {pt for s in steps if s["status"] != "done" for pt in s.get("projectTypes") or []}
 
     def fld(rid):
         return (recs.get(rid) or {}).get("field")
@@ -586,7 +609,7 @@ def _opportunities(recs, kb, today, R, ch, steps):
         rel = set(o.get("relatedTo") or [])
         if R["id"] in rel:
             return 1
-        if rel & related:
+        if rel & related or set(o.get("offers") or []) & wanted:
             return 2
         if any(fld(x) == field for x in rel):
             return 3
@@ -596,16 +619,24 @@ def _opportunities(recs, kb, today, R, ch, steps):
     # opportunities from every one of them, after anything recorded at the country level itself.
     kids = [] if not local else sorted(p["id"] for p in recs.values() if p.get("type") == "place" and p.get("parent") == local[0])
     scope = local + kids
-    orgs = [o for o in recs.values() if o.get("type") == "organization" and o.get("psychedelic")
-            and o.get("place") in scope]
+    # Psychedelic organizations, plus any other organization that supplies experience one of this route's steps needs.
+    orgs = [o for o in recs.values() if o.get("type") == "organization" and o.get("place") in scope
+            and (o.get("psychedelic") or set(o.get("offers") or []) & wanted)]
     orgs.sort(key=lambda o: (min(scope.index(o["place"]), len(local)), tier(o), o["name"].lower()))
     all_ = []
     for o in orgs:
         fits = [recs[x]["name"] for x in (o.get("relatedTo") or []) if x in recs and x.startswith("role:")]
         all_.append(line(recs, kb, today, o, kind=o.get("kind"), url=o.get("url"), tier=tier(o),
-                         placeOf=o["place"], fits=fits, does=o.get("role")))
+                         placeOf=o["place"], fits=fits, does=o.get("role"), offers=sorted(o.get("offers") or []),
+                         careers=o.get("careers")))
     for o in all_:
         if o["tier"] > 3:
+            continue
+        # An organization that offers the project type a step needs goes on every such step.
+        offered = [s for s in steps if s["status"] != "done" and set(o["offers"]) & set(s.get("projectTypes") or [])]
+        if offered:
+            for s in offered:
+                s["opportunities"].append(o["record"])
             continue
         kinds = OPP_STEP_KINDS.get(o["kind"], set())
         for s in steps:
@@ -618,6 +649,11 @@ def _opportunities(recs, kb, today, R, ch, steps):
 
 
 # ---------------------------------------------------------------- rendering
+
+# The five parts of IPN Connect (plus schooling and the member's own life) in member words.
+SUPPLY_WORDS = {"organization": "organizations doing this work", "posted": "recently posted jobs",
+                "project": "IPN live projects", "fellowship": "the IPN Labs Fellowship",
+                "school": "a degree, residency or training program", "self": "your own life and community"}
 
 def money(cur, lo, hi):
     sym = {"USD": "$", "CAD": "CA$", "AUD": "A$", "GBP": "£", "EUR": "€"}.get(cur, cur + " ")
@@ -705,6 +741,10 @@ def to_markdown(b):
             L.append(f"    - A change is coming: {c['name']} ({c['status'].replace('_', ' ')}) {ref(c)}")
         for oid in s["opportunities"]:
             L.append(f"    - Where you can do this: {names[oid]}")
+        if s["status"] != "done" and not s["opportunities"]:
+            for pt in s.get("projectTypes") or []:
+                p = b["projectTypes"][pt]
+                L.append(f"    - What counts: {p['name']}. {p['does']} Who supplies it: {', '.join(SUPPLY_WORDS[x] for x in p['supplies'])}.")
 
     L.append("\n## Totals")
     t = b["totals"]["time"]

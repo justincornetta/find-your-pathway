@@ -1,0 +1,786 @@
+{
+ "asOf": "2026-12-17",
+ "place": "United States",
+ "rows": [
+  {
+   "id": "projecttype:world:regulatory-quality-project",
+   "name": "Regulatory, safety or quality documentation project",
+   "does": "Under a regulatory, safety or quality professional, draft a regulatory landscape summary, a standard operating procedure or an adverse event case log template.",
+   "supplies": [
+    "posted",
+    "project",
+    "organization"
+   ],
+   "hosts": "Psychedelic drug developers and contract research organizations; licensed psilocybin manufacturers for compliance work.",
+   "careers": 15,
+   "careerNames": [
+    "Business development and partnerships",
+    "Clinic or practice manager",
+    "Compliance officer",
+    "Drug development scientist",
+    "FDA and DEA regulatory attorney",
+    "Formulation scientist",
+    "Founder or executive",
+    "GMP quality and manufacturing specialist",
+    "Operations manager",
+    "Patient advocate",
+    "Pharmacovigilance or drug safety specialist",
+    "Process chemist",
+    "Product manager",
+    "Regulatory affairs specialist",
+    "Venture investor or investment analyst"
+   ],
+   "fields": [
+    "Industry",
+    "Pharmacology",
+    "Law and policy",
+    "Advocacy",
+    "Research"
+   ],
+   "steps": 15,
+   "stepsNoOrg": 0,
+   "orgs": [
+    "Definium Therapeutics (formerly MindMed)",
+    "Engel lab, Princeton University (psychedelic brain states)",
+    "Fantegrossi Laboratory, University of Arkansas for Medical Sciences",
+    "Hackensack Meridian Health psilocybin care model research (with Compass Pathways)",
+    "Johns Hopkins Center for Psychedelic and Consciousness Research",
+    "Jones Lab, Miami University (psychedelic biosynthesis)",
+    "LSU Health Shreveport psychedelic trial suite (Louisiana Addiction Research Center)",
+    "Mass General Center for the Neuroscience of Psychedelics",
+    "McGill Center for Psychedelic Research and Therapy (Dell Medical School, UT Austin)",
+    "McMurray Lab, Miami University (psilocybin-like compounds)",
+    "Mindfulness & Psychedelics Mental Health Lab (Ohio State)",
+    "Multidisciplinary Association for Psychedelic Studies (MAPS)",
+    "OHSU psilocybin services research (Open Psilocybin Evaluation Nexus)",
+    "PRISMA psychedelic science research and mentorship (UPR Río Piedras)",
+    "Project on Psychedelics Law and Regulation (Petrie-Flom Center, Harvard Law School)",
+    "Psychedelics at ASU",
+    "Rutgers Addiction Research Center",
+    "Trial site: COMP360 psilocybin for PTSD (North Canton, Ohio)",
+    "UC Berkeley Center for the Science of Psychedelics",
+    "UNM group psilocybin therapy study for PTSD (GPAT)",
+    "USF Health psychedelic clinical trials (Tampa)",
+    "UW-Madison Center for Psychedelic Research and Education",
+    "University of Kansas Medical Center psychedelic trial site",
+    "Usona Institute (Madison)",
+    "VCU psychedelic pharmacology and medicinal chemistry",
+    "WashU Center for Holistic Interdisciplinary Research in Psychedelics",
+    "William J. Hughes Center for Public Policy, Stockton University",
+    "Wohleb Lab, University of Cincinnati College of Medicine"
+   ],
+   "listings": {
+    "project": 0,
+    "projectExamples": 0,
+    "posted": 0
+   },
+   "ipnRole": true,
+   "priority": true
+  },
+  {
+   "id": "projecttype:world:research-team-project",
+   "name": "Research team project",
+   "does": "Work on a study team under a principal investigator: screening and scheduling participants, entering and checking data, keeping study files and ethics board paperwork current.",
+   "supplies": [
+    "project",
+    "fellowship",
+    "posted",
+    "organization"
+   ],
+   "hosts": "Psychedelic research centers and trial sites; U-PEP faculty fellows in nursing, social work and psychology who run studies.",
+   "careers": 13,
+   "careerNames": [
+    "Clinical data manager",
+    "Clinical research associate (monitor)",
+    "Clinical research coordinator",
+    "Clinical research nurse",
+    "Psychedelic clinical researcher",
+    "Psychedelic neuroscientist",
+    "Psychedelic studies program or center director",
+    "Public health and epidemiology researcher",
+    "Regulatory affairs specialist",
+    "Research ethics and IRB professional",
+    "Research program manager or center director",
+    "Research technician",
+    "Social science and humanities researcher"
+   ],
+   "fields": [
+    "Research",
+    "Education"
+   ],
+   "steps": 20,
+   "stepsNoOrg": 0,
+   "orgs": [
+    "CU Denver Center for Psychedelic Research",
+    "Cleveland Clinic psychedelic research",
+    "Definium Therapeutics (formerly MindMed)",
+    "Emory Center for Psychedelics and Spirituality",
+    "Engel lab, Princeton University (psychedelic brain states)",
+    "Fantegrossi Laboratory, University of Arkansas for Medical Sciences",
+    "Hackensack Meridian Health psilocybin care model research (with Compass Pathways)",
+    "Harvard Study of Psychedelics in Society and Culture (incl. Divinity School chaplaincy work)",
+    "Indiana University psilocybin trial for depression with substance use disorder",
+    "Johns Hopkins Center for Psychedelic and Consciousness Research",
+    "Jones Lab, Miami University (psychedelic biosynthesis)",
+    "LSU Health Shreveport psychedelic trial suite (Louisiana Addiction Research Center)",
+    "Mass General Center for the Neuroscience of Psychedelics",
+    "McGill Center for Psychedelic Research and Therapy (Dell Medical School, UT Austin)",
+    "McMurray Lab, Miami University (psilocybin-like compounds)",
+    "Michigan Psychedelic Center (University of Michigan)",
+    "Mindfulness & Psychedelics Mental Health Lab (Ohio State)",
+    "Multidisciplinary Association for Psychedelic Studies (MAPS)",
+    "NYU Langone Center for Psychedelic Medicine",
+    "OHSU psilocybin services research (Open Psilocybin Evaluation Nexus)",
+    "Ohio State Center for Psychedelic Drug Research and Education",
+    "PRISMA psychedelic science research and mentorship (UPR Río Piedras)",
+    "Parsons Research Center for Psychedelic Healing (Mount Sinai and the Bronx VA)",
+    "Penn Medicine psilocybin trial for opioid use disorder (Philadelphia)",
+    "Pitt Psychedelics and Christianity Project",
+    "Psychedelic Education Partnership and its University Psychedelic Education Program (U-PEP)",
+    "Psychedelics at ASU",
+    "Rutgers Addiction Research Center",
+    "Trial site: COMP360 psilocybin for PTSD (North Canton, Ohio)",
+    "Trial: psilocybin for depression in lung cancer (Ohio State Comprehensive Cancer Center)",
+    "Trial: psilocybin with mindfulness-based therapy for PTSD (Ohio State, Columbus)",
+    "UC Berkeley Center for the Science of Psychedelics",
+    "UCSF Translational Psychedelic Research Program",
+    "UNC psilocybin-assisted therapy pilot for treatment-resistant depression",
+    "UNM group psilocybin therapy study for PTSD (GPAT)",
+    "USF Health psychedelic clinical trials (Tampa)",
+    "UW Center for Novel Therapeutics in Addiction Psychiatry",
+    "UW-Madison Center for Psychedelic Research and Education",
+    "University of Alabama at Birmingham psilocybin research",
+    "University of Iowa Psychedelics Research Program",
+    "University of Kansas Medical Center psychedelic trial site",
+    "University of Nebraska Medical Center psychedelic research",
+    "University of Puerto Rico psychiatry and Pravan Foundation psychedelic research and training",
+    "University of Utah Psychedelic Science Initiative (Huntsman Mental Health Institute)",
+    "University of Virginia psychedelic research (Division of Perceptual Studies and Finan Lab)",
+    "Usona Institute (Madison)",
+    "VCU psychedelic pharmacology and medicinal chemistry",
+    "WashU Center for Holistic Interdisciplinary Research in Psychedelics",
+    "William J. Hughes Center for Public Policy, Stockton University",
+    "Wohleb Lab, University of Cincinnati College of Medicine",
+    "Yale Program for Psychedelic Science (incl. the ENACT lab)"
+   ],
+   "listings": {
+    "project": 0,
+    "projectExamples": 6,
+    "posted": 1
+   },
+   "ipnRole": true,
+   "priority": true
+  },
+  {
+   "id": "projecttype:world:policy-research-brief",
+   "name": "Policy or legal research brief",
+   "does": "Research how one psychedelic is scheduled and regulated in two places and write it up for a policy or law mentor to review.",
+   "supplies": [
+    "project",
+    "organization",
+    "posted"
+   ],
+   "hosts": "Drug policy nonprofits, the Psychedelic Bar Association's committees, law school psychedelic law programs, legislative offices.",
+   "careers": 11,
+   "careerNames": [
+    "Cannabis and psychedelic business attorney",
+    "Drug policy analyst",
+    "Drug policy attorney",
+    "Drug policy researcher",
+    "Government regulator or program staff",
+    "Industry and market analyst",
+    "International drug policy specialist",
+    "Legislative staffer",
+    "Lobbyist or government relations specialist",
+    "Policy advocate or campaign manager",
+    "Religious freedom and Indigenous rights attorney"
+   ],
+   "fields": [
+    "Law and policy",
+    "Industry",
+    "Advocacy"
+   ],
+   "steps": 14,
+   "stepsNoOrg": 0,
+   "orgs": [
+    "Drug Policy Alliance",
+    "Multidisciplinary Association for Psychedelic Studies (MAPS)",
+    "OHSU psilocybin services research (Open Psilocybin Evaluation Nexus)",
+    "Project on Psychedelics Law and Regulation (Petrie-Flom Center, Harvard Law School)",
+    "Psychedelic Bar Association",
+    "Psychedelic Medicine Coalition",
+    "Reason for Hope",
+    "Students for Sensible Drug Policy (SSDP)",
+    "UC Berkeley Center for the Science of Psychedelics",
+    "William J. Hughes Center for Public Policy, Stockton University"
+   ],
+   "listings": {
+    "project": 0,
+    "projectExamples": 1,
+    "posted": 1
+   },
+   "ipnRole": true,
+   "priority": true
+  },
+  {
+   "id": "projecttype:world:organizing-campaign",
+   "name": "Organizing a chapter, event or campaign",
+   "does": "Start or lead a campus chapter, run an event, recruit volunteers or work on a campaign with an advocacy group.",
+   "supplies": [
+    "organization",
+    "project",
+    "self"
+   ],
+   "hosts": "Student drug policy chapters, drug policy and harm reduction nonprofits, IPN's own chapters and Community team.",
+   "careers": 10,
+   "careerNames": [
+    "Community organizer",
+    "Conference and event producer",
+    "Foundation program officer",
+    "Fundraiser or development officer",
+    "Indigenous reciprocity and equity advocate",
+    "Nonprofit executive director",
+    "Policy advocate or campaign manager",
+    "Student or professional network coordinator",
+    "Student organizer or chapter leader",
+    "Volunteer coordinator"
+   ],
+   "fields": [
+    "Advocacy",
+    "Media"
+   ],
+   "steps": 13,
+   "stepsNoOrg": 0,
+   "orgs": [
+    "Drug Policy Alliance",
+    "Harvard Study of Psychedelics in Society and Culture (incl. Divinity School chaplaincy work)",
+    "Lucid News",
+    "Multidisciplinary Association for Psychedelic Studies (MAPS)",
+    "National Harm Reduction Coalition",
+    "PRISMA psychedelic science research and mentorship (UPR Río Piedras)",
+    "Psychedelics Today",
+    "Reason for Hope",
+    "Students for Sensible Drug Policy (SSDP)",
+    "UC Berkeley Center for the Science of Psychedelics",
+    "UNM group psilocybin therapy study for PTSD (GPAT)"
+   ],
+   "listings": {
+    "project": 0,
+    "projectExamples": 1,
+    "posted": 2
+   },
+   "ipnRole": true,
+   "priority": true
+  },
+  {
+   "id": "projecttype:world:legal-setting-placement",
+   "name": "Placement where psychedelic care is legal",
+   "does": "Supervised sessions or shadowing in a legal setting: a licensed service center, a state program or a clinical trial.",
+   "supplies": [
+    "school",
+    "organization",
+    "posted",
+    "project"
+   ],
+   "hosts": "Approved training programs with practicum, licensed service centers, state programs and trial sites.",
+   "careers": 9,
+   "careerNames": [
+    "Cannabis cultivator",
+    "Facilitator trainer or educator",
+    "Ketamine-assisted psychotherapy clinician",
+    "Mycologist or psilocybin cultivator",
+    "Practicum supervisor or facilitator mentor",
+    "Psilocybin facilitator (regulated programs)",
+    "Psychedelic-assisted therapist",
+    "Retreat facilitator or guide",
+    "Sitter or space holder"
+   ],
+   "fields": [
+    "Facilitation",
+    "Pharmacology",
+    "Clinical"
+   ],
+   "steps": 13,
+   "stepsNoOrg": 0,
+   "orgs": [
+    "CIIS Certificate in Psychedelic-Assisted Therapies and Research",
+    "Colorado Natural Medicine Program (facilitator and business licensing)",
+    "Emory Psychedelic Training and Education Center",
+    "Fluence",
+    "Memoru Center for Visionary Healing Arts (Boulder)",
+    "New Mexico Medical Psilocybin Program (Department of Health)",
+    "Oregon Psilocybin Services (Oregon Health Authority)",
+    "Oregon-approved psilocybin facilitator training programs",
+    "P.E.A.C.E. Program: psychedelic crisis training for Ohio responders",
+    "Psilocybin-assisted Psychotherapy workshop (Ohio State, 3 days, in person)",
+    "Psychedelic Therapy Training Program, Columbia School of Social Work",
+    "UC San Diego Psychedelics and Mindfulness course",
+    "Zendo Project"
+   ],
+   "listings": {
+    "project": 0,
+    "projectExamples": 0,
+    "posted": 0
+   },
+   "ipnRole": true,
+   "priority": true
+  },
+  {
+   "id": "projecttype:world:published-work",
+   "name": "Published piece or production for a psychedelic outlet",
+   "does": "Pitch, write, design or produce a piece with an editor: an article, episode, graphic set or short video.",
+   "supplies": [
+    "project",
+    "organization",
+    "posted"
+   ],
+   "hosts": "Psychedelic news and culture outlets, nonprofit publications, IPN's Media team.",
+   "careers": 9,
+   "careerNames": [
+    "Documentary filmmaker",
+    "Editor",
+    "Graphic or visual designer",
+    "Journalist or reporter",
+    "Marketing and communications specialist",
+    "Podcast or video producer",
+    "Science communicator or public educator",
+    "Social media and community manager",
+    "Writer or author"
+   ],
+   "fields": [
+    "Media"
+   ],
+   "steps": 10,
+   "stepsNoOrg": 0,
+   "orgs": [
+    "Chacruna Institute for Psychedelic Plant Medicines",
+    "Harvard Study of Psychedelics in Society and Culture (incl. Divinity School chaplaincy work)",
+    "Lucid News",
+    "Multidisciplinary Association for Psychedelic Studies (MAPS)",
+    "PRISMA psychedelic science research and mentorship (UPR Río Piedras)",
+    "Psychedelics Today",
+    "UC Berkeley Center for the Science of Psychedelics"
+   ],
+   "listings": {
+    "project": 0,
+    "projectExamples": 2,
+    "posted": 1
+   },
+   "ipnRole": true,
+   "priority": true
+  },
+  {
+   "id": "projecttype:world:benefit-sharing-research",
+   "name": "Access and benefit-sharing research with source communities",
+   "does": "Research what a plant or fungus project owes the communities it comes from, under the Nagoya Protocol and the source country's rules, with an organization that works with those communities.",
+   "supplies": [
+    "organization",
+    "project"
+   ],
+   "hosts": "Reciprocity programs that fund Indigenous-led projects, ethnobotany societies, law and anthropology faculty.",
+   "careers": 6,
+   "careerNames": [
+    "Documentary filmmaker",
+    "Ethnobotanist",
+    "Indigenous reciprocity and equity advocate",
+    "Natural products chemist",
+    "Religious ceremony facilitator",
+    "Religious freedom and Indigenous rights attorney"
+   ],
+   "fields": [
+    "Pharmacology",
+    "Media",
+    "Advocacy",
+    "Facilitation",
+    "Law and policy"
+   ],
+   "steps": 6,
+   "stepsNoOrg": 0,
+   "orgs": [
+    "Chacruna Institute for Psychedelic Plant Medicines",
+    "Society for Ethnobotany"
+   ],
+   "listings": {
+    "project": 0,
+    "projectExamples": 0,
+    "posted": 0
+   },
+   "ipnRole": true,
+   "priority": true
+  },
+  {
+   "id": "projecttype:world:clinical-practicum-site",
+   "name": "Clinical practicum or shadowing at a psychedelic site",
+   "does": "A graduate counseling, social work or nursing practicum, or shadowing, at a site offering ketamine or psychedelic care.",
+   "supplies": [
+    "project",
+    "school",
+    "organization"
+   ],
+   "hosts": "Ketamine clinics, trial sites and integration practices that will sign a school's practicum agreement.",
+   "careers": 6,
+   "careerNames": [
+    "Addiction counselor",
+    "Art therapist",
+    "Clinical psychologist",
+    "Clinical social worker",
+    "Licensed professional counselor",
+    "Marriage and family therapist"
+   ],
+   "fields": [
+    "Clinical"
+   ],
+   "steps": 6,
+   "stepsNoOrg": 0,
+   "orgs": [
+    "Cleveland Clinic psychedelic research",
+    "Hackensack Meridian Health psilocybin care model research (with Compass Pathways)",
+    "Psychedelic Education Partnership and its University Psychedelic Education Program (U-PEP)",
+    "Psychedelic Therapy Training Program, Columbia School of Social Work"
+   ],
+   "listings": {
+    "project": 0,
+    "projectExamples": 1,
+    "posted": 0
+   },
+   "ipnRole": true,
+   "priority": true
+  },
+  {
+   "id": "projecttype:world:teaching-project",
+   "name": "Teaching or curriculum project",
+   "does": "Build and deliver a talk, workshop or course module, or help a faculty member put psychedelic content into a course.",
+   "supplies": [
+    "project",
+    "organization"
+   ],
+   "hosts": "U-PEP faculty fellows adding psychedelic content to nursing, social work, counseling and medical courses; IPN events.",
+   "careers": 4,
+   "careerNames": [
+    "Continuing education program director",
+    "Curriculum developer or instructional designer",
+    "Professor or lecturer in psychedelic studies",
+    "Psychedelic studies program or center director"
+   ],
+   "fields": [
+    "Education"
+   ],
+   "steps": 4,
+   "stepsNoOrg": 0,
+   "orgs": [
+    "CU Denver Center for Psychedelic Research",
+    "Harvard Study of Psychedelics in Society and Culture (incl. Divinity School chaplaincy work)",
+    "Ohio State Center for Psychedelic Drug Research and Education",
+    "Penn Medicine psilocybin trial for opioid use disorder (Philadelphia)",
+    "Project on Psychedelics Law and Regulation (Petrie-Flom Center, Harvard Law School)",
+    "Psychedelic Education Partnership and its University Psychedelic Education Program (U-PEP)",
+    "Psychedelics Today",
+    "UC Berkeley Center for the Science of Psychedelics"
+   ],
+   "listings": {
+    "project": 0,
+    "projectExamples": 0,
+    "posted": 0
+   },
+   "ipnRole": true,
+   "priority": true
+  },
+  {
+   "id": "projecttype:world:translation-project",
+   "name": "Translation project",
+   "does": "Translate materials for a psychedelic organization working across languages, reviewed by a fluent speaker.",
+   "supplies": [
+    "project",
+    "organization"
+   ],
+   "hosts": "Organizations publishing in more than one language; IPN for its own resources.",
+   "careers": 1,
+   "careerNames": [
+    "Translator or interpreter"
+   ],
+   "fields": [
+    "Media"
+   ],
+   "steps": 1,
+   "stepsNoOrg": 0,
+   "orgs": [
+    "Chacruna Institute for Psychedelic Plant Medicines"
+   ],
+   "listings": {
+    "project": 0,
+    "projectExamples": 0,
+    "posted": 0
+   },
+   "ipnRole": true,
+   "priority": true
+  },
+  {
+   "id": "projecttype:world:research-fellowship-placement",
+   "name": "Funded research fellowship",
+   "does": "A funded, mentored research year after a doctorate, building your own line of work in a psychedelic lab.",
+   "supplies": [
+    "fellowship",
+    "posted",
+    "organization",
+    "school"
+   ],
+   "hosts": "Postdoctoral programs at psychedelic research centers (NYU, Emory, Mass General and others in this library).",
+   "careers": 7,
+   "careerNames": [
+    "Clinical pharmacologist",
+    "Pharmacologist",
+    "Professor or lecturer in psychedelic studies",
+    "Psychedelic clinical researcher",
+    "Psychedelic neuroscientist",
+    "Public health and epidemiology researcher",
+    "Social science and humanities researcher"
+   ],
+   "fields": [
+    "Research",
+    "Pharmacology",
+    "Education"
+   ],
+   "steps": 7,
+   "stepsNoOrg": 4,
+   "orgs": [
+    "CU Denver Center for Psychedelic Research",
+    "Emory Center for Psychedelics and Spirituality",
+    "Engel lab, Princeton University (psychedelic brain states)",
+    "Fantegrossi Laboratory, University of Arkansas for Medical Sciences",
+    "Harvard Study of Psychedelics in Society and Culture (incl. Divinity School chaplaincy work)",
+    "Indiana University psilocybin trial for depression with substance use disorder",
+    "Johns Hopkins Center for Psychedelic and Consciousness Research",
+    "Jones Lab, Miami University (psychedelic biosynthesis)",
+    "LSU Health Shreveport psychedelic trial suite (Louisiana Addiction Research Center)",
+    "Mass General Center for the Neuroscience of Psychedelics",
+    "McGill Center for Psychedelic Research and Therapy (Dell Medical School, UT Austin)",
+    "McMurray Lab, Miami University (psilocybin-like compounds)",
+    "Michigan Psychedelic Center (University of Michigan)",
+    "Mindfulness & Psychedelics Mental Health Lab (Ohio State)",
+    "Multidisciplinary Association for Psychedelic Studies (MAPS)",
+    "NYU Langone Center for Psychedelic Medicine",
+    "OHSU psilocybin services research (Open Psilocybin Evaluation Nexus)",
+    "Ohio State Center for Psychedelic Drug Research and Education",
+    "PRISMA psychedelic science research and mentorship (UPR Río Piedras)",
+    "Parsons Research Center for Psychedelic Healing (Mount Sinai and the Bronx VA)",
+    "Penn Medicine psilocybin trial for opioid use disorder (Philadelphia)",
+    "Pitt Psychedelics and Christianity Project",
+    "Project on Psychedelics Law and Regulation (Petrie-Flom Center, Harvard Law School)",
+    "Psychedelics at ASU",
+    "Rutgers Addiction Research Center",
+    "Trial: psilocybin with mindfulness-based therapy for PTSD (Ohio State, Columbus)",
+    "UC Berkeley Center for the Science of Psychedelics",
+    "UCSF Translational Psychedelic Research Program",
+    "UNM group psilocybin therapy study for PTSD (GPAT)",
+    "UW Center for Novel Therapeutics in Addiction Psychiatry",
+    "UW-Madison Center for Psychedelic Research and Education",
+    "University of Alabama at Birmingham psilocybin research",
+    "University of Nebraska Medical Center psychedelic research",
+    "University of Utah Psychedelic Science Initiative (Huntsman Mental Health Institute)",
+    "University of Virginia psychedelic research (Division of Perceptual Studies and Finan Lab)",
+    "Usona Institute (Madison)",
+    "VCU psychedelic pharmacology and medicinal chemistry",
+    "WashU Center for Holistic Interdisciplinary Research in Psychedelics",
+    "Wohleb Lab, University of Cincinnati College of Medicine",
+    "Yale Program for Psychedelic Science (incl. the ENACT lab)"
+   ],
+   "listings": {
+    "project": 0,
+    "projectExamples": 0,
+    "posted": 1
+   },
+   "ipnRole": true,
+   "priority": false
+  },
+  {
+   "id": "projecttype:world:peer-support-volunteer",
+   "name": "Peer support or harm reduction volunteer shifts",
+   "does": "Complete a group's volunteer training, then take shifts: on a psychedelic support line, in an event care space or at a drug checking table.",
+   "supplies": [
+    "organization",
+    "self"
+   ],
+   "hosts": "Psychedelic support lines, event peer support groups, drug checking and syringe services programs.",
+   "careers": 7,
+   "careerNames": [
+    "Community organizer",
+    "Drug checking technician",
+    "Event harm reduction and psychedelic support worker",
+    "Harm reduction outreach worker or community health worker",
+    "Indigenous reciprocity and equity advocate",
+    "Psychedelic peer support line volunteer",
+    "Syringe services program staff"
+   ],
+   "fields": [
+    "Harm reduction",
+    "Advocacy"
+   ],
+   "steps": 7,
+   "stepsNoOrg": 0,
+   "orgs": [
+    "Connecticut Community for Addiction Recovery (CCAR)",
+    "DanceSafe",
+    "Fireside Project psychedelic support line",
+    "National Harm Reduction Coalition",
+    "Students for Sensible Drug Policy (SSDP)",
+    "Zendo Project"
+   ],
+   "listings": {
+    "project": 0,
+    "projectExamples": 4,
+    "posted": 0
+   },
+   "ipnRole": false,
+   "priority": false
+  },
+  {
+   "id": "projecttype:world:formal-supervised-training",
+   "name": "Residency, clinical pastoral education or post-degree supervision",
+   "does": "The formal supervised training your profession requires, chosen where psychedelic work happens when you can.",
+   "supplies": [
+    "school",
+    "posted",
+    "organization"
+   ],
+   "hosts": "Residency and training programs; this library points to the ones near psychedelic work.",
+   "careers": 7,
+   "careerNames": [
+    "Chaplain or spiritual care provider",
+    "Clinical ethics consultant",
+    "Integration coach",
+    "Pharmacist",
+    "Psychiatric pharmacist",
+    "Psychiatrist",
+    "Toxicologist"
+   ],
+   "fields": [
+    "Clinical",
+    "Pharmacology",
+    "Facilitation"
+   ],
+   "steps": 8,
+   "stepsNoOrg": 1,
+   "orgs": [
+    "CU Denver Center for Psychedelic Research",
+    "Cleveland Clinic psychedelic research",
+    "Definium Therapeutics (formerly MindMed)",
+    "Emory Center for Psychedelics and Spirituality",
+    "Fantegrossi Laboratory, University of Arkansas for Medical Sciences",
+    "Hackensack Meridian Health psilocybin care model research (with Compass Pathways)",
+    "Harvard Study of Psychedelics in Society and Culture (incl. Divinity School chaplaincy work)",
+    "Indiana University psilocybin trial for depression with substance use disorder",
+    "Johns Hopkins Center for Psychedelic and Consciousness Research",
+    "Jones Lab, Miami University (psychedelic biosynthesis)",
+    "LSU Health Shreveport psychedelic trial suite (Louisiana Addiction Research Center)",
+    "Mass General Center for the Neuroscience of Psychedelics",
+    "McGill Center for Psychedelic Research and Therapy (Dell Medical School, UT Austin)",
+    "McMurray Lab, Miami University (psilocybin-like compounds)",
+    "Michigan Psychedelic Center (University of Michigan)",
+    "NYU Langone Center for Psychedelic Medicine",
+    "Ohio State Center for Psychedelic Drug Research and Education",
+    "PRISMA psychedelic science research and mentorship (UPR Río Piedras)",
+    "Parsons Research Center for Psychedelic Healing (Mount Sinai and the Bronx VA)",
+    "Penn Medicine psilocybin trial for opioid use disorder (Philadelphia)",
+    "Pitt Psychedelics and Christianity Project",
+    "Project on Psychedelics Law and Regulation (Petrie-Flom Center, Harvard Law School)",
+    "Trial site: COMP360 psilocybin for PTSD (North Canton, Ohio)",
+    "Trial: psilocybin for depression in lung cancer (Ohio State Comprehensive Cancer Center)",
+    "Trial: psilocybin with mindfulness-based therapy for PTSD (Ohio State, Columbus)",
+    "UCSF Translational Psychedelic Research Program",
+    "UNC psilocybin-assisted therapy pilot for treatment-resistant depression",
+    "UNM group psilocybin therapy study for PTSD (GPAT)",
+    "USF Health psychedelic clinical trials (Tampa)",
+    "UW Center for Novel Therapeutics in Addiction Psychiatry",
+    "UW-Madison Center for Psychedelic Research and Education",
+    "University of Alabama at Birmingham psilocybin research",
+    "University of Iowa Psychedelics Research Program",
+    "University of Kansas Medical Center psychedelic trial site",
+    "University of Nebraska Medical Center psychedelic research",
+    "University of Puerto Rico psychiatry and Pravan Foundation psychedelic research and training",
+    "University of Utah Psychedelic Science Initiative (Huntsman Mental Health Institute)",
+    "University of Virginia psychedelic research (Division of Perceptual Studies and Finan Lab)",
+    "Usona Institute (Madison)",
+    "VCU psychedelic pharmacology and medicinal chemistry",
+    "WashU Center for Holistic Interdisciplinary Research in Psychedelics",
+    "William J. Hughes Center for Public Policy, Stockton University",
+    "Wohleb Lab, University of Cincinnati College of Medicine",
+    "Yale Program for Psychedelic Science (incl. the ENACT lab)"
+   ],
+   "listings": {
+    "project": 0,
+    "projectExamples": 0,
+    "posted": 0
+   },
+   "ipnRole": false,
+   "priority": false
+  },
+  {
+   "id": "projecttype:world:own-practice-supervision",
+   "name": "Personal practice and supervision",
+   "does": "Keep your own practice and meet regularly with a supervisor or community that knows your work.",
+   "supplies": [
+    "self",
+    "organization",
+    "school"
+   ],
+   "hosts": "Training programs, professional associations and the member's own community.",
+   "careers": 5,
+   "careerNames": [
+    "Breathwork facilitator",
+    "Chaplain or spiritual care provider",
+    "Religious ceremony facilitator",
+    "Somatic practitioner",
+    "Spiritual director or companion"
+   ],
+   "fields": [
+    "Facilitation",
+    "Clinical"
+   ],
+   "steps": 5,
+   "stepsNoOrg": 0,
+   "orgs": [
+    "Council on Spiritual Practices",
+    "Fluence",
+    "Oregon-approved psilocybin facilitator training programs"
+   ],
+   "listings": {
+    "project": 0,
+    "projectExamples": 0,
+    "posted": 0
+   },
+   "ipnRole": false,
+   "priority": false
+  },
+  {
+   "id": "projecttype:world:cultivation-skills",
+   "name": "Cultivation or mycology practice",
+   "does": "Learn sterile technique and cultivation through a mycological club, a course or a job at a licensed producer.",
+   "supplies": [
+    "organization",
+    "posted",
+    "school"
+   ],
+   "hosts": "Mycological societies and their local clubs; licensed manufacturers in states with legal programs.",
+   "careers": 2,
+   "careerNames": [
+    "Cannabis cultivator",
+    "Mycologist or psilocybin cultivator"
+   ],
+   "fields": [
+    "Pharmacology"
+   ],
+   "steps": 2,
+   "stepsNoOrg": 0,
+   "orgs": [
+    "North American Mycological Association"
+   ],
+   "listings": {
+    "project": 0,
+    "projectExamples": 0,
+    "posted": 0
+   },
+   "ipnRole": false,
+   "priority": false
+  }
+ ]
+}

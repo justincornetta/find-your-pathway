@@ -5,6 +5,10 @@
   "kind": "school",
   "name": "Psychedelic Therapy Training Program, Columbia School of Social Work",
   "notes": "Competitive; open only to admitted Columbia MSW students in Advanced Clinical Practice, at no extra cost for full-time students. An online three-course minor (from September 2026) is open to all final-year MSW students, and working clinicians can take the online Fundamentals of Psychedelic-Assisted Therapy course through Columbia+.",
+  "offers": [
+   "projecttype:world:clinical-practicum-site",
+   "projecttype:world:legal-setting-placement"
+  ],
   "place": "place:us-ny",
   "psychedelic": true,
   "relatedTo": [

@@ -5,6 +5,10 @@
   "kind": "training_program",
   "name": "Oregon-approved psilocybin facilitator training programs",
   "notes": "As of October 2026 the list includes InnerTrek, Changa Institute, Oregon Psychedelic Institute, Acadia Professional Learning and others; programs must also be licensed by the Higher Education Coordinating Commission. Ask each program about cost and practicum.",
+  "offers": [
+   "projecttype:world:legal-setting-placement",
+   "projecttype:world:own-practice-supervision"
+  ],
   "place": "place:us-or",
   "psychedelic": true,
   "relatedTo": [
@@ -57,6 +61,9 @@
   "kind": "government",
   "name": "Oregon Psilocybin Services (Oregon Health Authority)",
   "notes": "Facilitators must be 21 or older with a high school diploma, complete an approved training program, pass the state exam and a background check, and pay a $2,000 annual license fee; four hours of continuing education a year from 2026.",
+  "offers": [
+   "projecttype:world:legal-setting-placement"
+  ],
   "place": "place:us-or",
   "psychedelic": true,
   "relatedTo": [

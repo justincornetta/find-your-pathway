@@ -40,6 +40,9 @@
   "id": "organization:us:ccar",
   "kind": "training_program",
   "name": "Connecticut Community for Addiction Recovery (CCAR)",
+  "offers": [
+   "projecttype:world:peer-support-volunteer"
+  ],
   "place": "place:us",
   "role": "Publishes the Recovery Coach Academy curriculum, taught by authorized trainers nationwide, and the Recovery Coach Professional designation.",
   "sources": [
