@@ -1,0 +1,38 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:jm:mycomeditations",
+  "kind": "company",
+  "name": "MycoMeditations",
+  "notes": "A business; it hires rather than places trainees.",
+  "offers": [
+   "projecttype:world:legal-setting-placement"
+  ],
+  "place": "place:jm",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:retreat-facilitator",
+   "role:world:retreat-center-operator",
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:integration-coach"
+  ],
+  "role": "Runs psilocybin mushroom retreats in Jamaica, where they are legal, with licensed mental health professionals.",
+  "sources": [
+   {
+    "source": "source:jm:mycomeditations-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.mycomeditations.com/"
+ },
+ {
+  "id": "source:jm:mycomeditations-home",
+  "kind": "agency_page",
+  "name": "MycoMeditations: home page",
+  "place": "place:jm",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.mycomeditations.com/"
+ }
+]

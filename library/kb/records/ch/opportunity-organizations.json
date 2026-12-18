@@ -1,0 +1,39 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:ch:saept",
+  "kind": "professional_association",
+  "name": "Swiss Society for Psychedelic-Assisted Therapy (Schweizerische Gesellschaft für Psychedelika-assistierte Therapie)",
+  "notes": "Site in German.",
+  "offers": [
+   "projecttype:world:legal-setting-placement",
+   "projecttype:world:own-practice-supervision"
+  ],
+  "place": "place:ch",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:psychiatrist",
+   "role:world:psychologist",
+   "role:world:facilitator-trainer"
+  ],
+  "role": "A professional society since 1986 that trains doctors and therapists in psychedelic-assisted therapy and supports those holding Swiss exemption permits to use it.",
+  "sources": [
+   {
+    "source": "source:ch:saept-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.saept.ch/"
+ },
+ {
+  "id": "source:ch:saept-home",
+  "kind": "agency_page",
+  "name": "Swiss Society for Psychedelic-Assisted Therapy: home page",
+  "place": "place:ch",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.saept.ch/"
+ }
+]

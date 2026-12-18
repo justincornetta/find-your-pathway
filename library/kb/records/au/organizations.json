@@ -60,6 +60,9 @@
   "kind": "research",
   "name": "Swinburne University psilocybin research (Melbourne)",
   "notes": "A route for psychology and mental health research students in Melbourne.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:au",
   "psychedelic": true,
   "relatedTo": [

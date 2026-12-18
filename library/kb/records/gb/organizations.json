@@ -62,6 +62,9 @@
   "kind": "research",
   "name": "King's College London Psychoactive Trials Group",
   "notes": "Contact ptg@kcl.ac.uk.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:gb",
   "psychedelic": true,
   "relatedTo": [

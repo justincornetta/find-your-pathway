@@ -299,11 +299,12 @@ def breakdown(kb, role, place, degrees=(), holds=(), today=None):
     opps = _opportunities(recs, kb, today, R, ch, out_steps)
     researched = set(kb["oppsChecked"].get("places") or [])
     local_places = [p for p in ch if p not in ("place:world", "place:eu")]
-    if local_places and any(o["placeOf"] != local_places[0] and o["placeOf"] not in local_places for o in opps["all"]):
+    based_here = [o for o in opps["all"] if not o["fromElsewhere"]]
+    if local_places and any(o["placeOf"] != local_places[0] and o["placeOf"] not in local_places for o in based_here):
         notes.append({"kind": "opportunities_by_state", "text": (
             f"These opportunities are spread across {recs[local_places[0]]['name']}. Choose a state, province or "
             f"territory to see the ones closest to you."), "record": local_places[0]})
-    if not opps["all"]:
+    if not based_here:
         if seg(local_places[0]) in researched if local_places else False:
             notes.append({"kind": "no_opportunities", "text": (
                 f"We found no psychedelic research centers, courses, trials or government programs based in "
@@ -620,15 +621,23 @@ def _opportunities(recs, kb, today, R, ch, steps):
     kids = [] if not local else sorted(p["id"] for p in recs.values() if p.get("type") == "place" and p.get("parent") == local[0])
     scope = local + kids
     # Psychedelic organizations, plus any other organization that supplies experience one of this route's steps needs.
-    orgs = [o for o in recs.values() if o.get("type") == "organization" and o.get("place") in scope
+    # Organizations based elsewhere that take people from this place (an international network, a remote
+    # volunteer program) come after the local ones, and only when they fit the role or offer what a step needs.
+    def serves_here(o):
+        return o.get("place") not in scope and bool(set(o.get("serves") or []) & set(ch))
+
+    orgs = [o for o in recs.values() if o.get("type") == "organization"
+            and (o.get("place") in scope or serves_here(o))
             and (o.get("psychedelic") or set(o.get("offers") or []) & wanted)]
-    orgs.sort(key=lambda o: (min(scope.index(o["place"]), len(local)), tier(o), o["name"].lower()))
+    orgs = [o for o in orgs if not (serves_here(o) and tier(o) > 3)]
+    orgs.sort(key=lambda o: (len(local) + 1 if serves_here(o) else min(scope.index(o["place"]), len(local)),
+                             tier(o), o["name"].lower()))
     all_ = []
     for o in orgs:
         fits = [recs[x]["name"] for x in (o.get("relatedTo") or []) if x in recs and x.startswith("role:")]
         all_.append(line(recs, kb, today, o, kind=o.get("kind"), url=o.get("url"), tier=tier(o),
                          placeOf=o["place"], fits=fits, does=o.get("role"), offers=sorted(o.get("offers") or []),
-                         careers=o.get("careers")))
+                         careers=o.get("careers"), fromElsewhere=serves_here(o)))
     for o in all_:
         if o["tier"] > 3:
             continue

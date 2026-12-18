@@ -172,6 +172,18 @@ def run(expect, failures):
            "engine: an organization that offers a step's project type goes on that step, psychedelic or not", failures)
     expect(not any(o["record"] == "organization:zz-e:club" for o in w["opportunities"]["all"]),
            "engine: a non-psychedelic organization appears only when it offers something the route needs", failures)
+    R3["place:yy"] = {"id": "place:yy", "type": "place", "name": "Yland", "level": "country", "parent": "place:world"}
+    R3["organization:yy:intl"] = rec("organization:yy:intl", place="place:yy", kind="network", psychedelic=True,
+                                     offers=["projecttype:world:shifts"], serves=["place:world"], name="A international line")
+    R3["organization:yy:home"] = rec("organization:yy:home", place="place:yy", kind="network", psychedelic=True,
+                                     offers=["projecttype:world:shifts"], name="Yland-only line")
+    v = engine.breakdown(K3, "helper", "zz-e", today=TODAY)
+    ids = [o["record"] for o in v["opportunities"]["all"]]
+    expect("organization:yy:intl" in ids and ids.index("organization:yy:intl") > ids.index("organization:zz-e:line")
+           and [o for o in v["opportunities"]["all"] if o["record"] == "organization:yy:intl"][0]["fromElsewhere"]
+           and "organization:yy:home" not in ids and not any(n["kind"] == "opportunities_by_state" for n in v["notes"]),
+           "engine: an organization that serves a place shows there after local ones, marked as from elsewhere", failures)
+    del R3["organization:yy:intl"], R3["organization:yy:home"], R3["place:yy"]
     del R3["organization:zz-e:line"]
     w2 = engine.breakdown(K3, "helper", "zz-e", today=TODAY)
     expect("What counts: Supervised shifts." in engine.to_markdown(w2),

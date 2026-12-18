@@ -1,0 +1,37 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:fr:techno-plus",
+  "kind": "network",
+  "name": "Techno+",
+  "notes": "Site in French.",
+  "offers": [
+   "projecttype:world:peer-support-volunteer"
+  ],
+  "place": "place:fr",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:event-harm-reduction-worker",
+   "role:world:harm-reduction-educator",
+   "role:world:psychedelic-sitter"
+  ],
+  "role": "A French harm reduction association run by volunteer teams at techno parties since 1995, with consultations on psychedelic use.",
+  "sources": [
+   {
+    "source": "source:fr:techno-plus-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://technoplus.org/"
+ },
+ {
+  "id": "source:fr:techno-plus-home",
+  "kind": "agency_page",
+  "name": "Techno+: home page",
+  "place": "place:fr",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://technoplus.org/"
+ }
+]

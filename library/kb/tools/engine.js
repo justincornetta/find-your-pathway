@@ -267,12 +267,17 @@ const PathEngine = (() => {
     const scope = local.concat(kids);
     const at = o => Math.min(scope.indexOf(o.place), local.length);
     // Psychedelic organizations, plus any other organization that supplies experience one of this route's steps needs.
-    const orgs = Object.values(recs).filter(o => o.type === "organization" && scope.includes(o.place) && (o.psychedelic || offersWanted(o)));
-    orgs.sort((a, b) => cmpTuple([at(a), tier(a), lower(a.name)], [at(b), tier(b), lower(b.name)]));
+    // Organizations based elsewhere that take people from this place (an international network, a remote
+    // volunteer program) come after the local ones, and only when they fit the role or offer what a step needs.
+    const servesHere = o => !scope.includes(o.place) && (o.serves || []).some(x => ch.includes(x));
+    const orgs = Object.values(recs).filter(o => o.type === "organization" && (scope.includes(o.place) || servesHere(o))
+      && (o.psychedelic || offersWanted(o)) && !(servesHere(o) && tier(o) > 3));
+    const at2 = o => servesHere(o) ? local.length + 1 : at(o);
+    orgs.sort((a, b) => cmpTuple([at2(a), tier(a), lower(a.name)], [at2(b), tier(b), lower(b.name)]));
     const all = orgs.map(o => line(recs, kb, today, o, {
       kind: o.kind ?? null, url: o.url ?? null, tier: tier(o), placeOf: o.place,
       fits: (o.relatedTo || []).filter(x => has(recs, x) && x.startsWith("role:")).map(x => recs[x].name), does: o.role ?? null,
-      offers: (o.offers || []).slice().sort(cmp), careers: o.careers ?? null,
+      offers: (o.offers || []).slice().sort(cmp), careers: o.careers ?? null, fromElsewhere: servesHere(o),
     }));
     for (const o of all) {
       if (o.tier > 3) continue;
@@ -389,9 +394,10 @@ const PathEngine = (() => {
     const opps = opportunities(recs, kb, today, R, ch, outSteps);
     const researched = new Set((kb.oppsChecked || {}).places || []);
     const localPlaces = ch.filter(p => p !== "place:world" && p !== "place:eu");
-    if (localPlaces.length && opps.all.some(o => !localPlaces.includes(o.placeOf)))
+    const basedHere = opps.all.filter(o => !o.fromElsewhere);
+    if (localPlaces.length && basedHere.some(o => !localPlaces.includes(o.placeOf)))
       notes.push({ kind: "opportunities_by_state", text: `These opportunities are spread across ${recs[localPlaces[0]].name}. Choose a state, province or territory to see the ones closest to you.`, record: localPlaces[0] });
-    if (!opps.all.length) {
+    if (!basedHere.length) {
       if (localPlaces.length && researched.has(seg(localPlaces[0])))
         notes.push({ kind: "no_opportunities", text: `We found no psychedelic research centers, courses, trials or government programs based in ${recs[localPlaces[0]].name} as of ${(kb.oppsChecked || {}).asOf}. The steps above still apply, and national trials sometimes add local sites.`, record: localPlaces[0] });
       else if (localPlaces.length)

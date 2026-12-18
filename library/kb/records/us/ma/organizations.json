@@ -6,7 +6,8 @@
   "name": "Project on Psychedelics Law and Regulation (Petrie-Flom Center, Harvard Law School)",
   "notes": "Its directors teach a Psychedelic Law and Policy course at Harvard Law School; the center has run an intensive psychedelics law bootcamp.",
   "offers": [
-   "projecttype:world:policy-research-brief"
+   "projecttype:world:policy-research-brief",
+   "projecttype:world:research-team-project"
   ],
   "place": "place:us-ma",
   "psychedelic": true,
@@ -36,6 +37,9 @@
   "kind": "research",
   "name": "Harvard Study of Psychedelics in Society and Culture (incl. Divinity School chaplaincy work)",
   "notes": "Funded projects have been led by faculty, graduate students and undergraduates; spiritual care workshops trained chaplains, clinicians and harm reduction workers.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:us-ma",
   "psychedelic": true,
   "relatedTo": [

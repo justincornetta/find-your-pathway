@@ -5,6 +5,9 @@
   "kind": "research",
   "name": "University of Tartu psychedelic insight research group",
   "notes": "A route for neuroscience, psychology and computer science students interested in psychedelic-inspired methods.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:ee",
   "psychedelic": true,
   "relatedTo": [

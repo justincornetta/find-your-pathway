@@ -5,6 +5,11 @@
   "kind": "research",
   "name": "ICEERS (International Center for Ethnobotanical Education, Research and Service), Barcelona",
   "notes": "Relevant for ethnobotany, policy, law and harm reduction paths.",
+  "offers": [
+   "projecttype:world:benefit-sharing-research",
+   "projecttype:world:peer-support-volunteer",
+   "projecttype:world:policy-research-brief"
+  ],
   "place": "place:es",
   "psychedelic": true,
   "relatedTo": [
@@ -15,6 +20,9 @@
    "role:world:policy-advocate"
   ],
   "role": "A nonprofit researching ayahuasca and other traditional plant medicines, publishing technical reports, and working on legal advocacy and drug policy for psychoactive plants.",
+  "serves": [
+   "place:world"
+  ],
   "sources": [
    {
     "source": "source:es:iceers-research"
@@ -29,6 +37,9 @@
   "kind": "research",
   "name": "Sant Joan de Déu ANIMA psychedelic therapy research program (Barcelona)",
   "notes": "Based at Parc Sanitari Sant Joan de Déu.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:es",
   "psychedelic": true,
   "relatedTo": [

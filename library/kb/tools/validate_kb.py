@@ -63,6 +63,7 @@ REF_TARGETS = {
     ("standard", "appliesTo"): {"credential", "issuer", "organization"},
     ("organization", "relatedTo"): None,
     ("organization", "offers"): {"projecttype"},
+    ("organization", "serves"): {"place"},
     ("projecttype", "satisfies"): {"requirement"},
     ("question", "about"): None,
     ("term", "refs"): None,

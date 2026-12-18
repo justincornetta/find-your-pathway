@@ -5,6 +5,9 @@
   "kind": "research",
   "name": "Charité Berlin Psychedelic Substances Research Group",
   "notes": "A good fit for harm reduction and integration paths as well as clinical research.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:de",
   "psychedelic": true,
   "relatedTo": [
@@ -60,6 +63,9 @@
   "kind": "research",
   "name": "MIND Foundation (Berlin)",
   "notes": "Also runs education programs and community events; volunteering and survey participation are open entry points.",
+  "offers": [
+   "projecttype:world:own-practice-supervision"
+  ],
   "place": "place:de",
   "psychedelic": true,
   "relatedTo": [
@@ -70,6 +76,9 @@
    "role:world:facilitator-trainer"
   ],
   "role": "A European psychedelic research and education nonprofit that partners on major German psilocybin trials and runs public surveys and studies.",
+  "serves": [
+   "place:eu"
+  ],
   "sources": [
    {
     "source": "source:de:mind-research"
@@ -84,6 +93,9 @@
   "kind": "clinic",
   "name": "Central Institute of Mental Health (Mannheim) psychedelic trials and compassionate use",
   "notes": "Part of the planned 700-patient DiMension phase 3 psilocybin trial with the MIND Foundation and Usona.",
+  "offers": [
+   "projecttype:world:clinical-practicum-site"
+  ],
   "place": "place:de",
   "psychedelic": true,
   "relatedTo": [

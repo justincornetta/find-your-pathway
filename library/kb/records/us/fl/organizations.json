@@ -5,6 +5,9 @@
   "kind": "research",
   "name": "USF Health psychedelic clinical trials (Tampa)",
   "notes": "Each trial lists a named study coordinator; a common entry point for clinical research coordinator and research assistant roles.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:us-fl",
   "psychedelic": true,
   "relatedTo": [

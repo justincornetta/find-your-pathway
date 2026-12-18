@@ -1,0 +1,36 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:es:energy-control",
+  "kind": "network",
+  "name": "Energy Control",
+  "offers": [
+   "projecttype:world:peer-support-volunteer"
+  ],
+  "place": "place:es",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:drug-checking-technician",
+   "role:world:analytical-chemist",
+   "role:world:harm-reduction-educator"
+  ],
+  "role": "A Spanish harm reduction project whose lab runs an international mail-in drug checking service.",
+  "sources": [
+   {
+    "source": "source:es:energy-control-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://energycontrol-international.org/"
+ },
+ {
+  "id": "source:es:energy-control-home",
+  "kind": "agency_page",
+  "name": "Energy Control International: home page",
+  "place": "place:es",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://energycontrol-international.org/"
+ }
+]

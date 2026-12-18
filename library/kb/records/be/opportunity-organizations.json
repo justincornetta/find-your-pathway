@@ -1,0 +1,37 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:be:modus-vivendi",
+  "kind": "network",
+  "name": "Modus Vivendi",
+  "notes": "Site in French.",
+  "offers": [
+   "projecttype:world:peer-support-volunteer"
+  ],
+  "place": "place:be",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:harm-reduction-educator",
+   "role:world:event-harm-reduction-worker",
+   "role:world:drug-checking-technician"
+  ],
+  "role": "A Belgian harm reduction organization running party-scene services and drug checking.",
+  "sources": [
+   {
+    "source": "source:be:modus-vivendi-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.modusvivendi-be.org/"
+ },
+ {
+  "id": "source:be:modus-vivendi-home",
+  "kind": "agency_page",
+  "name": "Modus Vivendi: home page",
+  "place": "place:be",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.modusvivendi-be.org/"
+ }
+]

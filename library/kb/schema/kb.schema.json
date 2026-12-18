@@ -987,6 +987,13 @@
     "careers": {
      "$ref": "#/$defs/url",
      "description": "Its jobs or internships page, read by the recently posted feed."
+    },
+    "serves": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Places beyond its own that it takes people from, for an international network or a remote program: place:world for anywhere, place:eu for the European Union, or countries."
     }
    },
    "required": [

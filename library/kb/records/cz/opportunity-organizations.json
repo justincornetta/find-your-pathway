@@ -1,0 +1,39 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:cz:czeps",
+  "kind": "network",
+  "name": "Czech Psychedelic Society (CZEPS)",
+  "notes": "Site in Czech.",
+  "offers": [
+   "projecttype:world:organizing-campaign",
+   "projecttype:world:published-work"
+  ],
+  "place": "place:cz",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:community-organizer",
+   "role:world:science-communicator",
+   "role:world:harm-reduction-educator",
+   "role:world:psychedelic-researcher"
+  ],
+  "role": "Shares information on the benefits and risks of psychedelics, works to bring them into therapy and to reduce risks, and connects experts with the public.",
+  "sources": [
+   {
+    "source": "source:cz:czeps-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://czeps.org/"
+ },
+ {
+  "id": "source:cz:czeps-home",
+  "kind": "agency_page",
+  "name": "CZEPS: home page",
+  "place": "place:cz",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://czeps.org/"
+ }
+]

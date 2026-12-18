@@ -5,6 +5,9 @@
   "kind": "research",
   "name": "UWI Mona psilocybin research lab",
   "notes": "Jamaica's law leaves psilocybin mushrooms unrestricted, which makes this one of few legal university cultivation labs; it employs Jamaican scientists and doctoral students.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:jm",
   "psychedelic": true,
   "relatedTo": [

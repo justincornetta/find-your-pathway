@@ -28,6 +28,9 @@
   "kind": "research",
   "name": "Maastricht University psychopharmacology (psychedelic research)",
   "notes": "Psychedelic science students take part in the department's research; Maastricht is a common route for European master's students.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:nl",
   "psychedelic": true,
   "relatedTo": [
