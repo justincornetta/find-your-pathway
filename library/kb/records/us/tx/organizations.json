@@ -36,6 +36,9 @@
   "kind": "research_center",
   "name": "McGill Center for Psychedelic Research and Therapy (Dell Medical School, UT Austin)",
   "notes": "Current studies include ibogaine for special operations veterans, ayahuasca for combat PTSD, and psychedelic therapy for grief in Gold Star spouses. The affiliated Fonzo Lab runs imaging and data work; contact psychedelics@utexas.edu or fonzolab@austin.utexas.edu.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:us-tx",
   "psychedelic": true,
   "relatedTo": [

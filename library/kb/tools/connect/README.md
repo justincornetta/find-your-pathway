@@ -1,0 +1,48 @@
+# IPN Connect build pipeline
+
+Everything IPN Connect adds to Find Your Pathway is rebuilt by one command, from anywhere:
+
+```
+python3 library/kb/tools/build_connect.py           # build
+python3 library/kb/tools/build_connect.py --check   # build, then run every check
+```
+
+`--check` runs the knowledge-base tests, the validator, the Python/JavaScript engine parity check (1,848 cases), a syntax check of every script in the built page, and a second build that must produce identical files.
+
+## The five parts of IPN Connect
+
+| Part | Runs how | Where it lives |
+|---|---|---|
+| Career routes | Automated, recheck cycles in `recheck.json` | `records/**` (roles, routes, requirements, project types) |
+| Organizations doing this work | Automated, recheck cycles | `records/**/organizations.json`, `records/**/opportunity-organizations.json` |
+| Recently posted jobs | Automated feed (on hold: direct Work in Psychedelics partnership under discussion) | `explorer/data/listings-source.json`, `src: posted` |
+| IPN live projects | Human in the loop: a person approves each | `explorer/data/listings-source.json`, `src: ipn` |
+| IPN Labs Fellowship | Human in the loop | `explorer/data/listings-source.json`, `src: fellowship` |
+
+## Steps, in order
+
+| Step | Script | Reads | Writes |
+|---|---|---|---|
+| 1. Project types | `connect/project_types.py` | requirements, routes | `records/world/project-types.json` |
+| 2. Organizations | `connect/organizations.py` | the lists in the script | `records/<place>/opportunity-organizations.json`; `offers` and `serves` on existing organizations |
+| 3. Tag offers | `connect/tag_offers.py` | organizations | `offers` on research centers, clinics, drug developers (not on ones that serve other countries) |
+| 4. House format | `validate_kb.py --write-format` | every record file | every record file, formatted |
+| 5. Feed | `connect/feed.py` | `explorer/data/listings-source.json` | `explorer/listings.json` |
+| 6. Projects wanted | `connect/wanted.py` | records, feed | `explorer/wanted.json`, `PROJECTS-WANTED.md` |
+| 7. Explorer | `explorer/src/build.py` | records, `explorer/src/*` | `explorer/engine.json`, `explorer/kb.json`, `explorer/index.html` |
+
+Edit the sources (`records`, the lists in `organizations.py`, `listings-source.json`, `explorer/src/*`), never the built files.
+
+## Adding things
+
+- **A listing** (IPN live project, Fellowship cohort, posted job): `connect/intake.py`. It checks the listing standard and Find Your Pathway tags, adds it for review, and rebuilds the feed. The `ipn-connect-listing-intake` skill (`library/kb/skills/`) walks Claude or a person through turning a pasted posting into a listing.
+- **An organization**: add a tuple to the right list in `connect/organizations.py` (`US_ORGS`, `WORLD_ORGS` or `PRACTICUM_SITES`), with its own page as the source, the project types it `offers`, and `serves` if it takes people from other countries. Then run the build.
+- **A project type**: add it to `PT` in `connect/project_types.py` with the requirements it satisfies. Place-specific licensing hours, residencies and practicums join a type by rule.
+
+## Key fields
+
+- `projecttype.satisfies`: requirements the experience counts toward. `supplies`: which part of IPN Connect can provide it (`organization`, `posted`, `project`, `fellowship`, `school`, `self`).
+- `organization.offers`: project types it supplies. An organization goes on every route step that needs one of them.
+- `organization.serves`: places beyond its own it takes people from (`place:world`, `place:eu`, countries). It shows there after local organizations, marked as based elsewhere, only when it fits the role or offers what a step needs.
+- `organization.practicumFor`: for practicum and shadowing sites, the student programs it takes.
+- Listing `projectTypes`: the experience it gives; it puts the listing on the matching route steps.

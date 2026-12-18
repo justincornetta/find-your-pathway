@@ -5,6 +5,9 @@
   "kind": "research_center",
   "name": "Michigan Psychedelic Center (University of Michigan)",
   "notes": "Graduate students in neuroscience and biological chemistry work on its studies; contact MichiganPsychedelic@med.umich.edu.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:us-mi",
   "psychedelic": true,
   "relatedTo": [

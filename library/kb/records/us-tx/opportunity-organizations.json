@@ -1,0 +1,39 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us-tx:feelings-healers",
+  "kind": "clinic",
+  "name": "The Feelings Healers",
+  "offers": [
+   "projecttype:world:clinical-practicum-site",
+   "projecttype:world:formal-supervised-training"
+  ],
+  "place": "place:us-tx",
+  "practicumFor": [
+   "counseling"
+  ],
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:mental-health-counselor",
+   "role:world:ketamine-assisted-clinician"
+  ],
+  "role": "A Houston-area psychotherapy and psychiatric practice offering ketamine-assisted psychotherapy, student practicum and internships, and supervision for licensed professional counselor associates.",
+  "sources": [
+   {
+    "source": "source:us-tx:feelings-healers-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://thefeelingshealers.com/"
+ },
+ {
+  "id": "source:us-tx:feelings-healers-home",
+  "kind": "agency_page",
+  "name": "The Feelings Healers: home page",
+  "place": "place:us-tx",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://thefeelingshealers.com/"
+ }
+]

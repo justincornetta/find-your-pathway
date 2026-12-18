@@ -994,6 +994,22 @@
       "$ref": "#/$defs/ref"
      },
      "description": "Places beyond its own that it takes people from, for an international network or a remote program: place:world for anywhere, place:eu for the European Union, or countries."
+    },
+    "practicumFor": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "counseling",
+       "social work",
+       "psychology",
+       "marriage and family therapy",
+       "nursing",
+       "medicine",
+       "pharmacy",
+       "undergraduate"
+      ]
+     },
+     "description": "For a practicum or shadowing site: the student programs it says it takes."
     }
    },
    "required": [

@@ -30,6 +30,9 @@
   "kind": "research_center",
   "name": "Monash Clinical Psychedelic Lab and Psychedelic Education Program",
   "notes": "Undergraduates can take the unit Introduction to psychedelic therapies (online, semester 2, 2027); online postgraduate short courses start March and July 2027 and count toward a planned Graduate Certificate in Psychedelic Therapies. Open to students worldwide.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:au",
   "psychedelic": true,
   "relatedTo": [

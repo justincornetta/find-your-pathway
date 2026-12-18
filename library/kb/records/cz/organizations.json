@@ -5,6 +5,9 @@
   "kind": "research_center",
   "name": "Psychedelic Research Center, National Institute of Mental Health (Klecany)",
   "notes": "Works with Maastricht, Copenhagen and Lisbon; contact the centre coordinator about student and research roles.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:cz",
   "psychedelic": true,
   "relatedTo": [

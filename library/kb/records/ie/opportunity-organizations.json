@@ -1,0 +1,90 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:ie:gh-research",
+  "kind": "company",
+  "name": "GH Research",
+  "offers": [
+   "projecttype:world:regulatory-quality-project",
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:ie",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:drug-development-scientist",
+   "role:world:regulatory-affairs-specialist",
+   "role:world:clinical-research-associate",
+   "role:world:pharmacovigilance-specialist"
+  ],
+  "role": "A Dublin-based clinical-stage drug developer running trials of inhaled mebufotenin for treatment-resistant depression.",
+  "sources": [
+   {
+    "source": "source:ie:gh-research-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.ghres.com/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:ie:irish-doctors-pat",
+  "kind": "advocacy",
+  "name": "Irish Doctors for Psychedelic Assisted Therapy",
+  "offers": [
+   "projecttype:world:policy-research-brief"
+  ],
+  "place": "place:ie",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychiatrist",
+   "role:world:policy-advocate",
+   "role:world:patient-advocate",
+   "role:world:psychologist"
+  ],
+  "role": "Doctors, researchers and psychotherapists in Ireland advocating for publicly funded psychedelic-assisted therapy and educating health workers and policy makers.",
+  "sources": [
+   {
+    "source": "source:ie:irish-doctors-pat-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.idpat.ie/"
+ },
+ {
+  "id": "source:ie:gh-research-home",
+  "kind": "agency_page",
+  "name": "GH Research: annual report (Form 20-F) for 2025",
+  "place": "place:ie",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://investor.ghres.com/static-files/9497acf6-da6f-4daa-b2a6-0917d8b97441"
+ },
+ {
+  "id": "source:ie:irish-doctors-pat-home",
+  "kind": "agency_page",
+  "name": "Irish Doctors for Psychedelic Assisted Therapy: home page",
+  "place": "place:ie",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.idpat.ie/"
+ },
+ {
+  "checked": "2026-12-17",
+  "definition": "Part of the name of GH Research, a Dublin drug developer.",
+  "id": "term:ie:gh",
+  "name": "GH",
+  "place": "place:ie",
+  "refs": [
+   "organization:ie:gh-research"
+  ],
+  "sources": [
+   {
+    "source": "source:ie:gh-research-home"
+   }
+  ],
+  "stands": "GH Research (the letters are part of the company name)",
+  "type": "term"
+ }
+]

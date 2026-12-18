@@ -118,8 +118,8 @@
   "name": "Drug Policy Alliance",
   "notes": "Covers psychedelics within broader drug policy; a source of policy jobs and internships for the posted feed.",
   "offers": [
-   "projecttype:world:policy-research-brief",
-   "projecttype:world:organizing-campaign"
+   "projecttype:world:organizing-campaign",
+   "projecttype:world:policy-research-brief"
   ],
   "place": "place:us",
   "psychedelic": true,
@@ -276,8 +276,8 @@
   "name": "National Harm Reduction Coalition",
   "notes": "Not psychedelic-specific; listed because it is the national starting point for harm reduction work.",
   "offers": [
-   "projecttype:world:peer-support-volunteer",
-   "projecttype:world:organizing-campaign"
+   "projecttype:world:organizing-campaign",
+   "projecttype:world:peer-support-volunteer"
   ],
   "place": "place:us",
   "psychedelic": false,
@@ -330,9 +330,9 @@
   "name": "Psychedelic Education Partnership and its University Psychedelic Education Program (U-PEP)",
   "notes": "Runs U-PEP for the future workforce and C-PEP for current clinicians. Fellows come from nursing, social work, medicine, counseling and psychology programs. IPN is approaching them about posting projects (Dec 2026).",
   "offers": [
-   "projecttype:world:teaching-project",
+   "projecttype:world:clinical-practicum-site",
    "projecttype:world:research-team-project",
-   "projecttype:world:clinical-practicum-site"
+   "projecttype:world:teaching-project"
   ],
   "place": "place:us",
   "psychedelic": true,
@@ -464,8 +464,8 @@
   "notes": "Chapters are how most students get organizing experience; it also holds regular online trainings.",
   "offers": [
    "projecttype:world:organizing-campaign",
-   "projecttype:world:policy-research-brief",
-   "projecttype:world:peer-support-volunteer"
+   "projecttype:world:peer-support-volunteer",
+   "projecttype:world:policy-research-brief"
   ],
   "place": "place:us",
   "psychedelic": true,

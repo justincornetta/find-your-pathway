@@ -1,0 +1,204 @@
+<style>
+.bm{padding-block:24px 64px}
+.bm .intro{max-width:70ch;margin:0 0 16px;font-size:17px}
+.qs3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.qn{background:var(--sf);border:1px solid var(--rule);border-radius:12px;padding:16px 18px}
+.qn h3{font-size:17px;margin-bottom:10px;display:flex;gap:10px;align-items:baseline}
+.qn h3 i{font-style:normal;background:var(--vi);color:#fff;border-radius:999px;width:26px;height:26px;display:inline-grid;place-items:center;font-size:14px;flex:none}
+:root[data-theme=dark] .qn h3 i{color:#2B1A40}
+.qn label{display:block;font-size:13px;font-weight:600;color:var(--mut);margin:8px 0 4px}
+.qn select,.qn input[type=text]{width:100%;height:44px;border:1px solid #CBB8E0;border-radius:8px;padding:0 10px;background:var(--bg);color:var(--ink)}
+.holds{margin-top:8px;max-height:180px;overflow:auto}
+.holds label{display:flex;gap:8px;align-items:flex-start;font-weight:400;color:var(--body);font-size:14px;margin:6px 0}
+.holds input{margin-top:3px;width:18px;height:18px;flex:none}
+.out{margin-top:20px}
+.out h2{font-size:clamp(24px,3vw,32px)}
+.out .told{color:var(--mut);margin:6px 0 0}
+.total{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:6px}
+.total div{background:var(--lav);border-radius:12px;padding:14px 16px}
+.total b{display:block;font:700 clamp(20px,2.4vw,26px)/1.15 Poppins,sans-serif;color:var(--head)}
+.total span{font-size:14px;color:var(--mut)}
+.rsteps{list-style:none;padding:0;margin:8px 0 0;counter-reset:none}
+.rsteps>li{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px;padding:12px 0;border-top:1px solid var(--rule)}
+.rsteps>li:first-child{border-top:0}
+.rsteps .no{font:700 18px/1.3 Poppins,sans-serif;color:var(--vi)}
+.rsteps .nm{color:var(--ink);font-weight:600}
+.rsteps .tm{color:var(--mut);font-size:14px;margin-left:6px}
+.rsteps ul{margin:6px 0 0;padding-left:18px;font-size:14px;color:var(--body)}
+.rsteps li.done .nm{color:var(--mut);text-decoration:line-through}
+.badge{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;margin-right:6px;vertical-align:1px}
+.badge.done{background:#DDEFE3;color:#1F5E3A}.badge.check{background:var(--stint);color:var(--sdeep)}.badge.opt{background:var(--lav);color:var(--ink)}
+:root[data-theme=dark] .badge.done{background:#1F5E3A;color:#F8F4FC}
+sup.c a{font-size:12px;text-decoration:none;color:var(--vi);margin-left:1px}
+.slist{font-size:14px;padding-left:22px;margin:6px 0 0}
+.slist li{margin:4px 0;scroll-margin-top:12px}
+.slist li:target{background:var(--stint)}
+.opp{border-top:1px solid var(--rule);padding:10px 0}.opp:first-of-type{border-top:0}
+.opp b{color:var(--ink)}
+.opp p{margin:4px 0 0;font-size:14px;color:var(--mut)}
+@media(max-width:900px){.qs3{grid-template-columns:1fr}.total{grid-template-columns:1fr}}
+.rsteps .wc{color:var(--muted)}.rsteps .wc b{color:var(--ink);font-weight:600}.rsteps .wanted{display:inline-block;margin-top:2px;padding:0 6px;border-radius:5px;background:var(--stint);color:var(--sdeep);font-size:13px}
+</style>
+<section class="view wrap bm" id="v-route">
+<p class="intro">Answer three questions and see the route from where you are to the career you want: each step, how long it usually takes, what it costs, and the programs, courses, trials and jobs that can help along the way. Every line links to its source.</p>
+<div class="qs3">
+<div class="qn"><h3><i>1</i>What do you want to do?</h3>
+<label for="bmf">Field</label><select id="bmf"></select>
+<label for="bmr">Career</label><select id="bmr"></select></div>
+<div class="qn"><h3><i>2</i>Where?</h3>
+<label for="bmp">Country, state or province</label><select id="bmp"></select></div>
+<div class="qn"><h3><i>3</i>What do you have already?</h3>
+<label for="bmd">Highest degree</label><select id="bmd"><option value="">None yet</option><option value="high_school">High school diploma</option><option value="associate">Associate degree</option><option value="bachelors">Bachelor's degree</option><option value="masters">Master's degree</option><option value="doctorate">Doctorate or professional degree</option></select>
+<label for="bmdf">Degree subject (optional)</label><input id="bmdf" type="text" placeholder="Psychology, biology, law…" autocomplete="off">
+<div id="bmh"></div></div>
+</div>
+<div class="out" id="bmo" aria-live="polite"><p class="empty">Loading the knowledge base…</p></div>
+</section>
+
+<script>
+{
+const $q = s => document.querySelector(s);
+const escH = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const FL = [['clinical','Clinical'],['research','Research'],['pharmacology','Pharmacology'],['facilitation','Facilitation'],['harm-reduction','Harm reduction'],['law-policy','Law and policy'],['education','Education'],['advocacy','Advocacy'],['industry','Industry'],['media','Media']];
+const UNBUILT = [];
+let K = null, st = {field: 'research', role: 'role:world:clinical-research-coordinator', place: 'place:us-nj', deg: '', dfield: '', holds: []};
+try { Object.assign(st, JSON.parse(localStorage.getItem('fyp-route') || '{}')); } catch (e) {}
+const save = () => { try { localStorage.setItem('fyp-route', JSON.stringify(st)); } catch (e) {} };
+
+function fillForm() {
+  const R = K.records, roles = Object.values(R).filter(r => r.type === 'role');
+  const fields = FL.filter(([k]) => roles.some(r => r.field === k));
+  $q('#bmf').innerHTML = fields.map(([k, l]) => `<option value="${k}"${k === st.field ? ' selected' : ''}>${escH(l)}</option>`).join('');
+  fillRoles();
+  const pl = Object.values(R).filter(r => r.type === 'place');
+  const name = id => (R[id] || {}).name || id;
+  const countries = pl.filter(p => p.level === 'country' && !['place:us', 'place:ca'].includes(p.id)).sort((a, b) => a.name.localeCompare(b.name));
+  const states = pl.filter(p => p.parent === 'place:us').sort((a, b) => a.name.localeCompare(b.name));
+  const provs = pl.filter(p => p.parent === 'place:ca').map(p => [p.id, p.name]).concat(UNBUILT.map(([i, n]) => [i, n + ' (not built yet)'])).sort((a, b) => a[1].localeCompare(b[1]));
+  const opt = (id, n) => `<option value="${id}"${id === st.place ? ' selected' : ''}>${escH(n)}</option>`;
+  $q('#bmp').innerHTML = `<optgroup label="United States">${opt('place:us', 'United States (federal only)')}${states.map(p => opt(p.id, p.name)).join('')}</optgroup>`
+    + `<optgroup label="Canada">${opt('place:ca', 'Canada (national only)')}${provs.map(([i, n]) => opt(i, n)).join('')}</optgroup>`
+    + `<optgroup label="Other countries">${countries.map(p => opt(p.id, p.name)).join('')}</optgroup>`;
+  $q('#bmd').value = st.deg; $q('#bmdf').value = st.dfield;
+}
+function fillRoles() {
+  const roles = Object.values(K.records).filter(r => r.type === 'role' && r.field === st.field).sort((a, b) => a.name.localeCompare(b.name));
+  if (!roles.some(r => r.id === st.role)) st.role = roles[0].id;
+  $q('#bmr').innerHTML = roles.map(r => `<option value="${r.id}"${r.id === st.role ? ' selected' : ''}>${escH(r.name)}</option>`).join('');
+}
+function holdOptions(b) {
+  // credentials that would change this route: ones a hidden shortcut needs, and ones a step accepts
+  const R = K.records, ids = new Set();
+  for (const h of b.hiddenRoutes) for (const c of (R[h.record] || {}).from || []) ids.add(c);
+  for (const s of b.steps) { const q = R[s.record] || {}; for (const c of [...(q.refs || []), ...(q.anyOf || [])]) if (c.startsWith('credential:')) ids.add(c); }
+  st.holds.forEach(c => ids.add(c));
+  const list = [...ids].filter(i => R[i]).sort((a, b) => R[a].name.localeCompare(R[b].name));
+  $q('#bmh').innerHTML = list.length ? `<label>Licenses or certifications you hold that matter here</label><div class="holds">${list.map(i => `<label><input type="checkbox" value="${i}"${st.holds.includes(i) ? ' checked' : ''}> ${escH(R[i].name)}</label>`).join('')}</div>` : '';
+}
+function render() {
+  save();
+  const degrees = st.deg ? [[st.deg, st.dfield.trim()]] : [];
+  let b;
+  try { b = PathEngine.breakdown(K, st.role, st.place, degrees, st.holds); }
+  catch (e) { $q('#bmo').innerHTML = `<p class="empty">That combination could not be built: ${escH(e.message)}</p>`; return; }
+  holdOptions(b);
+  const refs = [];
+  const cite = item => {
+    const srcs = item.sources || [];
+    const n = srcs.map(s => { let i = refs.findIndex(r => r.id === s.id); if (i < 0) { refs.push(s); i = refs.length - 1; } return i + 1; });
+    let h = [...new Set(n)].map(i => `<sup class="c"><a href="#bms-${i}">[${i}]</a></sup>`).join('');
+    if (item.stale) h += ` <small class="tier">last checked ${escH(item.checked)}</small>`;
+    return h;
+  };
+  const tcite = t => t.sources ? cite({sources: t.sources.map(i => b.timeSources[i]).filter(Boolean)}) : '';
+  const R = K.records, names = {}; b.opportunities.all.forEach(o => names[o.record] = o.name);
+  const told = [st.deg ? ($q('#bmd').selectedOptions[0].textContent + (st.dfield ? ' in ' + st.dfield : '')) : null, ...st.holds.map(i => R[i].name)].filter(Boolean);
+  let h = `<div class="card"><span class="tag">Your route</span><h2>${escH(b.role.name)} in ${escH(R[st.place] ? R[st.place].name : (UNBUILT.find(u => u[0] === st.place) || [, st.place])[1])}</h2>`
+    + `<p class="told">What you told us: ${told.length ? escH(told.join(', ')) : 'nothing yet'}.</p>`;
+  b.notes.filter(n => ['unbuilt', 'no_license_here', 'no_route'].includes(n.kind)).forEach(n => h += `<div class="next">${escH(n.text)}</div>`);
+  const t = b.totals.time, f = b.totals.fees;
+  const fe = Object.entries(f.atLeast).map(([c, v]) => PathEngine.money(c, v.low, v.high)).join(' and ');
+  const nc = t.notCounted.map(r => (b.steps.find(s => s.record === r) || {}).name).filter(Boolean);
+  h += `<div class="total"><div><b>${t.text ? escH(t.text.charAt(0).toUpperCase() + t.text.slice(1)) : 'Not enough recorded yet'}</b><span>${nc.length ? 'Not counting: ' + escH(nc.join('; ')) + '. ' : ''}Full-time where noted; steps you have done and optional steps are left out.</span></div>`
+    + `<div><b>${fe ? 'At least ' + escH(fe) : f.unpublished.length ? 'Not published' : 'No fees recorded'}</b><span>One-time fees for the steps still ahead${f.unpublished.length && fe ? ', plus fees the issuer does not publish' : ''}.</span></div></div></div>`;
+  // opportunities
+  const o = b.opportunities;
+  const info = id => { const r = R[id]; return r && { field: r.field, related: r.related || [] }; };
+  const have = OpenProjects.haveFrom(st.deg, st.holds.some(i => /licen/i.test((R[i] || {}).name || '') || ((R[i] || {}).kind === 'license')));
+  const scope = b.chain.concat(Object.values(R).filter(p => p.type === 'place' && p.parent === b.chain[0]).map(p => p.id));
+  const wanted = [...new Set(b.steps.filter(s => s.status !== 'done').flatMap(s => s.projectTypes || []))];
+  const open = window.OPresults ? OpenProjects.forRoute(window.OPresults, st.role, scope, have, info, wanted) : [];
+  const openBy = OpenProjects.attach(b.steps, open);
+  h += `<div class="card"><h3 style="font-size:20px">Opportunities that fit you</h3>`;
+  if (open.length) {
+    h += `<p class="grp" style="margin:6px 0 0">Open now (${open.length}) <a href="#board" style="font-weight:400;font-size:14px;margin-left:6px">See all open projects</a></p>`;
+    h += open.slice(0, 3).map(r => window.OPcard(r, have)).join('');
+    if (open.length > 3) h += `<details class="ctx"><summary>Show ${open.length - 3} more open now</summary>${open.slice(3).map(r => window.OPcard(r, have)).join('')}</details>`;
+    h += `<p class="grp" style="margin:16px 0 0">Organizations doing this work</p>`;
+  }
+  if (o.show.length) o.show.forEach(x => h += `<div class="opp"><b>${x.url ? `<a href="${escH(x.url)}" target="_blank" rel="noopener">${escH(x.name)}</a>` : escH(x.name)}</b> ${cite(x)}<p>${escH(x.does || '')}${x.fits.length ? ' Fits: ' + escH(x.fits.slice(0, 4).join(', ')) + '.' : ''}</p></div>`);
+  if (o.more.length) h += `<details class="ctx"><summary>Show ${o.more.length} more</summary>${o.more.map(x => `<div class="opp"><b>${escH(x.name)}</b> ${cite(x)}<p>${escH(x.does || '')}</p></div>`).join('')}</details>`;
+  b.notes.filter(n => ['no_opportunities', 'opportunities_pending', 'opportunities_by_state'].includes(n.kind)).forEach(n => h += `<p class="empty">${escH(n.text)}</p>`);
+  if (o.elsewhereInPlace.length) h += `<details class="ctx"><summary>${o.elsewhereInPlace.length} other psychedelic organizations in this place</summary>${o.elsewhereInPlace.map(x => `<div class="opp"><b>${escH(x.name)}</b> ${cite(x)}<p>${escH(x.does || '')}</p></div>`).join('')}</details>`;
+  h += `</div>`;
+  if (b.law.length) h += `<div class="card law"><h3 style="font-size:20px;margin-bottom:8px">The law here</h3>${b.law.map(x => `<p>${escH(x.summary || x.name)} ${cite(x)}</p>`).join('')}<p class="empty" style="font-size:14px">Not legal advice.</p></div>`;
+  // steps
+  h += `<div class="card"><h3 style="font-size:20px">The steps</h3>`;
+  if (b.alreadyHeld.length) h += `<div class="next">You already hold what this route earns.</div>`;
+  h += `<p class="empty" style="font-size:14px;margin:4px 0 0">${b.routes.map(r => escH(r.name) + ' ' + cite(r)).join(' · ')}</p><ol class="rsteps">`;
+  for (const s of b.steps) {
+    const tm = s.time;
+    const tt = tm.low != null ? PathEngine.about(tm.low, tm.high) + ' ' + tcite(tm) : tm.varies ? 'length not counted' : tm.alongside ? 'alongside other steps' : tm.ongoing ? 'ongoing' : '';
+    const badge = s.status === 'done' ? '<span class="badge done">Done</span>' : s.status === 'check' ? '<span class="badge check">Check</span>' : '';
+    h += `<li class="${s.status === 'done' ? 'done' : ''}"><span class="no">${s.order}</span><div>${badge}${s.optional ? '<span class="badge opt">Optional</span>' : ''}<span class="nm">${escH(s.name)}</span> ${cite(s)}${tt && s.status !== 'done' ? `<span class="tm">${tt}</span>` : ''}`;
+    const sub = [];
+    if (s.statusNote) sub.push(escH(s.statusNote));
+    if (tm.note && s.status !== 'done') sub.push(escH(tm.note));
+    if (s.conditions) sub.push('Note: ' + escH(s.conditions));
+    s.questions.forEach(q => sub.push(`Open question: ${escH(q.name)} Ask: ${escH(q.askOfName || q.askOf || '')}. ${cite(q)}`));
+    s.changes.forEach(c => sub.push(`A change is coming: ${escH(c.name)} (${escH((c.status || '').replace('_', ' '))}) ${cite(c)}`));
+    s.opportunities.forEach(id => sub.push('Where you can do this: ' + escH(names[id])));
+    (openBy[s.record] || []).forEach(r => sub.push(`Open now: <a href="#board">${escH(r.x.title)}</a> (${escH(r.x.host)}${r.x.example ? ', example listing' : ''})`));
+    if (s.status !== 'done') (s.projectTypes || []).forEach(id => {
+      const p = b.projectTypes[id]; if (!p) return;
+      const empty = !s.opportunities.length && !(openBy[s.record] || []).length;
+      const who = (p.supplies || []).map(x => OpenProjects.COMPONENTS[x]).filter(Boolean).join(', ');
+      sub.push(`<span class="wc">What counts: <b>${escH(p.name)}</b>. ${empty ? escH(p.does) + ' ' : ''}<span class="who">Who supplies it: ${escH(who)}.</span>${empty && (p.supplies || []).includes('project') ? ' <span class="wanted">No IPN project open for this yet; IPN Connect is recruiting hosts.</span>' : ''}</span> ${cite(p)}`);
+    });
+    if (sub.length) h += `<ul>${sub.map(x => `<li>${x}</li>`).join('')}</ul>`;
+    h += `</div></li>`;
+  }
+  h += `</ol></div>`;
+  // fees
+  h += `<div class="card"><h3 style="font-size:20px">Costs</h3>`;
+  if (!f.oneTime.length && !f.ongoing.length && !f.unpublished.length) h += `<p class="empty">No fees are recorded for this route.</p>`;
+  if (f.oneTime.length) h += `<table class="stack"><thead><tr><th>One-time fee</th><th>Amount</th></tr></thead><tbody>${f.oneTime.map(x => `<tr><td data-l="Fee">${escH(x.name)} ${cite(x)}${x.retakeNote ? '<br><small>Each attempt; a retake costs it again.</small>' : ''}${x.audiences.length > 1 ? '<br><small>Member to non-member price.</small>' : ''}${x.waivedIf.map(w => `<br><small>You may qualify for a waiver if: ${escH(w)}</small>`).join('')}</td><td class="n" data-l="Amount">${escH(PathEngine.money(x.currency, x.low, x.high))}</td></tr>`).join('')}</tbody></table>`;
+  if (f.ongoing.length) h += `<table class="stack" style="margin-top:12px"><thead><tr><th>Ongoing</th><th>Amount</th></tr></thead><tbody>${f.ongoing.map(x => `<tr><td data-l="Fee">${escH(x.name)} ${cite(x)}</td><td class="n" data-l="Amount">${escH(PathEngine.money(x.currency, x.low, x.high))} per ${escH(x.per || 'period')}</td></tr>`).join('')}</tbody></table>`;
+  f.unpublished.forEach(q => h += `<p class="fees">Not published: ${escH(q.name)} Ask: ${escH(q.askOfName || q.askOf || '')}. ${cite(q)}</p>`);
+  h += `</div>`;
+  if (b.waivers.length) h += `<div class="card"><h3 style="font-size:20px">You may qualify for</h3>${b.waivers.map(w => `<p>${escH(w.name)}. ${escH(w.summary || '')} ${cite(w)}</p>`).join('')}</div>`;
+  if (b.otherRoutes.length) h += `<div class="card"><h3 style="font-size:20px">Other ways in</h3>${b.otherRoutes.map(r => `<p><b style="color:var(--ink)">${escH(r.name)}</b> <span class="empty">(${escH((r.kind || '').replace('_', ' '))}, ${r.steps} steps)</span> ${cite(r)}</p>`).join('')}</div>`;
+  h += `<div class="card"><h3 style="font-size:20px">Sources</h3><ol class="slist">${refs.map((s, i) => `<li id="bms-${i + 1}"><a href="${escH(s.url)}" target="_blank" rel="noopener">${escH(s.name)}</a>${s.tier === 'secondary' ? '<span class="tier">secondary source</span>' : ''}</li>`).join('')}</ol>`
+    + `<p class="note">Data last checked ${escH(b.dataAsOf)}. Typical lengths assume full-time study unless a step says otherwise. Not legal or licensing advice.</p></div>`;
+  $q('#bmo').innerHTML = h;
+}
+let loading = null;
+function start() {
+  if (K || loading) return;
+  loading = Promise.all([fetch('engine.json').then(r => r.json()), window.OPload ? window.OPload().catch(() => null) : null]).then(([d]) => { K = d; fillForm(); render(); })
+    .catch(() => { $q('#bmo').innerHTML = '<p class="empty">The route data could not be loaded.</p>'; });
+}
+document.addEventListener('change', e => {
+  if (!K) return;
+  const id = e.target.id;
+  if (id === 'bmf') { st.field = e.target.value; fillRoles(); st.holds = []; render(); }
+  else if (id === 'bmr') { st.role = e.target.value; st.holds = []; render(); }
+  else if (id === 'bmp') { st.place = e.target.value; st.holds = []; render(); }
+  else if (id === 'bmd') { st.deg = e.target.value; render(); }
+  else if (e.target.closest && e.target.closest('#bmh')) { st.holds = [...document.querySelectorAll('#bmh input:checked')].map(x => x.value); render(); }
+});
+let tmr; document.addEventListener('input', e => { if (e.target.id === 'bmdf' && K) { st.dfield = e.target.value; clearTimeout(tmr); tmr = setTimeout(render, 300); } });
+const go = () => { if ((location.hash || '') === '#route') start(); };
+addEventListener('hashchange', go); go();
+}
+</script>

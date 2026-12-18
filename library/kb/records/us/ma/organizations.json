@@ -93,6 +93,9 @@
   "kind": "research_center",
   "name": "Mass General Center for the Neuroscience of Psychedelics",
   "notes": "Its faculty run Harvard's interdisciplinary psychedelic education for clinicians across Harvard Medical School hospitals and an annual psychedelic medicine conference, and sat on the state's veterans alternative therapy working group.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:us-ma",
   "psychedelic": true,
   "relatedTo": [

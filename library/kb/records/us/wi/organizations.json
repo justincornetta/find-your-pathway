@@ -34,6 +34,9 @@
   "kind": "research_center",
   "name": "UW-Madison Center for Psychedelic Research and Education",
   "notes": "Contact tcrps@pharmacy.wisc.edu about research roles; the center backs the online master's and certificate below.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:us-wi",
   "psychedelic": true,
   "relatedTo": [

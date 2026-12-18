@@ -5,6 +5,9 @@
   "kind": "research_center",
   "name": "Yale Program for Psychedelic Science (incl. the ENACT lab)",
   "notes": "The ENACT lab runs a psychedelic medicine fellowship for clinician-scientists and facilitation training for study therapists (not a practice certification). The research unit supports postdoctoral fellows and students. Connecticut's Department of Mental Health and Addiction Services funds one study.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:us-ct",
   "psychedelic": true,
   "relatedTo": [

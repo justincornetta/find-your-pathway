@@ -29,6 +29,9 @@
   "kind": "research_center",
   "name": "University of Utah Psychedelic Science Initiative (Huntsman Mental Health Institute)",
   "notes": "Offers education for clinicians, students and the community; ran the first modern full-group psilocybin trial (for cancer patients). The state trial requires licensed, trained therapists.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:us-ut",
   "psychedelic": true,
   "relatedTo": [

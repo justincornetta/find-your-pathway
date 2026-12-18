@@ -136,6 +136,9 @@
   "kind": "research_center",
   "name": "Ohio State Center for Psychedelic Drug Research and Education",
   "notes": "Students can take its online certificate, join its trainee society, attend its seminar series, and ask about field and practicum placements in behavioral health. Research inquiries: csw-research@osu.edu.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:us-oh",
   "psychedelic": true,
   "relatedTo": [

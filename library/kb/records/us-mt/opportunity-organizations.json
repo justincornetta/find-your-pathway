@@ -1,0 +1,41 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us-mt:sub-rosa-therapy",
+  "kind": "clinic",
+  "name": "Sub Rosa Therapy",
+  "offers": [
+   "projecttype:world:clinical-practicum-site"
+  ],
+  "place": "place:us-mt",
+  "practicumFor": [
+   "undergraduate",
+   "counseling",
+   "social work"
+  ],
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:mental-health-counselor",
+   "role:world:ketamine-assisted-clinician",
+   "role:world:clinical-social-worker"
+  ],
+  "role": "A Bozeman, Montana practice offering ketamine-assisted psychotherapy, including group sessions, with internships for undergraduate and graduate students from Montana State University and other regional programs.",
+  "sources": [
+   {
+    "source": "source:us-mt:sub-rosa-therapy-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.subrosatherapy.com/accessibility-and-community-based-care"
+ },
+ {
+  "id": "source:us-mt:sub-rosa-therapy-home",
+  "kind": "agency_page",
+  "name": "Sub Rosa Therapy: accessibility and community-based care",
+  "place": "place:us-mt",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.subrosatherapy.com/accessibility-and-community-based-care"
+ }
+]

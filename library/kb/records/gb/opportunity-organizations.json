@@ -5,8 +5,8 @@
   "kind": "research",
   "name": "Beckley Foundation",
   "offers": [
-   "projecttype:world:research-team-project",
-   "projecttype:world:policy-research-brief"
+   "projecttype:world:policy-research-brief",
+   "projecttype:world:research-team-project"
   ],
   "place": "place:gb",
   "psychedelic": true,
@@ -139,8 +139,8 @@
   "name": "International Drug Policy Consortium (IDPC)",
   "notes": "Its members are organizations in many countries; a way in for policy work anywhere.",
   "offers": [
-   "projecttype:world:policy-research-brief",
-   "projecttype:world:organizing-campaign"
+   "projecttype:world:organizing-campaign",
+   "projecttype:world:policy-research-brief"
   ],
   "place": "place:gb",
   "psychedelic": false,

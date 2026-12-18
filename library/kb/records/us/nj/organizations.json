@@ -84,6 +84,9 @@
   "kind": "research_center",
   "name": "Rutgers Addiction Research Center",
   "notes": "Undergraduates can apply to the Training in Research Undergraduate Experience scholar program (two data-science courses, then a paid year-long lab internship) or the funded GREAT summer program; any Rutgers student can affiliate for free.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:us-nj",
   "psychedelic": true,
   "relatedTo": [

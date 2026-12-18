@@ -54,8 +54,8 @@
   "kind": "network",
   "name": "PsyCan (Psychedelic Medicine and Therapy trade association)",
   "offers": [
-   "projecttype:world:regulatory-quality-project",
-   "projecttype:world:legal-setting-placement"
+   "projecttype:world:legal-setting-placement",
+   "projecttype:world:regulatory-quality-project"
   ],
   "place": "place:ca",
   "psychedelic": true,

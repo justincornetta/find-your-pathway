@@ -35,6 +35,10 @@
   "kind": "research_center",
   "name": "NYU Langone Center for Psychedelic Medicine",
   "notes": "Offers a few competitive second-year internships for MSW and mental health counseling students from affiliated graduate programs (apply through your program's placement director with a résumé and letter). NYU medical students can do summer projects; psychiatry residents can train as study therapists.",
+  "offers": [
+   "projecttype:world:clinical-practicum-site",
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:us-ny",
   "psychedelic": true,
   "relatedTo": [
@@ -67,6 +71,9 @@
   "kind": "training_program",
   "name": "NYU Psychedelic Medicine Research Training Program (postdoctoral)",
   "notes": "For PhDs or MDs within two years of the degree (postdoc) or four years (junior faculty). Apply with a résumé and statement to CPMResearchTraining@NYULangone.org.",
+  "offers": [
+   "projecttype:world:research-fellowship-placement"
+  ],
   "place": "place:us-ny",
   "psychedelic": true,
   "relatedTo": [
@@ -89,6 +96,9 @@
   "kind": "research_center",
   "name": "Parsons Research Center for Psychedelic Healing (Mount Sinai and the Bronx VA)",
   "notes": "Runs an Integrative MDMA-Assisted Therapy training for clinicians; the 2026 session ran November 1 to 5 in Ellenville, with applications due in September. Watch for the next cohort.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:us-ny",
   "psychedelic": true,
   "relatedTo": [

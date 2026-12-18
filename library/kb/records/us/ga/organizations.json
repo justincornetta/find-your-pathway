@@ -5,6 +5,9 @@
   "kind": "research_center",
   "name": "Emory Center for Psychedelics and Spirituality",
   "notes": "Plans graduate-level training for chaplains and clinicians with hands-on trial experience. Trials include MDMA and psilocybin for PTSD in veterans and civilians.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
   "place": "place:us-ga",
   "psychedelic": true,
   "relatedTo": [
@@ -40,6 +43,10 @@
   "kind": "training_program",
   "name": "Emory Healthcare Veterans Program psychedelic therapy postdoctoral fellowship",
   "notes": "For psychologists completing a doctorate; involves assessments, treatment, brain imaging and biomarker data, and publications.",
+  "offers": [
+   "projecttype:world:formal-supervised-training",
+   "projecttype:world:research-fellowship-placement"
+  ],
   "place": "place:us-ga",
   "psychedelic": true,
   "relatedTo": [

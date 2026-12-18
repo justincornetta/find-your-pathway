@@ -1,0 +1,44 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us-co:intuitive-life-wellness",
+  "kind": "clinic",
+  "name": "Intuitive Life Wellness",
+  "notes": "Paid; at least 6 months; weekly individual supervision.",
+  "offers": [
+   "projecttype:world:clinical-practicum-site"
+  ],
+  "place": "place:us-co",
+  "practicumFor": [
+   "counseling",
+   "social work",
+   "psychology"
+  ],
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:mental-health-counselor",
+   "role:world:clinical-social-worker",
+   "role:world:psychologist",
+   "role:world:integration-coach",
+   "role:world:psychedelic-assisted-therapist"
+  ],
+  "role": "A holistic psychotherapy practice in Lafayette, Colorado, whose supervisor works in psychedelic-assisted therapy, preparation and integration; takes paid practicum students and interns, in person or virtually in Colorado and New Mexico.",
+  "sources": [
+   {
+    "source": "source:us-co:intuitive-life-wellness-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://intuitivelifewellness.com/clinical-internship-practicum/"
+ },
+ {
+  "id": "source:us-co:intuitive-life-wellness-home",
+  "kind": "agency_page",
+  "name": "Intuitive Life Wellness: clinical internship and practicum",
+  "place": "place:us-co",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://intuitivelifewellness.com/clinical-internship-practicum/"
+ }
+]
