@@ -8,7 +8,7 @@ IPN's asynchronous career pathways resource (Intercollegiate Psychedelics Networ
 |---|---|
 | `index.html` | v0.3 preview (dark plum brand draft): IPN-branded redesign with a guided self-check, live pathway panel, career map, education routes, library, member benefits, and contribution forms |
 | `archive/v0.1.html` | v0.1, the first version shared with the team on Oct 14, 2026 |
-| `library/resources.json` | Snapshot of the resource library (134 entries as of Oct 25, 2026, matching the build demoed at the Oct 25 Community sync) |
+| `library/resources.json` | Snapshot of the resource library (135 entries as of Nov 3, 2026) |
 
 ## How it runs today
 
