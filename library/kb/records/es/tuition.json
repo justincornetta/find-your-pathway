@@ -1,0 +1,51 @@
+[
+ {
+  "id": "source:es:precios-publicos-2024",
+  "kind": "agency_page",
+  "name": "Estadística de Precios Públicos Universitarios, curso 2024-25",
+  "place": "place:es",
+  "publisher": "Ministerio de Ciencia, Innovación y Universidades",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ciencia.gob.es/InfoGeneralPortal/documento/63256cff-5dbc-4227-bd8c-a7badb119e9d"
+ },
+ {
+  "basis": "Public university fees for 60 credits a year: about 15 euros a credit on average, up to 19.29 in Navarra.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 1157,
+  "id": "tuition:es:bachelors",
+  "level": "bachelors",
+  "low": 900,
+  "name": "Bachelor's degree tuition, Spain",
+  "per": "year",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:precios-publicos-2024"
+   }
+  ],
+  "type": "tuition",
+  "year": "2024-25"
+ },
+ {
+  "basis": "Public university master's fees for 60 credits a year: 15.76 euros a credit for masters that lead to a regulated profession, 30.04 for others.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 1802,
+  "id": "tuition:es:graduate",
+  "level": "graduate",
+  "low": 946,
+  "name": "Graduate degree tuition, Spain",
+  "per": "year",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:precios-publicos-2024"
+   }
+  ],
+  "type": "tuition",
+  "year": "2024-25"
+ }
+]

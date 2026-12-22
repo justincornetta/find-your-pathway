@@ -378,7 +378,23 @@
    }
   ],
   "summary": "Work in a clinic, pharmaceutical or cannabis company, or similar regulated business before moving into management.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 5,
+    "low": 0,
+    "note": "Usually less than five years of related work experience.",
+    "sources": [
+     {
+      "source": "source:world:bls-health-managers"
+     },
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

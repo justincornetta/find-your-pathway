@@ -167,7 +167,7 @@
   ],
   "summary": "A medical degree (MD or DO in the US; MBBS, MBChB or the national equivalent elsewhere), usually after an undergraduate degree with pre-medical science.",
   "tuitionLevel": [
-   "professional"
+   "medicine"
   ],
   "type": "requirement",
   "typicalTime": [
@@ -736,7 +736,23 @@
    }
   ],
   "summary": "A period of practice under a licensed supervisor before independent licensure; the hours and length are set where you practice.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 3,
+    "low": 2,
+    "note": "Usually 2,000 to 3,000 or more supervised hours after the degree, over two to three years. Your state or country sets the number.",
+    "sources": [
+     {
+      "source": "source:us:ct-dph-lpc-requirements"
+     },
+     {
+      "source": "source:us:maine-counselor-statute-13858"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

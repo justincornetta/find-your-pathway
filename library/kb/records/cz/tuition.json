@@ -1,0 +1,89 @@
+[
+ {
+  "id": "source:cz:studyin-gov",
+  "kind": "agency_page",
+  "name": "Czech education system: tuition",
+  "place": "place:cz",
+  "publisher": "Ministry of Education, Youth and Sports (Study in Czechia)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://studyin.gov.cz/plan-your-studies/czech-education-system/"
+ },
+ {
+  "basis": "Degree programmes taught in Czech at public institutions are free regardless of nationality.",
+  "checked": "2026-12-18",
+  "currency": "CZK",
+  "high": 0,
+  "id": "tuition:cz:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Czechia",
+  "per": "year",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:studyin-gov"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Degree programmes taught in Czech at public institutions are free regardless of nationality.",
+  "checked": "2026-12-18",
+  "currency": "CZK",
+  "high": 0,
+  "id": "tuition:cz:graduate",
+  "level": "graduate",
+  "low": 0,
+  "name": "Graduate degree tuition, Czechia",
+  "per": "year",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:studyin-gov"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Degree programmes taught in Czech at public institutions are free regardless of nationality. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "CZK",
+  "high": 0,
+  "id": "tuition:cz:medicine",
+  "level": "medicine",
+  "low": 0,
+  "name": "Medical school tuition, Czechia",
+  "per": "year",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:studyin-gov"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Degree programmes taught in Czech at public institutions are free regardless of nationality. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "CZK",
+  "high": 0,
+  "id": "tuition:cz:professional",
+  "level": "professional",
+  "low": 0,
+  "name": "Law and pharmacy degree tuition, Czechia",
+  "per": "year",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:studyin-gov"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

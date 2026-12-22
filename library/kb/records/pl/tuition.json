@@ -1,0 +1,89 @@
+[
+ {
+  "id": "source:pl:study-gov-fees",
+  "kind": "agency_page",
+  "name": "Tuition fees",
+  "place": "place:pl",
+  "publisher": "NAWA, Polish National Agency for Academic Exchange (study.gov.pl)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://study.gov.pl/tuition-fees"
+ },
+ {
+  "basis": "Full-time study in Polish at public institutions is free for Polish citizens and eligible foreign students.",
+  "checked": "2026-12-18",
+  "currency": "PLN",
+  "high": 0,
+  "id": "tuition:pl:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Poland",
+  "per": "year",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:pl:study-gov-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Full-time study in Polish at public institutions is free for Polish citizens and eligible foreign students.",
+  "checked": "2026-12-18",
+  "currency": "PLN",
+  "high": 0,
+  "id": "tuition:pl:graduate",
+  "level": "graduate",
+  "low": 0,
+  "name": "Graduate degree tuition, Poland",
+  "per": "year",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:pl:study-gov-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Full-time study in Polish at public institutions is free for Polish citizens and eligible foreign students. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "PLN",
+  "high": 0,
+  "id": "tuition:pl:medicine",
+  "level": "medicine",
+  "low": 0,
+  "name": "Medical school tuition, Poland",
+  "per": "year",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:pl:study-gov-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Full-time study in Polish at public institutions is free for Polish citizens and eligible foreign students. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "PLN",
+  "high": 0,
+  "id": "tuition:pl:professional",
+  "level": "professional",
+  "low": 0,
+  "name": "Law and pharmacy degree tuition, Poland",
+  "per": "year",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:pl:study-gov-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

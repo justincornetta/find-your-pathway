@@ -1,0 +1,32 @@
+[
+ {
+  "id": "source:bb:uwi-cavehill-sponsored",
+  "kind": "agency_page",
+  "name": "Information for sponsored students: nationals of Barbados",
+  "place": "place:bb",
+  "publisher": "The University of the West Indies, Cave Hill",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cavehill.uwi.edu/newstudents/paying-fees/information-for-sponsored-students/"
+ },
+ {
+  "basis": "The Government of Barbados pays the economic cost and tuition of a citizen's first government-funded undergraduate degree at UWI Cave Hill.",
+  "checked": "2026-12-18",
+  "currency": "BBD",
+  "high": 0,
+  "id": "tuition:bb:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Barbados",
+  "per": "year",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:bb:uwi-cavehill-sponsored"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

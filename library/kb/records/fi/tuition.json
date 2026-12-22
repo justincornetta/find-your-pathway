@@ -1,0 +1,89 @@
+[
+ {
+  "id": "source:fi:studyinfinland-fees",
+  "kind": "agency_page",
+  "name": "Frequently asked questions: tuition fees",
+  "place": "place:fi",
+  "publisher": "Finnish National Agency for Education (Study in Finland)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.studyinfinland.fi/faq"
+ },
+ {
+  "basis": "Public universities charge home and European (EU, Iceland, Liechtenstein, Norway, Swiss) students no tuition.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:fi:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Finland",
+  "per": "year",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:studyinfinland-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Public universities charge home and European (EU, Iceland, Liechtenstein, Norway, Swiss) students no tuition.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:fi:graduate",
+  "level": "graduate",
+  "low": 0,
+  "name": "Graduate degree tuition, Finland",
+  "per": "year",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:studyinfinland-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Public universities charge home and European (EU, Iceland, Liechtenstein, Norway, Swiss) students no tuition. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:fi:medicine",
+  "level": "medicine",
+  "low": 0,
+  "name": "Medical school tuition, Finland",
+  "per": "year",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:studyinfinland-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Public universities charge home and European (EU, Iceland, Liechtenstein, Norway, Swiss) students no tuition. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:fi:professional",
+  "level": "professional",
+  "low": 0,
+  "name": "Law and pharmacy degree tuition, Finland",
+  "per": "year",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:studyinfinland-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:us:aamc-tuition-2025",
+  "kind": "agency_page",
+  "name": "Tuition and student fees for first-year students, summary statistics 2013-14 through 2026-27 (data as of November 2026)",
+  "place": "place:us",
+  "publisher": "Association of American Medical Colleges",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.aamc.org/media/8381/download"
+ },
+ {
   "id": "source:us:nces-digest-330-10",
   "kind": "dataset",
   "name": "NCES Digest of Education Statistics 2024, table 330.10: average undergraduate tuition and fees, by level and control of institution, through 2023-24",
@@ -77,5 +88,24 @@
   ],
   "type": "tuition",
   "year": "2021-22"
+ },
+ {
+  "basis": "Average first-year tuition, fees and health insurance at US medical schools: public (resident) to private (resident).",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "high": 68313,
+  "id": "tuition:us:medicine",
+  "level": "medicine",
+  "low": 43016,
+  "name": "Medical school tuition, United States",
+  "per": "year",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:aamc-tuition-2025"
+   }
+  ],
+  "type": "tuition",
+  "year": "2025-26"
  }
 ]

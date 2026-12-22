@@ -647,10 +647,11 @@
        "associate",
        "bachelors",
        "graduate",
-       "professional"
+       "professional",
+       "medicine"
       ]
      },
-     "description": "For degree steps: the level of schooling, so the engine can attach typical tuition. Set by tools/connect/tuition.py. graduate covers master's and research doctorates; professional covers medicine, pharmacy, law and professional psychology doctorates."
+     "description": "For degree steps: the level of schooling, so the engine can attach typical tuition. Set by tools/connect/tuition.py. graduate covers master's and research doctorates; medicine covers medical degrees; professional covers pharmacy, law and professional psychology doctorates."
     },
     "timing": {
      "enum": [
@@ -1360,7 +1361,9 @@
      "enum": [
       "associate",
       "bachelors",
-      "graduate"
+      "graduate",
+      "medicine",
+      "professional"
      ]
     },
     "low": {

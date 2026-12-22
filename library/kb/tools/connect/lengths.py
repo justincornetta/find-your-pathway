@@ -26,6 +26,27 @@ NEW_SOURCES = {
     'mx': [{'id': 'source:mx:sep-glosario-superior', 'kind': 'agency_page', 'publisher': 'Secretaría de Educación Pública',
             'name': 'SEP: glossary of higher education terms, 2025-2026 (a licenciatura lasts four to six years)',
             'url': 'https://f911.sep.gob.mx/2025-2026/Documento/Glosarios/Glosario_S.pdf'}],
+    'us_hours': [{'id': 'source:us:maine-counselor-statute-13858', 'kind': 'statute', 'publisher': 'Maine Legislature',
+            'name': 'Maine Revised Statutes, Title 32 §13858: counselor licensure (2,000 supervised hours for an LPC, 3,000 for an LCPC)',
+            'url': 'https://legislature.maine.gov/statutes/32/title32ch119-1.pdf'},
+           {'id': 'source:us:ct-dph-lpc-requirements', 'kind': 'agency_page', 'publisher': 'Connecticut Department of Public Health',
+            'name': 'Professional counselor licensing requirements (3,000 postgraduate supervised hours over at least two years)',
+            'url': 'https://preview.ct.gov/dph/practitioner-licensing--investigations/professional-counselor/professional-counselor-licensing-requirements'},
+           {'id': 'source:us:widener-paralegal-certificate', 'kind': 'agency_page', 'publisher': 'Delaware Law School, Widener University',
+            'name': 'ABA-approved online paralegal certificate (3 to 8 months)',
+            'url': 'https://delawarelaw.widener.edu/prospective-students/non-jd-programs/paralegal/paralegal-certificate'},
+           {'id': 'source:us:uci-paralegal-certificate', 'kind': 'agency_page', 'publisher': 'UC Irvine Division of Continuing Education',
+            'name': 'Paralegal certificate program (as little as 4 months full-time)',
+            'url': 'https://ce.uci.edu/dce-paralegal2'},
+           {'id': 'source:us:hcca-become-certified', 'kind': 'agency_page', 'publisher': 'Compliance Certification Board (HCCA)',
+            'name': 'Become certified: one year in a full-time compliance position or 1,500 hours of compliance duties',
+            'url': 'https://www.hcca-info.org/certification/become-certified'},
+           {'id': 'source:us:acrp-ccra', 'kind': 'agency_page', 'publisher': 'Association of Clinical Research Professionals',
+            'name': 'CCRA certification: 3,000 hours of clinical research associate work',
+            'url': 'https://acrpnet.org/certification/cra-certification'},
+           {'id': 'source:us:onet-nsm-job-zone', 'kind': 'agency_page', 'publisher': 'O*NET OnLine (U.S. Department of Labor)',
+            'name': 'Job Zone for natural sciences managers: many require more than five years of experience',
+            'url': 'https://www.onetonline.org/skills/zone/11-9121.00'}],
 }
 EHEA = {'at', 'be', 'bg', 'ch', 'cy', 'cz', 'de', 'dk', 'ee', 'es', 'eu', 'fi', 'fr', 'gr', 'hr', 'hu', 'ie', 'it', 'lt', 'lu',
         'lv', 'mt', 'nl', 'pl', 'pt', 'ro', 'se', 'si', 'sk'}
@@ -52,11 +73,28 @@ WORLD = {
         "Certificate programs usually take a year or less; some lead to a two-year associate's degree."),
     'requirement:world:psychedelic-therapy-training': (12, 12, 'months', S('source:us:ciis-psychedelic-certificate'),
         'A leading university certificate takes 12 months (about 150 hours of instruction); other trainings vary.'),
+    'requirement:world:supervised-clinical-practice': (2, 3, 'years', S('source:us:ct-dph-lpc-requirements', 'source:us:maine-counselor-statute-13858'),
+        'Usually 2,000 to 3,000 or more supervised hours after the degree, over two to three years. Your state or country sets the number.'),
+    'requirement:world:industry-experience': (0, 5, 'years', S('source:world:bls-health-managers', 'source:us:bls-ooh-glossary'),
+        'Usually less than five years of related work experience.'),
+    'requirement:world:regulatory-experience': (2, 10, 'years', S('source:world:raps-eligibility'),
+        "Two years with a master's, three with a bachelor's, ten without a degree."),
+    'requirement:world:psychiatric-pharmacy-experience': (3, 4, 'years', S('source:us:bps-bcpp-eligibility'),
+        'Four years of practice after licensure, or a first-year residency plus two years.'),
+    'requirement:world:compliance-experience': (1, 1, 'years', S('source:us:hcca-become-certified'),
+        'One year in a full-time compliance job, or 1,500 hours of compliance duties.'),
+    'requirement:world:cra-path': (1.5, 1.5, 'years', S('source:us:acrp-ccra'),
+        'About 3,000 hours of monitoring work, around a year and a half full-time.'),
+    'requirement:world:research-leadership': (5, 10, 'years', S('source:us:onet-nsm-job-zone'),
+        'Usually more than five years of experience.'),
+    'requirement:world:paralegal-training': (3, 8, 'months', S('source:us:widener-paralegal-certificate', 'source:us:uci-paralegal-certificate'),
+        'Full-time certificate programs take about three to eight months; part-time ones a year or more.'),
 }
 # Steps with no set length of their own: built up alongside the other steps.
 ALONGSIDE = {'requirement:world:organizing-experience', 'requirement:world:event-volunteer-training',
              'requirement:world:own-practice-experience', 'requirement:world:policy-experience',
-             'requirement:world:schedule-i-authority', 'requirement:world:controlled-substance-handling'}
+             'requirement:world:schedule-i-authority', 'requirement:world:controlled-substance-handling',
+             'requirement:world:event-experience', 'requirement:world:fundraising-experience'}
 
 
 def entry(low, high, sources, note=NOTE, places=None):
@@ -134,7 +172,7 @@ def region_of(place):
 
 def main():
     for country, srcs in NEW_SOURCES.items():
-        country = country.replace('_extra', '')
+        country = country.replace('_extra', '').replace('_hours', '')
         path = os.path.join(KB, 'records', country, 'time-sources.json')
         data = json.load(open(path)) if os.path.exists(path) else []
         have = {s['id'] for s in data}

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "source:pt:dges-propinas",
+  "kind": "agency_page",
+  "name": "Propinas: valor máximo e mínimo no ensino superior público, 2025-2026",
+  "place": "place:pt",
+  "publisher": "Direção-Geral do Ensino Superior",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.dges.gov.pt/pt/pagina/propinas?plid=371"
+ },
+ {
+  "basis": "Legal minimum and maximum yearly tuition (propina) for a licenciatura at a public institution.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 697,
+  "id": "tuition:pt:bachelors",
+  "level": "bachelors",
+  "low": 495,
+  "name": "Bachelor's degree tuition, Portugal",
+  "per": "year",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:dges-propinas"
+   }
+  ],
+  "type": "tuition",
+  "year": "2025-26"
+ }
+]

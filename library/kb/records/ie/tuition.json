@@ -1,0 +1,32 @@
+[
+ {
+  "id": "source:ie:hea-free-fees",
+  "kind": "agency_page",
+  "name": "Free Fees Initiative and the student contribution charge (2026/27)",
+  "place": "place:ie",
+  "publisher": "Higher Education Authority",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/"
+ },
+ {
+  "basis": "Student contribution charge paid by undergraduates whose tuition is covered by the Free Fees Initiative.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 2350,
+  "id": "tuition:ie:bachelors",
+  "level": "bachelors",
+  "low": 2350,
+  "name": "Bachelor's degree tuition, Ireland",
+  "per": "year",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:hea-free-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ }
+]

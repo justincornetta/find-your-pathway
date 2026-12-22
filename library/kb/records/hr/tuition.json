@@ -1,0 +1,89 @@
+[
+ {
+  "id": "source:hr:eurydice-funding",
+  "kind": "agency_page",
+  "name": "Croatia: higher education funding",
+  "place": "place:hr",
+  "publisher": "Eurydice (European Commission)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://eurydice.eacea.ec.europa.eu/eurypedia/croatia/higher-education-funding"
+ },
+ {
+  "basis": "Most full-time students at public institutions pay no tuition while they progress on time.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:hr:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Croatia",
+  "per": "year",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:eurydice-funding"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Most full-time students at public institutions pay no tuition while they progress on time.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:hr:graduate",
+  "level": "graduate",
+  "low": 0,
+  "name": "Graduate degree tuition, Croatia",
+  "per": "year",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:eurydice-funding"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Most full-time students at public institutions pay no tuition while they progress on time. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:hr:medicine",
+  "level": "medicine",
+  "low": 0,
+  "name": "Medical school tuition, Croatia",
+  "per": "year",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:eurydice-funding"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Most full-time students at public institutions pay no tuition while they progress on time. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:hr:professional",
+  "level": "professional",
+  "low": 0,
+  "name": "Law and pharmacy degree tuition, Croatia",
+  "per": "year",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:eurydice-funding"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

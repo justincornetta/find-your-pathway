@@ -1,0 +1,32 @@
+[
+ {
+  "id": "source:mt:eurydice-funding",
+  "kind": "agency_page",
+  "name": "Malta: higher education funding",
+  "place": "place:mt",
+  "publisher": "Eurydice (European Commission)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://eurydice.eacea.ec.europa.eu/eurypedia/malta/higher-education-funding"
+ },
+ {
+  "basis": "Full-time undergraduate courses at the University of Malta and the state colleges are free for Maltese and EU students.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:mt:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Malta",
+  "per": "year",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:eurydice-funding"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

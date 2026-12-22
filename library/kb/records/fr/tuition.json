@@ -1,0 +1,100 @@
+[
+ {
+  "id": "source:fr:mesr-droits-2026",
+  "kind": "agency_page",
+  "name": "Montant des droits de scolarité au titre de l'année universitaire 2026-2027",
+  "place": "place:fr",
+  "publisher": "Ministère de l'Enseignement supérieur et de la Recherche",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2026-06/montant-des-droits-de-scolarit-au-titre-de-l-ann-e-universitaire-2026-2027---tablissements-publics-relevant-du-ministre-charg-de-l-enseignement-superi-40672.pdf"
+ },
+ {
+  "id": "source:fr:service-public-droits-2026",
+  "kind": "agency_page",
+  "name": "Université : quels sont les montants des frais d'inscription en 2026 ?",
+  "place": "place:fr",
+  "publisher": "Service-Public.fr",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17481"
+ },
+ {
+  "basis": "Yearly registration fee for a licence at a public university (national rate). Students also pay a yearly student life and campus contribution.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 178,
+  "id": "tuition:fr:bachelors",
+  "level": "bachelors",
+  "low": 178,
+  "name": "Bachelor's degree tuition, France",
+  "per": "year",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:mesr-droits-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Yearly registration fee for a master's at a public university (national rate).",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 255,
+  "id": "tuition:fr:graduate",
+  "level": "graduate",
+  "low": 255,
+  "name": "Graduate degree tuition, France",
+  "per": "year",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:service-public-droits-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Yearly registration fee for a licence at a public university (national rate). Students also pay a yearly student life and campus contribution. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 178,
+  "id": "tuition:fr:medicine",
+  "level": "medicine",
+  "low": 178,
+  "name": "Medical school tuition, France",
+  "per": "year",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:mesr-droits-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Yearly registration fee for a licence at a public university (national rate). Students also pay a yearly student life and campus contribution. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 178,
+  "id": "tuition:fr:professional",
+  "level": "professional",
+  "low": 178,
+  "name": "Law and pharmacy degree tuition, France",
+  "per": "year",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:mesr-droits-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ }
+]

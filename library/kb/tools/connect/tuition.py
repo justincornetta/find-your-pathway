@@ -27,6 +27,40 @@ SOURCES = [
      'name': 'GOV.UK: Student finance for new full-time undergraduates (Tuition Fee Loan up to the full fee, 2025 to 2027)',
      'url': 'https://www.gov.uk/student-finance/new-fulltime-students'},
 ]
+
+EU = [
+    ('fr', 'source:fr:mesr-droits-2026', 'Ministère de l\'Enseignement supérieur et de la Recherche', "Montant des droits de scolarité au titre de l'année universitaire 2026-2027", 'https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2026-06/montant-des-droits-de-scolarit-au-titre-de-l-ann-e-universitaire-2026-2027---tablissements-publics-relevant-du-ministre-charg-de-l-enseignement-superi-40672.pdf'),
+    ('fr', 'source:fr:service-public-droits-2026', 'Service-Public.fr', "Université : quels sont les montants des frais d'inscription en 2026 ?", 'https://www.service-public.gouv.fr/particuliers/actualites/A17481'),
+    ('de', 'source:de:daad-costs', 'DAAD (German Academic Exchange Service)', 'Costs of education and living: tuition fees and the semester contribution', 'https://www.daad.de/en/studying-in-germany/living-in-germany/finances/'),
+    ('nl', 'source:nl:rijksoverheid-collegegeld', 'Rijksoverheid', 'Wat is de hoogte van het collegegeld op de hogeschool of de universiteit?', 'https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/hoger-onderwijs/hoogte-van-het-collegegeld-hogeschool-universiteit'),
+    ('es', 'source:es:precios-publicos-2024', 'Ministerio de Ciencia, Innovación y Universidades', 'Estadística de Precios Públicos Universitarios, curso 2024-25', 'https://www.ciencia.gob.es/InfoGeneralPortal/documento/63256cff-5dbc-4227-bd8c-a7badb119e9d'),
+    ('it', 'source:it:mur-contribuzione-2024', 'Ministero dell\'Università e della Ricerca (Ufficio di Statistica)', 'La contribuzione studentesca negli Atenei e negli Istituti AFAM, a.a. 2024-2025', 'http://ustat.mur.gov.it/media/1353/focus-la-contribuzione-studentesca-negli-atenei-e-negli-istituti-afam-nellanno-accademico-2024-2025.pdf'),
+    ('pt', 'source:pt:dges-propinas', 'Direção-Geral do Ensino Superior', 'Propinas: valor máximo e mínimo no ensino superior público, 2025-2026', 'https://www.dges.gov.pt/pt/pagina/propinas?plid=371'),
+    ('ie', 'source:ie:hea-free-fees', 'Higher Education Authority', 'Free Fees Initiative and the student contribution charge (2026/27)', 'https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/'),
+    ('be', 'source:be:vlaanderen-studiegeld', 'Vlaamse overheid', 'Studiekosten hoger onderwijs (studiegeld)', 'https://www.vlaanderen.be/onderwijs-en-vorming/school-en-studiekosten/studiekosten-hoger-onderwijs'),
+    ('at', 'source:at:oesterreich-studienbeitrag', 'oesterreich.gv.at (Austrian federal government)', 'Studienbeitrag an Universitäten', 'https://www.oesterreich.gv.at/de/themen/bildung_und_ausbildung/hochschulen/universitaet/1/2/1/Seite.160366'),
+    ('ch', 'source:ch:swissuniversities-fees', 'swissuniversities', 'Tuition fees at universities, academic year 2026-27', 'https://www.swissuniversities.ch/fileadmin/swissuniversities/Dokumente/Lehre/Studiengebuehren/Gesamtgebuehren_Universities.pdf'),
+    ('se', 'source:se:studyinsweden-fees', 'Swedish Institute (Study in Sweden)', 'Pursue your bachelor\'s or master\'s degree in Sweden: European students', 'https://studyinsweden.se/pursue-your-bachelors-or-masters-degree-in-sweden-eueea/'),
+    ('dk', 'source:dk:studyindenmark-fees', 'Danish Agency for Higher Education and Science (Study in Denmark)', 'Tuition fees and scholarships', 'https://studyindenmark.dk/study-options/tuition-fees-and-scholarships'),
+    ('fi', 'source:fi:studyinfinland-fees', 'Finnish National Agency for Education (Study in Finland)', 'Frequently asked questions: tuition fees', 'https://www.studyinfinland.fi/faq'),
+    ('pl', 'source:pl:study-gov-fees', 'NAWA, Polish National Agency for Academic Exchange (study.gov.pl)', 'Tuition fees', 'https://study.gov.pl/tuition-fees'),
+    ('cz', 'source:cz:studyin-gov', 'Ministry of Education, Youth and Sports (Study in Czechia)', 'Czech education system: tuition', 'https://studyin.gov.cz/plan-your-studies/czech-education-system/'),
+    ('sk', 'source:sk:minedu-skolne', 'Ministerstvo školstva, výskumu, vývoja a mládeže SR', 'Školné na vysokých školách v SR', 'https://www.minedu.sk/skolne-na-vysokych-skolach-v-sr/'),
+    ('gr', 'source:gr:eurydice-fees', 'Eurydice (European Commission)', 'Greece: national student fees', 'https://eurydice.eacea.ec.europa.eu/countries/greece/national-student-fee'),
+    ('cy', 'source:cy:eurydice-funding', 'Eurydice (European Commission)', 'Cyprus: higher education funding', 'https://eurydice.eacea.ec.europa.eu/eurypedia/cyprus/higher-education-funding'),
+    ('ee', 'source:ee:eurydice-funding', 'Eurydice (European Commission)', 'Estonia: higher education funding', 'https://eurydice.eacea.ec.europa.eu/eurypedia/estonia/higher-education-funding'),
+    ('hr', 'source:hr:eurydice-funding', 'Eurydice (European Commission)', 'Croatia: higher education funding', 'https://eurydice.eacea.ec.europa.eu/eurypedia/croatia/higher-education-funding'),
+    ('si', 'source:si:eurydice-funding', 'Eurydice (European Commission)', 'Slovenia: higher education funding', 'https://eurydice.eacea.ec.europa.eu/eurypedia/slovenia/higher-education-funding'),
+    ('mt', 'source:mt:eurydice-funding', 'Eurydice (European Commission)', 'Malta: higher education funding', 'https://eurydice.eacea.ec.europa.eu/eurypedia/malta/higher-education-funding'),
+    ('lu', 'source:lu:eurydice-funding', 'Eurydice (European Commission)', 'Luxembourg: higher education funding', 'https://eurydice.eacea.ec.europa.eu/eurypedia/luxembourg/higher-education-funding'),
+    ('lt', 'source:lt:studyin-fees', 'Education Exchanges Support Foundation (Study in Lithuania)', 'Tuition fees', 'https://studyin.lt/how-to-apply/tuition-fees/'),
+    ('au', 'source:au:csp-booklet-2026', 'Australian Government, Department of Education (Study Assist)', '2026 Commonwealth supported places and HECS-HELP information booklet', 'https://www.studyassist.gov.au/download/231/2026-commonwealth-supported-places-and-hecs-help-information-booklet/176/document/pdf'),
+    ('jm', 'source:jm:uwi-mona-fees-2026', 'The University of the West Indies, Mona', '2026/2027 undergraduate fee schedule (May 2026)', 'https://www.mona.uwi.edu/sites/default/files/uwi/uwi-mona_2026-2027_undergraduate_fee_schedule_may_2026.pdf'),
+    ('bb', 'source:bb:uwi-cavehill-sponsored', 'The University of the West Indies, Cave Hill', 'Information for sponsored students: nationals of Barbados', 'https://www.cavehill.uwi.edu/newstudents/paying-fees/information-for-sponsored-students/'),
+    ('us', 'source:us:aamc-tuition-2025', 'Association of American Medical Colleges', 'Tuition and student fees for first-year students, summary statistics 2013-14 through 2026-27 (data as of November 2026)', 'https://www.aamc.org/media/8381/download'),
+]
+for c, sid, pub, name, url in EU:
+    SOURCES.append({'id': sid, 'kind': 'agency_page', 'place': 'place:' + c, 'publisher': pub, 'name': name, 'url': url})
 for s in SOURCES:
     s.update({'type': 'source', 'tier': 'primary', 'retrieved': CHECKED})
 
@@ -55,9 +89,62 @@ TUITION = [
       'source:gb:student-finance-tuition-loan', "Bachelor's degree tuition, England"),
 ]
 
+PLACE_NAME = {'fr': 'France', 'de': 'Germany', 'nl': 'Netherlands', 'es': 'Spain', 'it': 'Italy', 'pt': 'Portugal', 'ie': 'Ireland',
+    'be': 'Belgium (Flanders)', 'at': 'Austria', 'ch': 'Switzerland', 'se': 'Sweden', 'dk': 'Denmark', 'fi': 'Finland', 'pl': 'Poland',
+    'cz': 'Czechia', 'sk': 'Slovakia', 'gr': 'Greece', 'cy': 'Cyprus', 'ee': 'Estonia', 'hr': 'Croatia', 'si': 'Slovenia', 'mt': 'Malta',
+    'lu': 'Luxembourg', 'lt': 'Lithuania', 'au': 'Australia', 'jm': 'Jamaica', 'bb': 'Barbados', 'us': 'United States'}
+FREE_EU = 'Public universities charge home and European (EU, Iceland, Liechtenstein, Norway, Swiss) students no tuition'
+def both(c, low, high, cur, year, basis, src, levels=('bachelors', 'graduate')):
+    names = {'bachelors': "Bachelor's degree tuition", 'professional': 'Law and pharmacy degree tuition', 'graduate': 'Graduate degree tuition', 'medicine': 'Medical school tuition'}
+    return [T(f'tuition:{c}:{lv}', f'place:{c}', lv, low, high, cur, year, basis, src, f'{names[lv]}, {PLACE_NAME[c]}') for lv in levels]
+
+TUITION += (
+    both('fr', 178, 178, 'EUR', '2026-27', "Yearly registration fee for a licence at a public university (national rate). Students also pay a yearly student life and campus contribution.", 'source:fr:mesr-droits-2026', ('bachelors',))
+    + both('fr', 255, 255, 'EUR', '2026-27', "Yearly registration fee for a master's at a public university (national rate).", 'source:fr:service-public-droits-2026', ('graduate',))
+    + both('de', 300, 800, 'EUR', '2026', 'Public universities charge no tuition; students pay a semester contribution of about 150 to 400 euros, twice a year. Baden-Württemberg and Bavaria may charge non-EU students.', 'source:de:daad-costs')
+    + both('nl', 2694, 2694, 'EUR', '2026-27', 'Statutory tuition fee (wettelijk collegegeld) for a first bachelor\'s or master\'s.', 'source:nl:rijksoverheid-collegegeld')
+    + both('es', 900, 1157, 'EUR', '2024-25', "Public university fees for 60 credits a year: about 15 euros a credit on average, up to 19.29 in Navarra.", 'source:es:precios-publicos-2024', ('bachelors',))
+    + both('es', 946, 1802, 'EUR', '2024-25', "Public university master's fees for 60 credits a year: 15.76 euros a credit for masters that lead to a regulated profession, 30.04 for others.", 'source:es:precios-publicos-2024', ('graduate',))
+    + both('it', 960, 1550, 'EUR', '2024-25', 'Average yearly student contribution at state universities: about 960 euros across all students, 1,550 among those who pay. Students from lower-income families pay nothing.', 'source:it:mur-contribuzione-2024')
+    + both('pt', 495, 697, 'EUR', '2025-26', 'Legal minimum and maximum yearly tuition (propina) for a licenciatura at a public institution.', 'source:pt:dges-propinas', ('bachelors',))
+    + both('ie', 2350, 2350, 'EUR', '2026-27', 'Student contribution charge paid by undergraduates whose tuition is covered by the Free Fees Initiative.', 'source:ie:hea-free-fees', ('bachelors',))
+    + both('be', 1157, 1157, 'EUR', '2025-26', 'Flemish Community study fee for 60 credits (fixed part plus a per-credit part). The French Community sets its own, lower fee.', 'source:be:vlaanderen-studiegeld')
+    + both('at', 0, 0, 'EUR', '2026', 'European Union and European Economic Area students pay no tuition within the standard length of study plus two semesters; after that, 363.36 euros a semester. A small students\' union fee applies.', 'source:at:oesterreich-studienbeitrag')
+    + both('ch', 1000, 4000, 'CHF', '2026-27', 'Yearly tuition plus compulsory fees for Swiss students at cantonal universities and the federal institutes: from about 1,000 francs (Geneva) to 4,000 (Università della Svizzera italiana).', 'source:ch:swissuniversities-fees')
+    + both('se', 0, 0, 'SEK', '2026', FREE_EU + '.', 'source:se:studyinsweden-fees')
+    + both('dk', 0, 0, 'DKK', '2026', FREE_EU + '.', 'source:dk:studyindenmark-fees')
+    + both('fi', 0, 0, 'EUR', '2026', FREE_EU + '.', 'source:fi:studyinfinland-fees')
+    + both('pl', 0, 0, 'PLN', '2026', 'Full-time study in Polish at public institutions is free for Polish citizens and eligible foreign students.', 'source:pl:study-gov-fees')
+    + both('cz', 0, 0, 'CZK', '2026', 'Degree programmes taught in Czech at public institutions are free regardless of nationality.', 'source:cz:studyin-gov')
+    + both('sk', 0, 0, 'EUR', '2026', 'Full-time study at public universities is free within the standard length of study.', 'source:sk:minedu-skolne')
+    + both('gr', 0, 0, 'EUR', '2026', 'First-cycle study at public universities is free (except the Hellenic Open University and foreign-language programmes).', 'source:gr:eurydice-fees', ('bachelors',))
+    + both('cy', 0, 0, 'EUR', '2026', 'The government pays undergraduate fees at public universities for Cypriot and EU students.', 'source:cy:eurydice-funding', ('bachelors',))
+    + both('ee', 0, 0, 'EUR', '2026', 'Full-time study in Estonian at public universities is free.', 'source:ee:eurydice-funding')
+    + both('hr', 0, 0, 'EUR', '2026', 'Most full-time students at public institutions pay no tuition while they progress on time.', 'source:hr:eurydice-funding')
+    + both('si', 0, 0, 'EUR', '2026', 'Full-time state-funded study is free; fees apply to part-time and non-state-funded programmes.', 'source:si:eurydice-funding')
+    + both('mt', 0, 0, 'EUR', '2026', 'Full-time undergraduate courses at the University of Malta and the state colleges are free for Maltese and EU students.', 'source:mt:eurydice-funding', ('bachelors',))
+    + both('lu', 400, 800, 'EUR', '2026', 'University of Luxembourg enrolment fee: 400 euros a semester in the first year, 200 a semester after.', 'source:lu:eurydice-funding', ('bachelors',))
+    + both('lu', 400, 400, 'EUR', '2026', 'University of Luxembourg master\'s enrolment fee for most programmes: 200 euros a semester.', 'source:lu:eurydice-funding', ('graduate',))
+    + both('lt', 0, 1300, 'EUR', '2026', 'Free on a state-funded place; paid places start at about 1,300 euros a year.', 'source:lt:studyin-fees', ('bachelors',))
+    + both('lt', 0, 2300, 'EUR', '2026', "Free on a state-funded place; paid master's places start at about 2,300 euros a year.", 'source:lt:studyin-fees', ('graduate',))
+    + both('au', 4738, 17399, 'AUD', '2026', 'Maximum yearly student contribution for a Commonwealth supported place, by field (most can defer it with a government loan). Full-fee places cost more.', 'source:au:csp-booklet-2026')
+    + both('jm', 346533, 587821, 'JMD', '2026-27', 'UWI Mona yearly tuition for most undergraduate programmes: government-sponsored to non-sponsored Jamaican students.', 'source:jm:uwi-mona-fees-2026', ('bachelors',))
+    + both('bb', 0, 0, 'BBD', '2026', 'The Government of Barbados pays the economic cost and tuition of a citizen\'s first government-funded undergraduate degree at UWI Cave Hill.', 'source:bb:uwi-cavehill-sponsored', ('bachelors',))
+    + both('us', 43016, 68313, 'USD', '2025-26', 'Average first-year tuition, fees and health insurance at US medical schools: public (resident) to private (resident).', 'source:us:aamc-tuition-2025', ('medicine',))
+)
+
+# Where one national fee (or no fee) covers every public degree, the same figure applies to medicine, law and pharmacy.
+FLAT = ['fr', 'de', 'nl', 'at', 'ch', 'se', 'dk', 'fi', 'pl', 'cz', 'sk', 'ee', 'hr', 'si', 'be', 'it']
+for t in [t for t in TUITION if t['level'] == 'bachelors' and t['place'].split(':')[1] in FLAT]:
+    c = t['place'].split(':')[1]
+    for lv, nm in (('medicine', 'Medical school tuition'), ('professional', 'Law and pharmacy degree tuition')):
+        x = dict(t, id=f'tuition:{c}:{lv}', level=lv, name=f'{nm}, {PLACE_NAME[c]}',
+                 basis=t['basis'] + ' The same fee applies to medicine, law and pharmacy degrees at public universities.')
+        TUITION.append(x)
+
 # Degree steps whose level the wording alone doesn't settle.
 OVERRIDE = {
-    'requirement:world:medical-degree': ['professional'],
+    'requirement:world:medical-degree': ['medicine'],
     'requirement:world:pharmacy-degree': ['professional'],
     'requirement:world:law-degree': ['professional'],
     'requirement:us:aba-jd': ['professional'],

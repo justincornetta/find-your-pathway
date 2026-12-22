@@ -457,7 +457,20 @@
    }
   ],
   "summary": "For board certification in psychiatric pharmacy: four years of licensed practice with at least half in psychiatric pharmacy, or a PGY1 residency plus two such years, or a PGY2 psychiatric pharmacy residency.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 4,
+    "low": 3,
+    "note": "Four years of practice after licensure, or a first-year residency plus two years.",
+    "sources": [
+     {
+      "source": "source:us:bps-bcpp-eligibility"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

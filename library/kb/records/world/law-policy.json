@@ -26,7 +26,20 @@
    }
   ],
   "summary": "Work in compliance or ethics, often in a regulated industry such as pharmaceuticals, cannabis or psilocybin.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 1,
+    "low": 1,
+    "note": "One year in a full-time compliance job, or 1,500 hours of compliance duties.",
+    "sources": [
+     {
+      "source": "source:us:hcca-become-certified"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -110,7 +123,23 @@
    }
   ],
   "summary": "Usually an associate degree or certificate in paralegal studies, or a bachelor's plus a paralegal certificate.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 8,
+    "low": 3,
+    "note": "Full-time certificate programs take about three to eight months; part-time ones a year or more.",
+    "sources": [
+     {
+      "source": "source:us:widener-paralegal-certificate"
+     },
+     {
+      "source": "source:us:uci-paralegal-certificate"
+     }
+    ],
+    "unit": "months"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

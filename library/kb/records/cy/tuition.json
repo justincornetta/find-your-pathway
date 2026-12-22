@@ -1,0 +1,32 @@
+[
+ {
+  "id": "source:cy:eurydice-funding",
+  "kind": "agency_page",
+  "name": "Cyprus: higher education funding",
+  "place": "place:cy",
+  "publisher": "Eurydice (European Commission)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://eurydice.eacea.ec.europa.eu/eurypedia/cyprus/higher-education-funding"
+ },
+ {
+  "basis": "The government pays undergraduate fees at public universities for Cypriot and EU students.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:cy:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Cyprus",
+  "per": "year",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:eurydice-funding"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

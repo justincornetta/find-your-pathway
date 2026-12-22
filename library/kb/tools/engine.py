@@ -54,7 +54,7 @@ OPP_STEP_KINDS = {
     "funder": {"fellowship", "research_experience"},
 }
 REPLACED_KINDS = {"supervised_hours", "experience_hours", "practicum", "supervision"}
-LEVEL_RANK = {"secondary": 0, "associate": 1, "bachelors": 2, "graduate": 3, "professional": 4}
+LEVEL_RANK = {"secondary": 0, "associate": 1, "bachelors": 2, "graduate": 3, "professional": 4, "medicine": 4}
 # A place's exam replaces general exams only when it is itself a licensing exam (not a jurisprudence,
 # law-and-ethics or oral test alone).
 LICENSING_EXAM = re.compile(r"national|clinical|ic&rc|\bnce\b|ncmhce|eppp|aswb|naplex|written|licens|certification exam|state (psychotherapy |licensing )?exam|naadac|\bcap exam|addictions therapist exam", re.I)
