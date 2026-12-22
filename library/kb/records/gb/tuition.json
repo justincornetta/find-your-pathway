@@ -28,5 +28,43 @@
   ],
   "type": "tuition",
   "year": "2026-27"
+ },
+ {
+  "basis": "The most a university in England can charge a home undergraduate each year, and the Tuition Fee Loan that covers it. Scotland, Wales and Northern Ireland set their own fees. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "GBP",
+  "high": 9790,
+  "id": "tuition:gb:medicine",
+  "level": "medicine",
+  "low": 9790,
+  "name": "Medical school tuition, England",
+  "per": "year",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:student-finance-tuition-loan"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "The most a university in England can charge a home undergraduate each year, and the Tuition Fee Loan that covers it. Scotland, Wales and Northern Ireland set their own fees. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "GBP",
+  "high": 9790,
+  "id": "tuition:gb:professional",
+  "level": "professional",
+  "low": 9790,
+  "name": "Law and pharmacy degree tuition, England",
+  "per": "year",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:student-finance-tuition-loan"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
  }
 ]

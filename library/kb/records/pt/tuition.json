@@ -28,5 +28,43 @@
   ],
   "type": "tuition",
   "year": "2025-26"
+ },
+ {
+  "basis": "Legal minimum and maximum yearly tuition (propina) for a licenciatura at a public institution. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 697,
+  "id": "tuition:pt:medicine",
+  "level": "medicine",
+  "low": 495,
+  "name": "Medical school tuition, Portugal",
+  "per": "year",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:dges-propinas"
+   }
+  ],
+  "type": "tuition",
+  "year": "2025-26"
+ },
+ {
+  "basis": "Legal minimum and maximum yearly tuition (propina) for a licenciatura at a public institution. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 697,
+  "id": "tuition:pt:professional",
+  "level": "professional",
+  "low": 495,
+  "name": "Law and pharmacy degree tuition, Portugal",
+  "per": "year",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:dges-propinas"
+   }
+  ],
+  "type": "tuition",
+  "year": "2025-26"
  }
 ]

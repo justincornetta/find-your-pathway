@@ -1,0 +1,59 @@
+[
+ {
+  "amount": 3300,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:world:sep",
+  "id": "fee:world:sep-advanced",
+  "name": "Advanced modules (two)",
+  "notes": "1,650 a module at regular registration (1,600 early).",
+  "per": "once",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:sei-tuition"
+   }
+  ],
+  "stage": "training",
+  "type": "fee"
+ },
+ {
+  "amount": 49,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:world:sep",
+  "id": "fee:world:sep-application",
+  "name": "SEI student application",
+  "notes": "For United States trainings; other countries set their own fees.",
+  "per": "once",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:sei-tuition"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 7080,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:world:sep",
+  "id": "fee:world:sep-beginning-intermediate",
+  "name": "Beginning and Intermediate modules (six)",
+  "notes": "1,180 a module at regular registration (1,130 early). Personal sessions and case consultation are paid to providers on top.",
+  "per": "once",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:sei-tuition"
+   }
+  ],
+  "stage": "training",
+  "type": "fee"
+ }
+]

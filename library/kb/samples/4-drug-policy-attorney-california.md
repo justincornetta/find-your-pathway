@@ -28,11 +28,11 @@ Route: Admission to the bar (California) (original) [12][13]
     - LSAC Credential Assembly Service: $219 [14]
     - LSAT registration: $253 (each attempt; a retake costs it again) [14]
     - MPRE test fee: $185 (each attempt; a retake costs it again) [17]
-- School, typical tuition: not enough recorded to total.
-    - JD from an ABA-approved law school: tuition not recorded yet for this place or level. [11]
+- School, typical tuition: $76,400 to $178,700. Averages from official statistics, not a quote; scholarships, aid and living costs are not included.
+    - JD from an ABA-approved law school: about $76,400 to $178,700 over the typical length ($25,477 to $59,565 a year). Average yearly tuition: Pharm.D. programmes run from about $25,500 (public, in-state) to $47,900 (private); law schools from about $32,000 (public, resident) to $59,600 (private). [19][20] (secondary source)
 
 ## Other ways in
-- Typical road to practicing law (typical, 3 steps) [19]
+- Typical road to practicing law (typical, 3 steps) [21]
 
 ## Sources
 1. [UC Berkeley Center for the Science of Psychedelics](https://psychedelics.berkeley.edu/)
@@ -53,6 +53,8 @@ Route: Admission to the bar (California) (original) [12][13]
 16. [Loyola University New Orleans College of Law: residency requirements and course loads (three academic years full-time)](https://law.loyno.edu/residency-requirements-course-loads) (secondary)
 17. [NCBE: Registering for the MPRE](https://www.ncbex.org/EXAMS/MPRE/REGISTRATION)
 18. [NCBE: Registering for the MBE (NextGen transition)](https://www.ncbex.org/exams/mbe/registering-mbe)
-19. [BLS Occupational Outlook Handbook: Lawyers](https://www.bls.gov/ooh/legal/lawyers.htm)
+19. [2025-26 Tuition and Fees at U.S. Colleges and Schools of Pharmacy (average yearly Pharm.D. tuition: public resident, public nonresident, private)](https://public.tableau.com/app/profile/aacpdata/viz/2025-26TuitionandFeesatU_S_CollegesandSchoolsofPharmacy/TuitionandFeesDashboard)
+20. [Thinking about law school: average annual full-time tuition, 2025 academic year (public resident, public nonresident, private)](https://www.accesslex.org/sites/default/files/2026-09/AccessLex_ThinkingAboutLawSchool_Infographic_092526.pdf) (secondary)
+21. [BLS Occupational Outlook Handbook: Lawyers](https://www.bls.gov/ooh/legal/lawyers.htm)
 
 Data last checked 2026-12-22. Not legal or licensing advice.

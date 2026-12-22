@@ -195,7 +195,21 @@
   "tuitionLevel": [
    "bachelors"
   ],
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:ca:cicic-bachelors"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-07",

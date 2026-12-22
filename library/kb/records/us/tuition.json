@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:us:aacp-tuition-2025",
+  "kind": "dataset",
+  "name": "2025-26 Tuition and Fees at U.S. Colleges and Schools of Pharmacy (average yearly Pharm.D. tuition: public resident, public nonresident, private)",
+  "place": "place:us",
+  "publisher": "American Association of Colleges of Pharmacy",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://public.tableau.com/app/profile/aacpdata/viz/2025-26TuitionandFeesatU_S_CollegesandSchoolsofPharmacy/TuitionandFeesDashboard"
+ },
+ {
   "id": "source:us:aamc-tuition-2025",
   "kind": "agency_page",
   "name": "Tuition and student fees for first-year students, summary statistics 2013-14 through 2026-27 (data as of November 2026)",
@@ -9,6 +20,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.aamc.org/media/8381/download"
+ },
+ {
+  "id": "source:us:accesslex-aba-tuition-2025",
+  "kind": "dataset",
+  "name": "Thinking about law school: average annual full-time tuition, 2025 academic year (public resident, public nonresident, private)",
+  "place": "place:us",
+  "publisher": "AccessLex Institute (American Bar Association required disclosures)",
+  "retrieved": "2026-12-18",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.accesslex.org/sites/default/files/2026-09/AccessLex_ThinkingAboutLawSchool_Infographic_092526.pdf"
  },
  {
   "id": "source:us:nces-digest-330-10",
@@ -103,6 +125,28 @@
   "sources": [
    {
     "source": "source:us:aamc-tuition-2025"
+   }
+  ],
+  "type": "tuition",
+  "year": "2025-26"
+ },
+ {
+  "basis": "Average yearly tuition: Pharm.D. programmes run from about $25,500 (public, in-state) to $47,900 (private); law schools from about $32,000 (public, resident) to $59,600 (private).",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "high": 59565,
+  "id": "tuition:us:professional",
+  "level": "professional",
+  "low": 25477,
+  "name": "Law and pharmacy degree tuition, United States",
+  "per": "year",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:aacp-tuition-2025"
+   },
+   {
+    "source": "source:us:accesslex-aba-tuition-2025"
    }
   ],
   "type": "tuition",

@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:ca:statcan-37-10-0003",
+  "kind": "dataset",
+  "name": "Table 37-10-0003-01: Canadian undergraduate tuition fees by field of study (current dollars), 2026/2027",
+  "place": "place:ca",
+  "publisher": "Statistics Canada",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3710000301"
+ },
+ {
   "id": "source:ca:statcan-tuition-2025",
   "kind": "dataset",
   "name": "Statistics Canada, The Daily: Tuition in Canada, 2025/2026 (average tuition for full-time Canadian students)",
@@ -47,5 +58,43 @@
   ],
   "type": "tuition",
   "year": "2025-26"
+ },
+ {
+  "basis": "Average yearly tuition for Canadian students in undergraduate medicine.",
+  "checked": "2026-12-18",
+  "currency": "CAD",
+  "high": 16972,
+  "id": "tuition:ca:medicine",
+  "level": "medicine",
+  "low": 16972,
+  "name": "Medical school tuition, Canada",
+  "per": "year",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:statcan-37-10-0003"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Average yearly tuition for Canadian students: pharmacy (about $14,300) and law (about $15,700).",
+  "checked": "2026-12-18",
+  "currency": "CAD",
+  "high": 15736,
+  "id": "tuition:ca:professional",
+  "level": "professional",
+  "low": 14254,
+  "name": "Law and pharmacy degree tuition, Canada",
+  "per": "year",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:statcan-37-10-0003"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
  }
 ]

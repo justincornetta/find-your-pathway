@@ -1,0 +1,100 @@
+[
+ {
+  "id": "source:cr:ucr-aranceles-2026",
+  "kind": "agency_page",
+  "name": "Aranceles 2026 (cost per credit and 12-credit cap per term)",
+  "place": "place:cr",
+  "publisher": "Universidad de Costa Rica, Oficina de Administración Financiera",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://oaf.ucr.ac.cr/aranceles"
+ },
+ {
+  "id": "source:cr:ucr-rectoria-costo-2026",
+  "kind": "agency_page",
+  "name": "Costo anual de la matrícula 2026 para carreras de alta demanda",
+  "place": "place:cr",
+  "publisher": "Universidad de Costa Rica, Rectoría",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://rectoria.ucr.ac.cr/index.php/node/244"
+ },
+ {
+  "basis": "Universidad de Costa Rica: 16,050 colones a credit, capped at 12 credits (192,600) a term, so up to about 385,200 a year; means-tested grants cut this by 45 to 100 percent.",
+  "checked": "2026-12-18",
+  "currency": "CRC",
+  "high": 385200,
+  "id": "tuition:cr:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Costa Rica",
+  "per": "year",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:ucr-aranceles-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Universidad de Costa Rica graduate fee: 24,385 colones a credit, capped at 12 credits a term; means-tested grants cut this by 45 to 100 percent.",
+  "checked": "2026-12-18",
+  "currency": "CRC",
+  "high": 585240,
+  "id": "tuition:cr:graduate",
+  "level": "graduate",
+  "low": 0,
+  "name": "Graduate degree tuition, Costa Rica",
+  "per": "year",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:ucr-aranceles-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Universidad de Costa Rica: about 402,375 colones a year for high-demand degrees, with student services included; means-tested grants cut this by 45 to 100 percent.",
+  "checked": "2026-12-18",
+  "currency": "CRC",
+  "high": 402375,
+  "id": "tuition:cr:medicine",
+  "level": "medicine",
+  "low": 0,
+  "name": "Medical school tuition, Costa Rica",
+  "per": "year",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:ucr-rectoria-costo-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Universidad de Costa Rica: about 402,375 colones a year for high-demand degrees, with student services included; means-tested grants cut this by 45 to 100 percent.",
+  "checked": "2026-12-18",
+  "currency": "CRC",
+  "high": 402375,
+  "id": "tuition:cr:professional",
+  "level": "professional",
+  "low": 0,
+  "name": "Law and pharmacy degree tuition, Costa Rica",
+  "per": "year",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:ucr-rectoria-costo-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

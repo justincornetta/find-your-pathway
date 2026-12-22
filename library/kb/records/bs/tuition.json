@@ -1,0 +1,70 @@
+[
+ {
+  "id": "source:bs:ub-tuition-fees",
+  "kind": "agency_page",
+  "name": "Tuition and fees (Bahamian rate per contact hour)",
+  "place": "place:bs",
+  "publisher": "University of The Bahamas",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ub.edu.bs/admissions/tuition-fees/"
+ },
+ {
+  "basis": "University of The Bahamas Bahamian rate: 115 dollars a contact hour for lower-level courses and 172.50 for upper-level, at about 30 hours a year. Course fees are extra.",
+  "checked": "2026-12-18",
+  "currency": "BSD",
+  "high": 5175,
+  "id": "tuition:bs:bachelors",
+  "level": "bachelors",
+  "low": 3450,
+  "name": "Bachelor's degree tuition, The Bahamas",
+  "per": "year",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:ub-tuition-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "University of The Bahamas Bahamian rate: 115 dollars a contact hour for lower-level courses and 172.50 for upper-level, at about 30 hours a year. Course fees are extra.",
+  "checked": "2026-12-18",
+  "currency": "BSD",
+  "high": 5175,
+  "id": "tuition:bs:medicine",
+  "level": "medicine",
+  "low": 3450,
+  "name": "Medical school tuition, The Bahamas",
+  "per": "year",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:ub-tuition-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "University of The Bahamas Bahamian rate: 115 dollars a contact hour for lower-level courses and 172.50 for upper-level, at about 30 hours a year. Course fees are extra.",
+  "checked": "2026-12-18",
+  "currency": "BSD",
+  "high": 5175,
+  "id": "tuition:bs:professional",
+  "level": "professional",
+  "low": 3450,
+  "name": "Law and pharmacy degree tuition, The Bahamas",
+  "per": "year",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:ub-tuition-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

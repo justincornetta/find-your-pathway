@@ -28,5 +28,43 @@
   ],
   "type": "tuition",
   "year": "2026-27"
+ },
+ {
+  "basis": "Student contribution charge paid by undergraduates whose tuition is covered by the Free Fees Initiative. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 2350,
+  "id": "tuition:ie:medicine",
+  "level": "medicine",
+  "low": 2350,
+  "name": "Medical school tuition, Ireland",
+  "per": "year",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:hea-free-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Student contribution charge paid by undergraduates whose tuition is covered by the Free Fees Initiative. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 2350,
+  "id": "tuition:ie:professional",
+  "level": "professional",
+  "low": 2350,
+  "name": "Law and pharmacy degree tuition, Ireland",
+  "per": "year",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:hea-free-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
  }
 ]

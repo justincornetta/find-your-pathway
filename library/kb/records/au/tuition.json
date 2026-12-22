@@ -47,5 +47,43 @@
   ],
   "type": "tuition",
   "year": "2026"
+ },
+ {
+  "basis": "Maximum yearly student contribution for a Commonwealth supported place, by field (most can defer it with a government loan). Full-fee places cost more. The fields include medicine, law and pharmacy: law sits in the top band.",
+  "checked": "2026-12-18",
+  "currency": "AUD",
+  "high": 17399,
+  "id": "tuition:au:medicine",
+  "level": "medicine",
+  "low": 4738,
+  "name": "Medical school tuition, Australia",
+  "per": "year",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:csp-booklet-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Maximum yearly student contribution for a Commonwealth supported place, by field (most can defer it with a government loan). Full-fee places cost more. The fields include medicine, law and pharmacy: law sits in the top band.",
+  "checked": "2026-12-18",
+  "currency": "AUD",
+  "high": 17399,
+  "id": "tuition:au:professional",
+  "level": "professional",
+  "low": 4738,
+  "name": "Law and pharmacy degree tuition, Australia",
+  "per": "year",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:csp-booklet-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
  }
 ]

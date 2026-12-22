@@ -107,6 +107,128 @@
      }
     ],
     "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4.5,
+    "note": "In most European countries the law degree a lawyer needs runs to master's level: a bachelor's and a master's together (270 to 360 credits), full-time.",
+    "places": [
+     "place:at",
+     "place:be",
+     "place:bg",
+     "place:ch",
+     "place:cy",
+     "place:cz",
+     "place:de",
+     "place:dk",
+     "place:ee",
+     "place:es",
+     "place:fi",
+     "place:fr",
+     "place:gr",
+     "place:hr",
+     "place:hu",
+     "place:ie",
+     "place:it",
+     "place:lt",
+     "place:lu",
+     "place:lv",
+     "place:mt",
+     "place:nl",
+     "place:pl",
+     "place:pt",
+     "place:ro",
+     "place:se",
+     "place:si",
+     "place:sk"
+    ],
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "Three full-time academic years (about 90 credits) for a J.D. or bachelor of laws, usually after some university study.",
+    "places": [
+     "place:ca"
+    ],
+    "sources": [
+     {
+      "source": "source:ca:flsc-law-school-approval"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "The bachelor of laws at the University of the West Indies takes three years full-time.",
+    "places": [
+     "place:ag",
+     "place:bb",
+     "place:bs",
+     "place:bz",
+     "place:dm",
+     "place:gd",
+     "place:jm",
+     "place:kn",
+     "place:lc",
+     "place:tt",
+     "place:vc"
+    ],
+    "sources": [
+     {
+      "source": "source:bb:cavehill-llb"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length of a bachelor's degree, full-time; a graduate-entry J.D. takes about three years after another degree.",
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:qld-qualifications"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4,
+    "note": "The licenciatura in law is a first degree of about four to six years, full-time.",
+    "places": [
+     "place:mx",
+     "place:cr",
+     "place:gt",
+     "place:pa",
+     "place:do",
+     "place:sv",
+     "place:hn",
+     "place:ni"
+    ],
+    "sources": [
+     {
+      "source": "source:mx:sep-glosario-superior"
+     }
+    ],
+    "unit": "years"
    }
   ]
  },

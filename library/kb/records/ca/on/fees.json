@@ -1,5 +1,99 @@
 [
  {
+  "amount": 160,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "CAD",
+  "for": "credential:ca-on:lawyer",
+  "id": "fee:ca-on:lso-application",
+  "name": "Licensing process application",
+  "notes": "Plus applicable taxes.",
+  "per": "once",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:lso-licensing-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 865,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "CAD",
+  "for": "credential:ca-on:lawyer",
+  "id": "fee:ca-on:lso-barrister-exam",
+  "name": "Barrister licensing exam",
+  "notes": "Study materials are 100 more.",
+  "per": "attempt",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:lso-licensing-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 2800,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "CAD",
+  "for": "credential:ca-on:lawyer",
+  "id": "fee:ca-on:lso-experiential",
+  "name": "Articling program or Law Practice Program",
+  "per": "once",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:lso-licensing-fees"
+   }
+  ],
+  "stage": "training",
+  "type": "fee"
+ },
+ {
+  "amount": 165,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "CAD",
+  "for": "credential:ca-on:lawyer",
+  "id": "fee:ca-on:lso-licensure",
+  "name": "Administrative licensure fee",
+  "notes": "The ceremonial call instead costs 250.",
+  "per": "once",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:lso-licensing-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 865,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "CAD",
+  "for": "credential:ca-on:lawyer",
+  "id": "fee:ca-on:lso-solicitor-exam",
+  "name": "Solicitor licensing exam",
+  "notes": "Study materials are 100 more.",
+  "per": "attempt",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:lso-licensing-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
   "amount": 1725,
   "audience": "everyone",
   "checked": "2026-12-04",

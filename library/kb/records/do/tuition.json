@@ -1,0 +1,70 @@
+[
+ {
+  "id": "source:do:uasd-categorias",
+  "kind": "agency_page",
+  "name": "Programa de categorías: tarifas por categoría y por crédito (resoluciones 2012-178 y 2012-354)",
+  "place": "place:do",
+  "publisher": "Universidad Autónoma de Santo Domingo",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://uasd.edu.do/bienestar-estudiantil/programa-de-categorias/"
+ },
+ {
+  "basis": "Universidad Autónoma de Santo Domingo, by category: graduates of public high schools pay no credit fee; the top category pays 3,000 pesos a term plus 75 a credit, about 9,000 a year.",
+  "checked": "2026-12-18",
+  "currency": "DOP",
+  "high": 9000,
+  "id": "tuition:do:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Dominican Republic",
+  "per": "year",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:uasd-categorias"
+   }
+  ],
+  "type": "tuition",
+  "year": "2023"
+ },
+ {
+  "basis": "Universidad Autónoma de Santo Domingo, by category: graduates of public high schools pay no credit fee; the top category pays 3,000 pesos a term plus 75 a credit, about 9,000 a year.",
+  "checked": "2026-12-18",
+  "currency": "DOP",
+  "high": 9000,
+  "id": "tuition:do:medicine",
+  "level": "medicine",
+  "low": 0,
+  "name": "Medical school tuition, Dominican Republic",
+  "per": "year",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:uasd-categorias"
+   }
+  ],
+  "type": "tuition",
+  "year": "2023"
+ },
+ {
+  "basis": "Universidad Autónoma de Santo Domingo, by category: graduates of public high schools pay no credit fee; the top category pays 3,000 pesos a term plus 75 a credit, about 9,000 a year.",
+  "checked": "2026-12-18",
+  "currency": "DOP",
+  "high": 9000,
+  "id": "tuition:do:professional",
+  "level": "professional",
+  "low": 0,
+  "name": "Law and pharmacy degree tuition, Dominican Republic",
+  "per": "year",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:uasd-categorias"
+   }
+  ],
+  "type": "tuition",
+  "year": "2023"
+ }
+]

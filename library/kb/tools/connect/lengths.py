@@ -133,6 +133,8 @@ def rule(q, region):
             return entry(1, 2, BLS, "The usual length of a master's beyond a bachelor's, full-time.")
         return None
     if region == 'ca':
+        if lv == ['bachelors']:
+            return entry(3, 4, S('source:ca:cicic-bachelors'))
         if lv == ['graduate'] and re.search(r'nurse practitioner|np-program|ipssm', text.lower() + q['id']):
             return entry(2, 2, S('source:ca:ubc-mn-np', 'source:ca:umanitoba-mn-np'))
         if lv == ['graduate'] and 'psychology' in text.lower():

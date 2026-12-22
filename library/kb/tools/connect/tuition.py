@@ -134,10 +134,60 @@ TUITION += (
 )
 
 # Where one national fee (or no fee) covers every public degree, the same figure applies to medicine, law and pharmacy.
-FLAT = ['fr', 'de', 'nl', 'at', 'ch', 'se', 'dk', 'fi', 'pl', 'cz', 'sk', 'ee', 'hr', 'si', 'be', 'it']
+SOURCES += [
+    {'id': 'source:ca:statcan-37-10-0003', 'kind': 'dataset', 'place': 'place:ca', 'publisher': 'Statistics Canada',
+     'name': 'Table 37-10-0003-01: Canadian undergraduate tuition fees by field of study (current dollars), 2026/2027',
+     'url': 'https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3710000301', 'type': 'source', 'tier': 'primary', 'retrieved': CHECKED},
+    {'id': 'source:us:aacp-tuition-2025', 'kind': 'dataset', 'place': 'place:us', 'publisher': 'American Association of Colleges of Pharmacy',
+     'name': '2025-26 Tuition and Fees at U.S. Colleges and Schools of Pharmacy (average yearly Pharm.D. tuition: public resident, public nonresident, private)',
+     'url': 'https://public.tableau.com/app/profile/aacpdata/viz/2025-26TuitionandFeesatU_S_CollegesandSchoolsofPharmacy/TuitionandFeesDashboard', 'type': 'source', 'tier': 'primary', 'retrieved': CHECKED},
+    {'id': 'source:us:accesslex-aba-tuition-2025', 'kind': 'dataset', 'place': 'place:us', 'publisher': 'AccessLex Institute (American Bar Association required disclosures)',
+     'name': 'Thinking about law school: average annual full-time tuition, 2025 academic year (public resident, public nonresident, private)',
+     'url': 'https://www.accesslex.org/sites/default/files/2026-09/AccessLex_ThinkingAboutLawSchool_Infographic_092526.pdf', 'type': 'source', 'tier': 'secondary', 'retrieved': CHECKED},
+]
+TUITION += [
+    T('tuition:ca:medicine', 'place:ca', 'medicine', 16972, 16972, 'CAD', '2026-27',
+      'Average yearly tuition for Canadian students in undergraduate medicine.', 'source:ca:statcan-37-10-0003', 'Medical school tuition, Canada'),
+    T('tuition:ca:professional', 'place:ca', 'professional', 14254, 15736, 'CAD', '2026-27',
+      'Average yearly tuition for Canadian students: pharmacy (about $14,300) and law (about $15,700).', 'source:ca:statcan-37-10-0003', 'Law and pharmacy degree tuition, Canada'),
+    dict(T('tuition:us:professional', 'place:us', 'professional', 25477, 59565, 'USD', '2025-26',
+      'Average yearly tuition: Pharm.D. programmes run from about $25,500 (public, in-state) to $47,900 (private); law schools from about $32,000 (public, resident) to $59,600 (private).',
+      'source:us:aacp-tuition-2025', 'Law and pharmacy degree tuition, United States'),
+      sources=[{'source': 'source:us:aacp-tuition-2025'}, {'source': 'source:us:accesslex-aba-tuition-2025'}]),
+] + [dict(t, id=f'tuition:au:{lv}', level=lv, name=f'{nm}, Australia',
+          basis=t['basis'] + ' The fields include medicine, law and pharmacy: law sits in the top band.')
+     for t in TUITION if t['id'] == 'tuition:au:bachelors'
+     for lv, nm in (('medicine', 'Medical school tuition'), ('professional', 'Law and pharmacy degree tuition'))]
+
+def _src(id_, place, pub, name, url, tier='primary', kind='agency_page'):
+    return {'id': id_, 'kind': kind, 'place': place, 'publisher': pub, 'name': name, 'url': url, 'type': 'source', 'tier': tier, 'retrieved': CHECKED}
+SOURCES += [
+    _src('source:gt:usac-csu-acta-16-2025', 'place:gt', 'Universidad de San Carlos de Guatemala, Consejo Superior Universitario',
+         'Acta 16-2025: exoneración del pago de matrícula estudiantil, ciclo 2026 (normal fee Q101 first year, Q91 after)', 'https://secgen.usac.edu.gt/actascsu/archivos/ACTA_No_16-2025.pdf'),
+    _src('source:cr:ucr-aranceles-2026', 'place:cr', 'Universidad de Costa Rica, Oficina de Administración Financiera', 'Aranceles 2026 (cost per credit and 12-credit cap per term)', 'https://oaf.ucr.ac.cr/aranceles'),
+    _src('source:cr:ucr-rectoria-costo-2026', 'place:cr', 'Universidad de Costa Rica, Rectoría', 'Costo anual de la matrícula 2026 para carreras de alta demanda', 'https://rectoria.ucr.ac.cr/index.php/node/244'),
+    _src('source:bs:ub-tuition-fees', 'place:bs', 'University of The Bahamas', 'Tuition and fees (Bahamian rate per contact hour)', 'https://www.ub.edu.bs/admissions/tuition-fees/'),
+    _src('source:do:uasd-categorias', 'place:do', 'Universidad Autónoma de Santo Domingo', 'Programa de categorías: tarifas por categoría y por crédito (resoluciones 2012-178 y 2012-354)', 'https://uasd.edu.do/bienestar-estudiantil/programa-de-categorias/'),
+    _src('source:lv:eurydice-funding', 'place:lv', 'Eurydice (European Commission)', 'Latvia: higher education funding', 'https://eurydice.eacea.ec.europa.eu/eurypedia/latvia/higher-education-funding'),
+]
+PLACE_NAME.update({'gb': 'England', 'gt': 'Guatemala', 'cr': 'Costa Rica', 'bs': 'The Bahamas', 'do': 'Dominican Republic', 'lv': 'Latvia'})
+ALL4 = ('bachelors', 'medicine', 'professional')
+TUITION += (
+    both('gt', 0, 91, 'GTQ', '2026', 'Universidad de San Carlos, the public university, charges Guatemalan undergraduates only a yearly enrolment fee of 91 quetzales (101 in the first year), waived for 2026. Medicine and law are undergraduate degrees there.', 'source:gt:usac-csu-acta-16-2025', ALL4)
+    + both('cr', 0, 385200, 'CRC', '2026', 'Universidad de Costa Rica: 16,050 colones a credit, capped at 12 credits (192,600) a term, so up to about 385,200 a year; means-tested grants cut this by 45 to 100 percent.', 'source:cr:ucr-aranceles-2026', ('bachelors',))
+    + both('cr', 0, 402375, 'CRC', '2026', 'Universidad de Costa Rica: about 402,375 colones a year for high-demand degrees, with student services included; means-tested grants cut this by 45 to 100 percent.', 'source:cr:ucr-rectoria-costo-2026', ('medicine', 'professional'))
+    + both('cr', 0, 585240, 'CRC', '2026', 'Universidad de Costa Rica graduate fee: 24,385 colones a credit, capped at 12 credits a term; means-tested grants cut this by 45 to 100 percent.', 'source:cr:ucr-aranceles-2026', ('graduate',))
+    + both('bs', 3450, 5175, 'BSD', '2026', 'University of The Bahamas Bahamian rate: 115 dollars a contact hour for lower-level courses and 172.50 for upper-level, at about 30 hours a year. Course fees are extra.', 'source:bs:ub-tuition-fees', ALL4)
+    + both('do', 0, 9000, 'DOP', '2023', 'Universidad Autónoma de Santo Domingo, by category: graduates of public high schools pay no credit fee; the top category pays 3,000 pesos a term plus 75 a credit, about 9,000 a year.', 'source:do:uasd-categorias', ALL4)
+    + both('lv', 0, 6782, 'USD', '2023', 'Free on a state-funded place; the average fee for a paid bachelor\'s place at a public institution is about 6,782 US dollars a year. Medicine and dentistry cost the most.', 'source:lv:eurydice-funding', ('bachelors',))
+)
+
+FLAT = ['fr', 'de', 'nl', 'at', 'ch', 'se', 'dk', 'fi', 'pl', 'cz', 'sk', 'ee', 'hr', 'si', 'be', 'it', 'gb', 'ie', 'pt', 'gr', 'mt']
 for t in [t for t in TUITION if t['level'] == 'bachelors' and t['place'].split(':')[1] in FLAT]:
     c = t['place'].split(':')[1]
     for lv, nm in (('medicine', 'Medical school tuition'), ('professional', 'Law and pharmacy degree tuition')):
+        if any(u['id'] == f'tuition:{c}:{lv}' for u in TUITION):
+            continue
         x = dict(t, id=f'tuition:{c}:{lv}', level=lv, name=f'{nm}, {PLACE_NAME[c]}',
                  basis=t['basis'] + ' The same fee applies to medicine, law and pharmacy degrees at public universities.')
         TUITION.append(x)

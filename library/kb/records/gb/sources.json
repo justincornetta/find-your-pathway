@@ -165,6 +165,17 @@
   "url": "https://www.hcpc-uk.org/registration/your-registration/fees-and-tax/registration-fee/"
  },
  {
+  "id": "source:gb:hcpc-registration-fee",
+  "kind": "fee_schedule",
+  "name": "Registration fees for applicants (UK applications: scrutiny fee and two-year registration cycle)",
+  "place": "place:gb",
+  "publisher": "Health and Care Professions Council",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.hcpc-uk.org/registration/your-registration/fees-and-tax/registration-fee/"
+ },
+ {
   "id": "source:gb:hcpc-renewal",
   "kind": "fee_schedule",
   "name": "HCPC: paying renewal fees (£246.68 for two years)",
@@ -273,6 +284,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.nmc.org.uk/registration/joining-the-register/register-nurse-midwife/trained-in-the-uk/"
+ },
+ {
+  "id": "source:gb:sra-sqe-cost",
+  "kind": "fee_schedule",
+  "name": "How much does the SQE cost? (assessment fees from September 2026)",
+  "place": "place:gb",
+  "publisher": "Solicitors Regulation Authority",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://sqe.sra.org.uk/about/cost"
  },
  {
   "id": "source:gb:sra-sqe-route",

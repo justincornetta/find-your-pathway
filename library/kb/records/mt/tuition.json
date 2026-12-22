@@ -28,5 +28,43 @@
   ],
   "type": "tuition",
   "year": "2026"
+ },
+ {
+  "basis": "Full-time undergraduate courses at the University of Malta and the state colleges are free for Maltese and EU students. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:mt:medicine",
+  "level": "medicine",
+  "low": 0,
+  "name": "Medical school tuition, Malta",
+  "per": "year",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:eurydice-funding"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Full-time undergraduate courses at the University of Malta and the state colleges are free for Maltese and EU students. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:mt:professional",
+  "level": "professional",
+  "low": 0,
+  "name": "Law and pharmacy degree tuition, Malta",
+  "per": "year",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:eurydice-funding"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
  }
 ]

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "source:lv:eurydice-funding",
+  "kind": "agency_page",
+  "name": "Latvia: higher education funding",
+  "place": "place:lv",
+  "publisher": "Eurydice (European Commission)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://eurydice.eacea.ec.europa.eu/eurypedia/latvia/higher-education-funding"
+ },
+ {
+  "basis": "Free on a state-funded place; the average fee for a paid bachelor's place at a public institution is about 6,782 US dollars a year. Medicine and dentistry cost the most.",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "high": 6782,
+  "id": "tuition:lv:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Latvia",
+  "per": "year",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:eurydice-funding"
+   }
+  ],
+  "type": "tuition",
+  "year": "2023"
+ }
+]

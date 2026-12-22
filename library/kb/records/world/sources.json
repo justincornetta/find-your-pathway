@@ -31,5 +31,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.cxc.org/SiteAssets/RENR/RENR%20Prep%20Guide%20with%20Sample%20Test_5September2014.pdf"
+ },
+ {
+  "id": "source:world:sei-tuition",
+  "kind": "fee_schedule",
+  "name": "SE Professional Training tuition and fees (United States trainings by SEI)",
+  "place": "place:world",
+  "publisher": "Somatic Experiencing International",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://traumahealing.org/tuition-and-support/"
  }
 ]

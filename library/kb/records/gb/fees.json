@@ -19,6 +19,154 @@
   "type": "fee"
  },
  {
+  "amount": 123.34,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "GBP",
+  "for": "credential:gb:art-therapist",
+  "id": "fee:gb:hcpc-registration-art-therapist",
+  "name": "HCPC registration (art therapist)",
+  "notes": "Paid for a two-year cycle (246.68); new UK graduates pay half for their first two years.",
+  "per": "year",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-registration-fee"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 123.34,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "GBP",
+  "for": "credential:gb:drama-therapist",
+  "id": "fee:gb:hcpc-registration-drama-therapist",
+  "name": "HCPC registration (drama therapist)",
+  "notes": "Paid for a two-year cycle (246.68); new UK graduates pay half for their first two years.",
+  "per": "year",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-registration-fee"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 123.34,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "GBP",
+  "for": "credential:gb:music-therapist",
+  "id": "fee:gb:hcpc-registration-music-therapist",
+  "name": "HCPC registration (music therapist)",
+  "notes": "Paid for a two-year cycle (246.68); new UK graduates pay half for their first two years.",
+  "per": "year",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-registration-fee"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 123.34,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "GBP",
+  "for": "credential:gb:occupational-therapist",
+  "id": "fee:gb:hcpc-registration-occupational-therapist",
+  "name": "HCPC registration (occupational therapist)",
+  "notes": "Paid for a two-year cycle (246.68); new UK graduates pay half for their first two years.",
+  "per": "year",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-registration-fee"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 86.34,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "GBP",
+  "for": "credential:gb:art-therapist",
+  "id": "fee:gb:hcpc-scrutiny-art-therapist",
+  "name": "HCPC application scrutiny fee (art therapist)",
+  "per": "once",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-registration-fee"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 86.34,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "GBP",
+  "for": "credential:gb:drama-therapist",
+  "id": "fee:gb:hcpc-scrutiny-drama-therapist",
+  "name": "HCPC application scrutiny fee (drama therapist)",
+  "per": "once",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-registration-fee"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 86.34,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "GBP",
+  "for": "credential:gb:music-therapist",
+  "id": "fee:gb:hcpc-scrutiny-music-therapist",
+  "name": "HCPC application scrutiny fee (music therapist)",
+  "per": "once",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-registration-fee"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 86.34,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "GBP",
+  "for": "credential:gb:occupational-therapist",
+  "id": "fee:gb:hcpc-scrutiny-occupational-therapist",
+  "name": "HCPC application scrutiny fee (occupational therapist)",
+  "per": "once",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-registration-fee"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
   "amount": 481,
   "audience": "everyone",
   "checked": "2026-12-07",
@@ -312,6 +460,44 @@
    }
   ],
   "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 2006,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "GBP",
+  "for": "credential:gb:solicitor",
+  "id": "fee:gb:sqe1",
+  "name": "SQE1 assessment (both parts)",
+  "notes": "For assessments from September 2026; VAT exempt.",
+  "per": "attempt",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:sra-sqe-cost"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 3086,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "GBP",
+  "for": "credential:gb:solicitor",
+  "id": "fee:gb:sqe2",
+  "name": "SQE2 assessment",
+  "notes": "For assessments from September 2026; VAT exempt.",
+  "per": "attempt",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:sra-sqe-cost"
+   }
+  ],
+  "stage": "exam",
   "type": "fee"
  },
  {
