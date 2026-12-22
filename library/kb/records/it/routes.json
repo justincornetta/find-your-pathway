@@ -53,6 +53,55 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-22",
+  "credential": "credential:it:lawyer",
+  "id": "route:it:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Italy)",
+  "place": "place:it",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:it:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:it:occupational-therapist",
+  "id": "route:it:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Italy)",
+  "place": "place:it",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:it:regprof-ot"
+   },
+   {
+    "source": "source:it:wfot-working-in"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:it:psichiatra",
   "fees": [
@@ -129,6 +178,30 @@
    {
     "order": 1,
     "requirement": "requirement:it:psychotherapy-school"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:it:registered-nurse",
+  "id": "route:it:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Italy)",
+  "place": "place:it",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:it:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
    }
   ],
   "type": "route"

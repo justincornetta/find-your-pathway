@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:ca-yt:law-society",
+  "kind": "regulator",
+  "name": "Law Society of Yukon",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-09",
   "id": "issuer:ca-yt:plra",
   "kind": "agency",

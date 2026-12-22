@@ -93,6 +93,31 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-22",
+  "credential": "credential:au:lawyer",
+  "id": "route:au:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Australia)",
+  "place": "place:au",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:au:lacc-admission"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:au:practical-legal-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:au:nurse-practitioner",
   "fees": [
@@ -117,6 +142,27 @@
    {
     "order": 2,
     "requirement": "requirement:world:pmhnp-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:au:occupational-therapist",
+  "id": "route:au:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Australia)",
+  "place": "place:au",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:au:otba-registration-standards"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:au:ot-approved-qualification"
    }
   ],
   "type": "route"
@@ -245,6 +291,33 @@
    {
     "order": 2,
     "requirement": "requirement:au:national-psychology-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:au:registered-nurse",
+  "fees": [
+   "fee:au:registered-nurse-annual"
+  ],
+  "id": "route:au:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Australia)",
+  "place": "place:au",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:au:nmba-approved-programs"
+   },
+   {
+    "source": "source:au:nmba-registration-factsheet"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:au:rn-program"
    }
   ],
   "type": "route"

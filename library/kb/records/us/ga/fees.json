@@ -38,6 +38,44 @@
   "type": "fee"
  },
  {
+  "amount": 646,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-ga:bar-admission",
+  "id": "fee:us-ga:bar-exam-high",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $400 / $550 + $96 (multistate exam components).",
+  "per": "attempt",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 496,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-ga:bar-admission",
+  "id": "fee:us-ga:bar-exam-low",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $400 / $550 + $96 (multistate exam components).",
+  "per": "attempt",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
   "amount": 150,
   "audience": "everyone",
   "checked": "2026-12-04",

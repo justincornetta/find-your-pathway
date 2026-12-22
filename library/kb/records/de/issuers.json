@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:de:bar",
+  "kind": "regulator",
+  "name": "Germany bar (bar association or law society)",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:de:bfarm",
   "kind": "agency",
@@ -87,6 +100,20 @@
   ],
   "type": "issuer",
   "url": "https://www.brd.nrw.de"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:de:state-health-profession-authorities",
+  "kind": "agency",
+  "name": "State authorities for health professions (permit to use the professional title)",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:pflbg"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.gesetze-im-internet.de/pflbg/"
  },
  {
   "checked": "2026-12-07",

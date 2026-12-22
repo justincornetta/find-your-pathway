@@ -37,6 +37,25 @@
   "type": "fee"
  },
  {
+  "amount": 500.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-hi:bar-admission",
+  "id": "fee:us-hi:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $500 (plus character and fitness fee).",
+  "per": "attempt",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
   "amount": 25,
   "audience": "everyone",
   "checked": "2026-12-04",

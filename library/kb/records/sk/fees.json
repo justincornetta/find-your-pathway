@@ -129,5 +129,23 @@
   ],
   "stage": "renewal",
   "type": "fee"
+ },
+ {
+  "amount": 13,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "EUR",
+  "for": "credential:sk:registered-nurse",
+  "id": "fee:sk:rn-registration",
+  "name": "Registration with SKSaPA",
+  "per": "once",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:sksapa-registration"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
  }
 ]

@@ -111,6 +111,28 @@
   "url": "https://www.medicos.cr/ecomcr/wp-content/uploads/2023/06/CONVOCATORIA-I.pdf"
  },
  {
+  "id": "source:cr:enfermeras-reglamento-incorporacion",
+  "kind": "regulation",
+  "name": "Reglamento de incorporación del Colegio de Enfermeras de Costa Rica (membership is required to practise)",
+  "place": "place:cr",
+  "publisher": "Sistema Costarricense de Información Jurídica",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://pgrweb.go.cr/scij/busqueda/normativa/normas/nrm_texto_completo.aspx?nValor1=1&nValor2=70996"
+ },
+ {
+  "id": "source:cr:enfermeras-requisitos",
+  "kind": "agency_page",
+  "name": "Requisitos de incorporación (₡65,000 for incorporation, licence and first dues)",
+  "place": "place:cr",
+  "publisher": "Colegio de Enfermeras de Costa Rica",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://enfermeria.cr/seccion-curricular/"
+ },
+ {
   "id": "source:cr:larepublica-plantas",
   "kind": "agency_page",
   "name": "La República: Wellness tourism and sacred plants in Costa Rica, the need for clear regulation",

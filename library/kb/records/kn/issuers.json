@@ -1,0 +1,28 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:kn:courts-admission",
+  "kind": "board",
+  "name": "Admission as attorney-at-law in St Kitts and Nevis (the courts and bar of St Kitts and Nevis)",
+  "place": "place:kn",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:kn:nursing-council",
+  "kind": "board",
+  "name": "General Nursing Council of St Kitts and Nevis",
+  "place": "place:kn",
+  "sources": [
+   {
+    "source": "source:kn:nurses-midwives-act"
+   }
+  ],
+  "type": "issuer"
+ }
+]

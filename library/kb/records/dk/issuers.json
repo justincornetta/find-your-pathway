@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:dk:bar",
+  "kind": "regulator",
+  "name": "Denmark bar (bar association or law society)",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:dk:stps",
   "kind": "agency",

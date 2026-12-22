@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:bz:courts-admission",
+  "kind": "board",
+  "name": "Admission as attorney-at-law in Belize (the courts and bar of Belize)",
+  "place": "place:bz",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:bz:mcb",
   "kind": "regulator",

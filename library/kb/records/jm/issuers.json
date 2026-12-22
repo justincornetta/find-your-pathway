@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:jm:courts-admission",
+  "kind": "board",
+  "name": "Admission as attorney-at-law in Jamaica (the courts and bar of Jamaica)",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:jm:cpsm",
   "kind": "regulator",

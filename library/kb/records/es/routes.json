@@ -57,6 +57,55 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-22",
+  "credential": "credential:es:lawyer",
+  "id": "route:es:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Spain)",
+  "place": "place:es",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:es:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:es:occupational-therapist",
+  "id": "route:es:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Spain)",
+  "place": "place:es",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:es:regprof-ot"
+   },
+   {
+    "source": "source:es:ley-24-2014"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:es:psicologo-general-sanitario",
   "fees": [
@@ -112,6 +161,30 @@
    {
     "order": 2,
     "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:es:registered-nurse",
+  "id": "route:es:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Spain)",
+  "place": "place:es",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:es:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
    }
   ],
   "type": "route"

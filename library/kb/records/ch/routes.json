@@ -1,5 +1,54 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:ch:lawyer",
+  "id": "route:ch:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Switzerland)",
+  "place": "place:ch",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ch:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ch:occupational-therapist",
+  "id": "route:ch:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Switzerland)",
+  "place": "place:ch",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:ch:regprof-ot"
+   },
+   {
+    "source": "source:ch:gesbg"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:ch:pharmacist",
   "fees": [
@@ -88,6 +137,30 @@
    {
     "order": 2,
     "requirement": "requirement:ch:psychotherapy-postgrad"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ch:registered-nurse",
+  "id": "route:ch:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Switzerland)",
+  "place": "place:ch",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ch:regprof-nurse"
+   },
+   {
+    "source": "source:ch:gesbg"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ch:nursing-education"
    }
   ],
   "type": "route"

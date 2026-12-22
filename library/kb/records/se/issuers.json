@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:se:bar",
+  "kind": "regulator",
+  "name": "Sweden bar (bar association or law society)",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:se:socialstyrelsen",
   "kind": "agency",

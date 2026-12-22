@@ -58,6 +58,19 @@
   "url": "https://crpo.ca"
  },
  {
+  "checked": "2026-12-22",
+  "id": "issuer:ca-on:law-society",
+  "kind": "regulator",
+  "name": "Law Society of Ontario",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-04",
   "id": "issuer:ca-on:ocp",
   "kind": "regulator",
@@ -84,5 +97,18 @@
   ],
   "type": "issuer",
   "url": "https://www.ocswssw.org"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:ca-on:ot-regulator",
+  "kind": "regulator",
+  "name": "College of Occupational Therapists of Ontario",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "type": "issuer"
  }
 ]

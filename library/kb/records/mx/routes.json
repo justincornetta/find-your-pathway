@@ -1,5 +1,55 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:mx:cedula-derecho",
+  "fees": [
+   "fee:mx:der-cedula",
+   "fee:mx:der-registro"
+  ],
+  "id": "route:mx:cedula-derecho",
+  "kind": "original",
+  "name": "Cédula profesional in law (Mexico)",
+  "place": "place:mx",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:mx:licenciatura-derecho"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:mx:cedula-enfermeria",
+  "fees": [
+   "fee:mx:enf-cedula",
+   "fee:mx:enf-registro"
+  ],
+  "id": "route:mx:cedula-enfermeria",
+  "kind": "original",
+  "name": "Cédula profesional in nursing (Mexico)",
+  "place": "place:mx",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:mx:licenciatura-enfermeria"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:mx:cedula-farmacia",
   "fees": [

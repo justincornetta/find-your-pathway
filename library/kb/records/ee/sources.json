@@ -56,6 +56,28 @@
   "url": "https://magic-mushrooms.eu/countries"
  },
  {
+  "id": "source:ee:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Estonia: Advokaat",
+  "place": "place:ee",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656731"
+ },
+ {
+  "id": "source:ee:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Estonia: Õde (nurse responsible for general care)",
+  "place": "place:ee",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655175"
+ },
+ {
   "id": "source:ee:rt-npals",
   "kind": "statute",
   "name": "Narcotic Drugs and Psychotropic Substances and Precursors Act, § 15-1 (in force from April 1, 2026)",

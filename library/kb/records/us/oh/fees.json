@@ -37,6 +37,25 @@
   "type": "fee"
  },
  {
+  "amount": 462.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-oh:bar-admission",
+  "id": "fee:us-oh:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $462.",
+  "per": "attempt",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
   "amount": 50,
   "audience": "everyone",
   "checked": "2026-12-04",

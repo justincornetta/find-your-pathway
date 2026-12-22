@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:us-mo:bar-admissions",
+  "kind": "board",
+  "name": "Missouri bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-04",
   "id": "issuer:us-mo:counselors-committee",
   "kind": "committee",

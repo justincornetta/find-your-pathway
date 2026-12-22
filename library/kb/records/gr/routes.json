@@ -1,5 +1,51 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:gr:lawyer",
+  "id": "route:gr:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Greece)",
+  "place": "place:gr",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:gr:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:gr:occupational-therapist",
+  "id": "route:gr:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Greece)",
+  "place": "place:gr",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:gr:regprof-ot"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:gr:psychologist",
   "fees": [
@@ -22,6 +68,30 @@
    {
     "order": 1,
     "requirement": "requirement:gr:psych-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:gr:registered-nurse",
+  "id": "route:gr:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Greece)",
+  "place": "place:gr",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:gr:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
    }
   ],
   "type": "route"

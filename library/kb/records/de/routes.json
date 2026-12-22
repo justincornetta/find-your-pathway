@@ -57,6 +57,52 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-22",
+  "credential": "credential:de:lawyer",
+  "id": "route:de:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Germany)",
+  "place": "place:de",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:de:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:de:occupational-therapist",
+  "id": "route:de:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Germany)",
+  "place": "place:de",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:de:regprof-ot"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:de:peer-support-worker",
   "fees": [
@@ -193,6 +239,30 @@
    {
     "order": 2,
     "requirement": "requirement:de:psychotherapy-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:de:registered-nurse",
+  "id": "route:de:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Germany)",
+  "place": "place:de",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:de:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
    }
   ],
   "type": "route"

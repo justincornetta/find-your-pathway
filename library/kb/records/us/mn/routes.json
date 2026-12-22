@@ -36,6 +36,48 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-22",
+  "credential": "credential:us-mn:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-mn:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-mn:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Minnesota)",
+  "place": "place:us-mn",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-04",
   "credential": "credential:us-mn:cps",
   "id": "route:us-mn:cps",

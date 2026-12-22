@@ -15,6 +15,19 @@
   "url": "https://www.ncsappb.org"
  },
  {
+  "checked": "2026-12-22",
+  "id": "issuer:us-nc:bar-admissions",
+  "kind": "board",
+  "name": "North Carolina bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-04",
   "id": "issuer:us-nc:lcmhc-board",
   "kind": "board",

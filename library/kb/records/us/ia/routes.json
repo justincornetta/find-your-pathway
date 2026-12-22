@@ -34,6 +34,48 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-22",
+  "credential": "credential:us-ia:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-ia:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-ia:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Iowa)",
+  "place": "place:us-ia",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-04",
   "credential": "credential:us-ia:cadc",
   "fees": [

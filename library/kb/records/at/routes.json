@@ -21,6 +21,79 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-22",
+  "credential": "credential:at:lawyer",
+  "id": "route:at:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Austria)",
+  "place": "place:at",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:at:regprof-lawyer"
+   },
+   {
+    "source": "source:at:ejustice-lawyer-training"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:at:rechtsanwalt-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:at:music-therapist",
+  "id": "route:at:music-therapist",
+  "kind": "original",
+  "name": "Music therapist (Austria)",
+  "place": "place:at",
+  "role": "role:world:music-therapist",
+  "sources": [
+   {
+    "source": "source:at:muthg"
+   },
+   {
+    "source": "source:at:regprof-music-therapist"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:music-therapy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:at:occupational-therapist",
+  "id": "route:at:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Austria)",
+  "place": "place:at",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:at:regprof-ot"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:at:physician",
   "fees": [
@@ -68,6 +141,30 @@
    {
     "order": 1,
     "requirement": "requirement:at:psychotherapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:at:registered-nurse",
+  "id": "route:at:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Austria)",
+  "place": "place:at",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:at:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
    }
   ],
   "type": "route"

@@ -1,5 +1,30 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-yt:lawyer",
+  "id": "route:ca-yt:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Yukon)",
+  "place": "place:ca-yt",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:bar-admission-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-09",
   "credential": "credential:ca-yt:np",
   "id": "route:ca-yt:np",
@@ -136,6 +161,31 @@
    {
     "order": 2,
     "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-yt:registered-nurse",
+  "id": "route:ca-yt:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Yukon)",
+  "place": "place:ca-yt",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ca:ccrnr-registered-nurses"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ca:rn-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:nclex-rn"
    }
   ],
   "type": "route"

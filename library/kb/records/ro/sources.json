@@ -43,5 +43,38 @@
   "tier": "primary",
   "type": "source",
   "url": "https://copsi.ro/index.php/taxe-profesionale"
+ },
+ {
+  "id": "source:ro:oamgmamr-authorisation",
+  "kind": "agency_page",
+  "name": "OAMGMAMR: authorisation to practise (membership certificate, approved yearly)",
+  "place": "place:ro",
+  "publisher": "Order of General Nurses, Midwives and Nurses of Romania (OAMGMAMR)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.oamr.ro/autorizarea-exercitarii-profesiei/"
+ },
+ {
+  "id": "source:ro:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Romania: Avocat",
+  "place": "place:ro",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/658374"
+ },
+ {
+  "id": "source:ro:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Romania: Asistent medical generalist (nurse responsible for general care)",
+  "place": "place:ro",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/654682"
  }
 ]

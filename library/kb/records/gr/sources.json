@@ -45,6 +45,39 @@
   "url": "https://eservices.pste.gov.gr/case/anangelia-enarxis-epangelmatos-psychologou/description/"
  },
  {
+  "id": "source:gr:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Greece: Dikigoros",
+  "place": "place:gr",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656245"
+ },
+ {
+  "id": "source:gr:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Greece: Νοσηλευτής / Νοσηλεύτρια (nurse responsible for general care)",
+  "place": "place:gr",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655415"
+ },
+ {
+  "id": "source:gr:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Greece: Εργοθεραπευτής (ergotherapeftís) (occupational therapist)",
+  "place": "place:gr",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656310"
+ },
+ {
   "id": "source:gr:seps",
   "kind": "agency_page",
   "name": "Association of Greek Psychologists: licence to practise as a psychologist",

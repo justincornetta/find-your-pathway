@@ -62,5 +62,52 @@
     "unit": "years"
    }
   ]
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:eu:general-care-nurse-training",
+  "kind": "degree",
+  "name": "Nurse training for general care that meets the EU minimum",
+  "place": "place:eu",
+  "sources": [
+   {
+    "locator": "Art. 31(3)",
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "summary": "At least three years and 4,600 hours of nursing training, at least a third of it theory and at least half clinical practice. Most countries now teach it as a bachelor's degree.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "At least three years and 4,600 hours, full-time.",
+    "sources": [
+     {
+      "locator": "Art. 31(3)",
+      "source": "source:eu:dir-2005-36"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:eu:lawyer-traineeship-admission",
+  "kind": "supervised_hours",
+  "name": "The national bar's traineeship and admission steps",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:regprof-lawyer-generic"
+   }
+  ],
+  "summary": "After the law degree, each country sets its own path to the bar: usually a period as a trainee lawyer, training courses and a bar exam, then entry on the bar's roll.",
+  "type": "requirement"
  }
 ]

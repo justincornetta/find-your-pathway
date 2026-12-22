@@ -99,6 +99,28 @@
   "url": "https://www.registerplein.nl/registers/ervaringsdeskundigen/tarieven/"
  },
  {
+  "id": "source:nl:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Netherlands: Advocaat",
+  "place": "place:nl",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656142"
+ },
+ {
+  "id": "source:nl:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Netherlands: Verpleegkundige (nurse responsible for general care)",
+  "place": "place:nl",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655586"
+ },
+ {
   "id": "source:nl:rgs-fees",
   "kind": "fee_schedule",
   "name": "KNMG: RGS fees for specialist registration (2026 and 2027)",

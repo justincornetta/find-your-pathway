@@ -31,5 +31,16 @@
   "tier": "primary",
   "type": "source",
   "url": "http://legislacion.asamblea.gob.ni/Normaweb.nsf/3133c0d121ea3897062568a1005e0f89/c666a96aa982330c0625736100623636?OpenDocument="
+ },
+ {
+  "id": "source:ni:reglamento-ley-general-salud",
+  "kind": "regulation",
+  "name": "Reglamento de la Ley General de Salud, arts. 165-168: national register of health professionals",
+  "place": "place:ni",
+  "publisher": "Asamblea Nacional de Nicaragua",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "http://legislacion.asamblea.gob.ni/normaweb.nsf/d0c69e2c91d9955906256a400077164a/0f963cae75ebd5dc0625715a005c0dc9?OpenDocument="
  }
 ]

@@ -29,6 +29,19 @@
   "url": "https://cpsnl.ca"
  },
  {
+  "checked": "2026-12-22",
+  "id": "issuer:ca-nl:law-society",
+  "kind": "regulator",
+  "name": "Law Society of Newfoundland and Labrador",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-09",
   "id": "issuer:ca-nl:nlcn",
   "kind": "regulator",
@@ -73,5 +86,18 @@
   ],
   "type": "issuer",
   "url": "https://www.nlpsychboard.ca"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:ca-nl:ot-regulator",
+  "kind": "regulator",
+  "name": "Newfoundland and Labrador Occupational Therapy Board",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "type": "issuer"
  }
 ]

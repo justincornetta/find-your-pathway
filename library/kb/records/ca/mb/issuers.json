@@ -43,6 +43,19 @@
   "url": "https://www.crnm.mb.ca"
  },
  {
+  "checked": "2026-12-22",
+  "id": "issuer:ca-mb:law-society",
+  "kind": "regulator",
+  "name": "Law Society of Manitoba",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-04",
   "id": "issuer:ca-mb:mcsw",
   "kind": "regulator",
@@ -55,6 +68,19 @@
   ],
   "type": "issuer",
   "url": "https://mcsw.ca"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:ca-mb:ot-regulator",
+  "kind": "regulator",
+  "name": "College of Occupational Therapists of Manitoba",
+  "place": "place:ca-mb",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "type": "issuer"
  },
  {
   "checked": "2026-12-04",

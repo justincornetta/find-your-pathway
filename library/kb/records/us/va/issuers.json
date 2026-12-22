@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:us-va:bar-admissions",
+  "kind": "board",
+  "name": "Virginia bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-04",
   "id": "issuer:us-va:counseling-board",
   "kind": "board",

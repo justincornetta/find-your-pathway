@@ -62,4 +62,4 @@ Route: Licensed Professional Counselor (LPC) (original) [13][14][15] (secondary 
 24. [PracticeTestGeeks: NCE registration timeline 2026 (fee)](https://lpc.ky.gov/Documents/NCE%20Registration%20Form.pdf)
 25. [NCES Digest of Education Statistics 2022, table 330.50: average graduate tuition and required fees, by control of institution, through 2021-22](https://nces.ed.gov/programs/digest/d22/tables/dt22_330.50.asp)
 
-Data last checked 2026-12-18. Not legal or licensing advice.
+Data last checked 2026-12-22. Not legal or licensing advice.

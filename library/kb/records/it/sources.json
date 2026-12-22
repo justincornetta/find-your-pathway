@@ -163,5 +163,49 @@
   "tier": "primary",
   "type": "source",
   "url": "https://ordinepsicologilazio.it/quota"
+ },
+ {
+  "id": "source:it:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Italy: Avvocato",
+  "place": "place:it",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656766"
+ },
+ {
+  "id": "source:it:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Italy: Infermiere (nurse responsible for general care)",
+  "place": "place:it",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655181"
+ },
+ {
+  "id": "source:it:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Italy: Terapista occupazionale (occupational therapist)",
+  "place": "place:it",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656780"
+ },
+ {
+  "id": "source:it:wfot-working-in",
+  "kind": "agency_page",
+  "name": "Working in Italy: registration requirements for occupational therapists",
+  "place": "place:it",
+  "publisher": "World Federation of Occupational Therapists",
+  "retrieved": "2026-12-22",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://wfot.org/member-organisations/italy-associazione-italiana-dei-terapisti-occupazionali"
  }
 ]

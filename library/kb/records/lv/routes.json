@@ -1,5 +1,30 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:lv:lawyer",
+  "id": "route:lv:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Latvia)",
+  "place": "place:lv",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:lv:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:lv:nurse",
   "fees": [
@@ -22,6 +47,27 @@
    {
     "order": 1,
     "requirement": "requirement:world:nursing-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:lv:occupational-therapist",
+  "id": "route:lv:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Latvia)",
+  "place": "place:lv",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:lv:regprof-ot"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
    }
   ],
   "type": "route"
@@ -86,6 +132,30 @@
    {
     "order": 2,
     "requirement": "requirement:lv:psych-cert-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:lv:registered-nurse",
+  "id": "route:lv:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Latvia)",
+  "place": "place:lv",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:lv:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
    }
   ],
   "type": "route"

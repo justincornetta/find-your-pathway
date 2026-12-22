@@ -1,0 +1,15 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:ni:minsa",
+  "kind": "ministry",
+  "name": "Ministry of Health, Health Professionals Regulation Directorate",
+  "place": "place:ni",
+  "sources": [
+   {
+    "source": "source:ni:reglamento-ley-general-salud"
+   }
+  ],
+  "type": "issuer"
+ }
+]

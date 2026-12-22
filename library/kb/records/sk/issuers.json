@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:sk:bar",
+  "kind": "regulator",
+  "name": "Slovakia bar (bar association or law society)",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:sk:skp",
   "kind": "regulator",
@@ -12,6 +25,20 @@
   ],
   "type": "issuer",
   "url": "https://www.komorapsychologov.sk"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:sk:sksapa",
+  "kind": "regulator",
+  "name": "Slovak Chamber of Nurses and Midwives (SKSaPA)",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:sksapa-registration"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.sksapa.sk"
  },
  {
   "checked": "2026-12-07",

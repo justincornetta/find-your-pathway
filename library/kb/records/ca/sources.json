@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:ca:acotro-regulators",
+  "kind": "agency_page",
+  "name": "Provincial regulators; the national certification exam (NOTCE) applies outside Quebec; the territories do not regulate",
+  "place": "place:ca",
+  "publisher": "Association of Canadian Occupational Therapy Regulatory Organizations",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://acotro-acore.org/links/"
+ },
+ {
   "id": "source:ca:bc-decrim",
   "kind": "agency_page",
   "name": "BCCDC: Decriminalization in B.C. (ended January 31, 2026)",
@@ -66,6 +77,17 @@
   "url": "https://www.ccpa-accp.ca/membership/fees-renewals/"
  },
  {
+  "id": "source:ca:ccrnr-registered-nurses",
+  "kind": "agency_page",
+  "name": "Registered nurses: licensing by each provincial or territorial regulator, NCLEX-RN everywhere except Quebec",
+  "place": "place:ca",
+  "publisher": "Canadian Council of Registered Nurse Regulators",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ccrnr.ca/registered-nurses"
+ },
+ {
   "id": "source:ca:cdsa",
   "kind": "statute",
   "name": "Controlled Drugs and Substances Act, S.C. 1996, c. 19 (s. 4 possession; Schedules I and III)",
@@ -120,6 +142,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/announcements/expectations-risk-management-measures-clinical-trials-psychedelic-assisted-psychotherapy.html"
+ },
+ {
+  "id": "source:ca:flsc-bar-admissions",
+  "kind": "agency_page",
+  "name": "Bar admissions: law societies in every province and territory except Quebec; bar admission programs such as PREP",
+  "place": "place:ca",
+  "publisher": "Federation of Law Societies of Canada (National Committee on Accreditation)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nca.legal/process/bar-admissions/"
  },
  {
   "id": "source:ca:mcc-fees",

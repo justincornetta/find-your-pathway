@@ -141,5 +141,38 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://psycheinsights.com/europe/psychedelic-approval-status-ema"
+ },
+ {
+  "id": "source:eu:regprof-arts-therapist-generic",
+  "kind": "dataset",
+  "name": "Arts therapist in the health service: regulated only in Austria (music therapy) and the United Kingdom (archived data)",
+  "place": "place:eu",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/generic/profession/1660"
+ },
+ {
+  "id": "source:eu:regprof-lawyer-generic",
+  "kind": "dataset",
+  "name": "Lawyer / barrister / solicitor: countries where the profession is regulated",
+  "place": "place:eu",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/generic/profession/2010"
+ },
+ {
+  "id": "source:eu:regprof-ot-generic",
+  "kind": "dataset",
+  "name": "Occupational therapist: countries where the profession is regulated",
+  "place": "place:eu",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/generic/profession/1300"
  }
 ]

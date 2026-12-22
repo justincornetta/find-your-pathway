@@ -1,5 +1,33 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "requirement:pa:enfermeria-internado",
+  "kind": "position",
+  "name": "Two-year nursing internship (internado) in a health facility",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:idoneidad-enfermera"
+   }
+  ],
+  "summary": "Evaluations from the two years of internship are part of the application.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 2,
+    "note": "Two years.",
+    "sources": [
+     {
+      "source": "source:pa:idoneidad-enfermera"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
   "checked": "2026-12-07",
   "id": "requirement:pa:farm-exam",
   "kind": "exam",
@@ -11,6 +39,23 @@
    }
   ],
   "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:pa:licenciatura-enfermeria",
+  "kind": "degree",
+  "name": "University nursing degree recognised by the Universidad de Panamá",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:idoneidad-enfermera"
+   }
+  ],
+  "summary": "A university nursing degree, with the title recognised by the Universidad de Panamá.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
   "type": "requirement"
  },
  {

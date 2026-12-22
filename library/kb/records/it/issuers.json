@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:it:bar",
+  "kind": "regulator",
+  "name": "Italy bar (bar association or law society)",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:it:omceo",
   "kind": "regulator",
@@ -68,5 +81,18 @@
   ],
   "type": "issuer",
   "url": "https://ordinepsicologilazio.it"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:it:tsrm-pstrp",
+  "kind": "regulator",
+  "name": "Federation of Orders of Health Technical, Rehabilitation and Prevention Professions",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:wfot-working-in"
+   }
+  ],
+  "type": "issuer"
  }
 ]

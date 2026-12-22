@@ -33,6 +33,17 @@
   "url": "https://psychedelicretreats.com.au/guides/is-psilocybin-legal-in-australia-state-by-state/"
  },
  {
+  "id": "source:au:lacc-admission",
+  "kind": "agency_page",
+  "name": "Admission to the legal profession: accredited law course and practical legal training; applications go to each state or territory admitting authority",
+  "place": "place:au",
+  "publisher": "Legal Services Council (Law Admissions Consultative Committee)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://legalservicescouncil.org.au/about-us/law-admissions-consultative-committee.html"
+ },
+ {
   "id": "source:au:mba-fees",
   "kind": "fee_schedule",
   "name": "Medical Board of Australia: schedule of fees effective August 1, 2026",
@@ -99,6 +110,17 @@
   "url": "https://handbook.monash.edu/2027/units/PSD2002"
  },
  {
+  "id": "source:au:nmba-approved-programs",
+  "kind": "agency_page",
+  "name": "Approved programs of study for general registration as a registered nurse",
+  "place": "place:au",
+  "publisher": "Nursing and Midwifery Board of Australia",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nursingmidwiferyboard.gov.au/accreditation/approved-programs-of-study"
+ },
+ {
   "id": "source:au:nmba-fees",
   "kind": "fee_schedule",
   "name": "Nursing and Midwifery Board of Australia: schedule of fees effective October 9, 2026",
@@ -108,6 +130,28 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.nursingmidwiferyboard.gov.au/registration-and-endorsement/fees.aspx"
+ },
+ {
+  "id": "source:au:nmba-registration-factsheet",
+  "kind": "agency_page",
+  "name": "Fact sheet: registration as a nurse or a midwife",
+  "place": "place:au",
+  "publisher": "Nursing and Midwifery Board of Australia",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nursingmidwiferyboard.gov.au/codes-guidelines-statements/faq/registration-nurse-or-midwife.aspx"
+ },
+ {
+  "id": "source:au:otba-registration-standards",
+  "kind": "agency_page",
+  "name": "Registration standards",
+  "place": "place:au",
+  "publisher": "Occupational Therapy Board of Australia",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.occupationaltherapyboard.gov.au/registration-standards.aspx"
  },
  {
   "id": "source:au:pacfa-application",

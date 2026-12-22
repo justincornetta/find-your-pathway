@@ -1,5 +1,30 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:fi:lawyer",
+  "id": "route:fi:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Finland)",
+  "place": "place:fi",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:fi:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:fi:nurse",
   "fees": [
@@ -19,6 +44,27 @@
    {
     "order": 1,
     "requirement": "requirement:world:nursing-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:fi:occupational-therapist",
+  "id": "route:fi:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Finland)",
+  "place": "place:fi",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:fi:regprof-ot"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
    }
   ],
   "type": "route"
@@ -131,6 +177,30 @@
    {
     "order": 1,
     "requirement": "requirement:fi:psychotherapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:fi:nurse",
+  "id": "route:fi:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Finland)",
+  "place": "place:fi",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:fi:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
    }
   ],
   "type": "route"

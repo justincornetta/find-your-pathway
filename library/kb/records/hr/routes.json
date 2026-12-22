@@ -1,5 +1,58 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:hr:lawyer",
+  "id": "route:hr:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Croatia)",
+  "place": "place:hr",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:hr:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:hr:occupational-therapist",
+  "id": "route:hr:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Croatia)",
+  "place": "place:hr",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:hr:regprof-ot"
+   },
+   {
+    "source": "source:hr:wfot-working-in"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:hr:ot-internship-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:hr:physician",
   "fees": [
@@ -53,6 +106,33 @@
    {
     "order": 1,
     "requirement": "requirement:hr:psych-masters"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:hr:registered-nurse",
+  "id": "route:hr:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Croatia)",
+  "place": "place:hr",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:hr:regprof-nurse"
+   },
+   {
+    "source": "source:hr:hkms-licence"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
    }
   ],
   "type": "route"

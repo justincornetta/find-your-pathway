@@ -285,6 +285,24 @@
  {
   "amount": 201,
   "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "AUD",
+  "for": "credential:au:registered-nurse",
+  "id": "fee:au:registered-nurse-annual",
+  "name": "Annual registration fee, registered nurse",
+  "per": "year",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:nmba-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 201,
+  "audience": "everyone",
   "checked": "2026-12-07",
   "currency": "AUD",
   "for": "credential:au:nurse-practitioner",

@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:hu:bar",
+  "kind": "regulator",
+  "name": "Hungary bar (bar association or law society)",
+  "place": "place:hu",
+  "sources": [
+   {
+    "source": "source:hu:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:hu:mok",
   "kind": "regulator",
@@ -12,5 +25,19 @@
   ],
   "type": "issuer",
   "url": "https://mok.hu"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:hu:okfo",
+  "kind": "agency",
+  "name": "National Directorate General for Hospitals, operational register of health workers",
+  "place": "place:hu",
+  "sources": [
+   {
+    "source": "source:hu:okfo-operational-register"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://enk.okfo.gov.hu"
  }
 ]

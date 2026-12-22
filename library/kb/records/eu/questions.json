@@ -1,6 +1,26 @@
 [
  {
   "about": [
+   "role:world:art-therapist",
+   "role:world:drama-therapist",
+   "role:world:music-therapist"
+  ],
+  "answer": "Only Austria regulates music therapists. No other member state lists arts therapy as a regulated profession, so in most of Europe practice depends on professional association membership and the employer.",
+  "answered": "2026-12-22",
+  "checked": "2026-12-22",
+  "id": "question:eu:arts-therapy-regulation",
+  "name": "Are art, drama and music therapists regulated in the European Union?",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:regprof-arts-therapist-generic"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ },
+ {
+  "about": [
    "rule:eu:medicines-authorisation"
   ],
   "checked": "2026-12-07",

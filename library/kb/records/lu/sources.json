@@ -43,5 +43,38 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:lu:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Luxembourg: Avocat",
+  "place": "place:lu",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656223"
+ },
+ {
+  "id": "source:lu:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Luxembourg: Infirmier (nurse responsible for general care)",
+  "place": "place:lu",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655585"
+ },
+ {
+  "id": "source:lu:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Luxembourg: Ergothérapeute (occupational therapist)",
+  "place": "place:lu",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656226"
  }
 ]

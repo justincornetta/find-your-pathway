@@ -1,5 +1,30 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-nu:lawyer",
+  "id": "route:ca-nu:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Nunavut)",
+  "place": "place:ca-nu",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:bar-admission-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-09",
   "credential": "credential:ca-nu:np",
   "id": "route:ca-nu:np",
@@ -81,6 +106,31 @@
    {
     "order": 2,
     "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-nu:registered-nurse",
+  "id": "route:ca-nu:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Nunavut)",
+  "place": "place:ca-nu",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ca:ccrnr-registered-nurses"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ca:rn-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:nclex-rn"
    }
   ],
   "type": "route"

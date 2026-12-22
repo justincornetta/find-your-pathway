@@ -42,6 +42,43 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-22",
+  "credential": "credential:us-pr:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-pr:bar-exam"
+  ],
+  "id": "route:us-pr:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Puerto Rico)",
+  "place": "place:us-pr",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:bar-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-04",
   "credential": "credential:us-pr:cac-i",
   "fees": [

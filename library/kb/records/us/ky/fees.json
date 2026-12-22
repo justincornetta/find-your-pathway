@@ -54,6 +54,44 @@
   "type": "fee"
  },
  {
+  "amount": 1375.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-ky:bar-admission",
+  "id": "fee:us-ky:bar-exam-high",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $875 / $1,125 / $1,375.",
+  "per": "attempt",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 875.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-ky:bar-admission",
+  "id": "fee:us-ky:bar-exam-low",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $875 / $1,125 / $1,375.",
+  "per": "attempt",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
   "amount": 200,
   "audience": "everyone",
   "checked": "2026-12-04",

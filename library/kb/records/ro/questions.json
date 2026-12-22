@@ -69,6 +69,23 @@
  },
  {
   "about": [
+   "role:world:occupational-therapist"
+  ],
+  "checked": "2026-12-22",
+  "id": "question:ro:ot-regulation",
+  "name": "How is occupational therapy regulated in Romania?",
+  "notes": "Romania does not list occupational therapy as a regulated profession in the EU database.",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:eu:regprof-ot-generic"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
    "issuer:ro:copsi"
   ],
   "checked": "2026-12-07",

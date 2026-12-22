@@ -1,5 +1,58 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:si:lawyer",
+  "id": "route:si:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Slovenia)",
+  "place": "place:si",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:si:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:si:occupational-therapist",
+  "id": "route:si:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Slovenia)",
+  "place": "place:si",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:si:regprof-ot"
+   },
+   {
+    "source": "source:si:wfot-working-in"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:si:ot-internship-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:si:physician",
   "fees": [
@@ -26,6 +79,33 @@
    {
     "order": 2,
     "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:si:registered-nurse",
+  "id": "route:si:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Slovenia)",
+  "place": "place:si",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:si:regprof-nurse"
+   },
+   {
+    "source": "source:si:zbornica-register"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
    }
   ],
   "type": "route"

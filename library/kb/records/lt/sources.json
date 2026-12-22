@@ -56,6 +56,50 @@
   "url": "https://e-seimas.lrs.lt/rs/legalact/TAP/fcd89860cb6811e782d4fd2c44cc67af/"
  },
  {
+  "id": "source:lt:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Lithuania: Advokatas",
+  "place": "place:lt",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/657590"
+ },
+ {
+  "id": "source:lt:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Lithuania: Bendrosios praktikos slaugytojas (nurse responsible for general care)",
+  "place": "place:lt",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655184"
+ },
+ {
+  "id": "source:lt:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Lithuania: Ergoterapeutas (occupational therapist)",
+  "place": "place:lt",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656807"
+ },
+ {
+  "id": "source:lt:vaspvt-nurse-licensing",
+  "kind": "agency_page",
+  "name": "VASPVT: licensing of nurses",
+  "place": "place:lt",
+  "publisher": "State Accreditation Service for Health Care Activities (VASPVT)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://vaspvt.lrv.lt/lt/veiklos-sritys/specialistu-licencijavimas-ir-spaudu-numeriai/slaugytoju-licencijavimas/"
+ },
+ {
   "id": "source:lt:vu-griskova",
   "kind": "agency_page",
   "name": "Vilnius University Life Sciences Center: Dr Inga Griškova-Bulanova (pharmaco-EEG; psilocybin versus ketamine trial)",
@@ -65,5 +109,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.gmc.vu.lt/en/research/researcher-profiles/dr-inga-griskova-bulanova"
+ },
+ {
+  "id": "source:lt:wfot-working-in",
+  "kind": "agency_page",
+  "name": "Working in Lithuania: registration requirements for occupational therapists",
+  "place": "place:lt",
+  "publisher": "World Federation of Occupational Therapists",
+  "retrieved": "2026-12-22",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://wfot.org/member-organisations/lithuania-lithuanian-association-of-occupational-therapists"
  }
 ]

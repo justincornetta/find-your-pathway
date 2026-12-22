@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:bs:courts-admission",
+  "kind": "board",
+  "name": "Admission as attorney-at-law in The Bahamas (the courts and bar of The Bahamas)",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:bs:hpc",
   "kind": "regulator",
@@ -26,5 +39,18 @@
   ],
   "type": "issuer",
   "url": "http://bahamasmedicalcouncil.net"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:bs:nursing-council",
+  "kind": "board",
+  "name": "General Nursing Council of The Bahamas",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:world:cxc-renr-guide"
+   }
+  ],
+  "type": "issuer"
  }
 ]

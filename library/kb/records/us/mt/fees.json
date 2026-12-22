@@ -58,6 +58,25 @@
   "type": "fee"
  },
  {
+  "amount": 620.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-mt:bar-admission",
+  "id": "fee:us-mt:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $620 (plus character and fitness fee).",
+  "per": "attempt",
+  "place": "place:us-mt",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
   "amount": 125,
   "audience": "everyone",
   "checked": "2026-12-18",

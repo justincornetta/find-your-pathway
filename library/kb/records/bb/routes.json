@@ -1,5 +1,33 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:bb:attorney-at-law",
+  "id": "route:bb:attorney-at-law",
+  "kind": "original",
+  "name": "Attorney-at-law (Barbados)",
+  "place": "place:bb",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   },
+   {
+    "source": "source:jm:nmls-two-year"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:legal-education-certificate"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:bb:clinical-psychologist",
   "fees": [
@@ -88,6 +116,34 @@
    {
     "order": 1,
     "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:bb:registered-nurse",
+  "id": "route:bb:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Barbados)",
+  "place": "place:bb",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:world:cxc-renr-guide"
+   },
+   {
+    "source": "source:world:cxc-renr-blueprint"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:caribbean-basic-nursing-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:renr"
    }
   ],
   "type": "route"

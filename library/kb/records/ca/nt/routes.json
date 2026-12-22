@@ -1,5 +1,30 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-nt:lawyer",
+  "id": "route:ca-nt:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Northwest Territories)",
+  "place": "place:ca-nt",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:bar-admission-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-09",
   "credential": "credential:ca-nt:np",
   "id": "route:ca-nt:np",
@@ -115,6 +140,31 @@
    {
     "order": 2,
     "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-nt:registered-nurse",
+  "id": "route:ca-nt:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Northwest Territories)",
+  "place": "place:ca-nt",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ca:ccrnr-registered-nurses"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ca:rn-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:nclex-rn"
    }
   ],
   "type": "route"

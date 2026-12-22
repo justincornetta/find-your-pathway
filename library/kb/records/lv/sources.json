@@ -56,6 +56,39 @@
   "url": "https://magic-mushrooms.eu/countries"
  },
  {
+  "id": "source:lv:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Latvia: Advokāts",
+  "place": "place:lv",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/658919"
+ },
+ {
+  "id": "source:lv:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Latvia: Māsa (vispārējās aprūpes māsa) (nurse responsible for general care)",
+  "place": "place:lv",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655183"
+ },
+ {
+  "id": "source:lv:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Latvia: Ergoterapeits (occupational therapist)",
+  "place": "place:lv",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/658766"
+ },
+ {
   "id": "source:lv:vi-reg",
   "kind": "agency_page",
   "name": "Health Inspectorate: registration of medical practitioners (free; automatic for Latvian graduates)",

@@ -1,5 +1,24 @@
 [
  {
+  "amount": 450.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-sd:bar-admission",
+  "id": "fee:us-sd:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $450.",
+  "per": "attempt",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
   "amount": 100,
   "audience": "everyone",
   "checked": "2026-12-04",

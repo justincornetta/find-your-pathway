@@ -1,5 +1,30 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:bg:lawyer",
+  "id": "route:bg:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Bulgaria)",
+  "place": "place:bg",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:bg:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:bg:physician",
   "fees": [
@@ -23,6 +48,33 @@
    {
     "order": 2,
     "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:bg:registered-nurse",
+  "id": "route:bg:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Bulgaria)",
+  "place": "place:bg",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:bg:regprof-nurse"
+   },
+   {
+    "source": "source:bg:bapzg-membership"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
    }
   ],
   "type": "route"

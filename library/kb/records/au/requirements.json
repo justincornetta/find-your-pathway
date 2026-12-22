@@ -48,6 +48,37 @@
   "type": "requirement"
  },
  {
+  "checked": "2026-12-22",
+  "id": "requirement:au:ot-approved-qualification",
+  "kind": "degree",
+  "name": "Approved occupational therapy qualification",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:otba-registration-standards"
+   }
+  ],
+  "summary": "A qualification approved by the Occupational Therapy Board of Australia.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:au:qld-qualifications"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
   "checked": "2026-12-07",
   "id": "requirement:au:pacfa-hours",
   "kind": "supervised_hours",
@@ -102,6 +133,51 @@
   ],
   "summary": "Under a Board-approved preceptor while holding provisional registration; at most 180 hours count in any four weeks.",
   "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:au:practical-legal-training",
+  "kind": "training_program",
+  "name": "Practical legal training (PLT)",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:lacc-admission"
+   }
+  ],
+  "summary": "A practical legal training course and workplace experience that meet the national standards.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:au:rn-program",
+  "kind": "degree",
+  "name": "Board-approved registered nurse program of study",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:nmba-approved-programs"
+   }
+  ],
+  "summary": "A program approved by the Nursing and Midwifery Board for general registration as a registered nurse.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:au:qld-qualifications"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "checked": "2026-12-07",

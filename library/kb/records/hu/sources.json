@@ -34,6 +34,17 @@
   "url": "https://mok.hu/tagsagi-jelentkezes-informaciok-a-mokreg-programhoz"
  },
  {
+  "id": "source:hu:okfo-operational-register",
+  "kind": "agency_page",
+  "name": "OKFŐ: entry in the operational register for health professionals (4,000 Ft fee, chamber membership)",
+  "place": "place:hu",
+  "publisher": "National Directorate General for Hospitals, operational register of health workers",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://enk.okfo.gov.hu/tevekenysegek/Mukodesi-Nyilvantartas---egeszsegugyi-szakdolgozok/felvetel-a-mukodesi-nyilvantartasba"
+ },
+ {
   "id": "source:hu:orvosok-lapja",
   "kind": "agency_page",
   "name": "Orvosok Lapja: what the chamber means for clinical psychologists (Oct 15, 2026)",
@@ -43,5 +54,38 @@
   "tier": "primary",
   "type": "source",
   "url": "https://orvosoklapja.mok.hu/2026/10/15/mit-jelent-szamunkra-a-kamara/"
+ },
+ {
+  "id": "source:hu:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Hungary: Ügyvéd",
+  "place": "place:hu",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/659899"
+ },
+ {
+  "id": "source:hu:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Hungary: Ápoló (nurse responsible for general care)",
+  "place": "place:hu",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655182"
+ },
+ {
+  "id": "source:hu:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Hungary: Ergoterapeuta (occupational therapist)",
+  "place": "place:hu",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/659112"
  }
 ]

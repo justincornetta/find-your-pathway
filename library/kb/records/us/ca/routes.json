@@ -33,6 +33,48 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-22",
+  "credential": "credential:us-ca:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-ca:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-ca:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (California)",
+  "place": "place:us-ca",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:bar-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-04",
   "credential": "credential:us-ca:lcsw",
   "fees": [

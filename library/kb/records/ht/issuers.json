@@ -1,0 +1,16 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:ht:mspp",
+  "kind": "ministry",
+  "name": "Ministry of Public Health and Population, training and health sciences directorate",
+  "place": "place:ht",
+  "sources": [
+   {
+    "source": "source:ht:mspp-dfpss-manual"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mspp.gouv.ht"
+ }
+]

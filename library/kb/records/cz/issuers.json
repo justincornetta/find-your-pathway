@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:cz:bar",
+  "kind": "regulator",
+  "name": "Czechia bar (bar association or law society)",
+  "place": "place:cz",
+  "sources": [
+   {
+    "source": "source:cz:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:cz:clk",
   "kind": "regulator",

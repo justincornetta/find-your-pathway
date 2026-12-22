@@ -1,5 +1,23 @@
 [
  {
+  "amount": 65000,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "CRC",
+  "for": "credential:cr:enfermera",
+  "id": "fee:cr:enfermera-incorporacion",
+  "name": "Incorporation, licence and first dues",
+  "per": "once",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:enfermeras-requisitos"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
   "amount": 16331,
   "audience": "everyone",
   "checked": "2026-12-07",

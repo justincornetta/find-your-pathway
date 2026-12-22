@@ -15,6 +15,19 @@
   "url": "https://www.ars.sante.fr"
  },
  {
+  "checked": "2026-12-22",
+  "id": "issuer:fr:bar",
+  "kind": "regulator",
+  "name": "France bar (bar association or law society)",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:fr:cnom",
   "kind": "regulator",

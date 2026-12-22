@@ -1,5 +1,30 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:ro:lawyer",
+  "id": "route:ro:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Romania)",
+  "place": "place:ro",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ro:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:ro:physician",
   "fees": [
@@ -49,6 +74,33 @@
    {
     "order": 1,
     "requirement": "requirement:ro:psych-masters"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ro:registered-nurse",
+  "id": "route:ro:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Romania)",
+  "place": "place:ro",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ro:regprof-nurse"
+   },
+   {
+    "source": "source:ro:oamgmamr-authorisation"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
    }
   ],
   "type": "route"

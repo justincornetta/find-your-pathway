@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:lt:bar",
+  "kind": "regulator",
+  "name": "Lithuania bar (bar association or law society)",
+  "place": "place:lt",
+  "sources": [
+   {
+    "source": "source:lt:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:lt:lps",
   "kind": "certifying_body",
@@ -12,5 +25,19 @@
   ],
   "type": "issuer",
   "url": "https://www.lps.lt"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:lt:vaspvt",
+  "kind": "agency",
+  "name": "State Accreditation Service for Health Care Activities (VASPVT)",
+  "place": "place:lt",
+  "sources": [
+   {
+    "source": "source:lt:vaspvt-nurse-licensing"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://vaspvt.lrv.lt"
  }
 ]

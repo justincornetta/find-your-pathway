@@ -77,6 +77,39 @@
   "url": "https://psyaccess.health/guides/access-belgium/"
  },
  {
+  "id": "source:be:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Belgium: Avocat / Advocaat / Rechtsanwalt",
+  "place": "place:be",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656423"
+ },
+ {
+  "id": "source:be:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Belgium: Infirmier responsable de soins généraux / Verpleegkundige verantwoordelijk voor algemene zorg (nurse responsible for general care)",
+  "place": "place:be",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/654686"
+ },
+ {
+  "id": "source:be:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Belgium: Ergothérapeute / Ergotherapeut (occupational therapist)",
+  "place": "place:be",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/658527"
+ },
+ {
   "id": "source:be:spf-psychologist",
   "kind": "agency_page",
   "name": "FPS Public Health: clinical psychologist (recognition and visa)",

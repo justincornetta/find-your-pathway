@@ -26,5 +26,33 @@
   ],
   "summary": "",
   "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:at:rechtsanwalt-training",
+  "kind": "supervised_hours",
+  "name": "Five years of practical legal training and the bar exam",
+  "place": "place:at",
+  "sources": [
+   {
+    "source": "source:at:ejustice-lawyer-training"
+   }
+  ],
+  "summary": "Seven months at a court, at least three years as a trainee lawyer (Rechtsanwaltsanwärter) with an Austrian lawyer, 42 half-days of training events, and the bar exam before a higher regional court.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 5,
+    "low": 5,
+    "note": "Five years in total.",
+    "sources": [
+     {
+      "source": "source:at:ejustice-lawyer-training"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  }
 ]

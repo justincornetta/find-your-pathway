@@ -54,6 +54,44 @@
   "type": "fee"
  },
  {
+  "amount": 975.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-la:bar-admission",
+  "id": "fee:us-la:bar-exam-high",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $850 / $975.",
+  "per": "attempt",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 850.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-la:bar-admission",
+  "id": "fee:us-la:bar-exam-low",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $850 / $975.",
+  "per": "attempt",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
   "amount": 236,
   "audience": "everyone",
   "checked": "2026-12-04",

@@ -1,0 +1,28 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:dm:courts-admission",
+  "kind": "board",
+  "name": "Admission as attorney-at-law in Dominica (the courts and bar of Dominica)",
+  "place": "place:dm",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:dm:nursing-council",
+  "kind": "board",
+  "name": "General Nursing Council of Dominica",
+  "place": "place:dm",
+  "sources": [
+   {
+    "source": "source:world:cxc-renr-guide"
+   }
+  ],
+  "type": "issuer"
+ }
+]

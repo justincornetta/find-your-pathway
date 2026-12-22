@@ -14,6 +14,19 @@
   "url": "https://www.rnantnu.ca"
  },
  {
+  "checked": "2026-12-22",
+  "id": "issuer:ca-nt:law-society",
+  "kind": "regulator",
+  "name": "Law Society of the Northwest Territories",
+  "place": "place:ca-nt",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-09",
   "id": "issuer:ca-nt:plo",
   "kind": "agency",

@@ -30,6 +30,31 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-ns:lawyer",
+  "id": "route:ca-ns:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Nova Scotia)",
+  "place": "place:ca-ns",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:bar-admission-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-04",
   "credential": "credential:ca-ns:np",
   "fees": [
@@ -59,6 +84,31 @@
    {
     "order": 2,
     "requirement": "requirement:ca-ns:np-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-ns:occupational-therapist",
+  "id": "route:ca-ns:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Nova Scotia)",
+  "place": "place:ca-ns",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:notce"
    }
   ],
   "type": "route"
@@ -231,6 +281,31 @@
    {
     "order": 2,
     "requirement": "requirement:ca-ns:rct-candidacy"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-ns:registered-nurse",
+  "id": "route:ca-ns:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Nova Scotia)",
+  "place": "place:ca-ns",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ca:ccrnr-registered-nurses"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ca:rn-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:nclex-rn"
    }
   ],
   "type": "route"

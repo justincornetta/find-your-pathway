@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:cy:businessincyprus-ot",
+  "kind": "agency_page",
+  "name": "Occupational therapist: registration and licence to practise (fees)",
+  "place": "place:cy",
+  "publisher": "Business in Cyprus (Government of Cyprus)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.businessincyprus.gov.cy/business-sectors/occupational-therapist/"
+ },
+ {
   "id": "source:cy:cy-psych",
   "kind": "fee_schedule",
   "name": "Business in Cyprus: psychologist registration (licensed register 150 euros; renewal 100 euros a year)",
@@ -43,5 +54,49 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:cy:nmc-registration",
+  "kind": "agency_page",
+  "name": "Cyprus Nursing and Midwifery Council: registration and licence to practise",
+  "place": "place:cy",
+  "publisher": "Cyprus Nursing and Midwifery Council",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nmc-cyprus.com/en/forms/"
+ },
+ {
+  "id": "source:cy:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Cyprus: Dikigoros (advocate)",
+  "place": "place:cy",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/660643"
+ },
+ {
+  "id": "source:cy:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Cyprus: Εγγεγραμμένος Νοσηλευτής Γενικής Νοσηλευτικής (nurse responsible for general care)",
+  "place": "place:cy",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655185"
+ },
+ {
+  "id": "source:cy:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Cyprus: Εργοθεραπευτής (ergotherapeftis) (occupational therapist)",
+  "place": "place:cy",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/660645"
  }
 ]

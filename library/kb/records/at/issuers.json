@@ -14,6 +14,19 @@
   "url": "https://www.aekwien.at"
  },
  {
+  "checked": "2026-12-22",
+  "id": "issuer:at:bar",
+  "kind": "regulator",
+  "name": "Austria bar (bar association or law society)",
+  "place": "place:at",
+  "sources": [
+   {
+    "source": "source:at:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:at:gbr",
   "kind": "agency",

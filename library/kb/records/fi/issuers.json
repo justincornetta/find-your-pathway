@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:fi:bar",
+  "kind": "regulator",
+  "name": "Finland bar (bar association or law society)",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:fi:lvv",
   "kind": "agency",

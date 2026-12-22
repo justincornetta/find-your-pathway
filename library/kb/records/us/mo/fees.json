@@ -36,6 +36,44 @@
   "type": "fee"
  },
  {
+  "amount": 1400.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-mo:bar-admission",
+  "id": "fee:us-mo:bar-exam-high",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $560 – $1,400.",
+  "per": "attempt",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 560.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-mo:bar-admission",
+  "id": "fee:us-mo:bar-exam-low",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $560 – $1,400.",
+  "per": "attempt",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
   "amount": 75,
   "audience": "everyone",
   "checked": "2026-12-04",

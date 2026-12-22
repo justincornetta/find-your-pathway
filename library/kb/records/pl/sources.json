@@ -87,5 +87,27 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://psylonews.pl/status-prawny-psychodelikow/"
+ },
+ {
+  "id": "source:pl:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Poland: Adwokat",
+  "place": "place:pl",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/657433"
+ },
+ {
+  "id": "source:pl:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Poland: Pielęgniarka / pielęgniarz (nurse responsible for general care)",
+  "place": "place:pl",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655389"
  }
 ]

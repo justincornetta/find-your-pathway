@@ -36,6 +36,49 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-22",
+  "credential": "credential:us-ms:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-ms:bar-exam-low",
+   "fee:us-ms:bar-exam-high",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-ms:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Mississippi)",
+  "place": "place:us-ms",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:bar-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-04",
   "credential": "credential:us-ms:cat",
   "fees": [

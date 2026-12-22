@@ -1,5 +1,30 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-on:lawyer",
+  "id": "route:ca-on:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Ontario)",
+  "place": "place:ca-on",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:bar-admission-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-04",
   "credential": "credential:ca-on:np",
   "fees": [
@@ -30,6 +55,31 @@
    {
     "order": 3,
     "requirement": "requirement:ca-on:cnple"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-on:occupational-therapist",
+  "id": "route:ca-on:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Ontario)",
+  "place": "place:ca-on",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:notce"
    }
   ],
   "type": "route"
@@ -178,6 +228,31 @@
    {
     "order": 4,
     "requirement": "requirement:ca-on:cpbao-oral"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-on:registered-nurse",
+  "id": "route:ca-on:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Ontario)",
+  "place": "place:ca-on",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ca:ccrnr-registered-nurses"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ca:rn-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:nclex-rn"
    }
   ],
   "type": "route"

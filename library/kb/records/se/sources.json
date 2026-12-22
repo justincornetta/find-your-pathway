@@ -33,6 +33,39 @@
   "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patientsakerhetsforordning-20101369_sfs-2010-1369/"
  },
  {
+  "id": "source:se:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Sweden: Advokat",
+  "place": "place:se",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/658106"
+ },
+ {
+  "id": "source:se:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Sweden: Sjuksköterska (nurse responsible for general care)",
+  "place": "place:se",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655176"
+ },
+ {
+  "id": "source:se:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Sweden: Arbetsterapeut (occupational therapist)",
+  "place": "place:se",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656332"
+ },
+ {
   "id": "source:se:sos-kurator",
   "kind": "fee_schedule",
   "name": "National Board of Health and Welfare: health care counsellor trained in Sweden (fee 990 kronor)",

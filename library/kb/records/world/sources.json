@@ -1,0 +1,35 @@
+[
+ {
+  "id": "source:world:cle-caribbean",
+  "kind": "agency_page",
+  "name": "Council of Legal Education: the Legal Education Certificate qualifies you to practise in the English-speaking Caribbean",
+  "place": "place:world",
+  "publisher": "Caribbean Community (CARICOM)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://si-staging.caricom.org/institutions/council-of-legal-education-cle"
+ },
+ {
+  "id": "source:world:cxc-renr-blueprint",
+  "kind": "handbook",
+  "name": "RENR blueprint: participating countries",
+  "place": "place:world",
+  "publisher": "Caribbean Examinations Council (CXC)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cxc.org/SiteAssets/Documents/BluePrintRegionalExaminationforNurseRegistration.PDF"
+ },
+ {
+  "id": "source:world:cxc-renr-guide",
+  "kind": "handbook",
+  "name": "Regional Examination for Nurse Registration (RENR): preparation guide (a basic nursing programme of at least three years, then the RENR)",
+  "place": "place:world",
+  "publisher": "Caribbean Examinations Council (CXC)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cxc.org/SiteAssets/RENR/RENR%20Prep%20Guide%20with%20Sample%20Test_5September2014.pdf"
+ }
+]

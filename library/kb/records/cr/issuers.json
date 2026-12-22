@@ -54,5 +54,19 @@
   ],
   "type": "issuer",
   "url": "https://psicologiacr.com"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:cr:enfermeras",
+  "kind": "board",
+  "name": "Colegio de Enfermeras de Costa Rica",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:enfermeras-reglamento-incorporacion"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://enfermeria.cr"
  }
 ]

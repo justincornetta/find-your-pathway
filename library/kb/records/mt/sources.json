@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:mt:cnm-home",
+  "kind": "agency_page",
+  "name": "Council for Nurses and Midwives: registration under the Health Care Professions Act",
+  "place": "place:mt",
+  "publisher": "Council for Nurses and Midwives, Malta",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nursesandmidwivesregistration.gov.mt/"
+ },
+ {
   "id": "source:mt:euda-penalties",
   "kind": "dataset",
   "name": "EUDA: Penalties for drug law offences at a glance (possession for personal use; updated Sept 4, 2024)",
@@ -34,6 +45,39 @@
   "url": "https://family.gov.mt/frequently-asked-questions-mppb/"
  },
  {
+  "id": "source:mt:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Malta: Avukat (lawyer)",
+  "place": "place:mt",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/657148"
+ },
+ {
+  "id": "source:mt:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Malta: Infermier Registrat tal-Ewwel Livell (nurse responsible for general care)",
+  "place": "place:mt",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655178"
+ },
+ {
+  "id": "source:mt:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Malta: Terapist Okkupazzjonali (occupational therapist) (occupational therapist)",
+  "place": "place:mt",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/657108"
+ },
+ {
   "id": "source:mt:therapyroute-mt",
   "kind": "agency_page",
   "name": "TherapyRoute: mental health licensing in Malta, citing servizz.gov.mt (30-euro warrant application; reviewed July 2026)",
@@ -43,5 +87,16 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.therapyroute.com/article/mental-health-licensing-regulation-in-malta-2025-guide-by-therapyroute"
+ },
+ {
+  "id": "source:mt:wfot-working-in",
+  "kind": "agency_page",
+  "name": "Working in Malta: registration requirements for occupational therapists",
+  "place": "place:mt",
+  "publisher": "World Federation of Occupational Therapists",
+  "retrieved": "2026-12-22",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://wfot.org/member-organisations/malta-malta-association-of-occupational-therapists"
  }
 ]

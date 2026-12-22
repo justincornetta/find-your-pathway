@@ -57,6 +57,28 @@
   "url": "https://prouctovnik.sk/sukromna-psychologicka-prax-2026/"
  },
  {
+  "id": "source:sk:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Slovakia: Advokát",
+  "place": "place:sk",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/657035"
+ },
+ {
+  "id": "source:sk:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Slovakia: Sestra (nurse responsible for general care)",
+  "place": "place:sk",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655581"
+ },
+ {
   "id": "source:sk:skp-faq",
   "kind": "agency_page",
   "name": "Slovak Chamber of Psychologists: registration FAQ (non-health licences not yet available)",
@@ -77,6 +99,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.komorapsychologov.sk/ako-sa-registrovat/"
+ },
+ {
+  "id": "source:sk:sksapa-registration",
+  "kind": "agency_page",
+  "name": "SKSaPA: registration of nurses (13 euro fee)",
+  "place": "place:sk",
+  "publisher": "Slovak Chamber of Nurses and Midwives (SKSaPA)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.sksapa.sk/odborna-verejnost/registracia"
  },
  {
   "id": "source:sk:slk-fees",

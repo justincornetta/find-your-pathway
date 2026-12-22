@@ -110,6 +110,17 @@
   "url": "https://www.irsjd.org/en/research/74/advanced-new-interventions-for-the-mind-and-awareness-anima"
  },
  {
+  "id": "source:es:ley-24-2014",
+  "kind": "statute",
+  "name": "Ley 24/2014, creating the General Council of Colleges of Occupational Therapists",
+  "place": "place:es",
+  "publisher": "Boletín Oficial del Estado",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12030"
+ },
+ {
   "id": "source:es:lo-4-2015",
   "kind": "statute",
   "name": "Organic Law 4/2015 on public safety, arts. 36.16 and 39 (consolidated)",
@@ -141,5 +152,38 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://psicologiasanitaria.eu/colegiarse-psicologo-espana-requisitos-precio/"
+ },
+ {
+  "id": "source:es:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Spain: Abogado",
+  "place": "place:es",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/660891"
+ },
+ {
+  "id": "source:es:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Spain: Enfermero/a responsable de cuidados generales (nurse responsible for general care)",
+  "place": "place:es",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655578"
+ },
+ {
+  "id": "source:es:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Spain: Terapeuta ocupacional (occupational therapist)",
+  "place": "place:es",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656438"
  }
 ]

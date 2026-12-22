@@ -1,5 +1,30 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-mb:lawyer",
+  "id": "route:ca-mb:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Manitoba)",
+  "place": "place:ca-mb",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:bar-admission-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-04",
   "credential": "credential:ca-mb:np",
   "fees": [
@@ -33,6 +58,31 @@
    {
     "order": 3,
     "requirement": "requirement:ca-mb:cnple"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-mb:occupational-therapist",
+  "id": "route:ca-mb:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Manitoba)",
+  "place": "place:ca-mb",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:notce"
    }
   ],
   "type": "route"
@@ -186,6 +236,31 @@
    {
     "order": 4,
     "requirement": "requirement:ca-mb:pam-oral"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-mb:registered-nurse",
+  "id": "route:ca-mb:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Manitoba)",
+  "place": "place:ca-mb",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ca:ccrnr-registered-nurses"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ca:rn-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:nclex-rn"
    }
   ],
   "type": "route"

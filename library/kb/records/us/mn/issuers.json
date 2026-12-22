@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:us-mn:bar-admissions",
+  "kind": "board",
+  "name": "Minnesota bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-mn",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-04",
   "id": "issuer:us-mn:bbht",
   "kind": "board",

@@ -28,6 +28,52 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-22",
+  "credential": "credential:ie:lawyer",
+  "id": "route:ie:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Ireland)",
+  "place": "place:ie",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ie:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ie:occupational-therapist",
+  "id": "route:ie:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Ireland)",
+  "place": "place:ie",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:ie:regprof-ot"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:ie:pharmacist",
   "fees": [
@@ -77,6 +123,30 @@
    {
     "order": 2,
     "requirement": "requirement:world:pmhnp-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ie:registered-nurse",
+  "id": "route:ie:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Ireland)",
+  "place": "place:ie",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ie:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
    }
   ],
   "type": "route"

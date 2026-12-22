@@ -1,0 +1,19 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:sv:licenciatura-enfermeria",
+  "kind": "degree",
+  "name": "University nursing degree",
+  "place": "place:sv",
+  "sources": [
+   {
+    "source": "source:sv:jvpe"
+   }
+  ],
+  "summary": "A nursing degree from a recognised institution, followed by the board's ethics and legal training and swearing-in.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement"
+ }
+]

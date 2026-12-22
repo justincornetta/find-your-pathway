@@ -1,5 +1,19 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "requirement:ca:bar-admission-program",
+  "kind": "supervised_hours",
+  "name": "The law society's bar admission program and articling",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "summary": "A bar admission course or practice-readiness program, plus articling or a law practice program, as the law society sets.",
+  "type": "requirement"
+ },
+ {
   "checked": "2026-12-07",
   "id": "requirement:ca:ccac-exam",
   "kind": "exam",
@@ -84,6 +98,34 @@
   "type": "requirement"
  },
  {
+  "checked": "2026-12-22",
+  "id": "requirement:ca:nclex-rn",
+  "kind": "exam",
+  "name": "Pass the NCLEX-RN",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:ccrnr-registered-nurses"
+   }
+  ],
+  "summary": "The national entry-to-practice exam for registered nurses everywhere in Canada except Quebec.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:ca:notce",
+  "kind": "exam",
+  "name": "Pass the National Occupational Therapy Certification Exam (NOTCE)",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "summary": "The national exam needed to register as an occupational therapist anywhere in Canada except Quebec.",
+  "type": "requirement"
+ },
+ {
   "checked": "2026-12-07",
   "id": "requirement:ca:paccc",
   "kind": "exam",
@@ -136,6 +178,23 @@
    }
   ],
   "summary": "Without the 200 hours, candidates who pass receive provisional certification.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:ca:rn-program",
+  "kind": "degree",
+  "name": "Approved registered nursing education program",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:ccrnr-registered-nurses"
+   }
+  ],
+  "summary": "A nursing program the provincial or territorial regulator approves for registered nurse registration.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
   "type": "requirement"
  },
  {

@@ -1,5 +1,29 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:gb:art-therapist",
+  "id": "route:gb:art-therapist",
+  "kind": "original",
+  "name": "Art therapist (United Kingdom)",
+  "place": "place:gb",
+  "role": "role:world:art-therapist",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-protected-titles"
+   },
+   {
+    "source": "source:gb:hcpc-approved-programmes"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:gb:hcpc-approved-art-therapy-programme"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:gb:bacp-registered",
   "fees": [
@@ -64,6 +88,30 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-22",
+  "credential": "credential:gb:drama-therapist",
+  "id": "route:gb:drama-therapist",
+  "kind": "original",
+  "name": "Drama therapist (United Kingdom)",
+  "place": "place:gb",
+  "role": "role:world:drama-therapist",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-protected-titles"
+   },
+   {
+    "source": "source:gb:hcpc-approved-programmes"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:gb:hcpc-approved-drama-therapy-programme"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:gb:mental-health-nurse-prescriber",
   "fees": [
@@ -92,6 +140,54 @@
    {
     "order": 2,
     "requirement": "requirement:gb:v300"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:gb:music-therapist",
+  "id": "route:gb:music-therapist",
+  "kind": "original",
+  "name": "Music therapist (United Kingdom)",
+  "place": "place:gb",
+  "role": "role:world:music-therapist",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-protected-titles"
+   },
+   {
+    "source": "source:gb:hcpc-approved-programmes"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:gb:hcpc-approved-music-therapy-programme"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:gb:occupational-therapist",
+  "id": "route:gb:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (United Kingdom)",
+  "place": "place:gb",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-protected-titles"
+   },
+   {
+    "source": "source:gb:hcpc-approved-programmes"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:gb:hcpc-approved-ot-programme"
    }
   ],
   "type": "route"
@@ -191,6 +287,30 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-22",
+  "credential": "credential:gb:registered-mental-health-nurse",
+  "fees": [
+   "fee:gb:rmhn-registration"
+  ],
+  "id": "route:gb:registered-mental-health-nurse",
+  "kind": "original",
+  "name": "Registered mental health nurse (United Kingdom)",
+  "place": "place:gb",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:gb:nmc-uk-trained"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:gb:nmc-mental-health-nursing-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:gb:social-worker",
   "fees": [
@@ -211,6 +331,35 @@
    {
     "order": 1,
     "requirement": "requirement:gb:social-work-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:gb:solicitor",
+  "id": "route:gb:solicitor",
+  "kind": "original",
+  "name": "Solicitor (England and Wales)",
+  "place": "place:gb",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:gb:sra-sqe-route"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:bachelors-any"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:gb:sqe"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:gb:qualifying-work-experience"
    }
   ],
   "type": "route"

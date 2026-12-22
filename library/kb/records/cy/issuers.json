@@ -1,5 +1,46 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:cy:bar",
+  "kind": "regulator",
+  "name": "Cyprus bar (bar association or law society)",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:cy:nmc",
+  "kind": "regulator",
+  "name": "Cyprus Nursing and Midwifery Council",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:nmc-registration"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.nmc-cyprus.com/en/"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:cy:ot-council",
+  "kind": "board",
+  "name": "Registration Council of Professional Occupational Therapists",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:businessincyprus-ot"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cyprusregistryot.com/en/"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:cy:psych-council",
   "kind": "regulator",

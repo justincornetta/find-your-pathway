@@ -65,4 +65,4 @@ Route: Psilocybin facilitator license (original) [13][15]
 20. [OPS Facilitator Scope of Practice Fact Sheet](https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/Facilitator-Scope-of-Practice-Fact-Sheet.pdf)
 21. [OHA statement: agency not moving forward with proposed fee increases for psilocybin licensees (Sept 22, 2026)](https://www.oregon.gov/oha/erd/pages/oha-statement-agency-not-moving-forward-with-proposed-fee-increases-for-psilocybin-licensees-09.22.2026.aspx)
 
-Data last checked 2026-12-18. Not legal or licensing advice.
+Data last checked 2026-12-22. Not legal or licensing advice.

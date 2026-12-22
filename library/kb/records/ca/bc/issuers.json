@@ -84,5 +84,31 @@
   ],
   "type": "issuer",
   "url": "https://www.cpsbc.ca"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:ca-bc:law-society",
+  "kind": "regulator",
+  "name": "Law Society of British Columbia",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:ca-bc:ot-regulator",
+  "kind": "regulator",
+  "name": "College of Health and Care Professionals of British Columbia",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "type": "issuer"
  }
 ]

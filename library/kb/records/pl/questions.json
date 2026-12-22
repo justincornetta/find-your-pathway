@@ -52,6 +52,23 @@
  },
  {
   "about": [
+   "role:world:occupational-therapist"
+  ],
+  "checked": "2026-12-22",
+  "id": "question:pl:ot-regulation",
+  "name": "How is occupational therapy regulated in Poland?",
+  "notes": "Poland regulates terapeuta zajęciowy, a vocational qualification that is not the same as an occupational therapy degree.",
+  "place": "place:pl",
+  "sources": [
+   {
+    "source": "source:eu:regprof-ot-generic"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
    "issuer:pl:oil"
   ],
   "checked": "2026-12-07",

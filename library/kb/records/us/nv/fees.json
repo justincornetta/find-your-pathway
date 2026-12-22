@@ -41,6 +41,25 @@
   "type": "fee"
  },
  {
+  "amount": 1197.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-nv:bar-admission",
+  "id": "fee:us-nv:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $1,197 for all exam components.",
+  "per": "attempt",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
   "amount": 165,
   "audience": "everyone",
   "checked": "2026-12-18",

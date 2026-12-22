@@ -73,6 +73,23 @@
  },
  {
   "about": [
+   "role:world:occupational-therapist"
+  ],
+  "checked": "2026-12-22",
+  "id": "question:ee:ot-regulation",
+  "name": "How is occupational therapy regulated in Estonia?",
+  "notes": "Estonia does not list occupational therapy as a regulated profession in the EU database.",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:eu:regprof-ot-generic"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
    "issuer:ee:terviseamet"
   ],
   "checked": "2026-12-07",

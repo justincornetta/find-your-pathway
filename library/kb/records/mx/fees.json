@@ -2,6 +2,82 @@
  {
   "amount": 525.34,
   "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "MXN",
+  "for": "credential:mx:cedula-derecho",
+  "id": "fee:mx:der-cedula",
+  "name": "Issuance of cédula profesional",
+  "notes": "2026 amount.",
+  "per": "once",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:lfd-185"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 1314.78,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "MXN",
+  "for": "credential:mx:cedula-derecho",
+  "id": "fee:mx:der-registro",
+  "name": "Registration of professional title",
+  "notes": "2026 amount.",
+  "per": "once",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:lfd-185"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 525.34,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "MXN",
+  "for": "credential:mx:cedula-enfermeria",
+  "id": "fee:mx:enf-cedula",
+  "name": "Issuance of cédula profesional",
+  "notes": "2026 amount.",
+  "per": "once",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:lfd-185"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 1314.78,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "MXN",
+  "for": "credential:mx:cedula-enfermeria",
+  "id": "fee:mx:enf-registro",
+  "name": "Registration of professional title",
+  "notes": "2026 amount.",
+  "per": "once",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:lfd-185"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 525.34,
+  "audience": "everyone",
   "checked": "2026-12-07",
   "currency": "MXN",
   "for": "credential:mx:psiquiatra",

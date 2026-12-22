@@ -319,6 +319,39 @@
   "url": "https://www.ptk-nrw.de/berufsstand/kammerbeitraege"
  },
  {
+  "id": "source:de:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Germany: Rechtsanwalt / Rechtsanwältin",
+  "place": "place:de",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656172"
+ },
+ {
+  "id": "source:de:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Germany: Pflegefachfrau / Pflegefachmann (nurse responsible for general care)",
+  "place": "place:de",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/763825"
+ },
+ {
+  "id": "source:de:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Germany: Ergotherapeutin / Ergotherapeut (occupational therapist)",
+  "place": "place:de",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/658575"
+ },
+ {
   "id": "source:de:stuttgart-hp-fees",
   "kind": "fee_schedule",
   "name": "Stuttgart: Heilpraktiker permit restricted to psychotherapy (permit 300, written 232, oral 696 euros)",

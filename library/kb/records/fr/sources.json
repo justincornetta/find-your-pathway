@@ -152,5 +152,38 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.hauts-de-france.paps.sante.fr/usage-du-titre-de-psychotherapeute-2"
+ },
+ {
+  "id": "source:fr:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in France: Avocat",
+  "place": "place:fr",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/658111"
+ },
+ {
+  "id": "source:fr:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in France: Infirmier / infirmière diplômé(e) d'État (nurse responsible for general care)",
+  "place": "place:fr",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655567"
+ },
+ {
+  "id": "source:fr:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in France: Ergothérapeute (occupational therapist)",
+  "place": "place:fr",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656210"
  }
 ]

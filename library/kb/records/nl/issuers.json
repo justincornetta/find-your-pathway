@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:nl:bar",
+  "kind": "regulator",
+  "name": "Netherlands bar (bar association or law society)",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:nl:big-register",
   "kind": "agency",

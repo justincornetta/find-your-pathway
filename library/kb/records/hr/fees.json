@@ -91,5 +91,23 @@
   ],
   "stage": "application",
   "type": "fee"
+ },
+ {
+  "amount": 1,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "EUR",
+  "for": "credential:hr:registered-nurse",
+  "id": "fee:hr:rn-registration",
+  "name": "Entry in the HKMS register",
+  "per": "once",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:hkms-licence"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
  }
 ]

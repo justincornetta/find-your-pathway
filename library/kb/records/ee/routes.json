@@ -24,6 +24,31 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-22",
+  "credential": "credential:ee:lawyer",
+  "id": "route:ee:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Estonia)",
+  "place": "place:ee",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ee:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:ee:nurse",
   "fees": [
@@ -96,6 +121,30 @@
    {
     "order": 2,
     "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ee:registered-nurse",
+  "id": "route:ee:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Estonia)",
+  "place": "place:ee",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ee:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
    }
   ],
   "type": "route"

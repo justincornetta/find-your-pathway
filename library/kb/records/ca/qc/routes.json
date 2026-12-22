@@ -71,6 +71,27 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-qc:occupational-therapist",
+  "id": "route:ca-qc:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Quebec)",
+  "place": "place:ca-qc",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-04",
   "credential": "credential:ca-qc:pharmacist",
   "fees": [
@@ -188,6 +209,34 @@
    {
     "order": 2,
     "requirement": "requirement:ca-qc:psychotherapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-qc:registered-nurse",
+  "id": "route:ca-qc:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Quebec)",
+  "place": "place:ca-qc",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ca:ccrnr-registered-nurses"
+   },
+   {
+    "source": "source:ca-on:cno-rn-exams"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ca:rn-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-qc:oiiq-professional-exam"
    }
   ],
   "type": "route"

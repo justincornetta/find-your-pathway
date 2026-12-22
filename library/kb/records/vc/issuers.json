@@ -1,0 +1,28 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:vc:courts-admission",
+  "kind": "board",
+  "name": "Admission as attorney-at-law in St Vincent and the Grenadines (the courts and bar of St Vincent and the Grenadines)",
+  "place": "place:vc",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:vc:nursing-council",
+  "kind": "board",
+  "name": "General Nursing Council of St Vincent and the Grenadines",
+  "place": "place:vc",
+  "sources": [
+   {
+    "source": "source:world:cxc-renr-guide"
+   }
+  ],
+  "type": "issuer"
+ }
+]

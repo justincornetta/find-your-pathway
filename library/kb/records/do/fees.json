@@ -2,6 +2,24 @@
  {
   "amount": 500,
   "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "DOP",
+  "for": "credential:do:enfermera",
+  "id": "fee:do:enf-exequatur",
+  "name": "Exequátur de ley fee",
+  "per": "once",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:msp-exequatur"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
   "checked": "2026-12-07",
   "currency": "DOP",
   "for": "credential:do:farmaceutico",

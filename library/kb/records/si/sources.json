@@ -34,6 +34,61 @@
   "url": "https://magic-mushrooms.eu/countries"
  },
  {
+  "id": "source:si:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Slovenia: Odvetnik",
+  "place": "place:si",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/657307"
+ },
+ {
+  "id": "source:si:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Slovenia: Diplomirana medicinska sestra / diplomirani zdravstvenik (nurse responsible for general care)",
+  "place": "place:si",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655582"
+ },
+ {
+  "id": "source:si:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Slovenia: Delovni terapevt (occupational therapist)",
+  "place": "place:si",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656988"
+ },
+ {
+  "id": "source:si:wfot-working-in",
+  "kind": "agency_page",
+  "name": "Working in Slovenia: registration requirements for occupational therapists",
+  "place": "place:si",
+  "publisher": "World Federation of Occupational Therapists",
+  "retrieved": "2026-12-22",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://wfot.org/member-organisations/slovenia-slovenian-association-of-occupational-therapists"
+ },
+ {
+  "id": "source:si:zbornica-register",
+  "kind": "agency_page",
+  "name": "Zbornica – Zveza: entry in the register and licence for registered nurses",
+  "place": "place:si",
+  "publisher": "Nurses and Midwives Association of Slovenia (Zbornica – Zveza), register and licences",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://zbornica-zveza.si/register/"
+ },
+ {
   "id": "source:si:zzs-dues",
   "kind": "regulation",
   "name": "Decision on membership fees of the Medical Chamber of Slovenia (consolidated; applies from 2023)",

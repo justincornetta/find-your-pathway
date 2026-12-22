@@ -1,5 +1,32 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:do:enfermera",
+  "fees": [
+   "fee:do:enf-exequatur"
+  ],
+  "id": "route:do:enfermera",
+  "kind": "original",
+  "name": "Nurse exequátur (Dominican Republic)",
+  "place": "place:do",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:do:msp-exequatur"
+   },
+   {
+    "source": "source:do:mescyt-exequatur"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:do:licenciatura-enfermeria"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:do:farmaceutico",
   "fees": [

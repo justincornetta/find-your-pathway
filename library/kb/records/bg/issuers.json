@@ -1,5 +1,32 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:bg:bapzg",
+  "kind": "regulator",
+  "name": "Bulgarian Association of Health Professionals in Nursing (BAPZG)",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:bapzg-membership"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://nursing-bg.com"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:bg:bar",
+  "kind": "regulator",
+  "name": "Bulgaria bar (bar association or law society)",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:bg:bls",
   "kind": "regulator",

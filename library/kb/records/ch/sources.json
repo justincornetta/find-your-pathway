@@ -33,6 +33,17 @@
   "url": "https://www.fedlex.admin.ch/eli/cc/1952/241_241_245/de"
  },
  {
+  "id": "source:ch:gesbg",
+  "kind": "statute",
+  "name": "Federal Act on Health Professions (GesBG), SR 811.21: practice licences and required degrees",
+  "place": "place:ch",
+  "publisher": "Fedlex (Swiss federal law)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.fedlex.admin.ch/eli/cc/2020/16/de"
+ },
+ {
   "id": "source:ch:liechti-2025",
   "kind": "dataset",
   "name": "FOPH expert report: LSD-, psilocybin- and MDMA-assisted therapy in Switzerland 2020 to 2024 (Feb 2025)",
@@ -53,6 +64,39 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.fedlex.admin.ch/eli/cc/2012/268/de"
+ },
+ {
+  "id": "source:ch:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Switzerland: Rechtsanwalt / Anwalt / avocat",
+  "place": "place:ch",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/657198"
+ },
+ {
+  "id": "source:ch:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Switzerland: Pflegefachfrau / Pflegefachmann; infirmière / infirmier; infermiera / infermiere (nurse responsible for general care)",
+  "place": "place:ch",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655990"
+ },
+ {
+  "id": "source:ch:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Switzerland: Ergotherapeutin / Ergotherapeut; ergothérapeute (occupational therapist)",
+  "place": "place:ch",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656898"
  },
  {
   "id": "source:ch:unibas-kfs-about",

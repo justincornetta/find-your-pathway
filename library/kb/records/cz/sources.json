@@ -108,5 +108,38 @@
   "tier": "primary",
   "type": "source",
   "url": "https://postupy-pece.psychiatrie.cz/lecba/lecba-psilocybinem"
+ },
+ {
+  "id": "source:cz:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Czechia: Advokát",
+  "place": "place:cz",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/658362"
+ },
+ {
+  "id": "source:cz:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Czechia: Všeobecná sestra / všeobecný ošetřovatel (nurse responsible for general care)",
+  "place": "place:cz",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655180"
+ },
+ {
+  "id": "source:cz:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Czechia: Ergoterapeut (occupational therapist)",
+  "place": "place:cz",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/657966"
  }
 ]

@@ -1,0 +1,19 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:hn:licenciatura-enfermeria",
+  "kind": "degree",
+  "name": "Nursing degree from a recognised university",
+  "place": "place:hn",
+  "sources": [
+   {
+    "source": "source:hn:cpeh-ley-13-97"
+   }
+  ],
+  "summary": "A nursing degree from a Honduran university recognised by the state, or a foreign degree incorporated at the Universidad Nacional Autónoma de Honduras.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement"
+ }
+]

@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:pt:acss-tdt",
+  "kind": "agency_page",
+  "name": "Diagnostic and therapeutic professions: cédula profissional and public register (includes occupational therapists)",
+  "place": "place:pt",
+  "publisher": "Administração Central do Sistema de Saúde",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.acss.min-saude.pt/2016/09/20/tecnico-de-diagnostico-e-terapeutica/"
+ },
+ {
   "id": "source:pt:champalimaud-psypal",
   "kind": "agency_page",
   "name": "Champalimaud Foundation: first patient in EU-funded PsyPal psilocybin trial (Aug 11, 2025)",
@@ -97,5 +108,38 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.ordemdospsicologos.pt/pt/faq"
+ },
+ {
+  "id": "source:pt:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Portugal: Advogado",
+  "place": "place:pt",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/658191"
+ },
+ {
+  "id": "source:pt:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Portugal: Enfermeiro (nurse responsible for general care)",
+  "place": "place:pt",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655583"
+ },
+ {
+  "id": "source:pt:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Portugal: Terapeuta ocupacional (occupational therapist)",
+  "place": "place:pt",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656566"
  }
 ]

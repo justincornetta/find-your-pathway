@@ -138,5 +138,19 @@
   ],
   "summary": "Practitioners who file by Aug 15, 2027 may keep prescribing by telemedicine while DEA reviews the application.",
   "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:us:ube",
+  "kind": "exam",
+  "name": "Pass the Uniform Bar Examination (UBE)",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "summary": "The Uniform Bar Examination, plus any state-specific component. Scores can transfer between UBE jurisdictions.",
+  "type": "requirement"
  }
 ]

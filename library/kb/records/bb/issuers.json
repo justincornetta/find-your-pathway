@@ -1,5 +1,31 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:bb:courts-admission",
+  "kind": "board",
+  "name": "Admission as attorney-at-law in Barbados (the courts and bar of Barbados)",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:bb:nursing-council",
+  "kind": "board",
+  "name": "General Nursing Council of Barbados",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:world:cxc-renr-guide"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:bb:pharmacy-council",
   "kind": "regulator",

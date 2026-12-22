@@ -110,6 +110,39 @@
   "url": "https://www.psi.ie/registration/registration-fees"
  },
  {
+  "id": "source:ie:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Ireland: Solicitor",
+  "place": "place:ie",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656946"
+ },
+ {
+  "id": "source:ie:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Ireland: Registered General Nurse (nurse responsible for general care)",
+  "place": "place:ie",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655174"
+ },
+ {
+  "id": "source:ie:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Ireland: Occupational therapist (Teiripeoir Saothair) (occupational therapist)",
+  "place": "place:ie",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656414"
+ },
+ {
   "id": "source:ie:si-53-2006",
   "kind": "regulation",
   "name": "S.I. 53/2006: magic mushrooms added to Schedule 1 of the Misuse of Drugs Regulations",

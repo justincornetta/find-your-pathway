@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:ro:bar",
+  "kind": "regulator",
+  "name": "Romania bar (bar association or law society)",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:ro:cmr",
   "kind": "regulator",
@@ -26,5 +39,19 @@
   ],
   "type": "issuer",
   "url": "https://www.copsi.ro"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:ro:oamgmamr",
+  "kind": "regulator",
+  "name": "Order of General Nurses, Midwives and Nurses of Romania (OAMGMAMR)",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:oamgmamr-authorisation"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.oamr.ro"
  }
 ]

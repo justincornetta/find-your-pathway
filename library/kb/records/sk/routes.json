@@ -1,5 +1,30 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:sk:lawyer",
+  "id": "route:sk:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Slovakia)",
+  "place": "place:sk",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:sk:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:sk:physician",
   "fees": [
@@ -58,6 +83,33 @@
    {
     "order": 1,
     "requirement": "requirement:sk:psych-masters"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:sk:registered-nurse",
+  "id": "route:sk:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Slovakia)",
+  "place": "place:sk",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:sk:regprof-nurse"
+   },
+   {
+    "source": "source:sk:sksapa-registration"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
    }
   ],
   "type": "route"

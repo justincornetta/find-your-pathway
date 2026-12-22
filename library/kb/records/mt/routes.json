@@ -1,5 +1,54 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:mt:lawyer",
+  "id": "route:mt:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Malta)",
+  "place": "place:mt",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:mt:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:mt:occupational-therapist",
+  "id": "route:mt:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Malta)",
+  "place": "place:mt",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:mt:regprof-ot"
+   },
+   {
+    "source": "source:mt:wfot-working-in"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:mt:psychologist",
   "fees": [
@@ -19,6 +68,33 @@
    {
     "order": 1,
     "requirement": "requirement:mt:psych-masters"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:mt:registered-nurse",
+  "id": "route:mt:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Malta)",
+  "place": "place:mt",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:mt:regprof-nurse"
+   },
+   {
+    "source": "source:mt:cnm-home"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
    }
   ],
   "type": "route"

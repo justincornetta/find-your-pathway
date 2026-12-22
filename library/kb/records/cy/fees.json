@@ -1,5 +1,59 @@
 [
  {
+  "amount": 35,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "EUR",
+  "for": "credential:cy:occupational-therapist",
+  "id": "fee:cy:ot-application",
+  "name": "Application for registration",
+  "per": "once",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:businessincyprus-ot"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 55,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "EUR",
+  "for": "credential:cy:occupational-therapist",
+  "id": "fee:cy:ot-registration",
+  "name": "Registration and first annual licence",
+  "per": "once",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:businessincyprus-ot"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 35,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "EUR",
+  "for": "credential:cy:occupational-therapist",
+  "id": "fee:cy:ot-renewal",
+  "name": "Annual licence renewal",
+  "per": "year",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:businessincyprus-ot"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
   "amount": 150,
   "audience": "everyone",
   "checked": "2026-12-07",

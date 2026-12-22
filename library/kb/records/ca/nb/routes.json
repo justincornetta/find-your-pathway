@@ -1,5 +1,30 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-nb:lawyer",
+  "id": "route:ca-nb:lawyer",
+  "kind": "original",
+  "name": "Lawyer (New Brunswick)",
+  "place": "place:ca-nb",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:bar-admission-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-04",
   "credential": "credential:ca-nb:lct",
   "fees": [
@@ -60,6 +85,31 @@
    {
     "order": 2,
     "requirement": "requirement:ca-nb:np-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-nb:occupational-therapist",
+  "id": "route:ca-nb:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (New Brunswick)",
+  "place": "place:ca-nb",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:notce"
    }
   ],
   "type": "route"
@@ -200,6 +250,31 @@
    {
     "order": 3,
     "requirement": "requirement:ca-nb:cpnb-oral"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-nb:registered-nurse",
+  "id": "route:ca-nb:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (New Brunswick)",
+  "place": "place:ca-nb",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ca:ccrnr-registered-nurses"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ca:rn-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:nclex-rn"
    }
   ],
   "type": "route"

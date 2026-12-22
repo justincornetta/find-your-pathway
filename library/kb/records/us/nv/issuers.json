@@ -14,6 +14,19 @@
   "url": "https://alcohol.nv.gov"
  },
  {
+  "checked": "2026-12-22",
+  "id": "issuer:us-nv:bar-admissions",
+  "kind": "board",
+  "name": "Nevada bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-04",
   "id": "issuer:us-nv:medical-board",
   "kind": "board",

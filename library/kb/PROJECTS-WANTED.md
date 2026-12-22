@@ -30,58 +30,58 @@ Route steps (all careers) whose experience has nowhere to be done there, and the
 
 | Country | Steps with nowhere to do it | Most missing |
 |---|---|---|
-| Lithuania | 40 of 141 | Residency, clinical pastoral education or post-degree supervision (11); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Malta | 40 of 141 | Residency, clinical pastoral education or post-degree supervision (11); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Trinidad and Tobago | 40 of 141 | Clinical practicum or shadowing at a psychedelic site (9); Residency, clinical pastoral education or post-degree supervision (9); Regulatory, safety or quality documentation project (8) |
-| Belize | 39 of 139 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Antigua and Barbuda | 38 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Barbados | 38 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Bulgaria | 38 of 139 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
+| Lithuania | 45 of 141 | Residency, clinical pastoral education or post-degree supervision (16); Regulatory, safety or quality documentation project (8); Research team project (8) |
+| Malta | 45 of 141 | Residency, clinical pastoral education or post-degree supervision (16); Regulatory, safety or quality documentation project (8); Research team project (8) |
+| Bulgaria | 43 of 139 | Residency, clinical pastoral education or post-degree supervision (12); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Croatia | 43 of 139 | Residency, clinical pastoral education or post-degree supervision (12); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Austria | 42 of 138 | Residency, clinical pastoral education or post-degree supervision (11); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Cyprus | 42 of 138 | Residency, clinical pastoral education or post-degree supervision (11); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Hungary | 42 of 138 | Residency, clinical pastoral education or post-degree supervision (11); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Latvia | 42 of 138 | Residency, clinical pastoral education or post-degree supervision (11); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Luxembourg | 42 of 138 | Residency, clinical pastoral education or post-degree supervision (11); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Romania | 42 of 138 | Residency, clinical pastoral education or post-degree supervision (11); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Trinidad and Tobago | 40 of 136 | Clinical practicum or shadowing at a psychedelic site (9); Residency, clinical pastoral education or post-degree supervision (9); Regulatory, safety or quality documentation project (8) |
+| Belize | 39 of 134 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
+| Haiti | 39 of 139 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
+| Panama | 39 of 139 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
+| Antigua and Barbuda | 38 of 133 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
+| Barbados | 38 of 133 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
 | Cuba | 38 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Dominica | 38 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
+| Dominica | 38 of 133 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
 | Dominican Republic | 38 of 139 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
 | El Salvador | 38 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Grenada | 38 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
+| Grenada | 38 of 133 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
 | Guatemala | 38 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Haiti | 38 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
 | Honduras | 38 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
 | Nicaragua | 38 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Panama | 38 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Saint Kitts and Nevis | 38 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Saint Lucia | 38 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Saint Vincent and the Grenadines | 38 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| The Bahamas | 38 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Austria | 37 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Croatia | 37 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Cyprus | 37 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Hungary | 37 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Latvia | 37 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Luxembourg | 37 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Romania | 37 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
-| Portugal | 31 of 141 | Residency, clinical pastoral education or post-degree supervision (10); Regulatory, safety or quality documentation project (8); Clinical practicum or shadowing at a psychedelic site (7) |
+| Saint Kitts and Nevis | 38 of 133 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
+| Saint Lucia | 38 of 133 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
+| Saint Vincent and the Grenadines | 38 of 133 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
+| The Bahamas | 38 of 133 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Research team project (8) |
+| Portugal | 36 of 141 | Residency, clinical pastoral education or post-degree supervision (15); Regulatory, safety or quality documentation project (8); Clinical practicum or shadowing at a psychedelic site (7) |
+| Slovenia | 36 of 140 | Residency, clinical pastoral education or post-degree supervision (13); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Finland | 34 of 138 | Residency, clinical pastoral education or post-degree supervision (11); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Netherlands | 34 of 138 | Residency, clinical pastoral education or post-degree supervision (11); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Poland | 34 of 139 | Residency, clinical pastoral education or post-degree supervision (11); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Switzerland | 34 of 138 | Residency, clinical pastoral education or post-degree supervision (11); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Belgium | 33 of 138 | Residency, clinical pastoral education or post-degree supervision (10); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Denmark | 33 of 138 | Residency, clinical pastoral education or post-degree supervision (10); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| France | 33 of 138 | Residency, clinical pastoral education or post-degree supervision (10); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Greece | 33 of 138 | Residency, clinical pastoral education or post-degree supervision (10); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Italy | 33 of 138 | Residency, clinical pastoral education or post-degree supervision (10); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Spain | 33 of 138 | Residency, clinical pastoral education or post-degree supervision (10); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
+| Sweden | 33 of 138 | Residency, clinical pastoral education or post-degree supervision (10); Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8) |
 | Costa Rica | 30 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (7) |
-| Slovenia | 30 of 139 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (7) |
-| Australia | 29 of 139 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (6) |
-| Finland | 29 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (6) |
-| Mexico | 29 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (6) |
-| Netherlands | 29 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (6) |
-| Poland | 29 of 139 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (6) |
-| Switzerland | 29 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (6) |
-| Belgium | 28 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (5) |
-| Denmark | 28 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (5) |
-| France | 28 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (5) |
-| Greece | 28 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (5) |
-| Italy | 28 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (5) |
-| Spain | 28 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (5) |
-| Sweden | 28 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (5) |
-| Jamaica | 26 of 145 | Residency, clinical pastoral education or post-degree supervision (12); Clinical practicum or shadowing at a psychedelic site (6); Funded research fellowship (4) |
-| Slovakia | 23 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Residency, clinical pastoral education or post-degree supervision (6); Funded research fellowship (4) |
-| Estonia | 22 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Residency, clinical pastoral education or post-degree supervision (5); Funded research fellowship (4) |
+| Australia | 29 of 134 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (6) |
+| Mexico | 29 of 133 | Clinical practicum or shadowing at a psychedelic site (9); Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (6) |
+| Slovakia | 28 of 138 | Residency, clinical pastoral education or post-degree supervision (11); Clinical practicum or shadowing at a psychedelic site (9); Funded research fellowship (4) |
+| Estonia | 27 of 138 | Residency, clinical pastoral education or post-degree supervision (10); Clinical practicum or shadowing at a psychedelic site (9); Funded research fellowship (4) |
+| Jamaica | 26 of 140 | Residency, clinical pastoral education or post-degree supervision (12); Clinical practicum or shadowing at a psychedelic site (6); Funded research fellowship (4) |
+| Ireland | 25 of 138 | Residency, clinical pastoral education or post-degree supervision (10); Clinical practicum or shadowing at a psychedelic site (9); Funded research fellowship (4) |
+| Czechia | 22 of 138 | Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (8); Funded research fellowship (4) |
+| Germany | 21 of 138 | Regulatory, safety or quality documentation project (8); Residency, clinical pastoral education or post-degree supervision (7); Funded research fellowship (4) |
 | United Kingdom | 21 of 139 | Clinical practicum or shadowing at a psychedelic site (9); Residency, clinical pastoral education or post-degree supervision (6); Funded research fellowship (4) |
 | Canada | 20 of 139 | Clinical practicum or shadowing at a psychedelic site (8); Residency, clinical pastoral education or post-degree supervision (6); Funded research fellowship (4) |
-| Ireland | 20 of 138 | Clinical practicum or shadowing at a psychedelic site (9); Residency, clinical pastoral education or post-degree supervision (5); Funded research fellowship (4) |
-| Czechia | 17 of 138 | Regulatory, safety or quality documentation project (8); Funded research fellowship (4); Residency, clinical pastoral education or post-degree supervision (3) |
-| Germany | 16 of 138 | Regulatory, safety or quality documentation project (8); Funded research fellowship (4); Residency, clinical pastoral education or post-degree supervision (2) |
 | United States | 0 of 131 | none |
 
 ## Careers behind each United States row

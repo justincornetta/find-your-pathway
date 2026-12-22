@@ -33,4 +33,4 @@ Route: Typical road to harm reduction education (typical) [7]
 9. [National Harm Reduction Coalition: Harm Reduction Approach Overview (a one-day training, 6.5 clock hours)](https://harmreduction.org/hrc/issue-area/harm-reduction-approach/)
 10. [SAMHSA: Harm Reduction](https://samhsa.gov/harm-reduction)
 
-Data last checked 2026-12-18. Not legal or licensing advice.
+Data last checked 2026-12-22. Not legal or licensing advice.

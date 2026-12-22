@@ -12,6 +12,17 @@
   "url": "https://www.euda.europa.eu/publications/topic-overviews/content/drug-law-penalties-at-a-glance_en"
  },
  {
+  "id": "source:hr:hkms-licence",
+  "kind": "agency_page",
+  "name": "HKMS: licences and entry in the register",
+  "place": "place:hr",
+  "publisher": "Croatian Nursing Council (Hrvatska komora medicinskih sestara, HKMS)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.hkms.hr/licence"
+ },
+ {
   "id": "source:hr:hlk-dues",
   "kind": "fee_schedule",
   "name": "Croatian Medical Chamber: enrolment and dues (first enrolment 15 euros; 30.07 euros a month from Feb 2026)",
@@ -54,6 +65,50 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:hr:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Croatia: Odvjetnik",
+  "place": "place:hr",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/660144"
+ },
+ {
+  "id": "source:hr:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Croatia: Medicinska sestra opće njege / prvostupnik sestrinstva (nurse responsible for general care)",
+  "place": "place:hr",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655973"
+ },
+ {
+  "id": "source:hr:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Croatia: Prvostupnik radne terapije (radni terapeut) (occupational therapist)",
+  "place": "place:hr",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/660490"
+ },
+ {
+  "id": "source:hr:wfot-working-in",
+  "kind": "agency_page",
+  "name": "Working in Croatia: registration requirements for occupational therapists",
+  "place": "place:hr",
+  "publisher": "World Federation of Occupational Therapists",
+  "retrieved": "2026-12-22",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://wfot.org/member-organisations/croatia-hrvatska-udruga-radnih-terapeuta"
  },
  {
   "id": "source:hr:zakon-hr-zszd",

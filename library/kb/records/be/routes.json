@@ -31,6 +31,52 @@
   "type": "route"
  },
  {
+  "checked": "2026-12-22",
+  "credential": "credential:be:lawyer",
+  "id": "route:be:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Belgium)",
+  "place": "place:be",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:be:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:be:occupational-therapist",
+  "id": "route:be:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Belgium)",
+  "place": "place:be",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:be:regprof-ot"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:be:pharmacist",
   "fees": [
@@ -78,6 +124,30 @@
    {
     "order": 2,
     "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:be:registered-nurse",
+  "id": "route:be:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Belgium)",
+  "place": "place:be",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:be:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
    }
   ],
   "type": "route"

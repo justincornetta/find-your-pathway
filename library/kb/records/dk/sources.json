@@ -33,6 +33,39 @@
   "url": "https://psy.ku.dk/noesis/"
  },
  {
+  "id": "source:dk:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Denmark: Advokat",
+  "place": "place:dk",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/658450"
+ },
+ {
+  "id": "source:dk:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Denmark: Sygeplejerske (nurse responsible for general care)",
+  "place": "place:dk",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655584"
+ },
+ {
+  "id": "source:dk:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Denmark: Ergoterapeut (occupational therapist)",
+  "place": "place:dk",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/657435"
+ },
+ {
   "id": "source:dk:stps-psychologists",
   "kind": "agency_page",
   "name": "Danish Patient Safety Authority: authorisation of psychologists (from Jan 1, 2026)",

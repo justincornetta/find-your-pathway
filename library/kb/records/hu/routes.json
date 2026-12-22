@@ -1,0 +1,75 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:hu:lawyer",
+  "id": "route:hu:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Hungary)",
+  "place": "place:hu",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:hu:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:hu:occupational-therapist",
+  "id": "route:hu:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Hungary)",
+  "place": "place:hu",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:hu:regprof-ot"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:hu:registered-nurse",
+  "id": "route:hu:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Hungary)",
+  "place": "place:hu",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:hu:regprof-nurse"
+   },
+   {
+    "source": "source:hu:okfo-operational-register"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
+   }
+  ],
+  "type": "route"
+ }
+]

@@ -244,6 +244,39 @@
   "url": "https://natlawreview.com/article/crank-party-dea-about-get-it-psilocybin"
  },
  {
+  "id": "source:us:ncbe-chart-11",
+  "kind": "dataset",
+  "name": "Comprehensive Guide, Chart 11: non-UBE jurisdictions, application deadlines and fees",
+  "place": "place:us",
+  "publisher": "National Conference of Bar Examiners",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://reports.ncbex.org/charts/chart-11/"
+ },
+ {
+  "id": "source:us:ncbe-chart-6",
+  "kind": "dataset",
+  "name": "Comprehensive Guide, Charts 6 and 10: MPRE requirements by jurisdiction (not required in Wisconsin or Puerto Rico)",
+  "place": "place:us",
+  "publisher": "National Conference of Bar Examiners",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://reports.ncbex.org/charts/chart-6/"
+ },
+ {
+  "id": "source:us:ncbe-chart-7",
+  "kind": "dataset",
+  "name": "Comprehensive Guide to Bar Admission Requirements, Chart 7: UBE jurisdictions, application deadlines and fees (2027 exams)",
+  "place": "place:us",
+  "publisher": "National Conference of Bar Examiners",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://reports.ncbex.org/charts/chart-7/"
+ },
+ {
   "id": "source:us:spravato-rems",
   "kind": "agency_page",
   "name": "SPRAVATO REMS program site",

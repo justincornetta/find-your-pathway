@@ -69,6 +69,23 @@
  },
  {
   "about": [
+   "role:world:occupational-therapist"
+  ],
+  "checked": "2026-12-22",
+  "id": "question:sk:ot-regulation",
+  "name": "How is occupational therapy regulated in Slovakia?",
+  "notes": "Slovakia lists a related therapeutic education profession, not occupational therapy as such.",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:eu:regprof-ot-generic"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
    "issuer:sk:skp"
   ],
   "checked": "2026-12-07",

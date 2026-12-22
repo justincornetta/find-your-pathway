@@ -19,6 +19,25 @@
   "type": "fee"
  },
  {
+  "amount": 1000.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-fl:bar-admission",
+  "id": "fee:us-fl:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $1,000.",
+  "per": "attempt",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
   "amount": 150,
   "audience": "everyone",
   "checked": "2026-12-04",

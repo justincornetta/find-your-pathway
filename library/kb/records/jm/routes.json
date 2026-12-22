@@ -1,5 +1,33 @@
 [
  {
+  "checked": "2026-12-22",
+  "credential": "credential:jm:attorney-at-law",
+  "id": "route:jm:attorney-at-law",
+  "kind": "original",
+  "name": "Attorney-at-law (Jamaica)",
+  "place": "place:jm",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   },
+   {
+    "source": "source:jm:nmls-two-year"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:legal-education-certificate"
+   }
+  ],
+  "type": "route"
+ },
+ {
   "checked": "2026-12-07",
   "credential": "credential:jm:mhpnp",
   "fees": [
@@ -159,6 +187,34 @@
    {
     "order": 2,
     "requirement": "requirement:jm:cpsm-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:jm:registered-nurse",
+  "id": "route:jm:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Jamaica)",
+  "place": "place:jm",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:world:cxc-renr-guide"
+   },
+   {
+    "source": "source:world:cxc-renr-blueprint"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:caribbean-basic-nursing-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:renr"
    }
   ],
   "type": "route"

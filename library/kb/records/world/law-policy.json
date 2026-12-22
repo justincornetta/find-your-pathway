@@ -302,6 +302,9 @@
   "field": "law-policy",
   "id": "role:world:drug-policy-attorney",
   "libraryOutcome": "law",
+  "licenseVia": [
+   "role:world:criminal-defense-attorney"
+  ],
   "licensed": true,
   "name": "Drug policy attorney",
   "place": "place:world",
@@ -668,6 +671,9 @@
   "field": "law-policy",
   "id": "role:world:psychedelic-business-attorney",
   "libraryOutcome": "law",
+  "licenseVia": [
+   "role:world:criminal-defense-attorney"
+  ],
   "licensed": true,
   "name": "Cannabis and psychedelic business attorney",
   "place": "place:world",
@@ -707,6 +713,9 @@
   "field": "law-policy",
   "id": "role:world:regulatory-attorney",
   "libraryOutcome": "law",
+  "licenseVia": [
+   "role:world:criminal-defense-attorney"
+  ],
   "licensed": true,
   "name": "FDA and DEA regulatory attorney",
   "place": "place:world",
@@ -740,6 +749,9 @@
   "field": "law-policy",
   "id": "role:world:religious-freedom-attorney",
   "libraryOutcome": "law",
+  "licenseVia": [
+   "role:world:criminal-defense-attorney"
+  ],
   "licensed": true,
   "name": "Religious freedom and Indigenous rights attorney",
   "place": "place:world",

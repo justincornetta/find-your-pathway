@@ -45,6 +45,39 @@
   "url": "https://www.paihdepolitiikka.fi/kieltolakiopas/huumausaineen-kayttorikos"
  },
  {
+  "id": "source:fi:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Finland: Asianajaja / advokat",
+  "place": "place:fi",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/659649"
+ },
+ {
+  "id": "source:fi:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Finland: Sairaanhoitaja / sjukskötare (nurse responsible for general care)",
+  "place": "place:fi",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655177"
+ },
+ {
+  "id": "source:fi:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Finland: Toimintaterapeutti / ergoterapeut (occupational therapist)",
+  "place": "place:fi",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656141"
+ },
+ {
   "id": "source:fi:uh-kasvu-2026",
   "kind": "agency_page",
   "name": "University of Helsinki: Kasvu Therapeutics develops a novel way to treat depression (psychedelics and TrkB, Castrén lab; Sept 24, 2026)",

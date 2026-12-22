@@ -18,6 +18,19 @@
   "url": "https://adacbga.org"
  },
  {
+  "checked": "2026-12-22",
+  "id": "issuer:us-ga:bar-admissions",
+  "kind": "board",
+  "name": "Georgia bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-04",
   "id": "issuer:us-ga:composite-board",
   "kind": "board",

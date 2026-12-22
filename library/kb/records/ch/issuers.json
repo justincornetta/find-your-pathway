@@ -1,5 +1,18 @@
 [
  {
+  "checked": "2026-12-22",
+  "id": "issuer:ch:bar",
+  "kind": "regulator",
+  "name": "Switzerland bar (bar association or law society)",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:ch:cantons",
   "kind": "agency",

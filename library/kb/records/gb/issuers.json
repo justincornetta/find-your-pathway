@@ -73,6 +73,20 @@
   "url": "https://www.nmc.org.uk"
  },
  {
+  "checked": "2026-12-22",
+  "id": "issuer:gb:sra",
+  "kind": "regulator",
+  "name": "Solicitors Regulation Authority (SRA)",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:sra-sqe-route"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.sra.org.uk"
+ },
+ {
   "checked": "2026-12-07",
   "id": "issuer:gb:swe",
   "kind": "regulator",
