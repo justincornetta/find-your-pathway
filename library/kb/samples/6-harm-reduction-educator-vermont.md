@@ -6,7 +6,7 @@ What you told us: nothing yet.
 - **Fireside Project psychedelic support line** (network). A free, confidential psychedelic support line answered by trained peer volunteers. Fits: Psychedelic peer support line volunteer, Integration coach, Sitter or space holder, Peer support specialist. [2]
 - **Zendo Project** (training program). Trains peers in psychedelic support and sends trained volunteers to festivals and events to run care spaces. Fits: Event harm reduction and psychedelic support worker, Sitter or space holder, Psychedelic peer support line volunteer. [3]
 - **ICEERS (International Center for Ethnobotanical Education, Research and Service), Barcelona** (research). A nonprofit researching ayahuasca and other traditional plant medicines, publishing technical reports, and working on legal advocacy and drug policy for psychoactive plants. Based elsewhere; takes people from here. Fits: Ethnobotanist, Social science and humanities researcher, Drug policy attorney, Harm reduction educator. [4]
-- More in Vermont: 13 other organizations
+- More in Vermont: 14 other organizations
 
 ## The law here
 - Illegal. Psilocybin is a regulated hallucinogenic drug; knowingly possessing it is punishable by up to one year in prison, a fine of up to $2,000, or both, with higher penalties for larger amounts. The state studied psychedelic therapy in 2024 but has passed no reform. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere. [5][6] (secondary source)

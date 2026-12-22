@@ -34,6 +34,37 @@
   "url": "https://chacruna.net/"
  },
  {
+  "careers": "https://www.psychedelicpublichealth.org/fellowship",
+  "checked": "2026-12-17",
+  "id": "organization:us:cpph",
+  "kind": "research_center",
+  "name": "Center for Psychedelic Public Health (CPPH)",
+  "notes": "Runs the CPPH Fellowship: fellows work on field strategy, applied projects in policy and community care, newsletters and webinars, and represent CPPH at conferences and in publications. Its page does not say who is eligible, how long it lasts or whether it is paid; ask CPPH. Also the outside evaluator of Zendo Project trainings. Raised at the Zendo x IPN meeting, Dec 22 2026.",
+  "offers": [
+   "projecttype:world:policy-research-brief",
+   "projecttype:world:published-work",
+   "projecttype:world:research-fellowship-placement",
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:public-health-researcher",
+   "role:world:health-education-specialist",
+   "role:world:policy-analyst",
+   "role:world:equity-advocate",
+   "role:world:drug-policy-researcher"
+  ],
+  "role": "A Berkeley-based center building psychedelic public health as a field through research and evaluation, field development, technical assistance and knowledge sharing.",
+  "sources": [
+   {
+    "source": "source:us:cpph-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.psychedelicpublichealth.org/"
+ },
+ {
   "checked": "2026-12-17",
   "id": "organization:us:csp",
   "kind": "network",
@@ -522,6 +553,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://chacruna.net/"
+ },
+ {
+  "id": "source:us:cpph-home",
+  "kind": "agency_page",
+  "name": "Center for Psychedelic Public Health: home page",
+  "place": "place:us",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.psychedelicpublichealth.org/"
  },
  {
   "id": "source:us:csp-home",

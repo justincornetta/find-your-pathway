@@ -8,7 +8,7 @@ What you told us: high school.
 - **Fluence** (training program). Trains clinicians, students and research staff in psychedelic care, and trains trial teams for drug developers. Fits: Psychedelic-assisted therapist, Ketamine-assisted psychotherapy clinician, Psychedelic trial session therapist or monitor, Clinical research coordinator. [6]
 - **Council on Spiritual Practices** (network). A collaboration of spiritual guides, scientists and religion scholars; publishes a code of ethics for spiritual guides and work on religious freedom. Fits: Spiritual director or companion, Religious ceremony facilitator, Religious freedom and Indigenous rights attorney, Chaplain or spiritual care provider. [7]
 - Show more: 2 more
-- More in Oregon: 14 other organizations
+- More in Oregon: 15 other organizations
 
 ## The law here
 - Legal only inside the licensed program. Adults 21 and older may consume psilocybin at a licensed service center under a licensed facilitator (Measure 109). Outside it psilocybin remains illegal: since September 1, 2024 (House Bill 4002, which ended Measure 110's decriminalization), possessing less than 10 grams is a drug enforcement misdemeanor, with felony tiers for larger amounts. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere. [8][9][10] (secondary source)

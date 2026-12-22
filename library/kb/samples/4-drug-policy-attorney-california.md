@@ -5,9 +5,9 @@ What you told us: bachelors in political-science.
 - **UC Berkeley Center for the Science of Psychedelics** (research center). Four strands of work: brain imaging research with healthy volunteers, a psychedelic journalism fellowship, applied policy research for state and local decision-makers, and public courses and events. Fits: Psychedelic neuroscientist, Research technician, Journalist or reporter, Drug policy analyst. [1][2][3]
 - **Drug Policy Alliance** (advocacy). A national nonprofit working on drug policy reform through policy, organizing and public education. Fits: Policy advocate or campaign manager, Drug policy analyst, Lobbyist or government relations specialist, Drug policy attorney. [4]
 - **Psychedelic Bar Association** (professional association). An association of attorneys working on psychedelic law, with committees on regulation, religious use, intellectual property, ethics and business; open to law students and paralegals. Fits: Drug policy attorney, Cannabis and psychedelic business attorney, Religious freedom and Indigenous rights attorney, FDA and DEA regulatory attorney. [5]
-- **Psychedelic Medicine Coalition** (advocacy). A nonpartisan Washington, D.C. nonprofit working with businesses, clinicians and lawmakers to bring approved psychedelic medicines into mainstream care. Fits: Policy advocate or campaign manager, Lobbyist or government relations specialist, Legislative staffer, Drug policy analyst. [6]
-- **Chacruna Institute for Psychedelic Plant Medicines** (network). Publishes research and essays on psychedelic plant medicines, runs courses and funds Indigenous-led projects through its Indigenous Reciprocity Initiative; offers internships, mentorships and a volunteer program. Fits: Ethnobotanist, Indigenous reciprocity and equity advocate, Religious freedom and Indigenous rights attorney, Writer or author. [7]
-- Show more: 2 more
+- **Center for Psychedelic Public Health (CPPH)** (research center). A Berkeley-based center building psychedelic public health as a field through research and evaluation, field development, technical assistance and knowledge sharing. Fits: Public health and epidemiology researcher, Health education specialist (drug education), Drug policy analyst, Indigenous reciprocity and equity advocate. [6]
+- **Psychedelic Medicine Coalition** (advocacy). A nonpartisan Washington, D.C. nonprofit working with businesses, clinicians and lawmakers to bring approved psychedelic medicines into mainstream care. Fits: Policy advocate or campaign manager, Lobbyist or government relations specialist, Legislative staffer, Drug policy analyst. [7]
+- Show more: 3 more
 - More in California: 16 other organizations
 
 ## The law here
@@ -40,8 +40,8 @@ Route: Admission to the bar (California) (original) [12][13]
 3. [UC Berkeley Center for the Science of Psychedelics: leadership and staff (undergraduate research assistants)](https://psychedelics.berkeley.edu/leadership-staff/)
 4. [Drug Policy Alliance: home page](https://drugpolicy.org/)
 5. [Psychedelic Bar Association: the what, who, why and how](https://thepsychedelicbar.org/the-what-who-why-and-how-of-the-psychedelic-bar-association/)
-6. [Psychedelic Medicine Coalition: home page](https://psychedelicmedicinecoalition.org/)
-7. [Chacruna: home page](https://chacruna.net/)
+6. [Center for Psychedelic Public Health: home page](https://www.psychedelicpublichealth.org/)
+7. [Psychedelic Medicine Coalition: home page](https://psychedelicmedicinecoalition.org/)
 8. [Senate Public Safety analysis of SB 58 (2023), describing Health and Safety Code 11054(d)](https://spsf.senate.ca.gov/sites/spsf.senate.ca.gov/files/sb_58_analysis.pdf)
 9. [Health and Safety Code 11377, Possession of controlled substances (as amended by Prop. 47)](https://law.justia.com/codes/california/code-hsc/division-10/chapter-6/article-5/section-11377) (secondary)
 10. [Stats. 2023, ch. 274 (AB 1021): Health and Safety Code 11150.3, prescribing after federal rescheduling](https://www.naturopathic.ca.gov/meetings/materials/20231214_8e.pdf)

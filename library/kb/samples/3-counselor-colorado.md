@@ -8,7 +8,7 @@ What you told us: bachelors in psychology.
 - **Psychedelic Education Partnership and its University Psychedelic Education Program (U-PEP)** (network). A nonprofit that trains university faculty to teach psychedelic science in health programs; its faculty fellows are the pool IPN Connect hopes to draw live projects from. Fits: Licensed professional counselor, Clinical social worker, Psychiatric-mental health nurse practitioner, Clinical psychologist. [7]
 - **Fluence** (training program). Trains clinicians, students and research staff in psychedelic care, and trains trial teams for drug developers. Fits: Psychedelic-assisted therapist, Ketamine-assisted psychotherapy clinician, Psychedelic trial session therapist or monitor, Clinical research coordinator. [8]
 - Show more: 2 more
-- More in Colorado: 14 other organizations
+- More in Colorado: 15 other organizations
 
 ## The law here
 - Partly decriminalized. Psilocybin, psilocyn and MDMA stay in Colorado's Schedule I, but since Proposition 122 adults 21 and over may possess, grow, use and share without payment five natural medicines: psilocybin, psilocin, DMT, ibogaine and mescaline (not peyote). Selling them outside the licensed healing-center program is still a crime, and MDMA and LSD remain illegal. An FDA-approved MDMA medicine moved off federal Schedule I would be legal to prescribe. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere. [9][10][11] (secondary source)
