@@ -611,11 +611,17 @@ const PathEngine = (() => {
       const tl = q.tuitionLevel || [];
       if (tl.length === 1 && tl[0] === "secondary") continue;
       const levels = tl.filter(l => l !== "secondary");
-      const found = levels.map(lv => {
+      let found = levels.map(lv => {
         let best = null, bestD = -1;
         for (const t of tuition[lv] || []) if (ch.includes(t.place)) { const d = ch.length - ch.indexOf(t.place); if (d > bestD) { best = t; bestD = d; } }
         return best;
       });
+      // Associate degrees exist mainly in North American systems: where none is recorded, an
+      // "associate's or bachelor's" step takes the cost of the other levels it allows.
+      if (levels.includes("associate") && levels.length > 1) {
+        const i = levels.indexOf("associate");
+        if (!found[i] && found.some((f, j) => j !== i && f)) { levels.splice(i, 1); found = found.filter((_, j) => j !== i); }
+      }
       if (!levels.length || !found.every(Boolean) || new Set(found.map(t => t.currency)).size !== 1) {
         missing.push(line(recs, kb, today, q, { levels })); continue;
       }

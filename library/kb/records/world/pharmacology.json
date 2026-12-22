@@ -484,7 +484,21 @@
    }
   ],
   "summary": "For DABT certification: a doctorate plus three years of toxicology work, a master's plus seven, or a bachelor's plus ten.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 10,
+    "low": 3,
+    "note": "Three years after a doctorate, seven after a master's, ten after a bachelor's.",
+    "sources": [
+     {
+      "source": "source:us:abt-handbook"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
  },
  {
   "alsoIn": [

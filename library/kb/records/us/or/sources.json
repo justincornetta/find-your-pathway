@@ -35,6 +35,17 @@
   "watch": "https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Pages/Psilocybin-Administrative-Rules.aspx"
  },
  {
+  "id": "source:us-or:oar-333-333-practicum",
+  "kind": "regulation",
+  "name": "OAR 333-333-3050 and 333-333-3070: 128 hours of core training and at least 40 hours of practicum",
+  "place": "place:us-or",
+  "publisher": "Oregon Secretary of State (Oregon Health Authority rules)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=7102"
+ },
+ {
   "id": "source:us-or:olcc-faq",
   "kind": "agency_page",
   "name": "OLCC Marijuana Frequently Asked Questions",

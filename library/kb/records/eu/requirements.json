@@ -108,6 +108,121 @@
    }
   ],
   "summary": "After the law degree, each country sets its own path to the bar: usually a period as a trainee lawyer, training courses and a bar exam, then entry on the bar's roll.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "A three-year traineeship with a practising lawyer, with the bar's courses and exams.",
+    "places": [
+     "place:sk",
+     "place:cz",
+     "place:dk"
+    ],
+    "sources": [
+     {
+      "source": "source:sk:ejustice-lawyer-training"
+     },
+     {
+      "source": "source:cz:ejustice-lawyer-training"
+     },
+     {
+      "source": "source:dk:ejustice-lawyer-training"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "A three-year traineeship under a supervising lawyer, with the training that leads to the CAPA.",
+    "places": [
+     "place:be"
+    ],
+    "sources": [
+     {
+      "source": "source:be:avocats-be-becoming-lawyer"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 2,
+    "note": "The two-year legal clerkship (Referendariat), ending in the second state examination.",
+    "places": [
+     "place:de"
+    ],
+    "sources": [
+     {
+      "source": "source:de:ejustice-lawyer-training"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 18,
+    "low": 18,
+    "note": "Eighteen months at a regional lawyers' school: six of teaching, six on a personal project, six in a law firm.",
+    "places": [
+     "place:fr"
+    ],
+    "sources": [
+     {
+      "source": "source:fr:ejustice-lawyer-training"
+     }
+    ],
+    "unit": "months"
+   },
+   {
+    "fullTime": true,
+    "high": 18,
+    "low": 18,
+    "note": "An eighteen-month traineeship before the bar exam.",
+    "places": [
+     "place:it"
+    ],
+    "sources": [
+     {
+      "source": "source:it:cnf-how-to-become-lawyer"
+     }
+    ],
+    "unit": "months"
+   },
+   {
+    "fullTime": true,
+    "high": 18,
+    "low": 18,
+    "note": "A 90-credit master's for access to the profession, with an internship, before the state exam.",
+    "places": [
+     "place:es"
+    ],
+    "sources": [
+     {
+      "source": "source:es:ejustice-lawyer-training"
+     }
+    ],
+    "unit": "months"
+   },
+   {
+    "fullTime": true,
+    "high": 12,
+    "low": 12,
+    "note": "At least twelve months as a trainee advocate under an advocate or the Law Office of the Republic.",
+    "places": [
+     "place:cy"
+    ],
+    "sources": [
+     {
+      "source": "source:cy:ejustice-lawyer-training"
+     }
+    ],
+    "unit": "months"
+   }
+  ]
  }
 ]

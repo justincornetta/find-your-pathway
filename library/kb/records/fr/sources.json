@@ -77,6 +77,28 @@
   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038914192"
  },
  {
+  "id": "source:fr:efb-frais-2026",
+  "kind": "fee_schedule",
+  "name": "Je veux m'inscrire à l'EFB: frais pédagogiques 1,900 euros, set by the arrêté of 10 July 2025",
+  "place": "place:fr",
+  "publisher": "École de Formation du Barreau de Paris",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://wpvit.efb.fr/index.php/je-veux-minscrire-a-l_efb/"
+ },
+ {
+  "id": "source:fr:ejustice-lawyer-training",
+  "kind": "agency_page",
+  "name": "Initial training of lawyers in the European Union: France",
+  "place": "place:fr",
+  "publisher": "European e-Justice Portal",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://e-justice.europa.eu/topics/trainings-judicial-networks-and-agencies/training-justice-professionals/national-training-systems/initial-training-lawyers-european-union/fr_en"
+ },
+ {
   "id": "source:fr:ghu-psilotraz",
   "kind": "agency_page",
   "name": "GHU Paris: PSILOTRAZ psilocybin study in treatment-resistant depression (Institut de Neuromodulation)",
@@ -119,6 +141,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://clinicaltrials.gov/study/NCT07210112"
+ },
+ {
+  "id": "source:fr:oni-cotisation",
+  "kind": "fee_schedule",
+  "name": "La cotisation ordinale: annual amounts",
+  "place": "place:fr",
+  "publisher": "Ordre national des infirmiers",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ordre-infirmiers.fr/la-cotisation-ordinale"
  },
  {
   "id": "source:fr:oni-dues",

@@ -323,7 +323,20 @@
    }
   ],
   "summary": "Supervised sessions under an experienced facilitator in a legal setting before working on your own.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 3,
+    "low": 0.5,
+    "note": "Oregon requires at least 40 hours of in-person practicum, 30 of them observing sessions; most programs spread this over weeks to a few months.",
+    "sources": [
+     {
+      "source": "source:us-or:oar-333-333-practicum"
+     }
+    ],
+    "unit": "months"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

@@ -1,0 +1,89 @@
+[
+ {
+  "id": "source:bg:ms-decision-438-2026",
+  "kind": "regulation",
+  "name": "Решение № 438 от 3 юни 2026 г. за утвърждаване на таксите за обучение в държавните висши училища за учебната 2026/2027 година",
+  "place": "place:bg",
+  "publisher": "Министерски съвет (Council of Ministers), published by the Ministry of Education and Science",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.mon.bg/nfs/2026/06/26rh438-taksi-dvu_11062026.pdf"
+ },
+ {
+  "basis": "Every student at a state university pays a yearly fee set by the Council of Ministers; for state-funded bachelor's places it runs from about 270 euros (Sofia University) to 570.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 570,
+  "id": "tuition:bg:bachelors",
+  "level": "bachelors",
+  "low": 270,
+  "name": "Bachelor's degree tuition, Bulgaria",
+  "per": "year",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:ms-decision-438-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Council of Ministers yearly fee for a state-funded master's after a bachelor's, for example 510 to 770 euros at Sofia University.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 770,
+  "id": "tuition:bg:graduate",
+  "level": "graduate",
+  "low": 510,
+  "name": "Graduate degree tuition, Bulgaria",
+  "per": "year",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:ms-decision-438-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Council of Ministers yearly fee for state-funded places in medicine: 480 euros at Sofia University to 800 in the first year in Varna.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 800,
+  "id": "tuition:bg:medicine",
+  "level": "medicine",
+  "low": 480,
+  "name": "Medical school tuition, Bulgaria",
+  "per": "year",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:ms-decision-438-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Council of Ministers yearly fee for state-funded places in law (about 410 to 560 euros) and pharmacy (480 to 600).",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 600,
+  "id": "tuition:bg:professional",
+  "level": "professional",
+  "low": 410,
+  "name": "Law and pharmacy degree tuition, Bulgaria",
+  "per": "year",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:ms-decision-438-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ }
+]

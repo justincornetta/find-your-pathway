@@ -182,6 +182,36 @@ TUITION += (
     + both('lv', 0, 6782, 'USD', '2023', 'Free on a state-funded place; the average fee for a paid bachelor\'s place at a public institution is about 6,782 US dollars a year. Medicine and dentistry cost the most.', 'source:lv:eurydice-funding', ('bachelors',))
 )
 
+SOURCES += [
+    _src('source:ro:unibuc-taxe-licenta-2026', 'place:ro', 'Universitatea din București', 'Taxele de școlarizare, studii universitare de licență, anul universitar 2026-2027', 'https://unibuc.ro/wp-content/uploads/2026/03/Taxe-de-scolarizare-Studii-licenta-2026-2027.pdf', kind='fee_schedule'),
+    _src('source:ro:umfcd-oferta-2026', 'place:ro', 'Universitatea de Medicină și Farmacie „Carol Davila” din București', 'Oferta anuală de școlarizare, programe de licență, 2026-2027 (taxa anuală de studii)', 'https://umfcd.ro/wp-content/uploads/2026/ADMITERE_2026/OFERTA_ANUALA_DE_SCOLARIZARE/Oferta%20anuala%20de%20scolarizare%20programe%20de%20licenta.pdf', kind='fee_schedule'),
+    _src('source:ro:eurydice-funding', 'place:ro', 'Eurydice (European Commission)', 'Romania: higher education funding', 'https://eurydice.eacea.ec.europa.eu/eurypedia/romania/higher-education-funding'),
+    _src('source:bg:ms-decision-438-2026', 'place:bg', 'Министерски съвет (Council of Ministers), published by the Ministry of Education and Science', 'Решение № 438 от 3 юни 2026 г. за утвърждаване на таксите за обучение в държавните висши училища за учебната 2026/2027 година', 'https://www.mon.bg/nfs/2026/06/26rh438-taksi-dvu_11062026.pdf', kind='regulation'),
+    _src('source:hu:elte-onkoltseg', 'place:hu', 'Eötvös Loránd Tudományegyetem', 'Költségtérítés / önköltség összege (2026/2027)', 'https://barczi.elte.hu/koltsegterites-onkoltseg-osszege', kind='fee_schedule'),
+    _src('source:hu:semmelweis-aok-felveteli', 'place:hu', 'Semmelweis Egyetem, Általános Orvostudományi Kar', 'Felvételi tájékoztató: általános orvos szak, önköltség összege', 'https://semmelweis.hu/aok/felveteli/felveteli-tajekoztato/'),
+    _src('source:mx:unam-enes-cuota', 'place:mx', 'Universidad Nacional Autónoma de México (ENES León)', '¿Cuál es el monto de la colegiatura e inscripción? La UNAM no cobra colegiatura; cuota reglamentaria anual de 20 centavos', 'https://enes.unam.mx/aspirantes.html'),
+    _src('source:bb:cavehill-ug-fees-2025', 'place:bb', 'The University of the West Indies, Cave Hill', 'Undergraduate financial information 2025/2026 (fee booklet)', 'https://www.cavehill.uwi.edu/studentfinancing/wp-content/uploads/sites/95/Resources/Fees/CH_UG_FeeBooklet_2025-26.pdf', kind='fee_schedule'),
+]
+PLACE_NAME.update({'ro': 'Romania', 'bg': 'Bulgaria', 'hu': 'Hungary', 'mx': 'Mexico', 'ag': 'Antigua and Barbuda', 'dm': 'Dominica', 'gd': 'Grenada',
+                   'kn': 'St Kitts and Nevis', 'lc': 'Saint Lucia', 'vc': 'St Vincent and the Grenadines', 'bz': 'Belize'})
+FREE_STATE = 'Free on a state-funded place. '
+TUITION += (
+    both('ro', 0, 8800, 'RON', '2026-27', FREE_STATE + "On a paid place, the University of Bucharest charges 5,500 to 8,800 lei a year for a first-year bachelor's (law is the highest).", 'source:ro:unibuc-taxe-licenta-2026', ('bachelors',))
+    + both('ro', 0, 19000, 'RON', '2026-27', FREE_STATE + 'On a paid place, Carol Davila University in Bucharest charges 19,000 lei a year for medicine.', 'source:ro:umfcd-oferta-2026', ('medicine',))
+    + [dict(t, sources=[{'source': 'source:ro:unibuc-taxe-licenta-2026'}, {'source': 'source:ro:umfcd-oferta-2026'}]) for t in
+       both('ro', 0, 10000, 'RON', '2026-27', FREE_STATE + 'On a paid place: law 8,800 lei a year at the University of Bucharest, pharmacy 10,000 at Carol Davila.', 'source:ro:unibuc-taxe-licenta-2026', ('professional',))]
+    + both('bg', 270, 570, 'EUR', '2026-27', 'Every student at a state university pays a yearly fee set by the Council of Ministers; for state-funded bachelor\'s places it runs from about 270 euros (Sofia University) to 570.', 'source:bg:ms-decision-438-2026', ('bachelors',))
+    + both('bg', 510, 770, 'EUR', '2026-27', "Council of Ministers yearly fee for a state-funded master's after a bachelor's, for example 510 to 770 euros at Sofia University.", 'source:bg:ms-decision-438-2026', ('graduate',))
+    + both('bg', 480, 800, 'EUR', '2026-27', 'Council of Ministers yearly fee for state-funded places in medicine: 480 euros at Sofia University to 800 in the first year in Varna.', 'source:bg:ms-decision-438-2026', ('medicine',))
+    + both('bg', 410, 600, 'EUR', '2026-27', 'Council of Ministers yearly fee for state-funded places in law (about 410 to 560 euros) and pharmacy (480 to 600).', 'source:bg:ms-decision-438-2026', ('professional',))
+    + both('hu', 0, 590000, 'HUF', '2026-27', 'Free with a state scholarship. Self-funded bachelor\'s students at Eötvös Loránd University pay 295,000 forints a semester (2026 entrants).', 'source:hu:elte-onkoltseg', ('bachelors',))
+    + both('hu', 0, 830000, 'HUF', '2026-27', "Free with a state scholarship. Self-funded master's students at Eötvös Loránd University pay 415,000 forints a semester (2026 entrants).", 'source:hu:elte-onkoltseg', ('graduate',))
+    + both('hu', 0, 3900000, 'HUF', '2026-27', 'Free with a state scholarship. Self-funded medical students at Semmelweis University pay 1,950,000 forints a semester.', 'source:hu:semmelweis-aok-felveteli', ('medicine',))
+    + both('mx', 0, 0, 'MXN', '2026', 'The national university (UNAM) charges no tuition: a yearly fee of 20 centavos, plus any voluntary contribution. State universities set their own fees.', 'source:mx:unam-enes-cuota', ('bachelors', 'medicine', 'professional'))
+)
+for c in ('dm', 'gd', 'kn', 'lc', 'vc', 'bz'):
+    TUITION += both(c, 6300, 16633, 'BBD', '2025-26', 'University of the West Indies, Cave Hill, for students from contributing countries without a campus: tuition of 6,300 Barbados dollars a year, plus up to about 10,300 of discounted economic cost unless your government pays it.', 'source:bb:cavehill-ug-fees-2025', ('bachelors',))
+
 FLAT = ['fr', 'de', 'nl', 'at', 'ch', 'se', 'dk', 'fi', 'pl', 'cz', 'sk', 'ee', 'hr', 'si', 'be', 'it', 'gb', 'ie', 'pt', 'gr', 'mt']
 for t in [t for t in TUITION if t['level'] == 'bachelors' and t['place'].split(':')[1] in FLAT]:
     c = t['place'].split(':')[1]

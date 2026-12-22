@@ -12,7 +12,20 @@
    }
   ],
   "summary": "Coursework in substance use counseling, from a certificate to a master's depending on the credential level you aim for.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 12,
+    "low": 2,
+    "note": "The international minimum is 300 hours of education, about two months full-time; most people take it part-time over a year. A degree route takes longer.",
+    "sources": [
+     {
+      "source": "source:world:icrc-adc-standards"
+     }
+    ],
+    "unit": "months"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",
@@ -801,7 +814,20 @@
     "why": "Research centers that run psychedelic therapy trials"
    }
   ],
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 6,
+    "low": 1,
+    "note": "An online course and about two weeks of in-person training, then supervision through your first participant's treatment.",
+    "sources": [
+     {
+      "source": "source:world:maps-therapy-training"
+     }
+    ],
+    "unit": "months"
+   }
+  ]
  },
  {
   "alsoIn": [

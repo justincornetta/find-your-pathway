@@ -1,0 +1,21 @@
+[
+ {
+  "basis": "University of the West Indies, Cave Hill, for students from contributing countries without a campus: tuition of 6,300 Barbados dollars a year, plus up to about 10,300 of discounted economic cost unless your government pays it.",
+  "checked": "2026-12-18",
+  "currency": "BBD",
+  "high": 16633,
+  "id": "tuition:gd:bachelors",
+  "level": "bachelors",
+  "low": 6300,
+  "name": "Bachelor's degree tuition, Grenada",
+  "per": "year",
+  "place": "place:gd",
+  "sources": [
+   {
+    "source": "source:bb:cavehill-ug-fees-2025"
+   }
+  ],
+  "type": "tuition",
+  "year": "2025-26"
+ }
+]

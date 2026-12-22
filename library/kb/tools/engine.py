@@ -650,6 +650,12 @@ def _school(recs, kb, today, steps, ch):
                     if d > best_d:
                         best, best_d = t, d
             found.append(best)
+        # Associate degrees exist mainly in North American systems: where none is recorded, an
+        # "associate's or bachelor's" step takes the cost of the other levels it allows.
+        if "associate" in levels and len(levels) > 1:
+            i = levels.index("associate")
+            if found[i] is None and any(f for j, f in enumerate(found) if j != i):
+                levels, found = levels[:i] + levels[i + 1:], found[:i] + found[i + 1:]
         if not levels or not all(found) or len({t["currency"] for t in found}) != 1:
             missing.append(line(recs, kb, today, q, levels=levels))
             continue

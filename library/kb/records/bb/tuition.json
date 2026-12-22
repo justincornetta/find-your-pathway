@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:bb:cavehill-ug-fees-2025",
+  "kind": "fee_schedule",
+  "name": "Undergraduate financial information 2025/2026 (fee booklet)",
+  "place": "place:bb",
+  "publisher": "The University of the West Indies, Cave Hill",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cavehill.uwi.edu/studentfinancing/wp-content/uploads/sites/95/Resources/Fees/CH_UG_FeeBooklet_2025-26.pdf"
+ },
+ {
   "id": "source:bb:uwi-cavehill-sponsored",
   "kind": "agency_page",
   "name": "Information for sponsored students: nationals of Barbados",

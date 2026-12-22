@@ -15,7 +15,23 @@
    }
   ],
   "summary": "Hands-on training on FTIR spectrometers and test strips, plus communicating results; programs range from a 7-hour distributed model to months of supervised practice before working alone.",
-  "type": "requirement"
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 3,
+    "low": 0.25,
+    "note": "From a day-long distributed-model course to a few months of supervised practice on a spectrometer.",
+    "sources": [
+     {
+      "source": "source:us:nyc-drug-checking-guide"
+     },
+     {
+      "source": "source:world:substance-distributed-training"
+     }
+    ],
+    "unit": "months"
+   }
+  ]
  },
  {
   "checked": "2026-12-04",

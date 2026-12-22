@@ -1,0 +1,95 @@
+[
+ {
+  "id": "source:ro:eurydice-funding",
+  "kind": "agency_page",
+  "name": "Romania: higher education funding",
+  "place": "place:ro",
+  "publisher": "Eurydice (European Commission)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://eurydice.eacea.ec.europa.eu/eurypedia/romania/higher-education-funding"
+ },
+ {
+  "id": "source:ro:umfcd-oferta-2026",
+  "kind": "fee_schedule",
+  "name": "Oferta anuală de școlarizare, programe de licență, 2026-2027 (taxa anuală de studii)",
+  "place": "place:ro",
+  "publisher": "Universitatea de Medicină și Farmacie „Carol Davila” din București",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://umfcd.ro/wp-content/uploads/2026/ADMITERE_2026/OFERTA_ANUALA_DE_SCOLARIZARE/Oferta%20anuala%20de%20scolarizare%20programe%20de%20licenta.pdf"
+ },
+ {
+  "id": "source:ro:unibuc-taxe-licenta-2026",
+  "kind": "fee_schedule",
+  "name": "Taxele de școlarizare, studii universitare de licență, anul universitar 2026-2027",
+  "place": "place:ro",
+  "publisher": "Universitatea din București",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://unibuc.ro/wp-content/uploads/2026/03/Taxe-de-scolarizare-Studii-licenta-2026-2027.pdf"
+ },
+ {
+  "basis": "Free on a state-funded place. On a paid place, the University of Bucharest charges 5,500 to 8,800 lei a year for a first-year bachelor's (law is the highest).",
+  "checked": "2026-12-18",
+  "currency": "RON",
+  "high": 8800,
+  "id": "tuition:ro:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Romania",
+  "per": "year",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:unibuc-taxe-licenta-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Free on a state-funded place. On a paid place, Carol Davila University in Bucharest charges 19,000 lei a year for medicine.",
+  "checked": "2026-12-18",
+  "currency": "RON",
+  "high": 19000,
+  "id": "tuition:ro:medicine",
+  "level": "medicine",
+  "low": 0,
+  "name": "Medical school tuition, Romania",
+  "per": "year",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:umfcd-oferta-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Free on a state-funded place. On a paid place: law 8,800 lei a year at the University of Bucharest, pharmacy 10,000 at Carol Davila.",
+  "checked": "2026-12-18",
+  "currency": "RON",
+  "high": 10000,
+  "id": "tuition:ro:professional",
+  "level": "professional",
+  "low": 0,
+  "name": "Law and pharmacy degree tuition, Romania",
+  "per": "year",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:unibuc-taxe-licenta-2026"
+   },
+   {
+    "source": "source:ro:umfcd-oferta-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ }
+]

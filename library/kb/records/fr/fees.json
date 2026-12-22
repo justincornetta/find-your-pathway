@@ -1,5 +1,24 @@
 [
  {
+  "amount": 1900,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "EUR",
+  "for": "credential:fr:lawyer",
+  "id": "fee:fr:ecole-avocats",
+  "name": "Lawyers' school (CRFPA) teaching fee",
+  "notes": "Set nationally by the arrêté of 10 July 2025.",
+  "per": "once",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:efb-frais-2026"
+   }
+  ],
+  "stage": "training",
+  "type": "fee"
+ },
+ {
   "amount": 85,
   "audience": "everyone",
   "checked": "2026-12-07",
@@ -32,6 +51,44 @@
   "sources": [
    {
     "source": "source:fr:cnom-2026"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "EUR",
+  "for": "credential:fr:registered-nurse",
+  "id": "fee:fr:oni-cotisation-high",
+  "name": "Nursing order yearly dues (private practice)",
+  "notes": "New graduates pay nothing in the year they qualify.",
+  "per": "year",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:oni-cotisation"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 35,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "EUR",
+  "for": "credential:fr:registered-nurse",
+  "id": "fee:fr:oni-cotisation-low",
+  "name": "Nursing order yearly dues (salaried)",
+  "notes": "New graduates pay nothing in the year they qualify.",
+  "per": "year",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:oni-cotisation"
    }
   ],
   "stage": "renewal",
