@@ -45,6 +45,7 @@ sup.c a{font-size:12px;text-decoration:none;color:var(--vi);margin-left:1px}
 .opp b{color:var(--ink)}
 .opp p{margin:4px 0 0;font-size:14px;color:var(--mut)}
 @media(max-width:900px){.qs3{grid-template-columns:1fr}.total{grid-template-columns:1fr}}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--lav);border-radius:10px;padding:4px;margin:4px 0 2px}.seg button{min-height:40px;border:0;border-radius:8px;background:none;color:var(--ink);font:600 14px/1.2 inherit;cursor:pointer;padding:6px 8px}.seg button[aria-pressed=true]{background:var(--sf);color:var(--head);box-shadow:0 0 0 1px var(--rule)}.seg button:focus-visible{outline:2px solid var(--vi);outline-offset:2px}
 .saved{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 0;font-size:14px}.saved button{height:36px;border:1px solid #CBB8E0;border-radius:999px;background:var(--sf);color:var(--ink);padding:0 14px;cursor:pointer}.saved .sv{display:inline-flex;gap:4px;align-items:center;background:var(--lav);border-radius:999px;padding:0 4px 0 12px}.saved .sv button{border:0;background:none;height:32px;padding:0 8px}.saved small{color:var(--mut)}
 .ol{font-size:14px;color:var(--mut);margin:6px 0 0}.ol b{color:var(--ink)}
 .rsteps .wc{color:var(--muted)}.rsteps .wc b{color:var(--ink);font-weight:600}.rsteps .wanted{display:inline-block;margin-top:2px;padding:0 6px;border-radius:5px;background:var(--stint);color:var(--sdeep);font-size:13px}
@@ -53,8 +54,9 @@ sup.c a{font-size:12px;text-decoration:none;color:var(--vi);margin-left:1px}
 <p class="intro">Answer three questions and see the route from where you are to the career you want: each step, how long it usually takes, what it costs, and the programs, courses, trials and jobs that can help along the way. Every line links to its source.</p>
 <div class="qs3">
 <div class="qn"><h3><i>1</i>What do you want to do?</h3>
-<label for="bmf">Field</label><select id="bmf"></select>
-<label for="bmi">Or start from what you care about</label><select id="bmi"></select>
+<div class="seg" role="group" aria-label="How do you want to find a career?"><button type="button" data-mode="field" aria-pressed="true">By field</button><button type="button" data-mode="interest" aria-pressed="false">By what you care about</button></div>
+<div id="bmfw"><label for="bmf">Field</label><select id="bmf"></select></div>
+<div id="bmiw" hidden><label for="bmi">What you care about</label><select id="bmi"></select></div>
 <label for="bmr">Career</label><select id="bmr"></select></div>
 <div class="qn"><h3><i>2</i>Where?</h3>
 <label for="bmp">Country, state or province</label><select id="bmp"></select></div>
@@ -73,13 +75,13 @@ const $q = s => document.querySelector(s);
 const escH = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const FL = [['clinical','Clinical'],['research','Research'],['pharmacology','Pharmacology'],['facilitation','Facilitation'],['harm-reduction','Harm reduction'],['law-policy','Law and policy'],['education','Education'],['advocacy','Advocacy'],['industry','Industry'],['media','Media']];
 const UNBUILT = [];
-const IL = [['', 'Any (use the field above)'], ['one-on-one-care', 'Working one-on-one with people'], ['science-and-data', 'Science, research and data'], ['plants-and-chemistry', 'Plants, fungi and chemistry'], ['writing-and-media', 'Writing, media and storytelling'], ['law-and-policy', 'Law, policy and rules'], ['business-and-building', 'Business and building things'], ['teaching-and-training', 'Teaching and training'], ['community-and-organizing', 'Community and organizing'], ['spirituality-and-ritual', 'Spirituality and ritual'], ['safety-and-public-health', 'Safety and public health'], ['creative-arts', 'Creative arts'], ['technology', 'Technology']];
+const IL = [['one-on-one-care', 'Working one-on-one with people'], ['science-and-data', 'Science, research and data'], ['plants-and-chemistry', 'Plants, fungi and chemistry'], ['writing-and-media', 'Writing, media and storytelling'], ['law-and-policy', 'Law, policy and rules'], ['business-and-building', 'Business and building things'], ['teaching-and-training', 'Teaching and training'], ['community-and-organizing', 'Community and organizing'], ['spirituality-and-ritual', 'Spirituality and ritual'], ['safety-and-public-health', 'Safety and public health'], ['creative-arts', 'Creative arts'], ['technology', 'Technology']];
 const FN = Object.fromEntries(FL);
 const PW = { established: 'An established profession; psychedelic work is one setting in it.', emerging: 'Emerging: grows with the legal programs and services that run today.', awaiting_approval: 'Depends on approval: grows beyond trials only if psychedelic medicines are approved.' };
 const FK = { grant: 'Grant', scholarship: 'Scholarship', fellowship: 'Fellowship', stipend: 'Stipend', traineeship_grant: 'Traineeship grant', loan_repayment: 'Loan repayment', loan_forgiveness: 'Loan forgiveness', discount: 'Discount' };
 const PS = { live: 'Open now', pilot: 'Pilot', planned: 'Coming' };
 const PT = { scope: 'Scope', liability: 'Liability', business: 'Business', insurance: 'Insurance', records: 'Records and privacy', telehealth: 'Across borders', advertising: 'Advertising' };
-let K = null, st = {field: 'research', interest: '', role: 'role:world:clinical-research-coordinator', place: 'place:us-nj', deg: '', dfield: '', holds: []};
+let K = null, st = {field: 'research', mode: 'field', interest: 'one-on-one-care', role: 'role:world:clinical-research-coordinator', place: 'place:us-nj', deg: '', dfield: '', holds: []};
 try { Object.assign(st, JSON.parse(localStorage.getItem('fyp-route') || '{}')); } catch (e) {}
 const save = () => { try { localStorage.setItem('fyp-route', JSON.stringify(st)); } catch (e) {} };
 // Saved routes: kept in this browser only (no account, nothing sent anywhere); remove any time.
@@ -91,6 +93,8 @@ function savedBar() {
   $q('#bmsv').innerHTML = `<button type="button" data-sv="add">Save this route</button>` + saved.map((x, i) => `<span class="sv"><a href="#route" data-sv="load" data-i="${i}">${escH(nm(x))}</a><button type="button" aria-label="Remove ${escH(nm(x))}" data-sv="del" data-i="${i}">×</button></span>`).join('') + `<small>Saved in this browser only.</small>`;
 }
 document.addEventListener('click', e => {
+  const m = e.target.closest && e.target.closest('.seg [data-mode]');
+  if (m && K) { st.mode = m.dataset.mode; fillRoles(); st.holds = []; render(); return; }
   const b = e.target.closest && e.target.closest('[data-sv]'); if (!b || !K) return;
   e.preventDefault();
   const a = b.dataset.sv, i = +b.dataset.i;
@@ -104,7 +108,9 @@ function fillForm() {
   const R = K.records, roles = Object.values(R).filter(r => r.type === 'role');
   const fields = FL.filter(([k]) => roles.some(r => r.field === k));
   $q('#bmf').innerHTML = fields.map(([k, l]) => `<option value="${k}"${k === st.field ? ' selected' : ''}>${escH(l)}</option>`).join('');
-  $q('#bmi').innerHTML = IL.filter(([k]) => !k || roles.some(r => (r.interests || []).includes(k))).map(([k, l]) => `<option value="${k}"${k === st.interest ? ' selected' : ''}>${escH(l)}</option>`).join('');
+  const ok = IL.filter(([k]) => roles.some(r => (r.interests || []).includes(k)));
+  if (!ok.some(([k]) => k === st.interest)) st.interest = ok[0][0];
+  $q('#bmi').innerHTML = ok.filter(([k]) => roles.some(r => (r.interests || []).includes(k))).map(([k, l]) => `<option value="${k}"${k === st.interest ? ' selected' : ''}>${escH(l)}</option>`).join('');
   fillRoles();
   const pl = Object.values(R).filter(r => r.type === 'place');
   const name = id => (R[id] || {}).name || id;
@@ -119,10 +125,11 @@ function fillForm() {
 }
 function fillRoles() {
   const all = Object.values(K.records).filter(r => r.type === 'role');
-  const byI = st.interest ? all.filter(r => (r.interests || []).includes(st.interest)) : [];
+  const byI = st.mode === 'interest' ? all.filter(r => (r.interests || []).includes(st.interest)) : [];
+  $q('#bmfw').hidden = st.mode === 'interest'; $q('#bmiw').hidden = st.mode !== 'interest';
+  document.querySelectorAll('.seg [data-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === (st.mode || 'field'))));
   const roles = (byI.length ? byI : all.filter(r => r.field === st.field)).sort((a, b) => a.name.localeCompare(b.name));
   if (!roles.some(r => r.id === st.role)) st.role = roles[0].id;
-  $q('#bmf').disabled = !!byI.length;
   $q('#bmr').innerHTML = roles.map(r => `<option value="${r.id}"${r.id === st.role ? ' selected' : ''}>${escH(r.name)}${byI.length ? ' (' + escH(FN[r.field] || r.field) + ')' : ''}</option>`).join('');
 }
 function holdOptions(b) {
