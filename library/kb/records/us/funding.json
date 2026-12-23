@@ -2,11 +2,11 @@
  {
   "amount": {
    "currency": "USD",
-   "high": 75000,
+   "high": 50000,
    "per": "total"
   },
-  "checked": "2026-12-22",
-  "covers": "Up to $75,000 of student loans repaid (or up to $50,000, depending on the discipline) for two years of full-time work; half-time work earns half.",
+  "checked": "2026-12-23",
+  "covers": "Up to $50,000 of student loans repaid for two years of full-time mental or behavioral health work (up to $25,000 half-time), and $5,000 more for clinicians who pass a Spanish-language assessment and serve patients in Spanish. The larger $75,000 award is for primary care only.",
   "eligibility": "Licensed psychologists, clinical social workers, professional counselors, marriage and family therapists, and psychiatric nurse practitioners, physician assistants and physicians working at an approved site in an area short of mental health care.",
   "id": "funding:us:nhsc-lrp",
   "kind": "loan_repayment",
@@ -24,11 +24,11 @@
   ],
   "sources": [
    {
-    "source": "source:us:nhsc-lrp-fact-sheet"
+    "source": "source:us:nhsc-lrp"
    }
   ],
   "type": "funding",
-  "url": "https://nhsc.hrsa.gov/sites/default/files/nhsc/loan-repayment/nhsc-lrp-fact-sheet.pdf"
+  "url": "https://nhsc.hrsa.gov/loan-repayment/nhsc-loan-repayment-program"
  },
  {
   "amount": {

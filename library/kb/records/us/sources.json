@@ -354,15 +354,15 @@
   "url": "https://reports.ncbex.org/charts/chart-7/"
  },
  {
-  "id": "source:us:nhsc-lrp-fact-sheet",
+  "id": "source:us:nhsc-lrp",
   "kind": "agency_page",
-  "name": "National Health Service Corps Loan Repayment Program fact sheet (February 2025)",
+  "name": "National Health Service Corps Loan Repayment Program: award amounts (up to $50,000 for mental and behavioral health care, $75,000 for primary care)",
   "place": "place:us",
   "publisher": "Health Resources and Services Administration (National Health Service Corps)",
-  "retrieved": "2026-12-22",
+  "retrieved": "2026-12-23",
   "tier": "primary",
   "type": "source",
-  "url": "https://nhsc.hrsa.gov/sites/default/files/nhsc/loan-repayment/nhsc-lrp-fact-sheet.pdf"
+  "url": "https://nhsc.hrsa.gov/loan-repayment/nhsc-loan-repayment-program"
  },
  {
   "id": "source:us:nih-lrp",

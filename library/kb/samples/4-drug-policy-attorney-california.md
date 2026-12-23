@@ -70,4 +70,4 @@ The profession exists well beyond psychedelics, and psychedelic work is one sett
 23. [Employment Projections Table 1.2: occupational projections, 2025–35 (all occupations together: 3.5%)](https://www.bls.gov/emp/tables/emp-by-detailed-occupation.htm)
 24. [BLS Occupational Outlook Handbook: Lawyers](https://www.bls.gov/ooh/legal/lawyers.htm)
 
-Data last checked 2026-12-22. Not legal or licensing advice.
+Data last checked 2026-12-23. Not legal or licensing advice.

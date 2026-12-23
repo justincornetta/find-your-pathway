@@ -85,4 +85,4 @@ The profession exists well beyond psychedelics, and psychedelic work is one sett
 26. [Medical Psilocybin Program (Medical Psilocybin Act, program by December 31, 2026)](https://www.nmhealth.org/about/mcpp/mpp/)
 27. [ACRP: Principal Investigator Certification (CPI)](https://acrpnet.org/certification/pi-certification)
 
-Data last checked 2026-12-22. Not legal or licensing advice.
+Data last checked 2026-12-23. Not legal or licensing advice.

@@ -34,7 +34,7 @@ Route: Licensed Professional Counselor (LPC) (original) [13][14][15] (secondary 
 
 ## Ways to pay
 - Minority Fellowship Program (Substance Abuse and Mental Health Services Administration) (fellowship). Scholarships, tuition help and professional training for about 400 master's and postgraduate students a year. Master's and postgraduate students in counseling, social work, psychology, marriage and family therapy, nursing, psychiatry or addiction work who will serve racial and ethnic minority communities. [26]
-- National Health Service Corps Loan Repayment Program (loan repayment). Up to $75,000 of student loans repaid (or up to $50,000, depending on the discipline) for two years of full-time work; half-time work earns half. Licensed psychologists, clinical social workers, professional counselors, marriage and family therapists, and psychiatric nurse practitioners, physician assistants and physicians working at an approved site in an area short of mental health care. [27]
+- National Health Service Corps Loan Repayment Program (loan repayment). Up to $50,000 of student loans repaid for two years of full-time mental or behavioral health work (up to $25,000 half-time), and $5,000 more for clinicians who pass a Spanish-language assessment and serve patients in Spanish. The larger $75,000 award is for primary care only. Licensed psychologists, clinical social workers, professional counselors, marriage and family therapists, and psychiatric nurse practitioners, physician assistants and physicians working at an approved site in an area short of mental health care. [27]
 - Substance Use Disorder Treatment and Recovery Loan Repayment Program (loan repayment). Up to $250,000 of student loans repaid for six years of full-time work at an approved facility. Licensed or credentialed clinicians, nurses, pharmacists, counselors and peer recovery specialists, community health workers and case managers in a full-time substance use treatment job. [28]
 - Public Service Loan Forgiveness (loan forgiveness). Forgives the rest of your federal Direct Loans after 120 qualifying monthly payments. Full-time work (30 hours a week or more) for a government agency or a 501(c)(3) nonprofit while repaying under a qualifying plan; for-profit employers do not qualify. [29]
 
@@ -83,7 +83,7 @@ The profession exists well beyond psychedelics, and psychedelic work is one sett
 24. [PracticeTestGeeks: NCE registration timeline 2026 (fee)](https://lpc.ky.gov/Documents/NCE%20Registration%20Form.pdf)
 25. [NCES Digest of Education Statistics 2022, table 330.50: average graduate tuition and required fees, by control of institution, through 2021-22](https://nces.ed.gov/programs/digest/d22/tables/dt22_330.50.asp)
 26. [Become a Minority Fellowship Program fellow](https://www.samhsa.gov/about/careers/fellowships/minority-fellowship-program/become-mfp-fellow)
-27. [National Health Service Corps Loan Repayment Program fact sheet (February 2025)](https://nhsc.hrsa.gov/sites/default/files/nhsc/loan-repayment/nhsc-lrp-fact-sheet.pdf)
+27. [National Health Service Corps Loan Repayment Program: award amounts (up to $50,000 for mental and behavioral health care, $75,000 for primary care)](https://nhsc.hrsa.gov/loan-repayment/nhsc-loan-repayment-program)
 28. [Apply to the Substance Use Disorder Treatment and Recovery Loan Repayment Program](https://bhw.hrsa.gov/funding/apply-loan-repayment/star-lrp)
 29. [Public Service Loan Forgiveness](https://studentaid.gov/manage-loans/forgiveness-cancellation/public-service)
 30. [IPN Labs: monthly live seminars with researchers and clinicians](https://www.intercollegiatepsychedelics.net/labs)
@@ -94,4 +94,4 @@ The profession exists well beyond psychedelics, and psychedelic work is one sett
 35. [Compass Pathways completes COMP360 psilocybin New Drug Application to the U.S. Food and Drug Administration for treatment-resistant depression (November 9, 2026)](https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Completes-COMP360-Psilocybin-New-Drug-Application-to-U-S--FDA-for-Treatment-Resistant-Depression/default.aspx)
 36. [Medical Psilocybin Program (Medical Psilocybin Act, program by December 31, 2026)](https://www.nmhealth.org/about/mcpp/mpp/)
 
-Data last checked 2026-12-22. Not legal or licensing advice.
+Data last checked 2026-12-23. Not legal or licensing advice.

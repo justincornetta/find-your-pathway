@@ -51,4 +51,4 @@ The profession exists well beyond psychedelics, and psychedelic work is one sett
 13. [Launch your business: structure, registration, tax ID numbers, licenses and permits, insurance](https://www.sba.gov/counseling/launch-your-business/)
 14. [Employment Projections Table 1.2: occupational projections, 2025–35 (all occupations together: 3.5%)](https://www.bls.gov/emp/tables/emp-by-detailed-occupation.htm)
 
-Data last checked 2026-12-22. Not legal or licensing advice.
+Data last checked 2026-12-23. Not legal or licensing advice.
