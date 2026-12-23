@@ -24,14 +24,15 @@ def run(expect, failures):
                 fw.main(["--today", "2026-12-23", *argv])
         queue = lambda: [q for q in json.load(open(fw.QUEUE)) if q["status"] == "open"]
 
-        open(page, "w").write("<p>The maximum award is $7,395 for 2026–27. Apply by June 30, 2027.</p>")
+        PAD = " Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid. Grants help students pay for college and do not have to be repaid."
+        open(page, "w").write("<p>The maximum award is $7,395 for 2026–27. Apply by June 30, 2027." + PAD + "</p>")
         call("check", "--offline", pages)
         expect(queue() == [] and "funding:zz:grant" in json.load(open(fw.SNAP)),
                "funding watch: a page that matches its record sets a baseline and opens nothing", failures)
         call("check", "--offline", pages)
         expect(queue() == [], "funding watch: an unchanged page opens nothing", failures)
 
-        open(page, "w").write("<p>The maximum award is $7,500 for 2027–28. Apply by June 30, 2028.</p>")
+        open(page, "w").write("<p>The maximum award is $7,500 for 2027–28. Apply by June 30, 2028." + PAD + "</p>")
         call("check", "--offline", pages)
         kinds = sorted(q["kind"] for q in queue())
         changed = next((q for q in queue() if q["kind"] == "figures_changed"), {})
@@ -54,6 +55,14 @@ def run(expect, failures):
         call("check", "--offline", pages)
         expect([q["kind"] for q in queue()] == ["unreachable"], "funding watch: a page that will not load is flagged", failures)
 
+        open(page, "w").write("<html><script>app()</script><div id=root></div></html>")
+        call("check", "--offline", pages)
+        expect(sorted(q["kind"] for q in queue()) == ["needs_browser", "unreachable"],
+               "funding watch: a page that builds itself with scripts is flagged for a browser check", failures)
+        open(os.path.join(pages, "funding_zz_grant.txt"), "w").write("The maximum award is $7,500 for 2027–28. Apply by June 30, 2028." + PAD)
+        before = len(queue())
+        call("check", "--pages", pages)
+        expect(len(queue()) == before, "funding watch: text saved from a browser is read in place of the page", failures)
         draft = os.path.join(tmp, "draft.json")
         json.dump({"id": "funding:zz:new", "name": "New fund", "place": "place:zz", "kind": "scholarship", "url": "https://example.org/n",
                    "covers": "Pays.", "sources": [{"source": "source:zz:s"}]}, open(draft, "w"))

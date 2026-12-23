@@ -6,7 +6,7 @@ reads each funding record's page, compares what it finds with the record and wit
 and puts anything that changed in a review queue for a person (the funding coordinator) to approve or hold.
 New funding found by research goes in the same queue as a held draft and is shown to members only once approved.
 
-  funding_watch.py check [--offline DIR] [--only ID]   read the pages, update the queue
+  funding_watch.py check [--offline DIR | --pages DIR] [--only ID]   read the pages, update the queue
   funding_watch.py queue                               list open items
   funding_watch.py approve ITEM [--note TEXT]          accept what the page says now; the record counts as checked today
   funding_watch.py hold ITEM [--note TEXT]             hide the record from members until it is fixed
@@ -14,7 +14,8 @@ New funding found by research goes in the same queue as a held draft and is show
 
 Files: library/kb/review/funding-queue.json (the queue), funding-snapshots.json (what was last approved) and
 FUNDING-REVIEW.md (the queue for people). --offline reads saved pages (DIR/<record id with : as _>.html) instead
-of the web, for tests and for machines without network access. --today sets the date (default: today).
+of the web, for tests and for machines without network access; --pages uses saved pages (.html, or .txt as copied from a
+browser) where there are any and the web for the rest, for sites that block automated reading or build pages with scripts. --today sets the date (default: today).
 Changing a record (approve, hold, draft) needs a rebuild: python3 library/kb/tools/build_connect.py.
 """
 import argparse, datetime as dt, glob, hashlib, html, json, os, re, sys, urllib.request
@@ -26,7 +27,9 @@ REVIEW = os.path.join(KB, 'review')
 QUEUE = os.path.join(REVIEW, 'funding-queue.json')
 SNAP = os.path.join(REVIEW, 'funding-snapshots.json')
 REPORT = os.path.join(REVIEW, 'FUNDING-REVIEW.md')
-UA = 'IPN-Find-Your-Pathway-funding-check/1.0 (+https://www.intercollegiatepsychedelics.net/connect)'
+HEADERS = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15 IPN-funding-check',
+           'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,application/pdf;q=0.8,*/*;q=0.5', 'Accept-Language': 'en-US,en;q=0.9'}
+SHELL = 1500  # fewer visible characters than this: the page builds itself with scripts
 SYMBOL = {'USD': '$', 'GBP': '£', 'EUR': '€', 'CAD': '$', 'AUD': '$'}
 MONTHS = 'January|February|March|April|May|June|July|August|September|October|November|December'
 MONEY = re.compile(r'(?:US\$|C\$|A\$|[$£€])\s?\d{1,3}(?:,\d{3})+(?:\.\d+)?|(?:US\$|C\$|A\$|[$£€])\s?\d+(?:\.\d+)?')
@@ -55,14 +58,30 @@ def text_of(page):
     return re.sub(r'\s+', ' ', html.unescape(page)).strip()
 
 
-def fetch(url, offline, rid):
-    """(status, text or None, pdf hash or None). Offline reads a saved page; a missing one counts as unreachable.
-    A PDF is not read: its bytes are hashed, so a person is asked to read it only when it changes."""
+def saved(folder, rid):
+    """A page saved for this record: .html is read as a page, .txt as its visible words (as a browser copies them)."""
+    base = os.path.join(folder, rid.replace(':', '_'))
+    if os.path.exists(base + '.txt'):
+        return re.sub(r'\s+', ' ', open(base + '.txt', encoding='utf-8').read()).strip()
+    if os.path.exists(base + '.html'):
+        return text_of(open(base + '.html', encoding='utf-8').read())
+    return None
+
+
+def fetch(url, offline, rid, pages=None):
+    """(status, text or None, pdf hash or None). --offline reads only saved pages (a missing one counts as
+    unreachable); --pages uses a saved page when there is one and the web otherwise, for sites that refuse
+    automated reading or build their pages with scripts. A PDF is not read: its bytes are hashed, so a person
+    is asked to read it only when it changes."""
+    for folder in (offline, pages):
+        if folder:
+            t = saved(folder, rid)
+            if t is not None:
+                return 200, t, None
     if offline:
-        p = os.path.join(offline, rid.replace(':', '_') + '.html')
-        return (200, text_of(open(p, encoding='utf-8').read()), None) if os.path.exists(p) else (404, None, None)
+        return 404, None, None
     try:
-        req = urllib.request.Request(url, headers={'User-Agent': UA})
+        req = urllib.request.Request(url, headers=HEADERS)
         with urllib.request.urlopen(req, timeout=25) as resp:
             body = resp.read(8_000_000)
             if body[:5] == b'%PDF-':
@@ -100,7 +119,7 @@ def check(args):
     for f, r in funding_files():
         if args.only and r['id'] != args.only:
             continue
-        status, text, pdf = fetch(r['url'], args.offline, r['id'])
+        status, text, pdf = fetch(r['url'], args.offline, r['id'], args.pages)
         found = facts(text) if text else None
         digest = hashlib.sha256(text.encode()).hexdigest()[:16] if text else pdf
         old = snaps.get(r['id'])
@@ -110,6 +129,10 @@ def check(args):
                 snaps[r['id']] = {'url': r['url'], 'hash': pdf, 'facts': None, 'approved': today, 'baseline': True}
             elif old.get('hash') != pdf:
                 problems.append(('pdf', 'The PDF changed since the last approval; read it to confirm the amounts and dates.', {}))
+        elif text is None and status in (401, 403, 429):
+            problems.append(('blocked', f'The site refuses automated reading (status {status}). Check the page in a browser, or save its text with --pages.', {}))
+        elif text is not None and len(text) < SHELL:
+            problems.append(('needs_browser', 'The page builds itself with scripts, so its figures could not be read. Check it in a browser, or save its text with --pages.', {}))
         elif text is None:
             problems.append(('unreachable', f'The page did not load (status {status or "no answer"}); it may have moved.', {}))
         else:
@@ -215,7 +238,7 @@ def draft(args):
     print(f'{rec["id"]} added as a held draft (item {queue[-1]["item"]}). Validate and rebuild: python3 library/kb/tools/build_connect.py')
 
 
-KIND_ORDER = ['unreachable', 'amount_missing', 'figures_changed', 'new', 'pdf', 'text_changed']
+KIND_ORDER = ['unreachable', 'amount_missing', 'figures_changed', 'new', 'pdf', 'blocked', 'needs_browser', 'text_changed']
 
 
 def report(queue):
@@ -238,7 +261,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--today', default=dt.date.today().isoformat())
     sub = ap.add_subparsers(dest='cmd', required=True)
-    c = sub.add_parser('check'); c.add_argument('--offline'); c.add_argument('--only')
+    c = sub.add_parser('check'); c.add_argument('--offline'); c.add_argument('--pages'); c.add_argument('--only')
     sub.add_parser('queue')
     for name in ('approve', 'hold'):
         p = sub.add_parser(name); p.add_argument('item'); p.add_argument('--note')

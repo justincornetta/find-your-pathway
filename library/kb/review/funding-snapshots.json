@@ -1,0 +1,79 @@
+{
+ "funding:eu:erasmus-traineeships": {
+  "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/traineeships-abroad-for-students",
+  "hash": "0460d5ebba650cd5",
+  "facts": {
+   "money": [],
+   "dates": [
+    "1 October 2026"
+   ],
+   "percents": []
+  },
+  "approved": "2026-12-23",
+  "baseline": true
+ },
+ "funding:gb:nhs-lsf-training-grant": {
+  "url": "https://www.nhsbsa.nhs.uk/nhs-learning-support-fund-lsf/training-grant",
+  "hash": "a169d9293bd989cb",
+  "facts": {
+   "money": [
+    "£1,000",
+    "£5,000"
+   ],
+   "dates": [],
+   "percents": []
+  },
+  "approved": "2026-12-23",
+  "baseline": true
+ },
+ "funding:us:nih-lrp": {
+  "url": "https://grants.nih.gov/funding/funding-categories/lrp",
+  "hash": "ab4e4a4c7bda10b6",
+  "facts": {
+   "money": [
+    "$50,000"
+   ],
+   "dates": [
+    "April 15, 2026",
+    "January 2, 2026",
+    "July 1, 2026",
+    "July 1, 2027",
+    "March 16, 2026",
+    "November 19, 2026",
+    "October 6, 2026",
+    "October 7, 2026",
+    "September 1, 2026",
+    "September 24, 2024"
+   ],
+   "percents": []
+  },
+  "approved": "2026-12-23",
+  "baseline": true
+ },
+ "funding:us:nsf-grfp": {
+  "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+  "hash": "022330ebc15d0d5c",
+  "facts": {
+   "money": [
+    "$159,000",
+    "$16,000",
+    "$3,083",
+    "$37,000",
+    "$53,000"
+   ],
+   "dates": [
+    "August 25, 2026",
+    "October 19, 2026",
+    "October 2, 2026",
+    "October 20, 2026",
+    "October 22, 2026",
+    "October 23, 2026"
+   ],
+   "percents": [
+    "100%"
+   ]
+  },
+  "approved": "2026-12-23",
+  "baseline": true
+ }
+}
