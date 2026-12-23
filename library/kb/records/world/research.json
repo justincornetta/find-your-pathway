@@ -1755,8 +1755,27 @@
   "checked": "2026-12-03",
   "field": "research",
   "id": "role:world:biostatistician",
+  "interests": [
+   "science-and-data",
+   "technology"
+  ],
   "libraryOutcome": "researcher",
   "name": "Biostatistician",
+  "outlook": {
+   "growth": {
+    "code": "15-2041",
+    "percent": 11.0,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Statisticians",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:clinical-data-manager",
@@ -1781,8 +1800,16 @@
   ],
   "field": "research",
   "id": "role:world:clinical-data-manager",
+  "interests": [
+   "science-and-data",
+   "technology"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Clinical data manager",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:biostatistician"
@@ -1813,8 +1840,15 @@
   ],
   "field": "research",
   "id": "role:world:clinical-research-associate",
+  "interests": [
+   "science-and-data"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Clinical research associate (monitor)",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:clinical-research-coordinator"
@@ -1848,8 +1882,15 @@
   ],
   "field": "research",
   "id": "role:world:clinical-research-coordinator",
+  "interests": [
+   "science-and-data"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Clinical research coordinator",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychedelic-researcher",
@@ -1877,9 +1918,28 @@
   ],
   "field": "research",
   "id": "role:world:clinical-research-nurse",
+  "interests": [
+   "science-and-data",
+   "one-on-one-care"
+  ],
   "libraryOutcome": "nurse",
   "licensed": true,
   "name": "Clinical research nurse",
+  "outlook": {
+   "growth": {
+    "code": "29-1141",
+    "percent": 5.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Registered nurses",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:clinical-research-coordinator"
@@ -1902,8 +1962,16 @@
   ],
   "field": "research",
   "id": "role:world:irb-professional",
+  "interests": [
+   "science-and-data",
+   "law-and-policy"
+  ],
   "libraryOutcome": "researcher",
   "name": "Research ethics and IRB professional",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:clinical-research-coordinator"
@@ -1926,8 +1994,26 @@
   },
   "field": "research",
   "id": "role:world:psychedelic-neuroscientist",
+  "interests": [
+   "science-and-data"
+  ],
   "libraryOutcome": "neuro",
   "name": "Psychedelic neuroscientist",
+  "outlook": {
+   "growth": {
+    "code": "19-1042",
+    "percent": 12.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Medical scientists, except epidemiologists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -1964,8 +2050,26 @@
   ],
   "field": "research",
   "id": "role:world:psychedelic-researcher",
+  "interests": [
+   "science-and-data"
+  ],
   "libraryOutcome": "researcher",
   "name": "Psychedelic clinical researcher",
+  "outlook": {
+   "growth": {
+    "code": "19-1042",
+    "percent": 12.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Medical scientists, except epidemiologists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -2001,8 +2105,16 @@
   "checked": "2026-12-03",
   "field": "research",
   "id": "role:world:psychedelic-social-scientist",
+  "interests": [
+   "science-and-data",
+   "writing-and-media"
+  ],
   "libraryOutcome": "anthro",
   "name": "Social science and humanities researcher",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychedelic-researcher"
@@ -2026,8 +2138,27 @@
   },
   "field": "research",
   "id": "role:world:public-health-researcher",
+  "interests": [
+   "science-and-data",
+   "safety-and-public-health"
+  ],
   "libraryOutcome": "harm",
   "name": "Public health and epidemiology researcher",
+  "outlook": {
+   "growth": {
+    "code": "19-1041",
+    "percent": 18.7,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Epidemiologists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychedelic-social-scientist"
@@ -2052,8 +2183,16 @@
   ],
   "field": "research",
   "id": "role:world:regulatory-affairs-specialist",
+  "interests": [
+   "science-and-data",
+   "law-and-policy"
+  ],
   "libraryOutcome": "drugdev",
   "name": "Regulatory affairs specialist",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychedelic-researcher"
@@ -2076,8 +2215,26 @@
   },
   "field": "research",
   "id": "role:world:research-program-manager",
+  "interests": [
+   "science-and-data"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Research program manager or center director",
+  "outlook": {
+   "growth": {
+    "code": "11-9121",
+    "percent": 8.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Natural sciences managers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychedelic-researcher",
@@ -2098,8 +2255,26 @@
   "checked": "2026-12-03",
   "field": "research",
   "id": "role:world:research-technician",
+  "interests": [
+   "science-and-data"
+  ],
   "libraryOutcome": "neuro",
   "name": "Research technician",
+  "outlook": {
+   "growth": {
+    "code": "19-4021",
+    "percent": 7.4,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Biological technicians",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychedelic-neuroscientist"

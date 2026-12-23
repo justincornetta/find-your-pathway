@@ -22,6 +22,17 @@
   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02005L0036-20250710"
  },
  {
+  "id": "source:eu:ec-blue-book",
+  "kind": "agency_page",
+  "name": "Blue Book traineeship programme (five months, paid)",
+  "place": "place:eu",
+  "publisher": "European Commission",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://traineeships.ec.europa.eu/index_en"
+ },
+ {
   "id": "source:eu:ecp-doc",
   "kind": "standard_doc",
   "name": "The European Certificate of Psychotherapy, version 9.0 (voted March 2025)",
@@ -53,6 +64,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/spravato"
+ },
+ {
+  "id": "source:eu:ema-traineeship",
+  "kind": "agency_page",
+  "name": "Traineeship programme (ten months in Amsterdam, monthly stipend)",
+  "place": "place:eu",
+  "publisher": "European Medicines Agency",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://careers.ema.europa.eu/content/Traineeship/"
  },
  {
   "id": "source:eu:ema-under-evaluation",
@@ -88,6 +110,17 @@
   "url": "https://europa.eu/youreurope/citizens/work/professional-qualifications/european-professional-card/index_en.htm"
  },
  {
+  "id": "source:eu:erasmus-traineeships",
+  "kind": "agency_page",
+  "name": "Traineeships abroad for students",
+  "place": "place:eu",
+  "publisher": "European Commission (Erasmus+)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/traineeships-abroad-for-students"
+ },
+ {
   "id": "source:eu:euda-cannabis-faq",
   "kind": "agency_page",
   "name": "EUDA: How do EU countries respond to illegal use and supply of cannabis? (no harmonised EU law on personal possession)",
@@ -97,6 +130,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.euda.europa.eu/publications/faqs/cannabis-laws-in-europe-faq/how-do-eu-countries-respond-illegal-use-and-supply-cannabis_en"
+ },
+ {
+  "id": "source:eu:euda-jobs",
+  "kind": "agency_page",
+  "name": "Job vacancies at the EUDA: traineeships",
+  "place": "place:eu",
+  "publisher": "European Union Drugs Agency",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.euda.europa.eu/about/jobs_en"
  },
  {
   "id": "source:eu:europsy-apply",

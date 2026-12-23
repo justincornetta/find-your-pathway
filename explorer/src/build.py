@@ -17,7 +17,11 @@ import engine
 
 KEEP = {
     'place': ['name', 'parent', 'members', 'level'],
-    'role': ['name', 'field', 'related', 'licensed', 'credentials', 'summary', 'licenseVia'],
+    'role': ['name', 'field', 'alsoIn', 'related', 'licensed', 'credentials', 'summary', 'licenseVia', 'outlook', 'interests'],
+    'funding': ['name', 'kind', 'provider', 'url', 'covers', 'eligibility', 'amount', 'roles', 'fields', 'levels', 'stepKinds'],
+    'program': ['name', 'kind', 'status', 'url', 'does', 'roles', 'fields', 'stepKinds', 'projectTypes'],
+    'practice': ['name', 'topic', 'summary', 'roles', 'fields', 'licensed'],
+    'signal': ['name', 'summary', 'date', 'fields', 'roles'],
     'route': ['name', 'kind', 'role', 'credential', 'from', 'steps', 'fees', 'summary'],
     'requirement': ['name', 'kind', 'summary', 'quantity', 'refs', 'anyOf', 'conditions', 'typicalTime', 'tuitionLevel', 'timing'],
     'tuition': ['name', 'level', 'low', 'high', 'currency', 'per', 'year', 'basis'],
@@ -46,6 +50,7 @@ def engine_json(kb):
             d = {k: r[k] for k in ('id', 'type', 'name')}
         out[r['id']] = d
         used.update(c['source'] for c in r.get('sources') or [])
+        used.update(c['source'] for c in ((r.get('outlook') or {}).get('growth') or {}).get('sources') or [])
         for e in r.get('typicalTime') or []:
             used.update(c['source'] for c in e['sources'])
     used.add(engine.WORK_YEAR_SOURCE)

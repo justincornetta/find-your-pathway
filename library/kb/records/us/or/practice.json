@@ -1,0 +1,22 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "practice:us-or:facilitator-scope",
+  "name": "Oregon psilocybin facilitators: what the license does not cover",
+  "place": "place:us-or",
+  "roles": [
+   "role:world:psilocybin-facilitator",
+   "role:world:facilitator-trainer",
+   "role:world:practicum-supervisor",
+   "role:world:integration-coach"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:oar-333-333-practicum"
+   }
+  ],
+  "summary": "A facilitator may not diagnose or treat physical or mental health conditions, may not handle psilocybin products during a session, and may run administration sessions only at a licensed service center. Facilitators who also hold a counseling, psychology, medical, nursing, social work, naturopathy or pharmacy license must tell the Oregon Health Authority, and may then offer that care in preparation and integration sessions after telling the client.",
+  "topic": "scope",
+  "type": "practice"
+ }
+]

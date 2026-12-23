@@ -121,6 +121,17 @@
   "url": "https://kfs.medizin.unibas.ch/en/projects/"
  },
  {
+  "id": "source:ch:who-internships",
+  "kind": "agency_page",
+  "name": "WHO Internship Programme (6 to 24 weeks; eligibility)",
+  "place": "place:ch",
+  "publisher": "World Health Organization",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.who.int/careers/internship-programme"
+ },
+ {
   "id": "source:ch:zh-bab",
   "kind": "fee_schedule",
   "name": "Canton of Zurich: apply for a practice licence (1,000 francs for physicians and psychotherapists; 800 for other health professions)",

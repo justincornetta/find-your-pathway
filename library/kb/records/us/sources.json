@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:us:bls-ep-table-1-2",
+  "kind": "dataset",
+  "name": "Employment Projections Table 1.2: occupational projections, 2025–35 (all occupations together: 3.5%)",
+  "place": "place:us",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/emp/tables/emp-by-detailed-occupation.htm"
+ },
+ {
   "id": "source:us:cfr-1301-18",
   "kind": "regulation",
   "name": "21 CFR 1301.18, Research protocols (2025 annual edition)",
@@ -23,6 +34,17 @@
   "type": "source",
   "url": "https://www.govinfo.gov/content/pkg/CFR-2011-title21-vol9/pdf/CFR-2011-title21-vol9-sec1307-31.pdf",
   "version": "April 1, 2011 edition"
+ },
+ {
+  "id": "source:us:compass-comp360-nda",
+  "kind": "agency_page",
+  "name": "Compass Pathways completes COMP360 psilocybin New Drug Application to the U.S. Food and Drug Administration for treatment-resistant depression (November 9, 2026)",
+  "place": "place:us",
+  "publisher": "Compass Pathways",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Completes-COMP360-Psilocybin-New-Drug-Application-to-U-S--FDA-for-Treatment-Resistant-Depression/default.aspx"
  },
  {
   "id": "source:us:crs-lsb11424",
@@ -128,6 +150,17 @@
   "url": "https://www.dea.gov/press-releases/2026/12/02/dea-finalizes-special-registration-for-telemedicine-establishing"
  },
  {
+  "id": "source:us:ecfr-45-160-103",
+  "kind": "regulation",
+  "name": "45 CFR 160.103: definitions (covered entity, business associate)",
+  "place": "place:us",
+  "publisher": "Electronic Code of Federal Regulations",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ecfr.gov/current/title-45/section-160.103"
+ },
+ {
   "effective": "2026-04-18",
   "id": "source:us:eo-14401",
   "kind": "agency_page",
@@ -200,6 +233,28 @@
   "url": "https://regulations.justia.com/regulations/fedreg/2026/12/02/2026-24421.html"
  },
  {
+  "id": "source:us:fsa-pell-grant",
+  "kind": "agency_page",
+  "name": "Federal Pell Grants: award amounts (maximum $7,395 for 2026–27)",
+  "place": "place:us",
+  "publisher": "Federal Student Aid, U.S. Department of Education",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://studentaid.gov/understand-aid/types/grants/pell/"
+ },
+ {
+  "id": "source:us:fsa-pslf",
+  "kind": "agency_page",
+  "name": "Public Service Loan Forgiveness",
+  "place": "place:us",
+  "publisher": "Federal Student Aid, U.S. Department of Education",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://studentaid.gov/manage-loans/forgiveness-cancellation/public-service"
+ },
+ {
   "id": "source:us:hcplive-mdma-nda",
   "kind": "agency_page",
   "name": "HCPLive: MDMA-Assisted Therapy NDA Resubmitted to FDA for PTSD (Aug 10, 2026)",
@@ -209,6 +264,28 @@
   "tier": "secondary",
   "type": "source",
   "url": "https://www.hcplive.com/view/mdma-assisted-therapy-nda-resubmitted-fda-ptsd"
+ },
+ {
+  "id": "source:us:hrsa-nurse-corps-lrp",
+  "kind": "agency_page",
+  "name": "Apply to the Nurse Corps Loan Repayment Program",
+  "place": "place:us",
+  "publisher": "Health Resources and Services Administration, Bureau of Health Workforce",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://bhw.hrsa.gov/funding/apply-loan-repayment/nurse-corps"
+ },
+ {
+  "id": "source:us:hrsa-star-lrp",
+  "kind": "agency_page",
+  "name": "Apply to the Substance Use Disorder Treatment and Recovery Loan Repayment Program",
+  "place": "place:us",
+  "publisher": "Health Resources and Services Administration, Bureau of Health Workforce",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://bhw.hrsa.gov/funding/apply-loan-repayment/star-lrp"
  },
  {
   "id": "source:us:marijuana-hearing-paused",
@@ -275,6 +352,72 @@
   "tier": "official_aggregator",
   "type": "source",
   "url": "https://reports.ncbex.org/charts/chart-7/"
+ },
+ {
+  "id": "source:us:nhsc-lrp-fact-sheet",
+  "kind": "agency_page",
+  "name": "National Health Service Corps Loan Repayment Program fact sheet (February 2025)",
+  "place": "place:us",
+  "publisher": "Health Resources and Services Administration (National Health Service Corps)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nhsc.hrsa.gov/sites/default/files/nhsc/loan-repayment/nhsc-lrp-fact-sheet.pdf"
+ },
+ {
+  "id": "source:us:nih-lrp",
+  "kind": "agency_page",
+  "name": "Loan Repayment Programs (up to $50,000 a year of qualified educational debt)",
+  "place": "place:us",
+  "publisher": "National Institutes of Health",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://grants.nih.gov/funding/funding-categories/lrp"
+ },
+ {
+  "id": "source:us:nsf-grfp-26-526",
+  "kind": "agency_page",
+  "name": "NSF 26-526: Graduate Research Fellowship Program solicitation ($37,000 stipend and $16,000 cost of education allowance a year, three years)",
+  "place": "place:us",
+  "publisher": "U.S. National Science Foundation",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation"
+ },
+ {
+  "id": "source:us:psypact-telepsychology",
+  "kind": "agency_page",
+  "name": "Practicing telepsychology under PSYPACT",
+  "place": "place:us",
+  "publisher": "Psychology Interjurisdictional Compact (PSYPACT) Commission",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psypact.gov/general/custom.asp?page=telepsychology"
+ },
+ {
+  "id": "source:us:samhsa-mfp",
+  "kind": "agency_page",
+  "name": "Become a Minority Fellowship Program fellow",
+  "place": "place:us",
+  "publisher": "Substance Abuse and Mental Health Services Administration",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.samhsa.gov/about/careers/fellowships/minority-fellowship-program/become-mfp-fellow"
+ },
+ {
+  "id": "source:us:sba-launch-business",
+  "kind": "agency_page",
+  "name": "Launch your business: structure, registration, tax ID numbers, licenses and permits, insurance",
+  "place": "place:us",
+  "publisher": "U.S. Small Business Administration",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.sba.gov/counseling/launch-your-business/"
  },
  {
   "id": "source:us:spravato-rems",

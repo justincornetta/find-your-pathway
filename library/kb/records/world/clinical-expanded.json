@@ -382,9 +382,28 @@
   "checked": "2026-12-04",
   "field": "clinical",
   "id": "role:world:art-therapist",
+  "interests": [
+   "one-on-one-care",
+   "creative-arts"
+  ],
   "libraryOutcome": "counselor",
   "licensed": true,
   "name": "Art therapist",
+  "outlook": {
+   "growth": {
+    "code": "29-1129",
+    "percent": 12.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Therapists, all other",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychedelic-assisted-therapist"
@@ -410,8 +429,27 @@
   ],
   "field": "clinical",
   "id": "role:world:chaplain",
+  "interests": [
+   "one-on-one-care",
+   "spirituality-and-ritual"
+  ],
   "libraryOutcome": "philosophy",
   "name": "Chaplain or spiritual care provider",
+  "outlook": {
+   "growth": {
+    "code": "21-2011",
+    "percent": 2.4,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Clergy",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -439,9 +477,28 @@
   ],
   "field": "clinical",
   "id": "role:world:dance-movement-therapist",
+  "interests": [
+   "one-on-one-care",
+   "creative-arts"
+  ],
   "libraryOutcome": "counselor",
   "licensed": true,
   "name": "Dance/movement therapist",
+  "outlook": {
+   "growth": {
+    "code": "29-1129",
+    "percent": 12.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Therapists, all other",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychedelic-assisted-therapist",
@@ -462,9 +519,28 @@
   "checked": "2026-12-04",
   "field": "clinical",
   "id": "role:world:drama-therapist",
+  "interests": [
+   "one-on-one-care",
+   "creative-arts"
+  ],
   "libraryOutcome": "counselor",
   "licensed": true,
   "name": "Drama therapist",
+  "outlook": {
+   "growth": {
+    "code": "29-1129",
+    "percent": 12.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Therapists, all other",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychedelic-assisted-therapist"
@@ -484,9 +560,28 @@
   "checked": "2026-12-04",
   "field": "clinical",
   "id": "role:world:music-therapist",
+  "interests": [
+   "one-on-one-care",
+   "creative-arts"
+  ],
   "libraryOutcome": "counselor",
   "licensed": true,
   "name": "Music therapist",
+  "outlook": {
+   "growth": {
+    "code": "29-1129",
+    "percent": 12.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Therapists, all other",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychedelic-assisted-therapist",
@@ -504,9 +599,27 @@
   "checked": "2026-12-04",
   "field": "clinical",
   "id": "role:world:occupational-therapist",
+  "interests": [
+   "one-on-one-care"
+  ],
   "libraryOutcome": "counselor",
   "licensed": true,
   "name": "Occupational therapist",
+  "outlook": {
+   "growth": {
+    "code": "29-1122",
+    "percent": 14.8,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Occupational therapists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychedelic-assisted-therapist"
@@ -536,8 +649,17 @@
   ],
   "field": "harm-reduction",
   "id": "role:world:peer-support-specialist",
+  "interests": [
+   "safety-and-public-health",
+   "community-and-organizing",
+   "one-on-one-care"
+  ],
   "libraryOutcome": "harm",
   "name": "Peer support specialist",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:addiction-counselor"

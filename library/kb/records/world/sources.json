@@ -33,6 +33,17 @@
   "url": "https://www.cxc.org/SiteAssets/RENR/RENR%20Prep%20Guide%20with%20Sample%20Test_5September2014.pdf"
  },
  {
+  "id": "source:world:icf-code-of-ethics",
+  "kind": "standard_doc",
+  "name": "ICF Code of Ethics",
+  "place": "place:world",
+  "publisher": "International Coaching Federation",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://coachingfederation.org/credentialing/coaching-ethics/icf-code-of-ethics/"
+ },
+ {
   "id": "source:world:icrc-adc-standards",
   "kind": "agency_page",
   "name": "Alcohol & Drug Counselor (ADC) minimum standards: 300 hours of education",
@@ -42,6 +53,39 @@
   "tier": "primary",
   "type": "source",
   "url": "https://internationalcredentialing.org/icrc-credentials/credentials/"
+ },
+ {
+  "id": "source:world:ipn-connect",
+  "kind": "agency_page",
+  "name": "IPN Connect: find your path and build experience in psychedelics",
+  "place": "place:world",
+  "publisher": "Intercollegiate Psychedelics Network",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.intercollegiatepsychedelics.net/connect"
+ },
+ {
+  "id": "source:world:ipn-labs",
+  "kind": "agency_page",
+  "name": "IPN Labs: monthly live seminars with researchers and clinicians",
+  "place": "place:world",
+  "publisher": "Intercollegiate Psychedelics Network",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.intercollegiatepsychedelics.net/labs"
+ },
+ {
+  "id": "source:world:ipn-mentorship",
+  "kind": "agency_page",
+  "name": "IPN Mentorship: get a mentor who works in psychedelics",
+  "place": "place:world",
+  "publisher": "Intercollegiate Psychedelics Network",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.intercollegiatepsychedelics.net/mentorship"
  },
  {
   "id": "source:world:maps-therapy-training",

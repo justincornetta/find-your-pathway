@@ -1,0 +1,95 @@
+[
+ {
+  "checked": "2026-12-22",
+  "does": "A paid, one-year research fellowship in a psychedelic lab, with mentorship and professional development. Share your interest to hear when applications open.",
+  "fields": [
+   "research",
+   "pharmacology"
+  ],
+  "id": "program:world:connect-fellowship",
+  "kind": "fellowship",
+  "name": "IPN Connect Fellowship",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:ipn-connect"
+   }
+  ],
+  "status": "planned",
+  "stepKinds": [
+   "research_experience",
+   "fellowship",
+   "position"
+  ],
+  "type": "program",
+  "url": "https://www.intercollegiatepsychedelics.net/connect"
+ },
+ {
+  "checked": "2026-12-22",
+  "does": "Monthly live seminars with researchers and clinicians, with questions taken live and a small-group Integration Circle after; recordings are in the member portal.",
+  "id": "program:world:labs-seminars",
+  "kind": "seminar",
+  "name": "IPN Labs seminars",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:ipn-labs"
+   }
+  ],
+  "status": "live",
+  "type": "program",
+  "url": "https://www.intercollegiatepsychedelics.net/labs"
+ },
+ {
+  "checked": "2026-12-22",
+  "does": "Pairs you with a professional working in psychedelics to build one real project together over about 12 weeks, with regular check-ins. Early sign-up is open.",
+  "id": "program:world:mentorship",
+  "kind": "mentorship",
+  "name": "IPN Mentorship",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:ipn-mentorship"
+   }
+  ],
+  "status": "planned",
+  "stepKinds": [
+   "research_experience",
+   "experience_hours",
+   "publication",
+   "volunteer",
+   "networking",
+   "skill"
+  ],
+  "type": "program",
+  "url": "https://www.intercollegiatepsychedelics.net/mentorship"
+ },
+ {
+  "checked": "2026-12-22",
+  "does": "Coming soon: matches members to projects and roles across research, policy, business, communications and more.",
+  "id": "program:world:opportunity-matching",
+  "kind": "opportunity_matching",
+  "name": "IPN Connect opportunity matching",
+  "place": "place:world",
+  "projectTypes": [
+   "projecttype:world:benefit-sharing-research",
+   "projecttype:world:clinical-practicum-site",
+   "projecttype:world:legal-setting-placement",
+   "projecttype:world:organizing-campaign",
+   "projecttype:world:policy-research-brief",
+   "projecttype:world:published-work",
+   "projecttype:world:regulatory-quality-project",
+   "projecttype:world:research-team-project",
+   "projecttype:world:teaching-project",
+   "projecttype:world:translation-project"
+  ],
+  "sources": [
+   {
+    "source": "source:world:ipn-connect"
+   }
+  ],
+  "status": "planned",
+  "type": "program",
+  "url": "https://www.intercollegiatepsychedelics.net/connect"
+ }
+]

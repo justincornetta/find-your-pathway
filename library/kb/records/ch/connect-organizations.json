@@ -1,0 +1,34 @@
+[
+ {
+  "careers": "https://www.who.int/careers/internship-programme",
+  "checked": "2026-12-22",
+  "id": "organization:ch:who-internships",
+  "kind": "government",
+  "name": "World Health Organization internships",
+  "notes": "Open to nationals of any member state after three years of university study; a living allowance is offered.",
+  "offers": [
+   "projecttype:world:policy-research-brief",
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:ch",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:public-health-researcher",
+   "role:world:international-drug-policy-specialist",
+   "role:world:policy-analyst",
+   "role:world:health-education-specialist",
+   "role:world:science-communicator"
+  ],
+  "role": "Internships of 6 to 24 weeks at headquarters, regional and country offices for students in public health, medical, social, management and communications fields, posted throughout the year.",
+  "serves": [
+   "place:world"
+  ],
+  "sources": [
+   {
+    "source": "source:ch:who-internships"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.who.int/careers/internship-programme"
+ }
+]

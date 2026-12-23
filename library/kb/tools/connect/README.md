@@ -47,3 +47,20 @@ Edit the sources (`records`, the lists in `organizations.py`, `listings-source.j
 - `organization.serves`: places beyond its own it takes people from (`place:world`, `place:eu`, countries). It shows there after local organizations, marked as based elsewhere, only when it fits the role or offers what a step needs.
 - `organization.practicumFor`: for practicum and shadowing sites, the student programs it takes.
 - Listing `projectTypes`: the experience it gives; it puts the listing on the matching route steps.
+
+## Support beside the route (December 22, 2026)
+
+Four record types sit beside a route rather than in it, and the engine returns them as `funding`, `ipn`,
+`practice` and `outlook` (Python and JavaScript, checked by the parity run):
+
+- `funding`: grants, fellowships, loan repayment and forgiveness, traineeship grants. `levels` or `stepKinds`
+  put it on the steps it pays for; without them it applies to the whole route. Filtered by role or field and place.
+- `program`: IPN programs (support, not placement; members make their own applications). `status` is live,
+  pilot or planned. `stepKinds` or `projectTypes` attach it to steps.
+- `practice`: what to know before working on your own (scope, business, insurance, records, telehealth).
+  `licensed` limits it to licensed or unlicensed roles.
+- `signal`: a dated development for a field (30-day recheck).
+
+Roles carry `outlook` (whether psychedelic work in the role is established, emerging or awaiting approval,
+plus projected US growth from the Bureau of Labor Statistics with its source) and `interests` (12 values) for
+exploring without choosing a field. The route page saves routes in the browser only (`fyp-saved`).

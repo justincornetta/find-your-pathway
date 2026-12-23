@@ -253,8 +253,27 @@
   ],
   "field": "media",
   "id": "role:world:documentary-filmmaker",
+  "interests": [
+   "writing-and-media",
+   "creative-arts"
+  ],
   "libraryOutcome": "anthro",
   "name": "Documentary filmmaker",
+  "outlook": {
+   "growth": {
+    "code": "27-2012",
+    "percent": 4.0,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Producers and directors",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:podcast-video-producer",
@@ -275,8 +294,26 @@
   "checked": "2026-12-04",
   "field": "media",
   "id": "role:world:editor",
+  "interests": [
+   "writing-and-media"
+  ],
   "libraryOutcome": "philosophy",
   "name": "Editor",
+  "outlook": {
+   "growth": {
+    "code": "27-3041",
+    "percent": -1.1,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Editors",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:journalist",
@@ -304,8 +341,27 @@
   ],
   "field": "media",
   "id": "role:world:event-producer",
+  "interests": [
+   "writing-and-media",
+   "community-and-organizing"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Conference and event producer",
+  "outlook": {
+   "growth": {
+    "code": "13-1121",
+    "percent": 5.8,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Meeting, convention, and event planners",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:volunteer-coordinator",
@@ -356,8 +412,27 @@
   "checked": "2026-12-04",
   "field": "media",
   "id": "role:world:graphic-designer",
+  "interests": [
+   "writing-and-media",
+   "creative-arts"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Graphic or visual designer",
+  "outlook": {
+   "growth": {
+    "code": "27-1024",
+    "percent": -1.7,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Graphic designers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:marketing-communications"
@@ -384,8 +459,26 @@
   ],
   "field": "media",
   "id": "role:world:journalist",
+  "interests": [
+   "writing-and-media"
+  ],
   "libraryOutcome": "philosophy",
   "name": "Journalist or reporter",
+  "outlook": {
+   "growth": {
+    "code": "27-3023",
+    "percent": -5.9,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "News analysts, reporters, and journalists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -444,8 +537,26 @@
   ],
   "field": "media",
   "id": "role:world:marketing-communications",
+  "interests": [
+   "writing-and-media"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Marketing and communications specialist",
+  "outlook": {
+   "growth": {
+    "code": "27-3031",
+    "percent": 1.8,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Public relations specialists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:social-media-manager",
@@ -469,8 +580,27 @@
   ],
   "field": "media",
   "id": "role:world:podcast-video-producer",
+  "interests": [
+   "writing-and-media",
+   "creative-arts"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Podcast or video producer",
+  "outlook": {
+   "growth": {
+    "code": "27-2012",
+    "percent": 4.0,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Producers and directors",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:documentary-filmmaker",
@@ -528,8 +658,16 @@
   ],
   "field": "media",
   "id": "role:world:science-communicator",
+  "interests": [
+   "writing-and-media",
+   "teaching-and-training"
+  ],
   "libraryOutcome": "researcher",
   "name": "Science communicator or public educator",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -581,8 +719,15 @@
   "checked": "2026-12-04",
   "field": "media",
   "id": "role:world:social-media-manager",
+  "interests": [
+   "writing-and-media"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Social media and community manager",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:marketing-communications",
@@ -604,8 +749,26 @@
   "checked": "2026-12-04",
   "field": "media",
   "id": "role:world:translator-interpreter",
+  "interests": [
+   "writing-and-media"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Translator or interpreter",
+  "outlook": {
+   "growth": {
+    "code": "27-3091",
+    "percent": 2.0,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Interpreters and translators",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:clinical-research-coordinator",
@@ -623,8 +786,26 @@
   "checked": "2026-12-04",
   "field": "media",
   "id": "role:world:writer-author",
+  "interests": [
+   "writing-and-media"
+  ],
   "libraryOutcome": "philosophy",
   "name": "Writer or author",
+  "outlook": {
+   "growth": {
+    "code": "27-3043",
+    "percent": -0.3,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Writers and authors",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:editor",

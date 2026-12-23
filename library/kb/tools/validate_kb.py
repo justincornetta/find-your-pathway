@@ -67,12 +67,18 @@ REF_TARGETS = {
     ("organization", "serves"): {"place"},
     ("projecttype", "satisfies"): {"requirement"},
     ("question", "about"): None,
+    ("funding", "roles"): {"role"},
+    ("program", "roles"): {"role"},
+    ("program", "projectTypes"): {"projecttype"},
+    ("practice", "roles"): {"role"},
+    ("signal", "roles"): {"role"},
     ("term", "refs"): None,
 }
 
 # Text a member reads. Every acronym in these fields must be explained somewhere:
 # a term record, a credential's abbrev, or spelled out in a name as "Full Name (ACR)".
-MEMBER_TEXT = ("name", "basis", "does", "deliverable", "hosts", "supervisor", "summary", "scope", "role", "notes", "definition", "difference", "conditions", "stands", "citation")
+MEMBER_TEXT = ("name", "basis", "does", "deliverable", "hosts", "supervisor", "summary", "scope", "role", "notes", "definition", "difference", "conditions", "stands", "citation",
+               "covers", "eligibility", "provider", "why")
 ACRONYM = re.compile(r"(?<![A-Za-z0-9&-])([A-Z][A-Z0-9&]{1,9})(?:s)?(?![A-Za-z0-9&])")
 ROMAN = {"II", "III", "IV", "VI", "VII", "VIII", "IX", "XI", "XII"}
 
@@ -93,6 +99,8 @@ def acronym_check(records):
         texts = [rec.get(k) for k in MEMBER_TEXT if isinstance(rec.get(k), str)]
         texts += [e["note"] for e in rec.get("typicalTime") or [] if isinstance(e, dict) and e.get("note")]
         texts += [d.get("difference", "") for d in rec.get("distinctions", []) if isinstance(d, dict)]
+        if isinstance(rec.get("outlook"), dict):
+            texts += [rec["outlook"].get("why", ""), (rec["outlook"].get("growth") or {}).get("title", "")]
         found = set()
         for t in texts:
             for a in ACRONYM.findall(t):
@@ -337,6 +345,11 @@ def cross_check(records):
                 errors.append(f"{where}.supports[{i}]: {sup['ref']} does not exist")
             if "library" in sup and library is not None and sup["library"] not in library:
                 errors.append(f"{where}.supports[{i}]: library entry '{sup['library']}' is not in library/resources.json")
+        if rtype == "role" and isinstance(rec.get("outlook"), dict):
+            for i, c in enumerate((rec["outlook"].get("growth") or {}).get("sources") or []):
+                src = by_id.get(c.get("source"))
+                if not src or src[1].get("type") != "source":
+                    errors.append(f"{where}.outlook.growth.sources[{i}]: {c.get('source')} is not a source")
         if rtype == "source":
             continue
         # Source tiers are recorded but not enforced yet (held, Dec 2 2026).

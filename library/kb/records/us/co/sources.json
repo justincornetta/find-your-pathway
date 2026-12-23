@@ -148,6 +148,17 @@
   "url": "https://www.leg.colorado.gov/bill_files/117336/download"
  },
  {
+  "id": "source:us-co:nmd-home",
+  "kind": "agency_page",
+  "name": "Natural Medicine Division home: approved licenses as of December 18, 2026",
+  "place": "place:us-co",
+  "publisher": "Colorado Department of Revenue, Natural Medicine Division",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nmd.colorado.gov/"
+ },
+ {
   "id": "source:us-co:prop-122-packet",
   "kind": "ballot_measure",
   "name": "Proposition 122 (Natural Medicine Health Act), Legislative Council ballot analysis",

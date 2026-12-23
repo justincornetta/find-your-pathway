@@ -7,7 +7,7 @@ What you told us: masters in neuroscience.
 - **Drug Science** (research). An independent scientific body publishing evidence on drugs, including psychedelics, for the public, media and policy makers. Fits: Drug policy researcher, Science communicator or public educator, Drug policy analyst, Psychedelic clinical researcher. [3]
 - **Exeter Psychedelic Interdisciplinary Centre and MSc Psychedelics** (school). Offers the first on-campus MSc in psychedelics (mind, medicine and culture), an online MSc and an online PGCert, plus PhD study and a public colloquium. Fits: Psychedelic clinical researcher, Professor or lecturer in psychedelic studies, Social science and humanities researcher, Psychedelic-assisted therapist. [4][5][6]
 - **Imperial College London Centre for Interventional Psychiatry and Psychedelic Research** (research center). The world's first dedicated psychedelic research centre, running clinical, lab and survey studies. Fits: Psychedelic neuroscientist, Psychedelic clinical researcher, Clinical research coordinator, Research technician. [7][8]
-- Show more: 5 more
+- Show more: 6 more
 - More in United Kingdom: 1 other organizations
 
 ## The law here
@@ -27,6 +27,7 @@ Route: Typical road to leading psychedelic research (typical) [12]
     - Where you can do this: Compass Pathways
     - Where you can do this: Multidisciplinary Association for Psychedelic Studies (MAPS) (based elsewhere)
     - Where you can do this: ICEERS (International Center for Ethnobotanical Education, Research and Service), Barcelona (based elsewhere)
+    - Where you can do this: World Health Organization internships (based elsewhere)
 3. Graduate research degree · about 3 years [18] (secondary source) [12]
     - Note: Medical scientists typically need a doctoral or professional degree.
 4. Postdoctoral or research training fellowship · about 2–3 years [19][20] [12]
@@ -39,8 +40,20 @@ Route: Typical road to leading psychedelic research (typical) [12]
 - School, typical tuition: not enough recorded to total.
     - Graduate research degree: tuition not recorded yet for this place or level. [12]
 
+## Support from IPN
+- IPN Labs seminars (live). Monthly live seminars with researchers and clinicians, with questions taken live and a small-group Integration Circle after; recordings are in the member portal. [21]
+- IPN Connect opportunity matching (planned). Coming soon: matches members to projects and roles across research, policy, business, communications and more. [22]
+- IPN Connect Fellowship (planned). A paid, one-year research fellowship in a psychedelic lab, with mentorship and professional development. Share your interest to hear when applications open. [22]
+
+## Where this career is heading
+The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy.
+- United States jobs as medical scientists, except epidemiologists: +12.6% expected over 2025–35 (3.5% for all jobs). [23]
+- 2026-12-18: Colorado's regulated natural medicine program is licensing businesses. As of December 18, 2026, Colorado had approved 12 standard and 36 micro healing centers, 16 cultivations, 10 product manufacturers and 1 testing facility, with 129 business owners and 209 handlers licensed. [24]
+- 2026-11-09: A psilocybin medicine is under review in the United States. Compass Pathways finished filing its application to market COMP360 psilocybin for treatment-resistant depression on November 9, 2026. It is not approved. If it is, the drug must also be moved out of the most restricted federal and state drug schedules before it can be prescribed; the company expects a launch in the first half of 2027 if approved. [25]
+- 2025-06-20: New Mexico is opening a medical psilocybin program. New Mexico's Medical Psilocybin Act took effect June 20, 2025 and requires a regulated program for qualifying conditions such as treatment-resistant depression, post-traumatic stress and end-of-life care by December 31, 2026, including training requirements for clinicians and producers. [26]
+
 ## Other ways in
-- ACRP CPI certification (original, 2 steps) [21]
+- ACRP CPI certification (original, 2 steps) [27]
 - Into research through coordinating trials (alternative, 6 steps) [14]
 
 ## Sources
@@ -64,6 +77,12 @@ Route: Typical road to leading psychedelic research (typical) [12]
 18. [University of Glasgow: qualifications at each level of higher education (PhD of about three years full-time)](https://www.gla.ac.uk/myglasgow/apg/qea/progdesignapproval/scqf/detailsofthequalificationsateachlevelofhighereducation-appendix2/) (secondary)
 19. [NIH Grants Policy Statement 11.2.6: period of support (no more than 3 years of postdoctoral NRSA support)](https://grants.nih.gov/grants/policy/nihgps/html5/section_11/11.2.6_period_of_support.htm)
 20. [HRSA FAQ: Kirschstein NRSA institutional research training grant (at least two and up to three years)](https://bhw.hrsa.gov/es/node/2710)
-21. [ACRP: Principal Investigator Certification (CPI)](https://acrpnet.org/certification/pi-certification)
+21. [IPN Labs: monthly live seminars with researchers and clinicians](https://www.intercollegiatepsychedelics.net/labs)
+22. [IPN Connect: find your path and build experience in psychedelics](https://www.intercollegiatepsychedelics.net/connect)
+23. [Employment Projections Table 1.2: occupational projections, 2025–35 (all occupations together: 3.5%)](https://www.bls.gov/emp/tables/emp-by-detailed-occupation.htm)
+24. [Natural Medicine Division home: approved licenses as of December 18, 2026](https://nmd.colorado.gov/)
+25. [Compass Pathways completes COMP360 psilocybin New Drug Application to the U.S. Food and Drug Administration for treatment-resistant depression (November 9, 2026)](https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Completes-COMP360-Psilocybin-New-Drug-Application-to-U-S--FDA-for-Treatment-Resistant-Depression/default.aspx)
+26. [Medical Psilocybin Program (Medical Psilocybin Act, program by December 31, 2026)](https://www.nmhealth.org/about/mcpp/mpp/)
+27. [ACRP: Principal Investigator Certification (CPI)](https://acrpnet.org/certification/pi-certification)
 
 Data last checked 2026-12-22. Not legal or licensing advice.

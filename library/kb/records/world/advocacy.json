@@ -72,8 +72,26 @@
   ],
   "field": "advocacy",
   "id": "role:world:community-organizer",
+  "interests": [
+   "community-and-organizing"
+  ],
   "libraryOutcome": "harm",
   "name": "Community organizer",
+  "outlook": {
+   "growth": {
+    "code": "21-1099",
+    "percent": 5.5,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Community and social service specialists, all other",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -109,8 +127,16 @@
   "checked": "2026-12-04",
   "field": "advocacy",
   "id": "role:world:equity-advocate",
+  "interests": [
+   "community-and-organizing",
+   "law-and-policy"
+  ],
   "libraryOutcome": "anthro",
   "name": "Indigenous reciprocity and equity advocate",
+  "outlook": {
+   "psychedelicWork": "emerging",
+   "why": "This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist."
+  },
   "place": "place:world",
   "related": [
    "role:world:ethnobotanist",
@@ -162,8 +188,26 @@
   ],
   "field": "advocacy",
   "id": "role:world:foundation-program-officer",
+  "interests": [
+   "community-and-organizing"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Foundation program officer",
+  "outlook": {
+   "growth": {
+    "code": "11-9151",
+    "percent": 7.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Social and community service managers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:fundraiser",
@@ -190,8 +234,26 @@
   ],
   "field": "advocacy",
   "id": "role:world:fundraiser",
+  "interests": [
+   "community-and-organizing"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Fundraiser or development officer",
+  "outlook": {
+   "growth": {
+    "code": "13-1131",
+    "percent": 5.5,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Fundraisers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:foundation-program-officer",
@@ -218,8 +280,15 @@
   ],
   "field": "advocacy",
   "id": "role:world:network-coordinator",
+  "interests": [
+   "community-and-organizing"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Student or professional network coordinator",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:student-organizer",
@@ -270,8 +339,26 @@
   "checked": "2026-12-04",
   "field": "advocacy",
   "id": "role:world:nonprofit-director",
+  "interests": [
+   "community-and-organizing"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Nonprofit executive director",
+  "outlook": {
+   "growth": {
+    "code": "11-9151",
+    "percent": 7.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Social and community service managers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:founder-executive",
@@ -312,8 +399,16 @@
   ],
   "field": "advocacy",
   "id": "role:world:patient-advocate",
+  "interests": [
+   "community-and-organizing",
+   "one-on-one-care"
+  ],
   "libraryOutcome": "counselor",
   "name": "Patient advocate",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:peer-support-specialist",
@@ -340,8 +435,15 @@
   ],
   "field": "advocacy",
   "id": "role:world:policy-advocate",
+  "interests": [
+   "community-and-organizing"
+  ],
   "libraryOutcome": "law",
   "name": "Policy advocate or campaign manager",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -383,9 +485,16 @@
   ],
   "field": "advocacy",
   "id": "role:world:student-organizer",
+  "interests": [
+   "community-and-organizing"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Student organizer or chapter leader",
   "notes": "BLS has no profile for student leadership; grouped with community and social service work.",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:network-coordinator",
@@ -442,8 +551,15 @@
   ],
   "field": "advocacy",
   "id": "role:world:volunteer-coordinator",
+  "interests": [
+   "community-and-organizing"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Volunteer coordinator",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:event-harm-reduction-worker",

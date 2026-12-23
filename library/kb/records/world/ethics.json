@@ -86,8 +86,16 @@
   ],
   "field": "education",
   "id": "role:world:bioethicist",
+  "interests": [
+   "teaching-and-training",
+   "law-and-policy"
+  ],
   "libraryOutcome": "philosophy",
   "name": "Bioethicist (psychedelic ethics)",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -139,8 +147,16 @@
   ],
   "field": "clinical",
   "id": "role:world:clinical-ethics-consultant",
+  "interests": [
+   "one-on-one-care",
+   "law-and-policy"
+  ],
   "libraryOutcome": "philosophy",
   "name": "Clinical ethics consultant",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:bioethicist",

@@ -42,6 +42,23 @@ Route: Psilocybin facilitator license (original) [13][15]
     - Facilitator application fee: $150 [13][15][21]
 - Ongoing: Facilitator annual license fee: $2,000 per year [13][15][21]
 
+## Ways to pay
+- Public Service Loan Forgiveness (loan forgiveness). Forgives the rest of your federal Direct Loans after 120 qualifying monthly payments. Full-time work (30 hours a week or more) for a government agency or a 501(c)(3) nonprofit while repaying under a qualifying plan; for-profit employers do not qualify. [22]
+
+## Support from IPN
+- IPN Labs seminars (live). Monthly live seminars with researchers and clinicians, with questions taken live and a small-group Integration Circle after; recordings are in the member portal. [23]
+- IPN Connect opportunity matching (planned). Coming soon: matches members to projects and roles across research, policy, business, communications and more. [24]
+
+## If you work on your own
+- Oregon psilocybin facilitators: what the license does not cover. A facilitator may not diagnose or treat physical or mental health conditions, may not handle psilocybin products during a session, and may run administration sessions only at a licensed service center. Facilitators who also hold a counseling, psychology, medical, nursing, social work, naturopathy or pharmacy license must tell the Oregon Health Authority, and may then offer that care in preparation and integration sessions after telling the client. [25]
+- Setting up on your own: structure, registration and permits. Choose a business structure first (it decides taxes, paperwork and personal liability), register with your state if you form a company, get federal and state tax identification numbers, and check which federal, state, county and city licenses or permits your work needs. Working under your own legal name needs no registration, but gives no liability protection. [26]
+- Insurance when you work for yourself. A company structure protects personal property from lawsuits only up to a point; insurance fills the gaps. Every business with employees must carry workers' compensation, unemployment and disability insurance, and some states require more. [26]
+
+## Where this career is heading
+This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist.
+- 2026-12-18: Colorado's regulated natural medicine program is licensing businesses. As of December 18, 2026, Colorado had approved 12 standard and 36 micro healing centers, 16 cultivations, 10 product manufacturers and 1 testing facility, with 129 business owners and 209 handlers licensed. [27]
+- 2025-06-20: New Mexico is opening a medical psilocybin program. New Mexico's Medical Psilocybin Act took effect June 20, 2025 and requires a regulated program for qualifying conditions such as treatment-resistant depression, post-traumatic stress and end-of-life care by December 31, 2026, including training requirements for clinicians and producers. [28]
+
 ## Sources
 1. [Oregon Health Authority: Medical Cannabis and Psilocybin Section (psilocybin program)](https://www.oregon.gov/oha/ph/preventionwellness/pages/oregon-psilocybin-services.aspx)
 2. [Oregon Psilocybin Services: how to become a licensed facilitator](https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/Facilitator-License-Fact-Sheet.pdf)
@@ -64,5 +81,12 @@ Route: Psilocybin facilitator license (original) [13][15]
 19. [OPS Psilocybin Student Information](https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Pages/Psilocybin-Student-Information.aspx)
 20. [OPS Facilitator Scope of Practice Fact Sheet](https://www.oregon.gov/oha/PH/PREVENTIONWELLNESS/Documents/Facilitator-Scope-of-Practice-Fact-Sheet.pdf)
 21. [OHA statement: agency not moving forward with proposed fee increases for psilocybin licensees (Sept 22, 2026)](https://www.oregon.gov/oha/erd/pages/oha-statement-agency-not-moving-forward-with-proposed-fee-increases-for-psilocybin-licensees-09.22.2026.aspx)
+22. [Public Service Loan Forgiveness](https://studentaid.gov/manage-loans/forgiveness-cancellation/public-service)
+23. [IPN Labs: monthly live seminars with researchers and clinicians](https://www.intercollegiatepsychedelics.net/labs)
+24. [IPN Connect: find your path and build experience in psychedelics](https://www.intercollegiatepsychedelics.net/connect)
+25. [OAR chapter 333, division 333 (psilocybin): training program and practicum rules (333-3050, 333-3070) and facilitator conduct and scope (333-5120, 333-5130)](https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=7102)
+26. [Launch your business: structure, registration, tax ID numbers, licenses and permits, insurance](https://www.sba.gov/counseling/launch-your-business/)
+27. [Natural Medicine Division home: approved licenses as of December 18, 2026](https://nmd.colorado.gov/)
+28. [Medical Psilocybin Program (Medical Psilocybin Act, program by December 31, 2026)](https://www.nmhealth.org/about/mcpp/mpp/)
 
 Data last checked 2026-12-22. Not legal or licensing advice.

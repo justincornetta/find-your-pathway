@@ -348,8 +348,16 @@
   ],
   "field": "facilitation",
   "id": "role:world:breathwork-facilitator",
+  "interests": [
+   "one-on-one-care",
+   "spirituality-and-ritual"
+  ],
   "libraryOutcome": "facilitator",
   "name": "Breathwork facilitator",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psilocybin-facilitator",
@@ -370,8 +378,17 @@
   "checked": "2026-12-04",
   "field": "facilitation",
   "id": "role:world:ceremony-facilitator",
+  "interests": [
+   "one-on-one-care",
+   "spirituality-and-ritual",
+   "community-and-organizing"
+  ],
   "libraryOutcome": "facilitator",
   "name": "Religious ceremony facilitator",
+  "outlook": {
+   "psychedelicWork": "emerging",
+   "why": "This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist."
+  },
   "place": "place:world",
   "related": [
    "role:world:religious-freedom-attorney",
@@ -417,8 +434,17 @@
   ],
   "field": "facilitation",
   "id": "role:world:facilitator-trainer",
+  "interests": [
+   "one-on-one-care",
+   "spirituality-and-ritual",
+   "teaching-and-training"
+  ],
   "libraryOutcome": "facilitator",
   "name": "Facilitator trainer or educator",
+  "outlook": {
+   "psychedelicWork": "emerging",
+   "why": "This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist."
+  },
   "place": "place:world",
   "related": [
    "role:world:psilocybin-facilitator",
@@ -479,9 +505,17 @@
   ],
   "field": "facilitation",
   "id": "role:world:integration-coach",
+  "interests": [
+   "one-on-one-care",
+   "spirituality-and-ritual"
+  ],
   "libraryOutcome": "facilitator",
   "name": "Integration coach",
   "notes": "Kept in Facilitation for now. Integration may grow into a larger part of clinical work; if it does, this role may move to Clinical or be listed in both. Coaching around illegal use carries legal risk; coaches don't supply substances.",
+  "outlook": {
+   "psychedelicWork": "emerging",
+   "why": "This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -541,8 +575,17 @@
   ],
   "field": "facilitation",
   "id": "role:world:practicum-supervisor",
+  "interests": [
+   "one-on-one-care",
+   "spirituality-and-ritual",
+   "teaching-and-training"
+  ],
   "libraryOutcome": "facilitator",
   "name": "Practicum supervisor or facilitator mentor",
+  "outlook": {
+   "psychedelicWork": "emerging",
+   "why": "This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist."
+  },
   "place": "place:world",
   "related": [
    "role:world:facilitator-trainer",
@@ -578,9 +621,17 @@
   ],
   "field": "facilitation",
   "id": "role:world:psilocybin-facilitator",
+  "interests": [
+   "one-on-one-care",
+   "spirituality-and-ritual"
+  ],
   "libraryOutcome": "facilitator",
   "licensed": true,
   "name": "Psilocybin facilitator (regulated programs)",
+  "outlook": {
+   "psychedelicWork": "emerging",
+   "why": "This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -646,8 +697,16 @@
   ],
   "field": "facilitation",
   "id": "role:world:psychedelic-sitter",
+  "interests": [
+   "one-on-one-care",
+   "spirituality-and-ritual"
+  ],
   "libraryOutcome": "harm",
   "name": "Sitter or space holder",
+  "outlook": {
+   "psychedelicWork": "emerging",
+   "why": "This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist."
+  },
   "place": "place:world",
   "related": [
    "role:world:psilocybin-facilitator",
@@ -678,8 +737,16 @@
   "checked": "2026-12-04",
   "field": "industry",
   "id": "role:world:retreat-center-operator",
+  "interests": [
+   "business-and-building",
+   "spirituality-and-ritual"
+  ],
   "libraryOutcome": "facilitator",
   "name": "Service center or retreat center operator",
+  "outlook": {
+   "psychedelicWork": "emerging",
+   "why": "This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -707,8 +774,16 @@
   ],
   "field": "facilitation",
   "id": "role:world:retreat-facilitator",
+  "interests": [
+   "one-on-one-care",
+   "spirituality-and-ritual"
+  ],
   "libraryOutcome": "facilitator",
   "name": "Retreat facilitator or guide",
+  "outlook": {
+   "psychedelicWork": "emerging",
+   "why": "This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -770,8 +845,17 @@
   ],
   "field": "facilitation",
   "id": "role:world:somatic-practitioner",
+  "interests": [
+   "one-on-one-care",
+   "spirituality-and-ritual",
+   "creative-arts"
+  ],
   "libraryOutcome": "facilitator",
   "name": "Somatic practitioner",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:dance-movement-therapist",
@@ -795,8 +879,16 @@
   ],
   "field": "facilitation",
   "id": "role:world:spiritual-director",
+  "interests": [
+   "one-on-one-care",
+   "spirituality-and-ritual"
+  ],
   "libraryOutcome": "philosophy",
   "name": "Spiritual director or companion",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:chaplain",

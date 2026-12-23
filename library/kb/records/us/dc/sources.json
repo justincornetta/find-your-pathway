@@ -328,5 +328,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://doh.dc.gov/sites/default/files/dc/sites/doh/publication/attachments/Social_Work_Application_Instructions-Updated%203-3-2015.pdf"
+ },
+ {
+  "id": "source:us-dc:paho-internships",
+  "kind": "agency_page",
+  "name": "The PAHO Internship Program (8 weeks to 6 months; headquarters and country offices)",
+  "place": "place:us-dc",
+  "publisher": "Pan American Health Organization",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.paho.org/en/careers-paho/paho-internship-program-promoting-future-leaders-public-health"
  }
 ]

@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "organization:hu:hungarian-psychedelic-society",
+  "kind": "network",
+  "name": "Hungarian Psychedelic Society (Magyar Pszichedelikus Társaság)",
+  "offers": [
+   "projecttype:world:organizing-campaign",
+   "projecttype:world:published-work"
+  ],
+  "place": "place:hu",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:psychedelic-social-scientist",
+   "role:world:science-communicator",
+   "role:world:writer-author",
+   "role:world:community-organizer"
+  ],
+  "role": "Continues the work of the Hungarian research association that founded the Journal of Psychedelic Studies, with research programs, education and public forums.",
+  "sources": [
+   {
+    "source": "source:hu:hungarian-psychedelic-society"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.pszichedelikustarsasag.com/en"
+ }
+]

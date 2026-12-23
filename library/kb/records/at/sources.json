@@ -44,6 +44,17 @@
   "url": "https://gbr.goeg.at/so-funktioniert-die-registrierung"
  },
  {
+  "id": "source:at:meduni-wien-rapid-antidepressants",
+  "kind": "agency_page",
+  "name": "Research group: rapid-acting antidepressants (ketamine, psilocybin)",
+  "place": "place:at",
+  "publisher": "Medical University of Vienna, Department of Psychiatry and Psychotherapy",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychiatrie-psychotherapie.meduniwien.ac.at/unsere-abteilungen/klinische-abteilung-fuer-allgemeine-psychiatrie/forschung/forschungsgruppen-bzw-schwerpunkte/schnell-wirksame-antidepressiva/"
+ },
+ {
   "id": "source:at:muthg",
   "kind": "statute",
   "name": "Musiktherapiegesetz (MuthG): practice only after entry in the music therapist list kept by the health ministry",
@@ -152,6 +163,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011040&Paragraf=35"
+ },
+ {
+  "id": "source:at:unodc-internships",
+  "kind": "agency_page",
+  "name": "Internships in the United Nations system: UN Office on Drugs and Crime, Vienna",
+  "place": "place:at",
+  "publisher": "United Nations (Department of Economic and Social Affairs, youth)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.un.org/development/desa/youth/opportunities-within-the-%20un/internships.html"
  },
  {
   "id": "source:at:usp-psychotherapy",

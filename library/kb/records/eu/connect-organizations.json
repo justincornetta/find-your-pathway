@@ -1,0 +1,29 @@
+[
+ {
+  "careers": "https://traineeships.ec.europa.eu/index_en",
+  "checked": "2026-12-22",
+  "id": "organization:eu:blue-book-traineeship",
+  "kind": "government",
+  "name": "European Commission Blue Book traineeships",
+  "offers": [
+   "projecttype:world:policy-research-brief"
+  ],
+  "place": "place:eu",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:policy-analyst",
+   "role:world:legislative-staffer",
+   "role:world:international-drug-policy-specialist",
+   "role:world:government-regulator",
+   "role:world:drug-policy-researcher"
+  ],
+  "role": "A five-month paid traineeship in EU policymaking and administration at the Commission, its agencies and other EU bodies.",
+  "sources": [
+   {
+    "source": "source:eu:ec-blue-book"
+   }
+  ],
+  "type": "organization",
+  "url": "https://traineeships.ec.europa.eu/index_en"
+ }
+]

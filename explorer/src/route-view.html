@@ -45,6 +45,8 @@ sup.c a{font-size:12px;text-decoration:none;color:var(--vi);margin-left:1px}
 .opp b{color:var(--ink)}
 .opp p{margin:4px 0 0;font-size:14px;color:var(--mut)}
 @media(max-width:900px){.qs3{grid-template-columns:1fr}.total{grid-template-columns:1fr}}
+.saved{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 0;font-size:14px}.saved button{height:36px;border:1px solid #CBB8E0;border-radius:999px;background:var(--sf);color:var(--ink);padding:0 14px;cursor:pointer}.saved .sv{display:inline-flex;gap:4px;align-items:center;background:var(--lav);border-radius:999px;padding:0 4px 0 12px}.saved .sv button{border:0;background:none;height:32px;padding:0 8px}.saved small{color:var(--mut)}
+.ol{font-size:14px;color:var(--mut);margin:6px 0 0}.ol b{color:var(--ink)}
 .rsteps .wc{color:var(--muted)}.rsteps .wc b{color:var(--ink);font-weight:600}.rsteps .wanted{display:inline-block;margin-top:2px;padding:0 6px;border-radius:5px;background:var(--stint);color:var(--sdeep);font-size:13px}
 </style>
 <section class="view wrap bm" id="v-route">
@@ -52,6 +54,7 @@ sup.c a{font-size:12px;text-decoration:none;color:var(--vi);margin-left:1px}
 <div class="qs3">
 <div class="qn"><h3><i>1</i>What do you want to do?</h3>
 <label for="bmf">Field</label><select id="bmf"></select>
+<label for="bmi">Or start from what you care about</label><select id="bmi"></select>
 <label for="bmr">Career</label><select id="bmr"></select></div>
 <div class="qn"><h3><i>2</i>Where?</h3>
 <label for="bmp">Country, state or province</label><select id="bmp"></select></div>
@@ -60,6 +63,7 @@ sup.c a{font-size:12px;text-decoration:none;color:var(--vi);margin-left:1px}
 <label for="bmdf">Degree subject (optional)</label><input id="bmdf" type="text" placeholder="Psychology, biology, law…" autocomplete="off">
 <div id="bmh"></div></div>
 </div>
+<div class="saved" id="bmsv"></div>
 <div class="out" id="bmo" aria-live="polite"><p class="empty">Loading the knowledge base…</p></div>
 </section>
 
@@ -69,14 +73,38 @@ const $q = s => document.querySelector(s);
 const escH = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const FL = [['clinical','Clinical'],['research','Research'],['pharmacology','Pharmacology'],['facilitation','Facilitation'],['harm-reduction','Harm reduction'],['law-policy','Law and policy'],['education','Education'],['advocacy','Advocacy'],['industry','Industry'],['media','Media']];
 const UNBUILT = [];
-let K = null, st = {field: 'research', role: 'role:world:clinical-research-coordinator', place: 'place:us-nj', deg: '', dfield: '', holds: []};
+const IL = [['', 'Any (use the field above)'], ['one-on-one-care', 'Working one-on-one with people'], ['science-and-data', 'Science, research and data'], ['plants-and-chemistry', 'Plants, fungi and chemistry'], ['writing-and-media', 'Writing, media and storytelling'], ['law-and-policy', 'Law, policy and rules'], ['business-and-building', 'Business and building things'], ['teaching-and-training', 'Teaching and training'], ['community-and-organizing', 'Community and organizing'], ['spirituality-and-ritual', 'Spirituality and ritual'], ['safety-and-public-health', 'Safety and public health'], ['creative-arts', 'Creative arts'], ['technology', 'Technology']];
+const FN = Object.fromEntries(FL);
+const PW = { established: 'An established profession; psychedelic work is one setting in it.', emerging: 'Emerging: grows with the legal programs and services that run today.', awaiting_approval: 'Depends on approval: grows beyond trials only if psychedelic medicines are approved.' };
+const FK = { grant: 'Grant', scholarship: 'Scholarship', fellowship: 'Fellowship', stipend: 'Stipend', traineeship_grant: 'Traineeship grant', loan_repayment: 'Loan repayment', loan_forgiveness: 'Loan forgiveness', discount: 'Discount' };
+const PS = { live: 'Open now', pilot: 'Pilot', planned: 'Coming' };
+const PT = { scope: 'Scope', liability: 'Liability', business: 'Business', insurance: 'Insurance', records: 'Records and privacy', telehealth: 'Across borders', advertising: 'Advertising' };
+let K = null, st = {field: 'research', interest: '', role: 'role:world:clinical-research-coordinator', place: 'place:us-nj', deg: '', dfield: '', holds: []};
 try { Object.assign(st, JSON.parse(localStorage.getItem('fyp-route') || '{}')); } catch (e) {}
 const save = () => { try { localStorage.setItem('fyp-route', JSON.stringify(st)); } catch (e) {} };
+// Saved routes: kept in this browser only (no account, nothing sent anywhere); remove any time.
+let saved = [];
+try { saved = JSON.parse(localStorage.getItem('fyp-saved') || '[]'); if (!Array.isArray(saved)) saved = []; } catch (e) { saved = []; }
+const keepSaved = () => { try { localStorage.setItem('fyp-saved', JSON.stringify(saved)); } catch (e) {} };
+function savedBar() {
+  const R = K.records, nm = x => `${(R[x.role] || {}).name || x.role} in ${(R[x.place] || {}).name || x.place}`;
+  $q('#bmsv').innerHTML = `<button type="button" data-sv="add">Save this route</button>` + saved.map((x, i) => `<span class="sv"><a href="#route" data-sv="load" data-i="${i}">${escH(nm(x))}</a><button type="button" aria-label="Remove ${escH(nm(x))}" data-sv="del" data-i="${i}">×</button></span>`).join('') + `<small>Saved in this browser only.</small>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest && e.target.closest('[data-sv]'); if (!b || !K) return;
+  e.preventDefault();
+  const a = b.dataset.sv, i = +b.dataset.i;
+  if (a === 'add') { if (!saved.some(x => x.role === st.role && x.place === st.place && x.deg === st.deg && x.dfield === st.dfield && JSON.stringify(x.holds) === JSON.stringify(st.holds))) saved.push(JSON.parse(JSON.stringify(st))); }
+  else if (a === 'del') saved.splice(i, 1);
+  else if (a === 'load' && saved[i]) { Object.assign(st, JSON.parse(JSON.stringify(saved[i]))); fillForm(); }
+  keepSaved(); render();
+});
 
 function fillForm() {
   const R = K.records, roles = Object.values(R).filter(r => r.type === 'role');
   const fields = FL.filter(([k]) => roles.some(r => r.field === k));
   $q('#bmf').innerHTML = fields.map(([k, l]) => `<option value="${k}"${k === st.field ? ' selected' : ''}>${escH(l)}</option>`).join('');
+  $q('#bmi').innerHTML = IL.filter(([k]) => !k || roles.some(r => (r.interests || []).includes(k))).map(([k, l]) => `<option value="${k}"${k === st.interest ? ' selected' : ''}>${escH(l)}</option>`).join('');
   fillRoles();
   const pl = Object.values(R).filter(r => r.type === 'place');
   const name = id => (R[id] || {}).name || id;
@@ -90,9 +118,12 @@ function fillForm() {
   $q('#bmd').value = st.deg; $q('#bmdf').value = st.dfield;
 }
 function fillRoles() {
-  const roles = Object.values(K.records).filter(r => r.type === 'role' && r.field === st.field).sort((a, b) => a.name.localeCompare(b.name));
+  const all = Object.values(K.records).filter(r => r.type === 'role');
+  const byI = st.interest ? all.filter(r => (r.interests || []).includes(st.interest)) : [];
+  const roles = (byI.length ? byI : all.filter(r => r.field === st.field)).sort((a, b) => a.name.localeCompare(b.name));
   if (!roles.some(r => r.id === st.role)) st.role = roles[0].id;
-  $q('#bmr').innerHTML = roles.map(r => `<option value="${r.id}"${r.id === st.role ? ' selected' : ''}>${escH(r.name)}</option>`).join('');
+  $q('#bmf').disabled = !!byI.length;
+  $q('#bmr').innerHTML = roles.map(r => `<option value="${r.id}"${r.id === st.role ? ' selected' : ''}>${escH(r.name)}${byI.length ? ' (' + escH(FN[r.field] || r.field) + ')' : ''}</option>`).join('');
 }
 function holdOptions(b) {
   // credentials that would change this route: ones a hidden shortcut needs, and ones a step accepts
@@ -110,6 +141,7 @@ function render() {
   try { b = PathEngine.breakdown(K, st.role, st.place, degrees, st.holds); }
   catch (e) { $q('#bmo').innerHTML = `<p class="empty">That combination could not be built: ${escH(e.message)}</p>`; return; }
   holdOptions(b);
+  savedBar();
   const refs = [];
   const cite = item => {
     const srcs = item.sources || [];
@@ -123,6 +155,8 @@ function render() {
   const told = [st.deg ? ($q('#bmd').selectedOptions[0].textContent + (st.dfield ? ' in ' + st.dfield : '')) : null, ...st.holds.map(i => R[i].name)].filter(Boolean);
   let h = `<div class="card"><span class="tag">Your route</span><h2>${escH(b.role.name)} in ${escH(R[st.place] ? R[st.place].name : (UNBUILT.find(u => u[0] === st.place) || [, st.place])[1])}</h2>`
     + `<p class="told">What you told us: ${told.length ? escH(told.join(', ')) : 'nothing yet'}.</p>`;
+  const ol = b.outlook, gr = ol.growth;
+  if (ol.psychedelicWork || gr) h += `<p class="ol">${ol.psychedelicWork ? '<b>' + escH(PW[ol.psychedelicWork]) + '</b> ' : ''}${gr ? `United States jobs as ${escH(gr.title.toLowerCase())}: ${gr.percent > 0 ? '+' : ''}${escH(gr.percent)}% expected over ${escH(gr.years)}, against 3.5% for all jobs. ${cite(gr)}` : ''}</p>`;
   b.notes.filter(n => ['unbuilt', 'no_license_here', 'no_route'].includes(n.kind)).forEach(n => h += `<div class="next">${escH(n.text)}</div>`);
   const t = b.totals.time, f = b.totals.fees;
   const fe = Object.entries(f.atLeast).map(([c, v]) => PathEngine.money(c, v.low, v.high)).join(' and ');
@@ -166,6 +200,8 @@ function render() {
     s.questions.forEach(q => sub.push(`Open question: ${escH(q.name)} Ask: ${escH(q.askOfName || q.askOf || '')}. ${cite(q)}`));
     s.changes.forEach(c => sub.push(`A change is coming: ${escH(c.name)} (${escH((c.status || '').replace('_', ' '))}) ${cite(c)}`));
     s.opportunities.forEach(id => sub.push('Where you can do this: ' + escH(names[id])));
+    if (s.status !== 'done') b.funding.filter(x => x.steps.includes(s.order)).forEach(x => sub.push(`Help paying: <a href="${escH(x.url)}" target="_blank" rel="noopener">${escH(x.name)}</a> ${cite(x)}`));
+    if (s.status !== 'done') b.ipn.filter(x => x.steps.includes(s.order)).forEach(x => sub.push(`IPN support: <a href="${escH(x.url)}" target="_blank" rel="noopener">${escH(x.name)}</a> (${escH(PS[x.status])}) ${cite(x)}`));
     (openBy[s.record] || []).forEach(r => sub.push(`Open now: <a href="#board">${escH(r.x.title)}</a> (${escH(r.x.host)}${r.x.example ? ', example listing' : ''})`));
     if (s.status !== 'done') (s.projectTypes || []).forEach(id => {
       const p = b.projectTypes[id]; if (!p) return;
@@ -188,8 +224,16 @@ function render() {
   if (f.oneTime.length) h += `<table class="stack"><thead><tr><th>One-time fee</th><th>Amount</th></tr></thead><tbody>${f.oneTime.map(x => `<tr><td data-l="Fee">${escH(x.name)} ${cite(x)}${x.retakeNote ? '<br><small>Each attempt; a retake costs it again.</small>' : ''}${x.audiences.length > 1 ? '<br><small>Member to non-member price.</small>' : ''}${x.waivedIf.map(w => `<br><small>You may qualify for a waiver if: ${escH(w)}</small>`).join('')}</td><td class="n" data-l="Amount">${escH(PathEngine.money(x.currency, x.low, x.high))}</td></tr>`).join('')}</tbody></table>`;
   if (f.ongoing.length) h += `<table class="stack" style="margin-top:12px"><thead><tr><th>Ongoing</th><th>Amount</th></tr></thead><tbody>${f.ongoing.map(x => `<tr><td data-l="Fee">${escH(x.name)} ${cite(x)}</td><td class="n" data-l="Amount">${escH(PathEngine.money(x.currency, x.low, x.high))} per ${escH(x.per || 'period')}</td></tr>`).join('')}</tbody></table>`;
   f.unpublished.forEach(q => h += `<p class="fees">Not published: ${escH(q.name)} Ask: ${escH(q.askOfName || q.askOf || '')}. ${cite(q)}</p>`);
+  if (b.funding.length) {
+    const stepName = o => (b.steps.find(s => s.order === o) || {}).name;
+    h += `<h4 style="margin:18px 0 4px">Ways to pay</h4><p class="empty" style="font-size:14px;margin:0">Grants, fellowships and loan programs you may qualify for. You apply to each one yourself.</p>`
+      + b.funding.map(x => `<div class="opp"><b><a href="${escH(x.url)}" target="_blank" rel="noopener">${escH(x.name)}</a></b> <span class="badge opt">${escH(FK[x.kind] || x.kind)}</span> ${cite(x)}<p>${escH(x.covers || '')} ${escH(x.eligibility || '')}${x.steps.length ? ' Helps with: ' + escH(x.steps.map(stepName).filter(Boolean).join('; ')) + '.' : ''}</p></div>`).join('');
+  }
   h += `</div>`;
   if (b.waivers.length) h += `<div class="card"><h3 style="font-size:20px">You may qualify for</h3>${b.waivers.map(w => `<p>${escH(w.name)}. ${escH(w.summary || '')} ${cite(w)}</p>`).join('')}</div>`;
+  if (b.ipn.length) h += `<div class="card"><h3 style="font-size:20px">Support from IPN</h3><p class="empty" style="font-size:14px;margin:4px 0 0">IPN programs that support this route. They help you prepare and connect; you make your own applications and outreach.</p>${b.ipn.map(x => `<div class="opp"><b><a href="${escH(x.url)}" target="_blank" rel="noopener">${escH(x.name)}</a></b> <span class="badge opt">${escH(PS[x.status])}</span> ${cite(x)}<p>${escH(x.does || '')}</p></div>`).join('')}</div>`;
+  if (b.practice.length) h += `<div class="card"><h3 style="font-size:20px">If you work on your own</h3><p class="empty" style="font-size:14px;margin:4px 0 0">What to know before seeing clients or running your own practice or business here. Not legal advice.</p>${b.practice.map(x => `<div class="opp"><b>${escH(x.name)}</b> <span class="badge opt">${escH(PT[x.topic] || x.topic)}</span> ${cite(x)}<p>${escH(x.summary || '')}</p></div>`).join('')}</div>`;
+  if (ol.signals.length || ol.why) h += `<div class="card"><h3 style="font-size:20px">Where this career is heading</h3>${ol.why ? `<p>${escH(ol.why)}</p>` : ''}${ol.signals.map(x => `<div class="opp"><b>${escH(x.name)}</b> <small class="tier">${escH(x.date)}</small> ${cite(x)}<p>${escH(x.summary || '')}</p></div>`).join('')}</div>`;
   if (b.otherRoutes.length) h += `<div class="card"><h3 style="font-size:20px">Other ways in</h3>${b.otherRoutes.map(r => `<p><b style="color:var(--ink)">${escH(r.name)}</b> <span class="empty">(${escH((r.kind || '').replace('_', ' '))}, ${r.steps} steps)</span> ${cite(r)}</p>`).join('')}</div>`;
   h += `<div class="card"><h3 style="font-size:20px">Sources</h3><ol class="slist">${refs.map((s, i) => `<li id="bms-${i + 1}"><a href="${escH(s.url)}" target="_blank" rel="noopener">${escH(s.name)}</a>${s.tier === 'secondary' ? '<span class="tier">secondary source</span>' : ''}</li>`).join('')}</ol>`
     + `<p class="note">Data last checked ${escH(b.dataAsOf)}. Typical lengths assume full-time study unless a step says otherwise. Not legal or licensing advice.</p></div>`;
@@ -205,6 +249,7 @@ document.addEventListener('change', e => {
   if (!K) return;
   const id = e.target.id;
   if (id === 'bmf') { st.field = e.target.value; fillRoles(); st.holds = []; render(); }
+  else if (id === 'bmi') { st.interest = e.target.value; fillRoles(); st.holds = []; render(); }
   else if (id === 'bmr') { st.role = e.target.value; st.holds = []; render(); }
   else if (id === 'bmp') { st.place = e.target.value; st.holds = []; render(); }
   else if (id === 'bmd') { st.deg = e.target.value; render(); }

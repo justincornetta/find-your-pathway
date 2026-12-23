@@ -20,8 +20,17 @@
   "checked": "2026-12-04",
   "field": "pharmacology",
   "id": "role:world:cannabis-cultivator",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data",
+   "business-and-building"
+  ],
   "libraryOutcome": "drugdev",
   "name": "Cannabis cultivator",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:mycologist-cultivator",
@@ -52,8 +61,28 @@
   ],
   "field": "pharmacology",
   "id": "role:world:clinical-pharmacologist",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data",
+   "one-on-one-care"
+  ],
   "libraryOutcome": "drugdev",
   "name": "Clinical pharmacologist",
+  "outlook": {
+   "growth": {
+    "code": "19-1042",
+    "percent": 12.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Medical scientists, except epidemiologists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -104,12 +133,31 @@
   ],
   "field": "pharmacology",
   "id": "role:world:compounding-pharmacist",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data"
+  ],
   "libraryOutcome": "drugdev",
   "licenseVia": [
    "role:world:pharmacist"
   ],
   "licensed": true,
   "name": "Compounding pharmacist",
+  "outlook": {
+   "growth": {
+    "code": "29-1051",
+    "percent": 5.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Pharmacists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:pharmacist",
@@ -140,8 +188,27 @@
   ],
   "field": "pharmacology",
   "id": "role:world:forensic-chemist",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data"
+  ],
   "libraryOutcome": "drugdev",
   "name": "Forensic chemist",
+  "outlook": {
+   "growth": {
+    "code": "19-2031",
+    "percent": 6.4,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Chemists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:analytical-chemist",
@@ -162,8 +229,16 @@
   "checked": "2026-12-04",
   "field": "pharmacology",
   "id": "role:world:formulation-scientist",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data"
+  ],
   "libraryOutcome": "drugdev",
   "name": "Formulation scientist",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:medicinal-chemist",
@@ -206,8 +281,27 @@
   "checked": "2026-12-04",
   "field": "pharmacology",
   "id": "role:world:natural-products-chemist",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data"
+  ],
   "libraryOutcome": "drugdev",
   "name": "Natural products chemist",
+  "outlook": {
+   "growth": {
+    "code": "19-2031",
+    "percent": 6.4,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Chemists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:ethnobotanist",
@@ -238,9 +332,29 @@
   "checked": "2026-12-04",
   "field": "pharmacology",
   "id": "role:world:pharmacometrician",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data",
+   "technology"
+  ],
   "libraryOutcome": "drugdev",
   "name": "Pharmacometrician",
   "notes": "BLS has no separate profile; grouped with medical scientists.",
+  "outlook": {
+   "growth": {
+    "code": "15-2041",
+    "percent": 11.0,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Statisticians",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:clinical-pharmacologist",
@@ -261,8 +375,27 @@
   "checked": "2026-12-04",
   "field": "pharmacology",
   "id": "role:world:process-chemist",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data"
+  ],
   "libraryOutcome": "drugdev",
   "name": "Process chemist",
+  "outlook": {
+   "growth": {
+    "code": "19-2031",
+    "percent": 6.4,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Chemists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:medicinal-chemist",

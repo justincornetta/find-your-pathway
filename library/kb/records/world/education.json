@@ -410,8 +410,27 @@
   "checked": "2026-12-04",
   "field": "education",
   "id": "role:world:career-advisor",
+  "interests": [
+   "teaching-and-training",
+   "one-on-one-care"
+  ],
   "libraryOutcome": "counselor",
   "name": "Academic or career advisor",
+  "outlook": {
+   "growth": {
+    "code": "21-1012",
+    "percent": 2.9,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Educational, guidance, and career counselors and advisors",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychedelic-studies-professor"
@@ -447,6 +466,10 @@
   ],
   "field": "education",
   "id": "role:world:clinical-supervisor",
+  "interests": [
+   "teaching-and-training",
+   "one-on-one-care"
+  ],
   "libraryOutcome": "counselor",
   "licenseVia": [
    "role:world:psychologist",
@@ -455,6 +478,10 @@
   ],
   "licensed": true,
   "name": "Clinical supervisor and educator",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:practicum-supervisor",
@@ -475,8 +502,26 @@
   "checked": "2026-12-04",
   "field": "education",
   "id": "role:world:continuing-education-director",
+  "interests": [
+   "teaching-and-training"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Continuing education program director",
+  "outlook": {
+   "growth": {
+    "code": "11-9033",
+    "percent": 1.8,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Education administrators, postsecondary",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:curriculum-developer",
@@ -503,8 +548,27 @@
   ],
   "field": "education",
   "id": "role:world:curriculum-developer",
+  "interests": [
+   "teaching-and-training",
+   "writing-and-media"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Curriculum developer or instructional designer",
+  "outlook": {
+   "growth": {
+    "code": "25-9031",
+    "percent": 1.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Instructional coordinators",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:facilitator-trainer",
@@ -531,8 +595,27 @@
   ],
   "field": "education",
   "id": "role:world:health-education-specialist",
+  "interests": [
+   "teaching-and-training",
+   "safety-and-public-health"
+  ],
   "libraryOutcome": "harm",
   "name": "Health education specialist (drug education)",
+  "outlook": {
+   "growth": {
+    "code": "21-1091",
+    "percent": 5.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Health education specialists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:harm-reduction-educator",
@@ -554,8 +637,15 @@
   "checked": "2026-12-04",
   "field": "education",
   "id": "role:world:program-director",
+  "interests": [
+   "teaching-and-training"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Psychedelic studies program or center director",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -621,8 +711,26 @@
   ],
   "field": "education",
   "id": "role:world:psychedelic-studies-professor",
+  "interests": [
+   "teaching-and-training"
+  ],
   "libraryOutcome": "researcher",
   "name": "Professor or lecturer in psychedelic studies",
+  "outlook": {
+   "growth": {
+    "code": "25-1000",
+    "percent": 6.0,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Postsecondary teachers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "emerging",
+   "why": "This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [

@@ -400,8 +400,15 @@
   "checked": "2026-12-04",
   "field": "industry",
   "id": "role:world:business-development",
+  "interests": [
+   "business-and-building"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Business development and partnerships",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:founder-executive"
@@ -424,8 +431,26 @@
   "checked": "2026-12-04",
   "field": "industry",
   "id": "role:world:cannabis-retail-worker",
+  "interests": [
+   "business-and-building"
+  ],
   "libraryOutcome": "harm",
   "name": "Cannabis retail worker",
+  "outlook": {
+   "growth": {
+    "code": "41-2031",
+    "percent": -0.3,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Retail salespersons",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:cannabis-cultivator"
@@ -454,8 +479,26 @@
   ],
   "field": "industry",
   "id": "role:world:clinic-manager",
+  "interests": [
+   "business-and-building"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Clinic or practice manager",
+  "outlook": {
+   "growth": {
+    "code": "11-9111",
+    "percent": 24.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Medical and health services managers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:operations-manager",
@@ -476,8 +519,28 @@
   "checked": "2026-12-04",
   "field": "industry",
   "id": "role:world:data-scientist",
+  "interests": [
+   "business-and-building",
+   "technology",
+   "science-and-data"
+  ],
   "libraryOutcome": "researcher",
   "name": "Data scientist",
+  "outlook": {
+   "growth": {
+    "code": "15-2051",
+    "percent": 34.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Data scientists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:biostatistician",
@@ -498,8 +561,26 @@
   "checked": "2026-12-04",
   "field": "industry",
   "id": "role:world:founder-executive",
+  "interests": [
+   "business-and-building"
+  ],
   "libraryOutcome": "drugdev",
   "name": "Founder or executive",
+  "outlook": {
+   "growth": {
+    "code": "11-1011",
+    "percent": 3.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Chief executives",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:operations-manager",
@@ -532,8 +613,26 @@
   ],
   "field": "industry",
   "id": "role:world:industry-analyst",
+  "interests": [
+   "business-and-building"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Industry and market analyst",
+  "outlook": {
+   "growth": {
+    "code": "13-1161",
+    "percent": 7.0,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Market research analysts and marketing specialists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:venture-investor",
@@ -561,8 +660,16 @@
   "checked": "2026-12-04",
   "field": "industry",
   "id": "role:world:market-access-specialist",
+  "interests": [
+   "business-and-building",
+   "law-and-policy"
+  ],
   "libraryOutcome": "drugdev",
   "name": "Market access and health economics specialist",
+  "outlook": {
+   "psychedelicWork": "awaiting_approval",
+   "why": "Most of this work happens in clinical trials today. It grows beyond them only if regulators approve psychedelic medicines that are now in trials or under review."
+  },
   "place": "place:world",
   "related": [
    "role:world:drug-development-scientist",
@@ -590,8 +697,16 @@
   ],
   "field": "industry",
   "id": "role:world:medical-science-liaison",
+  "interests": [
+   "business-and-building",
+   "science-and-data"
+  ],
   "libraryOutcome": "drugdev",
   "name": "Medical science liaison (MSL)",
+  "outlook": {
+   "psychedelicWork": "awaiting_approval",
+   "why": "Most of this work happens in clinical trials today. It grows beyond them only if regulators approve psychedelic medicines that are now in trials or under review."
+  },
   "place": "place:world",
   "related": [
    "role:world:pharmaceutical-sales-rep",
@@ -621,8 +736,26 @@
   ],
   "field": "industry",
   "id": "role:world:operations-manager",
+  "interests": [
+   "business-and-building"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Operations manager",
+  "outlook": {
+   "growth": {
+    "code": "11-1021",
+    "percent": 5.0,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "General and operations managers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:clinic-manager",
@@ -652,8 +785,26 @@
   ],
   "field": "industry",
   "id": "role:world:pharmaceutical-sales-rep",
+  "interests": [
+   "business-and-building"
+  ],
   "libraryOutcome": "drugdev",
   "name": "Pharmaceutical sales representative",
+  "outlook": {
+   "growth": {
+    "code": "41-4011",
+    "percent": 1.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Sales representatives, wholesale and manufacturing, technical and scientific products",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:medical-science-liaison"
@@ -670,9 +821,16 @@
   "checked": "2026-12-04",
   "field": "industry",
   "id": "role:world:product-manager",
+  "interests": [
+   "business-and-building"
+  ],
   "libraryOutcome": "coordinator",
   "name": "Product manager",
   "notes": "BLS has no separate profile; grouped with software developers.",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:software-engineer"
@@ -692,8 +850,27 @@
   "checked": "2026-12-04",
   "field": "industry",
   "id": "role:world:software-engineer",
+  "interests": [
+   "business-and-building",
+   "technology"
+  ],
   "libraryOutcome": "researcher",
   "name": "Software engineer (digital mental health)",
+  "outlook": {
+   "growth": {
+    "code": "15-1252",
+    "percent": 10.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Software developers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:data-scientist",
@@ -721,8 +898,26 @@
   ],
   "field": "industry",
   "id": "role:world:supply-chain-specialist",
+  "interests": [
+   "business-and-building"
+  ],
   "libraryOutcome": "drugdev",
   "name": "Controlled substances supply chain specialist",
+  "outlook": {
+   "growth": {
+    "code": "13-1081",
+    "percent": 17.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Logisticians",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:compliance-officer",
@@ -746,8 +941,26 @@
   ],
   "field": "industry",
   "id": "role:world:venture-investor",
+  "interests": [
+   "business-and-building"
+  ],
   "libraryOutcome": "drugdev",
   "name": "Venture investor or investment analyst",
+  "outlook": {
+   "growth": {
+    "code": "13-2051",
+    "percent": 7.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Financial and investment analysts",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:industry-analyst",

@@ -504,7 +504,58 @@ const PathEngine = (() => {
       routes: mainRoutes.map(r => line(recs, kb, today, r, { kind: r.kind ?? null, credential: r.credential ?? null })),
       alreadyHeld: already, steps: outSteps, totals: { time: timeOut, fees: feeOut, school: schoolOut }, waivers, otherRoutes: otherLines,
       hiddenRoutes: hidden, notes, projectTypes: projectTypeLines, dataAsOf: kb.dataAsOf, timeSources,
+      ...support(recs, kb, today, R, ch, outSteps),
     };
+  }
+  const FUNDING_ORDER = ["grant", "scholarship", "fellowship", "stipend", "traineeship_grant", "loan_repayment", "loan_forgiveness", "discount"];
+  const PROGRAM_ORDER = ["mentorship", "seminar", "clinical_learning", "training_access", "opportunity_matching", "fellowship"];
+  const STATUS_ORDER = ["live", "pilot", "planned"];
+  const SUPPORT_INDEX = new WeakMap();
+  const PRACTICE_ORDER = ["scope", "liability", "business", "insurance", "records", "telehealth", "advertising"];
+  function forRole(rec, R) {
+    const roles = rec.roles || [], fields = rec.fields || [];
+    if (!roles.length && !fields.length) return true;
+    return roles.includes(R.id) || fields.includes(R.field) || (R.alsoIn || []).some(f => fields.includes(f));
+  }
+  function support(recs, kb, today, R, ch, steps) {
+    const openSteps = steps.filter(s => s.status !== "done");
+    const orders = rec => {
+      const levels = rec.levels || [], kinds = rec.stepKinds || [], pts = rec.projectTypes || [];
+      if (!levels.length && !kinds.length && !pts.length) return null;
+      const out = [];
+      for (const s of openSteps) {
+        const q = recs[s.record];
+        if ((levels.length && q.kind === "degree" && (q.tuitionLevel || []).some(l => levels.includes(l)))
+          || (kinds.length && kinds.includes(q.kind)) || (pts.length && (s.projectTypes || []).some(p => pts.includes(p)))) out.push(s.order);
+      }
+      return out;
+    };
+    const funding = [], programs = [], practice = [], signals = [];
+    if (!SUPPORT_INDEX.has(recs)) SUPPORT_INDEX.set(recs, Object.values(recs).filter(r => ["funding", "program", "practice", "signal"].includes(r.type)).sort((a, b) => cmp(a.id, b.id)));
+    for (const r of SUPPORT_INDEX.get(recs)) {
+      const t = r.type;
+      if (!["funding", "program", "practice", "signal"].includes(t) || !forRole(r, R)) continue;
+      if (t === "signal") { signals.push(line(recs, kb, today, r, { summary: r.summary ?? null, date: r.date ?? null })); continue; }
+      if (!ch.includes(r.place)) continue;
+      if (t === "practice") {
+        const lic = r.licensed;
+        if (lic !== undefined && lic !== null && Boolean(R.licensed) !== lic) continue;
+        practice.push(line(recs, kb, today, r, { topic: r.topic ?? null, summary: r.summary ?? null }));
+        continue;
+      }
+      const o = orders(r);
+      if (o !== null && !o.length) continue;
+      if (t === "funding") funding.push(line(recs, kb, today, r, { kind: r.kind ?? null, provider: r.provider ?? null, url: r.url ?? null,
+        covers: r.covers ?? null, eligibility: r.eligibility ?? null, amount: r.amount ?? null, steps: o || [] }));
+      else programs.push(line(recs, kb, today, r, { kind: r.kind ?? null, status: r.status ?? null, url: r.url ?? null, does: r.does ?? null, steps: o || [] }));
+    }
+    funding.sort((a, b) => cmpTuple([FUNDING_ORDER.indexOf(a.kind), a.name], [FUNDING_ORDER.indexOf(b.kind), b.name]));
+    programs.sort((a, b) => cmpTuple([STATUS_ORDER.indexOf(a.status), PROGRAM_ORDER.indexOf(a.kind), a.name], [STATUS_ORDER.indexOf(b.status), PROGRAM_ORDER.indexOf(b.kind), b.name]));
+    practice.sort((a, b) => cmpTuple([PRACTICE_ORDER.indexOf(a.topic), a.name], [PRACTICE_ORDER.indexOf(b.topic), b.name]));
+    signals.sort((a, b) => cmp(b.date || "", a.date || "") || cmp(a.name, b.name));
+    const ol = R.outlook || {}, g = ol.growth;
+    const growth = g ? { code: g.code, title: g.title, percent: g.percent, years: g.years, sources: cite(recs, g) } : null;
+    return { funding, ipn: programs, practice, outlook: { psychedelicWork: ol.psychedelicWork ?? null, why: ol.why ?? null, growth, signals } };
   }
   function money(cur, lo, hi) {
     const sym = { USD: "$", CAD: "CA$", AUD: "A$", GBP: "£", EUR: "€" }[cur] ?? (cur + " ");

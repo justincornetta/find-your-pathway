@@ -842,9 +842,27 @@
   ],
   "field": "clinical",
   "id": "role:world:addiction-counselor",
+  "interests": [
+   "one-on-one-care"
+  ],
   "libraryOutcome": "counselor",
   "licensed": true,
   "name": "Addiction counselor",
+  "outlook": {
+   "growth": {
+    "code": "21-1018",
+    "percent": 18.4,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Substance abuse, behavioral disorder, and mental health counselors",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:mental-health-counselor",
@@ -876,9 +894,27 @@
   ],
   "field": "clinical",
   "id": "role:world:clinical-social-worker",
+  "interests": [
+   "one-on-one-care"
+  ],
   "libraryOutcome": "socialwork",
   "licensed": true,
   "name": "Clinical social worker",
+  "outlook": {
+   "growth": {
+    "code": "21-1023",
+    "percent": 10.3,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Mental health and substance abuse social workers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychedelic-assisted-therapist"
@@ -901,6 +937,9 @@
   ],
   "field": "clinical",
   "id": "role:world:ketamine-assisted-clinician",
+  "interests": [
+   "one-on-one-care"
+  ],
   "libraryOutcome": "counselor",
   "licenseVia": [
    "role:world:psychologist",
@@ -910,6 +949,10 @@
   ],
   "licensed": true,
   "name": "Ketamine-assisted psychotherapy clinician",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychedelic-assisted-therapist",
@@ -937,9 +980,27 @@
   ],
   "field": "clinical",
   "id": "role:world:marriage-family-therapist",
+  "interests": [
+   "one-on-one-care"
+  ],
   "libraryOutcome": "counselor",
   "licensed": true,
   "name": "Marriage and family therapist",
+  "outlook": {
+   "growth": {
+    "code": "21-1013",
+    "percent": 13.5,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Marriage and family therapists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:mental-health-counselor",
@@ -971,9 +1032,27 @@
   ],
   "field": "clinical",
   "id": "role:world:mental-health-counselor",
+  "interests": [
+   "one-on-one-care"
+  ],
   "libraryOutcome": "counselor",
   "licensed": true,
   "name": "Licensed professional counselor",
+  "outlook": {
+   "growth": {
+    "code": "21-1018",
+    "percent": 18.4,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Substance abuse, behavioral disorder, and mental health counselors",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychedelic-assisted-therapist",
@@ -992,9 +1071,27 @@
   "checked": "2026-12-04",
   "field": "clinical",
   "id": "role:world:physician-assistant-psychiatry",
+  "interests": [
+   "one-on-one-care"
+  ],
   "libraryOutcome": "psychiatrist",
   "licensed": true,
   "name": "Physician assistant in psychiatry",
+  "outlook": {
+   "growth": {
+    "code": "29-1071",
+    "percent": 21.1,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Physician assistants",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychiatrist"
@@ -1028,6 +1125,9 @@
   ],
   "field": "clinical",
   "id": "role:world:psychedelic-assisted-therapist",
+  "interests": [
+   "one-on-one-care"
+  ],
   "libraryOutcome": "counselor",
   "licenseVia": [
    "role:world:psychologist",
@@ -1036,6 +1136,10 @@
   ],
   "licensed": true,
   "name": "Psychedelic-assisted therapist",
+  "outlook": {
+   "psychedelicWork": "awaiting_approval",
+   "why": "Most of this work happens in clinical trials today. It grows beyond them only if regulators approve psychedelic medicines that are now in trials or under review."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -1072,9 +1176,27 @@
   ],
   "field": "clinical",
   "id": "role:world:psychiatric-nurse",
+  "interests": [
+   "one-on-one-care"
+  ],
   "libraryOutcome": "nurse",
   "licensed": true,
   "name": "Psychiatric or ketamine-clinic nurse",
+  "outlook": {
+   "growth": {
+    "code": "29-1141",
+    "percent": 5.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Registered nurses",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:clinical-research-nurse",
@@ -1102,9 +1224,27 @@
   ],
   "field": "clinical",
   "id": "role:world:psychiatric-nurse-practitioner",
+  "interests": [
+   "one-on-one-care"
+  ],
   "libraryOutcome": "nurse",
   "licensed": true,
   "name": "Psychiatric-mental health nurse practitioner",
+  "outlook": {
+   "growth": {
+    "code": "29-1171",
+    "percent": 41.0,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Nurse practitioners",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychiatrist",
@@ -1131,9 +1271,27 @@
   "checked": "2026-12-04",
   "field": "clinical",
   "id": "role:world:psychiatrist",
+  "interests": [
+   "one-on-one-care"
+  ],
   "libraryOutcome": "psychiatrist",
   "licensed": true,
   "name": "Psychiatrist",
+  "outlook": {
+   "growth": {
+    "code": "29-1223",
+    "percent": 7.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Psychiatrists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychiatric-nurse-practitioner",
@@ -1162,9 +1320,27 @@
   "checked": "2026-12-04",
   "field": "clinical",
   "id": "role:world:psychologist",
+  "interests": [
+   "one-on-one-care"
+  ],
   "libraryOutcome": "psychologist",
   "licensed": true,
   "name": "Clinical psychologist",
+  "outlook": {
+   "growth": {
+    "code": "19-3033",
+    "percent": 11.7,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Clinical and counseling psychologists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:psychedelic-assisted-therapist",
@@ -1185,6 +1361,9 @@
   "checked": "2026-12-18",
   "field": "clinical",
   "id": "role:world:trial-session-therapist",
+  "interests": [
+   "one-on-one-care"
+  ],
   "libraryOutcome": "psychologist",
   "licenseVia": [
    "role:world:psychologist",
@@ -1193,6 +1372,10 @@
   ],
   "licensed": true,
   "name": "Psychedelic trial session therapist or monitor",
+  "outlook": {
+   "psychedelicWork": "awaiting_approval",
+   "why": "Most of this work happens in clinical trials today. It grows beyond them only if regulators approve psychedelic medicines that are now in trials or under review."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [

@@ -1,0 +1,22 @@
+[
+ {
+  "checked": "2026-12-22",
+  "date": "2025-06-20",
+  "fields": [
+   "clinical",
+   "facilitation",
+   "pharmacology"
+  ],
+  "id": "signal:us-nm:medical-psilocybin-program",
+  "name": "New Mexico is opening a medical psilocybin program",
+  "place": "place:us-nm",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-nm:nmdoh-medical-psilocybin"
+   }
+  ],
+  "summary": "New Mexico's Medical Psilocybin Act took effect June 20, 2025 and requires a regulated program for qualifying conditions such as treatment-resistant depression, post-traumatic stress and end-of-life care by December 31, 2026, including training requirements for clinicians and producers.",
+  "type": "signal"
+ }
+]

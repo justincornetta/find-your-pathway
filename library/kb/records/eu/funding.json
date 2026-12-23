@@ -1,0 +1,27 @@
+[
+ {
+  "checked": "2026-12-22",
+  "covers": "A grant toward a work placement or internship of 2 to 12 months at an organization anywhere in the world; rates are set in the programme guide.",
+  "eligibility": "Students at a university holding an Erasmus+ charter, and recent graduates; apply through your university's international office.",
+  "id": "funding:eu:erasmus-traineeships",
+  "kind": "traineeship_grant",
+  "name": "Erasmus+ traineeships abroad",
+  "place": "place:eu",
+  "provider": "European Commission (Erasmus+)",
+  "sources": [
+   {
+    "source": "source:eu:erasmus-traineeships"
+   }
+  ],
+  "stepKinds": [
+   "practicum",
+   "research_experience",
+   "experience_hours",
+   "supervised_hours",
+   "volunteer",
+   "position"
+  ],
+  "type": "funding",
+  "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/traineeships-abroad-for-students"
+ }
+]

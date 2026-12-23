@@ -1,0 +1,56 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "organization:at:meduni-wien-rapid-antidepressants",
+  "kind": "research_center",
+  "name": "Medical University of Vienna rapid-acting antidepressants research group",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:at",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:psychiatrist",
+   "role:world:clinical-research-coordinator",
+   "role:world:research-technician"
+  ],
+  "role": "Studies the antidepressant and brain effects of ketamine and psilocybin with brain imaging.",
+  "sources": [
+   {
+    "source": "source:at:meduni-wien-rapid-antidepressants"
+   }
+  ],
+  "type": "organization",
+  "url": "https://psychiatrie-psychotherapie.meduniwien.ac.at/unsere-abteilungen/klinische-abteilung-fuer-allgemeine-psychiatrie/forschung/forschungsgruppen-bzw-schwerpunkte/schnell-wirksame-antidepressiva/"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "organization:at:unodc-internships",
+  "kind": "government",
+  "name": "United Nations Office on Drugs and Crime internships (Vienna)",
+  "offers": [
+   "projecttype:world:policy-research-brief"
+  ],
+  "place": "place:at",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:international-drug-policy-specialist",
+   "role:world:policy-analyst",
+   "role:world:drug-policy-researcher",
+   "role:world:drug-policy-attorney"
+  ],
+  "role": "Unpaid full-time internships of two to six months in Vienna for graduate students and graduates in social and political science, psychology, economics, journalism and international law.",
+  "serves": [
+   "place:world"
+  ],
+  "sources": [
+   {
+    "source": "source:at:unodc-internships"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.un.org/development/desa/youth/opportunities-within-the-%20un/internships.html"
+ }
+]

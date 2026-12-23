@@ -51,6 +51,18 @@
   },
   {
    "$ref": "#/$defs/tuition"
+  },
+  {
+   "$ref": "#/$defs/funding"
+  },
+  {
+   "$ref": "#/$defs/program"
+  },
+  {
+   "$ref": "#/$defs/practice"
+  },
+  {
+   "$ref": "#/$defs/signal"
   }
  ],
  "$defs": {
@@ -1208,6 +1220,79 @@
       "$ref": "#/$defs/ref"
      },
      "description": "Roles whose license this role builds on, in order of preference. Where the role has no license route of its own in a place, the engine uses those roles' local license routes."
+    },
+    "interests": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "one-on-one-care",
+       "science-and-data",
+       "writing-and-media",
+       "law-and-policy",
+       "business-and-building",
+       "teaching-and-training",
+       "community-and-organizing",
+       "spirituality-and-ritual",
+       "plants-and-chemistry",
+       "safety-and-public-health",
+       "creative-arts",
+       "technology"
+      ]
+     },
+     "description": "What someone drawn to this role tends to care about or like doing, for exploring careers without choosing a field first."
+    },
+    "outlook": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "psychedelicWork",
+      "why"
+     ],
+     "properties": {
+      "psychedelicWork": {
+       "enum": [
+        "established",
+        "emerging",
+        "awaiting_approval"
+       ],
+       "description": "established: the profession exists widely and psychedelic work is one setting in it. emerging: new work inside legal programs or harm reduction that already run. awaiting_approval: scales only if regulators approve psychedelic medicines now in trials or review."
+      },
+      "why": {
+       "type": "string"
+      },
+      "growth": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "code",
+        "title",
+        "percent",
+        "years",
+        "sources"
+       ],
+       "properties": {
+        "code": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "percent": {
+         "type": "number"
+        },
+        "years": {
+         "type": "string"
+        },
+        "sources": {
+         "type": "array",
+         "minItems": 1,
+         "items": {
+          "$ref": "#/$defs/citation"
+         }
+        }
+       }
+      }
+     }
     }
    }
   },
@@ -1399,6 +1484,316 @@
     "year",
     "basis"
    ]
+  },
+  "funding": {
+   "description": "A way to pay for part of a route: a grant, scholarship, funded fellowship, loan repayment or forgiveness program, traineeship grant or discount. Shown beside costs, never as a cost.",
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "required": [
+    "kind",
+    "url",
+    "covers"
+   ],
+   "properties": {
+    "type": {
+     "const": "funding"
+    },
+    "kind": {
+     "enum": [
+      "grant",
+      "scholarship",
+      "fellowship",
+      "loan_repayment",
+      "loan_forgiveness",
+      "traineeship_grant",
+      "discount",
+      "stipend"
+     ]
+    },
+    "provider": {
+     "type": "string",
+     "description": "Who offers it, in plain words."
+    },
+    "url": {
+     "$ref": "#/$defs/url"
+    },
+    "covers": {
+     "type": "string",
+     "description": "What it pays for and how much, in one or two plain sentences."
+    },
+    "eligibility": {
+     "type": "string",
+     "description": "Who can get it, in one or two plain sentences."
+    },
+    "amount": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "high",
+      "currency",
+      "per"
+     ],
+     "properties": {
+      "low": {
+       "type": "number",
+       "minimum": 0
+      },
+      "high": {
+       "type": "number",
+       "minimum": 0
+      },
+      "currency": {
+       "type": "string",
+       "pattern": "^[A-Z]{3}$"
+      },
+      "per": {
+       "enum": [
+        "once",
+        "year",
+        "month",
+        "total"
+       ]
+      }
+     }
+    },
+    "roles": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Roles it applies to. With neither roles nor fields it applies to every role."
+    },
+    "fields": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/field"
+     }
+    },
+    "levels": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "associate",
+       "bachelors",
+       "graduate",
+       "medicine",
+       "professional"
+      ]
+     },
+     "description": "Degree levels it helps pay for; it then shows on those degree steps."
+    },
+    "stepKinds": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "degree",
+       "coursework",
+       "training_program",
+       "supervised_hours",
+       "experience_hours",
+       "practicum",
+       "exam",
+       "holds_credential",
+       "supervision",
+       "age",
+       "background_check",
+       "first_aid",
+       "application",
+       "continuing_education",
+       "affiliation",
+       "other",
+       "position",
+       "fellowship",
+       "research_experience",
+       "publication",
+       "skill",
+       "volunteer",
+       "networking"
+      ]
+     },
+     "description": "Kinds of step it helps with (for example supervised_hours); it then shows on those steps."
+    }
+   }
+  },
+  "program": {
+   "description": "An IPN program that supports a member on a step: mentorship, seminars, the fellowship, opportunity matching, training access, clinical learning. Support, not a placement: members make their own applications and outreach.",
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "required": [
+    "kind",
+    "status",
+    "url",
+    "does"
+   ],
+   "properties": {
+    "type": {
+     "const": "program"
+    },
+    "kind": {
+     "enum": [
+      "mentorship",
+      "seminar",
+      "fellowship",
+      "opportunity_matching",
+      "training_access",
+      "clinical_learning"
+     ]
+    },
+    "status": {
+     "enum": [
+      "live",
+      "pilot",
+      "planned"
+     ],
+     "description": "planned: named in IPN planning but not open; shown as coming."
+    },
+    "url": {
+     "$ref": "#/$defs/url"
+    },
+    "does": {
+     "type": "string",
+     "description": "How it helps, in one or two plain sentences."
+    },
+    "roles": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "fields": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/field"
+     }
+    },
+    "stepKinds": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "degree",
+       "coursework",
+       "training_program",
+       "supervised_hours",
+       "experience_hours",
+       "practicum",
+       "exam",
+       "holds_credential",
+       "supervision",
+       "age",
+       "background_check",
+       "first_aid",
+       "application",
+       "continuing_education",
+       "affiliation",
+       "other",
+       "position",
+       "fellowship",
+       "research_experience",
+       "publication",
+       "skill",
+       "volunteer",
+       "networking"
+      ]
+     }
+    },
+    "projectTypes": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Kinds of hands-on experience it helps with; it then shows on the steps those satisfy."
+    }
+   }
+  },
+  "practice": {
+   "description": "What to know before working on your own in a role: where its scope ends, liability, setting up a business, insurance, records and privacy, working across borders, advertising.",
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "required": [
+    "topic",
+    "summary"
+   ],
+   "properties": {
+    "type": {
+     "const": "practice"
+    },
+    "topic": {
+     "enum": [
+      "scope",
+      "liability",
+      "business",
+      "insurance",
+      "records",
+      "telehealth",
+      "advertising"
+     ]
+    },
+    "summary": {
+     "type": "string"
+    },
+    "roles": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "fields": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/field"
+     }
+    },
+    "licensed": {
+     "type": "boolean",
+     "description": "true: only for roles that need a license somewhere; false: only for roles that do not."
+    }
+   }
+  },
+  "signal": {
+   "description": "A dated development that changes where a field or role is heading: an approval under review, a state program opening, licenses issued. On the 30-day re-check cycle.",
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "required": [
+    "summary",
+    "date",
+    "fields"
+   ],
+   "properties": {
+    "type": {
+     "const": "signal"
+    },
+    "summary": {
+     "type": "string"
+    },
+    "date": {
+     "$ref": "#/$defs/date"
+    },
+    "fields": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/field"
+     }
+    },
+    "roles": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    }
+   }
   }
  }
 }

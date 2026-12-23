@@ -15,7 +15,11 @@
   "source": 365,
   "standard": 180,
   "role": 180,
-  "tuition": 365
+  "tuition": 365,
+  "funding": 180,
+  "program": 90,
+  "practice": 365,
+  "signal": 30
  },
  "applicationRequirementKinds": [
   "application",

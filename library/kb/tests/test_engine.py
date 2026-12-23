@@ -228,3 +228,29 @@ def run(expect, failures):
     via = engine.breakdown(K5, "aide", "zz-n", today=TODAY)
     expect([r["record"] for r in via["routes"]] == ["route:world:aide-typical", "route:zz-n:helper"],
            "engine: a role that builds on another role's license uses that role's local license route", failures)
+
+    # Support beside the route: funding on the steps it pays for, IPN programs, practice notes, outlook.
+    K6 = kb(); R6 = K6["records"]
+    R6["requirement:world:bachelors"]["tuitionLevel"] = ["bachelors"]
+    R6["funding:zz:grant"] = rec("funding:zz:grant", kind="grant", url="https://example.org/g", covers="Pays.", levels=["bachelors"])
+    R6["funding:zz:nurse-only"] = rec("funding:zz:nurse-only", kind="loan_repayment", url="https://example.org/n", covers="Repays.", roles=["role:world:aide"])
+    R6["funding:zz:route"] = rec("funding:zz:route", kind="loan_forgiveness", url="https://example.org/r", covers="Forgives.", fields=["clinical"])
+    R6["funding:zz-e:elsewhere"] = rec("funding:zz-e:elsewhere", place="place:zz-e", kind="grant", url="https://example.org/e", covers="Other state.")
+    R6["program:world:seminar"] = rec("program:world:seminar", place="place:world", kind="seminar", status="live", url="https://example.org/s", does="Talks.")
+    R6["program:world:planned"] = rec("program:world:planned", place="place:world", kind="mentorship", status="planned", url="https://example.org/m", does="Mentors.", stepKinds=["publication"])
+    R6["practice:zz:scope"] = rec("practice:zz:scope", topic="scope", summary="Scope.", licensed=False)
+    R6["practice:zz:records"] = rec("practice:zz:records", topic="records", summary="Records.", licensed=True)
+    R6["signal:zz:news"] = rec("signal:zz:news", summary="News.", date="2026-11-01", fields=["clinical"])
+    R6["role:world:helper"]["outlook"] = {"psychedelicWork": "established", "why": "Because.",
+                                          "growth": {"code": "1", "title": "Helpers", "percent": 5.5, "years": "2025–35", "sources": [{"source": "source:zz:s"}]}}
+    b6 = engine.breakdown(K6, "helper", "zz-n", today=TODAY)
+    bach = step(b6, "requirement:world:bachelors")["order"]
+    expect([(x["record"], x["steps"]) for x in b6["funding"]] == [("funding:zz:grant", [bach]), ("funding:zz:route", [])],
+           "engine: funding shows on the degree steps it pays for, applies route-wide without selectors, and keeps to the role and place", failures)
+    expect([x["record"] for x in b6["ipn"]] == ["program:world:seminar"],
+           "engine: an IPN program with step selectors that match no open step is left out", failures)
+    expect([x["record"] for x in b6["practice"]] == ["practice:zz:records"],
+           "engine: practice notes follow whether the role is licensed", failures)
+    expect(b6["outlook"]["psychedelicWork"] == "established" and b6["outlook"]["growth"]["percent"] == 5.5
+           and b6["outlook"]["growth"]["sources"][0]["id"] == "source:zz:s" and [x["record"] for x in b6["outlook"]["signals"]] == ["signal:zz:news"],
+           "engine: outlook carries the role's growth with its source and the field's signals", failures)

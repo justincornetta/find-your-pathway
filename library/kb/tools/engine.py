@@ -399,6 +399,7 @@ def breakdown(kb, role, place, degrees=(), holds=(), today=None):
         "dataAsOf": max((r.get("checked") or "") for r in recs.values()),
         "timeSources": {i: {"id": i, "name": recs[i].get("name"), "url": recs[i].get("url"), "tier": recs[i].get("tier")}
                         for st in out_steps for i in st["time"].get("sources") or [] if i in recs},
+        **_support(recs, kb, today, R, ch, out_steps),
     }
 
 
@@ -680,6 +681,81 @@ def _school(recs, kb, today, steps, ch):
     return {"items": items, "missing": missing, "about": {c: {"low": v[0], "high": v[1]} for c, v in sorted(totals.items())}}
 
 
+FUNDING_ORDER = ["grant", "scholarship", "fellowship", "stipend", "traineeship_grant", "loan_repayment", "loan_forgiveness", "discount"]
+PROGRAM_ORDER = ["mentorship", "seminar", "clinical_learning", "training_access", "opportunity_matching", "fellowship"]
+STATUS_ORDER = ["live", "pilot", "planned"]
+PRACTICE_ORDER = ["scope", "liability", "business", "insurance", "records", "telehealth", "advertising"]
+
+
+def _for_role(rec, R):
+    """True when a funding, program, practice or signal record applies to this role: it names the role, the
+    role's field or one of its other fields, or names neither roles nor fields."""
+    roles, fields = rec.get("roles") or [], rec.get("fields") or []
+    if not roles and not fields:
+        return True
+    return R["id"] in roles or R.get("field") in fields or any(f in fields for f in R.get("alsoIn") or [])
+
+
+def _support(recs, kb, today, R, ch, steps):
+    """What helps along the route, beside it rather than in it: ways to pay (funding), IPN programs that
+    support a step, what to know before working on your own (practice), and where the role is heading
+    (outlook). A record with step selectors shows on the open steps they match and is left out when none match;
+    one without them applies to the whole route. Members still make their own applications and outreach."""
+    open_steps = [s for s in steps if s["status"] != "done"]
+
+    def orders(rec):
+        levels, kinds, pts = rec.get("levels") or [], rec.get("stepKinds") or [], rec.get("projectTypes") or []
+        if not levels and not kinds and not pts:
+            return None
+        out = []
+        for s in open_steps:
+            q = recs[s["record"]]
+            if (levels and q.get("kind") == "degree" and any(l in levels for l in q.get("tuitionLevel") or [])) \
+                    or (kinds and q.get("kind") in kinds) or (pts and any(p in pts for p in s.get("projectTypes") or [])):
+                out.append(s["order"])
+        return out
+
+    funding, programs, practice, signals = [], [], [], []
+    for r in sorted((r for r in recs.values() if r.get("type") in ("funding", "program", "practice", "signal")),
+                    key=lambda r: r["id"]):
+        t = r.get("type")
+        if t not in ("funding", "program", "practice", "signal") or not _for_role(r, R):
+            continue
+        if t == "signal":
+            signals.append(line(recs, kb, today, r, summary=r.get("summary"), date=r.get("date")))
+            continue
+        if r.get("place") not in ch:
+            continue
+        if t == "practice":
+            lic = r.get("licensed")
+            if lic is not None and bool(R.get("licensed")) != lic:
+                continue
+            practice.append(line(recs, kb, today, r, topic=r.get("topic"), summary=r.get("summary")))
+            continue
+        o = orders(r)
+        if o == []:
+            continue
+        if t == "funding":
+            funding.append(line(recs, kb, today, r, kind=r.get("kind"), provider=r.get("provider"), url=r.get("url"),
+                                covers=r.get("covers"), eligibility=r.get("eligibility"), amount=r.get("amount"), steps=o or []))
+        else:
+            programs.append(line(recs, kb, today, r, kind=r.get("kind"), status=r.get("status"), url=r.get("url"),
+                                 does=r.get("does"), steps=o or []))
+    funding.sort(key=lambda x: (FUNDING_ORDER.index(x["kind"]), x["name"]))
+    programs.sort(key=lambda x: (STATUS_ORDER.index(x["status"]), PROGRAM_ORDER.index(x["kind"]), x["name"]))
+    practice.sort(key=lambda x: (PRACTICE_ORDER.index(x["topic"]), x["name"]))
+    signals.sort(key=lambda x: x["name"])
+    signals.sort(key=lambda x: x["date"] or "", reverse=True)
+    ol = R.get("outlook") or {}
+    g = ol.get("growth")
+    growth = None
+    if g:
+        growth = {"code": g["code"], "title": g["title"], "percent": g["percent"], "years": g["years"],
+                  "sources": cite(recs, g)}
+    return {"funding": funding, "ipn": programs, "practice": practice,
+            "outlook": {"psychedelicWork": ol.get("psychedelicWork"), "why": ol.get("why"), "growth": growth, "signals": signals}}
+
+
 _PT_INDEX = {}
 
 
@@ -900,6 +976,28 @@ def to_markdown(b):
         L.append("\n## You may qualify for")
         for w in b["waivers"]:
             L.append(f"- {w['name']} ({w['kind']}). {w['summary'] or ''} {ref(w)}")
+    if b.get("funding"):
+        L.append("\n## Ways to pay")
+        for x in b["funding"]:
+            L.append(f"- {x['name']} ({x['kind'].replace('_', ' ')}). {x['covers'] or ''} {x['eligibility'] or ''} {ref(x)}")
+    if b.get("ipn"):
+        L.append("\n## Support from IPN")
+        for x in b["ipn"]:
+            L.append(f"- {x['name']} ({x['status']}). {x['does'] or ''} {ref(x)}")
+    if b.get("practice"):
+        L.append("\n## If you work on your own")
+        for x in b["practice"]:
+            L.append(f"- {x['name']}. {x['summary'] or ''} {ref(x)}")
+    ol = b.get("outlook") or {}
+    if ol.get("why") or ol.get("growth") or ol.get("signals"):
+        L.append("\n## Where this career is heading")
+        if ol.get("why"):
+            L.append(ol["why"])
+        g = ol.get("growth")
+        if g:
+            L.append(f"- United States jobs as {g['title'].lower()}: {g['percent']:+}% expected over {g['years']} (3.5% for all jobs). {ref(g)}")
+        for x in ol.get("signals") or []:
+            L.append(f"- {x['date']}: {x['name']}. {x['summary'] or ''} {ref(x)}")
     if b["otherRoutes"]:
         L.append("\n## Other ways in")
         for r in b["otherRoutes"]:

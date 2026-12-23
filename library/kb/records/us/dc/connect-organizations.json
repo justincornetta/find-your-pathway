@@ -1,0 +1,55 @@
+[
+ {
+  "careers": "https://www.paho.org/en/careers-paho/paho-internship-program-promoting-future-leaders-public-health",
+  "checked": "2026-12-22",
+  "id": "organization:us-dc:paho-internships",
+  "kind": "government",
+  "name": "Pan American Health Organization internships",
+  "notes": "For students in the last year of a bachelor's or in graduate school, or graduates of the last two years, in English, French, Portuguese or Spanish.",
+  "offers": [
+   "projecttype:world:policy-research-brief",
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-dc",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:public-health-researcher",
+   "role:world:health-education-specialist",
+   "role:world:policy-analyst",
+   "role:world:science-communicator",
+   "role:world:international-drug-policy-specialist"
+  ],
+  "role": "Internships of 8 weeks to 6 months, in person or virtual, at headquarters in Washington and country offices across the Americas and the Caribbean, with a stipend.",
+  "serves": [
+   "place:ca",
+   "place:mx",
+   "place:cr",
+   "place:gt",
+   "place:pa",
+   "place:do",
+   "place:sv",
+   "place:hn",
+   "place:ni",
+   "place:ht",
+   "place:cu",
+   "place:jm",
+   "place:tt",
+   "place:bb",
+   "place:bs",
+   "place:bz",
+   "place:ag",
+   "place:dm",
+   "place:gd",
+   "place:kn",
+   "place:lc",
+   "place:vc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-dc:paho-internships"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.paho.org/en/careers-paho/paho-internship-program-promoting-future-leaders-public-health"
+ }
+]

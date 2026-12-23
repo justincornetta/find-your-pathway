@@ -122,8 +122,18 @@
   ],
   "field": "harm-reduction",
   "id": "role:world:drug-checking-technician",
+  "interests": [
+   "safety-and-public-health",
+   "community-and-organizing",
+   "plants-and-chemistry",
+   "science-and-data"
+  ],
   "libraryOutcome": "harm",
   "name": "Drug checking technician",
+  "outlook": {
+   "psychedelicWork": "emerging",
+   "why": "This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist."
+  },
   "place": "place:world",
   "related": [
    "role:world:analytical-chemist",
@@ -166,8 +176,18 @@
   "checked": "2026-12-04",
   "field": "harm-reduction",
   "id": "role:world:drug-supply-analyst",
+  "interests": [
+   "safety-and-public-health",
+   "community-and-organizing",
+   "plants-and-chemistry",
+   "science-and-data"
+  ],
   "libraryOutcome": "harm",
   "name": "Drug supply surveillance analyst",
+  "outlook": {
+   "psychedelicWork": "emerging",
+   "why": "This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist."
+  },
   "place": "place:world",
   "related": [
    "role:world:drug-checking-technician",
@@ -188,8 +208,16 @@
   "checked": "2026-12-04",
   "field": "harm-reduction",
   "id": "role:world:event-harm-reduction-worker",
+  "interests": [
+   "safety-and-public-health",
+   "community-and-organizing"
+  ],
   "libraryOutcome": "harm",
   "name": "Event harm reduction and psychedelic support worker",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -235,8 +263,28 @@
   ],
   "field": "harm-reduction",
   "id": "role:world:harm-reduction-educator",
+  "interests": [
+   "safety-and-public-health",
+   "community-and-organizing",
+   "teaching-and-training"
+  ],
   "libraryOutcome": "harm",
   "name": "Harm reduction educator",
+  "outlook": {
+   "growth": {
+    "code": "21-1091",
+    "percent": 5.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Health education specialists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -279,8 +327,27 @@
   "checked": "2026-12-04",
   "field": "harm-reduction",
   "id": "role:world:harm-reduction-program-manager",
+  "interests": [
+   "safety-and-public-health",
+   "community-and-organizing"
+  ],
   "libraryOutcome": "harm",
   "name": "Harm reduction program manager",
+  "outlook": {
+   "growth": {
+    "code": "11-9151",
+    "percent": 7.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Social and community service managers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:outreach-worker",
@@ -329,8 +396,27 @@
   ],
   "field": "harm-reduction",
   "id": "role:world:outreach-worker",
+  "interests": [
+   "safety-and-public-health",
+   "community-and-organizing"
+  ],
   "libraryOutcome": "harm",
   "name": "Harm reduction outreach worker or community health worker",
+  "outlook": {
+   "growth": {
+    "code": "21-1094",
+    "percent": 12.7,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Community health workers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:peer-support-specialist",
@@ -373,8 +459,16 @@
   "checked": "2026-12-04",
   "field": "harm-reduction",
   "id": "role:world:overdose-prevention-center-staff",
+  "interests": [
+   "safety-and-public-health",
+   "community-and-organizing"
+  ],
   "libraryOutcome": "harm",
   "name": "Overdose prevention center staff",
+  "outlook": {
+   "psychedelicWork": "emerging",
+   "why": "This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist."
+  },
   "place": "place:world",
   "related": [
    "role:world:outreach-worker",
@@ -417,8 +511,17 @@
   "checked": "2026-12-04",
   "field": "harm-reduction",
   "id": "role:world:overdose-response-trainer",
+  "interests": [
+   "safety-and-public-health",
+   "community-and-organizing",
+   "teaching-and-training"
+  ],
   "libraryOutcome": "harm",
   "name": "Overdose response and naloxone trainer",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:outreach-worker",
@@ -458,8 +561,17 @@
   "checked": "2026-12-04",
   "field": "harm-reduction",
   "id": "role:world:peer-support-line-volunteer",
+  "interests": [
+   "safety-and-public-health",
+   "community-and-organizing",
+   "one-on-one-care"
+  ],
   "libraryOutcome": "harm",
   "name": "Psychedelic peer support line volunteer",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -497,8 +609,17 @@
   ],
   "field": "harm-reduction",
   "id": "role:world:recovery-coach",
+  "interests": [
+   "safety-and-public-health",
+   "community-and-organizing",
+   "one-on-one-care"
+  ],
   "libraryOutcome": "harm",
   "name": "Peer recovery coach",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:peer-support-specialist",
@@ -516,8 +637,27 @@
   "checked": "2026-12-04",
   "field": "harm-reduction",
   "id": "role:world:syringe-services-worker",
+  "interests": [
+   "safety-and-public-health",
+   "community-and-organizing"
+  ],
   "libraryOutcome": "harm",
   "name": "Syringe services program staff",
+  "outlook": {
+   "growth": {
+    "code": "21-1094",
+    "percent": 12.7,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Community health workers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:outreach-worker",

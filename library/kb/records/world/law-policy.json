@@ -372,8 +372,26 @@
   ],
   "field": "law-policy",
   "id": "role:world:compliance-officer",
+  "interests": [
+   "law-and-policy"
+  ],
   "libraryOutcome": "law",
   "name": "Compliance officer",
+  "outlook": {
+   "growth": {
+    "code": "13-1041",
+    "percent": 3.8,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Compliance officers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:government-regulator",
@@ -395,9 +413,27 @@
   "checked": "2026-12-04",
   "field": "law-policy",
   "id": "role:world:criminal-defense-attorney",
+  "interests": [
+   "law-and-policy"
+  ],
   "libraryOutcome": "law",
   "licensed": true,
   "name": "Criminal defense attorney (drug cases)",
+  "outlook": {
+   "growth": {
+    "code": "23-1011",
+    "percent": 4.7,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Lawyers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:drug-policy-attorney"
@@ -423,12 +459,30 @@
   ],
   "field": "law-policy",
   "id": "role:world:drug-policy-attorney",
+  "interests": [
+   "law-and-policy"
+  ],
   "libraryOutcome": "law",
   "licenseVia": [
    "role:world:criminal-defense-attorney"
   ],
   "licensed": true,
   "name": "Drug policy attorney",
+  "outlook": {
+   "growth": {
+    "code": "23-1011",
+    "percent": 4.7,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Lawyers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -466,8 +520,16 @@
   ],
   "field": "law-policy",
   "id": "role:world:drug-policy-researcher",
+  "interests": [
+   "law-and-policy",
+   "science-and-data"
+  ],
   "libraryOutcome": "law",
   "name": "Drug policy researcher",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:policy-analyst",
@@ -511,8 +573,16 @@
   "checked": "2026-12-04",
   "field": "law-policy",
   "id": "role:world:government-regulator",
+  "interests": [
+   "law-and-policy",
+   "safety-and-public-health"
+  ],
   "libraryOutcome": "law",
   "name": "Government regulator or program staff",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:compliance-officer",
@@ -533,8 +603,15 @@
   "checked": "2026-12-04",
   "field": "law-policy",
   "id": "role:world:international-drug-policy-specialist",
+  "interests": [
+   "law-and-policy"
+  ],
   "libraryOutcome": "law",
   "name": "International drug policy specialist",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:policy-analyst",
@@ -584,8 +661,15 @@
   ],
   "field": "law-policy",
   "id": "role:world:legislative-staffer",
+  "interests": [
+   "law-and-policy"
+  ],
   "libraryOutcome": "law",
   "name": "Legislative staffer",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:policy-analyst",
@@ -642,8 +726,15 @@
   ],
   "field": "law-policy",
   "id": "role:world:lobbyist",
+  "interests": [
+   "law-and-policy"
+  ],
   "libraryOutcome": "law",
   "name": "Lobbyist or government relations specialist",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:legislative-staffer",
@@ -687,8 +778,26 @@
   "checked": "2026-12-04",
   "field": "law-policy",
   "id": "role:world:paralegal",
+  "interests": [
+   "law-and-policy"
+  ],
   "libraryOutcome": "law",
   "name": "Paralegal",
+  "outlook": {
+   "growth": {
+    "code": "23-2011",
+    "percent": -0.3,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Paralegals and legal assistants",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:drug-policy-attorney",
@@ -710,8 +819,26 @@
   "checked": "2026-12-04",
   "field": "law-policy",
   "id": "role:world:patent-attorney",
+  "interests": [
+   "law-and-policy"
+  ],
   "libraryOutcome": "law",
   "name": "Patent attorney or agent",
+  "outlook": {
+   "growth": {
+    "code": "23-1011",
+    "percent": 4.7,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Lawyers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:medicinal-chemist",
@@ -743,8 +870,16 @@
   ],
   "field": "law-policy",
   "id": "role:world:policy-analyst",
+  "interests": [
+   "law-and-policy",
+   "science-and-data"
+  ],
   "libraryOutcome": "law",
   "name": "Drug policy analyst",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "psychedelic": true,
   "related": [
@@ -792,12 +927,30 @@
   "checked": "2026-12-04",
   "field": "law-policy",
   "id": "role:world:psychedelic-business-attorney",
+  "interests": [
+   "law-and-policy"
+  ],
   "libraryOutcome": "law",
   "licenseVia": [
    "role:world:criminal-defense-attorney"
   ],
   "licensed": true,
   "name": "Cannabis and psychedelic business attorney",
+  "outlook": {
+   "growth": {
+    "code": "23-1011",
+    "percent": 4.7,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Lawyers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "emerging",
+   "why": "This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist."
+  },
   "place": "place:world",
   "related": [
    "role:world:compliance-officer",
@@ -834,12 +987,30 @@
   "checked": "2026-12-04",
   "field": "law-policy",
   "id": "role:world:regulatory-attorney",
+  "interests": [
+   "law-and-policy"
+  ],
   "libraryOutcome": "law",
   "licenseVia": [
    "role:world:criminal-defense-attorney"
   ],
   "licensed": true,
   "name": "FDA and DEA regulatory attorney",
+  "outlook": {
+   "growth": {
+    "code": "23-1011",
+    "percent": 4.7,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Lawyers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:regulatory-affairs-specialist",
@@ -870,12 +1041,31 @@
   "checked": "2026-12-04",
   "field": "law-policy",
   "id": "role:world:religious-freedom-attorney",
+  "interests": [
+   "law-and-policy",
+   "spirituality-and-ritual"
+  ],
   "libraryOutcome": "law",
   "licenseVia": [
    "role:world:criminal-defense-attorney"
   ],
   "licensed": true,
   "name": "Religious freedom and Indigenous rights attorney",
+  "outlook": {
+   "growth": {
+    "code": "23-1011",
+    "percent": 4.7,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Lawyers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
   "place": "place:world",
   "related": [
    "role:world:ethnobotanist",
