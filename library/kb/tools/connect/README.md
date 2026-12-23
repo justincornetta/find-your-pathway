@@ -64,3 +64,15 @@ Four record types sit beside a route rather than in it, and the engine returns t
 Roles carry `outlook` (whether psychedelic work in the role is established, emerging or awaiting approval,
 plus projected US growth from the Bureau of Labor Statistics with its source) and `interests` (12 values) for
 exploring without choosing a field. The route page saves routes in the browser only (`fyp-saved`).
+
+## Funding watch and review queue
+
+`python3 library/kb/tools/connect/funding_watch.py check` reads each funding record's own page (it needs network
+access, so it runs on a machine or scheduled job that has it, not inside the build) and compares it with the record
+and with the last approved snapshot. A page that will not load, an amount the record states that no longer appears,
+or changed amounts, dates or percentages open an item in `library/kb/review/funding-queue.json`, listed for people in
+`library/kb/review/FUNDING-REVIEW.md`. A changed PDF is flagged by its hash. `approve ITEM` accepts the page as it
+stands (fix the record first if needed), dates the record as checked and takes the page as the new baseline;
+`hold ITEM` hides the record from members until it is fixed. `draft FILE` adds funding found by research as a held
+record with a review item, so nothing reaches members unreviewed. Rebuild after approving or holding. Suggested
+schedule: monthly, run by Systems & Automation, reviewed by the funding coordinator.

@@ -719,7 +719,7 @@ def _support(recs, kb, today, R, ch, steps):
     for r in sorted((r for r in recs.values() if r.get("type") in ("funding", "program", "practice", "signal")),
                     key=lambda r: r["id"]):
         t = r.get("type")
-        if t not in ("funding", "program", "practice", "signal") or not _for_role(r, R):
+        if t not in ("funding", "program", "practice", "signal") or r.get("held") or not _for_role(r, R):
             continue
         if t == "signal":
             signals.append(line(recs, kb, today, r, summary=r.get("summary"), date=r.get("date")))

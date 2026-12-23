@@ -72,6 +72,8 @@ def main():
 
     import test_engine  # noqa: E402
     test_engine.run(expect, failures)
+    import test_funding_watch  # noqa: E402
+    test_funding_watch.run(expect, failures)
 
     print(f"\n{len(failures)} failure(s)")
     return 1 if failures else 0

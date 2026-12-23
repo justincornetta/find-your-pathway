@@ -534,7 +534,7 @@ const PathEngine = (() => {
     if (!SUPPORT_INDEX.has(recs)) SUPPORT_INDEX.set(recs, Object.values(recs).filter(r => ["funding", "program", "practice", "signal"].includes(r.type)).sort((a, b) => cmp(a.id, b.id)));
     for (const r of SUPPORT_INDEX.get(recs)) {
       const t = r.type;
-      if (!["funding", "program", "practice", "signal"].includes(t) || !forRole(r, R)) continue;
+      if (!["funding", "program", "practice", "signal"].includes(t) || r.held || !forRole(r, R)) continue;
       if (t === "signal") { signals.push(line(recs, kb, today, r, { summary: r.summary ?? null, date: r.date ?? null })); continue; }
       if (!ch.includes(r.place)) continue;
       if (t === "practice") {

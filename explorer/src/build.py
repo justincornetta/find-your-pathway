@@ -18,7 +18,7 @@ import engine
 KEEP = {
     'place': ['name', 'parent', 'members', 'level'],
     'role': ['name', 'field', 'alsoIn', 'related', 'licensed', 'credentials', 'summary', 'licenseVia', 'outlook', 'interests'],
-    'funding': ['name', 'kind', 'provider', 'url', 'covers', 'eligibility', 'amount', 'roles', 'fields', 'levels', 'stepKinds'],
+    'funding': ['name', 'kind', 'provider', 'url', 'covers', 'eligibility', 'amount', 'roles', 'fields', 'levels', 'stepKinds', 'held'],
     'program': ['name', 'kind', 'status', 'url', 'does', 'roles', 'fields', 'stepKinds', 'projectTypes'],
     'practice': ['name', 'topic', 'summary', 'roles', 'fields', 'licensed'],
     'signal': ['name', 'summary', 'date', 'fields', 'roles'],

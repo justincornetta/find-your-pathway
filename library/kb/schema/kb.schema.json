@@ -1615,6 +1615,10 @@
       ]
      },
      "description": "Kinds of step it helps with (for example supervised_hours); it then shows on those steps."
+    },
+    "held": {
+     "type": "boolean",
+     "description": "true while a person reviews it (a new draft, or a record whose page changed); members do not see it."
     }
    }
   },
