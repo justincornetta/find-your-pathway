@@ -175,5 +175,26 @@
   },
   "approved": "2026-12-23",
   "baseline": true
+ },
+ "funding:us:nhsc-lrp": {
+  "url": "https://nhsc.hrsa.gov/loan-repayment/nhsc-loan-repayment-program",
+  "hash": "3e1916e77ee788c0",
+  "facts": {
+   "money": [
+    "$25,000",
+    "$30,000",
+    "$37,500",
+    "$42,500",
+    "$5,000",
+    "$50,000",
+    "$55,000",
+    "$75,000",
+    "$80,000"
+   ],
+   "dates": [],
+   "percents": []
+  },
+  "approved": "2026-12-23",
+  "baseline": true
  }
 }

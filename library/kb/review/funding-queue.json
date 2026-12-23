@@ -7,11 +7,13 @@
   "kind": "blocked",
   "why": "The site refuses automated reading (status 403). Check the page in a browser, or save its text with --pages.",
   "detail": {},
-  "status": "open",
+  "status": "approved",
   "opened": "2026-12-23",
   "seen": {
    "hash": null,
    "facts": null
-  }
+  },
+  "closed": "2026-12-23",
+  "note": "Fact sheet PDF refuses automated reading. Read the program page in a browser: mental and behavioral health awards are up to $50,000, not $75,000 (primary care only). Record corrected in 6c1bb83 and pointed at the program page."
  }
 ]
