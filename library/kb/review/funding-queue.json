@@ -1,1 +1,17 @@
-[]
+[
+ {
+  "item": "0001",
+  "record": "funding:us:nhsc-lrp",
+  "name": "National Health Service Corps Loan Repayment Program",
+  "url": "https://nhsc.hrsa.gov/sites/default/files/nhsc/loan-repayment/nhsc-lrp-fact-sheet.pdf",
+  "kind": "blocked",
+  "why": "The site refuses automated reading (status 403). Check the page in a browser, or save its text with --pages.",
+  "detail": {},
+  "status": "open",
+  "opened": "2026-12-23",
+  "seen": {
+   "hash": null,
+   "facts": null
+  }
+ }
+]
