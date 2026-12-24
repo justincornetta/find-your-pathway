@@ -26,5 +26,54 @@
   ],
   "type": "funding",
   "url": "https://www.nhsbsa.nhs.uk/nhs-learning-support-fund-lsf/training-grant"
+ },
+ {
+  "amount": {
+   "currency": "GBP",
+   "high": 13206,
+   "per": "total"
+  },
+  "checked": "2026-12-24",
+  "covers": "Up to £13,206 toward fees and living costs for a master's course starting on or after 1 August 2026. It is not based on household income and is repaid once your income passes a threshold.",
+  "eligibility": "People under 60 who normally live in England, starting their first master's course worth at least 180 credits. Students from Wales, Scotland and Northern Ireland apply to their own student finance body.",
+  "id": "funding:gb:postgraduate-masters-loan",
+  "kind": "loan",
+  "levels": [
+   "graduate"
+  ],
+  "name": "Postgraduate Master’s Loan",
+  "place": "place:gb",
+  "provider": "Student Finance England",
+  "sources": [
+   {
+    "source": "source:gb:govuk-postgraduate-loan"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.gov.uk/postgraduate-loan"
+ },
+ {
+  "checked": "2026-12-24",
+  "covers": "A grant toward living costs, and for postgraduates a contribution to tuition fees, while you train as a social worker. Places are capped: 1,500 postgraduate and 2,500 undergraduate bursaries in 2026 to 2027.",
+  "eligibility": "Students who normally live in England on a university social work course approved by Social Work England; undergraduates apply from their second year. You cannot also take a Postgraduate Master’s Loan.",
+  "id": "funding:gb:social-work-bursary",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Social Work Bursary",
+  "place": "place:gb",
+  "provider": "NHS Business Services Authority, for the Department of Health and Social Care",
+  "roles": [
+   "role:world:clinical-social-worker"
+  ],
+  "sources": [
+   {
+    "source": "source:gb:dhsc-swb-pack-2026-27"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.nhsbsa.nhs.uk/social-work-bursary"
  }
 ]

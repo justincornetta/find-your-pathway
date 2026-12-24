@@ -1,5 +1,63 @@
 [
  {
+  "checked": "2026-12-24",
+  "covers": "A free search of thousands of scholarships, fellowships, grants and other aid, without ads, that you can filter by level, field and deadline.",
+  "eligibility": "Anyone; each award has its own rules. Your school’s financial aid office can also tell you what it offers.",
+  "id": "funding:us:careeronestop-scholarship-finder",
+  "kind": "finder",
+  "levels": [
+   "associate",
+   "bachelors",
+   "graduate",
+   "medicine",
+   "professional"
+  ],
+  "name": "CareerOneStop Scholarship Finder",
+  "place": "place:us",
+  "provider": "U.S. Department of Labor",
+  "sources": [
+   {
+    "source": "source:us:careeronestop-scholarships"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.careeronestop.org/Toolkit/Training/find-scholarships.aspx"
+ },
+ {
+  "checked": "2026-12-24",
+  "covers": "Scholarships toward the Certificate in Psychedelic-Assisted Therapies and Research, with priority for students from underrepresented communities; apply by the scholarship deadline (June 1 for the 2026-2027 cohort).",
+  "eligibility": "Applicants accepted to the certificate, which is open to clinicians, researchers, clergy and some nonclinical professionals.",
+  "held": true,
+  "id": "funding:us:ciis-cptr-scholarships",
+  "kind": "scholarship",
+  "name": "California Institute of Integral Studies (CIIS) psychedelic certificate scholarships",
+  "place": "place:us",
+  "provider": "California Institute of Integral Studies, Center for Psychedelic Therapies and Research",
+  "roles": [
+   "role:world:psychologist",
+   "role:world:clinical-social-worker",
+   "role:world:mental-health-counselor",
+   "role:world:marriage-family-therapist",
+   "role:world:psychiatric-nurse-practitioner",
+   "role:world:physician-assistant-psychiatry",
+   "role:world:psychiatrist",
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:psychedelic-researcher",
+   "role:world:chaplain",
+   "role:world:psilocybin-facilitator"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ciis-cptr-faq"
+   }
+  ],
+  "stepKinds": [
+   "training_program"
+  ],
+  "type": "funding",
+  "url": "https://www.ciis.edu/continuing-education/center-for-psychedelic-therapies-and-research/faq"
+ },
+ {
   "amount": {
    "currency": "USD",
    "high": 50000,
@@ -220,5 +278,33 @@
   ],
   "type": "funding",
   "url": "https://bhw.hrsa.gov/funding/apply-loan-repayment/star-lrp"
+ },
+ {
+  "checked": "2026-12-24",
+  "covers": "Student loan repayment run by each state or territory for clinicians who work in a shortage area. Amounts, eligible professions and years of service differ by state.",
+  "eligibility": "Primary care, mental and behavioral health, and dental clinicians at approved sites in health professional shortage areas; check your state contact for its rules.",
+  "id": "funding:us:state-loan-repayment",
+  "kind": "loan_repayment",
+  "name": "State Loan Repayment Program (SLRP)",
+  "place": "place:us",
+  "provider": "Your state or territory, with Health Resources and Services Administration funding",
+  "roles": [
+   "role:world:psychologist",
+   "role:world:clinical-social-worker",
+   "role:world:mental-health-counselor",
+   "role:world:marriage-family-therapist",
+   "role:world:psychiatric-nurse-practitioner",
+   "role:world:physician-assistant-psychiatry",
+   "role:world:psychiatrist",
+   "role:world:psychiatric-nurse",
+   "role:world:addiction-counselor"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nhsc-slrp-contacts"
+   }
+  ],
+  "type": "funding",
+  "url": "https://nhsc.hrsa.gov/loanrepayment/stateloanrepaymentprogram/contacts"
  }
 ]

@@ -86,5 +86,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://stps.dk/sundhedsfaglig/autorisation/om-autorisationer/autorisation-af-psykologer"
+ },
+ {
+  "id": "source:dk:su-satser",
+  "kind": "agency_page",
+  "name": "SU-satser (7.608 kroner før skat a month for students living away from home in higher education, 2027)",
+  "place": "place:dk",
+  "publisher": "Uddannelses- og Forskningsstyrelsen (SU)",
+  "retrieved": "2026-12-24",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.su.dk/satser/"
  }
 ]

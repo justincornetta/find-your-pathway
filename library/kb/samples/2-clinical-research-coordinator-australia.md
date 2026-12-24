@@ -81,4 +81,4 @@ The profession exists well beyond psychedelics, and psychedelic work is one sett
 26. [Compass Pathways completes COMP360 psilocybin New Drug Application to the U.S. Food and Drug Administration for treatment-resistant depression (November 9, 2026)](https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Completes-COMP360-Psilocybin-New-Drug-Application-to-U-S--FDA-for-Treatment-Resistant-Depression/default.aspx)
 27. [Medical Psilocybin Program (Medical Psilocybin Act, program by December 31, 2026)](https://www.nmhealth.org/about/mcpp/mpp/)
 
-Data last checked 2026-12-23. Not legal or licensing advice.
+Data last checked 2026-12-24. Not legal or licensing advice.

@@ -11,6 +11,17 @@
   "url": "https://www.bls.gov/emp/tables/emp-by-detailed-occupation.htm"
  },
  {
+  "id": "source:us:careeronestop-scholarships",
+  "kind": "agency_page",
+  "name": "CareerOneStop Scholarship Finder: scholarships, fellowships, grants and other financial aid",
+  "place": "place:us",
+  "publisher": "U.S. Department of Labor (CareerOneStop)",
+  "retrieved": "2026-12-24",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.careeronestop.org/Toolkit/Training/find-scholarships.aspx"
+ },
+ {
   "id": "source:us:cfr-1301-18",
   "kind": "regulation",
   "name": "21 CFR 1301.18, Research protocols (2025 annual edition)",
@@ -34,6 +45,17 @@
   "type": "source",
   "url": "https://www.govinfo.gov/content/pkg/CFR-2011-title21-vol9/pdf/CFR-2011-title21-vol9-sec1307-31.pdf",
   "version": "April 1, 2011 edition"
+ },
+ {
+  "id": "source:us:ciis-cptr-faq",
+  "kind": "agency_page",
+  "name": "Center for Psychedelic Therapies and Research: certificate FAQ (scholarship deadline)",
+  "place": "place:us",
+  "publisher": "California Institute of Integral Studies (CIIS)",
+  "retrieved": "2026-12-24",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ciis.edu/continuing-education/center-for-psychedelic-therapies-and-research/faq"
  },
  {
   "id": "source:us:compass-comp360-nda",
@@ -363,6 +385,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://nhsc.hrsa.gov/loan-repayment/nhsc-loan-repayment-program"
+ },
+ {
+  "id": "source:us:nhsc-slrp-contacts",
+  "kind": "agency_page",
+  "name": "State Loan Repayment Program (SLRP) contacts: programs vary by state or territory",
+  "place": "place:us",
+  "publisher": "Health Resources and Services Administration (National Health Service Corps)",
+  "retrieved": "2026-12-24",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nhsc.hrsa.gov/loanrepayment/stateloanrepaymentprogram/contacts"
  },
  {
   "id": "source:us:nih-lrp",

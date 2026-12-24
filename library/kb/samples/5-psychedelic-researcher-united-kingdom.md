@@ -40,20 +40,23 @@ Route: Typical road to leading psychedelic research (typical) [12]
 - School, typical tuition: not enough recorded to total.
     - Graduate research degree: tuition not recorded yet for this place or level. [12]
 
+## Ways to pay
+- Postgraduate Master’s Loan (loan). Up to £13,206 toward fees and living costs for a master's course starting on or after 1 August 2026. It is not based on household income and is repaid once your income passes a threshold. People under 60 who normally live in England, starting their first master's course worth at least 180 credits. Students from Wales, Scotland and Northern Ireland apply to their own student finance body. [21]
+
 ## Support from IPN
-- IPN Labs seminars (live). Monthly live seminars with researchers and clinicians, with questions taken live and a small-group Integration Circle after; recordings are in the member portal. [21]
-- IPN Connect opportunity matching (planned). Coming soon: matches members to projects and roles across research, policy, business, communications and more. [22]
-- IPN Connect Fellowship (planned). A paid, one-year research fellowship in a psychedelic lab, with mentorship and professional development. Share your interest to hear when applications open. [22]
+- IPN Labs seminars (live). Monthly live seminars with researchers and clinicians, with questions taken live and a small-group Integration Circle after; recordings are in the member portal. [22]
+- IPN Connect opportunity matching (planned). Coming soon: matches members to projects and roles across research, policy, business, communications and more. [23]
+- IPN Connect Fellowship (planned). A paid, one-year research fellowship in a psychedelic lab, with mentorship and professional development. Share your interest to hear when applications open. [23]
 
 ## Where this career is heading
 The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy.
-- United States jobs as medical scientists, except epidemiologists: +12.6% expected over 2025–35 (3.5% for all jobs). [23]
-- 2026-12-18: Colorado's regulated natural medicine program is licensing businesses. As of December 18, 2026, Colorado had approved 12 standard and 36 micro healing centers, 16 cultivations, 10 product manufacturers and 1 testing facility, with 129 business owners and 209 handlers licensed. [24]
-- 2026-11-09: A psilocybin medicine is under review in the United States. Compass Pathways finished filing its application to market COMP360 psilocybin for treatment-resistant depression on November 9, 2026. It is not approved. If it is, the drug must also be moved out of the most restricted federal and state drug schedules before it can be prescribed; the company expects a launch in the first half of 2027 if approved. [25]
-- 2025-06-20: New Mexico is opening a medical psilocybin program. New Mexico's Medical Psilocybin Act took effect June 20, 2025 and requires a regulated program for qualifying conditions such as treatment-resistant depression, post-traumatic stress and end-of-life care by December 31, 2026, including training requirements for clinicians and producers. [26]
+- United States jobs as medical scientists, except epidemiologists: +12.6% expected over 2025–35 (3.5% for all jobs). [24]
+- 2026-12-18: Colorado's regulated natural medicine program is licensing businesses. As of December 18, 2026, Colorado had approved 12 standard and 36 micro healing centers, 16 cultivations, 10 product manufacturers and 1 testing facility, with 129 business owners and 209 handlers licensed. [25]
+- 2026-11-09: A psilocybin medicine is under review in the United States. Compass Pathways finished filing its application to market COMP360 psilocybin for treatment-resistant depression on November 9, 2026. It is not approved. If it is, the drug must also be moved out of the most restricted federal and state drug schedules before it can be prescribed; the company expects a launch in the first half of 2027 if approved. [26]
+- 2025-06-20: New Mexico is opening a medical psilocybin program. New Mexico's Medical Psilocybin Act took effect June 20, 2025 and requires a regulated program for qualifying conditions such as treatment-resistant depression, post-traumatic stress and end-of-life care by December 31, 2026, including training requirements for clinicians and producers. [27]
 
 ## Other ways in
-- ACRP CPI certification (original, 2 steps) [27]
+- ACRP CPI certification (original, 2 steps) [28]
 - Into research through coordinating trials (alternative, 6 steps) [14]
 
 ## Sources
@@ -77,12 +80,13 @@ The profession exists well beyond psychedelics, and psychedelic work is one sett
 18. [University of Glasgow: qualifications at each level of higher education (PhD of about three years full-time)](https://www.gla.ac.uk/myglasgow/apg/qea/progdesignapproval/scqf/detailsofthequalificationsateachlevelofhighereducation-appendix2/) (secondary)
 19. [NIH Grants Policy Statement 11.2.6: period of support (no more than 3 years of postdoctoral NRSA support)](https://grants.nih.gov/grants/policy/nihgps/html5/section_11/11.2.6_period_of_support.htm)
 20. [HRSA FAQ: Kirschstein NRSA institutional research training grant (at least two and up to three years)](https://bhw.hrsa.gov/es/node/2710)
-21. [IPN Labs: monthly live seminars with researchers and clinicians](https://www.intercollegiatepsychedelics.net/labs)
-22. [IPN Connect: find your path and build experience in psychedelics](https://www.intercollegiatepsychedelics.net/connect)
-23. [Employment Projections Table 1.2: occupational projections, 2025–35 (all occupations together: 3.5%)](https://www.bls.gov/emp/tables/emp-by-detailed-occupation.htm)
-24. [Natural Medicine Division home: approved licenses as of December 18, 2026](https://nmd.colorado.gov/)
-25. [Compass Pathways completes COMP360 psilocybin New Drug Application to the U.S. Food and Drug Administration for treatment-resistant depression (November 9, 2026)](https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Completes-COMP360-Psilocybin-New-Drug-Application-to-U-S--FDA-for-Treatment-Resistant-Depression/default.aspx)
-26. [Medical Psilocybin Program (Medical Psilocybin Act, program by December 31, 2026)](https://www.nmhealth.org/about/mcpp/mpp/)
-27. [ACRP: Principal Investigator Certification (CPI)](https://acrpnet.org/certification/pi-certification)
+21. [Funding for postgraduate study (Postgraduate Master’s Loan up to £13,206 for courses starting on or after 1 August 2026)](https://www.gov.uk/postgraduate-loan)
+22. [IPN Labs: monthly live seminars with researchers and clinicians](https://www.intercollegiatepsychedelics.net/labs)
+23. [IPN Connect: find your path and build experience in psychedelics](https://www.intercollegiatepsychedelics.net/connect)
+24. [Employment Projections Table 1.2: occupational projections, 2025–35 (all occupations together: 3.5%)](https://www.bls.gov/emp/tables/emp-by-detailed-occupation.htm)
+25. [Natural Medicine Division home: approved licenses as of December 18, 2026](https://nmd.colorado.gov/)
+26. [Compass Pathways completes COMP360 psilocybin New Drug Application to the U.S. Food and Drug Administration for treatment-resistant depression (November 9, 2026)](https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Completes-COMP360-Psilocybin-New-Drug-Application-to-U-S--FDA-for-Treatment-Resistant-Depression/default.aspx)
+27. [Medical Psilocybin Program (Medical Psilocybin Act, program by December 31, 2026)](https://www.nmhealth.org/about/mcpp/mpp/)
+28. [ACRP: Principal Investigator Certification (CPI)](https://acrpnet.org/certification/pi-certification)
 
-Data last checked 2026-12-23. Not legal or licensing advice.
+Data last checked 2026-12-24. Not legal or licensing advice.

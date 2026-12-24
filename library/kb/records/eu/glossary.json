@@ -198,6 +198,24 @@
   "url": "https://www.euda.europa.eu"
  },
  {
+  "checked": "2026-12-24",
+  "definition": "The European Commission's portal of research jobs, fellowships and funding across European countries.",
+  "id": "term:eu:euraxess",
+  "name": "EURAXESS",
+  "place": "place:eu",
+  "refs": [
+   "funding:eu:euraxess-funding"
+  ],
+  "sources": [
+   {
+    "source": "source:eu:euraxess-funding"
+   }
+  ],
+  "stands": "EURAXESS – Researchers in Motion",
+  "type": "term",
+  "url": "https://euraxess.ec.europa.eu/"
+ },
+ {
   "checked": "2026-12-04",
   "definition": "Label in the citation of EU criminal-law framework decisions.",
   "id": "term:eu:jha",

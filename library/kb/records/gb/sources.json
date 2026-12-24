@@ -22,6 +22,17 @@
   "url": "https://www.bacp.co.uk/membership/registered-membership/"
  },
  {
+  "id": "source:gb:dhsc-swb-pack-2026-27",
+  "kind": "agency_page",
+  "name": "Social Work Bursary and Education Support Grant information pack for academic year 2026 to 2027",
+  "place": "place:gb",
+  "publisher": "Department of Health and Social Care (GOV.UK)",
+  "retrieved": "2026-12-24",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.gov.uk/government/publications/social-work-bursary-and-education-support-grant-information-packs/social-work-education-in-the-2024-to-2025-academic-year"
+ },
+ {
   "id": "source:gb:drugs-act-2005",
   "kind": "statute",
   "name": "Drugs Act 2005, s. 21: mushrooms containing psilocin as Class A drugs",
@@ -97,6 +108,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.gov.uk/government/consultations/reforming-the-general-medical-council-legislative-framework/reforming-the-general-medical-council-legislative-framework-consultation-document"
+ },
+ {
+  "id": "source:gb:govuk-postgraduate-loan",
+  "kind": "agency_page",
+  "name": "Funding for postgraduate study (Postgraduate Master’s Loan up to £13,206 for courses starting on or after 1 August 2026)",
+  "place": "place:gb",
+  "publisher": "GOV.UK",
+  "retrieved": "2026-12-24",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.gov.uk/postgraduate-loan"
  },
  {
   "id": "source:gb:gphc-cra",

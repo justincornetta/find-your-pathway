@@ -155,6 +155,28 @@
   "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/announcements/expectations-risk-management-measures-clinical-trials-psychedelic-assisted-psychotherapy.html"
  },
  {
+  "id": "source:ca:esdc-csg-full-time",
+  "kind": "agency_page",
+  "name": "Canada Student Grant for Full-Time Students",
+  "place": "place:ca",
+  "publisher": "Government of Canada (Employment and Social Development Canada)",
+  "retrieved": "2026-12-24",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.canada.ca/en/services/benefits/education/student-aid/grants-loans/full-time.html"
+ },
+ {
+  "id": "source:ca:esdc-qp-pse-affordability",
+  "kind": "agency_page",
+  "name": "Post-secondary education affordability: Canada Student Grant for Full-Time Students up to $4,200 for a typical year in 2026-27",
+  "place": "place:ca",
+  "publisher": "Employment and Social Development Canada (Question Period Note)",
+  "retrieved": "2026-12-24",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://search.open.canada.ca/qpnotes/record/esdc-edsc%2CPA-FCY-013_012026"
+ },
+ {
   "id": "source:ca:flsc-bar-admissions",
   "kind": "agency_page",
   "name": "Bar admissions: law societies in every province and territory except Quebec; bar admission programs such as PREP",

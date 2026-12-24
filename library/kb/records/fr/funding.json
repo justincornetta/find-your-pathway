@@ -1,0 +1,29 @@
+[
+ {
+  "amount": {
+   "currency": "EUR",
+   "high": 6335,
+   "low": 1454,
+   "per": "year"
+  },
+  "checked": "2026-12-24",
+  "covers": "From €1,454 to €6,335 a year in 2026-2027, depending on your level (échelon 0 bis to 7), paid in ten monthly instalments.",
+  "eligibility": "Students under 28 in an eligible higher education course, judged on family income, the number of dependants and the distance between home and school. Apply each spring.",
+  "id": "funding:fr:bourse-criteres-sociaux",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Bourse sur critères sociaux (Centre régional des œuvres universitaires et scolaires, CROUS)",
+  "place": "place:fr",
+  "provider": "Your regional CROUS, through the dossier social étudiant",
+  "sources": [
+   {
+    "source": "source:fr:etudiant-gouv-bcs-montants"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.etudiant.gouv.fr/fr/bourse-sur-criteres-sociaux-quels-montants-2986"
+ }
+]

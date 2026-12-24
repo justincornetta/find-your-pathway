@@ -89,4 +89,4 @@ This work happens inside psychedelic programs and services that already run lega
 27. [Natural Medicine Division home: approved licenses as of December 18, 2026](https://nmd.colorado.gov/)
 28. [Medical Psilocybin Program (Medical Psilocybin Act, program by December 31, 2026)](https://www.nmhealth.org/about/mcpp/mpp/)
 
-Data last checked 2026-12-23. Not legal or licensing advice.
+Data last checked 2026-12-24. Not legal or licensing advice.

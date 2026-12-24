@@ -55,6 +55,17 @@
   "url": "https://www.bundesaerztekammer.de/fileadmin/user_upload/BAEK/Gesundheitsfachberufe/Physician_Assistance_Papier_2026.pdf"
  },
  {
+  "id": "source:de:bafog-hoechstsatz",
+  "kind": "statute",
+  "name": "Bundesausbildungsförderungsgesetz (BAföG) section 13: monthly needs rates for students (475 euros plus 380 euros for housing away from parents; insurance supplements under section 13a)",
+  "place": "place:de",
+  "publisher": "Bundesministerium der Justiz (Gesetze im Internet)",
+  "retrieved": "2026-12-24",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.gesetze-im-internet.de/baf_g/__13.html"
+ },
+ {
   "id": "source:de:berlin-hp-fees",
   "kind": "fee_schedule",
   "name": "Berlin Tempelhof-Schöneberg health office: Heilpraktiker permit fees (400 euros, including psychotherapy-restricted)",

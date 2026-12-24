@@ -681,7 +681,7 @@ def _school(recs, kb, today, steps, ch):
     return {"items": items, "missing": missing, "about": {c: {"low": v[0], "high": v[1]} for c, v in sorted(totals.items())}}
 
 
-FUNDING_ORDER = ["grant", "scholarship", "fellowship", "stipend", "traineeship_grant", "loan_repayment", "loan_forgiveness", "discount"]
+FUNDING_ORDER = ["grant", "scholarship", "fellowship", "stipend", "traineeship_grant", "loan_repayment", "loan_forgiveness", "discount", "loan", "finder"]
 PROGRAM_ORDER = ["mentorship", "seminar", "clinical_learning", "training_access", "opportunity_matching", "fellowship"]
 STATUS_ORDER = ["live", "pilot", "planned"]
 PRACTICE_ORDER = ["scope", "liability", "business", "insurance", "records", "telehealth", "advertising"]

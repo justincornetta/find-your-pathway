@@ -1,0 +1,31 @@
+[
+ {
+  "amount": {
+   "currency": "CAD",
+   "high": 4200,
+   "per": "year"
+  },
+  "checked": "2026-12-24",
+  "covers": "Up to $4,200 for a typical school year in 2026-27; it does not have to be repaid. You apply once through your province or territory and are assessed for it automatically.",
+  "eligibility": "Full-time post-secondary students in financial need, worked out from family income and size. From August 2026 it is generally limited to public and not-for-profit schools. Students from Quebec, the Northwest Territories and Nunavut use their own programs.",
+  "id": "funding:ca:canada-student-grant-full-time",
+  "kind": "grant",
+  "levels": [
+   "associate",
+   "bachelors"
+  ],
+  "name": "Canada Student Grant for Full-Time Students",
+  "place": "place:ca",
+  "provider": "Government of Canada, assessed through your provincial or territorial student aid",
+  "sources": [
+   {
+    "source": "source:ca:esdc-csg-full-time"
+   },
+   {
+    "source": "source:ca:esdc-qp-pse-affordability"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.canada.ca/en/services/benefits/education/student-aid/grants-loans/full-time.html"
+ }
+]

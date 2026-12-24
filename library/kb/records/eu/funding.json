@@ -23,5 +23,29 @@
   ],
   "type": "funding",
   "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/traineeships-abroad-for-students"
+ },
+ {
+  "checked": "2026-12-24",
+  "covers": "A free database of research jobs, fellowships and national and European funding programmes, filterable by field, career stage and country.",
+  "eligibility": "Researchers at any stage, from doctoral candidates up; each offer has its own rules.",
+  "fields": [
+   "research",
+   "pharmacology"
+  ],
+  "id": "funding:eu:euraxess-funding",
+  "kind": "finder",
+  "levels": [
+   "graduate"
+  ],
+  "name": "EURAXESS jobs and funding search (European Commission)",
+  "place": "place:eu",
+  "provider": "European Commission",
+  "sources": [
+   {
+    "source": "source:eu:euraxess-funding"
+   }
+  ],
+  "type": "funding",
+  "url": "https://euraxess.ec.europa.eu/jobs"
  }
 ]

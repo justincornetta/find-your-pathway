@@ -143,6 +143,17 @@
   "url": "https://www.euda.europa.eu/about/jobs_en"
  },
  {
+  "id": "source:eu:euraxess-funding",
+  "kind": "agency_page",
+  "name": "EURAXESS jobs and funding: national and European research funding and fellowships",
+  "place": "place:eu",
+  "publisher": "European Commission (EURAXESS)",
+  "retrieved": "2026-12-24",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://euraxess.ec.europa.eu/jobs"
+ },
+ {
   "id": "source:eu:europsy-apply",
   "kind": "agency_page",
   "name": "EFPA: How to apply for EuroPsy (not a licence to practise)",

@@ -33,16 +33,17 @@ Route: Admission to the bar (California) (original) [12][13]
 
 ## Ways to pay
 - Public Service Loan Forgiveness (loan forgiveness). Forgives the rest of your federal Direct Loans after 120 qualifying monthly payments. Full-time work (30 hours a week or more) for a government agency or a 501(c)(3) nonprofit while repaying under a qualifying plan; for-profit employers do not qualify. [21]
+- CareerOneStop Scholarship Finder (finder). A free search of thousands of scholarships, fellowships, grants and other aid, without ads, that you can filter by level, field and deadline. Anyone; each award has its own rules. Your school’s financial aid office can also tell you what it offers. [22]
 
 ## Support from IPN
-- IPN Labs seminars (live). Monthly live seminars with researchers and clinicians, with questions taken live and a small-group Integration Circle after; recordings are in the member portal. [22]
+- IPN Labs seminars (live). Monthly live seminars with researchers and clinicians, with questions taken live and a small-group Integration Circle after; recordings are in the member portal. [23]
 
 ## Where this career is heading
 The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy.
-- United States jobs as lawyers: +4.7% expected over 2025–35 (3.5% for all jobs). [23]
+- United States jobs as lawyers: +4.7% expected over 2025–35 (3.5% for all jobs). [24]
 
 ## Other ways in
-- Typical road to practicing law (typical, 3 steps) [24]
+- Typical road to practicing law (typical, 3 steps) [25]
 
 ## Sources
 1. [UC Berkeley Center for the Science of Psychedelics](https://psychedelics.berkeley.edu/)
@@ -66,8 +67,9 @@ The profession exists well beyond psychedelics, and psychedelic work is one sett
 19. [2025-26 Tuition and Fees at U.S. Colleges and Schools of Pharmacy (average yearly Pharm.D. tuition: public resident, public nonresident, private)](https://public.tableau.com/app/profile/aacpdata/viz/2025-26TuitionandFeesatU_S_CollegesandSchoolsofPharmacy/TuitionandFeesDashboard)
 20. [Thinking about law school: average annual full-time tuition, 2025 academic year (public resident, public nonresident, private)](https://www.accesslex.org/sites/default/files/2026-09/AccessLex_ThinkingAboutLawSchool_Infographic_092526.pdf) (secondary)
 21. [Public Service Loan Forgiveness](https://studentaid.gov/manage-loans/forgiveness-cancellation/public-service)
-22. [IPN Labs: monthly live seminars with researchers and clinicians](https://www.intercollegiatepsychedelics.net/labs)
-23. [Employment Projections Table 1.2: occupational projections, 2025–35 (all occupations together: 3.5%)](https://www.bls.gov/emp/tables/emp-by-detailed-occupation.htm)
-24. [BLS Occupational Outlook Handbook: Lawyers](https://www.bls.gov/ooh/legal/lawyers.htm)
+22. [CareerOneStop Scholarship Finder: scholarships, fellowships, grants and other financial aid](https://www.careeronestop.org/Toolkit/Training/find-scholarships.aspx)
+23. [IPN Labs: monthly live seminars with researchers and clinicians](https://www.intercollegiatepsychedelics.net/labs)
+24. [Employment Projections Table 1.2: occupational projections, 2025–35 (all occupations together: 3.5%)](https://www.bls.gov/emp/tables/emp-by-detailed-occupation.htm)
+25. [BLS Occupational Outlook Handbook: Lawyers](https://www.bls.gov/ooh/legal/lawyers.htm)
 
-Data last checked 2026-12-23. Not legal or licensing advice.
+Data last checked 2026-12-24. Not legal or licensing advice.

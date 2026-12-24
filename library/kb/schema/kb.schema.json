@@ -1486,7 +1486,7 @@
    ]
   },
   "funding": {
-   "description": "A way to pay for part of a route: a grant, scholarship, funded fellowship, loan repayment or forgiveness program, traineeship grant or discount. Shown beside costs, never as a cost.",
+   "description": "A way to pay for part of a route: a grant, scholarship, funded fellowship, loan repayment or forgiveness program, traineeship grant, discount, a public student loan (kind loan), or an official place to look for more such as a national aid portal or search tool (kind finder). Shown beside costs, never as a cost.",
    "allOf": [
     {
      "$ref": "#/$defs/base"
@@ -1510,7 +1510,9 @@
       "loan_forgiveness",
       "traineeship_grant",
       "discount",
-      "stipend"
+      "stipend",
+      "loan",
+      "finder"
      ]
     },
     "provider": {

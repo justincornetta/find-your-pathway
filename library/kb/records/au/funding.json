@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-24",
+  "covers": "$338.60 a week in 2026 while you do a mandatory full-time placement in a nursing or social work degree; it is taxable income.",
+  "eligibility": "Domestic students in a Commonwealth supported place in an entry-to-practice bachelor's or master's degree in nursing, midwifery, teaching or social work, on placement about 30 hours a week or more; a means test applies. Ten allied health fields are due to be added from 1 July 2027.",
+  "id": "funding:au:commonwealth-prac-payment",
+  "kind": "stipend",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Commonwealth Prac Payment",
+  "place": "place:au",
+  "provider": "Australian Government Department of Education, paid through your university",
+  "roles": [
+   "role:world:clinical-social-worker",
+   "role:world:psychiatric-nurse",
+   "role:world:psychiatric-nurse-practitioner",
+   "role:world:clinical-research-nurse"
+  ],
+  "sources": [
+   {
+    "source": "source:au:education-cpp"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.education.gov.au/node/19072"
+ }
+]

@@ -507,7 +507,7 @@ const PathEngine = (() => {
       ...support(recs, kb, today, R, ch, outSteps),
     };
   }
-  const FUNDING_ORDER = ["grant", "scholarship", "fellowship", "stipend", "traineeship_grant", "loan_repayment", "loan_forgiveness", "discount"];
+  const FUNDING_ORDER = ["grant", "scholarship", "fellowship", "stipend", "traineeship_grant", "loan_repayment", "loan_forgiveness", "discount", "loan", "finder"];
   const PROGRAM_ORDER = ["mentorship", "seminar", "clinical_learning", "training_access", "opportunity_matching", "fellowship"];
   const STATUS_ORDER = ["live", "pilot", "planned"];
   const SUPPORT_INDEX = new WeakMap();
