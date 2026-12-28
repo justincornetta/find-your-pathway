@@ -1,0 +1,24 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "A grant paid every two months during the school year to students at priority public institutions.",
+  "eligibility": "Students in a bachelor's or advanced technical programme at a public institution on the programme's priority list. Register online in the call window.",
+  "held": true,
+  "id": "funding:mx:jovenes-escribiendo-el-futuro",
+  "kind": "grant",
+  "levels": [
+   "associate",
+   "bachelors"
+  ],
+  "name": "Beca Jóvenes Escribiendo el Futuro (higher education grant)",
+  "place": "place:mx",
+  "provider": "Coordinación Nacional de Becas para el Bienestar Benito Juárez",
+  "sources": [
+   {
+    "source": "source:mx:becas-benito-juarez"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.gob.mx/becasbenitojuarez"
+ }
+]

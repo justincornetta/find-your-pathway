@@ -23,6 +23,17 @@
   "url": "https://www.gov.pl/web/rodzina/zawod-psycholog"
  },
  {
+  "id": "source:pl:gov-stypendia",
+  "kind": "agency_page",
+  "name": "Stypendia i pomoc dla studentów i doktorantów",
+  "place": "place:pl",
+  "publisher": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.gov.pl/web/nauka/stypendia-i-pomoc-dla-studentow-i-doktorantow"
+ },
+ {
   "id": "source:pl:keyclinic-psinapse",
   "kind": "agency_page",
   "name": "Fundacja KeyClinic: PSINAPSE, Poland's first non-commercial psilocybin trial in treatment-resistant depression",

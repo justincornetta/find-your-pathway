@@ -1,0 +1,30 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "Tuition support for graduate degrees and certificates in behavioral health, from a $4 million fund for 2026-2027.",
+  "eligibility": "Graduate students in eligible programmes such as mental health counseling, social work, substance use counseling, marriage and family therapy, psychology and psychiatric nursing. The 2026-2027 deadline is January 20, 2027.",
+  "id": "funding:us-ma:behavioral-health-scholarship",
+  "kind": "scholarship",
+  "levels": [
+   "graduate"
+  ],
+  "name": "Massachusetts Behavioral Health Scholarship",
+  "place": "place:us-ma",
+  "provider": "Commonwealth of Massachusetts",
+  "roles": [
+   "role:world:mental-health-counselor",
+   "role:world:clinical-social-worker",
+   "role:world:marriage-family-therapist",
+   "role:world:psychologist",
+   "role:world:addiction-counselor",
+   "role:world:psychiatric-nurse-practitioner"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ma:bh-scholarship-2026"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.mass.gov/news/healey-driscoll-administration-opens-applications-for-4-million-behavioral-health-scholarship"
+ }
+]

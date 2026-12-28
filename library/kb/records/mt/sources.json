@@ -78,6 +78,28 @@
   "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/657108"
  },
  {
+  "id": "source:mt:servizz-smg",
+  "kind": "agency_page",
+  "name": "Students' Maintenance Grants: stipend pay dates for academic year 2026-2027",
+  "place": "place:mt",
+  "publisher": "servizz.gov.mt",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.servizz.gov.mt/en/Services/web-00595"
+ },
+ {
+  "id": "source:mt:smg-overview",
+  "kind": "agency_page",
+  "name": "Students' Maintenance Grants: an overview of stipends and grants",
+  "place": "place:mt",
+  "publisher": "Students' Maintenance Grants Board",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://stipendsandgrants.gov.mt/en/?p=9102"
+ },
+ {
   "id": "source:mt:therapyroute-mt",
   "kind": "agency_page",
   "name": "TherapyRoute: mental health licensing in Malta, citing servizz.gov.mt (30-euro warrant application; reviewed July 2026)",

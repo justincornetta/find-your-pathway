@@ -1,0 +1,37 @@
+[
+ {
+  "amount": {
+   "currency": "USD",
+   "high": 15000,
+   "low": 5000,
+   "per": "once"
+  },
+  "checked": "2026-12-28",
+  "covers": "A one-time stipend of $5,000, $10,000 or $15,000, depending on your internship hours, toward tuition, fees, books and living costs during an unpaid internship.",
+  "eligibility": "Students in accredited behavioral health bachelor's or master's programmes with a qualifying unpaid internship in Michigan. Rounds open in January and August; the August 2026 round asked recipients to seek work serving children after graduating.",
+  "id": "funding:us-mi:bh-internship-stipend",
+  "kind": "stipend",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Michigan Behavioral Health Internship Stipend Program",
+  "place": "place:us-mi",
+  "provider": "Michigan Department of Health and Human Services",
+  "roles": [
+   "role:world:mental-health-counselor",
+   "role:world:clinical-social-worker",
+   "role:world:marriage-family-therapist",
+   "role:world:psychologist",
+   "role:world:addiction-counselor",
+   "role:world:psychiatric-nurse-practitioner"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mi:bhisp-2026"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.michigan.gov/mdhhs/inside-mdhhs/newsroom/2026/08/17/bhisp-second-round"
+ }
+]

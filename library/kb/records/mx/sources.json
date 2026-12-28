@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:mx:becas-benito-juarez",
+  "kind": "agency_page",
+  "name": "Becas para el Bienestar Benito Juárez",
+  "place": "place:mx",
+  "publisher": "Coordinación Nacional de Becas para el Bienestar Benito Juárez",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.gob.mx/becasbenitojuarez"
+ },
+ {
   "id": "source:mx:cmp-about",
   "kind": "agency_page",
   "name": "Consejo Mexicano de Psiquiatría: who we are (CONACEM member)",

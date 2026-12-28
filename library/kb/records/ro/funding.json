@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "A monthly grant of at least 925 lei in 2026-2027 for students on state-funded places; universities can pay more.",
+  "eligibility": "Full-time students on state-funded places at public universities whose family income is under the limit, or who meet the other social criteria. Apply to your university each autumn; past recipients must apply again.",
+  "id": "funding:ro:bursa-sociala",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Bursa socială (social grant)",
+  "place": "place:ro",
+  "provider": "Your public university",
+  "sources": [
+   {
+    "source": "source:ro:ordin-5732-2026"
+   }
+  ],
+  "type": "funding",
+  "url": "https://edu.ro/sites/default/files/fisiere/Ordin_5732-2026.pdf"
+ }
+]

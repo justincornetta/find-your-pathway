@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:hu:emet-bursa-2027",
+  "kind": "agency_page",
+  "name": "Bursa Hungarica Felsőoktatási Önkormányzati Ösztöndíjpályázat 2027: tájékoztató csomag",
+  "place": "place:hu",
+  "publisher": "Emberi Erőforrás Támogatáskezelő",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://emet.gov.hu/app/uploads/2026/08/Altalanos-tajekoztato.pdf"
+ },
+ {
   "id": "source:hu:euda-penalties",
   "kind": "dataset",
   "name": "EUDA: Penalties for drug law offences at a glance (possession for personal use; updated Sept 4, 2024)",

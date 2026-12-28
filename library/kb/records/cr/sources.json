@@ -67,6 +67,17 @@
   "url": "https://trabajosocial.or.cr/tramites-y-servicios/"
  },
  {
+  "id": "source:cr:conape-pagc-2026",
+  "kind": "regulation",
+  "name": "Plan anual de gestión de crédito 2026",
+  "place": "place:cr",
+  "publisher": "Comisión Nacional de Préstamos para Educación (CONAPE)",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.conape.go.cr/wp-content/uploads/2025/12/PLAN-ANUAL-DE-GESTION-DE-CREDITO-2026.pdf"
+ },
+ {
   "id": "source:cr:cppcr-dues",
   "kind": "fee_schedule",
   "name": "CPPCR: 2026 monthly dues (₡10,275)",

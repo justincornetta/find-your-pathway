@@ -1,0 +1,24 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "Scholarships for advanced technical, bachelor's and master's programmes at Dominican institutions, from a yearly list of offers. A separate yearly call funds master's and doctoral study abroad.",
+  "eligibility": "Dominican citizens who apply to a programme listed in the yearly call.",
+  "id": "funding:do:becas-nacionales",
+  "kind": "scholarship",
+  "levels": [
+   "associate",
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Becas Nacionales del Ministerio de Educación Superior, Ciencia y Tecnología (MESCYT)",
+  "place": "place:do",
+  "provider": "Ministerio de Educación Superior, Ciencia y Tecnología (MESCYT)",
+  "sources": [
+   {
+    "source": "source:do:becas-gob-do"
+   }
+  ],
+  "type": "funding",
+  "url": "https://becas.gob.do/"
+ }
+]

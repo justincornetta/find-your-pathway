@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "A monthly grant for students in a difficult financial situation. Each university sets the amount and the income limit within the national law,.",
+  "eligibility": "Students at Polish universities whose monthly household income per person is under the limit their university sets. Apply to your university's grants office.",
+  "id": "funding:pl:stypendium-socjalne",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Stypendium socjalne (social grant)",
+  "place": "place:pl",
+  "provider": "Your university, from state funds",
+  "sources": [
+   {
+    "source": "source:pl:gov-stypendia"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.gov.pl/web/nauka/stypendia-i-pomoc-dla-studentow-i-doktorantow"
+ }
+]

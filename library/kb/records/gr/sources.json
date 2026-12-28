@@ -23,6 +23,17 @@
   "url": "https://magic-mushrooms.eu/countries"
  },
  {
+  "id": "source:gr:mitos-housing-allowance",
+  "kind": "agency_page",
+  "name": "Housing allowance for university students",
+  "place": "place:gr",
+  "publisher": "Mitos, Greek national registry of administrative procedures",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://en.mitos.gov.gr/index.php/%CE%94%CE%94:Housing_allowance_for_university_students"
+ },
+ {
   "id": "source:gr:nct06793397",
   "kind": "dataset",
   "name": "ClinicalTrials.gov NCT06793397: EMBRACE phase 3 trial of CYB003 (deuterated psilocin) in major depression; Greek sites recruiting",

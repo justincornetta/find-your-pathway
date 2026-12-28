@@ -1,0 +1,31 @@
+[
+ {
+  "amount": {
+   "currency": "EUR",
+   "high": 350,
+   "per": "month"
+  },
+  "checked": "2026-12-28",
+  "covers": "Two state-guaranteed bank loans: a study loan for tuition, up to what your university charges, and a student loan for living costs of up to €350 a month. Part of the debt can be written off, for example 30% for each child.",
+  "eligibility": "Full-time and part-time students in accredited degree programmes in Latvia. Apply at a participating bank.",
+  "id": "funding:lv:valsts-galvots-kredits",
+  "kind": "loan",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "State-guaranteed study and student loans (studiju un studējošā kredīts)",
+  "place": "place:lv",
+  "provider": "Banks that have an agreement with the state development finance institution Altum",
+  "sources": [
+   {
+    "source": "source:lv:likumi-kreditesana"
+   },
+   {
+    "source": "source:lv:lvportals-kredits"
+   }
+  ],
+  "type": "funding",
+  "url": "https://lvportals.lv/skaidrojumi/373114-finansupratiba-studiju-un-studejoso-kredits-ar-valsts-galvojumu-iespeja-kas-jaizmanto-atbildigi-2025"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "A monthly grant of one quarter of the minimum wage, paid for 10 months of the academic year.",
+  "eligibility": "Students at Czech public universities, within the standard length of their programme, whose household income is no more than one and a half times the subsistence minimum. Apply to your university.",
+  "id": "funding:cz:socialni-stipendium",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Sociální stipendium (social grant)",
+  "place": "place:cz",
+  "provider": "Your public university",
+  "sources": [
+   {
+    "source": "source:cz:portal-socialni-stipendium"
+   }
+  ],
+  "type": "funding",
+  "url": "https://portal.gov.cz/informace/socialni-stipendium-pro-studujici-na-vysoke-skole-INF-224"
+ }
+]

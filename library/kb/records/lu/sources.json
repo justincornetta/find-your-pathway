@@ -12,6 +12,17 @@
   "url": "https://www.euda.europa.eu/publications/topic-overviews/content/drug-law-penalties-at-a-glance_en"
  },
  {
+  "id": "source:lu:guichet-aidefi",
+  "kind": "agency_page",
+  "name": "Aide financière de l'État pour études supérieures (AideFi)",
+  "place": "place:lu",
+  "publisher": "Guichet.lu, Government of Luxembourg",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://guichet.public.lu/fr/citoyens/famille-education/etudes-superieures/aides-logement/aide-financiere.html"
+ },
+ {
   "id": "source:lu:guichet-psychotherapist",
   "kind": "fee_schedule",
   "name": "Guichet.lu: psychotherapists (licence fee 75 euros)",

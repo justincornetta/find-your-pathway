@@ -253,6 +253,17 @@
   "url": "https://www.dhcs.ca.gov/Pages/Medi-Cal-Peer-Support-Services-Specialist-Program-Frequently-Asked-Questions.aspx"
  },
  {
+  "id": "source:us-ca:hcai-mbhsp",
+  "kind": "agency_page",
+  "name": "Medi-Cal Behavioral Health Scholarship Program",
+  "place": "place:us-ca",
+  "publisher": "California Department of Health Care Access and Information",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://hcai.ca.gov/workforce/initiatives/behavioral-health-bh-connect/mbhsp/"
+ },
+ {
   "id": "source:us-ca:hsc-11150-3",
   "kind": "statute",
   "name": "Stats. 2023, ch. 274 (AB 1021): Health and Safety Code 11150.3, prescribing after federal rescheduling",

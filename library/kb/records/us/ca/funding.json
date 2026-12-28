@@ -1,0 +1,32 @@
+[
+ {
+  "amount": {
+   "currency": "USD",
+   "high": 240000,
+   "per": "total"
+  },
+  "checked": "2026-12-28",
+  "covers": "Up to $240,000 toward training as a licensed behavioral health practitioner who can prescribe, in return for four years of work in a setting that mostly serves Medi-Cal or uninsured patients.",
+  "eligibility": "People in educational programmes to become prescribing behavioral health practitioners, such as psychiatrists and psychiatric nurse practitioners. The next application cycle is expected in February 2027.",
+  "id": "funding:us-ca:medi-cal-bh-scholarship",
+  "kind": "scholarship",
+  "levels": [
+   "graduate"
+  ],
+  "name": "Medi-Cal Behavioral Health Scholarship Program",
+  "place": "place:us-ca",
+  "provider": "California Department of Health Care Access and Information",
+  "roles": [
+   "role:world:psychiatrist",
+   "role:world:psychiatric-nurse-practitioner",
+   "role:world:physician-assistant-psychiatry"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ca:hcai-mbhsp"
+   }
+  ],
+  "type": "funding",
+  "url": "https://hcai.ca.gov/workforce/initiatives/behavioral-health-bh-connect/mbhsp/"
+ }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "A monthly grant for students from disadvantaged backgrounds, paid for two semesters. Your local council sets its share, and the county and the state through your university can add to it.",
+  "eligibility": "Students who live in a council area that has joined the scheme that year and are in financial need. Apply online each autumn, usually by early November.",
+  "id": "funding:hu:bursa-hungarica",
+  "kind": "grant",
+  "levels": [
+   "associate",
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Bursa Hungarica higher education grant",
+  "place": "place:hu",
+  "provider": "Your local council (települési önkormányzat), with county and university top-ups",
+  "sources": [
+   {
+    "source": "source:hu:emet-bursa-2027"
+   }
+  ],
+  "type": "funding",
+  "url": "https://emet.gov.hu/app/uploads/2026/08/Altalanos-tajekoztato.pdf"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "A state grant, paid to your bank account, for full-time students from lower-income households.",
+  "eligibility": "Full-time students in Croatia who meet the income and study-progress rules. The ministry opens a public call by 15 October each year.",
+  "id": "funding:hr:drzavna-stipendija",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Državna stipendija for students from lower-income households",
+  "place": "place:hr",
+  "provider": "Ministarstvo znanosti, obrazovanja i mladih",
+  "sources": [
+   {
+    "source": "source:hr:gov-drzavne-stipendije"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.gov.hr/hr/drzavne-stipendije-za-studente-nizeg-socio-ekonomskog-statusa/994"
+ }
+]

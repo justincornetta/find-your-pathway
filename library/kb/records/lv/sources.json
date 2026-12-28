@@ -45,6 +45,28 @@
   "url": "https://latvija.gov.lv/Services/11003?lang=en"
  },
  {
+  "id": "source:lv:likumi-kreditesana",
+  "kind": "regulation",
+  "name": "Noteikumi par studiju un studējošo kreditēšanu studijām Latvijā no kredītiestāžu līdzekļiem, kas garantēti no valsts",
+  "place": "place:lv",
+  "publisher": "Latvijas Republikas tiesību akti (likumi.lv)",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://likumi.lv/ta/id/314184-noteikumi-par-studiju-un-studejoso-kreditesanu-studijam-latvija-no-kreditiestazu-lidzekliem-kasnbspgaranteti-no-valsts"
+ },
+ {
+  "id": "source:lv:lvportals-kredits",
+  "kind": "agency_page",
+  "name": "Studiju un studējošo kredīts ar valsts galvojumu",
+  "place": "place:lv",
+  "publisher": "LV portāls (official publisher Latvijas Vēstnesis)",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://lvportals.lv/skaidrojumi/373114-finansupratiba-studiju-un-studejoso-kredits-ar-valsts-galvojumu-iespeja-kas-jaizmanto-atbildigi-2025"
+ },
+ {
   "id": "source:lv:magic-mushrooms-eu",
   "kind": "agency_page",
   "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",

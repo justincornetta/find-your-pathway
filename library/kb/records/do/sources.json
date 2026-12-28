@@ -1,5 +1,16 @@
 [
  {
+  "id": "source:do:becas-gob-do",
+  "kind": "agency_page",
+  "name": "Portal de becas nacionales e internacionales",
+  "place": "place:do",
+  "publisher": "Ministerio de Educación Superior, Ciencia y Tecnología (MESCYT)",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://becas.gob.do/"
+ },
+ {
   "id": "source:do:diariolibre-2026",
   "kind": "agency_page",
   "name": "Diario Libre (Mar 14, 2026): Senate studies bill to end prison for drug users (simple possession 6 months to 2 years)",
