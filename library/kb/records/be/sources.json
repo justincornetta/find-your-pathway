@@ -44,6 +44,17 @@
   "url": "https://www.compsy.be/frais-d-inscription"
  },
  {
+  "id": "source:be:fwb-allocations-etudes",
+  "kind": "agency_page",
+  "name": "Allocations d'études (aides-etudes.cfwb.be)",
+  "place": "place:be",
+  "publisher": "Fédération Wallonie-Bruxelles",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://aides-etudes.cfwb.be/"
+ },
+ {
   "id": "source:be:nct06378229",
   "kind": "dataset",
   "name": "ClinicalTrials.gov NCT06378229: psilocybin for hospitalized patients with treatment-resistant depression (Ghent University Hospital)",
@@ -141,5 +152,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.health.belgium.be/fr/outils/portail-visas-professions-sante"
+ },
+ {
+  "id": "source:be:vlaanderen-studietoelage",
+  "kind": "agency_page",
+  "name": "Allocations d’études pour l’enseignement supérieur (studietoelage)",
+  "place": "place:be",
+  "publisher": "Vlaamse overheid",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.vlaanderen.be/fr/allocations-detudes-pour-lenseignement-superieur"
  }
 ]

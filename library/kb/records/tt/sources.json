@@ -66,6 +66,17 @@
   "url": "https://mbtt.org/registration/"
  },
  {
+  "id": "source:tt:moe-gate-faqs",
+  "kind": "agency_page",
+  "name": "Government Assistance for Tuition Expenses (GATE) Programme: FAQs",
+  "place": "place:tt",
+  "publisher": "Ministry of Education, Trinidad and Tobago",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.moe.gov.tt/gate-faqs/"
+ },
+ {
   "id": "source:tt:nursing-act",
   "kind": "statute",
   "name": "Nursing Personnel Act, Chap. 29:53, and regulations (advanced practice nurses; fee schedule; unofficial consolidation)",
@@ -86,5 +97,16 @@
   "tier": "primary",
   "type": "source",
   "url": "https://laws.gov.tt/ttdll-web2/revision/download/117158?type=amendment"
+ },
+ {
+  "id": "source:tt:uwi-gate",
+  "kind": "agency_page",
+  "name": "GATE: postgraduate programmes eligible for grants covering 50% of tuition",
+  "place": "place:tt",
+  "publisher": "The University of the West Indies",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://global.uwi.edu/undergraduate/gate"
  }
 ]

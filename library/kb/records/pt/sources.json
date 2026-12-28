@@ -22,6 +22,17 @@
   "url": "https://www.fchampalimaud.org/news/first-patient-included-marks-major-milestone-eu-funded-clinical-trial"
  },
  {
+  "id": "source:pt:dges-bolsas",
+  "kind": "agency_page",
+  "name": "Bolsas de estudo: candidatura na plataforma BeOn",
+  "place": "place:pt",
+  "publisher": "Direção-Geral do Ensino Superior (DGES), now Instituto para o Ensino Superior",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.dges.gov.pt/pt/pagina/bolsas-de-estudo"
+ },
+ {
   "id": "source:pt:lei-30-2000",
   "kind": "statute",
   "name": "Law 30/2000 on drug consumption (decriminalisation; consolidated, last amended Oct 2023)",
@@ -108,6 +119,17 @@
   "tier": "primary",
   "type": "source",
   "url": "https://www.ordemdospsicologos.pt/pt/faq"
+ },
+ {
+  "id": "source:pt:portaria-331-b-2026",
+  "kind": "regulation",
+  "name": "Portaria n.º 331-B/2026: regulamento de atribuição de bolsas de estudo, 2026-2027",
+  "place": "place:pt",
+  "publisher": "Direção-Geral do Ensino Superior (DGES)",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://wwwcdn.dges.gov.pt/sites/default/files/portaria_n._331_b_2026_1.pdf"
  },
  {
   "id": "source:pt:regprof-lawyer",

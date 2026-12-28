@@ -1,0 +1,29 @@
+[
+ {
+  "amount": {
+   "currency": "EUR",
+   "high": 7171.11,
+   "low": 2890.16,
+   "per": "year"
+  },
+  "checked": "2026-12-28",
+  "covers": "A yearly scholarship and free tuition. The national minimum for 2026/2027 is €7,171.11 if you live away from home, €4,190.71 if you commute and €2,890.16 if you study where you live; regions can pay more.",
+  "eligibility": "Students at Italian universities whose family income indicator and assets are under the national limits, who also meet merit requirements after the first year. Apply each summer through your region's call.",
+  "id": "funding:it:borsa-diritto-allo-studio",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Borsa di studio per il diritto allo studio universitario (DSU)",
+  "place": "place:it",
+  "provider": "Your regional right-to-study agency, through your university",
+  "sources": [
+   {
+    "source": "source:it:mur-diritto-allo-studio"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.mur.gov.it/it/aree-tematiche/universita/studenti-diritto-allo-studio-e-residenze/diritto-allo-studio"
+ }
+]

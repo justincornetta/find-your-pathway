@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "A means-tested yearly grant toward fees and living costs for a bachelor's or master's degree, with extra help for housing if you study far from home. A new system is phasing in over 2026-2027 and 2027-2028.",
+  "eligibility": "Students at Portuguese higher education institutions whose household income per person and savings are under limits tied to the national social support index, who have not already earned the degree they are studying for. Apply online, usually from mid-August.",
+  "id": "funding:pt:bolsa-de-estudo",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Bolsa de estudo do ensino superior (Direção-Geral do Ensino Superior, DGES)",
+  "place": "place:pt",
+  "provider": "Instituto para o Ensino Superior (formerly DGES), through the BeOn platform",
+  "sources": [
+   {
+    "source": "source:pt:dges-bolsas"
+   },
+   {
+    "source": "source:pt:portaria-331-b-2026"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.dges.gov.pt/pt/pagina/bolsas-de-estudo"
+ }
+]

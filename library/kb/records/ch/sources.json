@@ -33,6 +33,17 @@
   "url": "https://www.fedlex.admin.ch/eli/cc/1952/241_241_245/de"
  },
  {
+  "id": "source:ch:edk-stipendienstellen",
+  "kind": "agency_page",
+  "name": "Stipendien: kantonale Stellen",
+  "place": "place:ch",
+  "publisher": "Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK)",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://edk.ch/de/themen/stipendien/stipendienstellen"
+ },
+ {
   "id": "source:ch:gesbg",
   "kind": "statute",
   "name": "Federal Act on Health Professions (GesBG), SR 811.21: practice licences and required degrees",
