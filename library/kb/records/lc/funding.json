@@ -1,0 +1,27 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "Yearly government scholarships, bursaries, economic cost awards and student loans for areas on the national training priority list.",
+  "eligibility": "Saint Lucian nationals studying in an area on the government's list of priority areas for national training.",
+  "id": "funding:lc:government-awards",
+  "kind": "scholarship",
+  "levels": [
+   "associate",
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Government of Saint Lucia scholarships, bursaries and economic cost awards",
+  "place": "place:lc",
+  "provider": "Department of Education, Innovation and Vocational Training",
+  "sources": [
+   {
+    "source": "source:lc:govt-bursary-2025"
+   },
+   {
+    "source": "source:lc:govt-priority-list"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.govt.lc/scholarships/government-of-saint-lucia-bursary-programme-2025-2026"
+ }
+]

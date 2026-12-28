@@ -42,5 +42,27 @@
   "tier": "primary",
   "type": "source",
   "url": "https://belizenursingcouncil.org/renewal"
+ },
+ {
+  "id": "source:bz:ssb-scholarships",
+  "kind": "agency_page",
+  "name": "SSB Scholarships",
+  "place": "place:bz",
+  "publisher": "Social Security Board, Belize",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://socialsecurity.org.bz/?p=14968"
+ },
+ {
+  "id": "source:bz:ub-scholarships",
+  "kind": "agency_page",
+  "name": "Scholarships: Minister of Education and Area Representative Scholarships",
+  "place": "place:bz",
+  "publisher": "University of Belize",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ub.edu.bz/?p=474"
  }
 ]

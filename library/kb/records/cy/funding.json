@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "A yearly student grant and student allowances for families of students, awarded on income criteria.",
+  "eligibility": "Parents or guardians apply online with a Cyprus government login account. One round is for permanent residents of Cyprus and another for Greek students and repatriated Cypriots.",
+  "id": "funding:cy:kratiki-foititiki-merimna",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "State Student Welfare (Κρατική Φοιτητική Μέριμνα)",
+  "place": "place:cy",
+  "provider": "Grants and Benefits Service, Ministry of Finance",
+  "sources": [
+   {
+    "source": "source:cy:nup-state-student-welfare"
+   }
+  ],
+  "type": "funding",
+  "url": "https://sg-yxe.mof.gov.cy/"
+ }
+]

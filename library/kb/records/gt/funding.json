@@ -1,0 +1,27 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "Government scholarships with a stipend for undergraduate degrees, university technical programmes, graduate study and non-university technical courses.",
+  "eligibility": "Guatemalan students facing financial barriers to starting, continuing or finishing higher education. Apply in one of the yearly calls.",
+  "id": "funding:gt:becas-por-nuestro-futuro",
+  "kind": "scholarship",
+  "levels": [
+   "associate",
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Becas por Nuestro Futuro (Fondo Nacional de Becas)",
+  "place": "place:gt",
+  "provider": "Secretaría de Planificación y Programación de la Presidencia, with Crédito Hipotecario Nacional",
+  "sources": [
+   {
+    "source": "source:gt:agn-becas-por-nuestro-futuro"
+   },
+   {
+    "source": "source:gt:agn-fondo-nacional-becas"
+   }
+  ],
+  "type": "funding",
+  "url": "https://agn.gt/becas-por-nuestro-futuro-beneficia-a-mil-144-guatemaltecos"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "Monthly grants at state universities, set aside in part for social grounds: students without both parents, and students with permanent disabilities, among others.",
+  "eligibility": "Full-time students at Bulgarian state universities. Apply through your university.",
+  "id": "funding:bg:socialni-stipendii",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Стипендии по Постановление № 90 (state university grants)",
+  "place": "place:bg",
+  "provider": "Your state university",
+  "sources": [
+   {
+    "source": "source:bg:pms-90-2000"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.mon.bg/nfs/2023/11/pms90-2000-stipendii-student_izm_10112023.pdf"
+ }
+]

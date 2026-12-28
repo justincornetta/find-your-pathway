@@ -1,0 +1,24 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "Government education loans for study, plus a short-term special academic fund for items such as theses, training and academic travel.",
+  "eligibility": "Honduran students who meet the credit requirements, including a guarantor and a credit check.",
+  "id": "funding:hn:educredito",
+  "kind": "loan",
+  "levels": [
+   "associate",
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Préstamos del Instituto de Crédito Educativo (EDUCREDITO)",
+  "place": "place:hn",
+  "provider": "Instituto de Crédito Educativo (EDUCREDITO), a state institution",
+  "sources": [
+   {
+    "source": "source:hn:educredito-requisitos"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.educredito.hn/"
+ }
+]

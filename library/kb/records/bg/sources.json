@@ -56,6 +56,17 @@
   "url": "https://magic-mushrooms.eu/countries"
  },
  {
+  "id": "source:bg:pms-90-2000",
+  "kind": "regulation",
+  "name": "Постановление № 90 от 26 май 2000 г. за условията и реда за предоставяне на стипендии на студентите, докторантите и специализантите",
+  "place": "place:bg",
+  "publisher": "Министерство на образованието и науката",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.mon.bg/nfs/2023/11/pms90-2000-stipendii-student_izm_10112023.pdf"
+ },
+ {
   "id": "source:bg:regprof-lawyer",
   "kind": "dataset",
   "name": "Regulated profession in Bulgaria: Advokat",

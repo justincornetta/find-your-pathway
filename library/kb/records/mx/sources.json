@@ -78,6 +78,28 @@
   "url": "https://dgesui.ses.sep.gob.mx/sites/default/files/2026-03/LFD.pdf"
  },
  {
+  "id": "source:mx:dof-ro-jef-2026",
+  "kind": "regulation",
+  "name": "Acuerdo número 33/12/25 por el que se emiten las Reglas de Operación del Programa Jóvenes Escribiendo el Futuro para el ejercicio fiscal 2026 (31/12/2025)",
+  "place": "place:mx",
+  "publisher": "Secretaría de Educación Pública, Diario Oficial de la Federación",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dof.gob.mx/nota_detalle.php?codigo=5777727&fecha=31/12/2025"
+ },
+ {
+  "id": "source:mx:dof-ro-jef-2026-mod",
+  "kind": "regulation",
+  "name": "Acuerdo número 05/07/26 por el que se modifican las Reglas de Operación del Programa Jóvenes Escribiendo el Futuro 2026 (13/07/2026)",
+  "place": "place:mx",
+  "publisher": "Secretaría de Educación Pública, Diario Oficial de la Federación",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://sidof.segob.gob.mx/notas/docFuente/5793385"
+ },
+ {
   "id": "source:mx:enarm-2026",
   "kind": "exam_bulletin",
   "name": "50th ENARM 2026 call for applications ($3,300 exam fee)",

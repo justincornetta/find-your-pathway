@@ -1,9 +1,8 @@
 [
  {
   "checked": "2026-12-28",
-  "covers": "A grant paid every two months during the school year to students at priority public institutions.",
-  "eligibility": "Students in a bachelor's or advanced technical programme at a public institution on the programme's priority list. Register online in the call window.",
-  "held": true,
+  "covers": "A grant paid by bimester (every two months), up to five bimesters a year, to keep low-income students enrolled until they finish.",
+  "eligibility": "Low-income students up to 29 years old in a bachelor's, advanced technical or associate programme at a priority or eligible public institution. Register online in the call window.",
   "id": "funding:mx:jovenes-escribiendo-el-futuro",
   "kind": "grant",
   "levels": [
@@ -16,6 +15,12 @@
   "sources": [
    {
     "source": "source:mx:becas-benito-juarez"
+   },
+   {
+    "source": "source:mx:dof-ro-jef-2026"
+   },
+   {
+    "source": "source:mx:dof-ro-jef-2026-mod"
    }
   ],
   "type": "funding",
