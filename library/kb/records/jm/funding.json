@@ -1,0 +1,24 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "Government student loans for approved tertiary programmes: the Targeted Loan of up to $1 million a year, repaid after you finish; the Pay As You Study loan, also up to $1 million a year, repaid through salary deductions while you study; and the Postgrad Loan of up to $1.8 million toward tuition.",
+  "eligibility": "Jamaican citizens aged 18 to 65 at an approved tertiary institution. The study-while-working and postgraduate loans need an employer who takes repayments from your salary.",
+  "id": "funding:jm:students-loan-bureau",
+  "kind": "loan",
+  "levels": [
+   "associate",
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Students' Loan Bureau (SLB) loans",
+  "place": "place:jm",
+  "provider": "Students' Loan Bureau, a Government of Jamaica agency",
+  "sources": [
+   {
+    "source": "source:jm:slb-loans"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.loans.slbja.com/"
+ }
+]

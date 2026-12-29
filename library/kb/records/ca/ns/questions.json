@@ -1,0 +1,42 @@
+[
+ {
+  "about": [
+   "credential:ca-ns:clinical-sw"
+  ],
+  "answer": "An MSW (or substantial equivalency), 12 academic credits in clinical content, 1,800 hours of supervised clinical practice, 24 hours of clinical supervision and a supervisor's assessment of clinical abilities. No exam is required for the designation.",
+  "answered": "2026-12-07",
+  "askOf": "issuer:ca-ns:nscsw",
+  "checked": "2026-12-04",
+  "id": "question:ca-ns:clinical-sw-verify",
+  "name": "What supervised hours and exams does the NSCSW clinical specialist designation require?",
+  "notes": "Only fees were confirmed.",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nscsw-fees"
+   },
+   {
+    "source": "source:ca-ns:nscsw-clinical"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-ns:rct"
+  ],
+  "checked": "2026-12-04",
+  "id": "question:ca-ns:mft-credential",
+  "name": "How do marriage and family therapists practise in Nova Scotia?",
+  "notes": "Nova Scotia has no MFT title; family therapists generally register as counselling therapists, social workers or psychologists.",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nscct-canadian"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

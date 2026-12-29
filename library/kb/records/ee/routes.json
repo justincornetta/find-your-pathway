@@ -1,0 +1,152 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ee:clinical-psychologist",
+  "id": "route:ee:clinical-psychologist",
+  "kind": "original",
+  "name": "Clinical psychologist, level 7 (professional qualification)",
+  "place": "place:ee",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:ee:epl-clinical"
+   },
+   {
+    "source": "source:ee:epl-kord"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ee:clinical-psych-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ee:lawyer",
+  "id": "route:ee:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Estonia)",
+  "place": "place:ee",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ee:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ee:nurse",
+  "fees": [
+   "fee:ee:rn-reg"
+  ],
+  "id": "route:ee:nurse",
+  "kind": "original",
+  "name": "Registered nurse with specialty (mental health nursing)",
+  "place": "place:ee",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:ee:terviseamet-reg"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ee:pharmacist",
+  "fees": [
+   "fee:ee:pharm-reg"
+  ],
+  "id": "route:ee:pharmacist",
+  "kind": "original",
+  "name": "Registered pharmacist (proviisor)",
+  "place": "place:ee",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:ee:terviseamet-reg"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ee:physician",
+  "fees": [
+   "fee:ee:md-reg",
+   "fee:ee:md-specialty"
+  ],
+  "id": "route:ee:physician",
+  "kind": "original",
+  "name": "Registered physician, specialist in psychiatry",
+  "place": "place:ee",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:ee:terviseamet-reg"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ee:registered-nurse",
+  "id": "route:ee:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Estonia)",
+  "place": "place:ee",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ee:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
+   }
+  ],
+  "type": "route"
+ }
+]

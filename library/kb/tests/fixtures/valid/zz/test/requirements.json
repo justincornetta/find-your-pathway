@@ -1,0 +1,66 @@
+[
+ {
+  "checked": "2026-12-01",
+  "id": "requirement:zz-test:degree",
+  "kind": "degree",
+  "name": "Master's degree",
+  "place": "place:zz-test",
+  "quantity": {
+   "unit": "credits",
+   "value": 60
+  },
+  "sources": [
+   {
+    "locator": "section 1",
+    "source": "source:zz-test:rules"
+   }
+  ],
+  "summary": "A counseling master's of 60 credits.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-01",
+  "id": "requirement:zz-test:exam",
+  "kind": "exam",
+  "name": "Pass the national exam",
+  "place": "place:zz-test",
+  "refs": [
+   "exam:zz:counselor-exam"
+  ],
+  "sources": [
+   {
+    "locator": "section 1",
+    "source": "source:zz-test:rules"
+   }
+  ],
+  "summary": "Pass the national counselor exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-01",
+  "id": "requirement:zz-test:hours",
+  "kind": "supervised_hours",
+  "name": "Supervised hours",
+  "place": "place:zz-test",
+  "quantity": {
+   "cap": {
+    "per": "year",
+    "value": 1500
+   },
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "locator": "section 1",
+    "source": "source:zz-test:rules"
+   }
+  ],
+  "summary": "3,000 supervised hours over at least two years.",
+  "type": "requirement"
+ }
+]

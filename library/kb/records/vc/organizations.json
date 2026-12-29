@@ -1,0 +1,28 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:vc:svg-psychedelic-research-licences",
+  "kind": "government",
+  "name": "Saint Vincent and the Grenadines psychedelic research licences (Bureau of Standards)",
+  "notes": "Reported in 2021-2022 news; current activity is not confirmed by an official source. Relevant to analytical chemistry, cultivation and regulatory roles.",
+  "place": "place:vc",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:analytical-chemist",
+   "role:world:mycologist-cultivator",
+   "role:world:regulatory-affairs-specialist",
+   "role:world:government-regulator"
+  ],
+  "role": "From 2020 the government licensed companies to research psilocybin, ibogaine, MDMA and other psychedelics under a medicinal wellness feasibility study, with a local testing laboratory.",
+  "sources": [
+   {
+    "source": "source:vc:svt-medplant-2022"
+   },
+   {
+    "source": "source:vc:vincentian-imicrodose"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.stvincenttimes.com/med-plant-science-granted-license-to-research-and-develop-psychedelics-in-svg/"
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-bc:bcacc",
+  "kind": "certifying_body",
+  "name": "BC Association of Clinical Counsellors (BCACC)",
+  "notes": "Voluntary association whose RCC designation is held by most BC counsellors until psychotherapy becomes regulated.",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-bcacc-eligibility"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://bcacc.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-bc:bccnm",
+  "kind": "regulator",
+  "name": "BC College of Nurses and Midwives (BCCNM)",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-bccnm-np-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.bccnm.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-bc:bccsw",
+  "kind": "regulator",
+  "name": "British Columbia College of Social Workers (BCCSW)",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-bccsw-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://bccsw.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-bc:chcpbc",
+  "kind": "regulator",
+  "name": "College of Health and Care Professionals of BC (CHCPBC)",
+  "notes": "Multi-profession college that took over psychologists in June 2024 and will regulate psychotherapists from November 29, 2027.",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-chcpbc-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://chcpbc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-bc:cpbc",
+  "kind": "regulator",
+  "name": "College of Pharmacists of British Columbia (CPBC)",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-cpbc-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.bcpharmacists.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-bc:cpsbc",
+  "kind": "regulator",
+  "name": "College of Physicians and Surgeons of BC (CPSBC)",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-cpsbc-bylaws"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.cpsbc.ca"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:ca-bc:law-society",
+  "kind": "regulator",
+  "name": "Law Society of British Columbia",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:ca-bc:ot-regulator",
+  "kind": "regulator",
+  "name": "College of Health and Care Professionals of British Columbia",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "type": "issuer"
+ }
+]

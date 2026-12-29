@@ -1,0 +1,9 @@
+[
+ {
+  "id": "place:world",
+  "level": "world",
+  "name": "World",
+  "notes": "Holds roles and steps that are the same everywhere; place layers add what differs.",
+  "type": "place"
+ }
+]

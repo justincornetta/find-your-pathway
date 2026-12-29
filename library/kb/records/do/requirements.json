@@ -1,0 +1,84 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:do:codopsi-membership",
+  "kind": "holds_credential",
+  "name": "Register with the Colegio Dominicano de Psicólogos",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:ley-22-01"
+   },
+   {
+    "source": "source:do:msp-exequatur"
+   }
+  ],
+  "summary": "The exequátur application is filed through CODOPSI.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:do:licenciatura-enfermeria",
+  "kind": "degree",
+  "name": "Licenciatura in nursing, legalised by MESCyT",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:mescyt-exequatur"
+   }
+  ],
+  "summary": "A university degree in nursing, with the title legalised by the Ministry of Higher Education.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:do:licenciatura-psicologia",
+  "kind": "degree",
+  "name": "Licenciatura in psychology (foreign degrees revalidated by a Dominican university)",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:ley-22-01"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:do:licenciatura-ts",
+  "kind": "degree",
+  "name": "University degree in social work, legalized by MESCyT",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:mescyt-exequatur"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:do:pasantia",
+  "kind": "position",
+  "name": "Complete the national medical internship (pasantía)",
+  "place": "place:do",
+  "sources": [
+   {
+    "source": "source:do:msp-exequatur"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

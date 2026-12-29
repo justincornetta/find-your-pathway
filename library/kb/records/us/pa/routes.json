@@ -1,0 +1,433 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-pa:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-pa:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-pa:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Pennsylvania)",
+  "place": "place:us-pa",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pa:caadc",
+  "fees": [
+   "fee:us-pa:caadc-application",
+   "fee:us-pa:caadc-recert"
+  ],
+  "id": "route:us-pa:caadc",
+  "kind": "original",
+  "name": "Certified Advanced Alcohol and Drug Counselor (CAADC)",
+  "place": "place:us-pa",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-caadc"
+   },
+   {
+    "source": "source:us-pa:pa-pcb-recert"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-pa:caadc-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-pa:caadc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-pa:caadc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pa:cps",
+  "fees": [
+   "fee:us-pa:cps-application",
+   "fee:us-pa:cps-recert"
+  ],
+  "id": "route:us-pa:cps",
+  "kind": "original",
+  "name": "Certified Peer Specialist (CPS)",
+  "place": "place:us-pa",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-cps"
+   },
+   {
+    "source": "source:us-pa:pa-pcb-recert"
+   },
+   {
+    "source": "source:us-pa:pa-omhsas-peer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-pa:cps-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-pa:cps-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pa:crnp",
+  "fees": [
+   "fee:us-pa:crnp-application",
+   "fee:us-pa:crnp-prescriptive",
+   "fee:us-pa:crnp-renewal"
+  ],
+  "id": "route:us-pa:crnp",
+  "kind": "original",
+  "name": "Certified Registered Nurse Practitioner (CRNP)",
+  "place": "place:us-pa",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-crnp-fees"
+   },
+   {
+    "source": "source:us-pa:pa-crnp-snapshot"
+   },
+   {
+    "source": "source:us-pa:pa-crnp-fee-rule"
+   },
+   {
+    "source": "source:us-pa:pa-crnp-collab"
+   },
+   {
+    "source": "source:us-pa:pa-sb25"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-pa:crnp-collab"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pa:lcsw",
+  "fees": [
+   "fee:us-pa:lcsw-application",
+   "fee:us-pa:lcsw-renewal"
+  ],
+  "id": "route:us-pa:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-pa",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-sw-fees"
+   },
+   {
+    "source": "source:us-pa:pa-lcsw-snapshot"
+   },
+   {
+    "source": "source:us-pa:pa-lcsw-reg"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-pa:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pa:lmft",
+  "fees": [
+   "fee:us-pa:lmft-application",
+   "fee:us-pa:lmft-renewal"
+  ],
+  "id": "route:us-pa:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-pa",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-sw-fees"
+   },
+   {
+    "source": "source:us-pa:pa-lmft-reg"
+   },
+   {
+    "source": "source:us-pa:pa-lmft-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-pa:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pa:lpc",
+  "fees": [
+   "fee:us-pa:lpc-application",
+   "fee:us-pa:lpc-renewal"
+  ],
+  "id": "route:us-pa:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-pa",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-sw-fees"
+   },
+   {
+    "source": "source:us-pa:pa-lpc-snapshot"
+   },
+   {
+    "source": "source:us-pa:pa-lpc-reg"
+   },
+   {
+    "source": "source:us-pa:pa-sw-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-pa:lpc-education"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-pa:lpc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:nce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pa:pa",
+  "fees": [
+   "fee:us-pa:pa-application",
+   "fee:us-pa:pa-renewal"
+  ],
+  "id": "route:us-pa:pa",
+  "kind": "original",
+  "name": "Physician Assistant license",
+  "place": "place:us-pa",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-med-fees"
+   },
+   {
+    "source": "source:us-pa:pa-med-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pa:pharmacist",
+  "fees": [
+   "fee:us-pa:pharm-application",
+   "fee:us-pa:pharm-renewal"
+  ],
+  "id": "route:us-pa:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-pa",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pharm-snapshot"
+   },
+   {
+    "source": "source:us-pa:pa-pharm-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pa:physician",
+  "fees": [
+   "fee:us-pa:md-application",
+   "fee:us-pa:md-renewal"
+  ],
+  "id": "route:us-pa:physician",
+  "kind": "original",
+  "name": "Medical Doctor license",
+  "place": "place:us-pa",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-med-fees"
+   },
+   {
+    "source": "source:us-pa:pa-med-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pa:psychologist",
+  "fees": [
+   "fee:us-pa:psy-application",
+   "fee:us-pa:psy-renewal"
+  ],
+  "id": "route:us-pa:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-pa",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-psy-fees"
+   },
+   {
+    "source": "source:us-pa:pa-psy-snapshot"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-pa:psy-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-pa:psy-pple"
+   }
+  ],
+  "type": "route"
+ }
+]

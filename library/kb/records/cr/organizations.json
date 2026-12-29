@@ -1,0 +1,55 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:cr:asociacion-psicodelica",
+  "kind": "advocacy",
+  "name": "Asociación Psicodélica de Costa Rica",
+  "notes": "A community entry point for students interested in harm reduction and education.",
+  "place": "place:cr",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:harm-reduction-educator",
+   "role:world:health-education-specialist",
+   "role:world:policy-advocate",
+   "role:world:student-organizer"
+  ],
+  "role": "A multidisciplinary association running courses on harm reduction and responsible psychedelic use, research, and public policy dialogue; members include UCR students and faculty.",
+  "sources": [
+   {
+    "source": "source:cr:apcr"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.asociacionpsicodelicacr.org/"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:cr:ucr-psilocybe-project",
+  "kind": "research",
+  "name": "Universidad de Costa Rica psychoactive fungi project",
+  "notes": "Runs 2025-2026 with student researchers; the neuroscience and natural products research centres host public symposia.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:cr",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:mycologist-cultivator",
+   "role:world:natural-products-chemist",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:psychedelic-social-scientist",
+   "role:world:ethnobotanist"
+  ],
+  "role": "A university-funded project cataloguing Costa Rica's native Psilocybe mushrooms, their chemistry and microbiology, psilocybin's brain mechanisms, and interviews with people who use them.",
+  "sources": [
+   {
+    "source": "source:cr:ucr-c5990"
+   },
+   {
+    "source": "source:cr:ucr-symposium-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://vinv.ucr.ac.cr/sigpro/web/projects/C5990"
+ }
+]

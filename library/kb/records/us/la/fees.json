@@ -1,0 +1,496 @@
+[
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-la:aprn",
+  "id": "fee:us-la:aprn-application",
+  "name": "Initial APRN licensure application",
+  "per": "once",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-xlvii-3341"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-la:aprn",
+  "id": "fee:us-la:aprn-renewal",
+  "name": "APRN renewal",
+  "per": "period",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-xlvii-3341"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-la:aprn",
+  "id": "fee:us-la:aprn-rx",
+  "name": "APRN prescriptive authority application",
+  "per": "once",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-xlvii-3341"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 975.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-la:bar-admission",
+  "id": "fee:us-la:bar-exam-high",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $850 / $975.",
+  "per": "attempt",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 850.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-la:bar-admission",
+  "id": "fee:us-la:bar-exam-low",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $850 / $975.",
+  "per": "attempt",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 236,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-la:lac",
+  "id": "fee:us-la:lac-application",
+  "name": "Counselor credential application",
+  "notes": "Includes a $36 background check; online submissions add $10. Counselor in training status is $136 to apply and $75 a year to renew.",
+  "per": "once",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-adra-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 225,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-la:lac",
+  "id": "fee:us-la:lac-renewal",
+  "name": "Credential renewal (every two years)",
+  "per": "period",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-adra-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-la:lcsw",
+  "id": "fee:us-la:lcsw-application",
+  "name": "LCSW application",
+  "notes": "The LMSW application is $75.",
+  "per": "once",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-xxv-313"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-la:lcsw",
+  "id": "fee:us-la:lcsw-renewal",
+  "name": "LCSW annual renewal",
+  "per": "year",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-xxv-313"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-la:lmft",
+  "id": "fee:us-la:lmft-application",
+  "name": "LMFT application",
+  "notes": "The PLMFT application is $100 ($150 for out-of-state applicants).",
+  "per": "once",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lmft-app-form"
+   },
+   {
+    "source": "source:us-la:la-plmft-app-form"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 170,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-la:lmft",
+  "id": "fee:us-la:lmft-renewal",
+  "name": "LMFT renewal (every two years, by December 31)",
+  "per": "period",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lmft-page"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-la:lpc",
+  "id": "fee:us-la:lpc-application",
+  "name": "LPC application",
+  "notes": "The PLPC application is $100.",
+  "per": "once",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lpc-app-form"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 170,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-la:lpc",
+  "id": "fee:us-la:lpc-renewal",
+  "name": "LPC renewal (every two years, by June 30)",
+  "notes": "PLPC renewal is $85.",
+  "per": "period",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lpc-page"
+   },
+   {
+    "source": "source:us-la:la-plpc-page"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-la:physician",
+  "id": "fee:us-la:md-application",
+  "name": "Standard license application",
+  "notes": "$350 by reciprocity.",
+  "per": "once",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-xlv-physician-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-la:physician",
+  "id": "fee:us-la:md-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-xlv-physician-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 275,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-la:medical-psychologist",
+  "id": "fee:us-la:mp-license",
+  "name": "Medical psychologist licensure",
+  "notes": "Certification for advanced practice of medical psychology is $150.",
+  "per": "once",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-xlv-233"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-la:medical-psychologist",
+  "id": "fee:us-la:mp-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-xlv-235"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 275,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-la:pa",
+  "id": "fee:us-la:pa-application",
+  "name": "PA certification application",
+  "per": "once",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-xlv-149"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-la:pa",
+  "id": "fee:us-la:pa-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-xlv-153"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-la:pharmacist",
+  "id": "fee:us-la:pharm-application",
+  "name": "New pharmacist license application",
+  "notes": "$150 by license transfer.",
+  "per": "once",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-liii-115"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-la:pharmacist",
+  "id": "fee:us-la:pharm-renewal",
+  "name": "Annual license renewal",
+  "notes": "The renewal form also asks for an optional $100 pharmacy education support fee.",
+  "per": "year",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-liii-115"
+   },
+   {
+    "source": "source:us-la:la-pharm-fee-rule"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-la:pss",
+  "id": "fee:us-la:pss-training",
+  "name": "Training registration (76-hour course)",
+  "notes": "Paid by the employing agency when it sponsors a peer for the Office of Behavioral Health training. Act 767 lets ADRA charge peer support specialists an application fee of $50 to $300, an exam fee of $100 to $300 and a renewal fee of $100 to $300; ADRA has not yet set those amounts.",
+  "per": "once",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-pss-training-app"
+   },
+   {
+    "source": "source:us-la:la-act-767-digest"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-la:psychologist",
+  "id": "fee:us-la:psy-application",
+  "name": "Application for licensure",
+  "notes": "The provisional license application is also $200.",
+  "per": "once",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lxiii-601"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-la:psychologist",
+  "id": "fee:us-la:psy-jurisprudence",
+  "name": "Jurisprudence examination",
+  "per": "attempt",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lxiii-601"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-la:psychologist",
+  "id": "fee:us-la:psy-oral",
+  "name": "Oral exam",
+  "per": "attempt",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lxiii-601"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-la:psychologist",
+  "id": "fee:us-la:psy-renewal",
+  "name": "Annual renewal",
+  "notes": "Provisional license renewal is $100.",
+  "per": "year",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lxiii-601"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

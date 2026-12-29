@@ -1,0 +1,105 @@
+[
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "BSD",
+  "for": "credential:bs:physician",
+  "id": "fee:bs:md-licence",
+  "name": "Annual licence",
+  "notes": "Plus a $10 licence identification fee; $200 late fee after January 31.",
+  "per": "year",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:mohw-medical"
+   },
+   {
+    "source": "source:bs:gov-medical-licence"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "BSD",
+  "for": "credential:bs:physician",
+  "id": "fee:bs:md-registration",
+  "name": "Registration fee",
+  "per": "once",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:mohw-medical"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "BSD",
+  "for": "credential:bs:clinical-psychologist",
+  "id": "fee:bs:psy-evaluation",
+  "name": "Evaluation fee",
+  "notes": "$50 or $75 depending on the application; non-refundable.",
+  "per": "once",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:hpc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "BSD",
+  "for": "credential:bs:clinical-psychologist",
+  "id": "fee:bs:psy-licence",
+  "name": "Annual licence",
+  "notes": "Plus a $10 licence identification fee (BS$210 in all).",
+  "per": "year",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:hpc-regs"
+   },
+   {
+    "source": "source:bs:gov-hpc-annual"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "BSD",
+  "for": "credential:bs:clinical-psychologist",
+  "id": "fee:bs:psy-registration",
+  "name": "First registration fee",
+  "notes": "From the 2000 regulations; the council says registration equals the annual licence fee.",
+  "per": "once",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:hpc-regs"
+   },
+   {
+    "source": "source:bs:hpc-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

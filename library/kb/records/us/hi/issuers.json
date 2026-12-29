@@ -1,0 +1,117 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-hi:adad",
+  "kind": "board",
+  "name": "Hawaii DOH Alcohol and Drug Abuse Division (ADAD)",
+  "notes": "Certifies substance abuse counselors, prevention specialists and clinical supervisors under state rule chapter 11-177.1.",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-adad-cert"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://health.hawaii.gov/substance-abuse/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-hi:amhd",
+  "kind": "board",
+  "name": "Hawaii DOH Adult Mental Health Division (AMHD)",
+  "notes": "Certifies peer specialists through its Office of Consumer Affairs.",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-hcps"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://health.hawaii.gov/amhd/"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-hi:bar-admissions",
+  "kind": "board",
+  "name": "Hawaii bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-hi:medical-board",
+  "kind": "board",
+  "name": "Hawaii Medical Board",
+  "notes": "Licenses MDs, DOs and physician assistants.",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-medical-board"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cca.hawaii.gov/pvl/boards/medical"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-hi:nursing-board",
+  "kind": "board",
+  "name": "Hawaii Board of Nursing",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-16-89-119"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cca.hawaii.gov/pvl/boards/nursing"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-hi:pharmacy-board",
+  "kind": "board",
+  "name": "Hawaii Board of Pharmacy",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-pharmacist-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cca.hawaii.gov/pvl/boards/pharmacy"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-hi:psychology-board",
+  "kind": "board",
+  "name": "Hawaii Board of Psychology",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-psychologist-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cca.hawaii.gov/pvl/boards/psychology"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-hi:pvl",
+  "kind": "board",
+  "name": "Hawaii DCCA Professional and Vocational Licensing Division (PVL)",
+  "notes": "Runs Hawaii's mental health counselor, social worker and MFT licensing programs, and staffs the boards of psychology, nursing, medicine and pharmacy.",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-amhc-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cca.hawaii.gov/pvl"
+ }
+]

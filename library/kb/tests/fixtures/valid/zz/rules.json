@@ -1,0 +1,25 @@
+[
+ {
+  "checked": "2026-11-20",
+  "citation": "T.C. 21",
+  "governs": [
+   "credential:zz-test:facilitator"
+  ],
+  "id": "rule:zz:scheduling",
+  "kind": "scheduling",
+  "name": "National scheduling of test compound",
+  "place": "place:zz",
+  "psychedelic": true,
+  "sources": [
+   {
+    "locator": "section 2",
+    "source": "source:zz:act"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "type": "rule"
+ }
+]

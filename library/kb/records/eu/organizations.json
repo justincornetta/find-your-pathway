@@ -1,0 +1,95 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:eu:eap",
+  "kind": "professional_association",
+  "name": "European Association for Psychotherapy (EAP)",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:ecp-doc"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.europsyche.org"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:eu:efpa",
+  "kind": "professional_association",
+  "name": "European Federation of Psychologists' Associations (EFPA)",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:europsy-regs"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.efpa.eu"
+ },
+ {
+  "careers": "https://careers.ema.europa.eu/content/Traineeship/",
+  "checked": "2026-12-22",
+  "id": "organization:eu:ema",
+  "kind": "government",
+  "name": "European Medicines Agency (EMA)",
+  "notes": "Traineeships are for nationals of the EU and the European Economic Area, with English and a second EU language.",
+  "offers": [
+   "projecttype:world:regulatory-quality-project"
+  ],
+  "place": "place:eu",
+  "relatedTo": [
+   "role:world:regulatory-affairs-specialist",
+   "role:world:pharmacovigilance-specialist",
+   "role:world:regulatory-attorney",
+   "role:world:drug-development-scientist",
+   "role:world:gmp-quality-specialist"
+  ],
+  "role": "Regulates medicines across the EU and runs a ten-month paid traineeship in medicine regulation, life sciences, chemistry, pharmaceutical law and communications for recent graduates and some students.",
+  "sources": [
+   {
+    "source": "source:eu:ema-workshop"
+   },
+   {
+    "source": "source:eu:ema-spravato"
+   },
+   {
+    "source": "source:eu:ema-traineeship"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.ema.europa.eu"
+ },
+ {
+  "careers": "https://www.euda.europa.eu/about/jobs_en",
+  "checked": "2026-12-22",
+  "id": "organization:eu:euda",
+  "kind": "government",
+  "name": "European Union Drugs Agency (EUDA)",
+  "notes": "Formerly the EMCDDA; renamed in July 2024. Monitors drug use and drug law across the EU.",
+  "offers": [
+   "projecttype:world:policy-research-brief",
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:eu",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:drug-policy-researcher",
+   "role:world:public-health-researcher",
+   "role:world:international-drug-policy-specialist",
+   "role:world:drug-supply-analyst",
+   "role:world:policy-analyst"
+  ],
+  "role": "The EU agency that monitors drug use, harms, markets and policy; it takes trainees in units such as substance use and harms, the early warning system, crime and markets, and communication.",
+  "sources": [
+   {
+    "source": "source:eu:euda-cannabis-faq"
+   },
+   {
+    "source": "source:eu:euda-jobs"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.euda.europa.eu"
+ }
+]

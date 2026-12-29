@@ -1,0 +1,27 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "Tuition for approved programmes at local and regional institutions, means-tested by household income. Approved postgraduate programmes get grants for half the tuition. You agree to work in Trinidad and Tobago for a set time afterwards.",
+  "eligibility": "Citizens of Trinidad and Tobago with three years of residency before applying, in a GATE-approved programme, who keep a grade point average of at least 2.0. You must register for a GATE e-Service account first.",
+  "id": "funding:tt:gate",
+  "kind": "grant",
+  "levels": [
+   "associate",
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Government Assistance for Tuition Expenses (GATE)",
+  "place": "place:tt",
+  "provider": "Ministry of Education, Funding and Grants Administration Division",
+  "sources": [
+   {
+    "source": "source:tt:moe-gate-faqs"
+   },
+   {
+    "source": "source:tt:uwi-gate"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.moe.gov.tt/gate-faqs/"
+ }
+]

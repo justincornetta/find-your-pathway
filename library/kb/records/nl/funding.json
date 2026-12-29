@@ -1,0 +1,29 @@
+[
+ {
+  "amount": {
+   "currency": "EUR",
+   "high": 815.6,
+   "per": "month"
+  },
+  "checked": "2026-12-24",
+  "covers": "A basic grant of €324.52 a month if you live away from home (€130.21 at home) in 2026, and up to €491.08 a month more if your parents earn less. It becomes a gift if you graduate within ten years; you can also borrow.",
+  "eligibility": "Full-time or dual students under 30 at a hogeschool or university (associate, bachelor's or master's), who meet the nationality or residence rules.",
+  "id": "funding:nl:duo-studiefinanciering",
+  "kind": "grant",
+  "levels": [
+   "associate",
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Dienst Uitvoering Onderwijs (DUO) student finance: basic and supplementary grant",
+  "place": "place:nl",
+  "provider": "Dienst Uitvoering Onderwijs (DUO)",
+  "sources": [
+   {
+    "source": "source:nl:duo-bedragen"
+   }
+  ],
+  "type": "funding",
+  "url": "https://duo.nl/particulier/bedragen-studiefinanciering-en-tegemoetkoming.jsp"
+ }
+]

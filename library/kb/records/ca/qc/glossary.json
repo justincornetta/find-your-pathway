@@ -1,0 +1,146 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses physicians in Quebec.",
+  "id": "term:ca-qc:cmq",
+  "name": "CMQ",
+  "place": "place:ca-qc",
+  "refs": [
+   "issuer:ca-qc:cmq"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-cmq-fees"
+   }
+  ],
+  "stands": "Collège des médecins du Québec",
+  "type": "term",
+  "url": "https://www.cmq.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Citation prefix for Quebec's consolidated statutes and regulations.",
+  "id": "term:ca-qc:cqlr",
+  "name": "CQLR",
+  "place": "place:ca-qc",
+  "refs": [
+   "rule:ca-qc:psychotherapy-reserved"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-psychotherapy-law"
+   }
+  ],
+  "stands": "Compilation of Quebec Laws and Regulations",
+  "type": "term",
+  "url": "https://www.legisquebec.gouv.qc.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Quebec's mental health nurse practitioner class.",
+  "id": "term:ca-qc:ipssm",
+  "name": "IPSSM",
+  "place": "place:ca-qc",
+  "refs": [
+   "credential:ca-qc:ipssm"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-ips-reg"
+   }
+  ],
+  "stands": "Infirmière praticienne spécialisée en santé mentale",
+  "type": "term",
+  "url": "https://www.oiiq.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A graduate degree.",
+  "id": "term:ca-qc:msc",
+  "name": "MSc",
+  "place": "place:ca-qc",
+  "refs": [
+   "organization:ca-qc:mcgill-gobbi-lab"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-qc:mcgill-nbpu"
+   }
+  ],
+  "stands": "Master of Science",
+  "type": "term",
+  "url": "https://www.mcgill.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Quebec's nursing order.",
+  "id": "term:ca-qc:oiiq",
+  "name": "OIIQ",
+  "place": "place:ca-qc",
+  "refs": [
+   "issuer:ca-qc:oiiq"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-oiiq-dues"
+   }
+  ],
+  "stands": "Ordre des infirmières et infirmiers du Québec",
+  "type": "term",
+  "url": "https://www.oiiq.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses social workers and couple and family therapists in Quebec.",
+  "id": "term:ca-qc:otstcfq",
+  "name": "OTSTCFQ",
+  "place": "place:ca-qc",
+  "refs": [
+   "issuer:ca-qc:otstcfq"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-ots-annual"
+   }
+  ],
+  "stands": "Ordre des travailleurs sociaux et des thérapeutes conjugaux et familiaux du Québec",
+  "type": "term",
+  "url": "https://www.otstcfq.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Quebec's couple and family therapist title.",
+  "id": "term:ca-qc:t-c-f",
+  "name": "T.C.F.",
+  "place": "place:ca-qc",
+  "refs": [
+   "credential:ca-qc:mft"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-ots-admission"
+   }
+  ],
+  "stands": "Thérapeute conjugal et familial",
+  "type": "term",
+  "url": "https://www.otstcfq.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Quebec's social worker title.",
+  "id": "term:ca-qc:t-s",
+  "name": "T.S.",
+  "place": "place:ca-qc",
+  "refs": [
+   "credential:ca-qc:social-worker"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-ots-admission"
+   }
+  ],
+  "stands": "Travailleur social / travailleuse sociale",
+  "type": "term",
+  "url": "https://www.otstcfq.org"
+ }
+]

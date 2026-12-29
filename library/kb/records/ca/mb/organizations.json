@@ -1,0 +1,53 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:ca-mb:can-pact",
+  "kind": "network",
+  "name": "Canadian Network for Psychedelic-Assisted Cancer Therapy",
+  "notes": "Plans structured trial training for graduate students and postdocs, and therapist training for cancer clinicians.",
+  "place": "place:ca-mb",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychiatric-nurse",
+   "role:world:trial-session-therapist",
+   "role:world:chaplain"
+  ],
+  "role": "A national research network launched in 2025, with University of Manitoba and CancerCare Manitoba members, building training and a multi-centre trial of psychedelic-assisted therapy for people with advanced cancer.",
+  "sources": [
+   {
+    "source": "source:ca-mb:can-pact-2025"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.mdpi.com/1718-7729/33/1/7"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:ca-mb:fnhssm-pat-education",
+  "kind": "research",
+  "name": "First Nations-led psychedelic-assisted therapy education study (First Nations Health and Social Secretariat of Manitoba)",
+  "notes": "The 2026 training ran in November; no medicine is given in the study. Follow-up runs to March 2027.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:ca-mb",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:mental-health-counselor",
+   "role:world:peer-support-specialist",
+   "role:world:community-organizer",
+   "role:world:equity-advocate"
+  ],
+  "role": "A funded study pairing land-based teachings with Elders and Knowledge Keepers with psilocybin therapy training, for clinicians and wellness workers serving First Nations communities in Manitoba.",
+  "sources": [
+   {
+    "source": "source:ca-mb:nct07806786"
+   }
+  ],
+  "type": "organization",
+  "url": "https://clinicaltrials.gov/study/NCT07806786"
+ }
+]

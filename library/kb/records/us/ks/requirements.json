@@ -1,0 +1,202 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ks:kcps-intraining",
+  "kind": "supervised_hours",
+  "name": "90 days of supervised work as a KCPS in training",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-kcps-app"
+   }
+  ],
+  "summary": "At an agency providing peer support.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ks:kcps-training",
+  "kind": "training_program",
+  "name": "Level 1 online training and Level 2 training with an exam",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-kcps-app"
+   }
+  ],
+  "summary": "At least one year in stable recovery; 80% on the Level 2 exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ks:lcac-degree",
+  "kind": "degree",
+  "name": "Master's degree in addiction counseling or a related field",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ac-page"
+   }
+  ],
+  "summary": "Including a supervised practicum.",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "note": "The usual length of a master's beyond a bachelor's, full-time.",
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ks:lcac-exam",
+  "kind": "exam",
+  "name": "Pass the national clinical addiction exam",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ac-page"
+   }
+  ],
+  "summary": "The exam fee is $150.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ks:lcac-hours",
+  "kind": "supervised_hours",
+  "name": "Two years and 4,000 hours of postgraduate supervised experience",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-7-6"
+   },
+   {
+    "source": "source:us-ks:ks-triad"
+   }
+  ],
+  "summary": "2,000 hours with a doctorate; supervision at least twice a month, one session individual.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ks:lcmft-hours",
+  "kind": "supervised_hours",
+  "name": "Two years and 3,000 hours of postgraduate supervised experience, 1,500 with clients",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-65-6404"
+   }
+  ],
+  "summary": "Under a clinical supervision plan approved by the board.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ks:lcpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of postgraduate supervised experience, 1,500 with clients",
+  "place": "place:us-ks",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-3-7a"
+   }
+  ],
+  "summary": "Under a board-approved training plan, with one hour of supervision for every 15 hours of client contact.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ks:lscsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of postgraduate supervised clinical practice over two to six years",
+  "place": "place:us-ks",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-2-12"
+   }
+  ],
+  "summary": "1,500 hours of direct client contact and 100 hours of supervision (one per 15 client hours, at least 50 individual).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ks:ncmhce",
+  "kind": "exam",
+  "name": "Pass the clinical exam (NCMHCE)",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-lcpc-app"
+   }
+  ],
+  "summary": "Required for the clinical license.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ks:pa-request",
+  "kind": "position",
+  "name": "Request to engage in active practice with a responsible physician",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-65-28a03"
+   }
+  ],
+  "summary": "Signed by the PA and the physician.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ks:pgy",
+  "kind": "position",
+  "name": "Postgraduate training",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-100-11-1"
+   }
+  ],
+  "summary": "Accredited residency training before full licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ks:psy-experience",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised experience, at least one postdoctoral",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-psy-faq"
+   }
+  ],
+  "summary": "Each year is 1,800 hours; of the postdoctoral hours, 900 in direct client contact.",
+  "type": "requirement"
+ }
+]

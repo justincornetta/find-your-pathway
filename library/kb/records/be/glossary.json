@@ -1,0 +1,56 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "A university hospital, in French-speaking Belgium.",
+  "id": "term:be:chu",
+  "name": "CHU",
+  "place": "place:be",
+  "refs": [
+   "organization:be:belgian-psilocybin-trials"
+  ],
+  "sources": [
+   {
+    "source": "source:be:nct06378229"
+   }
+  ],
+  "stands": "Centre hospitalier universitaire",
+  "type": "term",
+  "url": "https://psyaccess.health/guides/access-belgium/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Belgian federal ministry; FPS Public Health issues health visas.",
+  "id": "term:be:fps",
+  "name": "FPS",
+  "place": "place:be",
+  "refs": [
+   "issuer:be:communities"
+  ],
+  "sources": [
+   {
+    "source": "source:be:spf-psychologist"
+   }
+  ],
+  "stands": "Federal Public Service",
+  "type": "term",
+  "url": "https://www.health.belgium.be"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "French name for a Belgian federal ministry.",
+  "id": "term:be:spf",
+  "name": "SPF",
+  "place": "place:be",
+  "refs": [
+   "issuer:be:communities"
+  ],
+  "sources": [
+   {
+    "source": "source:be:spf-psychologist"
+   }
+  ],
+  "stands": "Service public fédéral (Federal Public Service)",
+  "type": "term",
+  "url": "https://www.health.belgium.be"
+ }
+]

@@ -1,0 +1,81 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "RCW 69.50.4013; RCW 69.50.204 (Schedule I)",
+  "id": "rule:us-wa:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-wa",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wa:wa-69-50-4013"
+   },
+   {
+    "source": "source:us-wa:wa-5536-sbr"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal outside research. Psilocybin is Schedule I, and knowingly possessing it is a gross misdemeanor (up to 364 days and a $5,000 fine) since July 2023, with diversion to treatment encouraged. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "2SSB 5263 (2023), chapter 364, Laws of 2023 (partial veto)",
+  "id": "rule:us-wa:sb5263-psilocybin",
+  "kind": "statute",
+  "name": "Psilocybin Task Force and University of Washington psilocybin therapy pilot",
+  "place": "place:us-wa",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-wa:wa-5263-fbr"
+   },
+   {
+    "source": "source:us-wa:wa-5263-hbr"
+   },
+   {
+    "source": "source:us-wa:wa-church-guide"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Created a Health Care Authority Psilocybin Task Force (reported December 2023) and, subject to appropriation, a UW Department of Psychiatry pilot offering psilocybin therapy to veterans and first responders through FDA-approved pathways. Licensed providers may not be disciplined for recommending psilocybin therapy services. A secondary 2026 source reports the pilot study closed to new participants in June 2026; there is no public access.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "SB 5921 (2026)",
+  "id": "rule:us-wa:sb5921-2026",
+  "kind": "statute",
+  "name": "2026 medical psilocybin bill (SB 5921)",
+  "place": "place:us-wa",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-wa:wa-drugpolicy"
+   },
+   {
+    "source": "source:us-wa:wa-church-guide"
+   }
+  ],
+  "status": "expired",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "A broader medical psilocybin proposal prefiled in December 2025; it died at the 2026 fiscal-committee cutoff, the last year of the biennium, so it cannot carry over.",
+  "type": "rule"
+ }
+]

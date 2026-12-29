@@ -1,0 +1,155 @@
+[
+ {
+  "about": [
+   "issuer:gr:regions"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gr:addiction-credential",
+  "name": "Is tin Greece a credential for addiction counsellors in Greece?",
+  "notes": "None found.",
+  "place": "place:gr",
+  "sources": [
+   {
+    "source": "source:gr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:gr:regions"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gr:counselor-credential",
+  "name": "Is tin Greece a licence for counsellors in Greece?",
+  "notes": "Not regulated.",
+  "place": "place:gr",
+  "sources": [
+   {
+    "source": "source:gr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:gr:regions"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gr:mft-credential",
+  "name": "Is tin Greece a licence for family therapists in Greece?",
+  "notes": "None found.",
+  "place": "place:gr",
+  "sources": [
+   {
+    "source": "source:gr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:gr:regions"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gr:np-credential",
+  "name": "Is tin Greece a nurse practitioner licence in Greece?",
+  "notes": "None found.",
+  "place": "place:gr",
+  "sources": [
+   {
+    "source": "source:gr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:gr:regions"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gr:pa-credential",
+  "name": "Are tin Greece physician assistants in Greece?",
+  "notes": "None found.",
+  "place": "place:gr",
+  "sources": [
+   {
+    "source": "source:gr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:gr:regions"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gr:peer-credential",
+  "name": "Is tin Greece a credential for peer workers in Greece?",
+  "notes": "None found.",
+  "place": "place:gr",
+  "sources": [
+   {
+    "source": "source:gr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:gr:regions"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gr:pharmacist-credential",
+  "name": "What does pharmacist registration cost in Greece?",
+  "notes": "Not checked.",
+  "place": "place:gr",
+  "sources": [
+   {
+    "source": "source:gr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:gr:regions"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gr:physician-credential",
+  "name": "What does physician registration cost in Greece?",
+  "notes": "Not checked.",
+  "place": "place:gr",
+  "sources": [
+   {
+    "source": "source:gr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:gr:regions"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gr:social-work-credential",
+  "name": "Is tin Greece a licence for social workers in Greece?",
+  "notes": "Not checked.",
+  "place": "place:gr",
+  "sources": [
+   {
+    "source": "source:gr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

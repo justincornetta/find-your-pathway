@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "A monthly grant for students from low-income households. The amount depends on household income and is set by the ministry decree.",
+  "eligibility": "Full-time students in a first or second degree programme at a Slovak university whose household income is under the decree's limit. Apply to your university's study office.",
+  "id": "funding:sk:socialne-stipendium",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Sociálne štipendium (social grant)",
+  "place": "place:sk",
+  "provider": "Your university, under the Higher Education Act",
+  "sources": [
+   {
+    "source": "source:sk:vyhlaska-102-2006"
+   }
+  ],
+  "type": "funding",
+  "url": "https://static.slov-lex.sk/pdf/SK/ZZ/2006/102/ZZ_2006_102_20130901.pdf"
+ }
+]

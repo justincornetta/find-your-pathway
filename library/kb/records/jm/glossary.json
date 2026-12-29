@@ -1,0 +1,218 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Runs the regional medical licensing exam.",
+  "id": "term:jm:camc",
+  "name": "CAMC",
+  "place": "place:jm",
+  "refs": [
+   "credential:jm:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:jm:mcj-existing"
+   }
+  ],
+  "stands": "Caribbean Association of Medical Councils",
+  "type": "term",
+  "url": "https://medicalcouncilja.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Ongoing education physicians complete to renew.",
+  "id": "term:jm:cme",
+  "name": "CME",
+  "place": "place:jm",
+  "refs": [
+   "credential:jm:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:jm:mcj-existing"
+   }
+  ],
+  "stands": "Continuing medical education",
+  "type": "term",
+  "url": "https://medicalcouncilja.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Jamaica's statutory council for psychologists, counsellors and allied health professions.",
+  "id": "term:jm:cpsm",
+  "name": "CPSM",
+  "place": "place:jm",
+  "refs": [
+   "issuer:jm:cpsm"
+  ],
+  "sources": [
+   {
+    "source": "source:jm:cpsm-services"
+   }
+  ],
+  "stands": "Council for Professions Supplementary to Medicine",
+  "type": "term",
+  "url": "https://cpsmja.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "UWI's postgraduate specialist degree, for example in psychiatry.",
+  "id": "term:jm:dm",
+  "name": "DM",
+  "place": "place:jm",
+  "refs": [
+   "credential:jm:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:jm:mcj-existing"
+   }
+  ],
+  "stands": "Doctor of Medicine",
+  "type": "term",
+  "url": "https://www.uwi.edu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Quality standards for making medicines.",
+  "id": "term:jm:gmp",
+  "name": "GMP",
+  "place": "place:jm",
+  "refs": [
+   "organization:jm:uwi-psilocybin-lab"
+  ],
+  "sources": [
+   {
+    "source": "source:jm:uwi-fst-2024"
+   }
+  ],
+  "stands": "good manufacturing practice",
+  "type": "term",
+  "url": "https://www.mona.uwi.edu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Professional association for Jamaican social workers.",
+  "id": "term:jm:jasw",
+  "name": "JASW",
+  "place": "place:jm",
+  "refs": [
+   "question:jm:social-work-credential"
+  ],
+  "sources": [
+   {
+    "source": "source:jm:jasw-board"
+   }
+  ],
+  "stands": "Jamaica Association of Social Workers",
+  "type": "term",
+  "url": "https://jamaicainquirer.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for Jamaican dollars.",
+  "id": "term:jm:jmd",
+  "name": "JMD",
+  "place": "place:jm",
+  "refs": [
+   "credential:jm:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:jm:cpsm-services"
+   }
+  ],
+  "stands": "Jamaican dollars",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Jamaica's drug abuse prevention agency.",
+  "id": "term:jm:ncda",
+  "name": "NCDA",
+  "place": "place:jm",
+  "refs": [
+   "rule:jm:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:jm:moj-dda"
+   }
+  ],
+  "stands": "National Council on Drug Abuse",
+  "type": "term",
+  "url": "https://www.ncda.org.jm"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The UK's licensing exam for international medical graduates.",
+  "id": "term:jm:plab",
+  "name": "PLAB",
+  "place": "place:jm",
+  "refs": [
+   "credential:jm:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:jm:mcj-existing"
+   }
+  ],
+  "stands": "Professional and Linguistic Assessments Board",
+  "type": "term",
+  "url": "https://www.gmc-uk.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Jamaica's accreditation body for higher education.",
+  "id": "term:jm:ucj",
+  "name": "UCJ",
+  "place": "place:jm",
+  "refs": [
+   "credential:jm:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:jm:cpsm-services"
+   }
+  ],
+  "stands": "University Council of Jamaica",
+  "type": "term",
+  "url": "https://www.ucj.org.jm"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for U.S. dollars.",
+  "id": "term:jm:usd",
+  "name": "USD",
+  "place": "place:jm",
+  "refs": [
+   "credential:jm:pharmacist"
+  ],
+  "sources": [
+   {
+    "source": "source:jm:pcoj-fees"
+   }
+  ],
+  "stands": "United States dollars",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A regional public university serving the Caribbean.",
+  "id": "term:jm:uwi",
+  "name": "UWI",
+  "place": "place:jm",
+  "refs": [
+   "organization:jm:uwi-psilocybin-lab"
+  ],
+  "sources": [
+   {
+    "source": "source:jm:uwi-fst-2024"
+   }
+  ],
+  "stands": "University of the West Indies",
+  "type": "term",
+  "url": "https://www.uwi.edu"
+ }
+]

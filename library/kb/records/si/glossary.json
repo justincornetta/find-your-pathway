@@ -1,0 +1,20 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Slovenia's legal information system.",
+  "id": "term:si:pisrs",
+  "name": "PISRS",
+  "place": "place:si",
+  "refs": [
+   "credential:si:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:si:zzs-register"
+   }
+  ],
+  "stands": "Pravno-informacijski sistem Republike Slovenije",
+  "type": "term",
+  "url": "https://pisrs.si"
+ }
+]

@@ -1,0 +1,427 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pr:aprn",
+  "fees": [
+   "fee:us-pr:aprn-application",
+   "fee:us-pr:aprn-endorse",
+   "fee:us-pr:aprn-renewal"
+  ],
+  "id": "route:us-pr:aprn",
+  "kind": "original",
+  "name": "Enfermera(o) de Práctica Avanzada (Advanced Practice Nurse)",
+  "place": "place:us-pr",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-254"
+   },
+   {
+    "source": "source:us-pr:pr-jee-app"
+   },
+   {
+    "source": "source:us-pr:pr-jee-endorse"
+   },
+   {
+    "source": "source:us-pr:pr-jee-exam"
+   },
+   {
+    "source": "source:us-pr:pr-aprn-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-pr:aprn-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-pr:aprn-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-pr:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-pr:bar-exam"
+  ],
+  "id": "route:us-pr:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Puerto Rico)",
+  "place": "place:us-pr",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:bar-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pr:cac-i",
+  "fees": [
+   "fee:us-pr:cac-cert"
+  ],
+  "id": "route:us-pr:cac-i",
+  "kind": "original",
+  "name": "Consejero en Adicción I (CAC I)",
+  "place": "place:us-pr",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-jcpaa-cac1"
+   },
+   {
+    "source": "source:us-pr:pr-jcpaa-recert"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-pr:cac-exp"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-pr:cac-course"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pr:cadc",
+  "fees": [
+   "fee:us-pr:cadc-review",
+   "fee:us-pr:cadc-approval",
+   "fee:us-pr:cadc-exam"
+  ],
+  "id": "route:us-pr:cadc",
+  "kind": "original",
+  "name": "Certified Alcohol and Drug Counselor (CADC)",
+  "place": "place:us-pr",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-irbo"
+   },
+   {
+    "source": "source:us-pr:pr-icrc-boards"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-pr:cadc-ed"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-pr:cadc-exp"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-pr:cadc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pr:cprs",
+  "id": "route:us-pr:cprs",
+  "kind": "original",
+  "name": "Certified Peer Recovery Specialist (CPRS)",
+  "place": "place:us-pr",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-irbo-cprs"
+   },
+   {
+    "source": "source:us-pr:pr-icrc-boards"
+   },
+   {
+    "source": "source:us-pr:pr-copeland"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-pr:cprs-train"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-pr:cprs-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pr:lpc",
+  "fees": [
+   "fee:us-pr:lpc-exam",
+   "fee:us-pr:lpc-permanent",
+   "fee:us-pr:lpc-renewal"
+  ],
+  "id": "route:us-pr:lpc",
+  "kind": "original",
+  "name": "Consejero Profesional Licenciado (Licensed Professional Counselor)",
+  "place": "place:us-pr",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-147"
+   },
+   {
+    "source": "source:us-pr:pr-lpc-prov-form"
+   },
+   {
+    "source": "source:us-pr:pr-lpc-perm-form"
+   },
+   {
+    "source": "source:us-pr:pr-lpc-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-pr:lpc-exam"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-pr:lpc-mentor"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pr:pa",
+  "fees": [
+   "fee:us-pr:pa-application",
+   "fee:us-pr:pa-renewal"
+  ],
+  "id": "route:us-pr:pa",
+  "kind": "original",
+  "name": "Médico Asistente (Physician Assistant) license",
+  "place": "place:us-pr",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-71"
+   },
+   {
+    "source": "source:us-pr:pr-pa-app"
+   },
+   {
+    "source": "source:us-pr:pr-pa-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pr:pharmacist",
+  "fees": [
+   "fee:us-pr:pharm-exam",
+   "fee:us-pr:pharm-renewal"
+  ],
+  "id": "route:us-pr:pharmacist",
+  "kind": "original",
+  "name": "Farmacéutico (Pharmacist) license",
+  "place": "place:us-pr",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-247"
+   },
+   {
+    "source": "source:us-pr:pr-farm-guide"
+   },
+   {
+    "source": "source:us-pr:pr-farm-exam"
+   },
+   {
+    "source": "source:us-pr:pr-farm-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-pr:pharm-intern"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-pr:pharm-law"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pr:physician",
+  "fees": [
+   "fee:us-pr:md-application",
+   "fee:us-pr:md-exam",
+   "fee:us-pr:md-renewal"
+  ],
+  "id": "route:us-pr:physician",
+  "kind": "original",
+  "name": "Licencia regular de médico (Physician)",
+  "place": "place:us-pr",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-139"
+   },
+   {
+    "source": "source:us-pr:pr-md-app"
+   },
+   {
+    "source": "source:us-pr:pr-md-exam"
+   },
+   {
+    "source": "source:us-pr:pr-md-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-pr:md-intern"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-pr:md-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pr:psychologist",
+  "fees": [
+   "fee:us-pr:psy-exam",
+   "fee:us-pr:psy-license",
+   "fee:us-pr:psy-renewal"
+  ],
+  "id": "route:us-pr:psychologist",
+  "kind": "original",
+  "name": "Psicólogo Licenciado (Licensed Psychologist)",
+  "place": "place:us-pr",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-96"
+   },
+   {
+    "source": "source:us-pr:pr-jep-page"
+   },
+   {
+    "source": "source:us-pr:pr-psy-exam"
+   },
+   {
+    "source": "source:us-pr:pr-psy-exam-2026"
+   },
+   {
+    "source": "source:us-pr:pr-psy-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-pr:psy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-pr:psy-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-pr:sw",
+  "fees": [
+   "fee:us-pr:sw-permanent",
+   "fee:us-pr:sw-provisional"
+  ],
+  "id": "route:us-pr:sw",
+  "kind": "original",
+  "name": "Profesional del Trabajo Social Licenciado (permanent license)",
+  "place": "place:us-pr",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-171"
+   },
+   {
+    "source": "source:us-pr:pr-sw-masters"
+   },
+   {
+    "source": "source:us-pr:pr-sw-prov"
+   },
+   {
+    "source": "source:us-pr:pr-sw-res-2024-02"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-pr:sw-alt"
+   }
+  ],
+  "type": "route"
+ }
+]

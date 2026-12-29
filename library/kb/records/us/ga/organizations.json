@@ -1,0 +1,93 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ga:emory-ecps",
+  "kind": "research_center",
+  "name": "Emory Center for Psychedelics and Spirituality",
+  "notes": "Plans graduate-level training for chaplains and clinicians with hands-on trial experience. Trials include MDMA and psilocybin for PTSD in veterans and civilians.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-ga",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:chaplain",
+   "role:world:psychedelic-researcher",
+   "role:world:trial-session-therapist",
+   "role:world:psychiatrist",
+   "role:world:clinical-research-coordinator",
+   "role:world:spiritual-director",
+   "role:world:psychologist"
+  ],
+  "role": "The first center to pair psychiatry with spiritual health: psychedelic therapy models co-led by mental health clinicians and board-certified chaplains, with trials in depression, PTSD, postpartum depression and (from 2026) a $4 million federal study of psilocybin and LSD in adults over 65.",
+  "sources": [
+   {
+    "source": "source:us-ga:emory-ecps"
+   },
+   {
+    "source": "source:us-ga:emory-ecps-about"
+   },
+   {
+    "source": "source:us-ga:emory-ecps-research"
+   },
+   {
+    "source": "source:us-ga:emory-inspire-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://psychedelics.emory.edu/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ga:emory-ehvp-fellowship",
+  "kind": "training_program",
+  "name": "Emory Healthcare Veterans Program psychedelic therapy postdoctoral fellowship",
+  "notes": "For psychologists completing a doctorate; involves assessments, treatment, brain imaging and biomarker data, and publications.",
+  "offers": [
+   "projecttype:world:formal-supervised-training",
+   "projecttype:world:research-fellowship-placement"
+  ],
+  "place": "place:us-ga",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychologist",
+   "role:world:trial-session-therapist",
+   "role:world:psychedelic-researcher"
+  ],
+  "role": "A two-year postdoctoral fellowship splitting time between PTSD clinical training and psychedelic clinical research, including Defense Department-funded MDMA trials and psilocybin studies for PTSD.",
+  "sources": [
+   {
+    "source": "source:us-ga:ehvp-fellowship"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.emoryhealthcare.org/centers-programs/veterans-program/training"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ga:emory-eptec",
+  "kind": "training_program",
+  "name": "Emory Psychedelic Training and Education Center",
+  "notes": "Foundational trainings start in early 2027; psilocybin practitioner trainings will follow regulatory approval of psilocybin, expected in 2027.",
+  "offers": [
+   "projecttype:world:legal-setting-placement"
+  ],
+  "place": "place:us-ga",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:psychiatric-nurse-practitioner",
+   "role:world:psychologist",
+   "role:world:clinical-social-worker",
+   "role:world:mental-health-counselor"
+  ],
+  "role": "Clinical training in psychedelic-assisted treatment from trainers with trial experience, with a course for the wider health care workforce and courses for practitioners.",
+  "sources": [
+   {
+    "source": "source:us-ga:emory-eptec"
+   }
+  ],
+  "type": "organization",
+  "url": "https://med.emory.edu/departments/psychiatry/education/eptec/index.html"
+ }
+]

@@ -1,0 +1,244 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vi:cisw-exam",
+  "kind": "exam",
+  "name": "Pass the board's social work examination at the master's level or above",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-sw-req"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vi:cisw-exp",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised practice in the field of specialization",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-sw-req"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vi:lpc-degree",
+  "kind": "degree",
+  "name": "Master's or doctorate in counseling, with at least 60 graduate semester hours and a practicum or internship",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 2,
+    "note": "About two years full-time for a 60-credit master's, longer part-time.",
+    "sources": [
+     {
+      "source": "source:us:cacrep-2024-standards"
+     },
+     {
+      "source": "source:us:bu-mhcbm-2025"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vi:lpc-exam",
+  "kind": "exam",
+  "name": "Pass the NCMHCE",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vi:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "Three years of post-degree experience: 2,500 hours of counseling (1,000 direct) and 300 hours of supervision",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   },
+   {
+    "source": "source:us-vi:vi-27-4a"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vi:md-residency",
+  "kind": "position",
+  "name": "At least three years of residency, or AMA or AOA board certification",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-bme-ua"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vi:mft-degree",
+  "kind": "degree",
+  "name": "Master's or doctorate emphasizing MFT, with at least 60 graduate semester hours and a year of supervised practicum",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 2,
+    "note": "About two years full-time for a 60-credit master's, longer part-time.",
+    "sources": [
+     {
+      "source": "source:us:cacrep-2024-standards"
+     },
+     {
+      "source": "source:us:bu-mhcbm-2025"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vi:mft-hours",
+  "kind": "supervised_hours",
+  "name": "Three years of post-degree experience: 2,500 hours (1,000 direct MFT client contact) and 300 hours of supervision",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vi:pharm-intern",
+  "kind": "supervised_hours",
+  "name": "Board-prescribed pharmacy internship",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-27-145"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vi:psy-hours",
+  "kind": "supervised_hours",
+  "name": "Completed internship and supervised hours beyond it, attested by supervisors",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-psy-app"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vi:sac-degree",
+  "kind": "degree",
+  "name": "Master's or doctorate in addictions counseling or a related field with a substance abuse concentration",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "note": "The usual length of a master's beyond a bachelor's, full-time.",
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vi:sac-exam",
+  "kind": "exam",
+  "name": "Pass the board's written examination (offered twice a year)",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vi:sac-hours",
+  "kind": "supervised_hours",
+  "name": "Three years of post-degree experience: 2,500 hours (1,000 direct) and 300 hours of supervision",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

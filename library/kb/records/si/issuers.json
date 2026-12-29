@@ -1,0 +1,57 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:si:bar",
+  "kind": "regulator",
+  "name": "Slovenia bar (bar association or law society)",
+  "place": "place:si",
+  "sources": [
+   {
+    "source": "source:si:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:si:mz",
+  "kind": "ministry",
+  "name": "Ministry of Health (Ministrstvo za zdravje)",
+  "place": "place:si",
+  "sources": [
+   {
+    "source": "source:si:wfot-working-in"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.gov.si/drzavni-organi/ministrstva/ministrstvo-za-zdravje/"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:si:zbornica-zveza",
+  "kind": "regulator",
+  "name": "Nurses and Midwives Association of Slovenia (Zbornica – Zveza), register and licences",
+  "place": "place:si",
+  "sources": [
+   {
+    "source": "source:si:zbornica-register"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://zbornica-zveza.si"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:si:zzs",
+  "kind": "regulator",
+  "name": "Medical Chamber of Slovenia (Zdravniška zbornica Slovenije)",
+  "place": "place:si",
+  "sources": [
+   {
+    "source": "source:si:zzs-register"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.zdravniskazbornica.si"
+ }
+]

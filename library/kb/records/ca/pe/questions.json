@@ -1,0 +1,37 @@
+[
+ {
+  "about": [
+   "credential:ca-pe:cct"
+  ],
+  "checked": "2026-12-04",
+  "id": "question:ca-pe:mft-credential",
+  "name": "How do marriage and family therapists practise in Prince Edward Island?",
+  "notes": "PEI has no MFT title; family therapists generally register as counselling therapists, social workers or psychologists.",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-regulated"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-pe:pa"
+  ],
+  "askOf": "issuer:ca-pe:cpspei",
+  "checked": "2026-12-04",
+  "id": "question:ca-pe:pa-fees",
+  "name": "What does the Physician Assistant registration cost to apply for and renew?",
+  "notes": "CPSPEI's fee page lists only physician fees; its physician assistant fee page returned no amounts.",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-regulated"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

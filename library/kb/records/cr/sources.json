@@ -1,0 +1,212 @@
+[
+ {
+  "id": "source:cr:apcr",
+  "kind": "agency_page",
+  "name": "Asociación Psicodélica de Costa Rica",
+  "place": "place:cr",
+  "publisher": "Asociación Psicodélica de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.asociacionpsicodelicacr.org/"
+ },
+ {
+  "id": "source:cr:cmc-colegiatura",
+  "kind": "fee_schedule",
+  "name": "Colegio de Médicos y Cirujanos: monthly dues (₡21,035)",
+  "place": "place:cr",
+  "publisher": "Colegio de Médicos y Cirujanos de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://medicos.cr/web2/colegiatura/"
+ },
+ {
+  "id": "source:cr:cmc-incorporacion",
+  "kind": "agency_page",
+  "name": "Colegio de Médicos y Cirujanos: incorporation (ethics course ₡60,000; ECOM-CR exam; social service year)",
+  "place": "place:cr",
+  "publisher": "Colegio de Médicos y Cirujanos de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://medicos.cr/web2/incorporacion/"
+ },
+ {
+  "id": "source:cr:colfar-inscripcion",
+  "kind": "agency_page",
+  "name": "Colegio de Farmacéuticos: incorporation (₡139,500 plus first monthly fee ₡16,331)",
+  "place": "place:cr",
+  "publisher": "Colegio de Farmacéuticos de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.colfar.com/inscrip.html"
+ },
+ {
+  "id": "source:cr:coltras-afiliacion",
+  "kind": "agency_page",
+  "name": "COLTRAS: incorporation services (₡20,000; ethics course)",
+  "place": "place:cr",
+  "publisher": "Colegio de Trabajadores Sociales de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://trabajosocial.or.cr/servicios-de-afiliacion/"
+ },
+ {
+  "id": "source:cr:coltras-cuotas",
+  "kind": "agency_page",
+  "name": "Colegio de Trabajadores Sociales de Costa Rica: fees and requirements",
+  "notes": "Dated November 19, 2026.",
+  "place": "place:cr",
+  "publisher": "Colegio de Trabajadores Sociales de Costa Rica (COLTRAS)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://trabajosocial.or.cr/tramites-y-servicios/"
+ },
+ {
+  "id": "source:cr:conape-pagc-2026",
+  "kind": "regulation",
+  "name": "Plan anual de gestión de crédito 2026",
+  "place": "place:cr",
+  "publisher": "Comisión Nacional de Préstamos para Educación (CONAPE)",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.conape.go.cr/wp-content/uploads/2025/12/PLAN-ANUAL-DE-GESTION-DE-CREDITO-2026.pdf"
+ },
+ {
+  "id": "source:cr:cppcr-dues",
+  "kind": "fee_schedule",
+  "name": "CPPCR: 2026 monthly dues (₡10,275)",
+  "place": "place:cr",
+  "publisher": "Colegio de Profesionales en Psicología de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psicologiacr.com/monto-de-colegiatura-correspondiente-al-periodo-2026-y-sorteo-pago-de-anualidad/"
+ },
+ {
+  "id": "source:cr:cppcr-incorporation",
+  "kind": "agency_page",
+  "name": "CPPCR: incorporation process (₡45,000; ethics course required)",
+  "place": "place:cr",
+  "publisher": "Colegio de Profesionales en Psicología de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://portal.psicologiacr.com/ServiceRequests/Details?serviceRequestTypeId=IncorporationProcess"
+ },
+ {
+  "id": "source:cr:cppcr-pr-oci-005",
+  "kind": "handbook",
+  "name": "CPPCR incorporation procedure PR-OCI-005, version 5 (2025): the ethics course fee is set yearly by the executive director",
+  "place": "place:cr",
+  "publisher": "Colegio de Profesionales en Psicología de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psicologiacr.com/wp-content/uploads/2021/08/PR-OCI-005-Procedimiento-para-la-Incorporacion-al-CPPCR-_-v5_2025.pdf"
+ },
+ {
+  "id": "source:cr:ecom-2023",
+  "kind": "form",
+  "name": "ECOM-CR first call (August 2023): exam cost ₡125,000 for graduates",
+  "place": "place:cr",
+  "publisher": "Colegio de Médicos y Cirujanos de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.medicos.cr/ecomcr/wp-content/uploads/2023/06/CONVOCATORIA-I.pdf"
+ },
+ {
+  "id": "source:cr:enfermeras-reglamento-incorporacion",
+  "kind": "regulation",
+  "name": "Reglamento de incorporación del Colegio de Enfermeras de Costa Rica (membership is required to practise)",
+  "place": "place:cr",
+  "publisher": "Sistema Costarricense de Información Jurídica",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://pgrweb.go.cr/scij/busqueda/normativa/normas/nrm_texto_completo.aspx?nValor1=1&nValor2=70996"
+ },
+ {
+  "id": "source:cr:enfermeras-requisitos",
+  "kind": "agency_page",
+  "name": "Requisitos de incorporación (₡65,000 for incorporation, licence and first dues)",
+  "place": "place:cr",
+  "publisher": "Colegio de Enfermeras de Costa Rica",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://enfermeria.cr/seccion-curricular/"
+ },
+ {
+  "id": "source:cr:larepublica-plantas",
+  "kind": "agency_page",
+  "name": "La República: Wellness tourism and sacred plants in Costa Rica, the need for clear regulation",
+  "place": "place:cr",
+  "publisher": "La República",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.larepublica.net/noticia/turismo-de-bienestar-y-plantas-sagradas-en-costa-rica-la-necesidad-de-una-regulacion-clara"
+ },
+ {
+  "id": "source:cr:ley-8204",
+  "kind": "statute",
+  "name": "Ley N° 8204 sobre estupefacientes, sustancias psicotrópicas, drogas de uso no autorizado y actividades conexas",
+  "place": "place:cr",
+  "publisher": "Asamblea Legislativa de Costa Rica (via OAS CICAD)",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "http://www.cicad.oas.org/fortalecimiento_institucional/legislations/PDF/CR/ley_8204.pdf"
+ },
+ {
+  "id": "source:cr:tico-warning",
+  "kind": "agency_page",
+  "name": "Tico Times (Jan 28, 2025): Costa Rica issues health warning on ayahuasca and ibogaine use",
+  "place": "place:cr",
+  "publisher": "The Tico Times",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://ticotimes.net/2025/01/28/costa-rica-issues-health-warning-on-ayahuasca-ibogaine-use"
+ },
+ {
+  "id": "source:cr:tni-cr",
+  "kind": "agency_page",
+  "name": "TNI: Drug law reform in Costa Rica, a basic guide (personal consumption not penalized)",
+  "place": "place:cr",
+  "publisher": "Transnational Institute",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.tni.org/es/publicacion/reforma-de-la-ley-de-drogas-en-costa-rica-guia-basica"
+ },
+ {
+  "id": "source:cr:ucr-c5990",
+  "kind": "dataset",
+  "name": "Universidad de Costa Rica SIGPRO: project C5990, psychoactive fungi from biology to mental health (2025-2026)",
+  "place": "place:cr",
+  "publisher": "Universidad de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://vinv.ucr.ac.cr/sigpro/web/projects/C5990"
+ },
+ {
+  "id": "source:cr:ucr-symposium-2026",
+  "kind": "agency_page",
+  "name": "Universidad de Costa Rica: psychoactive fungi symposium and open lecture on psychedelics and mental health (Nov 6, 2026)",
+  "place": "place:cr",
+  "publisher": "Universidad de Costa Rica",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ucr.ac.cr/actividades/2026/11/03/hongos-psicoactivos-proyecto-c5990-y-conferencia-abierta-psicodelicos-y-salud-mental-evidencia-cientifica-y-potencial-terapeutico.html"
+ }
+]

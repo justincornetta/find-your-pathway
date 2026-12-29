@@ -1,0 +1,357 @@
+[
+ {
+  "amount": 575.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-al:bar-admission",
+  "id": "fee:us-al:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $575 (plus character and fitness fee).",
+  "per": "attempt",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:crnp",
+  "id": "fee:us-al:collab-commencement",
+  "name": "Commencement of Collaborative Practice (paid by the physician)",
+  "notes": "Paid to the Board of Medical Examiners by the collaborating physician.",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:albme-commencement"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:crss",
+  "id": "fee:us-al:crss-training",
+  "name": "CRSS training",
+  "notes": "ADMH covers the training, hotel and meals; the application lists no exam or certification fee.",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-crss-app"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:licsw",
+  "id": "fee:us-al:licsw-exam",
+  "name": "Examination processing fee",
+  "notes": "The board lists no separate application fee by license level.",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-850-x-5-02"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:licsw",
+  "id": "fee:us-al:licsw-pip",
+  "name": "Private independent practice certification",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-850-x-5-02"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:licsw",
+  "id": "fee:us-al:licsw-renewal",
+  "name": "License renewal",
+  "per": "period",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-850-x-5-02"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:lmft",
+  "id": "fee:us-al:lmft-credential-review",
+  "name": "Credential review (first-time applicants)",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-536-x-5-a1-current"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:lmft",
+  "id": "fee:us-al:lmft-license",
+  "name": "LMFT license fee",
+  "notes": "Due within 60 days of approval.",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-536-x-5-a1-current"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:lmft",
+  "id": "fee:us-al:lmft-renewal",
+  "name": "LMFT renewal",
+  "notes": "Biennial.",
+  "per": "period",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-536-x-5-a1-current"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:lpc",
+  "id": "fee:us-al:lpc-application",
+  "name": "LPC application",
+  "notes": "Non-refundable; license fee billed after board approval.",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:abec-lpc-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-al:physician",
+  "id": "fee:us-al:md-coq-application",
+  "name": "Certificate of qualification application",
+  "notes": "Plus a $65 background check and the FSMB fee.",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-540-x-3-09"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:physician",
+  "id": "fee:us-al:md-license",
+  "name": "License issuance (Medical Licensure Commission)",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-bme-full-license"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-al:pa",
+  "id": "fee:us-al:pa-application",
+  "name": "PA license application",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-540-x-7-06"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-al:pa",
+  "id": "fee:us-al:pa-renewal",
+  "name": "PA annual license renewal",
+  "per": "year",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-540-x-7-07"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-al:pharmacist",
+  "id": "fee:us-al:pharm-exam",
+  "name": "Pharmacist licensure examination fee (board)",
+  "notes": "NABP's own NAPLEX and MPJE fees are separate.",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-680-x-2-34"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-al:pharmacist",
+  "id": "fee:us-al:pharm-initial",
+  "name": "Pharmacist initial registration",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-680-x-2-34"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-al:pharmacist",
+  "id": "fee:us-al:pharm-renewal",
+  "name": "Pharmacist biennial license renewal",
+  "per": "period",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-680-x-2-34"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:psychologist",
+  "id": "fee:us-al:psy-application",
+  "name": "Psychologist application",
+  "per": "once",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-psych-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 280,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-al:psychologist",
+  "id": "fee:us-al:psy-renewal",
+  "name": "Psychologist renewal (with CE registration)",
+  "notes": "$230 renewal plus the annual continuing education fee; due October 15. A 2026 rule change proposes a small increase.",
+  "per": "year",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-psych-fees"
+   },
+   {
+    "source": "source:us-al:al-psych-renewal-form"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

@@ -1,0 +1,53 @@
+[
+ {
+  "about": [
+   "issuer:nl:rgs"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:nl:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in the Netherlands?",
+  "notes": "Addiction medicine is a physician profile registered with the RGS; non-medical addiction workers have no separate credential.",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:rgs-fees"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:nl:big-register"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:nl:mft-credential",
+  "name": "Is there a licence for family therapists in the Netherlands?",
+  "notes": "Systemic therapy is not a BIG profession; family therapists register voluntarily with their association.",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "role:world:occupational-therapist"
+  ],
+  "checked": "2026-12-22",
+  "id": "question:nl:ot-regulation",
+  "name": "How is occupational therapy regulated in the Netherlands?",
+  "notes": "Listed as regulated by title (ergotherapeut), but with no register to join; the title comes with an accredited degree.",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:eu:regprof-ot-generic"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

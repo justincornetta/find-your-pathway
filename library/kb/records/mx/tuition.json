@@ -1,0 +1,70 @@
+[
+ {
+  "id": "source:mx:unam-enes-cuota",
+  "kind": "agency_page",
+  "name": "¿Cuál es el monto de la colegiatura e inscripción? La UNAM no cobra colegiatura; cuota reglamentaria anual de 20 centavos",
+  "place": "place:mx",
+  "publisher": "Universidad Nacional Autónoma de México (ENES León)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://enes.unam.mx/aspirantes.html"
+ },
+ {
+  "basis": "The national university (UNAM) charges no tuition: a yearly fee of 20 centavos, plus any voluntary contribution. State universities set their own fees.",
+  "checked": "2026-12-18",
+  "currency": "MXN",
+  "high": 0,
+  "id": "tuition:mx:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Mexico",
+  "per": "year",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:unam-enes-cuota"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "The national university (UNAM) charges no tuition: a yearly fee of 20 centavos, plus any voluntary contribution. State universities set their own fees.",
+  "checked": "2026-12-18",
+  "currency": "MXN",
+  "high": 0,
+  "id": "tuition:mx:medicine",
+  "level": "medicine",
+  "low": 0,
+  "name": "Medical school tuition, Mexico",
+  "per": "year",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:unam-enes-cuota"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "The national university (UNAM) charges no tuition: a yearly fee of 20 centavos, plus any voluntary contribution. State universities set their own fees.",
+  "checked": "2026-12-18",
+  "currency": "MXN",
+  "high": 0,
+  "id": "tuition:mx:professional",
+  "level": "professional",
+  "low": 0,
+  "name": "Law and pharmacy degree tuition, Mexico",
+  "per": "year",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:unam-enes-cuota"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

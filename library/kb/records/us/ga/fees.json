@@ -1,0 +1,376 @@
+[
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:lpc",
+  "id": "fee:us-ga:apc-application",
+  "name": "APC application",
+  "notes": "$110 by mail (adds a $10 processing fee).",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-composite-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 90,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:aprn",
+  "id": "fee:us-ga:aprn-authorization",
+  "name": "APRN authorization application",
+  "notes": "The board's fee schedule lists $90; some older application forms show $75 plus a processing fee.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-gbon-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 646,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-ga:bar-admission",
+  "id": "fee:us-ga:bar-exam-high",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $400 / $550 + $96 (multistate exam components).",
+  "per": "attempt",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 496,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-ga:bar-admission",
+  "id": "fee:us-ga:bar-exam-low",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $400 / $550 + $96 (multistate exam components).",
+  "per": "attempt",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:cadc-ii",
+  "id": "fee:us-ga:cadc-ii-application",
+  "name": "CADC-II application",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-adacbga-cadc-ii-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 180,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:cadc-ii",
+  "id": "fee:us-ga:cadc-ii-exam",
+  "name": "IC&RC ADC exam",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-adacbga-cadc-ii-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 20,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:cps-mh",
+  "id": "fee:us-ga:cps-application-fee",
+  "name": "CPS-MH training application",
+  "notes": "Charged for each training applied to.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-gmhcn-faq"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:cps-mh",
+  "id": "fee:us-ga:cps-training-fee",
+  "name": "CPS-MH training fee",
+  "notes": "Covers registration and materials.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-gmhcn-faq"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:lcsw",
+  "id": "fee:us-ga:lcsw-application",
+  "name": "Clinical Social Worker application",
+  "notes": "$110 by mail (adds a $10 processing fee).",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-composite-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:lmft",
+  "id": "fee:us-ga:lmft-application",
+  "name": "Marriage and Family Therapist application",
+  "notes": "$110 by mail; the AMFT application is the same.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-composite-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:lpc",
+  "id": "fee:us-ga:lpc-application",
+  "name": "LPC application",
+  "notes": "$110 by mail.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-composite-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:physician",
+  "id": "fee:us-ga:md-application",
+  "name": "Physician initial application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-gcmb-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 230,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:physician",
+  "id": "fee:us-ga:md-renewal",
+  "name": "Physician renewal",
+  "per": "period",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-gcmb-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:pa",
+  "id": "fee:us-ga:pa-application",
+  "name": "PA initial application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-gcmb-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 105,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:pa",
+  "id": "fee:us-ga:pa-renewal",
+  "name": "PA renewal",
+  "per": "period",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-gcmb-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:pharmacist",
+  "id": "fee:us-ga:pharm-application",
+  "name": "Pharmacist application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-pharmacist-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 25,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:pharmacist",
+  "id": "fee:us-ga:pharm-intern-license",
+  "name": "Pharmacy intern license",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-pharmacy-fees"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:pharmacist",
+  "id": "fee:us-ga:pharm-renewal",
+  "name": "Pharmacist renewal",
+  "notes": "Due in even years.",
+  "per": "period",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-pharmacy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:psychologist",
+  "id": "fee:us-ga:psy-application",
+  "name": "Psychologist application",
+  "notes": "Nonrefundable; a provisional license is another $100.",
+  "per": "once",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-psych-guide"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ga:psychologist",
+  "id": "fee:us-ga:psy-renewal",
+  "name": "Psychologist renewal",
+  "per": "period",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-psych-guide"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-mp:bar-admissions",
+  "kind": "board",
+  "name": "Northern Mariana Islands bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mp:bon",
+  "kind": "board",
+  "name": "Northern Mariana Islands Board of Nursing",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-bon-ccr"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.opacnmi.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mp:hcplb",
+  "kind": "board",
+  "name": "CNMI Health Care Professions Licensing Board (HCPLB)",
+  "notes": "One board licenses counselors, social workers, MFTs, addiction professionals, psychologists, physicians, physician assistants and pharmacists.",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-hcplb"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.cnmilicensing.gov.mp/health-care-professions-licensing-board/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-mp:psamhcb",
+  "kind": "certifying_body",
+  "name": "Pacific Substance Abuse Mental Health Certification Board (PSAMHCB)",
+  "notes": "Regional IC&RC member board based in Saipan.",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-icrc"
+   },
+   {
+    "source": "source:us-mp:mp-pbhcc"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.pbhcc.com"
+ }
+]

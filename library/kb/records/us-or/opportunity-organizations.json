@@ -1,0 +1,44 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us-or:portland-psychotherapy",
+  "kind": "clinic",
+  "name": "Portland Psychotherapy and the Portland Institute for Psychedelic Science",
+  "notes": "Research volunteers help with literature reviews, coding interviews, data and manuscripts.",
+  "offers": [
+   "projecttype:world:clinical-practicum-site",
+   "projecttype:world:formal-supervised-training",
+   "projecttype:world:research-fellowship-placement",
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-or",
+  "practicumFor": [
+   "psychology"
+  ],
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychologist",
+   "role:world:psychedelic-researcher",
+   "role:world:trial-session-therapist",
+   "role:world:clinical-research-coordinator"
+  ],
+  "role": "A research and training clinic in Portland, Oregon, running psychedelic clinical trials, with psychology practicum students, clinical and research postdoctoral fellowships, and volunteer research assistant roles.",
+  "sources": [
+   {
+    "source": "source:us-or:portland-psychotherapy-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://portlandpsychotherapy.com/postdoctoral-fellowship-psychedelic-science/"
+ },
+ {
+  "id": "source:us-or:portland-psychotherapy-home",
+  "kind": "agency_page",
+  "name": "Portland Institute for Psychedelic Science: research and get involved",
+  "place": "place:us-or",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.pipsinstitute.com/scientific-research"
+ }
+]

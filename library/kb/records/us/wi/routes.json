@@ -1,0 +1,437 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wi:aprn",
+  "fees": [
+   "fee:us-wi:aprn-application",
+   "fee:us-wi:aprn-renewal"
+  ],
+  "id": "route:us-wi:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-wi",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-act17-memo"
+   },
+   {
+    "source": "source:us-wi:wi-act17-hall"
+   },
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-wi:aprn-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-wi:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-wi:bar-exam-low",
+   "fee:us-wi:bar-exam-high"
+  ],
+  "id": "route:us-wi:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Wisconsin)",
+  "place": "place:us-wi",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wi:cps",
+  "fees": [
+   "fee:us-wi:cps-exam",
+   "fee:us-wi:cps-recert"
+  ],
+  "id": "route:us-wi:cps",
+  "kind": "original",
+  "name": "Certified Peer Specialist (CPS)",
+  "place": "place:us-wi",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dhs-peer"
+   },
+   {
+    "source": "source:us-wi:wi-uwm-cps"
+   },
+   {
+    "source": "source:us-wi:wi-copeland"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wi:cps-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-wi:cps-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wi:lcsw",
+  "fees": [
+   "fee:us-wi:lcsw-training",
+   "fee:us-wi:lcsw-application",
+   "fee:us-wi:lcsw-renewal"
+  ],
+  "id": "route:us-wi:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-wi",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-457-08"
+   },
+   {
+    "source": "source:us-wi:wi-cr19-138"
+   },
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wi:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wi:lmft",
+  "fees": [
+   "fee:us-wi:lmft-training",
+   "fee:us-wi:lmft-application",
+   "fee:us-wi:lmft-renewal"
+  ],
+  "id": "route:us-wi:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-wi",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-457-10"
+   },
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wi:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wi:lpc",
+  "fees": [
+   "fee:us-wi:lpc-training",
+   "fee:us-wi:lpc-application",
+   "fee:us-wi:lpc-renewal"
+  ],
+  "id": "route:us-wi:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-wi",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-457-12"
+   },
+   {
+    "source": "source:us-wi:wi-mpsw-12"
+   },
+   {
+    "source": "source:us-wi:wi-lpc-page"
+   },
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wi:lpc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-wi:lpc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wi:pa",
+  "fees": [
+   "fee:us-wi:pa-application",
+   "fee:us-wi:pa-renewal"
+  ],
+  "id": "route:us-wi:pa",
+  "kind": "original",
+  "name": "Physician Assistant license",
+  "place": "place:us-wi",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-act23-memo"
+   },
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wi:pharmacist",
+  "fees": [
+   "fee:us-wi:pharm-application",
+   "fee:us-wi:pharm-renewal"
+  ],
+  "id": "route:us-wi:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-wi",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-phar-2"
+   },
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-wi:pharm-intern"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wi:physician",
+  "fees": [
+   "fee:us-wi:md-application",
+   "fee:us-wi:md-renewal"
+  ],
+  "id": "route:us-wi:physician",
+  "kind": "original",
+  "name": "License to practice medicine and surgery (MD)",
+  "place": "place:us-wi",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-448-05"
+   },
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-wi:md-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wi:psychologist",
+  "fees": [
+   "fee:us-wi:psy-application",
+   "fee:us-wi:psy-renewal"
+  ],
+  "id": "route:us-wi:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-wi",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-psy-2"
+   },
+   {
+    "source": "source:us-wi:wi-psy-info"
+   },
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wi:psy-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-wi:psy-juris"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wi:sac",
+  "fees": [
+   "fee:us-wi:sac-it",
+   "fee:us-wi:sac-application",
+   "fee:us-wi:sac-renewal"
+  ],
+  "id": "route:us-wi:sac",
+  "kind": "original",
+  "name": "Substance Abuse Counselor (SAC)",
+  "place": "place:us-wi",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-sps-161"
+   },
+   {
+    "source": "source:us-wi:wi-sac-page"
+   },
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-wi:sac-education"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wi:sac-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-wi:sac-exam"
+   }
+  ],
+  "type": "route"
+ }
+]

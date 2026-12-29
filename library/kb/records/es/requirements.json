@@ -1,0 +1,118 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:es:eir",
+  "kind": "exam",
+  "name": "Pass the EIR exam and complete the two-year mental health nursing residency",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:codem-eir"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:es:mpgs",
+  "kind": "degree",
+  "name": "Master's in General Health Psychology",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:psicologia-colegiarse"
+   }
+  ],
+  "summary": "Required for health care practice.",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1.5,
+    "note": "The usual length of a master's (second cycle, 90 to 120 credits), full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:es:psych-degree",
+  "kind": "degree",
+  "name": "Bachelor's degree in psychology",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:copm-cuotas"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:es:social-work-degree",
+  "kind": "degree",
+  "name": "Bachelor's degree in social work",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:cts-madrid"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ }
+]

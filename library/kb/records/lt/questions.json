@@ -1,0 +1,173 @@
+[
+ {
+  "about": [
+   "issuer:lt:lps"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lt:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Lithuania?",
+  "notes": "None found.",
+  "place": "place:lt",
+  "sources": [
+   {
+    "source": "source:lt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lt:lps"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lt:counselor-credential",
+  "name": "Is there a licence for counsellors in Lithuania?",
+  "notes": "Not regulated.",
+  "place": "place:lt",
+  "sources": [
+   {
+    "source": "source:lt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lt:lps"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lt:mft-credential",
+  "name": "Is there a licence for family therapists in Lithuania?",
+  "notes": "None.",
+  "place": "place:lt",
+  "sources": [
+   {
+    "source": "source:lt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lt:lps"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lt:np-credential",
+  "name": "Does Lithuania license advanced practice nurses?",
+  "notes": "Lithuania licenses advanced practice nurses through the health ministry; the mental health route and fees were not checked.",
+  "place": "place:lt",
+  "sources": [
+   {
+    "source": "source:lt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lt:lps"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lt:pa-credential",
+  "name": "Does Lithuania have physician assistants?",
+  "notes": "No.",
+  "place": "place:lt",
+  "sources": [
+   {
+    "source": "source:lt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lt:lps"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lt:peer-credential",
+  "name": "Is there a credential for peer workers in Lithuania?",
+  "notes": "None found.",
+  "place": "place:lt",
+  "sources": [
+   {
+    "source": "source:lt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lt:lps"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lt:pharmacist-credential",
+  "name": "What does pharmacist licensing cost in Lithuania?",
+  "notes": "Not checked.",
+  "place": "place:lt",
+  "sources": [
+   {
+    "source": "source:lt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lt:lps"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lt:physician-credential",
+  "name": "What does physician licensing cost in Lithuania?",
+  "notes": "Physicians are licensed by the State Accreditation Service for Health Care Activities; fees were not checked.",
+  "place": "place:lt",
+  "sources": [
+   {
+    "source": "source:lt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:lt:psychologist"
+  ],
+  "askOf": "issuer:lt:lps",
+  "checked": "2026-12-07",
+  "id": "question:lt:psychologist-fees",
+  "name": "What does the Licensed psychologist (psychologist practice licence) cost to apply for and renew?",
+  "notes": "The law lets the association set a cost-based licence fee; the amount was not found.",
+  "place": "place:lt",
+  "sources": [
+   {
+    "source": "source:lt:psych-law"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lt:lps"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lt:social-work-credential",
+  "name": "Is there a licence for social workers in Lithuania?",
+  "notes": "Not checked.",
+  "place": "place:lt",
+  "sources": [
+   {
+    "source": "source:lt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

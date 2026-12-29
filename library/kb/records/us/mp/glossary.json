@@ -1,0 +1,200 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "U.S. nurse practitioner association.",
+  "id": "term:us-mp:aanp",
+  "name": "AANP",
+  "place": "place:us-mp",
+  "refs": [
+   "credential:us-mp:aprn"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mp:mp-aanp"
+   }
+  ],
+  "stands": "American Association of Nurse Practitioners",
+  "type": "term",
+  "url": "https://www.aanp.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The CNMI's compiled statutes.",
+  "id": "term:us-mp:cmc",
+  "name": "CMC",
+  "place": "place:us-mp",
+  "refs": [
+   "credential:us-mp:aprn"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mp:mp-aanp"
+   }
+  ],
+  "stands": "Commonwealth Code",
+  "type": "term",
+  "url": "https://cnmilaw.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "U.S. commonwealth in the western Pacific (Saipan, Tinian, Rota).",
+  "id": "term:us-mp:cnmi",
+  "name": "CNMI",
+  "place": "place:us-mp",
+  "refs": [
+   "credential:us-mp:lmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mp:mp-4600"
+   }
+  ],
+  "stands": "Commonwealth of the Northern Mariana Islands",
+  "type": "term",
+  "url": "https://gov.mp"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "NBCC's addiction counseling exam.",
+  "id": "term:us-mp:emac",
+  "name": "EMAC",
+  "place": "place:us-mp",
+  "refs": [
+   "credential:us-mp:cac-ii"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mp:mp-addiction"
+   }
+  ],
+  "stands": "Examination for Master Addictions Counselors",
+  "type": "term",
+  "url": "https://www.nbcc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The CNMI's licensing board for most health professions.",
+  "id": "term:us-mp:hcplb",
+  "name": "HCPLB",
+  "place": "place:us-mp",
+  "refs": [
+   "credential:us-mp:lmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mp:mp-4600"
+   }
+  ],
+  "stands": "Health Care Professions Licensing Board",
+  "type": "term",
+  "url": "https://www.cnmilicensing.gov.mp/health-care-professions-licensing-board/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "CNMI's supervised pre-independent counselor license.",
+  "id": "term:us-mp:lmhca",
+  "name": "LMHCA",
+  "place": "place:us-mp",
+  "refs": [
+   "credential:us-mp:lmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mp:mp-4600"
+   }
+  ],
+  "stands": "Licensed Mental Health Counselor Associate",
+  "type": "term",
+  "url": "https://www.cnmilicensing.gov.mp/health-care-professions-licensing-board/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "NAADAC's addiction counselor credential and exam.",
+  "id": "term:us-mp:ncac",
+  "name": "NCAC",
+  "place": "place:us-mp",
+  "refs": [
+   "credential:us-mp:cac-ii"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mp:mp-addiction"
+   }
+  ],
+  "stands": "National Certified Addiction Counselor",
+  "type": "term",
+  "url": "https://www.naadac.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Short name for the CNMI.",
+  "id": "term:us-mp:nmi",
+  "name": "NMI",
+  "place": "place:us-mp",
+  "refs": [
+   "credential:us-mp:aprn"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mp:mp-aanp"
+   }
+  ],
+  "stands": "Northern Mariana Islands",
+  "type": "term",
+  "url": "https://gov.mp"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The CNMI's compiled regulations.",
+  "id": "term:us-mp:nmiac",
+  "name": "NMIAC",
+  "place": "place:us-mp",
+  "refs": [
+   "credential:us-mp:lmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mp:mp-4600"
+   }
+  ],
+  "stands": "Northern Mariana Islands Administrative Code",
+  "type": "term",
+  "url": "https://cnmilaw.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The Pacific board's peer credential.",
+  "id": "term:us-mp:prs",
+  "name": "PRS",
+  "place": "place:us-mp",
+  "refs": [
+   "credential:us-mp:prs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mp:mp-icrc"
+   }
+  ],
+  "stands": "Peer Recovery Specialist",
+  "type": "term",
+  "url": "https://www.pbhcc.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regional IC&RC board for the U.S.-affiliated Pacific islands.",
+  "id": "term:us-mp:psamhcb",
+  "name": "PSAMHCB",
+  "place": "place:us-mp",
+  "refs": [
+   "credential:us-mp:prs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mp:mp-icrc"
+   }
+  ],
+  "stands": "Pacific Substance Abuse Mental Health Certification Board",
+  "type": "term",
+  "url": "https://www.pbhcc.com"
+ }
+]

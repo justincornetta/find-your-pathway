@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Misuse of Drugs Act 1971, Schedules 2 and 4; Drugs Act 2005, s. 21; Misuse of Drugs Regulations 2001",
+  "id": "rule:gb:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:gb",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:gb:mda-1971"
+   },
+   {
+    "source": "source:gb:drugs-act-2005"
+   },
+   {
+    "source": "source:gb:mdr-2001"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "dmt",
+   "mescaline",
+   "mdma"
+  ],
+  "summary": "Illegal. Psilocin and its esters (including psilocybin), LSD, DMT, mescaline and MDMA are Class A drugs, and since July 2005 so is any fungus containing psilocin, fresh or dried. Possession carries up to seven years in prison on indictment; supply carries up to life. These drugs are also in Schedule 1 of the Misuse of Drugs Regulations, so research needs a Home Office licence and there is no prescribing route. Picking wild mushrooms only to destroy them or hand them in is exempt.",
+  "type": "rule"
+ }
+]

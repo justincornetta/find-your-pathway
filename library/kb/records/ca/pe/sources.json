@@ -1,0 +1,112 @@
+[
+ {
+  "id": "source:ca-pe:pe-cctpei-education",
+  "kind": "agency_page",
+  "name": "CCTPEI: Education requirements (registration and jurisprudence exams)",
+  "place": "place:ca-pe",
+  "publisher": "College of Counselling Therapy of Prince Edward Island",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cctpei.ca/education-requirements"
+ },
+ {
+  "id": "source:ca-pe:pe-cctpei-fees",
+  "kind": "fee_schedule",
+  "name": "CCTPEI fee schedule",
+  "place": "place:ca-pe",
+  "publisher": "College of Counselling Therapy of Prince Edward Island",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cctpei.ca/fee-schedule"
+ },
+ {
+  "id": "source:ca-pe:pe-cctpei-general",
+  "kind": "agency_page",
+  "name": "CCTPEI: New applicants, general registration (450 direct client contact hours; COMPASS exam)",
+  "place": "place:ca-pe",
+  "publisher": "College of Counselling Therapy of Prince Edward Island",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cctpei.ca/new-applicants"
+ },
+ {
+  "id": "source:ca-pe:pe-cctpei-provisional",
+  "kind": "agency_page",
+  "name": "CCTPEI: New applicants, provisional registration",
+  "place": "place:ca-pe",
+  "publisher": "College of Counselling Therapy of Prince Edward Island",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cctpei.ca/new-applicants-provisional-registration"
+ },
+ {
+  "id": "source:ca-pe:pe-cpspei-fees",
+  "kind": "fee_schedule",
+  "name": "CPSPEI: Physicians 2026 payment schedule",
+  "place": "place:ca-pe",
+  "publisher": "College of Physicians and Surgeons of Prince Edward Island",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cpspei.ca/registration/physicians/fees/"
+ },
+ {
+  "id": "source:ca-pe:pe-peicnm-fees",
+  "kind": "fee_schedule",
+  "name": "PEICNM fees and payment",
+  "place": "place:ca-pe",
+  "publisher": "Prince Edward Island College of Nursing and Midwifery",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://peicnm.ca/registration-requirements/fees/"
+ },
+ {
+  "id": "source:ca-pe:pe-peicp-fees",
+  "kind": "fee_schedule",
+  "name": "PEI College of Pharmacy fees 2026-2027 (approved November 2025)",
+  "place": "place:ca-pe",
+  "publisher": "Prince Edward Island College of Pharmacy",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://pepharmacists.ca/wp-content/uploads/2026/01/College-Fees-2026-2027-Approved-Nov-2025.pdf"
+ },
+ {
+  "id": "source:ca-pe:pe-psych",
+  "kind": "agency_page",
+  "name": "PEI Psychologists Registration Board: applications ($575 application; $685 annual)",
+  "place": "place:ca-pe",
+  "publisher": "PEI Psychologists Registration Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.peipsychology.org/peiprb/forms/"
+ },
+ {
+  "id": "source:ca-pe:pe-regulated",
+  "kind": "agency_page",
+  "name": "Government of PEI: Regulated occupations (Oct 8, 2026)",
+  "place": "place:ca-pe",
+  "publisher": "Government of Prince Edward Island",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.princeedwardisland.ca/en/information/workforce-and-advanced-learning/regulated-occupations"
+ },
+ {
+  "id": "source:ca-pe:pe-swrb",
+  "kind": "agency_page",
+  "name": "PEI Social Work Registration Board: registration process ($285 processing and certificate; $285 renewal)",
+  "place": "place:ca-pe",
+  "publisher": "PEI Social Work Registration Board",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://socialworkpei.ca/register/"
+ }
+]

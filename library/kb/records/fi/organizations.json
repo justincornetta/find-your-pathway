@@ -1,0 +1,31 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:fi:helsinki-psychedelic-research",
+  "kind": "research",
+  "name": "University of Helsinki psychedelic research (Neuroscience Center and social sciences)",
+  "notes": "Both lines of work grew from doctoral projects, a realistic route for PhD students in neuroscience, pharmacology or sociology.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:fi",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-neuroscientist",
+   "role:world:drug-development-scientist",
+   "role:world:pharmacologist",
+   "role:world:psychedelic-social-scientist"
+  ],
+  "role": "Helsinki researchers discovered that psychedelics act on the TrkB neuroplasticity receptor, work that began as a doctoral thesis and led to a spin-out developing non-hallucinogenic antidepressants; social scientists also study psychedelic use in Finland.",
+  "sources": [
+   {
+    "source": "source:fi:uh-kasvu-2026"
+   },
+   {
+    "source": "source:fi:uh-tsupari-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.helsinki.fi/en/news/innovations/kasvu-therapeutics-develops-novel-way-treat-depression"
+ }
+]

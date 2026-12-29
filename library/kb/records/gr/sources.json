@@ -1,0 +1,102 @@
+[
+ {
+  "id": "source:gr:euda-penalties",
+  "kind": "dataset",
+  "name": "EUDA: Penalties for drug law offences at a glance (possession for personal use; updated Sept 4, 2024)",
+  "notes": "Data submitted by national legal correspondents; amounts may predate later amendments.",
+  "place": "place:gr",
+  "publisher": "European Union Drugs Agency",
+  "retrieved": "2026-12-07",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://www.euda.europa.eu/publications/topic-overviews/content/drug-law-penalties-at-a-glance_en"
+ },
+ {
+  "id": "source:gr:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:gr",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:gr:mitos-housing-allowance",
+  "kind": "agency_page",
+  "name": "Housing allowance for university students",
+  "place": "place:gr",
+  "publisher": "Mitos, Greek national registry of administrative procedures",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://en.mitos.gov.gr/index.php/%CE%94%CE%94:Housing_allowance_for_university_students"
+ },
+ {
+  "id": "source:gr:nct06793397",
+  "kind": "dataset",
+  "name": "ClinicalTrials.gov NCT06793397: EMBRACE phase 3 trial of CYB003 (deuterated psilocin) in major depression; Greek sites recruiting",
+  "place": "place:gr",
+  "publisher": "ClinicalTrials.gov",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://clinicaltrials.gov/study/NCT06793397"
+ },
+ {
+  "id": "source:gr:pste-psych",
+  "kind": "agency_page",
+  "name": "Region of Central Greece: notification of starting practice as a psychologist (8-euro fee)",
+  "place": "place:gr",
+  "publisher": "Περιφέρεια Στερεάς Ελλάδας",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://eservices.pste.gov.gr/case/anangelia-enarxis-epangelmatos-psychologou/description/"
+ },
+ {
+  "id": "source:gr:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Greece: Dikigoros",
+  "place": "place:gr",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656245"
+ },
+ {
+  "id": "source:gr:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Greece: Νοσηλευτής / Νοσηλεύτρια (nurse responsible for general care)",
+  "place": "place:gr",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655415"
+ },
+ {
+  "id": "source:gr:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Greece: Εργοθεραπευτής (ergotherapeftís) (occupational therapist)",
+  "place": "place:gr",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656310"
+ },
+ {
+  "id": "source:gr:seps",
+  "kind": "agency_page",
+  "name": "Association of Greek Psychologists: licence to practise as a psychologist",
+  "place": "place:gr",
+  "publisher": "Σύλλογος Ελλήνων Ψυχολόγων",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://seps.gr/epaggelmatika/adeia-askiseos-epaggelmatos-psychologoy/"
+ }
+]

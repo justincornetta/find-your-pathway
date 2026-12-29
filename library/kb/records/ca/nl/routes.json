@@ -1,0 +1,247 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-nl:lawyer",
+  "id": "route:ca-nl:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Newfoundland and Labrador)",
+  "place": "place:ca-nl",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:bar-admission-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-nl:np",
+  "id": "route:ca-nl:np",
+  "kind": "original",
+  "name": "Nurse practitioner licence",
+  "place": "place:ca-nl",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-nurses-act"
+   },
+   {
+    "source": "source:ca-nl:nl-nurses-regs"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-nl:np-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-nl:occupational-therapist",
+  "id": "route:ca-nl:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Newfoundland and Labrador)",
+  "place": "place:ca-nl",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:notce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-nl:pa",
+  "fees": [
+   "fee:ca-nl:pa-application",
+   "fee:ca-nl:pa-registration",
+   "fee:ca-nl:pa-annual"
+  ],
+  "id": "route:ca-nl:pa",
+  "kind": "original",
+  "name": "Physician Assistant licence",
+  "place": "place:ca-nl",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-cpsnl-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:paccc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-nl:pharmacist",
+  "id": "route:ca-nl:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist registration and licence",
+  "place": "place:ca-nl",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-pharmacy-regs"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:pebc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-nl:physician",
+  "fees": [
+   "fee:ca-nl:md-application",
+   "fee:ca-nl:md-registration",
+   "fee:ca-nl:md-annual"
+  ],
+  "id": "route:ca-nl:physician",
+  "kind": "original",
+  "name": "Physician licence (full)",
+  "place": "place:ca-nl",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-cpsnl-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:mccqe"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:ca:specialty-certification"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-nl:psychologist",
+  "id": "route:ca-nl:psychologist",
+  "kind": "original",
+  "name": "Registered Psychologist",
+  "place": "place:ca-nl",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-psychologists-act"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-nl:registered-nurse",
+  "id": "route:ca-nl:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Newfoundland and Labrador)",
+  "place": "place:ca-nl",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ca:ccrnr-registered-nurses"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ca:rn-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:nclex-rn"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-nl:rsw",
+  "id": "route:ca-nl:rsw",
+  "kind": "original",
+  "name": "Registered Social Worker (RSW)",
+  "place": "place:ca-nl",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-frpa-regulators"
+   },
+   {
+    "source": "source:ca-nl:nl-sw-amendments"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   }
+  ],
+  "type": "route"
+ }
+]

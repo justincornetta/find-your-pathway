@@ -1,0 +1,93 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-wi:usona",
+  "kind": "research",
+  "name": "Usona Institute (Madison)",
+  "notes": "About 30 staff; jobs and internships are posted on its careers page.",
+  "offers": [
+   "projecttype:world:regulatory-quality-project",
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-wi",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:drug-development-scientist",
+   "role:world:regulatory-affairs-specialist",
+   "role:world:clinical-research-associate",
+   "role:world:gmp-quality-specialist",
+   "role:world:medicinal-chemist",
+   "role:world:clinical-data-manager"
+  ],
+  "role": "A nonprofit medical research organization that sponsors its own psilocybin drug development, including a phase 3 depression trial, and supplies research-grade psilocybin.",
+  "sources": [
+   {
+    "source": "source:us-wi:usona-faq"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.usonainstitute.org/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-wi:uw-madison-cpre",
+  "kind": "research_center",
+  "name": "UW-Madison Center for Psychedelic Research and Education",
+  "notes": "Contact tcrps@pharmacy.wisc.edu about research roles; the center backs the online master's and certificate below.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-wi",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:formulation-scientist",
+   "role:world:pharmacologist",
+   "role:world:trial-session-therapist",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychiatric-pharmacist"
+  ],
+  "role": "A pharmacy school center studying psilocybin, MDMA, LSD, ketamine, DMT, ibogaine and more, with drug dosing rooms, facilitator training for trials, new formulations and curricula for many professions.",
+  "sources": [
+   {
+    "source": "source:us-wi:uwm-cpre"
+   },
+   {
+    "source": "source:us-wi:uwm-cpre-edu"
+   }
+  ],
+  "type": "organization",
+  "url": "https://research.pharmacy.wisc.edu/cpre/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-wi:uw-madison-ppi",
+  "kind": "school",
+  "name": "UW-Madison online MS and certificate in Psychoactive Pharmaceutical Investigation",
+  "notes": "$1,500 per credit; needs a bachelor's with a 3.0 GPA and biology, chemistry and organic or biochemistry courses. Next deadlines: May 31, 2027 (fall) and September 30, 2027 (spring 2028). A 12-credit capstone certificate stacks into the degree; scholarships exist.",
+  "place": "place:us-wi",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:regulatory-affairs-specialist",
+   "role:world:clinical-research-coordinator",
+   "role:world:drug-development-scientist",
+   "role:world:pharmacologist",
+   "role:world:research-program-manager",
+   "role:world:integration-coach"
+  ],
+  "role": "The first accredited US master's degree on psychedelic and other psychoactive drug development: 30 credits fully online covering pharmacology, regulation, ethics, history and clinical use, in one to three years.",
+  "sources": [
+   {
+    "source": "source:us-wi:uwm-ppi-ms"
+   },
+   {
+    "source": "source:us-wi:uwm-ppi-programs"
+   },
+   {
+    "source": "source:us-wi:uwm-cpre-edu"
+   }
+  ],
+  "type": "organization",
+  "url": "https://pdc.wisc.edu/degrees/ms-psychoactive-pharmaceutical-investigation/"
+ }
+]

@@ -1,0 +1,487 @@
+[
+ {
+  "amount": 110,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:aprn",
+  "id": "fee:us-wi:aprn-application",
+  "name": "APRN license application",
+  "notes": "RN license fees are separate.",
+  "per": "once",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 110,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:aprn",
+  "id": "fee:us-wi:aprn-renewal",
+  "name": "Renewal every two years",
+  "per": "period",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 850.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-wi:bar-admission",
+  "id": "fee:us-wi:bar-exam-high",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $450 / $850.",
+  "per": "attempt",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 450.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-wi:bar-admission",
+  "id": "fee:us-wi:bar-exam-low",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $450 / $850.",
+  "per": "attempt",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-wi:cps",
+  "id": "fee:us-wi:cps-exam",
+  "name": "Certification exam",
+  "notes": "The state says only that there is a fee; the amount is from a secondary source.",
+  "per": "attempt",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-copeland"
+   },
+   {
+    "source": "source:us-wi:wi-dhs-peer"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 55,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:cps",
+  "id": "fee:us-wi:cps-recert",
+  "name": "Recertification every two years",
+  "notes": "With 20 continuing education hours; due February 28.",
+  "per": "period",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-uwm-cps"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 62,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:lcsw",
+  "id": "fee:us-wi:lcsw-application",
+  "name": "License application",
+  "per": "once",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 62,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:lcsw",
+  "id": "fee:us-wi:lcsw-renewal",
+  "name": "Renewal every two years",
+  "notes": "Due February 28 of odd years.",
+  "per": "period",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 10,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:lcsw",
+  "id": "fee:us-wi:lcsw-training",
+  "name": "Social worker training certificate",
+  "notes": "Valid for 24 months.",
+  "per": "once",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 62,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:lmft",
+  "id": "fee:us-wi:lmft-application",
+  "name": "License application",
+  "per": "once",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 62,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:lmft",
+  "id": "fee:us-wi:lmft-renewal",
+  "name": "Renewal every two years",
+  "notes": "Due February 28 of odd years.",
+  "per": "period",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 62,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:lmft",
+  "id": "fee:us-wi:lmft-training",
+  "name": "Training license",
+  "per": "once",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 62,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:lpc",
+  "id": "fee:us-wi:lpc-application",
+  "name": "License application",
+  "per": "once",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 62,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:lpc",
+  "id": "fee:us-wi:lpc-renewal",
+  "name": "Renewal every two years",
+  "notes": "Due February 28 of odd years; $25 late fee.",
+  "per": "period",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 62,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:lpc",
+  "id": "fee:us-wi:lpc-training",
+  "name": "Training license",
+  "notes": "Renewed for $62.",
+  "per": "once",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:physician",
+  "id": "fee:us-wi:md-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:physician",
+  "id": "fee:us-wi:md-renewal",
+  "name": "Renewal every two years",
+  "notes": "Due October 31 of odd years.",
+  "per": "period",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:pa",
+  "id": "fee:us-wi:pa-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:pa",
+  "id": "fee:us-wi:pa-renewal",
+  "name": "Renewal every two years",
+  "per": "period",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 74,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:pharmacist",
+  "id": "fee:us-wi:pharm-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 74,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:pharmacist",
+  "id": "fee:us-wi:pharm-renewal",
+  "name": "Renewal every two years",
+  "notes": "Due May 31 of even years.",
+  "per": "period",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 66,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:psychologist",
+  "id": "fee:us-wi:psy-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 66,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:psychologist",
+  "id": "fee:us-wi:psy-renewal",
+  "name": "Renewal every two years",
+  "notes": "Due September 30 of odd years.",
+  "per": "period",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:sac",
+  "id": "fee:us-wi:sac-application",
+  "name": "Certification application",
+  "per": "once",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:sac",
+  "id": "fee:us-wi:sac-it",
+  "name": "Substance abuse counselor-in-training certificate",
+  "per": "once",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wi:sac",
+  "id": "fee:us-wi:sac-renewal",
+  "name": "Renewal every two years",
+  "notes": "Due February 28 of odd years.",
+  "per": "period",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

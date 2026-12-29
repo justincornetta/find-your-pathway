@@ -1,0 +1,161 @@
+[
+ {
+  "about": [
+   "issuer:gt:cpg"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gt:addiction-credential",
+  "name": "Is there a certification for addiction counsellors in Guatemala?",
+  "notes": "Check SECCATID, the executive secretariat of the national commission against addictions.",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:decreto-48-92"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:gt:medico"
+  ],
+  "answer": "Not published. The college's pages list payment channels but no amounts; the record keeps the 2017 figures, marked as such.",
+  "answered": "2026-12-07",
+  "askOf": "issuer:gt:cmcg",
+  "checked": "2026-12-07",
+  "id": "question:gt:cmcg-fees-verify",
+  "name": "What are the Colegio de Médicos y Cirujanos' current registration fee and dues?",
+  "notes": "Only 2017 figures from a secondary source were found.",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cmcg-fees-2017"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:gt:farmaceutico"
+  ],
+  "answer": "Not published. COFAQUI's statutes leave the entry fee to its General Assembly; the 2017 figure of Q1,370 is the latest found.",
+  "answered": "2026-12-07",
+  "askOf": "issuer:gt:cofaqui",
+  "checked": "2026-12-07",
+  "id": "question:gt:cofaqui-fees-verify",
+  "name": "What is the Colegio de Farmacéuticos y Químicos' current registration fee?",
+  "notes": "Only a 2017 figure from a secondary source was found; monthly dues of 40 quetzales are confirmed by the college.",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cofaqui-fees-2017"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:gt:cpg"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gt:counselor-credential",
+  "name": "How are counsellors regulated in Guatemala?",
+  "notes": "No separate counselling college found.",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cpg-inscripciones"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:gt:cpg"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gt:mft-credential",
+  "name": "How are family therapists recognized in Guatemala?",
+  "notes": "No separate licence found.",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cpg-inscripciones"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:gt:cmcg"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gt:np-credential",
+  "name": "Does Guatemala have nurse practitioners with prescribing authority?",
+  "notes": "None found.",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cmcg-servicios"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:gt:cmcg"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gt:pa-credential",
+  "name": "Does Guatemala recognize physician assistants?",
+  "notes": "None found.",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cmcg-servicios"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:gt:cpg"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gt:peer-credential",
+  "name": "Is there a certification for peer support workers in Guatemala?",
+  "notes": "None found.",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:decreto-48-92"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "rule:gt:colegiacion-obligatoria"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gt:social-work-credential",
+  "name": "Which college do social workers join in Guatemala, and what does it charge?",
+  "notes": "Social work graduates must join a college under Decreto 72-2001; the college and its fees were not confirmed.",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:lig-colegiado"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

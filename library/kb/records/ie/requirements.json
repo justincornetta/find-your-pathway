@@ -1,0 +1,36 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:ie:social-work-qualification",
+  "kind": "degree",
+  "name": "CORU-approved social work qualification",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:coru-renewals"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ }
+]

@@ -1,0 +1,236 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "New Mexico's nurse practitioner license.",
+  "id": "term:us-nm:cnp",
+  "name": "CNP",
+  "place": "place:us-nm",
+  "refs": [
+   "credential:us-nm:cnp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-12-2-12"
+   }
+  ],
+  "stands": "Certified Nurse Practitioner",
+  "type": "term",
+  "url": "https://nmbon.sks.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A UNM study of group-format psilocybin therapy for PTSD.",
+  "id": "term:us-nm:gpat",
+  "name": "GPAT",
+  "place": "place:us-nm",
+  "refs": [
+   "organization:us-nm:unm-gpat"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nm:unm-gpat"
+   }
+  ],
+  "stands": "Group Psilocybin-Assisted Therapy",
+  "type": "term",
+  "url": "https://hsc.unm.edu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Runs Medicaid and behavioral health services, including peer support training.",
+  "id": "term:us-nm:hca",
+  "name": "HCA",
+  "place": "place:us-nm",
+  "refs": [
+   "credential:us-nm:cpsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nm:hca-cpsw"
+   }
+  ],
+  "stands": "New Mexico Health Care Authority",
+  "type": "term",
+  "url": "https://www.hca.nm.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New Mexico's bachelor's-level social work license.",
+  "id": "term:us-nm:lbsw",
+  "name": "LBSW",
+  "place": "place:us-nm",
+  "refs": [
+   "credential:us-nm:lisw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-63-11"
+   }
+  ],
+  "stands": "Licensed Baccalaureate Social Worker",
+  "type": "term",
+  "url": "https://www.rld.nm.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New Mexico's independent social work license.",
+  "id": "term:us-nm:lisw",
+  "name": "LISW",
+  "place": "place:us-nm",
+  "refs": [
+   "credential:us-nm:lisw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-63-11"
+   }
+  ],
+  "stands": "Licensed Independent Social Worker",
+  "type": "term",
+  "url": "https://www.rld.nm.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New Mexico's master's-level social work license; the step before the independent license.",
+  "id": "term:us-nm:lmsw",
+  "name": "LMSW",
+  "place": "place:us-nm",
+  "refs": [
+   "credential:us-nm:lisw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-63-11"
+   }
+  ],
+  "stands": "Licensed Master Social Worker",
+  "type": "term",
+  "url": "https://www.rld.nm.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New Mexico's collected agency rules, published by the State Records Center and Archives.",
+  "id": "term:us-nm:nmac",
+  "name": "NMAC",
+  "place": "place:us-nm",
+  "refs": [
+   "credential:us-nm:lpcc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-4"
+   }
+  ],
+  "stands": "New Mexico Administrative Code",
+  "type": "term",
+  "url": "https://www.srca.nm.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Certifies peer support workers in New Mexico.",
+  "id": "term:us-nm:nmcbbhp",
+  "name": "NMCBBHP",
+  "place": "place:us-nm",
+  "refs": [
+   "organization:us-nm:nmcbbhp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nm:hca-cpsw"
+   }
+  ],
+  "stands": "New Mexico Credentialing Board for Behavioral Health Professionals",
+  "type": "term",
+  "url": "http://www.nmcbbhp.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Runs the Medical Psilocybin Program and the medical cannabis program.",
+  "id": "term:us-nm:nmdoh",
+  "name": "NMDOH",
+  "place": "place:us-nm",
+  "refs": [
+   "issuer:us-nm:doh"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nm:doh-mpp"
+   }
+  ],
+  "stands": "New Mexico Department of Health",
+  "type": "term",
+  "url": "https://www.nmhealth.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New Mexico's compiled laws.",
+  "id": "term:us-nm:nmsa",
+  "name": "NMSA",
+  "place": "place:us-nm",
+  "refs": [
+   "rule:us-nm:medical-psilocybin-act"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nm:sb219"
+   }
+  ],
+  "stands": "New Mexico Statutes Annotated",
+  "type": "term",
+  "url": "https://nmonesource.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The Health Care Authority office that trains Certified Peer Support Workers.",
+  "id": "term:us-nm:opre",
+  "name": "OPRE",
+  "place": "place:us-nm",
+  "refs": [
+   "credential:us-nm:cpsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nm:hca-cpsw"
+   }
+  ],
+  "stands": "Office of Peer Recovery and Engagement",
+  "type": "term",
+  "url": "https://www.hca.nm.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Houses most New Mexico licensing boards, including counseling, social work, psychology and pharmacy.",
+  "id": "term:us-nm:rld",
+  "name": "RLD",
+  "place": "place:us-nm",
+  "refs": [
+   "issuer:us-nm:rld"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nm:rld-sw-faq"
+   }
+  ],
+  "stands": "New Mexico Regulation and Licensing Department",
+  "type": "term",
+  "url": "https://www.rld.nm.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New Mexico's flagship public university.",
+  "id": "term:us-nm:unm",
+  "name": "UNM",
+  "place": "place:us-nm",
+  "refs": [
+   "organization:us-nm:unm-gpat"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nm:unm-gpat"
+   }
+  ],
+  "stands": "University of New Mexico",
+  "type": "term",
+  "url": "https://www.unm.edu"
+ }
+]

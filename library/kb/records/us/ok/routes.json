@@ -1,0 +1,431 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ok:aprn-cnp",
+  "fees": [
+   "fee:us-ok:aprn-initial",
+   "fee:us-ok:aprn-rx-initial",
+   "fee:us-ok:aprn-renewal",
+   "fee:us-ok:aprn-rx-renewal"
+  ],
+  "id": "route:us-ok:aprn-cnp",
+  "kind": "original",
+  "name": "APRN license, certified nurse practitioner (APRN-CNP)",
+  "place": "place:us-ok",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-bon-rules"
+   },
+   {
+    "source": "source:us-ok:ok-hb2298"
+   },
+   {
+    "source": "source:us-ok:ok-hb2298-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ok:aprn-rx"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-ok:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-ok:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-ok:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Oklahoma)",
+  "place": "place:us-ok",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ok:ladc",
+  "fees": [
+   "fee:us-ok:ladc-application",
+   "fee:us-ok:ladc-initial",
+   "fee:us-ok:ladc-renewal"
+  ],
+  "id": "route:us-ok:ladc",
+  "kind": "original",
+  "name": "Licensed Alcohol and Drug Counselor (LADC)",
+  "place": "place:us-ok",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-ladc-req"
+   },
+   {
+    "source": "source:us-ok:ok-ladc-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-ok:ladc-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ok:ladc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ok:ladc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ok:lcsw",
+  "fees": [
+   "fee:us-ok:lcsw-application",
+   "fee:us-ok:lcsw-renewal"
+  ],
+  "id": "route:us-ok:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-ok",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-sw-fees"
+   },
+   {
+    "source": "source:us-ok:ok-lcsw-req"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ok:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ok:lmft",
+  "fees": [
+   "fee:us-ok:lmft-application",
+   "fee:us-ok:lmft-exam",
+   "fee:us-ok:lmft-initial",
+   "fee:us-ok:lmft-renewal"
+  ],
+  "id": "route:us-ok:lmft",
+  "kind": "original",
+  "name": "Licensed Marital and Family Therapist (LMFT)",
+  "place": "place:us-ok",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-mft-fees"
+   },
+   {
+    "source": "source:us-ok:ok-mft-aamft"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ok:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ok:lpc",
+  "fees": [
+   "fee:us-ok:lpc-application",
+   "fee:us-ok:lpc-exam",
+   "fee:us-ok:lpc-initial",
+   "fee:us-ok:lpc-renewal"
+  ],
+  "id": "route:us-ok:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-ok",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-lpc-fees"
+   },
+   {
+    "source": "source:us-ok:ok-lpc-guide"
+   },
+   {
+    "source": "source:us-ok:ok-lpc-supervision"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:nce"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ok:lpc-olere"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ok:lpc-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ok:pa",
+  "fees": [
+   "fee:us-ok:pa-application",
+   "fee:us-ok:pa-renewal"
+  ],
+  "id": "route:us-ok:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-ok",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-pa-page"
+   },
+   {
+    "source": "source:us-ok:ok-md-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ok:pharmacist",
+  "fees": [
+   "fee:us-ok:pharm-initial",
+   "fee:us-ok:pharm-renewal"
+  ],
+  "id": "route:us-ok:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-ok",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-pharm-fees"
+   },
+   {
+    "source": "source:us-ok:ok-pharm-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ok:physician",
+  "fees": [
+   "fee:us-ok:md-application",
+   "fee:us-ok:md-renewal"
+  ],
+  "id": "route:us-ok:physician",
+  "kind": "original",
+  "name": "Physician license (MD)",
+  "place": "place:us-ok",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-md-fees"
+   },
+   {
+    "source": "source:us-ok:ok-do-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ok:prss",
+  "fees": [
+   "fee:us-ok:prss-application",
+   "fee:us-ok:prss-renewal"
+  ],
+  "id": "route:us-ok:prss",
+  "kind": "original",
+  "name": "Certified Peer Recovery Support Specialist (PRSS)",
+  "place": "place:us-ok",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-prss-page"
+   },
+   {
+    "source": "source:us-ok:ok-prss-renewal"
+   },
+   {
+    "source": "source:us-ok:ok-prss-rule"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ok:prss-basics"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ok:prss-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ok:psychologist",
+  "fees": [
+   "fee:us-ok:psy-application",
+   "fee:us-ok:psy-renewal"
+  ],
+  "id": "route:us-ok:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-ok",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-psy-fees"
+   },
+   {
+    "source": "source:us-ok:ok-psy-req"
+   },
+   {
+    "source": "source:us-ok:ok-psy-exam"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ok:psy-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ok:psy-jp"
+   }
+  ],
+  "type": "route"
+ }
+]

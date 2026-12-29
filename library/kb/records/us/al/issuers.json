@@ -1,0 +1,128 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-al:abec",
+  "kind": "board",
+  "name": "Alabama Board of Examiners in Counseling (ABEC)",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:abec-lpc-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://abec.alabama.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-al:admh",
+  "kind": "agency",
+  "name": "Alabama Department of Mental Health (ADMH)",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:ala-580-2-20-03"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mh.alabama.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-al:albme",
+  "kind": "board",
+  "name": "Alabama Board of Medical Examiners (ALBME)",
+  "notes": "Certifies physician applicants; the Medical Licensure Commission issues the license.",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:albme-crnp"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://albme.gov"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-al:bar-admissions",
+  "kind": "board",
+  "name": "Alabama bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-al:mft-board",
+  "kind": "board",
+  "name": "Alabama Board of Examiners in Marriage and Family Therapy",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:ala-536-x-2-02"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mft.alabama.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-al:nursing-board",
+  "kind": "board",
+  "name": "Alabama Board of Nursing",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:albme-crnp"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.abn.alabama.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-al:pharmacy-board",
+  "kind": "board",
+  "name": "Alabama State Board of Pharmacy",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:albop-pharmacist"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://albop.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-al:psychology-board",
+  "kind": "board",
+  "name": "Alabama Board of Examiners in Psychology",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:abep-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://psychology.alabama.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-al:sw-board",
+  "kind": "board",
+  "name": "Alabama State Board of Social Work Examiners",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:ala-850-x-2-02"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://socialwork.alabama.gov"
+ }
+]

@@ -1,0 +1,73 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:nl:bar",
+  "kind": "regulator",
+  "name": "Netherlands bar (bar association or law society)",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:nl:big-register",
+  "kind": "agency",
+  "name": "BIG register (CIBG, Ministry of Health, Welfare and Sport)",
+  "notes": "Statutory register for the protected health professions, including physicians, pharmacists, nurses, health care psychologists, psychotherapists and physician assistants.",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.bigregister.nl"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:nl:registerplein",
+  "kind": "certifying_body",
+  "name": "Registerplein",
+  "notes": "Non-profit that keeps professional quality registers for social work and experts by experience.",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:registerplein-2026"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.registerplein.nl"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:nl:rgs",
+  "kind": "committee",
+  "name": "Medical Specialists Registration Committee (RGS, KNMG)",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:rgs-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.knmg.nl/ik-ben-arts/rgs"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:nl:rsv",
+  "kind": "committee",
+  "name": "Nurse Specialists Registration Committee (RSV, V&VN)",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:vs-register"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.venvn.nl/registers/verpleegkundig-specialisten-register"
+ }
+]

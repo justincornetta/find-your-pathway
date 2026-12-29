@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Law on the Lawful Circulation of Narcotic and Psychotropic Substances; List I; Administrative Code art. 48",
+  "id": "rule:lv:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:lv",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:lv:euda-penalties"
+   },
+   {
+    "source": "source:lv:magic-mushrooms-eu"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal, with first small-amount possession treated as an administrative offence. Hallucinogenic mushrooms are on List I, and the medicines agency treats truffles and spores as covered. A small amount draws a warning or fine; a repeat within a year is a crime.",
+  "type": "rule"
+ }
+]

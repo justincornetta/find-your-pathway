@@ -1,0 +1,35 @@
+[
+ {
+  "id": "source:au:qld-qualifications",
+  "kind": "agency_page",
+  "name": "Queensland Government: skills and qualifications (a bachelor degree may take 3-4 years)",
+  "place": "place:au",
+  "publisher": "Queensland Government",
+  "retrieved": "2026-12-08",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.qld.gov.au/youth/education-employment/going-to-school/skills-and-qualifications2"
+ },
+ {
+  "id": "source:au:ranzcp-time-fees",
+  "kind": "agency_page",
+  "name": "RANZCP: time, fees and costs (minimum 60 months full-time equivalent of training)",
+  "place": "place:au",
+  "publisher": "Royal Australian and New Zealand College of Psychiatrists",
+  "retrieved": "2026-12-08",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ranzcp.org/become-a-psychiatrist/psychiatry-training/time,-fees-and-costs"
+ },
+ {
+  "id": "source:au:studyaustralia-postgraduate",
+  "kind": "agency_page",
+  "name": "Study Australia: postgraduate qualifications (masters 1-2 years, doctorate 3-4 years)",
+  "place": "place:au",
+  "publisher": "Australian Government (Austrade)",
+  "retrieved": "2026-12-08",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.studyaustralia.gov.au/en/plan-your-studies/universities-and-higher-education/postgraduate-qualifications.html"
+ }
+]

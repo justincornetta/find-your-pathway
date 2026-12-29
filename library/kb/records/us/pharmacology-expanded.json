@@ -1,0 +1,112 @@
+[
+ {
+  "abbrev": "BCSCP",
+  "checked": "2026-12-04",
+  "id": "credential:us:bcscp",
+  "issuer": "organization:us:bps",
+  "kind": "certification",
+  "name": "Board Certified Sterile Compounding Pharmacist (BCSCP)",
+  "place": "place:us",
+  "renewal": {
+   "periodMonths": 84
+  },
+  "scope": "Specialty board certification for pharmacists who compound sterile preparations.",
+  "sources": [
+   {
+    "source": "source:us:bps-bcscp"
+   }
+  ],
+  "type": "credential",
+  "url": "https://bpsweb.org/wp-content/uploads/BCSCP-2024-Examination-Specifications-2025.pdf"
+ },
+ {
+  "amount": 600,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:bcscp",
+  "id": "fee:us:bcscp",
+  "name": "BCSCP certification exam, first attempt",
+  "notes": "BPS's first-time exam fee applies to all specialties; retake $300, annual maintenance $125.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:bps-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:bcscp-exam",
+  "kind": "exam",
+  "name": "Pass the BCSCP exam",
+  "place": "place:us",
+  "refs": [
+   "credential:us:bcscp"
+  ],
+  "sources": [
+   {
+    "source": "source:us:bps-bcscp"
+   }
+  ],
+  "summary": "For licensed pharmacists working in sterile compounding.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us:bcscp",
+  "fees": [
+   "fee:us:naplex-application",
+   "fee:us:naplex",
+   "fee:us:bcscp"
+  ],
+  "id": "route:us:compounding-pharmacist",
+  "kind": "typical",
+  "name": "Compounding pharmacist in the US",
+  "place": "place:us",
+  "role": "role:world:compounding-pharmacist",
+  "sources": [
+   {
+    "source": "source:us:bps-bcscp"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:mpje"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:us:bcscp-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:us:bps-bcscp",
+  "kind": "agency_page",
+  "name": "BPS Board Certified Sterile Compounding Pharmacist badge (Credly, issued by BPS)",
+  "place": "place:us",
+  "publisher": "organization:us:bps",
+  "retrieved": "2026-12-04",
+  "tier": "official_copy",
+  "type": "source",
+  "url": "https://www.credly.com/org/board-of-pharmacy-specialties/badge/board-certified-sterile-compounding-pharmacist"
+ }
+]

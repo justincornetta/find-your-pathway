@@ -1,0 +1,89 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-tx:impact-ibogaine",
+  "kind": "government",
+  "name": "IMPACT ibogaine trials (state-funded consortium led by UTHealth Houston and UTMB)",
+  "notes": "Not enrolling yet: state funds are released only with matching private money and FDA authorization, and the state said in 2026 that submitted plans did not yet meet its requirements. Consortium members include UT Austin, Baylor College of Medicine, Texas Tech, Texas A&M and UT Health San Antonio.",
+  "place": "place:us-tx",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:clinical-pharmacologist",
+   "role:world:regulatory-affairs-specialist",
+   "role:world:psychiatrist",
+   "role:world:addiction-counselor",
+   "role:world:research-program-manager"
+  ],
+  "role": "A $50 million state program for FDA ibogaine trials on addiction, PTSD and brain injury, run by a consortium of 13 Texas universities and health systems.",
+  "sources": [
+   {
+    "source": "source:us-tx:uthealth-impact"
+   },
+   {
+    "source": "source:us-tx:hhsc-ibogaine"
+   },
+   {
+    "source": "source:us-tx:teta"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.hhs.texas.gov/services/mental-health-substance-use/mental-health-substance-use-resources/ibogaine-clinical-trials"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-tx:ut-mcgill-center",
+  "kind": "research_center",
+  "name": "McGill Center for Psychedelic Research and Therapy (Dell Medical School, UT Austin)",
+  "notes": "Current studies include ibogaine for special operations veterans, ayahuasca for combat PTSD, and psychedelic therapy for grief in Gold Star spouses. The affiliated Fonzo Lab runs imaging and data work; contact psychedelics@utexas.edu or fonzolab@austin.utexas.edu.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-tx",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-coordinator",
+   "role:world:trial-session-therapist",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:data-scientist",
+   "role:world:research-technician"
+  ],
+  "role": "Texas's first psychedelic research center: trials for treatment-resistant depression, PTSD, combat brain injury and prolonged grief, focused on veterans and childhood trauma, plus training for mental health practitioners.",
+  "sources": [
+   {
+    "source": "source:us-tx:dell-mcgill"
+   },
+   {
+    "source": "source:us-tx:fonzo-lab"
+   },
+   {
+    "source": "source:us-tx:mulva-trials"
+   }
+  ],
+  "type": "organization",
+  "url": "https://dellmed.utexas.edu/units/charmaine-and-gordon-mcgill-center-for-psychedelic-research-and-therapy"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-tx:ut-social-work-pat",
+  "kind": "school",
+  "name": "UT Austin Steve Hicks School of Social Work: psychedelic-assisted therapy teaching",
+  "notes": "UT Austin is the only Texas university in that faculty program; social work students can take the Substance Use Disorders certificate.",
+  "place": "place:us-tx",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-social-worker",
+   "role:world:addiction-counselor",
+   "role:world:psychedelic-assisted-therapist"
+  ],
+  "role": "Brings psychedelic-assisted therapy into social work teaching through a faculty fellow in the University Psychedelic Education Program and a substance use certificate.",
+  "sources": [
+   {
+    "source": "source:us-tx:utsw-lunch-learn"
+   }
+  ],
+  "type": "organization",
+  "url": "https://socialwork.utexas.edu/clinical-sessions-lunch-and-learn-debuts-with-discussion-on-psychedelic-assisted-therapy/"
+ }
+]

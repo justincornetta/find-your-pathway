@@ -1,0 +1,99 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:pt:junior-year",
+  "kind": "supervised_hours",
+  "name": "Twelve-month professional junior year (supervised internship)",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:opp-faq"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:pt:psych-masters",
+  "kind": "degree",
+  "name": "Bachelor's and master's in psychology with a curricular placement",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:opp-faq"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors",
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4.5,
+    "note": "A bachelor's and a master's together (270 to 360 credits), full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:pt:social-work-degree",
+  "kind": "degree",
+  "name": "Degree in social work",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:oas"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:pt:specialist-course",
+  "kind": "training_program",
+  "name": "Postgraduate specialisation in mental health and psychiatric nursing",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:oe-2026"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

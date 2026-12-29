@@ -1,0 +1,417 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-hi:aprn",
+  "fees": [
+   "fee:us-hi:aprn-application",
+   "fee:us-hi:aprn-renewal"
+  ],
+  "id": "route:us-hi:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN) with prescriptive authority",
+  "place": "place:us-hi",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-457-8-6"
+   },
+   {
+    "source": "source:us-hi:hi-16-89-119"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-hi:aprn-rx"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-hi:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-hi:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-hi:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Hawaii)",
+  "place": "place:us-hi",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:bar-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-hi:csac",
+  "fees": [
+   "fee:us-hi:csac-application",
+   "fee:us-hi:csac-exam",
+   "fee:us-hi:csac-renewal"
+  ],
+  "id": "route:us-hi:csac",
+  "kind": "original",
+  "name": "Certified Substance Abuse Counselor (CSAC)",
+  "place": "place:us-hi",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-11-177-1-16"
+   },
+   {
+    "source": "source:us-hi:hi-adad-cert"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-hi:csac-education"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-hi:csac-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-hi:csac-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-hi:hcps",
+  "id": "route:us-hi:hcps",
+  "kind": "original",
+  "name": "Hawai'i Certified Peer Specialist (HCPS)",
+  "place": "place:us-hi",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-hcps"
+   },
+   {
+    "source": "source:us-hi:hi-hcps-copeland"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-hi:hcps-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-hi:hcps-exams"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-hi:lcsw",
+  "fees": [
+   "fee:us-hi:lcsw-application",
+   "fee:us-hi:lcsw-license"
+  ],
+  "id": "route:us-hi:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-hi",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-lcsw-app"
+   },
+   {
+    "source": "source:us-hi:hi-467e-7"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-hi:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-hi:lmft",
+  "fees": [
+   "fee:us-hi:lmft-application",
+   "fee:us-hi:lmft-license",
+   "fee:us-hi:lmft-renewal"
+  ],
+  "id": "route:us-hi:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-hi",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-aamft"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-hi:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-hi:lmhc",
+  "fees": [
+   "fee:us-hi:lmhc-application",
+   "fee:us-hi:lmhc-license",
+   "fee:us-hi:lmhc-renewal"
+  ],
+  "id": "route:us-hi:lmhc",
+  "kind": "original",
+  "name": "Licensed Mental Health Counselor (LMHC)",
+  "place": "place:us-hi",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-453d-7"
+   },
+   {
+    "source": "source:us-hi:hi-amhc-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-hi:lmhc-practicum"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-hi:amhc"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-hi:lmhc-hours"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us:nce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-hi:pa",
+  "fees": [
+   "fee:us-hi:pa-application",
+   "fee:us-hi:pa-renewal"
+  ],
+  "id": "route:us-hi:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-hi",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-pa-app"
+   },
+   {
+    "source": "source:us-hi:hi-medical-board"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-hi:pa-supervising"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-hi:pharmacist",
+  "fees": [
+   "fee:us-hi:pharm-application",
+   "fee:us-hi:pharm-renewal"
+  ],
+  "id": "route:us-hi:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-hi",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-pharmacist-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-hi:pharm-1500"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-hi:physician",
+  "fees": [
+   "fee:us-hi:md-renewal"
+  ],
+  "id": "route:us-hi:physician",
+  "kind": "original",
+  "name": "Physician license (MD)",
+  "place": "place:us-hi",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-md-app"
+   },
+   {
+    "source": "source:us-hi:hi-medical-board"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-hi:pgy1"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-hi:psychologist",
+  "fees": [
+   "fee:us-hi:psy-application",
+   "fee:us-hi:psy-license",
+   "fee:us-hi:psy-renewal"
+  ],
+  "id": "route:us-hi:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-hi",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-psychologist-app"
+   },
+   {
+    "source": "source:us-hi:hi-assoc-psych-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-hi:psy-internship"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-hi:psy-postdoc"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ }
+]

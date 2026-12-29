@@ -1,0 +1,228 @@
+[
+ {
+  "amount": 710.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-co:bar-admission",
+  "id": "fee:us-co:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $710 (see suppl. remarks).",
+  "per": "attempt",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 970,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:clinical-facilitator",
+  "id": "fee:us-co:clinical-facilitator",
+  "name": "Clinical Facilitator license",
+  "notes": "Initial 2024 figure from a law-firm summary; confirm on DORA's application.",
+  "per": "period",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:vicente-bulletin-15"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 1120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:distinguished-educator",
+  "id": "fee:us-co:distinguished-educator",
+  "name": "Distinguished Educator license",
+  "notes": "Initial 2024 figure from a law-firm summary; confirm on DORA's application.",
+  "per": "year",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:vicente-bulletin-15"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 840,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:facilitator",
+  "id": "fee:us-co:facilitator",
+  "name": "Facilitator license",
+  "notes": "Initial 2024 figure from a law-firm summary; renewals cost more than $600 in 2026. Confirm on DORA's application.",
+  "per": "period",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:vicente-bulletin-15"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 420,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:facilitator-training",
+  "id": "fee:us-co:facilitator-training",
+  "name": "Facilitator Training license",
+  "notes": "Initial 2024 figure from a law-firm summary; confirm on DORA's application.",
+  "per": "once",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:vicente-bulletin-15"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:handler",
+  "id": "fee:us-co:handler-application",
+  "name": "Natural Medicine Handler application",
+  "notes": "Licensed facilitators applying as Facilitator-Handlers pay no application fee.",
+  "per": "once",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dor-fee-rule"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:handler",
+  "id": "fee:us-co:handler-compliance",
+  "name": "Natural Medicine Handler compliance (license) fee",
+  "notes": "Through December 31, 2026; the rule lists $350 after that. Facilitator-Handlers pay the same compliance fee.",
+  "per": "year",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dor-fee-rule"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 1000,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:healing-center",
+  "id": "fee:us-co:healing-center-application",
+  "name": "Healing Center application",
+  "per": "once",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dor-fee-rule"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 5000,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:healing-center",
+  "id": "fee:us-co:healing-center-compliance",
+  "name": "Healing Center compliance (license) fee",
+  "notes": "Due before the license is issued.",
+  "per": "year",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dor-fee-rule"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 1000,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:micro-healing-center",
+  "id": "fee:us-co:micro-healing-center-application",
+  "name": "Micro Healing Center application",
+  "per": "once",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dor-fee-rule"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 2000,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:micro-healing-center",
+  "id": "fee:us-co:micro-healing-center-compliance",
+  "name": "Micro Healing Center compliance (license) fee",
+  "notes": "Through December 31, 2026; the rule lists $3,000 after that. Confirm at dnm.colorado.gov/applications.",
+  "per": "year",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dor-fee-rule"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 10000,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-co:training-program",
+  "id": "fee:us-co:training-program",
+  "name": "Facilitator Training Program initial certification",
+  "notes": "Based on DORA's cost of services and reset every year; certification renews annually.",
+  "per": "year",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dora-training-program-release"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

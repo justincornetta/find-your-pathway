@@ -1,0 +1,123 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:fr:deass",
+  "kind": "degree",
+  "name": "State diploma in social work (DEASS), three years",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:ars-paca-rpps"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:fr:ipa-diploma",
+  "kind": "degree",
+  "name": "Two-year state diploma in advanced practice nursing, psychiatry and mental health",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:decret-2019-836"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1.5,
+    "note": "The usual length of a master's (second cycle, 90 to 120 credits), full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:fr:psych-licence-master",
+  "kind": "degree",
+  "name": "Bachelor's and master's in psychology with a placement",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:ars-na-psy"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors",
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4.5,
+    "note": "A bachelor's and a master's together (270 to 360 credits), full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:fr:psychopathology-training",
+  "kind": "training_program",
+  "name": "400 hours of clinical psychopathology training and a placement",
+  "place": "place:fr",
+  "quantity": {
+   "unit": "hours",
+   "value": 400
+  },
+  "sources": [
+   {
+    "source": "source:fr:paps-psychotherapeute"
+   }
+  ],
+  "summary": "At an approved institution; open only to physicians and holders of a master's in psychology or psychoanalysis.",
+  "type": "requirement"
+ }
+]

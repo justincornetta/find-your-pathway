@@ -1,0 +1,200 @@
+{
+ "funding:eu:erasmus-traineeships": {
+  "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/traineeships-abroad-for-students",
+  "hash": "0460d5ebba650cd5",
+  "facts": {
+   "money": [],
+   "dates": [
+    "1 October 2026"
+   ],
+   "percents": []
+  },
+  "approved": "2026-12-23",
+  "baseline": true
+ },
+ "funding:gb:nhs-lsf-training-grant": {
+  "url": "https://www.nhsbsa.nhs.uk/nhs-learning-support-fund-lsf/training-grant",
+  "hash": "a169d9293bd989cb",
+  "facts": {
+   "money": [
+    "£1,000",
+    "£5,000"
+   ],
+   "dates": [],
+   "percents": []
+  },
+  "approved": "2026-12-23",
+  "baseline": true
+ },
+ "funding:us:nih-lrp": {
+  "url": "https://grants.nih.gov/funding/funding-categories/lrp",
+  "hash": "ab4e4a4c7bda10b6",
+  "facts": {
+   "money": [
+    "$50,000"
+   ],
+   "dates": [
+    "April 15, 2026",
+    "January 2, 2026",
+    "July 1, 2026",
+    "July 1, 2027",
+    "March 16, 2026",
+    "November 19, 2026",
+    "October 6, 2026",
+    "October 7, 2026",
+    "September 1, 2026",
+    "September 24, 2024"
+   ],
+   "percents": []
+  },
+  "approved": "2026-12-23",
+  "baseline": true
+ },
+ "funding:us:nsf-grfp": {
+  "url": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation",
+  "hash": "022330ebc15d0d5c",
+  "facts": {
+   "money": [
+    "$159,000",
+    "$16,000",
+    "$3,083",
+    "$37,000",
+    "$53,000"
+   ],
+   "dates": [
+    "August 25, 2026",
+    "October 19, 2026",
+    "October 2, 2026",
+    "October 20, 2026",
+    "October 22, 2026",
+    "October 23, 2026"
+   ],
+   "percents": [
+    "100%"
+   ]
+  },
+  "approved": "2026-12-23",
+  "baseline": true
+ },
+ "funding:us:nurse-corps-lrp": {
+  "url": "https://bhw.hrsa.gov/funding/apply-loan-repayment/nurse-corps",
+  "hash": "817efb3684b9d48a",
+  "facts": {
+   "money": [],
+   "dates": [
+    "September 30, 2026"
+   ],
+   "percents": [
+    "25%",
+    "60%",
+    "85%"
+   ]
+  },
+  "approved": "2026-12-23",
+  "baseline": true
+ },
+ "funding:us:pell-grant": {
+  "url": "https://studentaid.gov/understand-aid/types/grants/pell/",
+  "hash": "5e779b1603e5f28d",
+  "facts": {
+   "money": [
+    "$1,000",
+    "$2,000",
+    "$7,395"
+   ],
+   "dates": [
+    "July 1, 2026",
+    "June 30, 2027"
+   ],
+   "percents": [
+    "150%"
+   ]
+  },
+  "approved": "2026-12-23",
+  "baseline": true
+ },
+ "funding:us:pslf": {
+  "url": "https://studentaid.gov/manage-loans/forgiveness-cancellation/public-service",
+  "hash": "b946ba7251a8986a",
+  "facts": {
+   "money": [
+    "$30,000"
+   ],
+   "dates": [
+    "July 1, 2026",
+    "October 1, 2007",
+    "September 1, 2024"
+   ],
+   "percents": []
+  },
+  "approved": "2026-12-23",
+  "baseline": true
+ },
+ "funding:us:samhsa-mfp": {
+  "url": "https://www.samhsa.gov/about/careers/fellowships/minority-fellowship-program/become-mfp-fellow",
+  "hash": "5df96f9b25612ef0",
+  "facts": {
+   "money": [
+    "$1.5",
+    "$100",
+    "$19",
+    "$2",
+    "$218.5",
+    "$231",
+    "$250",
+    "$255",
+    "$281",
+    "$380",
+    "$40",
+    "$42",
+    "$43",
+    "$45",
+    "$69",
+    "$700",
+    "$73.2",
+    "$77",
+    "$800",
+    "$96",
+    "$98"
+   ],
+   "dates": [],
+   "percents": []
+  },
+  "approved": "2026-12-23",
+  "baseline": true
+ },
+ "funding:us:star-lrp": {
+  "url": "https://bhw.hrsa.gov/funding/apply-loan-repayment/star-lrp",
+  "hash": "1389f43ecb96c001",
+  "facts": {
+   "money": [
+    "$250,000"
+   ],
+   "dates": [],
+   "percents": []
+  },
+  "approved": "2026-12-23",
+  "baseline": true
+ },
+ "funding:us:nhsc-lrp": {
+  "url": "https://nhsc.hrsa.gov/loan-repayment/nhsc-loan-repayment-program",
+  "hash": "3e1916e77ee788c0",
+  "facts": {
+   "money": [
+    "$25,000",
+    "$30,000",
+    "$37,500",
+    "$42,500",
+    "$5,000",
+    "$50,000",
+    "$55,000",
+    "$75,000",
+    "$80,000"
+   ],
+   "dates": [],
+   "percents": []
+  },
+  "approved": "2026-12-23",
+  "baseline": true
+ }
+}

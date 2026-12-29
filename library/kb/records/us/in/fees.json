@@ -1,0 +1,381 @@
+[
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-in:aprn-rx",
+  "id": "fee:us-in:aprn-csr",
+  "name": "Indiana controlled substance registration",
+  "per": "once",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-csr"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-in:aprn-rx",
+  "id": "fee:us-in:aprn-rx-application",
+  "name": "Prescriptive authority application",
+  "notes": "From a secondary source; the state form does not print the amount.",
+  "per": "once",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-np-guide"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 10,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-in:aprn-rx",
+  "id": "fee:us-in:aprn-rx-renewal",
+  "name": "Prescriptive authority renewal",
+  "per": "period",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-aprn-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-in:bar-admission",
+  "id": "fee:us-in:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $250.",
+  "per": "attempt",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-in:cpsp",
+  "id": "fee:us-in:cpsp-certification",
+  "name": "Training, exam and initial certification",
+  "notes": "DMHA currently covers the cost; renewal every two years needs 40 continuing education hours.",
+  "per": "once",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-cpsp-cert"
+   },
+   {
+    "source": "source:us-in:in-cpsp"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-in:psychologist",
+  "id": "fee:us-in:hspp-application",
+  "name": "HSPP endorsement application",
+  "per": "once",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-hspp"
+   },
+   {
+    "source": "source:us-in:in-868-12-1-5"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-in:lcac",
+  "id": "fee:us-in:lcac-application",
+  "name": "LAC or LCAC application",
+  "per": "once",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-839-1-2-5"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-in:lcac",
+  "id": "fee:us-in:lcac-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-839-1-2-5"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-in:lcsw",
+  "id": "fee:us-in:lcsw-application",
+  "name": "LCSW application",
+  "per": "once",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-839-1-2-5"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-in:lcsw",
+  "id": "fee:us-in:lcsw-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-839-1-2-5"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-in:lmft",
+  "id": "fee:us-in:lmft-application",
+  "name": "LMFT or LMFTA application",
+  "per": "once",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-839-1-2-5"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-in:lmft",
+  "id": "fee:us-in:lmft-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-839-1-2-5"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-in:lmhc",
+  "id": "fee:us-in:lmhc-application",
+  "name": "LMHC or LMHCA application",
+  "notes": "A temporary permit is $25.",
+  "per": "once",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-lmhc-app"
+   },
+   {
+    "source": "source:us-in:in-839-1-2-5"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-in:lmhc",
+  "id": "fee:us-in:lmhc-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-839-1-2-5"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-in:physician",
+  "id": "fee:us-in:md-application",
+  "name": "Physician application",
+  "notes": "Online processing fees apply.",
+  "per": "once",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-md-licensing"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-in:pa",
+  "id": "fee:us-in:pa-application",
+  "name": "PA application",
+  "notes": "Prescriptive authority carries no fee; a temporary permit is $50.",
+  "per": "once",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-pa-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-in:pharmacist",
+  "id": "fee:us-in:pharm-application",
+  "name": "Application for examination for a pharmacist license",
+  "notes": "Same fee by license transfer.",
+  "per": "once",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-856-1-27-1"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 160,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-in:pharmacist",
+  "id": "fee:us-in:pharm-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-856-1-27-1"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-in:psychologist",
+  "id": "fee:us-in:psy-application",
+  "name": "Psychologist application",
+  "per": "once",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-psy-licensing"
+   },
+   {
+    "source": "source:us-in:in-868-12-1-5"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-in:psychologist",
+  "id": "fee:us-in:psy-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-in",
+  "sources": [
+   {
+    "source": "source:us-in:in-868-12-1-5"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

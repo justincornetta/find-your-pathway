@@ -1,0 +1,106 @@
+[
+ {
+  "about": [
+   "issuer:fr:ars"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:fr:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in France?",
+  "notes": "None outside the existing professions.",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:ars-paca-rpps"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:fr:assistant-service-social"
+  ],
+  "askOf": "issuer:fr:ars",
+  "checked": "2026-12-07",
+  "id": "question:fr:assistant-service-social-fees",
+  "name": "What does the Social worker (assistant de service social, state diploma) cost to apply for and renew?",
+  "notes": "No registration fee is mentioned by the regional health agency.",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:ars-paca-rpps"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:fr:ars"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:fr:mft-credential",
+  "name": "Is there a licence for family therapists in France?",
+  "notes": "None; family therapy is practised by psychologists, psychotherapists and others.",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:loi-2004-art52"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:fr:cnom"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:fr:pa-credential",
+  "name": "Does France have physician assistants?",
+  "notes": "No; the advanced practice nurse is the closest role.",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:cnom-2026"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:fr:ars"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:fr:peer-credential",
+  "name": "Is there a credential for peer workers in France?",
+  "notes": "Peer health mediators (médiateurs de santé pairs) train through university diplomas, but there is no regulated title.",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:ars-paca-rpps"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:fr:pharmacien"
+  ],
+  "askOf": "issuer:fr:cnop",
+  "checked": "2026-12-07",
+  "id": "question:fr:pharmacien-fees",
+  "name": "What does the Pharmacist registered with the Order cost to apply for and renew?",
+  "notes": "The Order publishes dues only inside the member account; it held them flat for 2026.",
+  "place": "place:fr",
+  "sources": [
+   {
+    "source": "source:fr:cnop-budget"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

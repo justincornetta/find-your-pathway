@@ -1,0 +1,458 @@
+[
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:aprn",
+  "id": "fee:us-ma:aprn-auth",
+  "name": "APRN authorization",
+  "per": "once",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-aprn-auth"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 180,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:aprn",
+  "id": "fee:us-ma:aprn-renewal",
+  "name": "RN with APRN renewal",
+  "per": "period",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-nursing-renew"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 815.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-ma:bar-admission",
+  "id": "fee:us-ma:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $815.",
+  "per": "attempt",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:ladc-i",
+  "id": "fee:us-ma:ladc-application",
+  "name": "Application (all levels, new and renewal)",
+  "notes": "BSAS has waived this fee for new and renewal applications since May 2022, until it rescinds the waiver.",
+  "per": "once",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-ladc-fee-waiver"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 173,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:licsw",
+  "id": "fee:us-ma:licsw-application",
+  "name": "Application (including the $105 vendor fee)",
+  "per": "once",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-sw-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 82,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:licsw",
+  "id": "fee:us-ma:licsw-license",
+  "name": "License fee",
+  "per": "once",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-sw-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 82,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:licsw",
+  "id": "fee:us-ma:licsw-renewal",
+  "name": "Biennial renewal (on your birthday)",
+  "notes": "LCSW renewal is $68.",
+  "per": "period",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-sw-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 117,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:lmft",
+  "id": "fee:us-ma:lmft-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-amh-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 155,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:lmft",
+  "id": "fee:us-ma:lmft-license",
+  "name": "License fee",
+  "per": "once",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-amh-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 155,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:lmft",
+  "id": "fee:us-ma:lmft-renewal",
+  "name": "Biennial renewal (December 31, odd years)",
+  "per": "period",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-amh-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 117,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:lmhc",
+  "id": "fee:us-ma:lmhc-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-amh-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 155,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:lmhc",
+  "id": "fee:us-ma:lmhc-license",
+  "name": "License fee (due once eligible)",
+  "per": "once",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-amh-fees"
+   },
+   {
+    "source": "source:us-ma:ma-lmhc-guide"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 155,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:lmhc",
+  "id": "fee:us-ma:lmhc-renewal",
+  "name": "Biennial renewal (December 31, odd years)",
+  "per": "period",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-amh-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 600,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:physician",
+  "id": "fee:us-ma:md-license",
+  "name": "Full license registration",
+  "per": "once",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-borim-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 600,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:physician",
+  "id": "fee:us-ma:md-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-borim-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:pa",
+  "id": "fee:us-ma:pa-application",
+  "name": "Initial application",
+  "per": "once",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-pa-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:pa",
+  "id": "fee:us-ma:pa-license",
+  "name": "License fee",
+  "per": "once",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-pa-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:pa",
+  "id": "fee:us-ma:pa-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-pa-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:pharmacist",
+  "id": "fee:us-ma:pharm-application",
+  "name": "Pharmacist license application",
+  "per": "once",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-801-4"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:pharmacist",
+  "id": "fee:us-ma:pharm-license",
+  "name": "Original license",
+  "per": "once",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-801-4"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:pharmacist",
+  "id": "fee:us-ma:pharm-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-801-4"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:psychologist",
+  "id": "fee:us-ma:psy-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-psy-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 282,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:psychologist",
+  "id": "fee:us-ma:psy-exam",
+  "name": "Examination and processing",
+  "per": "once",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-psy-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 270,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:psychologist",
+  "id": "fee:us-ma:psy-license",
+  "name": "License fee",
+  "per": "once",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-psy-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 270,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ma:psychologist",
+  "id": "fee:us-ma:psy-renewal",
+  "name": "Biennial renewal (June 30, even years)",
+  "per": "period",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-psy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

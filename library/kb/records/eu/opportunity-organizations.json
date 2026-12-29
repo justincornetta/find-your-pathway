@@ -1,0 +1,40 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:eu:parea",
+  "kind": "advocacy",
+  "name": "Psychedelic Access and Research European Alliance (PAREA)",
+  "offers": [
+   "projecttype:world:policy-research-brief"
+  ],
+  "place": "place:eu",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:policy-advocate",
+   "role:world:policy-analyst",
+   "role:world:lobbyist",
+   "role:world:international-drug-policy-specialist"
+  ],
+  "role": "Works to bring psychedelic-assisted care into European health systems, accessible and reimbursed, through European Union advocacy.",
+  "serves": [
+   "place:eu"
+  ],
+  "sources": [
+   {
+    "source": "source:eu:parea-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://parea.eu/"
+ },
+ {
+  "id": "source:eu:parea-home",
+  "kind": "agency_page",
+  "name": "PAREA: home page",
+  "place": "place:eu",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://parea.eu/"
+ }
+]

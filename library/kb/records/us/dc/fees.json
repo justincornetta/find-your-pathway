@@ -1,0 +1,383 @@
+[
+ {
+  "amount": 230,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:aprn",
+  "id": "fee:us-dc:aprn-application",
+  "name": "Application and first APRN license",
+  "notes": "$85 application plus $145 license with one authority.",
+  "per": "once",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 263,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:aprn",
+  "id": "fee:us-dc:aprn-renewal",
+  "name": "Renewal every two years",
+  "per": "period",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 405.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-dc:bar-admission",
+  "id": "fee:us-dc:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $405 (plus character and fitness fee).",
+  "per": "attempt",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 230,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:cac-ii",
+  "id": "fee:us-dc:cac-application",
+  "name": "Application and certification",
+  "notes": "$85 application plus $145 certification.",
+  "per": "once",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 145,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:cac-ii",
+  "id": "fee:us-dc:cac-renewal",
+  "name": "Renewal every two years",
+  "per": "period",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-dc:cps",
+  "id": "fee:us-dc:cps-training",
+  "name": "Training and certification",
+  "notes": "Training costs are covered by DBH.",
+  "per": "once",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-copeland"
+   },
+   {
+    "source": "source:us-dc:dc-dbh-peer"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 230,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:licsw",
+  "id": "fee:us-dc:licsw-application",
+  "name": "Application and license",
+  "notes": "$85 application plus $145 license.",
+  "per": "once",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 185,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:licsw",
+  "id": "fee:us-dc:licsw-renewal",
+  "name": "Renewal every two years",
+  "per": "period",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 262,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:lmft",
+  "id": "fee:us-dc:lmft-application",
+  "name": "Application and license",
+  "notes": "$85 application plus $177 license.",
+  "per": "once",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 177,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:lmft",
+  "id": "fee:us-dc:lmft-renewal",
+  "name": "Renewal every two years",
+  "per": "period",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 230,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:lpc",
+  "id": "fee:us-dc:lpc-application",
+  "name": "Application and license",
+  "notes": "$85 application plus $145 license.",
+  "per": "once",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-lpc-checklist"
+   },
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 145,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:lpc",
+  "id": "fee:us-dc:lpc-renewal",
+  "name": "Renewal every two years",
+  "notes": "$85 late fee.",
+  "per": "period",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 288,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:physician",
+  "id": "fee:us-dc:md-application",
+  "name": "Application and license by examination",
+  "notes": "$85 application plus $203 license; $305 plus $500 by endorsement.",
+  "per": "once",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:physician",
+  "id": "fee:us-dc:md-renewal",
+  "name": "Renewal every two years",
+  "per": "period",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 230,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:pa",
+  "id": "fee:us-dc:pa-application",
+  "name": "Application and license",
+  "notes": "$85 application plus $145 license.",
+  "per": "once",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 145,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:pa",
+  "id": "fee:us-dc:pa-renewal",
+  "name": "Renewal every two years",
+  "per": "period",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 280,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:pharmacist",
+  "id": "fee:us-dc:pharm-application",
+  "name": "Application and license",
+  "notes": "$85 application plus $195 license.",
+  "per": "once",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-pharm-fee"
+   },
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 310,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:pharmacist",
+  "id": "fee:us-dc:pharm-renewal",
+  "name": "Renewal every two years",
+  "per": "period",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 321,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:psychologist",
+  "id": "fee:us-dc:psy-application",
+  "name": "Application and license",
+  "notes": "$85 application plus $236 license; DC Health's 2015 application form listed $322.",
+  "per": "once",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 203,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-dc:psychologist",
+  "id": "fee:us-dc:psy-renewal",
+  "name": "Renewal every two years",
+  "per": "period",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

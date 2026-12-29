@@ -1,0 +1,35 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "6 CMC §§ 2114 (Schedule I), 2142 (possession) and 2148 (conditional discharge)",
+  "id": "rule:us-mp:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-mp",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mp:mp-6cmc-2114"
+   },
+   {
+    "source": "source:us-mp:mp-6cmc-2142"
+   },
+   {
+    "source": "source:us-mp:mp-6cmc-2148"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are in Schedule I of the CNMI Commonwealth Code, and possession of any controlled substance other than marijuana is punishable by up to five years in prison and a $2,000 fine; first-offense possession can end in conditional discharge. Adult-use cannabis is legal, but there is no psychedelic carve-out. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

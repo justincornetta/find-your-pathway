@@ -1,0 +1,55 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "63 O.S. 2-204(C)(17)-(18); 2-402; 2-401",
+  "id": "rule:us-ok:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-ok",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ok:ok-psilocybin-summary"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I in Oklahoma. Possession is a misdemeanor for the first three violations within ten years and a felony on the fourth; distribution or possession with intent is a felony carrying up to seven years, and growing counts as manufacturing, punishable by seven years to life. There is no psilocybin program or decriminalization; a 2026 law funds ibogaine clinical trials. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Okla. House Bill 3834 (2026)",
+  "id": "rule:us-ok:breakthrough-therapy-act",
+  "kind": "statute",
+  "name": "Oklahoma Breakthrough Therapy Act: ibogaine clinical trials (House Bill 3834, 2026)",
+  "place": "place:us-ok",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-ok:ok-hb3834"
+   },
+   {
+    "source": "source:us-ok:ok-hb3834-news"
+   },
+   {
+    "source": "source:us-ok:ok-psilocybin-summary"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "ibogaine"
+  ],
+  "summary": "Signed in May 2026 and effective November 1, 2026, the act lets the State Department of Health contract with drug developers for multistate clinical trials toward FDA approval of ibogaine-based therapies, with Oklahoma residents prioritized for access and a state share of future profits. It does not change psilocybin's Schedule I status.",
+  "type": "rule"
+ }
+]

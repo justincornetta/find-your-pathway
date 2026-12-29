@@ -1,0 +1,123 @@
+[
+ {
+  "id": "source:ca-sk:sk-bill-30",
+  "kind": "statute",
+  "name": "Saskatchewan Legislative Assembly: explanatory notes to Bill 55, The Medical Profession Amendment Act (includes physician assistants)",
+  "place": "place:ca-sk",
+  "publisher": "Legislative Assembly of Saskatchewan",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://docs.legassembly.sk.ca/legdocs/Explanatory%20Notes/30L2S/Bill30-55EN.pdf"
+ },
+ {
+  "id": "source:ca-sk:sk-cpss-bylaws",
+  "kind": "regulation",
+  "name": "College of Physicians and Surgeons of Saskatchewan: Regulatory Bylaws (licence categories)",
+  "place": "place:ca-sk",
+  "publisher": "College of Physicians and Surgeons of Saskatchewan",
+  "retrieved": "2026-12-09",
+  "tier": "official_copy",
+  "type": "source",
+  "url": "https://medicine.usask.ca/documents/pgme/policy/RegulatoryBylaws.pdf"
+ },
+ {
+  "id": "source:ca-sk:sk-gov-np",
+  "kind": "agency_page",
+  "name": "Government of Saskatchewan: nurse practitioners (licensed and regulated by CRNS)",
+  "place": "place:ca-sk",
+  "publisher": "Government of Saskatchewan",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.saskatchewan.ca/government/health-care-administration-and-provider-resources/resources-for-health-care-businesses-and-career-development/establishing-and-operating-a-practice/nurse-practitioners"
+ },
+ {
+  "id": "source:ca-sk:sk-psychologists-act",
+  "kind": "statute",
+  "name": "The Psychologists Act, 1997 (Saskatchewan)",
+  "place": "place:ca-sk",
+  "publisher": "Government of Saskatchewan",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://publications.saskatchewan.ca/api/v1/products/781/formats/1200/download"
+ },
+ {
+  "id": "source:ca-sk:sk-sasw-fee-bylaws",
+  "kind": "fee_schedule",
+  "name": "SASW 2022 Fee Bylaws ($400 initial registration and licensure, full-time practising, before July 1)",
+  "place": "place:ca-sk",
+  "publisher": "Saskatchewan Association of Social Workers",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.sasw.ca/document/7065/SASW-2022-Fee-Bylaws.pdf"
+ },
+ {
+  "id": "source:ca-sk:sk-sasw-registered",
+  "kind": "agency_page",
+  "name": "SASW: become a registered member (social work certificate or degree from an approved program)",
+  "place": "place:ca-sk",
+  "publisher": "Saskatchewan Association of Social Workers",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.sasw.ca/site/member/registered"
+ },
+ {
+  "id": "source:ca-sk:sk-scpp-fees",
+  "kind": "fee_schedule",
+  "name": "SCPP fee schedule (practising pharmacist membership $1,567, effective January 1, 2024)",
+  "place": "place:ca-sk",
+  "publisher": "Saskatchewan College of Pharmacy Professionals",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.saskpharm.ca/document/3468/2017_2018_Fees.pdf"
+ },
+ {
+  "id": "source:ca-sk:sk-scpp-out-of-province",
+  "kind": "form",
+  "name": "SCPP: registration requirements for out-of-province pharmacist candidates (pre-registration application, jurisprudence exam)",
+  "place": "place:ca-sk",
+  "publisher": "Saskatchewan College of Pharmacy Professionals",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://saskpharm.ca/document/3477/Out_of_Prov_Ph_Reg_Reqts.pdf"
+ },
+ {
+  "id": "source:ca-sk:sk-skcp-provisional",
+  "kind": "form",
+  "name": "Saskatchewan College of Psychologists: application form for provisional registration",
+  "place": "place:ca-sk",
+  "publisher": "Saskatchewan College of Psychologists",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://form.jotform.com/222367722648058"
+ },
+ {
+  "id": "source:ca-sk:usask-dyck-2023",
+  "kind": "agency_page",
+  "name": "USask News: USask researchers explore untold history of psychedelics (Erika Dyck, Canada Research Chair in the History of Health and Social Justice)",
+  "place": "place:ca-sk",
+  "publisher": "University of Saskatchewan",
+  "retrieved": "2026-12-09",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://news.usask.ca/articles/research/2023/usask-researchers-explore-untold-history-of-psychedelics.php"
+ },
+ {
+  "id": "source:ca-sk:usask-dyck-2026",
+  "kind": "agency_page",
+  "name": "Education News Canada: USask researcher maps cultural landscape of psychedelics (new federally funded festival harm reduction project), August 5, 2026",
+  "place": "place:ca-sk",
+  "publisher": "Education News Canada",
+  "retrieved": "2026-12-09",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.educationnewscanada.com/article/organization/24139/1212357/USask-researcher-maps-cultural-landscape-of-psychedelics-.htm"
+ }
+]

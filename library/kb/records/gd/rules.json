@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Drug Abuse (Prevention and Control) Act, Cap. 84A",
+  "id": "rule:gd:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:gd",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:gd:cap-84a"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "mescaline",
+   "lsd",
+   "mdma"
+  ],
+  "summary": "Illegal. Psilocybine, psilocine, DMT, LSD, mescaline and MDMA are listed psychotropic substances, and possession is an offence. There is no psychedelic exemption.",
+  "type": "rule"
+ }
+]

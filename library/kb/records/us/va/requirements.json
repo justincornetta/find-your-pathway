@@ -1,0 +1,252 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-va:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised post-master's experience over two to four years, 1,380 of them face-to-face with clients",
+  "place": "place:us-va",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-va:va-lcsw-exp"
+   },
+   {
+    "source": "source:us-va:va-sw-fees"
+   }
+  ],
+  "summary": "At least 100 hours of supervision, no more than half in groups; supervision is registered with the board ($50).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-va:lmft-residency",
+  "kind": "supervised_hours",
+  "name": "Residency of at least 21 months with 2,000 hours of face-to-face client contact, 1,000 with couples or families",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-lmft-residency"
+   }
+  ],
+  "summary": "200 hours of in-person supervision, at least 100 by a licensed MFT and no more than 100 in groups.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-va:lpc-exam",
+  "kind": "exam",
+  "name": "Pass the NCMHCE or the NCE",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-lpc-exam"
+   }
+  ],
+  "summary": "Either is accepted since July 1, 2024; TRICARE reimbursement requires the NCMHCE.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-va:lpc-residency",
+  "kind": "supervised_hours",
+  "name": "Residency of at least 21 months with 2,000 hours of face-to-face client contact and 200 hours of in-person supervision",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-lpc-rules"
+   }
+  ],
+  "summary": "No more than half the supervision in groups; at least 1,000 client hours and 100 supervision hours within the two years before applying.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-va:lsatp-degree",
+  "kind": "degree",
+  "name": "Graduate degree meeting the board's substance abuse treatment coursework",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-lsatp-residency"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "note": "The usual length of a master's beyond a bachelor's, full-time.",
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-va:lsatp-exam",
+  "kind": "exam",
+  "name": "Pass the board's licensure exam",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-lsatp-residency"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-va:lsatp-residency",
+  "kind": "supervised_hours",
+  "name": "Residency of at least 21 months with 2,000 hours of face-to-face client contact and 200 hours of in-person supervision",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-lsatp-residency"
+   }
+  ],
+  "summary": "One to four hours of supervision per 40 hours of work, no more than half in groups.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-va:md-training",
+  "kind": "position",
+  "name": "12 months of postgraduate training in one accredited program",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-md-training"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-va:np-autonomous",
+  "kind": "supervised_hours",
+  "name": "Three years of full-time clinical experience (1,800 hours a year) under a practice agreement, then attest for autonomous practice",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-np-auto"
+   },
+   {
+    "source": "source:us-va:va-np-2957"
+   },
+   {
+    "source": "source:us-va:va-np-fees"
+   }
+  ],
+  "summary": "Reduced from five years by Chapter 404 of the 2024 Acts; the attestation fee is $100.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-va:pa-agreement",
+  "kind": "application",
+  "name": "Enter a practice agreement with a patient care team physician",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-pa-2951"
+   }
+  ],
+  "summary": "Covering chart review, collaboration and prescriptive authority.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-va:pharm-exp",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of practical experience",
+  "place": "place:us-va",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
+  "sources": [
+   {
+    "source": "source:us-va:va-pharm-exp"
+   },
+   {
+    "source": "source:us-va:va-pharm-faq"
+   }
+  ],
+  "summary": "An ACPE-accredited school's experiential program can satisfy it; all hours must be in the United States.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-va:psy-residency",
+  "kind": "supervised_hours",
+  "name": "1,500-hour residency over 12 months to three years, after the internship",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-psy-residency"
+   },
+   {
+    "source": "source:us-va:va-psy-fees"
+   }
+  ],
+  "summary": "Two hours of individual supervision per 40 hours; internship hours do not count. Residency registration is $50.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-va:rprs-cprs",
+  "kind": "holds_credential",
+  "name": "Earn the CPRS: 500 hours of peer support experience, 25 supervised, and the IC&RC Peer Recovery exam",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-vcb-cprs-app"
+   },
+   {
+    "source": "source:us-va:va-rprs-page"
+   }
+  ],
+  "summary": "From the Virginia Certification Board; a national NAADAC credential or a DBHDS-accepted out-of-state or VA certification also qualifies.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-va:rprs-training",
+  "kind": "training_program",
+  "name": "Complete the DBHDS 72-hour Peer Recovery Specialist Training",
+  "place": "place:us-va",
+  "quantity": {
+   "unit": "hours",
+   "value": 72
+  },
+  "sources": [
+   {
+    "source": "source:us-va:va-dbhds-peer"
+   },
+   {
+    "source": "source:us-va:va-rprs-page"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

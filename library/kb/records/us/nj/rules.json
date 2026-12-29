@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "N.J.S. 2C:35-10(a)(5)",
+  "id": "rule:us-nj:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-nj",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nj:nj-pl2021-c9"
+   },
+   {
+    "source": "source:us-nj:nj-njbiz-psilocybin"
+   },
+   {
+    "source": "source:us-nj:nj-pl2025-c296"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Reduced penalty. Psilocybin remains a controlled dangerous substance in New Jersey, but since a 2021 law possessing one ounce or less is a disorderly persons offense rather than a third-degree crime; larger amounts and distribution are still crimes. A 2026 law funds a three-hospital psilocybin research pilot but does not legalize use outside it. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "N.J. P.L.2025, c.296",
+  "id": "rule:us-nj:psilocybin-pilot",
+  "kind": "statute",
+  "name": "Psilocybin Behavioral Health Access and Therapy Pilot Program (P.L.2025, c.296)",
+  "place": "place:us-nj",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-nj:nj-pl2025-c296"
+   },
+   {
+    "source": "source:us-nj:nj-pilot-jdsupra"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Signed January 20, 2026, the law has the Department of Health fund psilocybin research at three hospitals, one each in the northern, central and southern regions, with $2 million each from a $6 million appropriation, to judge whether statewide medical psilocybin care is feasible. Research must comply with FDA and DEA rules, and the law expires after the year-two reports. It does not create facilitator licenses or legalize psilocybin outside the pilot.",
+  "type": "rule"
+ }
+]

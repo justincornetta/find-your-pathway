@@ -1,0 +1,39 @@
+[
+ {
+  "id": "place:eu",
+  "level": "supranational",
+  "members": [
+   "place:at",
+   "place:be",
+   "place:bg",
+   "place:hr",
+   "place:cy",
+   "place:cz",
+   "place:dk",
+   "place:ee",
+   "place:fi",
+   "place:fr",
+   "place:de",
+   "place:gr",
+   "place:hu",
+   "place:ie",
+   "place:it",
+   "place:lv",
+   "place:lt",
+   "place:lu",
+   "place:mt",
+   "place:nl",
+   "place:pl",
+   "place:pt",
+   "place:ro",
+   "place:sk",
+   "place:si",
+   "place:es",
+   "place:se"
+  ],
+  "name": "European Union",
+  "notes": "Sets EU-wide rules; each member country adds its own drug law and licences.",
+  "parent": "place:world",
+  "type": "place"
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:bs:courts-admission",
+  "kind": "board",
+  "name": "Admission as attorney-at-law in The Bahamas (the courts and bar of The Bahamas)",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:bs:hpc",
+  "kind": "regulator",
+  "name": "Health Professions Council (HPC)",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:hpc-home"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://hpcbahamas.com"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:bs:medical-council",
+  "kind": "regulator",
+  "name": "Bahamas Medical Council",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:mohw-medical"
+   }
+  ],
+  "type": "issuer",
+  "url": "http://bahamasmedicalcouncil.net"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:bs:nursing-council",
+  "kind": "board",
+  "name": "General Nursing Council of The Bahamas",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:world:cxc-renr-guide"
+   }
+  ],
+  "type": "issuer"
+ }
+]

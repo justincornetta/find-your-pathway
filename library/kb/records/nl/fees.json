@@ -1,0 +1,330 @@
+[
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:nl:gz-psycholoog",
+  "id": "fee:nl:gz-big",
+  "name": "BIG registration",
+  "notes": "Set by law; rises to 124.46 euros from January 1, 2027. Registration lasts five years and re-registration costs the same.",
+  "per": "once",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   },
+   {
+    "source": "source:nl:big-tariff-2027"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:nl:gz-psycholoog",
+  "id": "fee:nl:gz-rereg",
+  "name": "BIG re-registration (every five years)",
+  "notes": "Set by law; rises to 124.46 euros from January 1, 2027. Registration lasts five years and re-registration costs the same.",
+  "per": "period",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   },
+   {
+    "source": "source:nl:big-tariff-2027"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:nl:psychiatrist",
+  "id": "fee:nl:md-big",
+  "name": "BIG registration as physician",
+  "notes": "Set by law; rises to 124.46 euros from January 1, 2027. Registration lasts five years and re-registration costs the same.",
+  "per": "once",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   },
+   {
+    "source": "source:nl:big-tariff-2027"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:nl:pa",
+  "id": "fee:nl:pa-big",
+  "name": "BIG registration",
+  "notes": "Set by law; rises to 124.46 euros from January 1, 2027. Registration lasts five years and re-registration costs the same.",
+  "per": "once",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   },
+   {
+    "source": "source:nl:big-tariff-2027"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 86,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:nl:peer-expert",
+  "id": "fee:nl:peer-annual",
+  "name": "Annual registration",
+  "notes": "89 euros from 2027.",
+  "per": "year",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:registerplein-peer"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 32.5,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:nl:peer-expert",
+  "id": "fee:nl:peer-enrol",
+  "name": "Registerplein enrolment",
+  "notes": "35 euros from 2027.",
+  "per": "once",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:registerplein-peer"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:nl:pharmacist",
+  "id": "fee:nl:pharm-big",
+  "name": "BIG registration",
+  "notes": "Set by law; rises to 124.46 euros from January 1, 2027. Registration lasts five years and re-registration costs the same.",
+  "per": "once",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   },
+   {
+    "source": "source:nl:big-tariff-2027"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 98,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:nl:psychiatrist",
+  "id": "fee:nl:psy-rgs-first",
+  "name": "RGS first specialist registration (2026)",
+  "notes": "81 euros excl. VAT; 102 incl. VAT from 2027.",
+  "per": "once",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:rgs-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 361,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:nl:psychiatrist",
+  "id": "fee:nl:psy-rgs-rereg",
+  "name": "RGS specialist re-registration (2026)",
+  "notes": "Every five years; 374 incl. VAT from 2027.",
+  "per": "period",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:rgs-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 813,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:nl:psychiatrist",
+  "id": "fee:nl:psy-rgs-training",
+  "name": "RGS training registration for specialist trainees (2026)",
+  "notes": "672 euros excl. VAT; 845 incl. VAT from 2027.",
+  "per": "once",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:rgs-fees"
+   }
+  ],
+  "stage": "training",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:nl:psychotherapeut",
+  "id": "fee:nl:pt-big",
+  "name": "BIG registration",
+  "notes": "Set by law; rises to 124.46 euros from January 1, 2027. Registration lasts five years and re-registration costs the same.",
+  "per": "once",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   },
+   {
+    "source": "source:nl:big-tariff-2027"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:nl:psychotherapeut",
+  "id": "fee:nl:pt-rereg",
+  "name": "BIG re-registration (every five years)",
+  "notes": "Set by law; rises to 124.46 euros from January 1, 2027. Registration lasts five years and re-registration costs the same.",
+  "per": "period",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   },
+   {
+    "source": "source:nl:big-tariff-2027"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 109,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:nl:social-worker",
+  "id": "fee:nl:sw-annual",
+  "name": "Social work register annual fee (2026)",
+  "notes": "The general social workers register costs 86 euros.",
+  "per": "year",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:registerplein-2026"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 32.5,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:nl:social-worker",
+  "id": "fee:nl:sw-enrol",
+  "name": "Registerplein enrolment",
+  "notes": "35 euros from 2027.",
+  "per": "once",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:registerplein-2026"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:nl:vs-ggz",
+  "id": "fee:nl:vs-big",
+  "name": "BIG registration as nurse",
+  "notes": "Set by law; rises to 124.46 euros from January 1, 2027. Registration lasts five years and re-registration costs the same.",
+  "per": "once",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   },
+   {
+    "source": "source:nl:big-tariff-2027"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 242,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:nl:vs-ggz",
+  "id": "fee:nl:vs-rsv",
+  "name": "RSV specialist registration",
+  "notes": "200 euros excl. VAT.",
+  "per": "once",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:ggzvs-registration"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

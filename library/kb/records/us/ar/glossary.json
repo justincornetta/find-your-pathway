@@ -1,0 +1,197 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses Arkansas nurses and APRNs and grants prescriptive authority.",
+  "id": "term:us-ar:asbn",
+  "name": "ASBN",
+  "place": "place:us-ar",
+  "refs": [
+   "issuer:us-ar:nursing-board"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ar:asbn-aprn"
+   }
+  ],
+  "stands": "Arkansas State Board of Nursing",
+  "type": "term",
+  "url": "https://healthy.arkansas.gov/programs-services/topics/arsbn-adv.-practice"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Arkansas's codified agency rules, cited as \"17 CAR\" for professions.",
+  "id": "term:us-ar:car",
+  "name": "CAR",
+  "place": "place:us-ar",
+  "refs": [
+   "credential:us-ar:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "stands": "Code of Arkansas Rules",
+  "type": "term",
+  "url": "https://healthy.arkansas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Arkansas's entry-level peer certification.",
+  "id": "term:us-ar:cprs",
+  "name": "CPRS",
+  "place": "place:us-ar",
+  "refs": [
+   "credential:us-ar:cprs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ar:dhs-peer-certified"
+   }
+  ],
+  "stands": "Core Peer Recovery Specialist",
+  "type": "term",
+  "url": "https://humanservices.arkansas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Runs Arkansas's peer recovery training and certification program.",
+  "id": "term:us-ar:dhs",
+  "name": "DHS",
+  "place": "place:us-ar",
+  "refs": [
+   "issuer:us-ar:dhs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ar:dhs-peer-certified"
+   }
+  ],
+  "stands": "Arkansas Department of Human Services",
+  "type": "term",
+  "url": "https://humanservices.arkansas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Arkansas's bachelor's-level addiction counselor license.",
+  "id": "term:us-ar:laadac",
+  "name": "LAADAC",
+  "place": "place:us-ar",
+  "refs": [
+   "credential:us-ar:ladac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ar:aca-17-27-408"
+   }
+  ],
+  "stands": "Licensed Associate Alcoholism and Drug Abuse Counselor",
+  "type": "term",
+  "url": "https://healthy.arkansas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Arkansas's associate counselor license.",
+  "id": "term:us-ar:lac",
+  "name": "LAC",
+  "place": "place:us-ar",
+  "refs": [
+   "credential:us-ar:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "stands": "Licensed Associate Counselor",
+  "type": "term",
+  "url": "https://healthy.arkansas.gov/boards-commissions/boards/examiners-in-counseling-arkansas-state-board/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Arkansas's master's-level addiction counselor license.",
+  "id": "term:us-ar:ladac",
+  "name": "LADAC",
+  "place": "place:us-ar",
+  "refs": [
+   "credential:us-ar:ladac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ar:aca-17-27-408"
+   }
+  ],
+  "stands": "Licensed Alcoholism and Drug Abuse Counselor",
+  "type": "term",
+  "url": "https://healthy.arkansas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Arkansas's associate MFT license.",
+  "id": "term:us-ar:lamft",
+  "name": "LAMFT",
+  "place": "place:us-ar",
+  "refs": [
+   "credential:us-ar:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "stands": "Licensed Associate Marriage and Family Therapist",
+  "type": "term",
+  "url": "https://healthy.arkansas.gov/boards-commissions/boards/examiners-in-counseling-arkansas-state-board/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Nonprofit that publishes model laws and state-law summaries on drug policy.",
+  "id": "term:us-ar:lappa",
+  "name": "LAPPA",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:lappa-psilocybin"
+   }
+  ],
+  "stands": "Legislative Analysis and Public Policy Association",
+  "type": "term",
+  "url": "https://legislativeanalysis.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses Arkansas's addiction counselors.",
+  "id": "term:us-ar:sbeadac",
+  "name": "SBEADAC",
+  "place": "place:us-ar",
+  "refs": [
+   "issuer:us-ar:sbeadac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ar:sbeadac-faq"
+   }
+  ],
+  "stands": "State Board of Examiners of Alcoholism and Drug Abuse Counselors",
+  "type": "term",
+  "url": "https://healthy.arkansas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Arkansas's academic health center, in Little Rock.",
+  "id": "term:us-ar:uams",
+  "name": "UAMS",
+  "place": "place:us-ar",
+  "refs": [
+   "organization:us-ar:uams-fantegrossi-lab"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ar:uams-fantegrossi"
+   }
+  ],
+  "stands": "University of Arkansas for Medical Sciences",
+  "type": "term",
+  "url": "https://www.uams.edu"
+ }
+]

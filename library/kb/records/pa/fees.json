@@ -1,0 +1,83 @@
+[
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "USD",
+  "for": "credential:pa:farmaceutico",
+  "id": "fee:pa:far-collect",
+  "name": "Stamp and processing fee to collect the idoneidad",
+  "per": "once",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:conalfarm-faq"
+   },
+   {
+    "source": "source:pa:cts-requisitos"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "USD",
+  "for": "credential:pa:farmaceutico",
+  "id": "fee:pa:far-filing",
+  "name": "Colegio filing fee, including lawyer's costs",
+  "notes": "Plus B/. 11 in fiscal stamps.",
+  "per": "once",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:conalfarm-faq"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "USD",
+  "for": "credential:pa:medico",
+  "id": "fee:pa:md-collect",
+  "name": "Fiscal stamp and processing fee to collect the idoneidad and licence",
+  "notes": "B/. 50 in stamps plus B/. 10 processing.",
+  "per": "once",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:cts-requisitos"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "USD",
+  "for": "credential:pa:psicologo",
+  "id": "fee:pa:psi-licenciatura",
+  "name": "Idoneidad, licenciatura level",
+  "notes": "Paid in balboas (equal to U.S. dollars) plus a B/. 50 fiscal stamp; B/. 125 at master's and B/. 150 at doctoral level.",
+  "per": "once",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:ctp-idoneidad"
+   },
+   {
+    "source": "source:pa:panamadigital-psi"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

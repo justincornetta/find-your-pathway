@@ -1,0 +1,35 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Iowa Code 124.204(4); Iowa Code 124.401(5)",
+  "id": "rule:us-ia:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-ia",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ia:ia-psilocybin-summary"
+   },
+   {
+    "source": "source:us-ia:ia-hf383-veto"
+   },
+   {
+    "source": "source:us-ia:ia-hf978"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I hallucinogens under Iowa Code 124.204(4), and a first possession offense is a serious misdemeanor under 124.401(5); growing mushrooms can be charged as manufacture, a class C felony. The governor vetoed a 2025 trigger bill (House File 383) that would have rescheduled FDA-approved crystalline polymorph psilocybin, and House File 978, which would create a state psilocybin therapy program, passed the House in 2025 and cleared Senate committees in 2026 without a final vote. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

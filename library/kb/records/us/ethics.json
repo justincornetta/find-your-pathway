@@ -1,0 +1,146 @@
+[
+ {
+  "abbrev": "HEC-C",
+  "checked": "2026-12-04",
+  "id": "credential:us:hec-c",
+  "issuer": "organization:us:asbh",
+  "kind": "certification",
+  "name": "Healthcare Ethics Consultant-Certified (HEC-C)",
+  "place": "place:us",
+  "scope": "National certification for clinical healthcare ethics consultants.",
+  "sources": [
+   {
+    "source": "source:us:hec-c-application"
+   }
+  ],
+  "type": "credential",
+  "url": "https://heccertification.org"
+ },
+ {
+  "amount": 575,
+  "audience": "member",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:hec-c",
+  "id": "fee:us:hec-c-member",
+  "name": "HEC-C application, ASBH member",
+  "notes": "2027 cycle; deadline March 10 (late fee $125 to March 25); exam window May 1-31, 2027.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:hec-c-application"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 775,
+  "audience": "nonmember",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:hec-c",
+  "id": "fee:us:hec-c-nonmember",
+  "name": "HEC-C application, nonmember",
+  "notes": "2027 cycle; deadline March 10 (late fee $125 to March 25); exam window May 1-31, 2027.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:hec-c-application"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:asbh",
+  "kind": "certifying_body",
+  "name": "American Society for Bioethics and Humanities (ASBH) / HCEC Certification Commission",
+  "place": "place:us",
+  "role": "Awards the Healthcare Ethics Consultant-Certified (HEC-C) credential.",
+  "sources": [
+   {
+    "source": "source:us:hec-c-application"
+   }
+  ],
+  "type": "organization",
+  "url": "https://asbh.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:hec-c-exam",
+  "kind": "exam",
+  "name": "Pass the HEC-C exam",
+  "place": "place:us",
+  "refs": [
+   "credential:us:hec-c"
+  ],
+  "sources": [
+   {
+    "source": "source:us:hec-c-application"
+   }
+  ],
+  "summary": "Taken in a yearly testing window after the application is approved.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us:hec-c",
+  "fees": [
+   "fee:us:hec-c-member",
+   "fee:us:hec-c-nonmember"
+  ],
+  "id": "route:us:clinical-ethics",
+  "kind": "typical",
+  "name": "Certified clinical ethics consultant in the US",
+  "place": "place:us",
+  "role": "role:world:clinical-ethics-consultant",
+  "sources": [
+   {
+    "source": "source:us:hec-c-application"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:philosophy-graduate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:clinical-ethics-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:hec-c-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:us:asbh-application-2021",
+  "kind": "form",
+  "name": "ASBH: HEC-C program application (May 2021)",
+  "notes": "Older form; source of the 400-hour experience figure. Recheck against the current eligibility page.",
+  "place": "place:us",
+  "publisher": "organization:us:asbh",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://asbh.org/uploads/ASBH21_HEC-C_AppUpdate_May2021_Fillable_final.pdf"
+ },
+ {
+  "id": "source:us:hec-c-application",
+  "kind": "fee_schedule",
+  "name": "HCEC Certification Commission: HEC-C application (2027 cycle)",
+  "place": "place:us",
+  "publisher": "organization:us:asbh",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://heccertification.org/application"
+ }
+]

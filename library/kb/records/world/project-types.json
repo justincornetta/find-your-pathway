@@ -1,0 +1,1045 @@
+[
+ {
+  "checked": "2026-12-17",
+  "deliverable": "A short memo or a contribution to the host's program.",
+  "does": "Research what a plant or fungus project owes the communities it comes from, under the Nagoya Protocol and the source country's rules, with an organization that works with those communities.",
+  "field": "advocacy",
+  "hosts": "Reciprocity programs that fund Indigenous-led projects, ethnobotany societies, law and anthropology faculty.",
+  "hoursPerWeek": {
+   "high": 5,
+   "low": 2
+  },
+  "id": "projecttype:world:benefit-sharing-research",
+  "months": {
+   "high": 4,
+   "low": 2
+  },
+  "name": "Access and benefit-sharing research with source communities",
+  "place": "place:world",
+  "recheckDays": 180,
+  "satisfies": [
+   "requirement:world:access-benefit-sharing"
+  ],
+  "sources": [
+   {
+    "source": "source:world:nagoya-protocol"
+   }
+  ],
+  "supervisor": "Program staff at the host, or an ethnobotany professor",
+  "supplies": [
+   "organization",
+   "project"
+  ],
+  "type": "projecttype"
+ },
+ {
+  "checked": "2026-12-17",
+  "deliverable": "Practicum hours your program accepts, signed by the site supervisor.",
+  "does": "A graduate counseling, social work or nursing practicum, or shadowing, at a site offering ketamine or psychedelic care.",
+  "field": "clinical",
+  "hosts": "Ketamine clinics, trial sites and integration practices that will sign a school's practicum agreement.",
+  "hoursPerWeek": {
+   "high": 20,
+   "low": 8
+  },
+  "id": "projecttype:world:clinical-practicum-site",
+  "months": {
+   "high": 12,
+   "low": 4
+  },
+  "name": "Clinical practicum or shadowing at a psychedelic site",
+  "notes": "Raised in the Dec 17 meeting. Practicum sites are a new kind of organization record IPN can collect.",
+  "place": "place:world",
+  "recheckDays": 180,
+  "satisfies": [
+   "requirement:world:supervised-clinical-practice",
+   "requirement:ca-nb:lct-practicum",
+   "requirement:us-co:practicum",
+   "requirement:us-ct:ladc-practical",
+   "requirement:us-mp:lmhc-practicum",
+   "requirement:us-mp:mft-practicum"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-counselors"
+   }
+  ],
+  "supervisor": "A licensed clinician at the site, approved by your school",
+  "supplies": [
+   "project",
+   "school",
+   "organization"
+  ],
+  "type": "projecttype"
+ },
+ {
+  "checked": "2026-12-17",
+  "deliverable": "Documented grows or lab work, and a reference.",
+  "does": "Learn sterile technique and cultivation through a mycological club, a course or a job at a licensed producer.",
+  "field": "pharmacology",
+  "hosts": "Mycological societies and their local clubs; licensed manufacturers in states with legal programs.",
+  "hoursPerWeek": {
+   "high": 8,
+   "low": 2
+  },
+  "id": "projecttype:world:cultivation-skills",
+  "months": {
+   "high": 12,
+   "low": 3
+  },
+  "name": "Cultivation or mycology practice",
+  "notes": "Growing psilocybin mushrooms is legal only inside licensed programs; clubs teach the legal mycology skills.",
+  "place": "place:world",
+  "recheckDays": 180,
+  "satisfies": [
+   "requirement:world:cultivation-skills",
+   "requirement:world:mycology-skills"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:olcc-worker-permit"
+   },
+   {
+    "source": "source:us-or:ors-475a"
+   }
+  ],
+  "supervisor": "An experienced cultivator or lab lead",
+  "supplies": [
+   "organization",
+   "posted",
+   "school"
+  ],
+  "type": "projecttype"
+ },
+ {
+  "checked": "2026-12-17",
+  "deliverable": "The hours or units your board counts.",
+  "does": "The formal supervised training your profession requires, chosen where psychedelic work happens when you can.",
+  "field": "clinical",
+  "hosts": "Residency and training programs; this library points to the ones near psychedelic work.",
+  "hoursPerWeek": {
+   "high": 40,
+   "low": 20
+  },
+  "id": "projecttype:world:formal-supervised-training",
+  "months": {
+   "high": 48,
+   "low": 6
+  },
+  "name": "Residency, clinical pastoral education or post-degree supervision",
+  "notes": "IPN directs here rather than building placements.",
+  "place": "place:world",
+  "recheckDays": 180,
+  "satisfies": [
+   "requirement:world:psychiatry-residency",
+   "requirement:world:pharmacy-residency",
+   "requirement:world:psychiatric-pharmacy-experience",
+   "requirement:world:cpe",
+   "requirement:world:chaplain-hours",
+   "requirement:world:toxicology-experience",
+   "requirement:world:clinical-ethics-experience",
+   "requirement:world:coaching-experience",
+   "requirement:at:rechtsanwalt-training",
+   "requirement:au:pacfa-hours",
+   "requirement:au:pharmacy-internship",
+   "requirement:ca-ab:psy-hours",
+   "requirement:ca-ab:rcsw-hours",
+   "requirement:ca-bc:rcc-supervision",
+   "requirement:ca-bc:rcsw-hours",
+   "requirement:ca-nb:lct-supervision",
+   "requirement:ca-ns:rct-candidacy",
+   "requirement:ca-on:crpo-hours",
+   "requirement:ca-pe:cct-hours",
+   "requirement:ca-pe:psy-hours",
+   "requirement:ca-qc:ipssm-experience",
+   "requirement:ca:bar-admission-program",
+   "requirement:ca:ccac-experience",
+   "requirement:do:pasantia",
+   "requirement:eu:lawyer-traineeship-admission",
+   "requirement:gb:foundation-programme",
+   "requirement:gb:psychiatry-training",
+   "requirement:gb:qualifying-work-experience",
+   "requirement:hr:ot-internship-exam",
+   "requirement:ht:service-social",
+   "requirement:jm:cpsm-hours",
+   "requirement:jm:internship",
+   "requirement:jm:pharm-internship",
+   "requirement:lt:supervised-practice",
+   "requirement:mt:psych-masters",
+   "requirement:pa:enfermeria-internado",
+   "requirement:pt:junior-year",
+   "requirement:si:ot-internship-exam",
+   "requirement:tt:internship",
+   "requirement:us-ak:cdc-ii-hours",
+   "requirement:us-ak:intern-hours",
+   "requirement:us-ak:lcsw-experience",
+   "requirement:us-ak:lpc-hours",
+   "requirement:us-ak:mft-hours",
+   "requirement:us-ak:postgrad-training",
+   "requirement:us-ak:psy-hours",
+   "requirement:us-al:collaborative-practice",
+   "requirement:us-al:lmft-experience",
+   "requirement:us-al:lmsw-clinical",
+   "requirement:us-al:lpc-hours",
+   "requirement:us-al:pharm-intern-hours",
+   "requirement:us-al:postgrad-training",
+   "requirement:us-ar:ladac-experience",
+   "requirement:us-ar:lcsw-supervision",
+   "requirement:us-ar:lmft-hours",
+   "requirement:us-ar:lpc-hours",
+   "requirement:us-ar:pharm-intern-hours",
+   "requirement:us-ar:postgrad-1-year",
+   "requirement:us-ar:psy-experience",
+   "requirement:us-as:md-training",
+   "requirement:us-as:psy-postdoc",
+   "requirement:us-az:lcsw-hours",
+   "requirement:us-az:lisac-hours",
+   "requirement:us-az:lmft-hours",
+   "requirement:us-az:lpc-hours",
+   "requirement:us-az:pa-supervision",
+   "requirement:us-az:pharm-intern-hours",
+   "requirement:us-az:postgrad-12-months",
+   "requirement:us-az:psy-spe",
+   "requirement:us-ca:lcsw-hours",
+   "requirement:us-ca:lmft-hours",
+   "requirement:us-ca:lpcc-hours",
+   "requirement:us-ca:np-104",
+   "requirement:us-ca:np-ttp",
+   "requirement:us-ca:pa-practice-agreement",
+   "requirement:us-ca:pharm-intern-hours",
+   "requirement:us-ca:postgrad-12-36",
+   "requirement:us-ca:psy-spe",
+   "requirement:us-co:cas-hours",
+   "requirement:us-co:cat-hours",
+   "requirement:us-co:collaborative-agreement",
+   "requirement:us-co:consultation",
+   "requirement:us-co:intern-hours",
+   "requirement:us-co:lac-hours",
+   "requirement:us-co:lcsw-hours",
+   "requirement:us-co:lmft-hours",
+   "requirement:us-co:lpc-hours",
+   "requirement:us-co:postgrad-year",
+   "requirement:us-co:psy-hours",
+   "requirement:us-co:rx-mentorship",
+   "requirement:us-ct:aprn-collab",
+   "requirement:us-ct:ladc-experience",
+   "requirement:us-ct:lcsw-hours",
+   "requirement:us-ct:lmft-hours",
+   "requirement:us-ct:lpc-hours",
+   "requirement:us-ct:pa-supervising",
+   "requirement:us-ct:pharm-intern-hours",
+   "requirement:us-ct:postgrad-2-years",
+   "requirement:us-ct:psy-year",
+   "requirement:us-dc:licsw-hours",
+   "requirement:us-dc:lmft-hours",
+   "requirement:us-dc:lpc-hours",
+   "requirement:us-dc:md-training",
+   "requirement:us-dc:pharm-intern",
+   "requirement:us-dc:psy-ppe",
+   "requirement:us-de:aprn-collab",
+   "requirement:us-de:aprn-practice-hours",
+   "requirement:us-de:internship",
+   "requirement:us-de:lcdp-hours",
+   "requirement:us-de:lcsw-hours",
+   "requirement:us-de:lmft-hours",
+   "requirement:us-de:lpcmh-hours",
+   "requirement:us-de:pa-collab",
+   "requirement:us-de:pharm-hours",
+   "requirement:us-de:psych-assistant",
+   "requirement:us-fl:aprn-protocol",
+   "requirement:us-fl:cap-experience",
+   "requirement:us-fl:lcsw-hours",
+   "requirement:us-fl:lmft-hours",
+   "requirement:us-fl:lmhc-hours",
+   "requirement:us-fl:pa-supervision",
+   "requirement:us-fl:pharm-2080",
+   "requirement:us-fl:psy-experience",
+   "requirement:us-fl:residency-1-year",
+   "requirement:us-ga:cadc-ii-experience",
+   "requirement:us-ga:lcsw-experience",
+   "requirement:us-ga:lmft-experience",
+   "requirement:us-ga:lpc-experience",
+   "requirement:us-ga:nurse-protocol",
+   "requirement:us-ga:pa-job-description",
+   "requirement:us-ga:pgy1",
+   "requirement:us-ga:pharm-intern",
+   "requirement:us-ga:psy-pdswe",
+   "requirement:us-gu:lcsw-hours",
+   "requirement:us-gu:lmhc-hours",
+   "requirement:us-gu:lpc-hours",
+   "requirement:us-gu:md-training",
+   "requirement:us-gu:mft-hours",
+   "requirement:us-gu:pharm-hours",
+   "requirement:us-gu:psy-intern",
+   "requirement:us-hi:csac-experience",
+   "requirement:us-hi:lcsw-hours",
+   "requirement:us-hi:lmft-hours",
+   "requirement:us-hi:lmhc-hours",
+   "requirement:us-hi:pa-supervising",
+   "requirement:us-hi:pgy1",
+   "requirement:us-hi:pharm-1500",
+   "requirement:us-hi:psy-internship",
+   "requirement:us-hi:psy-postdoc",
+   "requirement:us-ia:cadc-experience",
+   "requirement:us-ia:lisw-hours",
+   "requirement:us-ia:lmft-hours",
+   "requirement:us-ia:lmhc-hours",
+   "requirement:us-ia:pa-supervised",
+   "requirement:us-ia:pgy",
+   "requirement:us-ia:psy-experience",
+   "requirement:us-id:lcpc-hours",
+   "requirement:us-id:lcsw-hours",
+   "requirement:us-id:lmft-hours",
+   "requirement:us-id:pa-cpa",
+   "requirement:us-id:pgy1",
+   "requirement:us-id:psy-experience",
+   "requirement:us-id:rxp-hours",
+   "requirement:us-il:aprn-fpa",
+   "requirement:us-il:cadc-work",
+   "requirement:us-il:lcpc-hours",
+   "requirement:us-il:lcsw-hours",
+   "requirement:us-il:lmft-hours",
+   "requirement:us-il:pa-collab",
+   "requirement:us-il:pgy",
+   "requirement:us-il:psy-experience",
+   "requirement:us-il:rxp-rotations",
+   "requirement:us-in:aprn-cpa",
+   "requirement:us-in:hspp-experience",
+   "requirement:us-in:lcac-hours",
+   "requirement:us-in:lcsw-hours",
+   "requirement:us-in:lmft-hours",
+   "requirement:us-in:lmhc-hours",
+   "requirement:us-in:pa-cpa",
+   "requirement:us-in:pgy",
+   "requirement:us-ks:lcac-hours",
+   "requirement:us-ks:lcmft-hours",
+   "requirement:us-ks:lcpc-hours",
+   "requirement:us-ks:lscsw-hours",
+   "requirement:us-ks:pa-request",
+   "requirement:us-ks:pgy",
+   "requirement:us-ks:psy-experience",
+   "requirement:us-ky:aprn-capa",
+   "requirement:us-ky:lcadc-hours",
+   "requirement:us-ky:lcsw-supervision",
+   "requirement:us-ky:lmft-hours",
+   "requirement:us-ky:lpcc-hours",
+   "requirement:us-ky:pa-supervising",
+   "requirement:us-ky:pgy",
+   "requirement:us-ky:psy-experience",
+   "requirement:us-la:aprn-collab",
+   "requirement:us-la:lac-hours",
+   "requirement:us-la:lac-practicum",
+   "requirement:us-la:lcsw-hours",
+   "requirement:us-la:lmft-hours",
+   "requirement:us-la:lpc-hours",
+   "requirement:us-la:pgy",
+   "requirement:us-la:psy-experience",
+   "requirement:us-ma:aprn-supervised",
+   "requirement:us-ma:ladc-hours",
+   "requirement:us-ma:licsw-hours",
+   "requirement:us-ma:lmft-hours",
+   "requirement:us-ma:lmhc-hours",
+   "requirement:us-ma:pgy",
+   "requirement:us-ma:psy-experience",
+   "requirement:us-md:crnp-mentor",
+   "requirement:us-md:lcadc-hours",
+   "requirement:us-md:lcmft-hours",
+   "requirement:us-md:lcpc-hours",
+   "requirement:us-md:lcswc-hours",
+   "requirement:us-md:pgy",
+   "requirement:us-md:psy-experience",
+   "requirement:us-me:aprn-24",
+   "requirement:us-me:ladc-route",
+   "requirement:us-me:lcpc-hours",
+   "requirement:us-me:lcsw-hours",
+   "requirement:us-me:lmft-hours",
+   "requirement:us-me:pgy",
+   "requirement:us-me:psy-experience",
+   "requirement:us-mi:aprn-delegation",
+   "requirement:us-mi:caadc-hours",
+   "requirement:us-mi:lmft-hours",
+   "requirement:us-mi:lpc-hours",
+   "requirement:us-mi:pgy",
+   "requirement:us-mi:psy-experience",
+   "requirement:us-mn:aprn-2080",
+   "requirement:us-mn:ladc-practicum",
+   "requirement:us-mn:licsw-hours",
+   "requirement:us-mn:lmft-hours",
+   "requirement:us-mn:lpcc-hours",
+   "requirement:us-mn:pgy",
+   "requirement:us-mn:psy-postdoc",
+   "requirement:us-mo:aprn-collab",
+   "requirement:us-mo:cradc-experience",
+   "requirement:us-mo:lcsw-hours",
+   "requirement:us-mo:lmft-hours",
+   "requirement:us-mo:lpc-hours",
+   "requirement:us-mo:pgy",
+   "requirement:us-mo:psy-experience",
+   "requirement:us-mp:cac-hours",
+   "requirement:us-mp:lcsw-exp",
+   "requirement:us-mp:lmhc-hours",
+   "requirement:us-mp:md-training",
+   "requirement:us-mp:mft-hours",
+   "requirement:us-mp:psy-hours",
+   "requirement:us-ms:aprn-collab",
+   "requirement:us-ms:cat-experience",
+   "requirement:us-ms:lcsw-supervision",
+   "requirement:us-ms:lmft-hours",
+   "requirement:us-ms:lpc-hours",
+   "requirement:us-ms:pgy",
+   "requirement:us-mt:aprn-rx",
+   "requirement:us-mt:lac-hours",
+   "requirement:us-mt:lcpc-hours",
+   "requirement:us-mt:lcsw-hours",
+   "requirement:us-mt:lmft-hours",
+   "requirement:us-mt:pgy",
+   "requirement:us-mt:psy-supervision",
+   "requirement:us-nc:lcas-hours",
+   "requirement:us-nc:lcmhc-hours",
+   "requirement:us-nc:lcsw-hours",
+   "requirement:us-nc:lmft-hours",
+   "requirement:us-nc:np-cpa",
+   "requirement:us-nc:pgy",
+   "requirement:us-nd:lac-training",
+   "requirement:us-nd:lcsw-hours",
+   "requirement:us-nd:lmft-hours",
+   "requirement:us-nd:lpc-supervision",
+   "requirement:us-nd:lpcc-hours",
+   "requirement:us-nd:psy-hours",
+   "requirement:us-ne:aprn-ttp",
+   "requirement:us-ne:cmft-hours",
+   "requirement:us-ne:cmsw-hours",
+   "requirement:us-ne:ladc-hours",
+   "requirement:us-ne:limhp-hours",
+   "requirement:us-ne:pgy",
+   "requirement:us-ne:psy-postdoc",
+   "requirement:us-nh:crsw-hours",
+   "requirement:us-nh:lcmhc-hours",
+   "requirement:us-nh:licsw-hours",
+   "requirement:us-nh:lmft-hours",
+   "requirement:us-nh:mladc-hours",
+   "requirement:us-nh:pgy",
+   "requirement:us-nh:psy-experience",
+   "requirement:us-nj:apn-protocol",
+   "requirement:us-nj:lcadc-hours",
+   "requirement:us-nj:lcsw-hours",
+   "requirement:us-nj:lmft-hours",
+   "requirement:us-nj:lpc-hours",
+   "requirement:us-nj:pgy",
+   "requirement:us-nj:psy-experience",
+   "requirement:us-nm:intern-hours",
+   "requirement:us-nm:ladac-hours",
+   "requirement:us-nm:lisw-hours",
+   "requirement:us-nm:lmft-hours",
+   "requirement:us-nm:lpcc-hours",
+   "requirement:us-nm:pa-supervision",
+   "requirement:us-nm:psy-supervision",
+   "requirement:us-nm:rxp-supervision",
+   "requirement:us-nm:two-years-postgrad",
+   "requirement:us-nv:aprn-rx",
+   "requirement:us-nv:lcadc-hours",
+   "requirement:us-nv:lcpc-internship",
+   "requirement:us-nv:lcsw-internship",
+   "requirement:us-nv:lmft-internship",
+   "requirement:us-nv:pgy",
+   "requirement:us-nv:psy-training",
+   "requirement:us-ny:casac-hours",
+   "requirement:us-ny:crpa-hours",
+   "requirement:us-ny:lmft-hours",
+   "requirement:us-ny:lmhc-hours",
+   "requirement:us-ny:np-agreement",
+   "requirement:us-ny:pgy",
+   "requirement:us-ny:psy-experience",
+   "requirement:us-oh:aprn-sca",
+   "requirement:us-oh:imft-hours",
+   "requirement:us-oh:licdc-hours",
+   "requirement:us-oh:lisw-hours",
+   "requirement:us-oh:lpcc-hours",
+   "requirement:us-oh:psy-hours",
+   "requirement:us-ok:aprn-rx",
+   "requirement:us-ok:ladc-hours",
+   "requirement:us-ok:lcsw-hours",
+   "requirement:us-ok:lmft-hours",
+   "requirement:us-ok:lpc-hours",
+   "requirement:us-ok:psy-hours",
+   "requirement:us-or:cadc-hours",
+   "requirement:us-or:lcsw-hours",
+   "requirement:us-or:lmft-hours",
+   "requirement:us-or:lpc-hours",
+   "requirement:us-or:psy-residency",
+   "requirement:us-pa:caadc-hours",
+   "requirement:us-pa:lcsw-hours",
+   "requirement:us-pa:lmft-hours",
+   "requirement:us-pa:lpc-hours",
+   "requirement:us-pa:psy-experience",
+   "requirement:us-pr:cadc-exp",
+   "requirement:us-pr:md-intern",
+   "requirement:us-pr:pharm-intern",
+   "requirement:us-pr:sw-alt",
+   "requirement:us-ri:lcdp-hours",
+   "requirement:us-ri:lcmhc-hours",
+   "requirement:us-ri:licsw-hours",
+   "requirement:us-ri:lmft-hours",
+   "requirement:us-ri:psy-supervised",
+   "requirement:us-sc:lac-hours",
+   "requirement:us-sc:lisw-hours",
+   "requirement:us-sc:lmft-hours",
+   "requirement:us-sc:lpc-hours",
+   "requirement:us-sc:psy-supervised",
+   "requirement:us-sd:cnp-transition",
+   "requirement:us-sd:cswpip-experience",
+   "requirement:us-sd:lac-requirements",
+   "requirement:us-sd:lmft-supervision",
+   "requirement:us-sd:lpcmh-hours",
+   "requirement:us-sd:psy-postdoc",
+   "requirement:us-tn:ladac-experience",
+   "requirement:us-tn:lcsw-hours",
+   "requirement:us-tn:lmft-experience",
+   "requirement:us-tn:lpcmhsp-hours",
+   "requirement:us-tn:psy-hsp-experience",
+   "requirement:us-tx:lcdc-hours",
+   "requirement:us-tx:lcsw-hours",
+   "requirement:us-tx:lmft-hours",
+   "requirement:us-tx:lpc-hours",
+   "requirement:us-tx:psy-hours",
+   "requirement:us-ut:aprn-psych-hours",
+   "requirement:us-ut:asudc-hours",
+   "requirement:us-ut:cmhc-hours",
+   "requirement:us-ut:lcsw-hours",
+   "requirement:us-ut:md-residency",
+   "requirement:us-ut:mft-hours",
+   "requirement:us-ut:pa-collab",
+   "requirement:us-ut:pharm-intern",
+   "requirement:us-ut:psy-hours",
+   "requirement:us-va:lcsw-hours",
+   "requirement:us-va:lmft-residency",
+   "requirement:us-va:lpc-residency",
+   "requirement:us-va:lsatp-residency",
+   "requirement:us-va:md-training",
+   "requirement:us-va:np-autonomous",
+   "requirement:us-va:pharm-exp",
+   "requirement:us-va:psy-residency",
+   "requirement:us-vi:cisw-exp",
+   "requirement:us-vi:lpc-hours",
+   "requirement:us-vi:md-residency",
+   "requirement:us-vi:mft-hours",
+   "requirement:us-vi:pharm-intern",
+   "requirement:us-vi:psy-hours",
+   "requirement:us-vi:sac-hours",
+   "requirement:us-vt:aprn-ttp",
+   "requirement:us-vt:ladc-hours",
+   "requirement:us-vt:lcmhc-hours",
+   "requirement:us-vt:licsw-hours",
+   "requirement:us-vt:lmft-hours",
+   "requirement:us-vt:md-training",
+   "requirement:us-vt:pharm-intern",
+   "requirement:us-vt:psy-hours",
+   "requirement:us-wa:licsw-hours",
+   "requirement:us-wa:lmft-hours",
+   "requirement:us-wa:lmhc-hours",
+   "requirement:us-wa:md-training",
+   "requirement:us-wa:pa-supervised",
+   "requirement:us-wa:pharm-intern",
+   "requirement:us-wa:psy-hours",
+   "requirement:us-wa:sudp-hours",
+   "requirement:us-wi:aprn-hours",
+   "requirement:us-wi:lcsw-hours",
+   "requirement:us-wi:lmft-hours",
+   "requirement:us-wi:lpc-hours",
+   "requirement:us-wi:md-training",
+   "requirement:us-wi:pharm-intern",
+   "requirement:us-wi:psy-hours",
+   "requirement:us-wv:adc-experience",
+   "requirement:us-wv:adc-supervision",
+   "requirement:us-wv:aprn-collab",
+   "requirement:us-wv:licsw-hours",
+   "requirement:us-wv:lmft-hours",
+   "requirement:us-wv:lpc-hours",
+   "requirement:us-wv:md-gme",
+   "requirement:us-wv:pharm-intern",
+   "requirement:us-wv:psy-supervision",
+   "requirement:us-wy:lat-hours",
+   "requirement:us-wy:lcsw-hours",
+   "requirement:us-wy:lmft-hours",
+   "requirement:us-wy:lpc-hours",
+   "requirement:us-wy:md-training",
+   "requirement:us-wy:pharm-intern",
+   "requirement:us-wy:psy-hours"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-physicians"
+   },
+   {
+    "source": "source:world:bls-pharmacists"
+   },
+   {
+    "source": "source:us:bps-bcpp-eligibility"
+   }
+  ],
+  "supervisor": "Set by the program or board",
+  "supplies": [
+   "school",
+   "posted",
+   "organization"
+  ],
+  "type": "projecttype"
+ },
+ {
+  "checked": "2026-12-17",
+  "deliverable": "Documented supervised sessions or practicum hours signed by your supervisor.",
+  "does": "Supervised sessions or shadowing in a legal setting: a licensed service center, a state program or a clinical trial.",
+  "field": "facilitation",
+  "hosts": "Approved training programs with practicum, licensed service centers, state programs and trial sites.",
+  "hoursPerWeek": {
+   "high": 12,
+   "low": 4
+  },
+  "id": "projecttype:world:legal-setting-placement",
+  "months": {
+   "high": 6,
+   "low": 2
+  },
+  "name": "Placement where psychedelic care is legal",
+  "notes": "IPN can't place members in sessions itself; it directs them to programs and sites that can, and can broker clinical shadowing.",
+  "place": "place:world",
+  "recheckDays": 180,
+  "satisfies": [
+   "requirement:world:legal-psychedelic-setting",
+   "requirement:world:supervised-facilitation",
+   "requirement:us-or:practicum"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-counselors"
+   },
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "supervisor": "A licensed facilitator, clinician or trial therapist",
+  "supplies": [
+   "school",
+   "organization",
+   "posted",
+   "project"
+  ],
+  "type": "projecttype"
+ },
+ {
+  "checked": "2026-12-17",
+  "deliverable": "An event or campaign you ran, with numbers: who came, what changed, what was raised.",
+  "does": "Start or lead a campus chapter, run an event, recruit volunteers or work on a campaign with an advocacy group.",
+  "field": "advocacy",
+  "hosts": "Student drug policy chapters, drug policy and harm reduction nonprofits, IPN's own chapters and Community team.",
+  "hoursPerWeek": {
+   "high": 6,
+   "low": 2
+  },
+  "id": "projecttype:world:organizing-campaign",
+  "months": {
+   "high": 12,
+   "low": 3
+  },
+  "name": "Organizing a chapter, event or campaign",
+  "place": "place:world",
+  "recheckDays": 180,
+  "satisfies": [
+   "requirement:world:organizing-experience",
+   "requirement:world:nonprofit-leadership",
+   "requirement:world:fundraising-experience",
+   "requirement:world:event-experience"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-human-service-assistants"
+   },
+   {
+    "source": "source:world:bls-service-managers"
+   },
+   {
+    "source": "source:world:bls-fundraisers"
+   }
+  ],
+  "supervisor": "A chapter advisor or staff organizer",
+  "supplies": [
+   "organization",
+   "project",
+   "self"
+  ],
+  "type": "projecttype"
+ },
+ {
+  "checked": "2026-12-17",
+  "deliverable": "An ongoing supervision relationship or community endorsement.",
+  "does": "Keep your own practice and meet regularly with a supervisor or community that knows your work.",
+  "field": "facilitation",
+  "hosts": "Training programs, professional associations and the member's own community.",
+  "hoursPerWeek": {
+   "high": 3,
+   "low": 1
+  },
+  "id": "projecttype:world:own-practice-supervision",
+  "months": {
+   "high": 24,
+   "low": 6
+  },
+  "name": "Personal practice and supervision",
+  "place": "place:world",
+  "recheckDays": 180,
+  "satisfies": [
+   "requirement:world:own-practice-experience",
+   "requirement:world:faith-endorsement"
+  ],
+  "sources": [
+   {
+    "source": "source:world:sdi-portrait"
+   },
+   {
+    "source": "source:world:bcci-requirements"
+   }
+  ],
+  "supervisor": "A senior practitioner or your tradition's leaders",
+  "supplies": [
+   "self",
+   "organization",
+   "school"
+  ],
+  "type": "projecttype"
+ },
+ {
+  "checked": "2026-12-17",
+  "deliverable": "Logged shifts and a reference from the volunteer coordinator.",
+  "does": "Complete a group's volunteer training, then take shifts: on a psychedelic support line, in an event care space or at a drug checking table.",
+  "field": "harm-reduction",
+  "hosts": "Psychedelic support lines, event peer support groups, drug checking and syringe services programs.",
+  "hoursPerWeek": {
+   "high": 6,
+   "low": 2
+  },
+  "id": "projecttype:world:peer-support-volunteer",
+  "months": {
+   "high": 12,
+   "low": 3
+  },
+  "name": "Peer support or harm reduction volunteer shifts",
+  "notes": "Lived experience is the member's own; volunteering is how many connect it to the work.",
+  "place": "place:world",
+  "recheckDays": 180,
+  "satisfies": [
+   "requirement:world:event-volunteer-training",
+   "requirement:world:lived-or-community-experience",
+   "requirement:ca:ccpss-hours",
+   "requirement:ca:psc-hours",
+   "requirement:us-ar:cprs-pit",
+   "requirement:us-ct:cpsrp-hours",
+   "requirement:us-de:cprs-experience",
+   "requirement:us-fl:crps-experience",
+   "requirement:us-ia:prs-experience",
+   "requirement:us-id:cpss-experience",
+   "requirement:us-il:crss-work",
+   "requirement:us-ks:kcps-intraining",
+   "requirement:us-md:cprs-hours",
+   "requirement:us-nj:cprs-hours",
+   "requirement:us-nm:cpsw-hours",
+   "requirement:us-nv:cprss-hours",
+   "requirement:us-ri:cprs-fieldwork",
+   "requirement:us-sd:cpss-experience",
+   "requirement:us-tn:cprs-supervised",
+   "requirement:us-tx:peer-hours",
+   "requirement:us-wa:cpss-hours",
+   "requirement:us-wv:prss-experience",
+   "requirement:us-wy:cps-experience"
+  ],
+  "sources": [
+   {
+    "source": "source:us:samhsa-harm-reduction"
+   }
+  ],
+  "supervisor": "The group's volunteer coordinator",
+  "supplies": [
+   "organization",
+   "self"
+  ],
+  "type": "projecttype"
+ },
+ {
+  "checked": "2026-12-17",
+  "deliverable": "A four to eight page brief with citations to the laws themselves.",
+  "does": "Research how one psychedelic is scheduled and regulated in two places and write it up for a policy or law mentor to review.",
+  "field": "law-policy",
+  "hosts": "Drug policy nonprofits, the Psychedelic Bar Association's committees, law school psychedelic law programs, legislative offices.",
+  "hoursPerWeek": {
+   "high": 6,
+   "low": 3
+  },
+  "id": "projecttype:world:policy-research-brief",
+  "months": {
+   "high": 4,
+   "low": 2
+  },
+  "name": "Policy or legal research brief",
+  "notes": "Briefs can feed IPN's own Find Your Pathway law records, so the member's work is used.",
+  "place": "place:world",
+  "recheckDays": 180,
+  "satisfies": [
+   "requirement:world:drug-control-law",
+   "requirement:world:policy-experience"
+  ],
+  "sources": [
+   {
+    "source": "source:world:un-1971-convention"
+   },
+   {
+    "source": "source:world:bls-political-scientists"
+   }
+  ],
+  "supervisor": "An attorney, policy staffer or law or public health professor",
+  "supplies": [
+   "project",
+   "organization",
+   "posted"
+  ],
+  "type": "projecttype"
+ },
+ {
+  "checked": "2026-12-17",
+  "deliverable": "A published clip with your name on it.",
+  "does": "Pitch, write, design or produce a piece with an editor: an article, episode, graphic set or short video.",
+  "field": "media",
+  "hosts": "Psychedelic news and culture outlets, nonprofit publications, IPN's Media team.",
+  "hoursPerWeek": {
+   "high": 6,
+   "low": 2
+  },
+  "id": "projecttype:world:published-work",
+  "months": {
+   "high": 3,
+   "low": 1
+  },
+  "name": "Published piece or production for a psychedelic outlet",
+  "notes": "IPN's Media team has open volunteer roles, which is an IPN-provided project today.",
+  "place": "place:world",
+  "recheckDays": 180,
+  "satisfies": [
+   "requirement:world:portfolio",
+   "requirement:world:production-experience"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-writers"
+   },
+   {
+    "source": "source:world:bls-producers"
+   }
+  ],
+  "supervisor": "An editor or producer",
+  "supplies": [
+   "project",
+   "organization",
+   "posted"
+  ],
+  "type": "projecttype"
+ },
+ {
+  "checked": "2026-12-17",
+  "deliverable": "A reviewed document the host can use, and a reference letter.",
+  "does": "Under a regulatory, safety or quality professional, draft a regulatory landscape summary, a standard operating procedure or an adverse event case log template.",
+  "field": "pharmacology",
+  "hosts": "Psychedelic drug developers and contract research organizations; licensed psilocybin manufacturers for compliance work.",
+  "hoursPerWeek": {
+   "high": 8,
+   "low": 3
+  },
+  "id": "projecttype:world:regulatory-quality-project",
+  "months": {
+   "high": 6,
+   "low": 2
+  },
+  "name": "Regulatory, safety or quality documentation project",
+  "notes": "The certifications themselves count years of paid work, so most of this comes from jobs in the posted feed.",
+  "place": "place:world",
+  "recheckDays": 180,
+  "satisfies": [
+   "requirement:world:regulatory-experience",
+   "requirement:world:compliance-experience",
+   "requirement:world:gmp-experience",
+   "requirement:world:pharmacovigilance-skills",
+   "requirement:world:industry-experience"
+  ],
+  "sources": [
+   {
+    "source": "source:world:raps-eligibility"
+   },
+   {
+    "source": "source:us:ccb-fees"
+   },
+   {
+    "source": "source:world:asq-cpgp"
+   }
+  ],
+  "supervisor": "A regulatory affairs, drug safety or quality professional",
+  "supplies": [
+   "posted",
+   "project",
+   "organization"
+  ],
+  "type": "projecttype"
+ },
+ {
+  "checked": "2026-12-17",
+  "deliverable": "First-author papers and a research plan for your own grants.",
+  "does": "A funded, mentored research year after a doctorate, building your own line of work in a psychedelic lab.",
+  "field": "research",
+  "hosts": "Postdoctoral programs at psychedelic research centers (NYU, Emory, Mass General and others in this library).",
+  "hoursPerWeek": {
+   "high": 40,
+   "low": 40
+  },
+  "id": "projecttype:world:research-fellowship-placement",
+  "months": {
+   "high": 36,
+   "low": 12
+  },
+  "name": "Funded research fellowship",
+  "notes": "IPN directs members to these; the IPN Labs Fellowship is an earlier, lighter step.",
+  "place": "place:world",
+  "recheckDays": 180,
+  "satisfies": [
+   "requirement:world:research-fellowship",
+   "requirement:us:nih-f31",
+   "requirement:us:nih-f32"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "supervisor": "A faculty mentor",
+  "supplies": [
+   "fellowship",
+   "posted",
+   "organization",
+   "school"
+  ],
+  "type": "projecttype"
+ },
+ {
+  "checked": "2026-12-17",
+  "deliverable": "A clean dataset or study file you kept, plus a letter from the investigator saying what you did and for how many hours.",
+  "does": "Work on a study team under a principal investigator: screening and scheduling participants, entering and checking data, keeping study files and ethics board paperwork current.",
+  "field": "research",
+  "hosts": "Psychedelic research centers and trial sites; U-PEP faculty fellows in nursing, social work and psychology who run studies.",
+  "hoursPerWeek": {
+   "high": 10,
+   "low": 4
+  },
+  "id": "projecttype:world:research-team-project",
+  "months": {
+   "high": 12,
+   "low": 3
+  },
+  "name": "Research team project",
+  "notes": "Certification hours for clinical research coordinators must be paid work, so an unpaid project starts the road and a paid posting finishes it. Visiting-scholar or sponsored-researcher status lets non-students work on a university study.",
+  "place": "place:world",
+  "recheckDays": 180,
+  "satisfies": [
+   "requirement:world:research-assistant-position",
+   "requirement:world:crc-experience",
+   "requirement:world:acrp-experience",
+   "requirement:world:socra-experience",
+   "requirement:world:cra-path",
+   "requirement:world:cdm-experience",
+   "requirement:world:research-leadership",
+   "requirement:world:irb-experience",
+   "requirement:au:treatment-protocol",
+   "requirement:us:schedule-i-protocol"
+  ],
+  "sources": [
+   {
+    "source": "source:world:onet-crc"
+   },
+   {
+    "source": "source:world:acrp-crc"
+   },
+   {
+    "source": "source:world:socra-eligibility"
+   }
+  ],
+  "supervisor": "The study's principal investigator or coordinator",
+  "supplies": [
+   "project",
+   "fellowship",
+   "posted",
+   "organization"
+  ],
+  "type": "projecttype"
+ },
+ {
+  "checked": "2026-12-17",
+  "deliverable": "A delivered session or module, with attendee feedback.",
+  "does": "Build and deliver a talk, workshop or course module, or help a faculty member put psychedelic content into a course.",
+  "field": "education",
+  "hosts": "U-PEP faculty fellows adding psychedelic content to nursing, social work, counseling and medical courses; IPN events.",
+  "hoursPerWeek": {
+   "high": 5,
+   "low": 2
+  },
+  "id": "projecttype:world:teaching-project",
+  "months": {
+   "high": 4,
+   "low": 1
+  },
+  "name": "Teaching or curriculum project",
+  "notes": "U-PEP's faculty are building curriculum now, a natural fit for student help.",
+  "place": "place:world",
+  "recheckDays": 180,
+  "satisfies": [
+   "requirement:world:teaching-experience"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-instructional-coordinators"
+   }
+  ],
+  "supervisor": "A faculty member or program lead",
+  "supplies": [
+   "project",
+   "organization"
+  ],
+  "type": "projecttype"
+ },
+ {
+  "checked": "2026-12-17",
+  "deliverable": "A published translation with credit.",
+  "does": "Translate materials for a psychedelic organization working across languages, reviewed by a fluent speaker.",
+  "field": "media",
+  "hosts": "Organizations publishing in more than one language; IPN for its own resources.",
+  "hoursPerWeek": {
+   "high": 5,
+   "low": 2
+  },
+  "id": "projecttype:world:translation-project",
+  "months": {
+   "high": 3,
+   "low": 1
+  },
+  "name": "Translation project",
+  "place": "place:world",
+  "recheckDays": 180,
+  "satisfies": [
+   "requirement:world:language-fluency"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-translators"
+   }
+  ],
+  "supervisor": "An editor fluent in both languages",
+  "supplies": [
+   "project",
+   "organization"
+  ],
+  "type": "projecttype"
+ }
+]

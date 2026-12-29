@@ -1,0 +1,338 @@
+[
+ {
+  "amount": 110,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:aprn",
+  "id": "fee:us-fl:aprn-application",
+  "name": "APRN application and license",
+  "notes": "Plus Livescan fingerprinting; a dispensing license is $100 extra.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-aprn-board"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 1000.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-fl:bar-admission",
+  "id": "fee:us-fl:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $1,000.",
+  "per": "attempt",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:cap",
+  "id": "fee:us-fl:cap-application",
+  "name": "CAP application",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:cap",
+  "id": "fee:us-fl:cap-exam-fee",
+  "name": "Addiction Professional Exam",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:crps",
+  "id": "fee:us-fl:crps-application",
+  "name": "CRPS application",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:lcsw",
+  "id": "fee:us-fl:lcsw-intern-registration",
+  "name": "Registered clinical social worker intern application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-intern-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:lmft",
+  "id": "fee:us-fl:lmft-intern-registration",
+  "name": "Registered marriage and family therapist intern application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-intern-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:lmhc",
+  "id": "fee:us-fl:lmhc-intern-registration",
+  "name": "Registered mental health counselor intern application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-intern-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 350,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:physician",
+  "id": "fee:us-fl:md-application",
+  "name": "MD application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-md-board"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 355,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:physician",
+  "id": "fee:us-fl:md-initial",
+  "name": "MD initial license",
+  "notes": "Plus a birth-injury compensation fund fee of $250 (or $5,000 for some specialties).",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-md-board"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 305,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:pa",
+  "id": "fee:us-fl:pa-application",
+  "name": "PA application and license",
+  "notes": "$100 of it is nonrefundable.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-pa"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:pharmacist",
+  "id": "fee:us-fl:pharm-application",
+  "name": "Pharmacist application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-pharmacist"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 195,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:pharmacist",
+  "id": "fee:us-fl:pharm-initial",
+  "name": "Pharmacist initial license (with $5 unlicensed activity fee)",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-pharmacist"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 350,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:pharmacist",
+  "id": "fee:us-fl:pharm-mpje",
+  "name": "Florida MPJE (paid to NABP)",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-pharmacist"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 620,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:pharmacist",
+  "id": "fee:us-fl:pharm-naplex",
+  "name": "NAPLEX (paid to NABP)",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-pharmacist"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 375,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:psychologist",
+  "id": "fee:us-fl:psy-application",
+  "name": "Psychologist application processing fee",
+  "notes": "From the 2012 application form; confirm the current amount.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-psych-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:psychologist",
+  "id": "fee:us-fl:psy-initial",
+  "name": "Initial licensure fee",
+  "notes": "From the 2012 application form.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-psych-app"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-fl:psychologist",
+  "id": "fee:us-fl:psy-laws-exam",
+  "name": "Florida laws and rules exam fee",
+  "notes": "From the 2012 application form.",
+  "per": "once",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-psych-app"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ }
+]

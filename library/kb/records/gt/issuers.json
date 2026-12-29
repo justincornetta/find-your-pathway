@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:gt:cmcg",
+  "kind": "regulator",
+  "name": "Colegio de Médicos y Cirujanos de Guatemala",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cmcg-servicios"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://colegiodemedicosycirujanos.gt"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:gt:cofaqui",
+  "kind": "regulator",
+  "name": "Colegio de Farmacéuticos y Químicos de Guatemala",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cofaqui-funeral"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cofaqui.com.gt"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:gt:cpeg",
+  "kind": "board",
+  "name": "Colegio de Profesionales de Enfermería de Guatemala",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cpeg-estatutos"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.colegioprofesionaldeenfermeria.org.gt"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:gt:cpg",
+  "kind": "regulator",
+  "name": "Colegio de Psicólogos de Guatemala",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cpg-inscripciones"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.colegiodepsicologos.org.gt"
+ }
+]

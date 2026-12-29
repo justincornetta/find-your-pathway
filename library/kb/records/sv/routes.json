@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:sv:enfermera",
+  "id": "route:sv:enfermera",
+  "kind": "original",
+  "name": "Nurse (El Salvador)",
+  "place": "place:sv",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:sv:jvpe"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:sv:licenciatura-enfermeria"
+   }
+  ],
+  "type": "route"
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Minn. Stat. §152.025",
+  "id": "rule:us-mn:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-mn",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mn:mn-psilocybin-summary"
+   },
+   {
+    "source": "source:us-mn:mn-152-025"
+   },
+   {
+    "source": "source:us-mn:mn-taskforce"
+   },
+   {
+    "source": "source:us-mn:mn-hf2906"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin is a controlled substance in Minnesota. Possessing it is fifth-degree controlled substance crime: a gross misdemeanor for a first offense under 0.25 grams or one dosage unit, otherwise a felony punishable by up to 5 years. The state's Psychedelic Medicine Task Force recommended a therapy program and decriminalization in its January 2025 report, and 2026 bills (including H.F. 2906, a therapeutic psilocybin program) advanced in committee, but neither has been enacted. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

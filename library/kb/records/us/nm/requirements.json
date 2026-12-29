@@ -1,0 +1,387 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:cnp-education",
+  "kind": "degree",
+  "name": "Nurse practitioner graduate education with didactic, pharmacology and preceptorship hours",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-12-2-12"
+   }
+  ],
+  "summary": "Documentation of the program, credentials conferred and supervised clinical hours; experienced out-of-state NPs may substitute two years of practice for a missing preceptorship.",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 2,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:us:rochester-np-masters"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:cpsw-exam",
+  "kind": "exam",
+  "name": "Pass the CPSW certification exam",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:copeland-nm"
+   }
+  ],
+  "summary": "Given by the credentialing board.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:cpsw-hours",
+  "kind": "supervised_hours",
+  "name": "40 supervised hours of peer work",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:copeland-nm"
+   }
+  ],
+  "summary": "40 supervised hours of volunteer or paid direct client contact at a behavioral health agency.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:doh-permit-application",
+  "kind": "application",
+  "name": "Apply to the Department of Health for a clinician permit",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:doh-mpp"
+   }
+  ],
+  "summary": "Permit requirements, including any training, are set in the program's rules.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:intern-hours",
+  "kind": "supervised_hours",
+  "name": "1,500 intern or extern hours",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:bop-rph"
+   }
+  ],
+  "summary": "1,500 hours, which for PharmD graduates may all come from the academic extern program; verified by the college or a state board.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:ladac-degree",
+  "kind": "degree",
+  "name": "Associate, bachelor's or graduate degree in counseling or a related field",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-11"
+   }
+  ],
+  "summary": "Any of these degrees qualifies; the supervised hours required go down as the degree goes up.",
+  "tuitionLevel": [
+   "associate",
+   "bachelors",
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 2,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:ladac-education",
+  "kind": "coursework",
+  "name": "276 clock hours of substance use education",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-11"
+   }
+  ],
+  "summary": "90 hours each in alcohol abuse, drug abuse and counseling, plus 6 hours of alcohol and drug counseling ethics.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:ladac-hours",
+  "kind": "supervised_hours",
+  "name": "Supervised client contact (1,000 to 3,000 hours by degree)",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-11"
+   }
+  ],
+  "summary": "Master's or doctorate: 1 year, 1,000 hours, 50 hours of supervision. Bachelor's: 2 years, 2,000 hours, 100 hours. Associate: 3 years, 3,000 hours, 200 hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:lisw-hours",
+  "kind": "supervised_hours",
+  "name": "3,600 hours of supervised postgraduate social work",
+  "place": "place:us-nm",
+  "quantity": {
+   "unit": "hours",
+   "value": 3600
+  },
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-63-11"
+   },
+   {
+    "source": "source:us-nm:rld-sw-faq"
+   }
+  ],
+  "summary": "3,600 hours over at least two and no more than five years, with at least 90 hours of supervision (one hour for every 40 worked).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "Two years, 1,000 client contact hours and 200 hours of supervision",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-6"
+   }
+  ],
+  "summary": "At least two years of postgraduate MFT experience with 1,000 hours of marriage and family client contact and 200 hours of supervision (at least 100 individual).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:lmsw",
+  "kind": "holds_credential",
+  "name": "Hold a Licensed Master Social Worker (LMSW) license",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-63-11"
+   }
+  ],
+  "summary": "Postgraduate hours toward the independent license are gained as an LMSW.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:lpcc-hours",
+  "kind": "supervised_hours",
+  "name": "Two years and 3,000 hours of postgraduate clinical client contact",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-4"
+   }
+  ],
+  "summary": "Two years of postgraduate clinical counseling with 3,000 hours of client contact (up to 1,000 can come from practicum or internship) and 100 hours of face-to-face supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:ncmhce",
+  "kind": "exam",
+  "name": "Pass the NCMHCE",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-27-4"
+   }
+  ],
+  "summary": "New Mexico requires both the NCE and the National Clinical Mental Health Counseling Examination for the LPCC.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:nm-cultures",
+  "kind": "coursework",
+  "name": "New Mexico cultures course",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-63-11"
+   }
+  ],
+  "summary": "A three-credit course, a board-approved workshop, or a passed New Mexico cultural exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:nm-health-license",
+  "kind": "holds_credential",
+  "name": "Hold a New Mexico health care license",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:sb219"
+   }
+  ],
+  "summary": "The act limits clinicians to approved health care providers licensed in New Mexico; the department's rules name the qualifying licenses.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:nm-psy-license",
+  "kind": "holds_credential",
+  "name": "Hold an active, unrestricted New Mexico psychology license",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-22-23"
+   }
+  ],
+  "summary": "The certificate is added to an existing license.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:opre-training",
+  "kind": "training_program",
+  "name": "Complete the Office of Peer Recovery and Engagement training",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:hca-cpsw"
+   },
+   {
+    "source": "source:us-nm:copeland-nm"
+   }
+  ],
+  "summary": "The Peer Support Worker training from the Health Care Authority's Office of Peer Recovery and Engagement, given by state-approved trainers.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:pa-supervision",
+  "kind": "position",
+  "name": "Supervising physician on file, or collaboration after three years",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-10-15"
+   }
+  ],
+  "summary": "Collaborating PAs must verify three years of clinical practice and carry malpractice insurance.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:psy-jurisprudence",
+  "kind": "exam",
+  "name": "Pass the New Mexico psychology jurisprudence exam",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-22-5"
+   }
+  ],
+  "summary": "Required of every applicant.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:psy-supervision",
+  "kind": "supervised_hours",
+  "name": "Pre-doctoral and post-doctoral supervision",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-22-5"
+   }
+  ],
+  "summary": "Verified supervision as defined in 16.22.6 NMAC.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:psychopharm-training",
+  "kind": "training_program",
+  "name": "Postdoctoral psychopharmacology training (at least 450 contact hours)",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmsu-rxp"
+   },
+   {
+    "source": "source:us-nm:nmac-16-22-23"
+   }
+  ],
+  "summary": "A postdoctoral program meeting the board's standards, such as a master's in clinical psychopharmacology, plus supervised practicum including 80 hours in primary care.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:rxp-supervision",
+  "kind": "supervision",
+  "name": "Two years of supervised prescribing",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-22-23"
+   }
+  ],
+  "summary": "Practice under a supervising prescriber for two years, followed by a peer review of patient charts.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:sw-jurisprudence",
+  "kind": "exam",
+  "name": "Pass the New Mexico social work jurisprudence exam",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:rld-sw-faq"
+   }
+  ],
+  "summary": "A score of at least 70 percent.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nm:two-years-postgrad",
+  "kind": "position",
+  "name": "Two years of postgraduate training",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:nmac-16-10-2"
+   }
+  ],
+  "summary": "Two years of postgraduate training, unless the board approves otherwise under the Medical Practice Act.",
+  "type": "requirement"
+ }
+]

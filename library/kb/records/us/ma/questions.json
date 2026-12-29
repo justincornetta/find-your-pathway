@@ -1,0 +1,26 @@
+[
+ {
+  "about": [
+   "credential:us-ma:cps"
+  ],
+  "askOf": "issuer:us-ma:dmh",
+  "checked": "2026-12-04",
+  "id": "question:us-ma:cps-fees",
+  "name": "What does the Certified Peer Specialist (CPS) cost to apply for and renew?",
+  "notes": "The program is funded under a Department of Mental Health contract and the certification test is included with the training; no participant fee is published.",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-dmh-cps"
+   },
+   {
+    "source": "source:us-ma:ma-cps-copeland"
+   },
+   {
+    "source": "source:us-ma:ma-cps-copeland-2"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

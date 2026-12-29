@@ -1,0 +1,105 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-fl:bar-admissions",
+  "kind": "board",
+  "name": "Florida bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-fl:board-491",
+  "kind": "board",
+  "name": "Florida Board of Clinical Social Work, Marriage and Family Therapy and Mental Health Counseling",
+  "notes": "Licenses LCSWs, LMFTs and LMHCs and registers their interns under Chapter 491, Florida Statutes.",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-lmhc"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://floridasmentalhealthprofessions.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-fl:fcb",
+  "kind": "board",
+  "name": "Florida Certification Board (FCB)",
+  "notes": "Nonprofit that issues Florida's state-recognized addiction, peer and behavioral health certifications.",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fcb-fees"
+   },
+   {
+    "source": "source:us-fl:fl-65d-30-0031"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://flcertificationboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-fl:medicine-board",
+  "kind": "board",
+  "name": "Florida Board of Medicine",
+  "notes": "Licenses MDs and physician assistants; DOs are licensed by the separate Board of Osteopathic Medicine.",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-pa"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://flboardofmedicine.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-fl:nursing-board",
+  "kind": "board",
+  "name": "Florida Board of Nursing",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-aprn-autonomous"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://floridasnursing.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-fl:pharmacy-board",
+  "kind": "board",
+  "name": "Florida Board of Pharmacy",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-pharmacist"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://floridaspharmacy.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-fl:psychology-board",
+  "kind": "board",
+  "name": "Florida Board of Psychology",
+  "place": "place:us-fl",
+  "sources": [
+   {
+    "source": "source:us-fl:fl-psych-board"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://floridaspsychology.gov"
+ }
+]

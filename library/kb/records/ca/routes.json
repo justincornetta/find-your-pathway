@@ -1,0 +1,156 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ca:ccac",
+  "id": "route:ca:ccac",
+  "kind": "original",
+  "name": "Canadian Certified Addiction Counsellor",
+  "place": "place:ca",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:ca:caccf-certs"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ca:ccac-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:ccac-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ca:ccc",
+  "fees": [
+   "fee:ca:ccc-admin",
+   "fee:ca:ccc-annual",
+   "fee:ca:ccpa-membership"
+  ],
+  "id": "route:ca:ccc",
+  "kind": "original",
+  "name": "Canadian Certified Counsellor",
+  "place": "place:ca",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:ca:ccpa-ccc-form"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ca:ccpa-pa",
+  "fees": [
+   "fee:ca:capa-regular"
+  ],
+  "id": "route:ca:ccpa-pa",
+  "kind": "original",
+  "name": "Canadian Certified Physician Assistant",
+  "place": "place:ca",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:ca:paccc-exam"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:paccc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ca:ccpss",
+  "id": "route:ca:ccpss",
+  "kind": "original",
+  "name": "Canadian Certified Peer Support Specialist",
+  "place": "place:ca",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:ca:caccf-certs"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:ccpss-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ca:psc-certified-peer-supporter",
+  "fees": [
+   "fee:ca:psc-application",
+   "fee:ca:psc-assessment"
+  ],
+  "id": "route:ca:psc-certified-peer-supporter",
+  "kind": "original",
+  "name": "Peer Support Canada certification",
+  "place": "place:ca",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:ca:psc-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:psc-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ca:sap-letter-of-authorization",
+  "id": "route:ca:sap-letter-of-authorization",
+  "kind": "original",
+  "name": "Special Access Program request for a restricted drug",
+  "place": "place:ca",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:ca:sap-psychedelic-notice"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ca:sap-request"
+   }
+  ],
+  "type": "route"
+ }
+]

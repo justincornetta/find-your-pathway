@@ -1,0 +1,21 @@
+[
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:at:physician",
+  "id": "fee:at:md-levy",
+  "name": "Medical chamber levy, minimum (Vienna, 2026)",
+  "notes": "The levy is 2.2 percent of medical income above 14,500 euros, capped at 36,000; 60 euros in the first three years for trainees and new practices; plus 77 euros for quality assurance.",
+  "per": "year",
+  "place": "place:at",
+  "sources": [
+   {
+    "source": "source:at:aekwien-umlage"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

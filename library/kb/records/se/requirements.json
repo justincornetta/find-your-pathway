@@ -1,0 +1,105 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:se:kurator-degree",
+  "kind": "degree",
+  "name": "Health care counsellor degree",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:sos-kurator"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:se:psych-degree",
+  "kind": "degree",
+  "name": "Psychologist degree and practical service year (PTP)",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors",
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4.5,
+    "note": "A bachelor's and a master's together (270 to 360 credits), full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:se:psychotherapy-degree",
+  "kind": "degree",
+  "name": "University psychotherapist degree",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:sos-psychotherapist"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ }
+]

@@ -1,0 +1,41 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us-az:tucson-counseling-associates",
+  "kind": "clinic",
+  "name": "Tucson Counseling Associates",
+  "offers": [
+   "projecttype:world:clinical-practicum-site",
+   "projecttype:world:formal-supervised-training"
+  ],
+  "place": "place:us-az",
+  "practicumFor": [
+   "counseling",
+   "marriage and family therapy"
+  ],
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:mental-health-counselor",
+   "role:world:ketamine-assisted-clinician",
+   "role:world:marriage-family-therapist"
+  ],
+  "role": "A group practice in Tucson, Arizona, with a ketamine-assisted psychotherapy clinic, an internship program and supervision for associate-level clinicians.",
+  "sources": [
+   {
+    "source": "source:us-az:tucson-counseling-associates-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.tucsoncounselingassociates.com/about/"
+ },
+ {
+  "id": "source:us-az:tucson-counseling-associates-home",
+  "kind": "agency_page",
+  "name": "Tucson Counseling Associates: about",
+  "place": "place:us-az",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.tucsoncounselingassociates.com/about/"
+ }
+]

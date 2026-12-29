@@ -1,0 +1,74 @@
+[
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-yt:psychologist",
+  "id": "fee:ca-yt:psy-application",
+  "name": "Application fee",
+  "per": "once",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-psychologist"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-yt:psychologist",
+  "id": "fee:ca-yt:psy-certificate",
+  "name": "Annual certificate (licensing) fee",
+  "per": "year",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-psychologist"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-yt:psychologist",
+  "id": "fee:ca-yt:psy-registration",
+  "name": "Registration fee",
+  "per": "once",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-psychologist"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 40,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-yt:psychiatric-nurse",
+  "id": "fee:ca-yt:rpn-registration",
+  "name": "Registration (one-time fee)",
+  "per": "once",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-rpn"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

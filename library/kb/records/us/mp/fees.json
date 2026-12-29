@@ -1,0 +1,372 @@
+[
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:aprn",
+  "id": "fee:us-mp:aprn-application",
+  "name": "Initial or endorsement license",
+  "notes": "A 90-day temporary license for endorsement applicants is $90.",
+  "per": "once",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:nmibon-fees-2023"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 160,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:aprn",
+  "id": "fee:us-mp:aprn-renewal",
+  "name": "Renewal",
+  "notes": "$180 within 30 days of expiry; reinstatement $220 plus $25 a month.",
+  "per": "period",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:nmibon-fees-2023"
+   },
+   {
+    "source": "source:us-mp:nmibon-aprn-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-mp:bar-admission",
+  "id": "fee:us-mp:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $500.",
+  "per": "attempt",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:cac-ii",
+  "id": "fee:us-mp:cac-application",
+  "name": "Application and issuance",
+  "notes": "Level I is $150; Level III is $300.",
+  "per": "once",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-fees"
+   },
+   {
+    "source": "source:us-mp:mp-addiction-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:cac-ii",
+  "id": "fee:us-mp:cac-renewal",
+  "name": "Biennial renewal",
+  "notes": "Level I is $50; Level III is $200.",
+  "per": "period",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-fees"
+   },
+   {
+    "source": "source:us-mp:mp-addiction-app"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:lcsw",
+  "id": "fee:us-mp:lcsw-application",
+  "name": "Application and issuance",
+  "per": "once",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-fees"
+   },
+   {
+    "source": "source:us-mp:mp-sw-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:lcsw",
+  "id": "fee:us-mp:lcsw-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-fees"
+   },
+   {
+    "source": "source:us-mp:mp-sw-app"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:lmhc",
+  "id": "fee:us-mp:lmhc-application",
+  "name": "Application and issuance",
+  "per": "once",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-fees"
+   },
+   {
+    "source": "source:us-mp:mp-lpc-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:lmhc",
+  "id": "fee:us-mp:lmhc-renewal",
+  "name": "Biennial renewal",
+  "notes": "Late fees are charged monthly after expiration.",
+  "per": "period",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-fees"
+   },
+   {
+    "source": "source:us-mp:mp-lpc-app"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:physician",
+  "id": "fee:us-mp:md-application",
+  "name": "Application and issuance",
+  "per": "once",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:physician",
+  "id": "fee:us-mp:md-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:lmft",
+  "id": "fee:us-mp:mft-application",
+  "name": "Application and issuance",
+  "per": "once",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:lmft",
+  "id": "fee:us-mp:mft-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:pa",
+  "id": "fee:us-mp:pa-application",
+  "name": "Application and issuance",
+  "per": "once",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:pa",
+  "id": "fee:us-mp:pa-renewal",
+  "name": "Biennial renewal",
+  "notes": "50 hours of continuing education.",
+  "per": "period",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:pharmacist",
+  "id": "fee:us-mp:pharm-application",
+  "name": "Application and issuance",
+  "per": "once",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:pharmacist",
+  "id": "fee:us-mp:pharm-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:psychologist",
+  "id": "fee:us-mp:psy-application",
+  "name": "Application and issuance",
+  "per": "once",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mp:psychologist",
+  "id": "fee:us-mp:psy-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

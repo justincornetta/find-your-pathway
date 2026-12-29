@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:hn:enfermera",
+  "id": "route:hn:enfermera",
+  "kind": "original",
+  "name": "Professional nurse (Honduras)",
+  "place": "place:hn",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:hn:cpeh-ley-13-97"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:hn:licenciatura-enfermeria"
+   }
+  ],
+  "type": "route"
+ }
+]

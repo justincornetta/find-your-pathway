@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "The government pays tuition directly to institutions in Barbados, including the University of the West Indies at Cave Hill, for Barbadian undergraduate students. The campus also lists its own scholarships and bursaries.",
+  "eligibility": "Barbadian nationals enrolled in an undergraduate programme at a Barbados institution, who take part in the government Give Back programme.",
+  "id": "funding:bb:government-tuition",
+  "kind": "grant",
+  "levels": [
+   "associate",
+   "bachelors"
+  ],
+  "name": "Government payment of tuition for Barbadian students",
+  "place": "place:bb",
+  "provider": "Ministry of Educational Transformation",
+  "sources": [
+   {
+    "source": "source:bb:hepo-financing"
+   },
+   {
+    "source": "source:bb:cavehill-fees-2025"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.cavehill.uwi.edu/studentfinancing/wp-content/uploads/sites/95/Resources/Fees/CH_UG_FeeBooklet_2025-26.pdf"
+ }
+]

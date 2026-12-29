@@ -1,0 +1,47 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:ht:examen-etat-infirmier",
+  "kind": "exam",
+  "name": "Pass the state exam for nurses",
+  "place": "place:ht",
+  "sources": [
+   {
+    "source": "source:ht:mspp-dfpss-manual"
+   }
+  ],
+  "summary": "Nurses need the certificate of success in the state exam (70% to pass) before applying for the permit.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:ht:sciences-infirmieres",
+  "kind": "degree",
+  "name": "Nursing sciences diploma from a recognised school",
+  "place": "place:ht",
+  "sources": [
+   {
+    "source": "source:ht:mspp-dfpss-manual"
+   }
+  ],
+  "summary": "A diploma in nursing sciences from a recognised school, with documented clinical placements.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:ht:service-social",
+  "kind": "position",
+  "name": "Social service year",
+  "place": "place:ht",
+  "sources": [
+   {
+    "source": "source:ht:mspp-dfpss-manual"
+   }
+  ],
+  "summary": "A social service certificate is part of a first permit application.",
+  "type": "requirement"
+ }
+]

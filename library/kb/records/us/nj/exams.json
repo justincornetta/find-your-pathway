@@ -1,0 +1,37 @@
+[
+ {
+  "acceptedFor": [
+   "credential:us-nj:lcadc"
+  ],
+  "administrator": "issuer:us-nj:certification-board",
+  "checked": "2026-12-18",
+  "format": "Recorded case presentation graded against the 46 Global Criteria",
+  "id": "exam:us-nj:icrc-adc-oral",
+  "name": "IC&RC oral exam (case presentation method)",
+  "passing": "76%",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:certbd-oral"
+   }
+  ],
+  "type": "exam"
+ },
+ {
+  "acceptedFor": [
+   "credential:us-nj:lcadc"
+  ],
+  "administrator": "issuer:us-nj:certification-board",
+  "checked": "2026-12-18",
+  "format": "150 multiple-choice questions, computer-based",
+  "id": "exam:us-nj:icrc-adc-written",
+  "name": "IC&RC Alcohol and Drug Counselor written exam",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:certbd-adc-written"
+   }
+  ],
+  "type": "exam"
+ }
+]

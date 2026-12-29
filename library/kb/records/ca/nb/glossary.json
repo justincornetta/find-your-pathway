@@ -1,0 +1,164 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates counselling therapists in New Brunswick.",
+  "id": "term:ca-nb:cctnb",
+  "name": "CCTNB",
+  "place": "place:ca-nb",
+  "refs": [
+   "issuer:ca-nb:cctnb"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cctnb-apply"
+   }
+  ],
+  "stands": "College of Licensed Counselling Therapists of New Brunswick",
+  "type": "term",
+  "url": "https://cctnb.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Agreement that lets professionals move between provinces.",
+  "id": "term:ca-nb:cfta",
+  "name": "CFTA",
+  "place": "place:ca-nb",
+  "refs": [
+   "credential:ca-nb:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cpnb-fees"
+   }
+  ],
+  "stands": "Canadian Free Trade Agreement",
+  "type": "term",
+  "url": "https://www.cfta-alec.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates nurses and nurse practitioners in New Brunswick.",
+  "id": "term:ca-nb:cnnb",
+  "name": "CNNB",
+  "place": "place:ca-nb",
+  "refs": [
+   "issuer:ca-nb:cnnb"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cnnb-fees"
+   }
+  ],
+  "stands": "College of Nurses of New Brunswick",
+  "type": "term",
+  "url": "https://nanb.nb.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates psychologists in New Brunswick.",
+  "id": "term:ca-nb:cpnb",
+  "name": "CPNB",
+  "place": "place:ca-nb",
+  "refs": [
+   "issuer:ca-nb:cpnb"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cpnb-fees"
+   }
+  ],
+  "stands": "College of Psychologists of New Brunswick",
+  "type": "term",
+  "url": "https://cpnb.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates physicians and physician assistants in New Brunswick.",
+  "id": "term:ca-nb:cpsnb",
+  "name": "CPSNB",
+  "place": "place:ca-nb",
+  "refs": [
+   "issuer:ca-nb:cpsnb"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cpsnb-fees"
+   }
+  ],
+  "stands": "College of Physicians and Surgeons of New Brunswick",
+  "type": "term",
+  "url": "https://cpsnb.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New Brunswick's regulated counselling title.",
+  "id": "term:ca-nb:lct",
+  "name": "LCT",
+  "place": "place:ca-nb",
+  "refs": [
+   "credential:ca-nb:lct"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cctnb-apply"
+   }
+  ],
+  "stands": "Licensed Counselling Therapist",
+  "type": "term",
+  "url": "https://cctnb.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New Brunswick's supervised counselling title.",
+  "id": "term:ca-nb:lct-c",
+  "name": "LCT-C",
+  "place": "place:ca-nb",
+  "refs": [
+   "credential:ca-nb:lct"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cctnb-apply"
+   }
+  ],
+  "stands": "Licensed Counselling Therapist Candidate",
+  "type": "term",
+  "url": "https://cctnb.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates social workers in New Brunswick.",
+  "id": "term:ca-nb:nbasw",
+  "name": "NBASW",
+  "place": "place:ca-nb",
+  "refs": [
+   "issuer:ca-nb:nbasw"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-nbasw-apply"
+   }
+  ],
+  "stands": "New Brunswick Association of Social Workers",
+  "type": "term",
+  "url": "https://www.nbasw-atsnb.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates pharmacists in New Brunswick.",
+  "id": "term:ca-nb:nbcp",
+  "name": "NBCP",
+  "place": "place:ca-nb",
+  "refs": [
+   "issuer:ca-nb:nbcp"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-nbcp-fees"
+   }
+  ],
+  "stands": "New Brunswick College of Pharmacists",
+  "type": "term",
+  "url": "https://nbpharmacists.ca"
+ }
+]

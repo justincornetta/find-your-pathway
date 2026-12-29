@@ -1,0 +1,21 @@
+[
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "BZD",
+  "for": "credential:bz:np",
+  "id": "fee:bz:np-renewal",
+  "name": "Licence renewal, registered nurse plus nurse practitioner",
+  "notes": "Includes the BZ$20 licence card fee.",
+  "per": "period",
+  "place": "place:bz",
+  "sources": [
+   {
+    "source": "source:bz:nmcb-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

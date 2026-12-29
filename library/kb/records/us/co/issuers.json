@@ -1,0 +1,92 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-co:bar-admissions",
+  "kind": "board",
+  "name": "Colorado bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-co:bha",
+  "kind": "agency",
+  "name": "Colorado Behavioral Health Administration",
+  "notes": "Runs the ibogaine research pilot program created by HB26-1325.",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:hb26-1325"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://bha.colorado.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-co:dor",
+  "kind": "agency",
+  "name": "Colorado Department of Revenue",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dnm-home"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cdor.colorado.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-co:dora",
+  "kind": "agency",
+  "name": "Colorado Department of Regulatory Agencies (DORA)",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-nmha-home"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dora.colorado.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-co:dpo-natural-medicine",
+  "kind": "division",
+  "name": "Colorado Natural Medicine Program, DORA Division of Professions and Occupations",
+  "notes": "Licenses and regulates facilitators and approves facilitator training programs.",
+  "parent": "issuer:us-co:dora",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-co:dpo-nmha-home"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dpo.colorado.gov/NaturalMedicine"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-co:nmd",
+  "kind": "division",
+  "name": "Natural Medicine Division, Colorado Department of Revenue",
+  "notes": "Licenses healing centers, cultivations, manufacturers, testing facilities, and their owners and employees.",
+  "parent": "issuer:us-co:dor",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-co:dnm-home"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dnm.colorado.gov"
+ }
+]

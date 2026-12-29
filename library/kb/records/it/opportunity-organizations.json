@@ -1,0 +1,39 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:it:simepsi",
+  "kind": "professional_association",
+  "name": "Italian Society of Psychedelic Medicine (Società Italiana di Medicina Psichedelica)",
+  "notes": "Full membership is for doctors, psychologists and researchers; others can join the community or collaborate.",
+  "offers": [
+   "projecttype:world:own-practice-supervision",
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:it",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychiatrist",
+   "role:world:psychologist",
+   "role:world:psychedelic-researcher",
+   "role:world:psychedelic-assisted-therapist"
+  ],
+  "role": "Italy's first scientific society for psychedelic medicine: research collaborations with clinical centers and universities, training for health professionals, regional and topic working groups.",
+  "sources": [
+   {
+    "source": "source:it:simepsi-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.simepsi.it/en/home/"
+ },
+ {
+  "id": "source:it:simepsi-home",
+  "kind": "agency_page",
+  "name": "Italian Society of Psychedelic Medicine: home page",
+  "place": "place:it",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.simepsi.it/"
+ }
+]

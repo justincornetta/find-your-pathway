@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Va. Code §§ 54.1-3446 (Schedule I), 18.2-250",
+  "id": "rule:us-va:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-va",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-va:va-18-2-250"
+   },
+   {
+    "source": "source:us-va:va-psilocybin-summary"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I, and possessing any amount is a Class 5 felony. A 2026 trigger law will reschedule an FDA-approved psilocybin formulation once federal scheduling changes, but it has no effect until then. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "2026 Va. Acts ch. 305 (H.B. 1347) and ch. 306 (S.B. 379)",
+  "id": "rule:us-va:psilocybin-trigger-2026",
+  "kind": "scheduling",
+  "name": "Rescheduling of FDA-approved psilocybin formulations",
+  "place": "place:us-va",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-va:va-2026-c306"
+   },
+   {
+    "source": "source:us-va:va-2026-c305"
+   },
+   {
+    "source": "source:us-va:va-rouleau"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Signed April 13, 2026. Once the FDA approves a psilocybin formulation designed to be given by a health professional in a health care setting and the federal schedule changes, the Board of Pharmacy must reschedule that formulation at its next quarterly meeting after 30 days. Until then psilocybin stays in Schedule I and nothing changes.",
+  "type": "rule"
+ }
+]

@@ -1,0 +1,121 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Council Framework Decision 2004/757/JHA, arts. 1, 2 and 4",
+  "id": "rule:eu:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics at EU level",
+  "place": "place:eu",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:eu:fd-2004-757"
+   },
+   {
+    "source": "source:eu:euda-cannabis-faq"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "dmt",
+   "mescaline",
+   "mdma",
+   "ketamine"
+  ],
+  "summary": "The EU sets minimum criminal penalties for drug trafficking, and its definition of a drug covers every substance in the UN 1961 and 1971 conventions, so psilocybin, psilocin, LSD, DMT, mescaline and MDMA are covered. Possession for personal use is expressly left to each country, which is why penalties differ so much across Europe. No EU rule exempts psychedelic therapy; legal access is national (clinical trials, compassionate use, or national schemes such as Czechia's and Germany's).",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "Regulation (EU) No 536/2014",
+  "effective": "2022-01-31",
+  "id": "rule:eu:clinical-trials",
+  "kind": "regulation",
+  "name": "Clinical Trials Regulation",
+  "place": "place:eu",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:eu:ctr-536"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd"
+  ],
+  "summary": "Every clinical trial of a medicine in the EU, including psychedelic trials, is authorised through one application in the Clinical Trials Information System and assessed by the countries where it will run. Trial sites still need national controlled-substance permits.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "EU centralised procedure (EMA and European Commission)",
+  "id": "rule:eu:medicines-authorisation",
+  "kind": "regulation",
+  "name": "Central marketing authorisation of medicines and the status of psychedelic medicines",
+  "place": "place:eu",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:eu:ema-spravato"
+   },
+   {
+    "source": "source:eu:ema-workshop"
+   },
+   {
+    "source": "source:eu:ema-under-evaluation"
+   },
+   {
+    "source": "source:eu:psyche-tracker"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd",
+   "ketamine"
+  ],
+  "summary": "The only psychedelic-related medicine authorised EU-wide is esketamine nasal spray (Spravato), since December 18, 2019. As of early December 2026 no psilocybin, MDMA or LSD medicine has an EU authorisation or an application under EMA evaluation. A psychedelic medicine must meet the same standards as any other; the EMA held a workshop on psychedelics in April 2024 and its depression trial guideline has a psychedelics section. Pricing and reimbursement after authorisation are decided country by country.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "Directive (EU) 2017/2103",
+  "effective": "2018-11-23",
+  "id": "rule:eu:nps-procedure",
+  "kind": "statute",
+  "name": "Procedure for adding new psychoactive substances to the EU definition of a drug",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:fd-2004-757"
+   }
+  ],
+  "status": "in_force",
+  "summary": "Lets the Commission add a new psychoactive substance to the EU drug definition after an EUDA risk assessment; countries then have six months to control it. Countries may also control new substances on their own.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "Directive 2005/36/EC, arts. 4a and 21",
+  "id": "rule:eu:professional-qualifications",
+  "kind": "statute",
+  "name": "Recognition of professional qualifications",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:dir-2005-36"
+   },
+   {
+    "source": "source:eu:epc"
+   }
+  ],
+  "status": "in_force",
+  "summary": "Physicians (including specialists such as psychiatrists), nurses responsible for general care and pharmacists who trained in one EU country to the directive's minimum standards have their qualifications recognised automatically in the others; they still register with the host country's regulator. Psychologists, psychotherapists, counsellors and social workers fall under the general system, where the host country compares training and can require an aptitude test or adaptation period. Nurses and pharmacists can apply through the online European Professional Card.",
+  "type": "rule"
+ }
+]

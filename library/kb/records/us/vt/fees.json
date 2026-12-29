@@ -1,0 +1,439 @@
+[
+ {
+  "amount": 115,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:aprn",
+  "id": "fee:us-vt:aprn-application",
+  "name": "APRN endorsement application",
+  "per": "once",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-nursing-fees"
+   },
+   {
+    "source": "source:us-vt:vt-opr-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 145,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:aprn",
+  "id": "fee:us-vt:aprn-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-nursing-fees"
+   },
+   {
+    "source": "source:us-vt:vt-opr-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-vt:bar-admission",
+  "id": "fee:us-vt:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $300 (plus character and fitness fee).",
+  "per": "attempt",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 115,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:ladc",
+  "id": "fee:us-vt:ladc-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-3vsa125"
+   },
+   {
+    "source": "source:us-vt:vt-opr-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 260,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:ladc",
+  "id": "fee:us-vt:ladc-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-3vsa125"
+   },
+   {
+    "source": "source:us-vt:vt-opr-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:lcmhc",
+  "id": "fee:us-vt:lcmhc-application",
+  "name": "License application",
+  "notes": "Set by 26 V.S.A. § 3270a; OPR's July 2025 fee chart lists $175 to apply and $230 to renew.",
+  "per": "once",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-cmhc-fees"
+   },
+   {
+    "source": "source:us-vt:vt-opr-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:lcmhc",
+  "id": "fee:us-vt:lcmhc-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-cmhc-fees"
+   },
+   {
+    "source": "source:us-vt:vt-opr-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:licsw",
+  "id": "fee:us-vt:licsw-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-3vsa125"
+   },
+   {
+    "source": "source:us-vt:vt-opr-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 180,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:licsw",
+  "id": "fee:us-vt:licsw-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-3vsa125"
+   },
+   {
+    "source": "source:us-vt:vt-opr-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:lmft",
+  "id": "fee:us-vt:lmft-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-mft-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 285,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:lmft",
+  "id": "fee:us-vt:lmft-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-mft-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 650,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:physician",
+  "id": "fee:us-vt:md-application",
+  "name": "Initial application",
+  "per": "once",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-bmp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 525,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:physician",
+  "id": "fee:us-vt:md-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-bmp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 225,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:pa",
+  "id": "fee:us-vt:pa-application",
+  "name": "Original application",
+  "per": "once",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-pa-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 215,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:pa",
+  "id": "fee:us-vt:pa-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-pa-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 155,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:pharmacist",
+  "id": "fee:us-vt:pharm-application",
+  "name": "Initial application",
+  "per": "once",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-pharm-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 145,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:pharmacist",
+  "id": "fee:us-vt:pharm-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-pharm-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:prss",
+  "id": "fee:us-vt:prss-application",
+  "name": "OPR certification application",
+  "notes": "Rises to $75 on July 1, 2027.",
+  "per": "once",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-3vsa125"
+   },
+   {
+    "source": "source:us-vt:vt-prss-manual"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:prss",
+  "id": "fee:us-vt:prss-renewal",
+  "name": "Biennial renewal",
+  "notes": "Rises to $75 on July 1, 2027; the Recovery Coach credential must stay current.",
+  "per": "period",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-3vsa125"
+   },
+   {
+    "source": "source:us-vt:vt-prss-manual"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 240,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:psychologist",
+  "id": "fee:us-vt:psy-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-psy-fees"
+   },
+   {
+    "source": "source:us-vt:vt-opr-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 195,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:psychologist",
+  "id": "fee:us-vt:psy-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-psy-fees"
+   },
+   {
+    "source": "source:us-vt:vt-opr-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 95,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-vt:lcmhc",
+  "id": "fee:us-vt:roster-entry",
+  "name": "Psychotherapist roster entry",
+  "notes": "Roster reentry is $175 every two years.",
+  "per": "once",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-roster-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

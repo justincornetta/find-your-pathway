@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Mont. Code Ann. §50-32-222; §45-9-102",
+  "id": "rule:us-mt:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-mt",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mt:mt-psilocybin-summary"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I in Montana, and possession is criminal possession of dangerous drugs, a felony carrying up to 5 years in prison and a $5,000 fine (first offenses carry a presumption of deferred sentence). Two 2025 psilocybin drafts (a therapy pilot and a study) died before introduction, and the Legislature held no regular session in 2026. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

@@ -1,0 +1,851 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:fundraising-experience",
+  "kind": "experience_hours",
+  "name": "Fundraising experience",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-fundraisers"
+   }
+  ],
+  "summary": "Work on grants, donor relations or campaigns; most fundraisers hold a bachelor's and learn on the job.",
+  "timing": "alongside",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:nonprofit-leadership",
+  "kind": "experience_hours",
+  "name": "Nonprofit management experience",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-service-managers"
+   }
+  ],
+  "summary": "Years of program, staff and budget responsibility in a nonprofit or community organization.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 5,
+    "low": 0,
+    "note": "Usually less than five years of related work experience.",
+    "sources": [
+     {
+      "source": "source:world:bls-service-managers"
+     },
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:organizing-experience",
+  "kind": "volunteer",
+  "name": "Organizing and volunteer experience",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-human-service-assistants"
+   }
+  ],
+  "summary": "Leading a chapter, running events, recruiting volunteers or working on a campaign; most advocacy careers start here.",
+  "timing": "alongside",
+  "type": "requirement"
+ },
+ {
+  "alsoIn": [
+   "harm-reduction"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Organizers build groups to change policy and conditions; outreach workers deliver services and supplies to individuals.",
+    "role": "role:world:outreach-worker"
+   }
+  ],
+  "field": "advocacy",
+  "id": "role:world:community-organizer",
+  "interests": [
+   "community-and-organizing"
+  ],
+  "libraryOutcome": "harm",
+  "name": "Community organizer",
+  "outlook": {
+   "growth": {
+    "code": "21-1099",
+    "percent": 5.5,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Community and social service specialists, all other",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:policy-advocate",
+   "role:world:student-organizer"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-human-service-assistants"
+   }
+  ],
+  "summary": "Builds local power around drug policy and access: decriminalization campaigns, community education and mutual aid.",
+  "supports": [
+   {
+    "library": "pmc",
+    "why": "Organizations advocating for psychedelic policy and access"
+   },
+   {
+    "library": "maps",
+    "why": "Organizations advocating for psychedelic policy and access"
+   },
+   {
+    "library": "students-for-sensible-drug-policy",
+    "why": "Student-led drug policy advocacy"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "law-policy"
+  ],
+  "checked": "2026-12-04",
+  "field": "advocacy",
+  "id": "role:world:equity-advocate",
+  "interests": [
+   "community-and-organizing",
+   "law-and-policy"
+  ],
+  "libraryOutcome": "anthro",
+  "name": "Indigenous reciprocity and equity advocate",
+  "outlook": {
+   "psychedelicWork": "emerging",
+   "why": "This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:ethnobotanist",
+   "role:world:religious-freedom-attorney"
+  ],
+  "sources": [
+   {
+    "source": "source:world:nagoya-protocol"
+   }
+  ],
+  "substances": [
+   "ayahuasca",
+   "peyote",
+   "ibogaine",
+   "psilocybin"
+  ],
+  "summary": "Works so that Indigenous communities and groups harmed by drug policy share in decisions and benefits as psychedelics move into medicine and markets.",
+  "supports": [
+   {
+    "library": "chacruna",
+    "why": "Indigenous reciprocity, conservation and equity work"
+   },
+   {
+    "library": "indigenous-medicine-conservation-fund",
+    "why": "Indigenous reciprocity, conservation and equity work"
+   },
+   {
+    "library": "iceers",
+    "why": "Indigenous reciprocity, conservation and equity work"
+   },
+   {
+    "library": "urban-indigenous-collective",
+    "why": "Indigenous reciprocity, conservation and equity work"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry",
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Fundraisers ask for money on behalf of an organization; program officers sit at the foundation and decide which grants to make.",
+    "role": "role:world:fundraiser"
+   }
+  ],
+  "field": "advocacy",
+  "id": "role:world:foundation-program-officer",
+  "interests": [
+   "community-and-organizing"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Foundation program officer",
+  "outlook": {
+   "growth": {
+    "code": "11-9151",
+    "percent": 7.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Social and community service managers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:fundraiser",
+   "role:world:venture-investor"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-service-managers"
+   }
+  ],
+  "summary": "Decides and manages grants at a foundation or donor fund, including those funding psychedelic research and access.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Fundraisers ask for money on behalf of an organization; program officers sit at the foundation and decide which grants to make.",
+    "role": "role:world:foundation-program-officer"
+   }
+  ],
+  "field": "advocacy",
+  "id": "role:world:fundraiser",
+  "interests": [
+   "community-and-organizing"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Fundraiser or development officer",
+  "outlook": {
+   "growth": {
+    "code": "13-1131",
+    "percent": 5.5,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Fundraisers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:foundation-program-officer",
+   "role:world:nonprofit-director"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-fundraisers"
+   }
+  ],
+  "summary": "Raises money for nonprofits, research centers and programs through donors, grants and events.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "education"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Student organizers lead one chapter; network coordinators connect many chapters and professionals across schools.",
+    "role": "role:world:student-organizer"
+   }
+  ],
+  "field": "advocacy",
+  "id": "role:world:network-coordinator",
+  "interests": [
+   "community-and-organizing"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Student or professional network coordinator",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:student-organizer",
+   "role:world:nonprofit-director"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-service-managers"
+   }
+  ],
+  "summary": "Runs a network that connects chapters, students and professionals, such as an intercollegiate psychedelics network: programs, mentorship, events and partnerships.",
+  "supports": [
+   {
+    "library": "students-for-sensible-drug-policy",
+    "why": "Student drug policy organizing and the psychedelic career pipeline"
+   },
+   {
+    "library": "ssdp",
+    "why": "Student drug policy organizing and the psychedelic career pipeline"
+   },
+   {
+    "library": "npsa",
+    "why": "Networks of psychedelic societies and student groups"
+   },
+   {
+    "library": "global-psychedelic-society",
+    "why": "Networks of psychedelic societies and student groups"
+   },
+   {
+    "library": "labs",
+    "why": "IPN programs: Labs projects, mentorship and PsychedelX"
+   },
+   {
+    "library": "mentor",
+    "why": "IPN programs: Labs projects, mentorship and PsychedelX"
+   },
+   {
+    "library": "pdx",
+    "why": "IPN programs: Labs projects, mentorship and PsychedelX"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry"
+  ],
+  "checked": "2026-12-04",
+  "field": "advocacy",
+  "id": "role:world:nonprofit-director",
+  "interests": [
+   "community-and-organizing"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Nonprofit executive director",
+  "outlook": {
+   "growth": {
+    "code": "11-9151",
+    "percent": 7.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Social and community service managers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:founder-executive",
+   "role:world:fundraiser"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-service-managers"
+   }
+  ],
+  "summary": "Leads a psychedelic or drug policy nonprofit: strategy, staff, board and funding.",
+  "supports": [
+   {
+    "library": "pmc",
+    "why": "Organizations advocating for psychedelic policy and access"
+   },
+   {
+    "library": "maps",
+    "why": "Organizations advocating for psychedelic policy and access"
+   },
+   {
+    "library": "students-for-sensible-drug-policy",
+    "why": "Student-led drug policy advocacy"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Patient advocates navigate care, coverage and trials for patients and may be board certified (BCPA); peer support specialists offer support grounded in their own recovery.",
+    "role": "role:world:peer-support-specialist"
+   }
+  ],
+  "field": "advocacy",
+  "id": "role:world:patient-advocate",
+  "interests": [
+   "community-and-organizing",
+   "one-on-one-care"
+  ],
+  "libraryOutcome": "counselor",
+  "name": "Patient advocate",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:peer-support-specialist",
+   "role:world:clinic-manager"
+  ],
+  "sources": [
+   {
+    "source": "source:us:pacb"
+   }
+  ],
+  "summary": "Helps patients and families navigate care, trials and coverage, and speaks for patient groups such as veterans seeking access to psychedelic treatment.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "law-policy"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Policy advocates run campaigns and coalitions, often as nonprofit staff; lobbyists make direct contacts with lawmakers for a client and must register when they cross the legal threshold. Many people do both.",
+    "role": "role:world:lobbyist"
+   }
+  ],
+  "field": "advocacy",
+  "id": "role:world:policy-advocate",
+  "interests": [
+   "community-and-organizing"
+  ],
+  "libraryOutcome": "law",
+  "name": "Policy advocate or campaign manager",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:lobbyist",
+   "role:world:community-organizer"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-political-scientists"
+   }
+  ],
+  "summary": "Pushes for specific reforms: ballot measures, bills, regulations and public campaigns, coordinating coalitions and messaging.",
+  "supports": [
+   {
+    "library": "pmc",
+    "why": "Organizations advocating for psychedelic policy and access"
+   },
+   {
+    "library": "maps",
+    "why": "Organizations advocating for psychedelic policy and access"
+   },
+   {
+    "library": "students-for-sensible-drug-policy",
+    "why": "Student-led drug policy advocacy"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "education"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Student organizers lead one chapter; network coordinators connect many chapters and professionals across schools.",
+    "role": "role:world:network-coordinator"
+   }
+  ],
+  "field": "advocacy",
+  "id": "role:world:student-organizer",
+  "interests": [
+   "community-and-organizing"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Student organizer or chapter leader",
+  "notes": "BLS has no profile for student leadership; grouped with community and social service work.",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:network-coordinator",
+   "role:world:community-organizer"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-human-service-assistants"
+   }
+  ],
+  "summary": "Leads a campus psychedelic society or drug policy chapter: events, education, advocacy and connections to careers.",
+  "supports": [
+   {
+    "library": "students-for-sensible-drug-policy",
+    "why": "Student drug policy organizing and the psychedelic career pipeline"
+   },
+   {
+    "library": "ssdp",
+    "why": "Student drug policy organizing and the psychedelic career pipeline"
+   },
+   {
+    "library": "npsa",
+    "why": "Networks of psychedelic societies and student groups"
+   },
+   {
+    "library": "global-psychedelic-society",
+    "why": "Networks of psychedelic societies and student groups"
+   },
+   {
+    "library": "labs",
+    "why": "IPN programs: Labs projects, mentorship and PsychedelX"
+   },
+   {
+    "library": "mentor",
+    "why": "IPN programs: Labs projects, mentorship and PsychedelX"
+   },
+   {
+    "library": "pdx",
+    "why": "IPN programs: Labs projects, mentorship and PsychedelX"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "harm-reduction"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Event producers plan the whole event (venue, program, logistics); volunteer coordinators recruit and support the people who staff it.",
+    "role": "role:world:event-producer"
+   }
+  ],
+  "field": "advocacy",
+  "id": "role:world:volunteer-coordinator",
+  "interests": [
+   "community-and-organizing"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Volunteer coordinator",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:event-harm-reduction-worker",
+   "role:world:peer-support-line-volunteer"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ccva"
+   }
+  ],
+  "summary": "Recruits, trains and supports volunteers for harm reduction services, events, support lines and campaigns.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:community-organizer-typical",
+  "kind": "typical",
+  "name": "Typical road to community organizing",
+  "place": "place:world",
+  "role": "role:world:community-organizer",
+  "sources": [
+   {
+    "source": "source:world:bls-human-service-assistants"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:lived-or-community-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:organizing-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:equity-advocate-typical",
+  "kind": "typical",
+  "name": "Typical road to reciprocity and equity work",
+  "place": "place:world",
+  "role": "role:world:equity-advocate",
+  "sources": [
+   {
+    "source": "source:world:nagoya-protocol"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:lived-or-community-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:access-benefit-sharing"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:organizing-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "route:world:fundraiser-typical",
+  "kind": "typical",
+  "name": "Typical road to fundraising",
+  "place": "place:world",
+  "role": "role:world:fundraiser",
+  "sources": [
+   {
+    "source": "source:world:bls-fundraisers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:bachelors-any"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:fundraising-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "route:world:network-coordinator-typical",
+  "kind": "typical",
+  "name": "Typical road to network coordination",
+  "place": "place:world",
+  "role": "role:world:network-coordinator",
+  "sources": [
+   {
+    "source": "source:world:bls-service-managers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:bachelors-any"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:organizing-experience"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:nonprofit-leadership"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "route:world:nonprofit-director-typical",
+  "kind": "typical",
+  "name": "Typical road to nonprofit leadership",
+  "place": "place:world",
+  "role": "role:world:nonprofit-director",
+  "sources": [
+   {
+    "source": "source:world:bls-service-managers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:bachelors-any"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:organizing-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:nonprofit-leadership"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:fundraising-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:patient-advocate-typical",
+  "kind": "typical",
+  "name": "Typical road to patient advocacy",
+  "place": "place:world",
+  "role": "role:world:patient-advocate",
+  "sources": [
+   {
+    "source": "source:us:pacb"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:lived-or-community-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:industry-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:policy-advocate-typical",
+  "kind": "typical",
+  "name": "Typical road to policy advocacy",
+  "place": "place:world",
+  "role": "role:world:policy-advocate",
+  "sources": [
+   {
+    "source": "source:world:bls-political-scientists"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:policy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:organizing-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:drug-control-law"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "route:world:program-officer-typical",
+  "kind": "typical",
+  "name": "Typical road to grantmaking",
+  "place": "place:world",
+  "role": "role:world:foundation-program-officer",
+  "sources": [
+   {
+    "source": "source:world:bls-service-managers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:bachelors-any"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:graduate-research-degree"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:nonprofit-leadership"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:student-organizer-typical",
+  "kind": "typical",
+  "name": "Starting or leading a chapter",
+  "place": "place:world",
+  "role": "role:world:student-organizer",
+  "sources": [
+   {
+    "source": "source:world:bls-human-service-assistants"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:organizing-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:volunteer-coordinator-typical",
+  "kind": "typical",
+  "name": "Typical road to volunteer coordination",
+  "place": "place:world",
+  "role": "role:world:volunteer-coordinator",
+  "sources": [
+   {
+    "source": "source:us:ccva"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:organizing-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:world:bls-fundraisers",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Fundraisers",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/business-and-financial/fundraisers.htm"
+ }
+]

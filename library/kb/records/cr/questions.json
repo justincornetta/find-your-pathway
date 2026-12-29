@@ -1,0 +1,150 @@
+[
+ {
+  "about": [
+   "issuer:cr:cppcr"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cr:addiction-credential",
+  "name": "Is there a certification for addiction counsellors in Costa Rica?",
+  "notes": "Check IAFA, the national institute on alcoholism and drug dependence.",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:ley-8204"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cr:cppcr"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cr:counselor-credential",
+  "name": "How are counsellors and psychotherapists regulated in Costa Rica?",
+  "notes": "No counselling licence was found; the separate guidance counsellors' college (orientación) covers educational and vocational counselling, not clinical therapy.",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:cppcr-incorporation"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:cr:psicologo"
+  ],
+  "answer": "Not published. The CPPCR's incorporation procedure says the executive director sets the course fee each year; the service portal lists only the ₡45,000 incorporation fee.",
+  "answered": "2026-12-07",
+  "askOf": "issuer:cr:cppcr",
+  "checked": "2026-12-07",
+  "id": "question:cr:cppcr-ethics-fee-verify",
+  "name": "What does the CPPCR ethics and deontology course cost?",
+  "notes": "Final pass Dec 7, 2026: the course fee is not published.",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:cppcr-incorporation"
+   },
+   {
+    "source": "source:cr:cppcr-pr-oci-005"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:cr:medico"
+  ],
+  "answer": "Not published for 2026-2027: the college says the amount is on its service platform. The first call in 2023 charged ₡125,000 for new graduates. Specialty registration fees are set by the governing board and not published.",
+  "answered": "2026-12-07",
+  "askOf": "issuer:cr:cmc",
+  "checked": "2026-12-07",
+  "id": "question:cr:ecom-fee-verify",
+  "name": "What does the ECOM-CR medical knowledge exam cost, and what does psychiatry specialty registration cost?",
+  "notes": "The college says a registration fee applies but does not publish it on the incorporation page.",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:cmc-incorporacion"
+   },
+   {
+    "source": "source:cr:ecom-2023"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cr:cppcr"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cr:mft-credential",
+  "name": "How are family therapists recognized in Costa Rica?",
+  "notes": "No separate licence found.",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:cppcr-incorporation"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cr:cmc"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cr:np-credential",
+  "name": "Does Costa Rica have nurse practitioners with prescribing authority?",
+  "notes": "Nurses belong to the nurses' college (monthly dues about ₡11,500); no NP role with prescribing was found.",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:cmc-incorporacion"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cr:cmc"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cr:pa-credential",
+  "name": "Does Costa Rica recognize physician assistants?",
+  "notes": "None found.",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:cmc-incorporacion"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cr:cppcr"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cr:peer-credential",
+  "name": "Is there a certification for peer support workers in Costa Rica?",
+  "notes": "None found.",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:ley-8204"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

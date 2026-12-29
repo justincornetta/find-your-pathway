@@ -1,0 +1,389 @@
+[
+ {
+  "amount": 680.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-az:bar-admission",
+  "id": "fee:us-az:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $680 (plus character and fitness fee).",
+  "per": "attempt",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-az:lcsw",
+  "id": "fee:us-az:lcsw-application",
+  "name": "LCSW application (by examination)",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:r4-6-215"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-az:lcsw",
+  "id": "fee:us-az:lcsw-renewal",
+  "name": "LCSW biennial renewal (first area of licensure)",
+  "notes": "$163 for each additional area renewed at the same time.",
+  "per": "period",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:r4-6-215"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-az:lisac",
+  "id": "fee:us-az:lisac-application",
+  "name": "LISAC application (by examination)",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:r4-6-215"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-az:lisac",
+  "id": "fee:us-az:lisac-renewal",
+  "name": "LISAC biennial renewal (first area of licensure)",
+  "notes": "$163 for each additional area renewed at the same time.",
+  "per": "period",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:r4-6-215"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-az:lmft",
+  "id": "fee:us-az:lmft-application",
+  "name": "LMFT application (by examination)",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:r4-6-215"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-az:lmft",
+  "id": "fee:us-az:lmft-renewal",
+  "name": "LMFT biennial renewal (first area of licensure)",
+  "notes": "$163 for each additional area renewed at the same time.",
+  "per": "period",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:r4-6-215"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-az:lpc",
+  "id": "fee:us-az:lpc-application",
+  "name": "LPC application (by examination)",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:r4-6-215"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-az:lpc",
+  "id": "fee:us-az:lpc-renewal",
+  "name": "LPC biennial renewal (first area of licensure)",
+  "notes": "$163 for each additional area renewed at the same time.",
+  "per": "period",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:r4-6-215"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-az:physician",
+  "id": "fee:us-az:md-application",
+  "name": "MD application",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:az-r4-16-205"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-az:physician",
+  "id": "fee:us-az:md-initial",
+  "name": "MD initial license",
+  "notes": "Prorated to the renewal date.",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:az-r4-16-205"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-az:physician",
+  "id": "fee:us-az:md-renewal",
+  "name": "MD license renewal",
+  "notes": "Every two years.",
+  "per": "period",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:az-r4-16-205"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-az:pa",
+  "id": "fee:us-az:pa-application",
+  "name": "PA application",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:azpa-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 370,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-az:pa",
+  "id": "fee:us-az:pa-license",
+  "name": "PA regular license",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:azpa-app"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-az:pharmacist",
+  "id": "fee:us-az:pharm-application",
+  "name": "Pharmacist application (by examination)",
+  "notes": "From the board's instructions dated June 16, 2020; check the current application before paying.",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:azpharm-instructions"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 180,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-az:pharmacist",
+  "id": "fee:us-az:pharm-initial",
+  "name": "Pharmacist initial licensure (biennial)",
+  "per": "period",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:r4-23-205"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 180,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-az:pharmacist",
+  "id": "fee:us-az:pharm-renewal",
+  "name": "Pharmacist licensure renewal (biennial)",
+  "per": "period",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:r4-23-205"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 350,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-az:psychologist",
+  "id": "fee:us-az:psy-application",
+  "name": "Psychology license application",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:r4-26-108"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-az:psychologist",
+  "id": "fee:us-az:psy-renewal",
+  "name": "Psychology license biennial renewal (active)",
+  "per": "period",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:r4-26-108"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-az:rnp-pd",
+  "id": "fee:us-az:rnp-certification",
+  "name": "Nurse practitioner initial certification",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:az-azbn-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-az:rnp-pd",
+  "id": "fee:us-az:rnp-prescribing",
+  "name": "Prescribing and dispensing authority",
+  "per": "once",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:az-azbn-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

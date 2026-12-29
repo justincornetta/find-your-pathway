@@ -1,0 +1,469 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-la:aprn",
+  "fees": [
+   "fee:us-la:aprn-application",
+   "fee:us-la:aprn-rx",
+   "fee:us-la:aprn-renewal"
+  ],
+  "id": "route:us-la:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-la",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-la:la-xlvii-3341"
+   },
+   {
+    "source": "source:us-la:la-aanp-np"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-la:aprn-collab"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-la:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-la:bar-exam-low",
+   "fee:us-la:bar-exam-high",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-la:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Louisiana)",
+  "place": "place:us-la",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:bar-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-la:lac",
+  "fees": [
+   "fee:us-la:lac-application",
+   "fee:us-la:lac-renewal"
+  ],
+  "id": "route:us-la:lac",
+  "kind": "original",
+  "name": "Licensed Addiction Counselor (LAC)",
+  "place": "place:us-la",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-la:la-lxxx-701"
+   },
+   {
+    "source": "source:us-la:la-adra-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-la:lac-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-la:lac-education"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-la:lac-practicum"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-la:lac-hours"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-la:lac-exams"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-la:lcsw",
+  "fees": [
+   "fee:us-la:lcsw-application",
+   "fee:us-la:lcsw-renewal"
+  ],
+  "id": "route:us-la:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-la",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-la:la-xxv-503"
+   },
+   {
+    "source": "source:us-la:la-xxv-313"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-la:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-la:lmft",
+  "fees": [
+   "fee:us-la:lmft-application",
+   "fee:us-la:lmft-renewal"
+  ],
+  "id": "route:us-la:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-la",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-la:la-lpc-application"
+   },
+   {
+    "source": "source:us-la:la-lmft-app-form"
+   },
+   {
+    "source": "source:us-la:la-lmft-page"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-la:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-la:lpc",
+  "fees": [
+   "fee:us-la:lpc-application",
+   "fee:us-la:lpc-renewal"
+  ],
+  "id": "route:us-la:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-la",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-la:la-lpc-application"
+   },
+   {
+    "source": "source:us-la:la-lpc-app-form"
+   },
+   {
+    "source": "source:us-la:la-lpc-page"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-la:lpc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-la:lpc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-la:medical-psychologist",
+  "fees": [
+   "fee:us-la:mp-license",
+   "fee:us-la:mp-renewal"
+  ],
+  "id": "route:us-la:medical-psychologist",
+  "kind": "original",
+  "name": "Medical Psychologist (MP)",
+  "place": "place:us-la",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-la:la-lsbme-mp"
+   },
+   {
+    "source": "source:us-la:la-xlv-233"
+   },
+   {
+    "source": "source:us-la:la-xlv-235"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-la:mp-psych-license"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-la:mp-masters"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-la:mp-pep"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-la:pa",
+  "fees": [
+   "fee:us-la:pa-application",
+   "fee:us-la:pa-renewal"
+  ],
+  "id": "route:us-la:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-la",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-la:la-lsbme-pa"
+   },
+   {
+    "source": "source:us-la:la-xlv-149"
+   },
+   {
+    "source": "source:us-la:la-xlv-153"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-la:pharmacist",
+  "fees": [
+   "fee:us-la:pharm-application",
+   "fee:us-la:pharm-renewal"
+  ],
+  "id": "route:us-la:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-la",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-la:la-liii-115"
+   },
+   {
+    "source": "source:us-la:la-pharm-fee-rule"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-la:physician",
+  "fees": [
+   "fee:us-la:md-application",
+   "fee:us-la:md-renewal"
+  ],
+  "id": "route:us-la:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-la",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-la:la-xlv-physician-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-la:pgy"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-la:pss",
+  "fees": [
+   "fee:us-la:pss-training"
+  ],
+  "id": "route:us-la:pss",
+  "kind": "original",
+  "name": "Peer Support Specialist (PSS)",
+  "place": "place:us-la",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-la:la-ldh-pss"
+   },
+   {
+    "source": "source:us-la:la-act-767-digest"
+   },
+   {
+    "source": "source:us-la:la-sb426-digest"
+   },
+   {
+    "source": "source:us-la:la-pss-training-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-la:pss-eligibility"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-la:pss-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-la:psychologist",
+  "fees": [
+   "fee:us-la:psy-application",
+   "fee:us-la:psy-oral",
+   "fee:us-la:psy-renewal"
+  ],
+  "id": "route:us-la:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-la",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-la:la-lxiii-703"
+   },
+   {
+    "source": "source:us-la:la-lxiii-601"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-la:psy-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-la:psy-oral"
+   }
+  ],
+  "type": "route"
+ }
+]

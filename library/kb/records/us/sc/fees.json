@@ -1,0 +1,516 @@
+[
+ {
+  "amount": 30,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:aprn-np",
+  "id": "fee:us-sc:aprn-initial",
+  "name": "Initial APRN license (current South Carolina RN)",
+  "notes": "Endorsement from another state is $140; prescriptive authority application $20.",
+  "per": "once",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 105,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:aprn-np",
+  "id": "fee:us-sc:aprn-renewal",
+  "name": "APRN renewal",
+  "notes": "Prescriptive authority renewal adds $145.",
+  "per": "period",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 1500.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-sc:bar-admission",
+  "id": "fee:us-sc:bar-exam-high",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $1,000 / $1,500.",
+  "per": "attempt",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 1000.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-sc:bar-admission",
+  "id": "fee:us-sc:bar-exam-low",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $1,000 / $1,500.",
+  "per": "attempt",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:cpss",
+  "id": "fee:us-sc:cpss-cert-member",
+  "name": "Certification fee (Addiction Professionals of South Carolina member)",
+  "notes": "The manual's fee table prints two columns; the lower figures are the member rates, since the manual says membership reduces certification fees.",
+  "per": "once",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-apsc-manual"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:cpss",
+  "id": "fee:us-sc:cpss-cert-nonmember",
+  "name": "Certification fee (nonmember)",
+  "per": "once",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-apsc-manual"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 45,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:cpss",
+  "id": "fee:us-sc:cpss-recert-member",
+  "name": "Recertification every two years (member)",
+  "notes": "40 continuing education hours every two years, 12 in ethics and at least 24 attended live; late fee $50 within 90 days after expiry.",
+  "per": "period",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-apsc-manual"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:cpss",
+  "id": "fee:us-sc:cpss-recert-nonmember",
+  "name": "Recertification every two years (nonmember)",
+  "notes": "Late fee $50.",
+  "per": "period",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-apsc-manual"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-sc:cpss",
+  "id": "fee:us-sc:cpss-training",
+  "name": "Training and certification test",
+  "notes": "Plus a $32 seat fee.",
+  "per": "once",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-cpss-training"
+   },
+   {
+    "source": "source:us-sc:sc-cpss-copeland"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 130,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:lac",
+  "id": "fee:us-sc:lac-initial",
+  "name": "Initial license",
+  "per": "once",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:lac",
+  "id": "fee:us-sc:lac-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 45,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:lisw-cp",
+  "id": "fee:us-sc:lisw-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-sw-fees"
+   },
+   {
+    "source": "source:us-sc:sc-lisw-req"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 90,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:lisw-cp",
+  "id": "fee:us-sc:lisw-renewal",
+  "name": "Biennial renewal",
+  "notes": "Late fee $50.",
+  "per": "period",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-sw-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 130,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:lmft",
+  "id": "fee:us-sc:lmft-initial",
+  "name": "Initial license",
+  "per": "once",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:lmft",
+  "id": "fee:us-sc:lmft-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:lpc",
+  "id": "fee:us-sc:lpc-associate-application",
+  "name": "Associate application",
+  "notes": "Paid when the application is sent to the board.",
+  "per": "once",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-lpca-pkg"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 130,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:lpc",
+  "id": "fee:us-sc:lpc-initial",
+  "name": "Initial license",
+  "per": "once",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:lpc",
+  "id": "fee:us-sc:lpc-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:physician",
+  "id": "fee:us-sc:md-license",
+  "name": "Permanent license",
+  "per": "once",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 140,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:physician",
+  "id": "fee:us-sc:md-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 110,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:pa",
+  "id": "fee:us-sc:pa-initial",
+  "name": "Initial license",
+  "notes": "Prescriptive authority $40.",
+  "per": "once",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 45,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:pa",
+  "id": "fee:us-sc:pa-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:pharmacist",
+  "id": "fee:us-sc:pharm-exam-app",
+  "name": "Application for examination",
+  "notes": "NAPLEX and MPJE fees are paid to NABP.",
+  "per": "once",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-pharm-fees"
+   },
+   {
+    "source": "source:us-sc:sc-pharm-exam"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 98,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:pharmacist",
+  "id": "fee:us-sc:pharm-license",
+  "name": "Pharmacist license",
+  "per": "once",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-pharm-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 98,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:pharmacist",
+  "id": "fee:us-sc:pharm-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-pharm-fees"
+   },
+   {
+    "source": "source:us-sc:sc-pharm-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:psychologist",
+  "id": "fee:us-sc:psy-application",
+  "name": "Preliminary and formal application",
+  "per": "once",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-psy-fees"
+   },
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 395,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-sc:psychologist",
+  "id": "fee:us-sc:psy-renewal",
+  "name": "Biennial renewal",
+  "notes": "Late fee $75.",
+  "per": "period",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-psy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

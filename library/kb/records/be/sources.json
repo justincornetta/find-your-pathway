@@ -1,0 +1,167 @@
+[
+ {
+  "id": "source:be:ar-2017",
+  "kind": "regulation",
+  "name": "Royal Decree of Sept 6, 2017 regulating narcotic and psychotropic substances (updated to June 23, 2026)",
+  "place": "place:be",
+  "publisher": "Justel (Service public fédéral Justice)",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ejustice.just.fgov.be/eli/arrete/2017/09/06/2017031231/justel"
+ },
+ {
+  "id": "source:be:avocats-be-becoming-lawyer",
+  "kind": "agency_page",
+  "name": "Becoming a lawyer: three-year traineeship and the CAPA",
+  "place": "place:be",
+  "publisher": "Avocats.be (Ordre des Barreaux francophones et germanophone)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.avocats.be/en/becoming-lawyer"
+ },
+ {
+  "id": "source:be:compsy-clinician",
+  "kind": "agency_page",
+  "name": "Psychologists' Commission: clinical psychologist, visa and recognition (internship abolished from Jan 1, 2026)",
+  "place": "place:be",
+  "publisher": "Commission des Psychologues",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.compsy.be/thematiques/le-psychologue/psychologue-clinicien"
+ },
+ {
+  "id": "source:be:compsy-fees",
+  "kind": "fee_schedule",
+  "name": "Psychologists' Commission: registration fees (95 euros a year; 10 in the year of graduation)",
+  "place": "place:be",
+  "publisher": "Commission des Psychologues",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.compsy.be/frais-d-inscription"
+ },
+ {
+  "id": "source:be:fwb-allocations-etudes",
+  "kind": "agency_page",
+  "name": "Allocations d'études (aides-etudes.cfwb.be)",
+  "place": "place:be",
+  "publisher": "Fédération Wallonie-Bruxelles",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://aides-etudes.cfwb.be/"
+ },
+ {
+  "id": "source:be:nct06378229",
+  "kind": "dataset",
+  "name": "ClinicalTrials.gov NCT06378229: psilocybin for hospitalized patients with treatment-resistant depression (Ghent University Hospital)",
+  "place": "place:be",
+  "publisher": "ClinicalTrials.gov",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://clinicaltrials.gov/study/NCT06378229"
+ },
+ {
+  "id": "source:be:ordomedic-visa",
+  "kind": "agency_page",
+  "name": "Order of Physicians: visa",
+  "place": "place:be",
+  "publisher": "Ordre des médecins",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ordomedic.be/fr/avis/autorite/visa"
+ },
+ {
+  "id": "source:be:ordre-pharma",
+  "kind": "agency_page",
+  "name": "Order of Pharmacists: registration (free; annual dues apply)",
+  "place": "place:be",
+  "publisher": "Ordre des pharmaciens",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ordredespharmaciens.be/lordre-mission-et-historique/demande-dinscription-lordre-des-pharmaciens"
+ },
+ {
+  "id": "source:be:psyaccess-belgium",
+  "kind": "agency_page",
+  "name": "PsyAccess: psychedelic therapy in Belgium, every legal route (Sept 2026; Brugmann alcohol use disorder trial)",
+  "place": "place:be",
+  "publisher": "PsyAccess",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://psyaccess.health/guides/access-belgium/"
+ },
+ {
+  "id": "source:be:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Belgium: Avocat / Advocaat / Rechtsanwalt",
+  "place": "place:be",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656423"
+ },
+ {
+  "id": "source:be:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Belgium: Infirmier responsable de soins généraux / Verpleegkundige verantwoordelijk voor algemene zorg (nurse responsible for general care)",
+  "place": "place:be",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/654686"
+ },
+ {
+  "id": "source:be:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Belgium: Ergothérapeute / Ergotherapeut (occupational therapist)",
+  "place": "place:be",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/658527"
+ },
+ {
+  "id": "source:be:spf-psychologist",
+  "kind": "agency_page",
+  "name": "FPS Public Health: clinical psychologist (recognition and visa)",
+  "place": "place:be",
+  "publisher": "SPF Santé publique",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.health.belgium.be/fr/professionnels/professionnels-sante/sante-humaine/professions-sante/acces-aux-professions-soins-sante/professions-sante-mentale/psychologue-clinicienne"
+ },
+ {
+  "id": "source:be:spf-visa",
+  "kind": "agency_page",
+  "name": "FPS Public Health: visa portal for health professions",
+  "place": "place:be",
+  "publisher": "SPF Santé publique",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.health.belgium.be/fr/outils/portail-visas-professions-sante"
+ },
+ {
+  "id": "source:be:vlaanderen-studietoelage",
+  "kind": "agency_page",
+  "name": "Allocations d’études pour l’enseignement supérieur (studietoelage)",
+  "place": "place:be",
+  "publisher": "Vlaamse overheid",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.vlaanderen.be/fr/allocations-detudes-pour-lenseignement-superieur"
+ }
+]

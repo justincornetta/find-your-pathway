@@ -1,0 +1,89 @@
+[
+ {
+  "id": "source:ee:eurydice-funding",
+  "kind": "agency_page",
+  "name": "Estonia: higher education funding",
+  "place": "place:ee",
+  "publisher": "Eurydice (European Commission)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://eurydice.eacea.ec.europa.eu/eurypedia/estonia/higher-education-funding"
+ },
+ {
+  "basis": "Full-time study in Estonian at public universities is free.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:ee:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Estonia",
+  "per": "year",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:ee:eurydice-funding"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Full-time study in Estonian at public universities is free.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:ee:graduate",
+  "level": "graduate",
+  "low": 0,
+  "name": "Graduate degree tuition, Estonia",
+  "per": "year",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:ee:eurydice-funding"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Full-time study in Estonian at public universities is free. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:ee:medicine",
+  "level": "medicine",
+  "low": 0,
+  "name": "Medical school tuition, Estonia",
+  "per": "year",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:ee:eurydice-funding"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Full-time study in Estonian at public universities is free. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:ee:professional",
+  "level": "professional",
+  "low": 0,
+  "name": "Law and pharmacy degree tuition, Estonia",
+  "per": "year",
+  "place": "place:ee",
+  "sources": [
+   {
+    "source": "source:ee:eurydice-funding"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

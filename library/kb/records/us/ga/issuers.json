@@ -1,0 +1,120 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ga:adacbga",
+  "kind": "board",
+  "name": "Alcohol and Drug Abuse Certification Board of Georgia (ADACBGA)",
+  "notes": "Nonprofit IC&RC member board that issues Georgia's addiction counselor certifications.",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-adacbga-cadc-ii"
+   },
+   {
+    "source": "source:us-ga:ga-cacj-practitioners"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://adacbga.org"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-ga:bar-admissions",
+  "kind": "board",
+  "name": "Georgia bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ga:composite-board",
+  "kind": "board",
+  "name": "Georgia Composite Board of Professional Counselors, Social Workers and Marriage and Family Therapists",
+  "notes": "Licenses APCs and LPCs, LMSWs and LCSWs, and AMFTs and LMFTs under O.C.G.A. 43-10A.",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-lpc-guide"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://sos.ga.gov/board-professional-counselors-social-workers-and-marriage-family-therapists"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ga:dbhdd",
+  "kind": "board",
+  "name": "Georgia Department of Behavioral Health and Developmental Disabilities (DBHDD)",
+  "notes": "Certifies peer specialists; the Georgia Mental Health Consumer Network runs the mental health track.",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-dbhdd-cps"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dbhdd.georgia.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ga:medical-board",
+  "kind": "board",
+  "name": "Georgia Composite Medical Board (GCMB)",
+  "notes": "Licenses MDs, DOs and physician assistants, and approves APRN nurse protocol agreements.",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-physician"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://medicalboard.georgia.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ga:nursing-board",
+  "kind": "board",
+  "name": "Georgia Board of Nursing",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-410-11-14"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://sos.ga.gov/georgia-board-nursing"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ga:pharmacy-board",
+  "kind": "board",
+  "name": "Georgia Board of Pharmacy",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-pharmacy-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://gbp.georgia.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ga:psychology-board",
+  "kind": "board",
+  "name": "Georgia State Board of Examiners of Psychologists",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-psych-instructions"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://sos.ga.gov/georgia-state-board-examiners-psychologists"
+ }
+]

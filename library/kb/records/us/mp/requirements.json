@@ -1,0 +1,241 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mp:cac-degree",
+  "kind": "degree",
+  "name": "Bachelor's degree in addiction counseling or an allied mental health field with 450 clock hours of substance use topics",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-addiction"
+   }
+  ],
+  "summary": "Including six hours of ethics and six on bloodborne and other pathogens.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mp:cac-exam",
+  "kind": "exam",
+  "name": "Pass the NCAC II, NBCC EMAC or IC&RC AADC exam",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-addiction"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mp:cac-hours",
+  "kind": "supervised_hours",
+  "name": "6,000 hours of supervised work (or three years full time) with 600 hours of direct client work",
+  "place": "place:us-mp",
+  "quantity": {
+   "unit": "hours",
+   "value": 6000
+  },
+  "sources": [
+   {
+    "source": "source:us-mp:mp-addiction"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mp:lcsw-exp",
+  "kind": "supervised_hours",
+  "name": "Two years of full-time post-graduate clinical social work under qualified supervision",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-2300"
+   }
+  ],
+  "summary": "At least one hour of supervision a week in an agency providing diagnosis and psychotherapy.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mp:lmhc-exam",
+  "kind": "exam",
+  "name": "Pass the NCE, NCMHCE or Certified Rehabilitation Counselor exam",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-4600"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mp:lmhc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-graduate practice over two to four years, with 100 hours of face-to-face supervision",
+  "place": "place:us-mp",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-mp:mp-4600"
+   }
+  ],
+  "summary": "Half the supervision individual and half in person.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mp:lmhc-practicum",
+  "kind": "practicum",
+  "name": "Two terms of supervised mental health practicum with 300 hours of client contact",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-4600"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mp:md-training",
+  "kind": "position",
+  "name": "Three years of accredited postgraduate training",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-4200"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mp:mft-exam",
+  "kind": "exam",
+  "name": "Pass the AMFTRB national exam or the California LMFT exam",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-mft"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mp:mft-hours",
+  "kind": "supervised_hours",
+  "name": "Two years and 3,000 hours of post-graduate supervised experience, with 1,000 client contact hours",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-mft"
+   }
+  ],
+  "summary": "At least 200 hours of supervision (100 individual, 100 group).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mp:mft-practicum",
+  "kind": "practicum",
+  "name": "400-hour supervised practicum with 150 hours of face-to-face counseling",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-mft"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mp:pharm-license",
+  "kind": "holds_credential",
+  "name": "Hold a current pharmacist license in a U.S. state or Canadian province",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-pharm-app"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mp:prs-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Peer Recovery exam",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-icrc"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mp:psy-exam",
+  "kind": "exam",
+  "name": "Pass the board's written examination",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-4900"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-mp:psy-hours",
+  "kind": "supervised_hours",
+  "name": "300-hour practicum and two years of supervised experience totaling 3,000 hours",
+  "place": "place:us-mp",
+  "sources": [
+   {
+    "source": "source:us-mp:mp-4900"
+   }
+  ],
+  "summary": "At least 1,500 hours as an internship; the rest pre-internship or postdoctoral.",
+  "type": "requirement"
+ }
+]

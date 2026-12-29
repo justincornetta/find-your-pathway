@@ -1,0 +1,218 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "American Samoa's compiled regulations.",
+  "id": "term:us-as:asac",
+  "name": "ASAC",
+  "place": "place:us-as",
+  "refs": [
+   "credential:us-as:sw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "stands": "American Samoa Administrative Code",
+  "type": "term",
+  "url": "https://osas.as/_files/ugd/4c56eb_c7207c301ded40fc97efb46bd7fd55d4.pdf"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "American Samoa's compiled statutes, cited as A.S.C.A.",
+  "id": "term:us-as:asca",
+  "name": "ASCA",
+  "place": "place:us-as",
+  "refs": [
+   "credential:us-as:sw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "stands": "American Samoa Code Annotated",
+  "type": "term",
+  "url": "https://asbar.org/code-annotated/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "U.S. commonwealth in the western Pacific.",
+  "id": "term:us-as:cnmi",
+  "name": "CNMI",
+  "place": "place:us-as",
+  "refs": [
+   "credential:us-as:csac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-as:as-icrc"
+   }
+  ],
+  "stands": "Commonwealth of the Northern Mariana Islands",
+  "type": "term",
+  "url": "https://gov.mp"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The Pacific board's addiction counselor credential.",
+  "id": "term:us-as:csac",
+  "name": "CSAC",
+  "place": "place:us-as",
+  "refs": [
+   "credential:us-as:csac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-as:as-icrc"
+   }
+  ],
+  "stands": "Certified Substance Abuse Counselor",
+  "type": "term",
+  "url": "https://www.pbhcc.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "U.S. body that certifies international medical graduates.",
+  "id": "term:us-as:ecfmg",
+  "name": "ECFMG",
+  "place": "place:us-as",
+  "refs": [
+   "credential:us-as:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "stands": "Educational Commission for Foreign Medical Graduates",
+  "type": "term",
+  "url": "https://www.ecfmg.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Former U.S. exam for international medical graduates.",
+  "id": "term:us-as:fmgems",
+  "name": "FMGEMS",
+  "place": "place:us-as",
+  "refs": [
+   "credential:us-as:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "stands": "Foreign Medical Graduate Examination in the Medical Sciences",
+  "type": "term",
+  "url": "https://osas.as/_files/ugd/4c56eb_c7207c301ded40fc97efb46bd7fd55d4.pdf"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Pacific nation in free association with the U.S.",
+  "id": "term:us-as:fsm",
+  "name": "FSM",
+  "place": "place:us-as",
+  "refs": [
+   "credential:us-as:csac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-as:as-icrc"
+   }
+  ],
+  "stands": "Federated States of Micronesia",
+  "type": "term",
+  "url": "https://gov.fm"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Publishes the American Samoa Administrative Code.",
+  "id": "term:us-as:osas",
+  "name": "OSAS",
+  "place": "place:us-as",
+  "refs": [
+   "credential:us-as:sw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "stands": "Office of the Secretary of American Samoa",
+  "type": "term",
+  "url": "https://osas.as"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regional council that runs the Pacific certification board.",
+  "id": "term:us-as:pbhcc",
+  "name": "PBHCC",
+  "place": "place:us-as",
+  "refs": [
+   "credential:us-as:csac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-as:as-icrc"
+   }
+  ],
+  "stands": "Pacific Behavioral Health Collaborating Council",
+  "type": "term",
+  "url": "https://www.pbhcc.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The Pacific board's peer credential.",
+  "id": "term:us-as:prs",
+  "name": "PRS",
+  "place": "place:us-as",
+  "refs": [
+   "credential:us-as:prs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-as:as-icrc"
+   }
+  ],
+  "stands": "Peer Recovery Specialist",
+  "type": "term",
+  "url": "https://www.pbhcc.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regional IC&RC board for the U.S.-affiliated Pacific islands.",
+  "id": "term:us-as:psamhcb",
+  "name": "PSAMHCB",
+  "place": "place:us-as",
+  "refs": [
+   "credential:us-as:csac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-as:as-icrc"
+   }
+  ],
+  "stands": "Pacific Substance Abuse Mental Health Certification Board",
+  "type": "term",
+  "url": "https://www.pbhcc.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Pacific nation in free association with the U.S.",
+  "id": "term:us-as:rmi",
+  "name": "RMI",
+  "place": "place:us-as",
+  "refs": [
+   "credential:us-as:csac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-as:as-icrc"
+   }
+  ],
+  "stands": "Republic of the Marshall Islands",
+  "type": "term",
+  "url": "https://rmigovernment.org"
+ }
+]

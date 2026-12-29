@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Public Health Code art. L. 3421-1; Arrêté of Feb 22, 1990, Annexes III and IV",
+  "id": "rule:fr:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:fr",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:fr:arrete-1990"
+   },
+   {
+    "source": "source:fr:csp-l3421-1"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "mescaline",
+   "dmt"
+  ],
+  "summary": "Illegal. Psilocybin, psilocin, LSD, MDMA and mescaline are classified narcotics, and so are hallucinogenic mushrooms and the plants used in ayahuasca. Any illicit use is a crime punishable by one year in prison and a 3,750-euro fine, which prosecutors can settle with a fixed fine of 500 euros. There is no psychedelic therapy route outside authorised clinical trials.",
+  "type": "rule"
+ }
+]

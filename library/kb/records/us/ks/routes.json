@@ -1,0 +1,415 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ks:aprn",
+  "fees": [
+   "fee:us-ks:aprn-application",
+   "fee:us-ks:aprn-renewal"
+  ],
+  "id": "route:us-ks:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-ks",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-hb2279"
+   },
+   {
+    "source": "source:us-ks:ks-ksbn-2022"
+   },
+   {
+    "source": "source:us-ks:ks-ksbn-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-ks:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-ks:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-ks:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Kansas)",
+  "place": "place:us-ks",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ks:kcps",
+  "id": "route:us-ks:kcps",
+  "kind": "original",
+  "name": "Kansas Certified Peer Specialist (KCPS)",
+  "place": "place:us-ks",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-kcps-app"
+   },
+   {
+    "source": "source:us-ks:ks-kdads-certs"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ks:kcps-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ks:kcps-intraining"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ks:lcac",
+  "fees": [
+   "fee:us-ks:lcac-application",
+   "fee:us-ks:lcac-exam",
+   "fee:us-ks:lcac-license",
+   "fee:us-ks:lcac-renewal"
+  ],
+  "id": "route:us-ks:lcac",
+  "kind": "original",
+  "name": "Licensed Clinical Addiction Counselor (LCAC)",
+  "place": "place:us-ks",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ac-page"
+   },
+   {
+    "source": "source:us-ks:ks-102-7-6"
+   },
+   {
+    "source": "source:us-ks:ks-triad"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-ks:lcac-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ks:lcac-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ks:lcac-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ks:lcmft",
+  "fees": [
+   "fee:us-ks:lcmft-application",
+   "fee:us-ks:lcmft-license",
+   "fee:us-ks:lcmft-renewal"
+  ],
+  "id": "route:us-ks:lcmft",
+  "kind": "original",
+  "name": "Licensed Clinical Marriage and Family Therapist (LCMFT)",
+  "place": "place:us-ks",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-65-6404"
+   },
+   {
+    "source": "source:us-ks:ks-mft-page"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:amftrb"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ks:lcmft-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ks:lcpc",
+  "fees": [
+   "fee:us-ks:lcpc-application",
+   "fee:us-ks:lcpc-license",
+   "fee:us-ks:lcpc-renewal"
+  ],
+  "id": "route:us-ks:lcpc",
+  "kind": "original",
+  "name": "Licensed Clinical Professional Counselor (LCPC)",
+  "place": "place:us-ks",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-3-7a"
+   },
+   {
+    "source": "source:us-ks:ks-lcpc-app"
+   },
+   {
+    "source": "source:us-ks:ks-102-3-2"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:nce"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ks:lcpc-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ks:ncmhce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ks:lscsw",
+  "fees": [
+   "fee:us-ks:lscsw-application",
+   "fee:us-ks:lscsw-license",
+   "fee:us-ks:lscsw-renewal"
+  ],
+  "id": "route:us-ks:lscsw",
+  "kind": "original",
+  "name": "Licensed Specialist Clinical Social Worker (LSCSW)",
+  "place": "place:us-ks",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-102-2-12"
+   },
+   {
+    "source": "source:us-ks:ks-102-2-3"
+   },
+   {
+    "source": "source:us-ks:ks-sw-fees-2023"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ks:lscsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ks:pa",
+  "fees": [
+   "fee:us-ks:pa-application",
+   "fee:us-ks:pa-renewal"
+  ],
+  "id": "route:us-ks:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-ks",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-ksbha-fees"
+   },
+   {
+    "source": "source:us-ks:ks-65-28a03"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ks:pa-request"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ks:pharmacist",
+  "fees": [
+   "fee:us-ks:pharm-exam-application",
+   "fee:us-ks:pharm-renewal"
+  ],
+  "id": "route:us-ks:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-ks",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-68-11-1"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ks:physician",
+  "fees": [
+   "fee:us-ks:md-application"
+  ],
+  "id": "route:us-ks:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-ks",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-100-11-1"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ks:pgy"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ks:psychologist",
+  "fees": [
+   "fee:us-ks:psy-application",
+   "fee:us-ks:psy-license",
+   "fee:us-ks:psy-renewal"
+  ],
+  "id": "route:us-ks:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-ks",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-psy-faq"
+   },
+   {
+    "source": "source:us-ks:ks-102-1-13"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ks:psy-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ }
+]

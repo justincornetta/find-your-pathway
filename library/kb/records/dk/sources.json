@@ -1,0 +1,101 @@
+[
+ {
+  "id": "source:dk:bek-euforiserende",
+  "kind": "regulation",
+  "name": "Executive Order on euphoriant substances (in force March 29, 2026), List A including psilocybin and psilocybin mushrooms",
+  "place": "place:dk",
+  "publisher": "Retsinformation",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.retsinformation.dk/eli/lta/2026/405/dan/pdf"
+ },
+ {
+  "id": "source:dk:bek-gebyr",
+  "kind": "regulation",
+  "name": "Executive Order 1662/2025 on fees for authorisation of health professionals (2026 level)",
+  "place": "place:dk",
+  "publisher": "Retsinformation",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.retsinformation.dk/eli/lta/2025/1662/pdf"
+ },
+ {
+  "id": "source:dk:ejustice-lawyer-training",
+  "kind": "agency_page",
+  "name": "Initial training of lawyers in the European Union: Denmark",
+  "place": "place:dk",
+  "publisher": "European e-Justice Portal",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://e-justice.europa.eu/topics/trainings-judicial-networks-and-agencies/training-justice-professionals/national-training-systems/initial-training-lawyers-european-union/dk_en"
+ },
+ {
+  "id": "source:dk:ku-noesis",
+  "kind": "agency_page",
+  "name": "University of Copenhagen: NOESIS, Copenhagen University Clinic for Psychedelic Research",
+  "place": "place:dk",
+  "publisher": "University of Copenhagen",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psy.ku.dk/noesis/"
+ },
+ {
+  "id": "source:dk:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Denmark: Advokat",
+  "place": "place:dk",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/658450"
+ },
+ {
+  "id": "source:dk:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Denmark: Sygeplejerske (nurse responsible for general care)",
+  "place": "place:dk",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655584"
+ },
+ {
+  "id": "source:dk:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Denmark: Ergoterapeut (occupational therapist)",
+  "place": "place:dk",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/657435"
+ },
+ {
+  "id": "source:dk:stps-psychologists",
+  "kind": "agency_page",
+  "name": "Danish Patient Safety Authority: authorisation of psychologists (from Jan 1, 2026)",
+  "place": "place:dk",
+  "publisher": "Styrelsen for Patientsikkerhed",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://stps.dk/sundhedsfaglig/autorisation/om-autorisationer/autorisation-af-psykologer"
+ },
+ {
+  "id": "source:dk:su-satser",
+  "kind": "agency_page",
+  "name": "SU-satser (7.608 kroner før skat a month for students living away from home in higher education, 2027)",
+  "place": "place:dk",
+  "publisher": "Uddannelses- og Forskningsstyrelsen (SU)",
+  "retrieved": "2026-12-24",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.su.dk/satser/"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "More than 125 bachelor's tuition scholarships each year for students at the University of Belize.",
+  "eligibility": "Belizean students at the University of Belize. Apply on the form from your area representative or the Ministry of Education.",
+  "id": "funding:bz:government-scholarships",
+  "kind": "scholarship",
+  "levels": [
+   "bachelors"
+  ],
+  "name": "Minister of Education and Area Representative Scholarships",
+  "place": "place:bz",
+  "provider": "Ministry of Education, Culture, Science and Technology",
+  "sources": [
+   {
+    "source": "source:bz:ub-scholarships"
+   }
+  ],
+  "type": "funding",
+  "url": "https://ub.edu.bz/?p=474"
+ },
+ {
+  "amount": {
+   "currency": "BZD",
+   "high": 2000,
+   "per": "year"
+  },
+  "checked": "2026-12-28",
+  "covers": "Up to $2,000 a year for two years at a tertiary institution in Belize.",
+  "eligibility": "Belizean-born students accepted to a tertiary institution in Belize, with at least a 3.0 grade point average.",
+  "id": "funding:bz:ssb-scholarship",
+  "kind": "scholarship",
+  "levels": [
+   "associate"
+  ],
+  "name": "Social Security Board scholarship",
+  "place": "place:bz",
+  "provider": "Social Security Board, Belize",
+  "sources": [
+   {
+    "source": "source:bz:ssb-scholarships"
+   },
+   {
+    "source": "source:bz:ub-scholarships"
+   }
+  ],
+  "type": "funding",
+  "url": "https://socialsecurity.org.bz/?p=14968"
+ }
+]

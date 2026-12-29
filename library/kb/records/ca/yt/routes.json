@@ -1,0 +1,193 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-yt:lawyer",
+  "id": "route:ca-yt:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Yukon)",
+  "place": "place:ca-yt",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:bar-admission-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-yt:np",
+  "id": "route:ca-yt:np",
+  "kind": "original",
+  "name": "Nurse practitioner licence",
+  "place": "place:ca-yt",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-nursing"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-yt:np-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-yt:pharmacist",
+  "id": "route:ca-yt:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist licence (full)",
+  "place": "place:ca-yt",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-pharmacist"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:pebc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-yt:physician",
+  "id": "route:ca-yt:physician",
+  "kind": "original",
+  "name": "Medical licence",
+  "place": "place:ca-yt",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-registers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:mccqe"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:ca:specialty-certification"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-yt:psychiatric-nurse",
+  "fees": [
+   "fee:ca-yt:rpn-registration"
+  ],
+  "id": "route:ca-yt:psychiatric-nurse",
+  "kind": "original",
+  "name": "Registered psychiatric nurse certificate",
+  "place": "place:ca-yt",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-rpn"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ca-yt:rpn-education"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-yt:rpnce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-09",
+  "credential": "credential:ca-yt:psychologist",
+  "fees": [
+   "fee:ca-yt:psy-application",
+   "fee:ca-yt:psy-registration",
+   "fee:ca-yt:psy-certificate"
+  ],
+  "id": "route:ca-yt:psychologist",
+  "kind": "original",
+  "name": "Psychologist certificate",
+  "place": "place:ca-yt",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-psychologist"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-yt:registered-nurse",
+  "id": "route:ca-yt:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Yukon)",
+  "place": "place:ca-yt",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ca:ccrnr-registered-nurses"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ca:rn-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:nclex-rn"
+   }
+  ],
+  "type": "route"
+ }
+]

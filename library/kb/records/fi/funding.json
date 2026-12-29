@@ -1,0 +1,28 @@
+[
+ {
+  "amount": {
+   "currency": "EUR",
+   "high": 279.38,
+   "per": "month"
+  },
+  "checked": "2026-12-24",
+  "covers": "€279.38 a month in 2026 for a higher education student living on their own, plus a state-guaranteed student loan and a housing supplement.",
+  "eligibility": "Full-time students in higher education in Finland who make adequate progress; your own income must stay under a yearly limit. The rules change from 1 August 2027.",
+  "id": "funding:fi:kela-opintoraha",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Kela study grant (opintoraha)",
+  "place": "place:fi",
+  "provider": "Kela (Social Insurance Institution of Finland)",
+  "sources": [
+   {
+    "source": "source:fi:kela-opintoraha-2026"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.kela.fi/opintoraha-korkeakoulussa"
+ }
+]

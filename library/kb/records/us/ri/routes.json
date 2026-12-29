@@ -1,0 +1,430 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ri:aprn-cnp",
+  "fees": [
+   "fee:us-ri:aprn-application",
+   "fee:us-ri:aprn-renewal"
+  ],
+  "id": "route:us-ri:aprn-cnp",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse, Certified Nurse Practitioner (APRN-CNP)",
+  "place": "place:us-ri",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   },
+   {
+    "source": "source:us-ri:ri-aprn-aanp"
+   },
+   {
+    "source": "source:us-ri:ri-aprn-rule"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-ri:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-ri:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-ri:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Rhode Island)",
+  "place": "place:us-ri",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ri:cprs",
+  "fees": [
+   "fee:us-ri:cprs-application",
+   "fee:us-ri:cprs-recert"
+  ],
+  "id": "route:us-ri:cprs",
+  "kind": "original",
+  "name": "Certified Peer Recovery Specialist (CPRS)",
+  "place": "place:us-ri",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-peer-faq"
+   },
+   {
+    "source": "source:us-ri:ri-cprs"
+   },
+   {
+    "source": "source:us-ri:ri-cprs-app"
+   },
+   {
+    "source": "source:us-ri:ri-recert-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ri:cprs-education"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ri:cprs-fieldwork"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ri:cprs-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ri:lcdp",
+  "fees": [
+   "fee:us-ri:lcdp-license",
+   "fee:us-ri:lcdp-renewal"
+  ],
+  "id": "route:us-ri:lcdp",
+  "kind": "original",
+  "name": "Licensed Chemical Dependency Professional (LCDP)",
+  "place": "place:us-ri",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   },
+   {
+    "source": "source:us-ri:ri-lcdp-rule"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-ri:lcdp-cert"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ri:lcdp-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ri:lcmhc",
+  "fees": [
+   "fee:us-ri:lcmhc-application",
+   "fee:us-ri:lcmhc-renewal"
+  ],
+  "id": "route:us-ri:lcmhc",
+  "kind": "original",
+  "name": "Licensed Clinical Mental Health Counselor (LCMHC)",
+  "place": "place:us-ri",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   },
+   {
+    "source": "source:us-ri:ri-mhc-statute"
+   },
+   {
+    "source": "source:us-ri:ri-mhc-renewal"
+   },
+   {
+    "source": "source:us-ri:ri-mhc-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-ri:lcmhc-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ri:lcmhc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ri:lcmhc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ri:licsw",
+  "fees": [
+   "fee:us-ri:licsw-license",
+   "fee:us-ri:licsw-renewal"
+  ],
+  "id": "route:us-ri:licsw",
+  "kind": "original",
+  "name": "Licensed Independent Clinical Social Worker (LICSW)",
+  "place": "place:us-ri",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   },
+   {
+    "source": "source:us-ri:ri-sw-rule"
+   },
+   {
+    "source": "source:us-ri:ri-sw-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ri:licsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ri:lmft",
+  "fees": [
+   "fee:us-ri:lmft-application",
+   "fee:us-ri:lmft-renewal"
+  ],
+  "id": "route:us-ri:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-ri",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   },
+   {
+    "source": "source:us-ri:ri-mft-statute"
+   },
+   {
+    "source": "source:us-ri:ri-mhc-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ri:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ri:pa",
+  "fees": [
+   "fee:us-ri:pa-application",
+   "fee:us-ri:pa-renewal"
+  ],
+  "id": "route:us-ri:pa",
+  "kind": "original",
+  "name": "Physician Assistant license",
+  "place": "place:us-ri",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   },
+   {
+    "source": "source:us-ri:ri-pa-rule"
+   },
+   {
+    "source": "source:us-ri:ri-pa-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ri:pharmacist",
+  "fees": [
+   "fee:us-ri:pharm-license",
+   "fee:us-ri:pharm-renewal"
+  ],
+  "id": "route:us-ri:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-ri",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   },
+   {
+    "source": "source:us-ri:ri-pharm-changes"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ri:physician",
+  "fees": [
+   "fee:us-ri:md-application",
+   "fee:us-ri:md-renewal"
+  ],
+  "id": "route:us-ri:physician",
+  "kind": "original",
+  "name": "Physician license (MD)",
+  "place": "place:us-ri",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   },
+   {
+    "source": "source:us-ri:ri-md-req"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ri:psychologist",
+  "fees": [
+   "fee:us-ri:psy-application",
+   "fee:us-ri:psy-renewal"
+  ],
+  "id": "route:us-ri:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-ri",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-ri:ri-fees"
+   },
+   {
+    "source": "source:us-ri:ri-psy-app"
+   },
+   {
+    "source": "source:us-ri:ri-psy-renewal"
+   },
+   {
+    "source": "source:us-ri:ri-psy-rule"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ri:psy-supervised"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ }
+]

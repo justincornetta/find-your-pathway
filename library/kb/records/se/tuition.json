@@ -1,0 +1,89 @@
+[
+ {
+  "id": "source:se:studyinsweden-fees",
+  "kind": "agency_page",
+  "name": "Pursue your bachelor's or master's degree in Sweden: European students",
+  "place": "place:se",
+  "publisher": "Swedish Institute (Study in Sweden)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://studyinsweden.se/pursue-your-bachelors-or-masters-degree-in-sweden-eueea/"
+ },
+ {
+  "basis": "Public universities charge home and European (EU, Iceland, Liechtenstein, Norway, Swiss) students no tuition.",
+  "checked": "2026-12-18",
+  "currency": "SEK",
+  "high": 0,
+  "id": "tuition:se:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Sweden",
+  "per": "year",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:studyinsweden-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Public universities charge home and European (EU, Iceland, Liechtenstein, Norway, Swiss) students no tuition.",
+  "checked": "2026-12-18",
+  "currency": "SEK",
+  "high": 0,
+  "id": "tuition:se:graduate",
+  "level": "graduate",
+  "low": 0,
+  "name": "Graduate degree tuition, Sweden",
+  "per": "year",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:studyinsweden-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Public universities charge home and European (EU, Iceland, Liechtenstein, Norway, Swiss) students no tuition. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "SEK",
+  "high": 0,
+  "id": "tuition:se:medicine",
+  "level": "medicine",
+  "low": 0,
+  "name": "Medical school tuition, Sweden",
+  "per": "year",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:studyinsweden-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Public universities charge home and European (EU, Iceland, Liechtenstein, Norway, Swiss) students no tuition. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "SEK",
+  "high": 0,
+  "id": "tuition:se:professional",
+  "level": "professional",
+  "low": 0,
+  "name": "Law and pharmacy degree tuition, Sweden",
+  "per": "year",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:studyinsweden-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

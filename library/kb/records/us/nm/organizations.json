@@ -1,0 +1,86 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-nm:medical-psilocybin-program",
+  "kind": "government",
+  "name": "New Mexico Medical Psilocybin Program (Department of Health)",
+  "notes": "Being built: the state aims to enroll first patients by the end of December 2026 (legal deadline December 31, 2027). Training rules are still being drafted; licensed clinicians are prioritized at launch, a reciprocity track for Colorado- and Oregon-trained New Mexico residents is proposed, and co-facilitator roles are under discussion. Advisory board meetings are public.",
+  "offers": [
+   "projecttype:world:legal-setting-placement"
+  ],
+  "place": "place:us-nm",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:mental-health-counselor",
+   "role:world:clinical-social-worker",
+   "role:world:psychiatrist",
+   "role:world:mycologist-cultivator",
+   "role:world:analytical-chemist",
+   "role:world:government-regulator",
+   "role:world:facilitator-trainer"
+  ],
+  "role": "A state medical psilocybin program for treatment-resistant depression, PTSD, substance use disorders and end-of-life care, delivered by permitted licensed clinicians with preparation, dosing and integration sessions.",
+  "sources": [
+   {
+    "source": "source:us-nm:nmdoh-mpp"
+   },
+   {
+    "source": "source:us-nm:nmdoh-mpp-faq"
+   },
+   {
+    "source": "source:us-nm:nm-sb219-2025"
+   },
+   {
+    "source": "source:us-nm:nmdoh-mpab-training-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.nmhealth.org/about/mcpp/mpp/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-nm:nmcbbhp",
+  "kind": "certifying_body",
+  "name": "New Mexico Credentialing Board for Behavioral Health Professionals (NMCBBHP)",
+  "place": "place:us-nm",
+  "role": "Certifies New Mexico's Certified Peer Support Workers (CPSW) and family peer support workers.",
+  "sources": [
+   {
+    "source": "source:us-nm:hca-cpsw"
+   },
+   {
+    "source": "source:us-nm:copeland-nm"
+   }
+  ],
+  "type": "organization",
+  "url": "http://www.nmcbbhp.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-nm:unm-gpat",
+  "kind": "research",
+  "name": "UNM group psilocybin therapy study for PTSD (GPAT)",
+  "notes": "Unusual for including peer facilitators; partners include veteran and community health groups.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-nm",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:peer-support-specialist",
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychedelic-researcher",
+   "role:world:community-organizer"
+  ],
+  "role": "A University of New Mexico trial of group psilocybin therapy for PTSD, pairing licensed therapists with trained peer facilitators from the same community (such as veterans), designed with community input to inform the state program.",
+  "sources": [
+   {
+    "source": "source:us-nm:unm-gpat"
+   }
+  ],
+  "type": "organization",
+  "url": "https://hsc.unm.edu/medicine/departments/family-community/research/psychedelic_studies/gpat.html"
+ }
+]

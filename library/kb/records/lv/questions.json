@@ -1,0 +1,121 @@
+[
+ {
+  "about": [
+   "issuer:lv:vi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lv:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Latvia?",
+  "notes": "None found.",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lv:vi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lv:counselor-credential",
+  "name": "Is there a licence for counsellors in Latvia?",
+  "notes": "Not regulated.",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lv:vi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lv:mft-credential",
+  "name": "Is there a licence for family therapists in Latvia?",
+  "notes": "None.",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lv:vi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lv:pa-credential",
+  "name": "Does Latvia license physician assistants?",
+  "notes": "Doctor assistants (feldshers) are registered medical practitioners, but this is an emergency-care role rather than a psychiatry PA.",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lv:vi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lv:peer-credential",
+  "name": "Is there a credential for peer workers in Latvia?",
+  "notes": "None found.",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lv:vi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lv:pharmacist-credential",
+  "name": "How are pharmacists registered in Latvia, and at what cost?",
+  "notes": "Not covered by the Health Inspectorate pages read.",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lv:vi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lv:social-work-credential",
+  "name": "Is there a licence for social workers in Latvia?",
+  "notes": "Not a medical practitioner profession.",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

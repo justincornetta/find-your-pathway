@@ -1,0 +1,181 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:age-21",
+  "kind": "age",
+  "name": "Be over 21",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:ccr-755-1-2"
+   }
+  ],
+  "summary": "All facilitator license applicants must be over the age of 21.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:approved-training",
+  "kind": "training_program",
+  "name": "Complete a DORA Approved Facilitator Training Program",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "refs": [
+   "credential:us-co:training-program"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:ccr-755-1-3"
+   },
+   {
+    "source": "source:us-co:dpo-nmha-faq"
+   }
+  ],
+  "summary": "At least 150 hours of didactic coursework, including facilitator best practices, ethics and Colorado rules, and facilitator development and self-care. Online training must be at least half live (synchronous).",
+  "supports": [
+   {
+    "label": "DORA list of approved training programs",
+    "url": "https://dpo.colorado.gov/dpo-home/natural-medicine-health-act-home"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:basic-life-support",
+  "kind": "first_aid",
+  "name": "Basic Life Support certification",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:ccr-755-1-2"
+   }
+  ],
+  "summary": "Current Basic Life Support or an equivalent certification.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:ce",
+  "kind": "continuing_education",
+  "name": "12 hours of continuing education a year",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-nm-ce"
+   }
+  ],
+  "summary": "At least 12 hours each license period related to natural medicine services, including 4 hours of ethics; prorated in the first year.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:consultation",
+  "kind": "supervision",
+  "name": "40 hours of consultation",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-co:ccr-755-1-3"
+   }
+  ],
+  "summary": "At least 40 hours of consultation with a qualified consultant while providing services under a Training license.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:dor-application",
+  "kind": "application",
+  "name": "Apply to the Natural Medicine Division",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dnm-healing-centers"
+   },
+   {
+    "source": "source:us-co:dor-fee-rule"
+   }
+  ],
+  "summary": "Business and owner applications go to the Department of Revenue's Natural Medicine Division, online or by mail, with the application fee; the compliance (license) fee is due before the license is issued.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:dora-application",
+  "kind": "application",
+  "name": "Apply to DORA",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-nm-applications"
+   }
+  ],
+  "summary": "Apply online through DPO Online Services or on the paper form, with the fee shown on the application.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:out-of-state-credential",
+  "kind": "holds_credential",
+  "name": "Hold a facilitator credential from another jurisdiction",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:ccr-755-1-2"
+   }
+  ],
+  "summary": "A credential in good standing from another state, US territory, the federal government or a military occupational specialty, plus substantially equivalent education or at least one year licensed with a similar scope.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:practicum",
+  "kind": "practicum",
+  "name": "40 hours of supervised practicum",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "quantity": {
+   "unit": "hours",
+   "value": 40
+  },
+  "sources": [
+   {
+    "source": "source:us-co:ccr-755-1-3"
+   }
+  ],
+  "summary": "At least 40 hours of supervised practicum experience facilitating natural medicine, usually arranged through the training program.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:program-invitation",
+  "kind": "other",
+  "name": "Invitation to teach from a Colorado training program",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:ccr-755-1-2"
+   }
+  ],
+  "summary": "An invitation to join the faculty of a Colorado natural medicine training program, plus a current facilitator license in good standing in another state or country.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:secondary-license",
+  "kind": "holds_credential",
+  "name": "Hold an active qualifying Colorado health license",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:ccr-755-1-2"
+   },
+   {
+    "source": "source:us-co:dpo-nmha-faq"
+   }
+  ],
+  "summary": "Psychologist, licensed social worker, licensed clinical social worker, marriage and family therapist, professional counselor, addiction counselor, physician (MD or DO), advanced practice nurse including nurse practitioner, or physician assistant, licensed in Colorado.",
+  "type": "requirement"
+ }
+]

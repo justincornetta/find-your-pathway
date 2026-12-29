@@ -1,0 +1,35 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Wis. Stat. §§ 961.14 (Schedule I), 961.41(3g)(d)",
+  "id": "rule:us-wi:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-wi",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wi:wi-961-41"
+   },
+   {
+    "source": "source:us-wi:wi-drugpolicy"
+   },
+   {
+    "source": "source:us-wi:wi-imicro"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocin and psilocybin are Schedule I; a first possession conviction carries up to $5,000 and a year in county jail, and a later one is a Class I felony. No psychedelics bill was introduced in the 2025-26 session, and a 2023 veterans psilocybin research bill died. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

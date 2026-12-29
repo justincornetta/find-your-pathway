@@ -1,0 +1,153 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-pr:bar-admissions",
+  "kind": "board",
+  "name": "Puerto Rico bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-pr:irbo",
+  "kind": "certifying_body",
+  "name": "International Reciprocity Board of Therapeutic Professional Counselors (IRBO)",
+  "notes": "Puerto Rico's IC&RC member board.",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-irbo"
+   },
+   {
+    "source": "source:us-pr:pr-icrc-boards"
+   }
+  ],
+  "type": "issuer",
+  "url": "http://prcertificationboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-pr:jcpaa",
+  "kind": "certifying_body",
+  "name": "Junta de Certificación para Profesionales en Adicción y Alcoholismo de Puerto Rico (JCPAA)",
+  "notes": "Private certifying board founded in 1995; Puerto Rico has no government addiction counselor license.",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-jcpaa-cac1"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://jcpaapr.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-pr:jecp",
+  "kind": "board",
+  "name": "Junta Examinadora de Consejeros Profesionales de Puerto Rico",
+  "notes": "Under the Department of Health's División de Licenciamiento de Médicos y Profesionales de la Salud.",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-147"
+   },
+   {
+    "source": "source:us-pr:pr-jecp-page"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.salud.pr.gov/CMS/132"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-pr:jee",
+  "kind": "board",
+  "name": "Junta Examinadora de Enfermería de Puerto Rico",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-254"
+   },
+   {
+    "source": "source:us-pr:pr-jee-page"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.salud.pr.gov/CMS/126"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-pr:jep",
+  "kind": "board",
+  "name": "Junta Examinadora de Psicólogos de Puerto Rico",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-96"
+   },
+   {
+    "source": "source:us-pr:pr-jep-page"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.salud.pr.gov/CMS/130"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-pr:jepts",
+  "kind": "board",
+  "name": "Junta Examinadora de Profesionales del Trabajo Social de Puerto Rico",
+  "notes": "Under the Department of State; applications are handled online by Professional Credential Services (PCS).",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-171"
+   },
+   {
+    "source": "source:us-pr:pr-sw-page"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.estado.pr.gov/juntas-examinadoras/profesionales-del-trabajo-social"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-pr:jfarm",
+  "kind": "board",
+  "name": "Junta de Farmacia de Puerto Rico",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-247"
+   },
+   {
+    "source": "source:us-pr:pr-farm-page"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.salud.pr.gov/CMS/116"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-pr:jldm",
+  "kind": "board",
+  "name": "Junta de Licenciamiento y Disciplina Médica (JLDM)",
+  "notes": "Licenses physicians and physician assistants (médicos asistentes).",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-139"
+   },
+   {
+    "source": "source:us-pr:pr-jldm-page"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.salud.pr.gov/CMS/120"
+ }
+]

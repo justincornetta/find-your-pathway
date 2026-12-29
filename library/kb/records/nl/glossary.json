@@ -1,0 +1,254 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "The Dutch statutory register of health professionals.",
+  "id": "term:nl:big",
+  "name": "BIG",
+  "place": "place:nl",
+  "refs": [
+   "issuer:nl:big-register"
+  ],
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   }
+  ],
+  "stands": "Beroepen in de Individuele Gezondheidszorg (Individual Health Care Professions)",
+  "type": "term",
+  "url": "https://www.bigregister.nl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Agency that runs the BIG register.",
+  "id": "term:nl:cibg",
+  "name": "CIBG",
+  "place": "place:nl",
+  "refs": [
+   "issuer:nl:big-register"
+  ],
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   }
+  ],
+  "stands": "Centraal Informatiepunt Beroepen Gezondheidszorg",
+  "type": "term",
+  "url": "https://www.cibg.nl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A European scientific association.",
+  "id": "term:nl:ecnp",
+  "name": "ECNP",
+  "place": "place:nl",
+  "refs": [
+   "organization:nl:ecnp-psychedelic-course"
+  ],
+  "sources": [
+   {
+    "source": "source:nl:ecnp-course"
+   }
+  ],
+  "stands": "European College of Neuropsychopharmacology",
+  "type": "term",
+  "url": "https://www.ecnp.eu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Dutch term for mental health services.",
+  "id": "term:nl:ggz",
+  "name": "GGZ",
+  "place": "place:nl",
+  "refs": [
+   "credential:nl:vs-ggz"
+  ],
+  "sources": [
+   {
+    "source": "source:nl:vs-register"
+   }
+  ],
+  "stands": "Geestelijke gezondheidszorg (mental health care)",
+  "type": "term",
+  "url": "https://www.ggznederland.nl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "As in GZ-psycholoog, health care psychologist.",
+  "id": "term:nl:gz",
+  "name": "GZ",
+  "place": "place:nl",
+  "refs": [
+   "credential:nl:gz-psycholoog"
+  ],
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   }
+  ],
+  "stands": "Gezondheidszorg (health care)",
+  "type": "term",
+  "url": "https://www.bigregister.nl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Dutch medical association.",
+  "id": "term:nl:knmg",
+  "name": "KNMG",
+  "place": "place:nl",
+  "refs": [
+   "issuer:nl:rgs"
+  ],
+  "sources": [
+   {
+    "source": "source:nl:rgs-fees"
+   }
+  ],
+  "stands": "Koninklijke Nederlandsche Maatschappij tot bevordering der Geneeskunst (Royal Dutch Medical Association)",
+  "type": "term",
+  "url": "https://www.knmg.nl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Two-year master's for nurse specialists.",
+  "id": "term:nl:manp",
+  "name": "MANP",
+  "place": "place:nl",
+  "refs": [
+   "credential:nl:vs-ggz"
+  ],
+  "sources": [
+   {
+    "source": "source:nl:vs-register"
+   }
+  ],
+  "stands": "Master Advanced Nursing Practice",
+  "type": "term",
+  "url": "https://www.venvn.nl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Awards EuroPsy in the Netherlands.",
+  "id": "term:nl:nip",
+  "name": "NIP",
+  "place": "place:nl",
+  "refs": [
+   "credential:nl:gz-psycholoog"
+  ],
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   }
+  ],
+  "stands": "Nederlands Instituut van Psychologen (Netherlands Institute of Psychologists)",
+  "type": "term",
+  "url": "https://nip.nl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The condition targeted by MDMA-assisted therapy research.",
+  "id": "term:nl:ptsd",
+  "name": "PTSD",
+  "place": "place:nl",
+  "refs": [
+   "rule:nl:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:nl:trimbos-psychedelics"
+   }
+  ],
+  "stands": "Post-traumatic stress disorder",
+  "type": "term",
+  "url": "https://www.trimbos.nl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Registers medical specialists.",
+  "id": "term:nl:rgs",
+  "name": "RGS",
+  "place": "place:nl",
+  "refs": [
+   "issuer:nl:rgs"
+  ],
+  "sources": [
+   {
+    "source": "source:nl:rgs-fees"
+   }
+  ],
+  "stands": "Registratiecommissie Geneeskundig Specialisten (Medical Specialists Registration Committee)",
+  "type": "term",
+  "url": "https://www.knmg.nl/ik-ben-arts/rgs"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Registers nurse specialists.",
+  "id": "term:nl:rsv",
+  "name": "RSV",
+  "place": "place:nl",
+  "refs": [
+   "issuer:nl:rsv"
+  ],
+  "sources": [
+   {
+    "source": "source:nl:vs-register"
+   }
+  ],
+  "stands": "Registratiecommissie Specialismen Verpleegkunde (Nurse Specialists Registration Committee)",
+  "type": "term",
+  "url": "https://www.venvn.nl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Dutch nurses' association.",
+  "id": "term:nl:v-vn",
+  "name": "V&VN",
+  "place": "place:nl",
+  "refs": [
+   "issuer:nl:rsv"
+  ],
+  "sources": [
+   {
+    "source": "source:nl:vs-register"
+   }
+  ],
+  "stands": "Verpleegkundigen & Verzorgenden Nederland",
+  "type": "term",
+  "url": "https://www.venvn.nl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Sales tax; Dutch fees are often quoted excluding it.",
+  "id": "term:nl:vat",
+  "name": "VAT",
+  "place": "place:nl",
+  "refs": [
+   "credential:nl:vs-ggz"
+  ],
+  "sources": [
+   {
+    "source": "source:nl:vs-register"
+   }
+  ],
+  "stands": "Value-added tax",
+  "type": "term",
+  "url": "https://www.belastingdienst.nl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Part of the Dutch nurses' association name.",
+  "id": "term:nl:vn",
+  "name": "VN",
+  "place": "place:nl",
+  "refs": [
+   "issuer:nl:rsv"
+  ],
+  "sources": [
+   {
+    "source": "source:nl:vs-register"
+   }
+  ],
+  "stands": "Verzorgenden Nederland (as in V&VN)",
+  "type": "term",
+  "url": "https://www.venvn.nl"
+ }
+]

@@ -1,0 +1,134 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-la:adra",
+  "kind": "board",
+  "name": "Addictive Disorder Regulatory Authority (ADRA)",
+  "notes": "Credentials addiction counselors and prevention professionals; Act 767 of 2026 also makes it the credentialing body for peer support specialists.",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-adra-fees"
+   },
+   {
+    "source": "source:us-la:la-act-767-digest"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://la-adra.org"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-la:bar-admissions",
+  "kind": "board",
+  "name": "Louisiana bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-la:lpc-board",
+  "kind": "board",
+  "name": "Louisiana Licensed Professional Counselors Board of Examiners",
+  "notes": "Licenses professional counselors and, through its Marriage and Family Therapy Advisory Committee, marriage and family therapists.",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lpc-application"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.lpcboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-la:medical-board",
+  "kind": "board",
+  "name": "Louisiana State Board of Medical Examiners (LSBME)",
+  "notes": "Licenses physicians, physician assistants and medical psychologists.",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-xlv-physician-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.lsbme.la.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-la:nursing-board",
+  "kind": "board",
+  "name": "Louisiana State Board of Nursing (LSBN)",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-xlvii-3341"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.lsbn.state.la.us"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-la:obh",
+  "kind": "agency",
+  "name": "Louisiana Department of Health, Office of Behavioral Health (OBH)",
+  "notes": "Runs the state-recognized peer support specialist training.",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-ldh-pss"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ldh.la.gov/office-of-behavioral-health"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-la:pharmacy-board",
+  "kind": "board",
+  "name": "Louisiana Board of Pharmacy",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-liii-115"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.pharmacy.la.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-la:psychology-board",
+  "kind": "board",
+  "name": "Louisiana State Board of Examiners of Psychologists",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-lxiii-601"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.lsbep.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-la:sw-board",
+  "kind": "board",
+  "name": "Louisiana State Board of Social Work Examiners",
+  "place": "place:us-la",
+  "sources": [
+   {
+    "source": "source:us-la:la-xxv-313"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.labswe.org"
+ }
+]

@@ -1,0 +1,40 @@
+[
+ {
+  "amount": 1567,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-sk:pharmacist",
+  "id": "fee:ca-sk:pharm-practising",
+  "name": "Annual practising membership, pharmacist",
+  "notes": "Effective January 1, 2024, the latest amount in the published schedule.",
+  "per": "year",
+  "place": "place:ca-sk",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-scpp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-sk:rsw",
+  "id": "fee:ca-sk:rsw-initial",
+  "name": "Initial registration and licensure, full-time practising (2022 fee bylaws, the latest found)",
+  "notes": "Applications received before July 1; a lower rate applies later in the year.",
+  "per": "once",
+  "place": "place:ca-sk",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-sasw-fee-bylaws"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

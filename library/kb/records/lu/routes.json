@@ -1,0 +1,99 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:lu:lawyer",
+  "id": "route:lu:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Luxembourg)",
+  "place": "place:lu",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:lu:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:lu:occupational-therapist",
+  "id": "route:lu:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Luxembourg)",
+  "place": "place:lu",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:lu:regprof-ot"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:lu:psychotherapist",
+  "fees": [
+   "fee:lu:pt-licence"
+  ],
+  "id": "route:lu:psychotherapist",
+  "kind": "original",
+  "name": "Psychotherapist (authorisation to practise)",
+  "place": "place:lu",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:lu:guichet-psychotherapist"
+   },
+   {
+    "source": "source:lu:loi-2015"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:lu:psychotherapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:lu:registered-nurse",
+  "id": "route:lu:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Luxembourg)",
+  "place": "place:lu",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:lu:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
+   }
+  ],
+  "type": "route"
+ }
+]

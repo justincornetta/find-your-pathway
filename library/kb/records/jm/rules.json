@@ -1,0 +1,39 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Dangerous Drugs Act, Part IV and s. 10",
+  "id": "rule:jm:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:jm",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:jm:moj-dda"
+   },
+   {
+    "source": "source:jm:hs-jamaica"
+   },
+   {
+    "source": "source:jm:umialr-note"
+   },
+   {
+    "source": "source:jm:gleaner-ncda"
+   },
+   {
+    "source": "source:jm:stabroek-retreats"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd",
+   "dmt",
+   "mescaline",
+   "cannabis"
+  ],
+  "summary": "Psilocybin mushrooms are not listed in Jamaica's Dangerous Drugs Act, so cultivating, selling and using them is not a drug offence, and licensed-style retreats operate openly for international clients. Some reports note that purified psilocybin may be treated as controlled even though the mushrooms are not. The National Council on Drug Abuse has called for the Act to be amended to cover the mushrooms, and the Ministry of Health and Wellness has discussed minimum standards, but no psychedelic regulation was in force as of late 2026. MDMA, LSD, DMT and other synthetic psychedelics remain controlled. Small amounts of ganja were decriminalized in 2015.",
+  "type": "rule"
+ }
+]

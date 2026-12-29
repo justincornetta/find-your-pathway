@@ -1,0 +1,97 @@
+[
+ {
+  "about": [
+   "credential:ca:ccc"
+  ],
+  "checked": "2026-12-09",
+  "id": "question:ca-sk:counselling-credential",
+  "name": "Does Saskatchewan regulate counsellors or psychotherapists?",
+  "notes": "No Saskatchewan counselling regulator was found; counsellors rely on the national CCC.",
+  "place": "place:ca-sk",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-psychologists-act"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-sk:np"
+  ],
+  "askOf": "issuer:ca-sk:crns",
+  "checked": "2026-12-09",
+  "id": "question:ca-sk:np-fees",
+  "name": "What does the Registered Nurse (Nurse Practitioner), RN(NP) cost to apply for and renew?",
+  "notes": "Searched CRNS and Government of Saskatchewan pages; CRNS fees were not found in a public schedule.",
+  "place": "place:ca-sk",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-gov-np"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-sk:pa"
+  ],
+  "askOf": "issuer:ca-sk:cpss",
+  "checked": "2026-12-09",
+  "id": "question:ca-sk:pa-fees",
+  "name": "What does the Physician Assistant licence cost to apply for and renew?",
+  "notes": "Searched CPSS pages and legislation; no physician assistant fee was published.",
+  "place": "place:ca-sk",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-bill-30"
+   },
+   {
+    "source": "source:ca-sk:sk-cpss-bylaws"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-sk:physician"
+  ],
+  "askOf": "issuer:ca-sk:cpss",
+  "checked": "2026-12-09",
+  "id": "question:ca-sk:physician-fees",
+  "name": "What does the Physician licence (regular) cost to apply for and renew?",
+  "notes": "Searched the CPSS bylaws and website; the current fee schedule was not found online.",
+  "place": "place:ca-sk",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-cpss-bylaws"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-sk:psychologist"
+  ],
+  "askOf": "issuer:ca-sk:skcp",
+  "checked": "2026-12-09",
+  "id": "question:ca-sk:psychologist-fees",
+  "name": "What does the Registered Psychologist cost to apply for and renew?",
+  "notes": "Searched the SKCP website and the provisional application form; no current fee schedule was published online.",
+  "place": "place:ca-sk",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-psychologists-act"
+   },
+   {
+    "source": "source:ca-sk:sk-skcp-provisional"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

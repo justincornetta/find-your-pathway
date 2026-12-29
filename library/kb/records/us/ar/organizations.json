@@ -1,0 +1,28 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ar:uams-fantegrossi-lab",
+  "kind": "research",
+  "name": "Fantegrossi Laboratory, University of Arkansas for Medical Sciences",
+  "notes": "A route for graduate students and postdocs in pharmacology and toxicology.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-ar",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:pharmacologist",
+   "role:world:toxicologist",
+   "role:world:research-technician",
+   "role:world:psychedelic-neuroscientist"
+  ],
+  "role": "A behavioral pharmacology lab studying hallucinogens and other emerging drugs, including graduate research on whether psychedelics ease opioid withdrawal in mice.",
+  "sources": [
+   {
+    "source": "source:us-ar:uams-fantegrossi"
+   }
+  ],
+  "type": "organization",
+  "url": "https://medicine.uams.edu/pharmtox/faculty/primary-faculty/william-e-fantegrossi-ph-d/fantegrossi-research/"
+ }
+]

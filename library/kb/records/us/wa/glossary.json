@@ -1,0 +1,182 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "A Washington Senate bill substituted twice in committee.",
+  "id": "term:us-wa:2ssb",
+  "name": "2SSB",
+  "place": "place:us-wa",
+  "refs": [
+   "rule:us-wa:sb5263-psilocybin"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wa:wa-5263-fbr"
+   }
+  ],
+  "stands": "Second Substitute Senate Bill",
+  "type": "term",
+  "url": "https://leg.wa.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Accredits counseling graduate programs.",
+  "id": "term:us-wa:cacrep",
+  "name": "CACREP",
+  "place": "place:us-wa",
+  "refs": [
+   "credential:us-wa:lmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wa:wa-counselor-fees"
+   }
+  ],
+  "stands": "Council for Accreditation of Counseling and Related Educational Programs",
+  "type": "term",
+  "url": "https://www.cacrep.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Washington's health agency and licensing body for most health professions.",
+  "id": "term:us-wa:doh",
+  "name": "DOH",
+  "place": "place:us-wa",
+  "refs": [
+   "credential:us-wa:lmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wa:wa-counselor-fees"
+   }
+  ],
+  "stands": "Department of Health",
+  "type": "term",
+  "url": "https://doh.wa.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A Washington bill amended and reprinted during passage.",
+  "id": "term:us-wa:eshb",
+  "name": "ESHB",
+  "place": "place:us-wa",
+  "refs": [
+   "credential:us-wa:pa"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wa:wa-pa-fees"
+   }
+  ],
+  "stands": "Engrossed Substitute House Bill",
+  "type": "term",
+  "url": "https://leg.wa.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The University of Washington online health library that a $16 licensing surcharge funds.",
+  "id": "term:us-wa:heal-wa",
+  "name": "HEAL-WA",
+  "place": "place:us-wa",
+  "refs": [
+   "credential:us-wa:lmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wa:wa-counselor-fees"
+   }
+  ],
+  "stands": "Health Evidence Resource for Washington (HEAL-WA)",
+  "type": "term",
+  "url": "https://heal-wa.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A University of Washington psychiatry center.",
+  "id": "term:us-wa:ntap",
+  "name": "NTAP",
+  "place": "place:us-wa",
+  "refs": [
+   "organization:us-wa:uw-ntap"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wa:uw-ntap-projects"
+   }
+  ],
+  "stands": "Center for Novel Therapeutics in Addiction Psychiatry",
+  "type": "term",
+  "url": "https://ntap.psychiatry.uw.edu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Washington's compiled statutes.",
+  "id": "term:us-wa:rcw",
+  "name": "RCW",
+  "place": "place:us-wa",
+  "refs": [
+   "rule:us-wa:sb5263-psilocybin"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wa:wa-5263-fbr"
+   }
+  ],
+  "stands": "Revised Code of Washington",
+  "type": "term",
+  "url": "https://app.leg.wa.gov/rcw/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Washington's addiction counselor certification.",
+  "id": "term:us-wa:sudp",
+  "name": "SUDP",
+  "place": "place:us-wa",
+  "refs": [
+   "credential:us-wa:sudp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wa:wa-sudp-fees"
+   }
+  ],
+  "stands": "Substance Use Disorder Professional",
+  "type": "term",
+  "url": "https://doh.wa.gov/node/7787"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Washington's flagship public university, in Seattle.",
+  "id": "term:us-wa:uw",
+  "name": "UW",
+  "place": "place:us-wa",
+  "refs": [
+   "organization:us-wa:uw-ntap"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wa:uw-ntap-projects"
+   }
+  ],
+  "stands": "University of Washington",
+  "type": "term",
+  "url": "https://www.washington.edu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Washington's compiled agency regulations.",
+  "id": "term:us-wa:wac",
+  "name": "WAC",
+  "place": "place:us-wa",
+  "refs": [
+   "credential:us-wa:lmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wa:wa-counselor-fees"
+   }
+  ],
+  "stands": "Washington Administrative Code",
+  "type": "term",
+  "url": "https://app.leg.wa.gov/wac/"
+ }
+]

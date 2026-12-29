@@ -1,0 +1,124 @@
+[
+ {
+  "id": "source:cy:businessincyprus-ot",
+  "kind": "agency_page",
+  "name": "Occupational therapist: registration and licence to practise (fees)",
+  "place": "place:cy",
+  "publisher": "Business in Cyprus (Government of Cyprus)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.businessincyprus.gov.cy/business-sectors/occupational-therapist/"
+ },
+ {
+  "id": "source:cy:cy-psych",
+  "kind": "fee_schedule",
+  "name": "Business in Cyprus: psychologist registration (licensed register 150 euros; renewal 100 euros a year)",
+  "place": "place:cy",
+  "publisher": "Government of Cyprus",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.businessincyprus.gov.cy/business-sectors/psychologist/"
+ },
+ {
+  "id": "source:cy:cylaw-29-1977-s30",
+  "kind": "statute",
+  "name": "Narcotic Drugs and Psychotropic Substances Law 29/1977, s. 30 (as amended by 159(I)/2020)",
+  "place": "place:cy",
+  "publisher": "CyLaw",
+  "retrieved": "2026-12-07",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://cylaw.org/nomoi/enop/ind/1977_1_29/section-sc194b6dda-05a2-43bd-969c-366e353eb197-lnfdf2354e-e9c6-48ae-b933-a17253980f99.html"
+ },
+ {
+  "id": "source:cy:ejustice-lawyer-training",
+  "kind": "agency_page",
+  "name": "Initial training of lawyers in the European Union: Cyprus",
+  "place": "place:cy",
+  "publisher": "European e-Justice Portal",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://e-justice.europa.eu/topics/trainings-judicial-networks-and-agencies/training-justice-professionals/national-training-systems/initial-training-lawyers-european-union/cy_en"
+ },
+ {
+  "id": "source:cy:euda-penalties",
+  "kind": "dataset",
+  "name": "EUDA: Penalties for drug law offences at a glance (possession for personal use; updated Sept 4, 2024)",
+  "notes": "Data submitted by national legal correspondents; amounts may predate later amendments.",
+  "place": "place:cy",
+  "publisher": "European Union Drugs Agency",
+  "retrieved": "2026-12-07",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://www.euda.europa.eu/publications/topic-overviews/content/drug-law-penalties-at-a-glance_en"
+ },
+ {
+  "id": "source:cy:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:cy",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:cy:nmc-registration",
+  "kind": "agency_page",
+  "name": "Cyprus Nursing and Midwifery Council: registration and licence to practise",
+  "place": "place:cy",
+  "publisher": "Cyprus Nursing and Midwifery Council",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nmc-cyprus.com/en/forms/"
+ },
+ {
+  "id": "source:cy:nup-state-student-welfare",
+  "kind": "agency_page",
+  "name": "State Student Welfare: Grants and Benefits Service of the Ministry of Finance",
+  "place": "place:cy",
+  "publisher": "Neapolis University Pafos",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nup.ac.cy/student-subsidy-programmes/"
+ },
+ {
+  "id": "source:cy:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Cyprus: Dikigoros (advocate)",
+  "place": "place:cy",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/660643"
+ },
+ {
+  "id": "source:cy:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Cyprus: Εγγεγραμμένος Νοσηλευτής Γενικής Νοσηλευτικής (nurse responsible for general care)",
+  "place": "place:cy",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655185"
+ },
+ {
+  "id": "source:cy:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Cyprus: Εργοθεραπευτής (ergotherapeftis) (occupational therapist)",
+  "place": "place:cy",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/660645"
+ }
+]

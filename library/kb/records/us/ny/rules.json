@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "N.Y. Pub. Health Law §3306; N.Y. Penal Law §§220.03, 220.09",
+  "id": "rule:us-ny:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-ny",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ny:ny-psilocybin-summary"
+   },
+   {
+    "source": "source:us-ny:ny-s5303"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I in New York. Possessing any amount is a class A misdemeanor (up to 364 days), and 25 milligrams or more is a class C felony; possession with intent to sell is a class D felony. Medical psilocybin and therapy pilot bills from the 2025-2026 session (including Senate Bill 5303) remained in committee. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

@@ -1,0 +1,253 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-az:lac",
+  "kind": "holds_credential",
+  "name": "Hold a Licensed Associate Counselor (LAC) license",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:bbhe-faq"
+   }
+  ],
+  "summary": "Supervised hours are gained as an associate.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-az:lamft",
+  "kind": "holds_credential",
+  "name": "Hold a Licensed Associate Marriage and Family Therapist (LAMFT) license",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:bbhe-faq"
+   }
+  ],
+  "summary": "Supervised hours are gained as an associate.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-az:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,200 hours of supervised work experience over at least 24 months",
+  "place": "place:us-az",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "months",
+    "value": 24
+   },
+   "unit": "hours",
+   "value": 3200
+  },
+  "sources": [
+   {
+    "source": "source:us-az:r4-6-403"
+   }
+  ],
+  "summary": "At least 1,600 hours of direct client contact using psychotherapy (no more than 400 in psychoeducation) and at least 100 hours of clinical supervision (at least 25 individual).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-az:lisac-hours",
+  "kind": "supervised_hours",
+  "name": "Supervised substance use work experience for independent licensure",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:bbhe-sa"
+   },
+   {
+    "source": "source:us-az:r4-6-705"
+   }
+  ],
+  "summary": "Independent licensure needs a master's or higher degree and at least 3,200 hours of supervised substance abuse counseling over no less than 24 months, with clinical supervision that meets the board's supervision rule.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-az:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "3,200 hours over at least 24 months, 1,000 with couples or families",
+  "place": "place:us-az",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "months",
+    "value": 24
+   },
+   "unit": "hours",
+   "value": 3200
+  },
+  "sources": [
+   {
+    "source": "source:us-az:bbhe-mft"
+   }
+  ],
+  "summary": "At least 1,600 hours of direct client contact (1,000 with couples or families) and 100 hours of clinical supervision; the board's supervision guide sets how many must come from a licensed MFT.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-az:lmsw",
+  "kind": "holds_credential",
+  "name": "Hold a Licensed Master Social Worker (LMSW) license",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:bbhe-faq"
+   }
+  ],
+  "summary": "Clinical hours are gained under supervision as an LMSW.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-az:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,200 hours of supervised work experience over at least 24 months",
+  "place": "place:us-az",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "months",
+    "value": 24
+   },
+   "unit": "hours",
+   "value": 3200
+  },
+  "sources": [
+   {
+    "source": "source:us-az:bbhe-counseling"
+   },
+   {
+    "source": "source:us-az:ars-32-3301"
+   }
+  ],
+  "summary": "At least 1,600 hours of direct client contact using psychotherapy (no more than 400 in psychoeducation) and at least 100 hours of clinical supervision (at least 25 individual).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-az:pa-supervision",
+  "kind": "experience_hours",
+  "name": "Supervision agreement until 8,000 board-certified clinical hours",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:ars-32-2531"
+   }
+  ],
+  "summary": "After 8,000 hours, collaborative practice without a supervision agreement.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-az:pd-authority",
+  "kind": "application",
+  "name": "Prescribing and dispensing (P&D) authority",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:r4-19-511"
+   }
+  ],
+  "summary": "Granted by the Board of Nursing; prescribing controlled substances also needs a DEA registration and CSPMP registration.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-az:pharm-intern-hours",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of intern training",
+  "place": "place:us-az",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
+  "sources": [
+   {
+    "source": "source:us-az:r4-23-202"
+   }
+  ],
+  "summary": "Completed as a licensed pharmacy intern, as the board's intern training rule sets out.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-az:postgrad-12-months",
+  "kind": "position",
+  "name": "Twelve months of approved postgraduate training",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:ars-32-1422"
+   }
+  ],
+  "summary": "An approved twelve-month hospital internship, residency or clinical fellowship.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-az:prss-exam",
+  "kind": "exam",
+  "name": "Pass the program's competency exam",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:ahcccs-963"
+   }
+  ],
+  "summary": "Each training program gives its own competency exam; the credential is issued by the program.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-az:psetp",
+  "kind": "training_program",
+  "name": "Complete an AHCCCS-recognized Peer Support Employment Training Program (PSETP)",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:ahcccs-prss"
+   },
+   {
+    "source": "source:us-az:ahcccs-963"
+   }
+  ],
+  "summary": "Training programs follow AHCCCS curriculum standards; the list is on the AHCCCS peer support page.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-az:psy-spe",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised professional experience",
+  "place": "place:us-az",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-az:psychboard-spe"
+   }
+  ],
+  "summary": "At least 1,500 hours of predoctoral internship plus 1,500 more from any mix of preinternship, extra internship or postdoctoral experience. A postdoc is allowed but not required.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-az:rnp-certification",
+  "kind": "application",
+  "name": "Board certification as a Registered Nurse Practitioner",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:aanp-az"
+   }
+  ],
+  "summary": "Requires an Arizona or multistate RN license, a graduate NP program and national certification.",
+  "type": "requirement"
+ }
+]

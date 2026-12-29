@@ -1,0 +1,16 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:si:ot-internship-exam",
+  "kind": "supervised_hours",
+  "name": "Internship and professional exam",
+  "place": "place:si",
+  "sources": [
+   {
+    "source": "source:si:wfot-working-in"
+   }
+  ],
+  "summary": "A completed internship and the professional exam.",
+  "type": "requirement"
+ }
+]

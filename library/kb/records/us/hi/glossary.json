@@ -1,0 +1,164 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Hawaii DOH division that certifies addiction counselors.",
+  "id": "term:us-hi:adad",
+  "name": "ADAD",
+  "place": "place:us-hi",
+  "refs": [
+   "issuer:us-hi:adad"
+  ],
+  "sources": [
+   {
+    "source": "source:us-hi:hi-adad-cert"
+   }
+  ],
+  "stands": "Alcohol and Drug Abuse Division",
+  "type": "term",
+  "url": "https://health.hawaii.gov/substance-abuse/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Hawaii DOH division that certifies peer specialists.",
+  "id": "term:us-hi:amhd",
+  "name": "AMHD",
+  "place": "place:us-hi",
+  "refs": [
+   "issuer:us-hi:amhd"
+  ],
+  "sources": [
+   {
+    "source": "source:us-hi:hi-hcps"
+   }
+  ],
+  "stands": "Adult Mental Health Division",
+  "type": "term",
+  "url": "https://health.hawaii.gov/amhd/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Hawaii's addiction counselor certification.",
+  "id": "term:us-hi:csac",
+  "name": "CSAC",
+  "place": "place:us-hi",
+  "refs": [
+   "credential:us-hi:csac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-hi:hi-11-177-1-16"
+   }
+  ],
+  "stands": "Certified Substance Abuse Counselor",
+  "type": "term",
+  "url": "https://health.hawaii.gov/substance-abuse/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Hawaii agency that houses professional licensing.",
+  "id": "term:us-hi:dcca",
+  "name": "DCCA",
+  "place": "place:us-hi",
+  "refs": [
+   "issuer:us-hi:pvl"
+  ],
+  "sources": [
+   {
+    "source": "source:us-hi:hi-amhc-faq"
+   }
+  ],
+  "stands": "Department of Commerce and Consumer Affairs",
+  "type": "term",
+  "url": "https://cca.hawaii.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Hawaii's mental health peer certification.",
+  "id": "term:us-hi:hcps",
+  "name": "HCPS",
+  "place": "place:us-hi",
+  "refs": [
+   "credential:us-hi:hcps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-hi:hi-hcps"
+   }
+  ],
+  "stands": "Hawai'i Certified Peer Specialist",
+  "type": "term",
+  "url": "https://health.hawaii.gov/amhd/?p=597"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Hawaii's codified state law.",
+  "id": "term:us-hi:hrs",
+  "name": "HRS",
+  "place": "place:us-hi",
+  "refs": [
+   "credential:us-hi:lmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-hi:hi-453d-7"
+   }
+  ],
+  "stands": "Hawaii Revised Statutes",
+  "type": "term",
+  "url": "https://data.capitol.hawaii.gov/hrscurrent/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Hawaii's counselor license.",
+  "id": "term:us-hi:lmhc",
+  "name": "LMHC",
+  "place": "place:us-hi",
+  "refs": [
+   "credential:us-hi:lmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-hi:hi-453d-7"
+   }
+  ],
+  "stands": "Licensed Mental Health Counselor",
+  "type": "term",
+  "url": "https://cca.hawaii.gov/pvl/programs/mental/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Hawaii's master's-level social work license.",
+  "id": "term:us-hi:lsw",
+  "name": "LSW",
+  "place": "place:us-hi",
+  "refs": [
+   "credential:us-hi:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-hi:hi-lcsw-app"
+   }
+  ],
+  "stands": "Licensed Social Worker",
+  "type": "term",
+  "url": "https://cca.hawaii.gov/pvl/programs/social/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Hawaii's licensing division within the Department of Commerce and Consumer Affairs.",
+  "id": "term:us-hi:pvl",
+  "name": "PVL",
+  "place": "place:us-hi",
+  "refs": [
+   "issuer:us-hi:pvl"
+  ],
+  "sources": [
+   {
+    "source": "source:us-hi:hi-amhc-faq"
+   }
+  ],
+  "stands": "Professional and Vocational Licensing Division",
+  "type": "term",
+  "url": "https://cca.hawaii.gov/pvl"
+ }
+]

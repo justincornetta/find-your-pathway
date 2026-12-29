@@ -1,0 +1,92 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "The Dominican college of psychologists.",
+  "id": "term:do:codopsi",
+  "name": "CODOPSI",
+  "place": "place:do",
+  "refs": [
+   "issuer:do:codopsi"
+  ],
+  "sources": [
+   {
+    "source": "source:do:ley-22-01"
+   }
+  ],
+  "stands": "Colegio Dominicano de Psicólogos",
+  "type": "term",
+  "url": "https://codopsi.com.do"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for the Dominican peso.",
+  "id": "term:do:dop",
+  "name": "DOP",
+  "place": "place:do",
+  "refs": [
+   "credential:do:psicologo"
+  ],
+  "sources": [
+   {
+    "source": "source:do:msp-exequatur"
+   }
+  ],
+  "stands": "Dominican pesos",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The Dominican higher education ministry.",
+  "id": "term:do:mescyt",
+  "name": "MESCyT",
+  "place": "place:do",
+  "refs": [
+   "issuer:do:mescyt"
+  ],
+  "sources": [
+   {
+    "source": "source:do:mescyt-exequatur"
+   }
+  ],
+  "stands": "Ministerio de Educación Superior, Ciencia y Tecnología",
+  "type": "term",
+  "url": "https://mescyt.gob.do"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The Dominican health ministry.",
+  "id": "term:do:msp",
+  "name": "MSP",
+  "place": "place:do",
+  "refs": [
+   "issuer:do:msp"
+  ],
+  "sources": [
+   {
+    "source": "source:do:msp-exequatur"
+   }
+  ],
+  "stands": "Ministerio de Salud Pública",
+  "type": "term",
+  "url": "https://www.msp.gob.do"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Used in RD$, the symbol for the Dominican peso.",
+  "id": "term:do:rd",
+  "name": "RD",
+  "place": "place:do",
+  "refs": [
+   "credential:do:psicologo"
+  ],
+  "sources": [
+   {
+    "source": "source:do:msp-exequatur"
+   }
+  ],
+  "stands": "República Dominicana",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ }
+]

@@ -1,0 +1,103 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:pl:lawyer",
+  "id": "route:pl:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Poland)",
+  "place": "place:pl",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:pl:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:pl:nurse-prescriber",
+  "fees": [
+   "fee:pl:nurse-dues"
+  ],
+  "id": "route:pl:nurse-prescriber",
+  "kind": "original",
+  "name": "Nurse with right to practise and prescribing qualifications",
+  "place": "place:pl",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:pl:nipip-dues"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:pl:physician",
+  "fees": [
+   "fee:pl:md-dues"
+  ],
+  "id": "route:pl:physician",
+  "kind": "original",
+  "name": "Physician with right to practise, medical chamber member, specialist in psychiatry",
+  "place": "place:pl",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:pl:oil-warszawa"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:pl:registered-nurse",
+  "id": "route:pl:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Poland)",
+  "place": "place:pl",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:pl:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
+   }
+  ],
+  "type": "route"
+ }
+]

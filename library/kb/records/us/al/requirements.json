@@ -1,0 +1,229 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:alc",
+  "kind": "holds_credential",
+  "name": "Hold an Associate Licensed Counselor (ALC) license",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:ala-255-x-3"
+   }
+  ],
+  "summary": "Supervised hours count only after the ALC license is issued.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:collaborative-practice",
+  "kind": "affiliation",
+  "name": "Collaborative practice agreement with an Alabama physician",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:albme-crnp"
+   },
+   {
+    "source": "source:us-al:albme-commencement"
+   }
+  ],
+  "summary": "The physician files a Commencement of Collaborative Practice with the Board of Medical Examiners; both boards approve the arrangement.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:cps-training",
+  "kind": "training_program",
+  "name": "Complete ADMH Certified Peer Specialist training and exam",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:admh-cps-app"
+   }
+  ],
+  "summary": "Applicants need a high school diploma or GED and must be willing to share their experience of mental illness.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:crss-exam",
+  "kind": "exam",
+  "name": "Pass the CRSS exam with at least 70",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:admh-crss"
+   }
+  ],
+  "summary": "Given at the end of the training.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:crss-training",
+  "kind": "training_program",
+  "name": "40 hours of ADMH-approved CRSS training",
+  "place": "place:us-al",
+  "quantity": {
+   "unit": "hours",
+   "value": 40
+  },
+  "sources": [
+   {
+    "source": "source:us-al:admh-crss"
+   }
+  ],
+  "summary": "Applicants also need two written references.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:lamfta",
+  "kind": "holds_credential",
+  "name": "Hold a Licensed Marriage and Family Therapy Associate (LAMFTA) license",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:ala-536-x-2-02"
+   }
+  ],
+  "summary": "Completes the associate's education, internship, clinical and supervision requirements.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:lmft-experience",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised post-degree MFT work",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:ala-536-x-2-02"
+   }
+  ],
+  "summary": "At least two years of post-degree MFT work experience under a board-approved supervisor as a licensed associate.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:lmsw-clinical",
+  "kind": "supervised_hours",
+  "name": "Practice as a Licensed Master Social Worker (Clinical) under supervision",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:ala-850-x-2-02"
+   },
+   {
+    "source": "source:us-al:ala-850-x-3"
+   }
+  ],
+  "summary": "Two years under a board-approved LICSW supervisor with at least 96 hours of supervision, concurrent with employment.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised counseling experience",
+  "place": "place:us-al",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-al:abec-lpc-app"
+   },
+   {
+    "source": "source:us-al:ala-255-x-3"
+   }
+  ],
+  "summary": "3,000 hours under a Supervising Counselor, including 2,250 direct service hours and 750 indirect.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:pa-registration",
+  "kind": "application",
+  "name": "Registration agreement with a board-approved supervising physician",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:al-540-x-7-15"
+   }
+  ],
+  "summary": "Filed with the board, which may interview the physician and PA before approving it.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:pharm-intern-hours",
+  "kind": "supervised_hours",
+  "name": "1,500 internship hours",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:albop-pharmacist"
+   }
+  ],
+  "summary": "Certified by the school of pharmacy.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:pharm-interview",
+  "kind": "other",
+  "name": "Interview with the Board of Pharmacy",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:albop-pharmacist"
+   }
+  ],
+  "summary": "Required after the exams before the license is issued.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:postgrad-training",
+  "kind": "position",
+  "name": "Postgraduate training required by the Medical Licensure Commission",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:albme-annual-2023"
+   }
+  ],
+  "summary": "Approved postgraduate (residency) training; the 2023 Physician Workforce Act reduced the required amount.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:pse",
+  "kind": "exam",
+  "name": "Pass Alabama's oral Professional Standards Examination",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:triad-al"
+   }
+  ],
+  "summary": "An oral exam given by the psychology board in addition to the EPPP.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-al:rx-pharmacology",
+  "kind": "coursework",
+  "name": "Pharmacology content for prescriptive practice",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:ala-540-x-8-06"
+   }
+  ],
+  "summary": "Six contact hours of pharmacology specific to the approved practice area (graduate pharmacology credit may count).",
+  "type": "requirement"
+ }
+]

@@ -1,0 +1,441 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tx:aprn",
+  "fees": [
+   "fee:us-tx:aprn-application",
+   "fee:us-tx:aprn-renewal"
+  ],
+  "id": "route:us-tx:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse license (nurse practitioner)",
+  "place": "place:us-tx",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-aprn-app"
+   },
+   {
+    "source": "source:us-tx:tx-bon-fees"
+   },
+   {
+    "source": "source:us-tx:tx-paa"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-tx:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-tx:bar-exam-low",
+   "fee:us-tx:bar-exam-high",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-tx:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Texas)",
+  "place": "place:us-tx",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tx:lcdc",
+  "fees": [
+   "fee:us-tx:lcdc-application",
+   "fee:us-tx:lcdc-license",
+   "fee:us-tx:lcdc-renewal"
+  ],
+  "id": "route:us-tx:lcdc",
+  "kind": "original",
+  "name": "Licensed Chemical Dependency Counselor (LCDC)",
+  "place": "place:us-tx",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-lcdc-fees"
+   },
+   {
+    "source": "source:us-tx:tx-lcdc-intern"
+   },
+   {
+    "source": "source:us-tx:tx-lcdc-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-tx:lcdc-hours"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-tx:lcdc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tx:lcsw",
+  "fees": [
+   "fee:us-tx:lcsw-application",
+   "fee:us-tx:lcsw-renewal"
+  ],
+  "id": "route:us-tx:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-tx",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bhec-fees"
+   },
+   {
+    "source": "source:us-tx:tx-lcsw-req"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-tx:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tx:lmft",
+  "fees": [
+   "fee:us-tx:lmft-application",
+   "fee:us-tx:lmft-renewal"
+  ],
+  "id": "route:us-tx:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-tx",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bhec-fees"
+   },
+   {
+    "source": "source:us-tx:tx-mft-faq"
+   },
+   {
+    "source": "source:us-tx:tx-bhec-supervision"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-tx:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tx:lpc",
+  "fees": [
+   "fee:us-tx:lpc-application",
+   "fee:us-tx:lpc-juris",
+   "fee:us-tx:lpc-renewal"
+  ],
+  "id": "route:us-tx:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-tx",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bhec-fees"
+   },
+   {
+    "source": "source:us-tx:tx-bhec-supervision"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-tx:lpc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:nce"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-tx:lpc-juris"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tx:pa",
+  "fees": [
+   "fee:us-tx:pa-application",
+   "fee:us-tx:pa-renewal"
+  ],
+  "id": "route:us-tx:pa",
+  "kind": "original",
+  "name": "Physician Assistant license",
+  "place": "place:us-tx",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-pa-fees"
+   },
+   {
+    "source": "source:us-tx:tx-pa-reg"
+   },
+   {
+    "source": "source:us-tx:tx-pa-app"
+   },
+   {
+    "source": "source:us-tx:tx-pa-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tx:peer-specialist",
+  "fees": [
+   "fee:us-tx:peer-application",
+   "fee:us-tx:peer-renewal"
+  ],
+  "id": "route:us-tx:peer-specialist",
+  "kind": "original",
+  "name": "Certified Peer Specialist (mental health or recovery support)",
+  "place": "place:us-tx",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-peer-hhsc"
+   },
+   {
+    "source": "source:us-tx:tx-peer-tac"
+   },
+   {
+    "source": "source:us-tx:tx-peer-renewal"
+   },
+   {
+    "source": "source:us-tx:tx-rsps-app"
+   },
+   {
+    "source": "source:us-tx:tx-tcb-cert"
+   },
+   {
+    "source": "source:us-tx:tx-tcb-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-tx:peer-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-tx:peer-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tx:pharmacist",
+  "fees": [
+   "fee:us-tx:pharm-exam",
+   "fee:us-tx:pharm-initial",
+   "fee:us-tx:pharm-renewal"
+  ],
+  "id": "route:us-tx:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-tx",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-pharm-fees"
+   },
+   {
+    "source": "source:us-tx:tx-pharm-exam"
+   },
+   {
+    "source": "source:us-tx:tx-pharm-2025"
+   },
+   {
+    "source": "source:us-tx:tx-pharm-adopted"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tx:physician",
+  "fees": [
+   "fee:us-tx:md-application",
+   "fee:us-tx:md-renewal"
+  ],
+  "id": "route:us-tx:physician",
+  "kind": "original",
+  "name": "Physician license",
+  "place": "place:us-tx",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-tmb-faq"
+   },
+   {
+    "source": "source:us-tx:tx-tmb-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tx:psychologist",
+  "fees": [
+   "fee:us-tx:psy-application",
+   "fee:us-tx:psy-renewal"
+  ],
+  "id": "route:us-tx:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-tx",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bhec-fees"
+   },
+   {
+    "source": "source:us-tx:tx-psy-how"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-tx:psy-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-tx:psy-juris"
+   }
+  ],
+  "type": "route"
+ }
+]

@@ -1,0 +1,272 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Citation prefix for Maryland regulations.",
+  "id": "term:us-md:comar",
+  "name": "COMAR",
+  "place": "place:us-md",
+  "refs": [
+   "credential:us-md:lcsw-c"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:md-sw-paper-app"
+   }
+  ],
+  "stands": "Code of Maryland Regulations",
+  "type": "term",
+  "url": "https://dsd.maryland.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Johns Hopkins' psychedelic research center.",
+  "id": "term:us-md:cpcr",
+  "name": "CPCR",
+  "place": "place:us-md",
+  "refs": [
+   "organization:us-md:jh-cpcr"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:jh-cpcr"
+   }
+  ],
+  "stands": "Center for Psychedelic and Consciousness Research",
+  "type": "term",
+  "url": "https://www.hopkinspsychedelic.org/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Maryland's IC&RC peer credential.",
+  "id": "term:us-md:cprs",
+  "name": "CPRS",
+  "place": "place:us-md",
+  "refs": [
+   "credential:us-md:cprs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:md-cprs"
+   }
+  ],
+  "stands": "Certified Peer Recovery Specialist",
+  "type": "term",
+  "url": "https://www.mabpcb.com/certified-peer-recovery-specialist-cprs"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Maryland's nurse practitioner certification.",
+  "id": "term:us-md:crnp",
+  "name": "CRNP",
+  "place": "place:us-md",
+  "refs": [
+   "credential:us-md:crnp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:md-10-27-01-02"
+   }
+  ],
+  "stands": "Certified Registered Nurse Practitioner",
+  "type": "term",
+  "url": "https://health.maryland.gov/mbon"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Maryland's clinical addiction counselor license.",
+  "id": "term:us-md:lcadc",
+  "name": "LCADC",
+  "place": "place:us-md",
+  "refs": [
+   "credential:us-md:lcadc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:md-lcadc-app"
+   }
+  ],
+  "stands": "Licensed Clinical Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://health.maryland.gov/bopc"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Maryland's clinical MFT license.",
+  "id": "term:us-md:lcmft",
+  "name": "LCMFT",
+  "place": "place:us-md",
+  "refs": [
+   "credential:us-md:lcmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:md-lcmft-req"
+   }
+  ],
+  "stands": "Licensed Clinical Marriage and Family Therapist",
+  "type": "term",
+  "url": "https://health.maryland.gov/bopc"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Maryland's independent counselor license.",
+  "id": "term:us-md:lcpc",
+  "name": "LCPC",
+  "place": "place:us-md",
+  "refs": [
+   "credential:us-md:lcpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:md-lcpc-app"
+   }
+  ],
+  "stands": "Licensed Clinical Professional Counselor",
+  "type": "term",
+  "url": "https://health.maryland.gov/bopc"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Maryland's clinical social work license.",
+  "id": "term:us-md:lcsw-c",
+  "name": "LCSW-C",
+  "place": "place:us-md",
+  "refs": [
+   "credential:us-md:lcsw-c"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:md-sw-paper-app"
+   }
+  ],
+  "stands": "Licensed Certified Social Worker-Clinical",
+  "type": "term",
+  "url": "https://health.maryland.gov/bswe"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Maryland's pre-licensure MFT license.",
+  "id": "term:us-md:lgmft",
+  "name": "LGMFT",
+  "place": "place:us-md",
+  "refs": [
+   "credential:us-md:lcmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:md-lcmft-req"
+   }
+  ],
+  "stands": "Licensed Graduate Marriage and Family Therapist",
+  "type": "term",
+  "url": "https://health.maryland.gov/bopc"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Maryland's pre-licensure counselor license.",
+  "id": "term:us-md:lgpc",
+  "name": "LGPC",
+  "place": "place:us-md",
+  "refs": [
+   "credential:us-md:lcpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:md-lcpc-app"
+   }
+  ],
+  "stands": "Licensed Graduate Professional Counselor",
+  "type": "term",
+  "url": "https://health.maryland.gov/bopc"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Issues Maryland's peer credentials.",
+  "id": "term:us-md:mabpcb",
+  "name": "MABPCB",
+  "place": "place:us-md",
+  "refs": [
+   "issuer:us-md:mabpcb"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:md-cprs"
+   }
+  ],
+  "stands": "Maryland Addiction and Behavioral-health Professionals Certification Board",
+  "type": "term",
+  "url": "https://www.mabpcb.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "NAADAC exam for the Maryland LCADC.",
+  "id": "term:us-md:mac",
+  "name": "MAC",
+  "place": "place:us-md",
+  "refs": [
+   "credential:us-md:lcadc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:md-lcadc-app"
+   }
+  ],
+  "stands": "Master Addiction Counselor exam",
+  "type": "term",
+  "url": "https://health.maryland.gov/bopc/Documents/apps/LCADCApp.pdf"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses Maryland nurses and certifies APRNs.",
+  "id": "term:us-md:mbon",
+  "name": "MBON",
+  "place": "place:us-md",
+  "refs": [
+   "issuer:us-md:nursing-board"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:md-mbon-fees"
+   }
+  ],
+  "stands": "Maryland Board of Nursing",
+  "type": "term",
+  "url": "https://health.maryland.gov/mbon"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A University of Maryland School of Pharmacy master's program.",
+  "id": "term:us-md:mcst",
+  "name": "MCST",
+  "place": "place:us-md",
+  "refs": [
+   "organization:us-md:umb-psychedelic-education"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:umb-elm-2025"
+   }
+  ],
+  "stands": "Medical Cannabis Science and Therapeutics",
+  "type": "term",
+  "url": "https://catalog.pharmacy.umaryland.edu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Maryland supervisor designation for peer workers.",
+  "id": "term:us-md:rps",
+  "name": "RPS",
+  "place": "place:us-md",
+  "refs": [
+   "credential:us-md:cprs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-md:md-cprs"
+   }
+  ],
+  "stands": "Registered Peer Supervisor",
+  "type": "term",
+  "url": "https://www.mabpcb.com/certified-peer-recovery-specialist-cprs"
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "amount": 255,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-nt:physician",
+  "id": "fee:ca-nt:md-annual",
+  "name": "Annual licence renewal",
+  "per": "year",
+  "place": "place:ca-nt",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-medical-licence"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 128,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-nt:physician",
+  "id": "fee:ca-nt:md-registration",
+  "name": "Registration",
+  "per": "once",
+  "place": "place:ca-nt",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-medical-licence"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 317,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-nt:pharmacist",
+  "id": "fee:ca-nt:pharm-licence",
+  "name": "Licence",
+  "per": "once",
+  "place": "place:ca-nt",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-pharmacist-licence"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 317,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-nt:pharmacist",
+  "id": "fee:ca-nt:pharm-renewal",
+  "name": "Licence renewal",
+  "per": "year",
+  "place": "place:ca-nt",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-pharmacist-licence"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 128,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-nt:psychologist",
+  "id": "fee:ca-nt:psy-annual",
+  "name": "Annual licence",
+  "per": "year",
+  "place": "place:ca-nt",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-psychologist-licence"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 191,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-nt:psychologist",
+  "id": "fee:ca-nt:psy-registration",
+  "name": "Registration",
+  "per": "once",
+  "place": "place:ca-nt",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-psychologist-licence"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 191,
+  "audience": "everyone",
+  "checked": "2026-12-09",
+  "currency": "CAD",
+  "for": "credential:ca-nt:rsw",
+  "id": "fee:ca-nt:rsw-renewal",
+  "name": "Annual registration renewal, RSW",
+  "notes": "The page notes it is no longer updated; confirm at gnwt.ca.",
+  "per": "year",
+  "place": "place:ca-nt",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-social-worker-renewal"
+   },
+   {
+    "source": "source:ca-nt:nt-fee-adjustment"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

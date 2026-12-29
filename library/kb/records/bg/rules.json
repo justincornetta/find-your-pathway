@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Criminal Code art. 354a; Control of Narcotic Substances and Precursors Act arts. 30 and 108a; List I",
+  "id": "rule:bg:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:bg",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:bg:euda-penalties"
+   },
+   {
+    "source": "source:bg:magic-mushrooms-eu"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal and a crime to possess. Psilocybin and psilocin are on List I, which covers any material containing them. Under the Criminal Code, possession of high-risk drugs carries one to six years, or a fine of up to 1,000 levs in minor cases; the drug control law also sets an administrative fine of 2,000 to 5,000 levs. Carrying them across the border is smuggling.",
+  "type": "rule"
+ }
+]

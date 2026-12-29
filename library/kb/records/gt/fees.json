@@ -1,0 +1,119 @@
+[
+ {
+  "amount": 1370,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "GTQ",
+  "for": "credential:gt:farmaceutico",
+  "id": "fee:gt:far-colegiacion",
+  "name": "Registration fee (2017 figure)",
+  "notes": "Dated secondary source; confirm current amount.",
+  "per": "once",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cofaqui-fees-2017"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 40,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "GTQ",
+  "for": "credential:gt:farmaceutico",
+  "id": "fee:gt:far-dues",
+  "name": "Monthly dues",
+  "notes": "Monthly, plus 5 quetzales for the funeral benefit and 24 quetzales a year in professional stamps (stamps figure from a 2017 secondary source).",
+  "per": "period",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cofaqui-funeral"
+   },
+   {
+    "source": "source:gt:cofaqui-fees-2017"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 1560,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "GTQ",
+  "for": "credential:gt:medico",
+  "id": "fee:gt:md-dues",
+  "name": "Annual dues (2017 figure)",
+  "notes": "Plus 180 quetzales professional tax; dated secondary source.",
+  "per": "year",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cmcg-fees-2017"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "GTQ",
+  "for": "credential:gt:medico",
+  "id": "fee:gt:md-inscription",
+  "name": "Registration fee (2017 figure)",
+  "notes": "Dated secondary source; confirm current amount.",
+  "per": "once",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cmcg-fees-2017"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 660,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "GTQ",
+  "for": "credential:gt:psicologo",
+  "id": "fee:gt:psi-dues",
+  "name": "Annual ordinary dues",
+  "notes": "55 quetzales a month, plus a 50 quetzales annual congress fee.",
+  "per": "year",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cpg-pagos"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "GTQ",
+  "for": "credential:gt:psicologo",
+  "id": "fee:gt:psi-inscription",
+  "name": "Registration fee",
+  "notes": "1,110 quetzales in total at registration, including the first year of dues, card and congress.",
+  "per": "once",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cpg-inscripciones"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

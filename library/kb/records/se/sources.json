@@ -1,0 +1,101 @@
+[
+ {
+  "id": "source:se:csn-belopp-2026",
+  "kind": "agency_page",
+  "name": "Hur mycket pengar kan jag få eller låna när jag studerar? (studiemedel per vecka 2026)",
+  "place": "place:se",
+  "publisher": "Centrala studiestödsnämnden (CSN)",
+  "retrieved": "2026-12-24",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.csn.se/fragor-och-svar/hur-mycket-pengar-kan-jag-fa-eller-lana.html"
+ },
+ {
+  "id": "source:se:ki-psychedelics-2024",
+  "kind": "agency_page",
+  "name": "Karolinska Institutet: a European perspective on psychedelics research (webinar series; PSIPET psilocybin trial)",
+  "place": "place:se",
+  "publisher": "Karolinska Institutet",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://news.ki.se/a-european-perspective-on-psychedelics-research-from-pharmacology-to-clinical-effects"
+ },
+ {
+  "id": "source:se:narkotikastrafflag",
+  "kind": "statute",
+  "name": "Narcotic Drugs (Punishments) Act 1968:64",
+  "place": "place:se",
+  "publisher": "Sveriges riksdag",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/narkotikastrafflag-196864_sfs-1968-64/"
+ },
+ {
+  "id": "source:se:psf-8",
+  "kind": "regulation",
+  "name": "Patient Safety Ordinance 2010:1369, ch. 8 (fee classes for licences)",
+  "place": "place:se",
+  "publisher": "Sveriges riksdag (SFS 2010:1369, ch. 8)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patientsakerhetsforordning-20101369_sfs-2010-1369/"
+ },
+ {
+  "id": "source:se:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Sweden: Advokat",
+  "place": "place:se",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/658106"
+ },
+ {
+  "id": "source:se:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Sweden: Sjuksköterska (nurse responsible for general care)",
+  "place": "place:se",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655176"
+ },
+ {
+  "id": "source:se:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Sweden: Arbetsterapeut (occupational therapist)",
+  "place": "place:se",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656332"
+ },
+ {
+  "id": "source:se:sos-kurator",
+  "kind": "fee_schedule",
+  "name": "National Board of Health and Welfare: health care counsellor trained in Sweden (fee 990 kronor)",
+  "place": "place:se",
+  "publisher": "Socialstyrelsen",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://legitimation.socialstyrelsen.se/legitimation/utbildad-i-sverige/halso-och-sjukvardskurator-utbildad-i-sverige/"
+ },
+ {
+  "id": "source:se:sos-psychotherapist",
+  "kind": "fee_schedule",
+  "name": "National Board of Health and Welfare: psychotherapist trained in Sweden (fee 3,300 kronor)",
+  "place": "place:se",
+  "publisher": "Socialstyrelsen",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://legitimation.socialstyrelsen.se/legitimation/utbildad-i-sverige/psykoterapeut-utbildad-i-sverige/"
+ }
+]

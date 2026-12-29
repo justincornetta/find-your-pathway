@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-24",
+  "covers": "A grant of 1,030 kronor a week of full-time study in 2026, and a loan of up to 2,368 kronor a week on top if you want it.",
+  "eligibility": "Students at Swedish universities and colleges, and some abroad, who meet the residence rules; your own income must stay under a limit each half year.",
+  "id": "funding:se:csn-studiemedel",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Centrala studiestödsnämnden (CSN) student aid (studiemedel)",
+  "place": "place:se",
+  "provider": "Centrala studiestödsnämnden (CSN)",
+  "sources": [
+   {
+    "source": "source:se:csn-belopp-2026"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.csn.se/fragor-och-svar/hur-mycket-pengar-kan-jag-fa-eller-lana.html"
+ }
+]

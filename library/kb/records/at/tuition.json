@@ -1,0 +1,89 @@
+[
+ {
+  "id": "source:at:oesterreich-studienbeitrag",
+  "kind": "agency_page",
+  "name": "Studienbeitrag an Universitäten",
+  "place": "place:at",
+  "publisher": "oesterreich.gv.at (Austrian federal government)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.oesterreich.gv.at/de/themen/bildung_und_ausbildung/hochschulen/universitaet/1/2/1/Seite.160366"
+ },
+ {
+  "basis": "European Union and European Economic Area students pay no tuition within the standard length of study plus two semesters; after that, 363.36 euros a semester. A small students' union fee applies.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:at:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Austria",
+  "per": "year",
+  "place": "place:at",
+  "sources": [
+   {
+    "source": "source:at:oesterreich-studienbeitrag"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "European Union and European Economic Area students pay no tuition within the standard length of study plus two semesters; after that, 363.36 euros a semester. A small students' union fee applies.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:at:graduate",
+  "level": "graduate",
+  "low": 0,
+  "name": "Graduate degree tuition, Austria",
+  "per": "year",
+  "place": "place:at",
+  "sources": [
+   {
+    "source": "source:at:oesterreich-studienbeitrag"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "European Union and European Economic Area students pay no tuition within the standard length of study plus two semesters; after that, 363.36 euros a semester. A small students' union fee applies. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:at:medicine",
+  "level": "medicine",
+  "low": 0,
+  "name": "Medical school tuition, Austria",
+  "per": "year",
+  "place": "place:at",
+  "sources": [
+   {
+    "source": "source:at:oesterreich-studienbeitrag"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "European Union and European Economic Area students pay no tuition within the standard length of study plus two semesters; after that, 363.36 euros a semester. A small students' union fee applies. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:at:professional",
+  "level": "professional",
+  "low": 0,
+  "name": "Law and pharmacy degree tuition, Austria",
+  "per": "year",
+  "place": "place:at",
+  "sources": [
+   {
+    "source": "source:at:oesterreich-studienbeitrag"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

@@ -1,0 +1,49 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "S.C. Code § 44-53-190(D) (schedule I); § 44-53-370(c), (d)(2)",
+  "id": "rule:us-sc:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-sc",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-sc:sc-psilocybin-summary"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I. Simple possession is a misdemeanor, graded by prior offenses rather than weight; manufacturing, distributing or possessing with intent to distribute is a felony. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "S.C. Senate Bill 1039 (2025-2026 session)",
+  "id": "rule:us-sc:s1039-tryptamines",
+  "kind": "statute",
+  "name": "S. 1039 (2026): add substituted tryptamines to Schedule I",
+  "place": "place:us-sc",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-sc:sc-s1039"
+   }
+  ],
+  "status": "expired",
+  "substances": [
+   "dmt"
+  ],
+  "summary": "Would have added substituted tryptamines as a class to South Carolina's Schedule I. Introduced March 19, 2026 and referred to the Senate Medical Affairs Committee, where it stayed when the two-year session ended. South Carolina has no psychedelic therapy or research law.",
+  "type": "rule"
+ }
+]

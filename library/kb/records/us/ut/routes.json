@@ -1,0 +1,462 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ut:aprn",
+  "fees": [
+   "fee:us-ut:aprn-application",
+   "fee:us-ut:aprn-renewal"
+  ],
+  "id": "route:us-ut:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-ut",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   },
+   {
+    "source": "source:us-ut:ut-aprn-rule"
+   },
+   {
+    "source": "source:us-ut:ut-aprn-803"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ut:aprn-psych-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ut:asudc",
+  "fees": [
+   "fee:us-ut:asudc-application",
+   "fee:us-ut:asudc-renewal"
+  ],
+  "id": "route:us-ut:asudc",
+  "kind": "original",
+  "name": "Advanced Substance Use Disorder Counselor (ASUDC)",
+  "place": "place:us-ut",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   },
+   {
+    "source": "source:us-ut:ut-sud-exp"
+   },
+   {
+    "source": "source:us-ut:ut-sud-exam"
+   },
+   {
+    "source": "source:us-ut:ut-asudc-endorse"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-ut:asudc-education"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ut:asudc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ut:asudc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-ut:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-ut:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-ut:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Utah)",
+  "place": "place:us-ut",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ut:cmhc",
+  "fees": [
+   "fee:us-ut:acmhc-application",
+   "fee:us-ut:cmhc-application",
+   "fee:us-ut:cmhc-renewal"
+  ],
+  "id": "route:us-ut:cmhc",
+  "kind": "original",
+  "name": "Clinical Mental Health Counselor (CMHC)",
+  "place": "place:us-ut",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   },
+   {
+    "source": "source:us-ut:ut-58-60-405"
+   },
+   {
+    "source": "source:us-ut:ut-sb26-explainer"
+   },
+   {
+    "source": "source:us-ut:ut-dopl-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ut:cmhc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ut:cmhc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ut:cpss",
+  "fees": [
+   "fee:us-ut:cpss-training",
+   "fee:us-ut:cpss-application",
+   "fee:us-ut:cpss-recert"
+  ],
+  "id": "route:us-ut:cpss",
+  "kind": "original",
+  "name": "Certified Peer Support Specialist (CPSS)",
+  "place": "place:us-ut",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-peer-rule"
+   },
+   {
+    "source": "source:us-ut:ut-peer-faq"
+   },
+   {
+    "source": "source:us-ut:ut-peer-recert"
+   },
+   {
+    "source": "source:us-ut:ut-peer-page"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ut:cpss-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ut:lcsw",
+  "fees": [
+   "fee:us-ut:csw-application",
+   "fee:us-ut:lcsw-application",
+   "fee:us-ut:lcsw-renewal"
+  ],
+  "id": "route:us-ut:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-ut",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   },
+   {
+    "source": "source:us-ut:ut-58-60-205"
+   },
+   {
+    "source": "source:us-ut:ut-sw-page"
+   },
+   {
+    "source": "source:us-ut:ut-sb26-explainer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ut:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ut:mft",
+  "fees": [
+   "fee:us-ut:amft-application",
+   "fee:us-ut:mft-application",
+   "fee:us-ut:mft-renewal"
+  ],
+  "id": "route:us-ut:mft",
+  "kind": "original",
+  "name": "Marriage and Family Therapist (MFT)",
+  "place": "place:us-ut",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   },
+   {
+    "source": "source:us-ut:ut-58-60-305"
+   },
+   {
+    "source": "source:us-ut:ut-sb26-explainer"
+   },
+   {
+    "source": "source:us-ut:ut-dopl-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ut:mft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ut:pa",
+  "fees": [
+   "fee:us-ut:pa-application",
+   "fee:us-ut:pa-renewal"
+  ],
+  "id": "route:us-ut:pa",
+  "kind": "original",
+  "name": "Physician Assistant license",
+  "place": "place:us-ut",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   },
+   {
+    "source": "source:us-ut:ut-58-70a-307"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ut:pa-collab"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ut:pharmacist",
+  "fees": [
+   "fee:us-ut:pharm-application",
+   "fee:us-ut:pharm-renewal"
+  ],
+  "id": "route:us-ut:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-ut",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   },
+   {
+    "source": "source:us-ut:ut-pharm-page"
+   },
+   {
+    "source": "source:us-ut:ut-pharm-intern"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ut:pharm-intern"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ut:physician",
+  "fees": [
+   "fee:us-ut:md-application",
+   "fee:us-ut:md-renewal"
+  ],
+  "id": "route:us-ut:physician",
+  "kind": "original",
+  "name": "Physician and Surgeon license (MD; DO under the osteopathic act)",
+  "place": "place:us-ut",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   },
+   {
+    "source": "source:us-ut:ut-58-67-p3"
+   },
+   {
+    "source": "source:us-ut:ut-md-exam"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ut:md-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ut:psychologist",
+  "fees": [
+   "fee:us-ut:psy-application",
+   "fee:us-ut:psy-renewal"
+  ],
+  "id": "route:us-ut:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-ut",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   },
+   {
+    "source": "source:us-ut:ut-58-61-304"
+   },
+   {
+    "source": "source:us-ut:ut-psy-exam"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ut:psy-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ut:psy-law"
+   }
+  ],
+  "type": "route"
+ }
+]

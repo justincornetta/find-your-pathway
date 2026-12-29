@@ -1,0 +1,136 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-ok:bar-admissions",
+  "kind": "board",
+  "name": "Oklahoma bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ok:bhl-board",
+  "kind": "board",
+  "name": "Oklahoma State Board of Behavioral Health Licensure",
+  "notes": "Licenses professional counselors, marital and family therapists and behavioral practitioners.",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-lpc-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://oklahoma.gov/behavioralhealth.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ok:ladc-board",
+  "kind": "board",
+  "name": "Oklahoma Board of Licensed Alcohol and Drug Counselors",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-ladc-req"
+   },
+   {
+    "source": "source:us-ok:ok-ladc-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://oklahoma.gov/obladc.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ok:medical-board",
+  "kind": "board",
+  "name": "Oklahoma State Board of Medical Licensure and Supervision",
+  "notes": "Licenses allopathic physicians (MD) and physician assistants; osteopathic physicians are licensed by the State Board of Osteopathic Examiners.",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-md-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://oklahoma.gov/medicalboard.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ok:nursing-board",
+  "kind": "board",
+  "name": "Oklahoma Board of Nursing",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-bon-rules"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://oklahoma.gov/nursing.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ok:odmhsas",
+  "kind": "agency",
+  "name": "Oklahoma Department of Mental Health and Substance Abuse Services",
+  "notes": "Certifies peer recovery support specialists.",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-prss-page"
+   },
+   {
+    "source": "source:us-ok:ok-prss-rule"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://oklahoma.gov/odmhsas.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ok:pharmacy-board",
+  "kind": "board",
+  "name": "Oklahoma State Board of Pharmacy",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-pharm-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://oklahoma.gov/pharmacy.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ok:psychology-board",
+  "kind": "board",
+  "name": "Oklahoma State Board of Examiners of Psychologists",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-psy-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://oklahoma.gov/psychology.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ok:sw-board",
+  "kind": "board",
+  "name": "Oklahoma State Board of Licensed Social Workers",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-sw-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://oklahoma.gov/socialworkers.html"
+ }
+]

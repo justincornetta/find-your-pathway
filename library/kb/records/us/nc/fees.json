@@ -1,0 +1,524 @@
+[
+ {
+  "amount": 850.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-nc:bar-admission",
+  "id": "fee:us-nc:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $850.",
+  "per": "attempt",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 20,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nc:cpss",
+  "id": "fee:us-nc:cpss-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-cpss"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nc:cpss",
+  "id": "fee:us-nc:cpss-exam",
+  "name": "Certification exam",
+  "per": "attempt",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-cpss"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 25,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nc:lcas",
+  "id": "fee:us-nc:lcas-application",
+  "name": "Application",
+  "notes": "Plus a $38 background check.",
+  "per": "once",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcas-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nc:lcas",
+  "id": "fee:us-nc:lcas-exam",
+  "name": "Exam",
+  "per": "attempt",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcas-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nc:lcas",
+  "id": "fee:us-nc:lcas-registration",
+  "name": "Registration",
+  "per": "once",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcas-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nc:lcas",
+  "id": "fee:us-nc:lcas-renewal",
+  "name": "Renewal (every two years)",
+  "notes": "Late renewal adds $50.",
+  "per": "period",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcas-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 238,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nc:lcmhc",
+  "id": "fee:us-nc:lcmhc-application",
+  "name": "Application (includes $38 criminal background check)",
+  "notes": "The board rule sets the application fee at $200 for each license level; the board's page lists $238 with the background check.",
+  "per": "once",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcmhc-applying"
+   },
+   {
+    "source": "source:us-nc:nc-lcmhc-app-fee"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 54,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nc:lcmhc",
+  "id": "fee:us-nc:lcmhc-juris",
+  "name": "Jurisprudence exam (provider price)",
+  "notes": "Paid to ContinuingEdCourses.Net, the board's exclusive provider; required again at each renewal.",
+  "per": "attempt",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-juris-provider"
+   },
+   {
+    "source": "source:us-nc:nc-juris-board"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nc:lcmhc",
+  "id": "fee:us-nc:lcmhc-renewal",
+  "name": "Biennial renewal",
+  "notes": "Due by June 20 of the renewal year.",
+  "per": "period",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcmhc-renewal-fee"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 145,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nc:lcsw",
+  "id": "fee:us-nc:lcsw-application",
+  "name": "Application (per license level)",
+  "per": "once",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-sw-app-fee"
+   },
+   {
+    "source": "source:us-nc:nc-sw-cert"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nc:lcsw",
+  "id": "fee:us-nc:lcsw-renewal",
+  "name": "Biennial renewal",
+  "notes": "The associate license (LCSWA) renews for $140.",
+  "per": "period",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-sw-renewal-fee"
+   },
+   {
+    "source": "source:us-nc:nc-sw-cert"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nc:lmft",
+  "id": "fee:us-nc:lmft-application",
+  "name": "License application",
+  "notes": "The associate application is also $200.",
+  "per": "once",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-mft-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nc:lmft",
+  "id": "fee:us-nc:lmft-exam",
+  "name": "License examination fee (board)",
+  "notes": "The exam vendor's own fee is separate.",
+  "per": "attempt",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-mft-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nc:lmft",
+  "id": "fee:us-nc:lmft-renewal",
+  "name": "Annual renewal",
+  "per": "period",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-mft-fees"
+   },
+   {
+    "source": "source:us-nc:nc-mft-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nc:physician",
+  "id": "fee:us-nc:md-application",
+  "name": "Application",
+  "notes": "Plus a $38 fingerprint fee and a $2.50 National Practitioner Data Bank query.",
+  "per": "once",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-ncmb-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nc:physician",
+  "id": "fee:us-nc:md-renewal",
+  "name": "Annual renewal",
+  "notes": "Due within 30 days of the licensee's birthday; late renewal adds $50.",
+  "per": "period",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-ncmb-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nc:np",
+  "id": "fee:us-nc:np-application",
+  "name": "Application for approval to practice",
+  "per": "once",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-np-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nc:np",
+  "id": "fee:us-nc:np-renewal",
+  "name": "Annual renewal of approval",
+  "notes": "The RN license renews separately.",
+  "per": "period",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-np-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 230,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nc:pa",
+  "id": "fee:us-nc:pa-application",
+  "name": "Application",
+  "notes": "Plus a $38 fingerprint fee and a $2.50 National Practitioner Data Bank query.",
+  "per": "once",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-ncmb-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 140,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nc:pa",
+  "id": "fee:us-nc:pa-renewal",
+  "name": "Annual renewal",
+  "notes": "Late renewal adds $25.",
+  "per": "period",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-ncmb-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nc:pharmacist",
+  "id": "fee:us-nc:pharm-application",
+  "name": "Pharmacist exam application",
+  "notes": "Valid for one year; NAPLEX and MPJE fees are paid to NABP.",
+  "per": "once",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-pharm-exam"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 135,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nc:pharmacist",
+  "id": "fee:us-nc:pharm-renewal",
+  "name": "Annual renewal",
+  "notes": "A 60-day grace period runs to March 1.",
+  "per": "period",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-pharm-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nc:psychologist",
+  "id": "fee:us-nc:psy-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-psy-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nc:psychologist",
+  "id": "fee:us-nc:psy-national-exam",
+  "name": "National written exam (board portion)",
+  "notes": "Plus the vendor's cost of the exam.",
+  "per": "attempt",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-psy-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nc:psychologist",
+  "id": "fee:us-nc:psy-renewal",
+  "name": "Biennial renewal",
+  "notes": "Renewal also requires a $50 ethics renewal exam.",
+  "per": "period",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-psy-fees"
+   },
+   {
+    "source": "source:us-nc:nc-psy-statute"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nc:psychologist",
+  "id": "fee:us-nc:psy-state-exam",
+  "name": "State examination",
+  "per": "attempt",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-psy-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ }
+]

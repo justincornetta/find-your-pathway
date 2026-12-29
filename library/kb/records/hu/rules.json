@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Criminal Code ss. 178, 180 and 461; Decree 78/2022",
+  "id": "rule:hu:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:hu",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:hu:euda-penalties"
+   },
+   {
+    "source": "source:hu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal and a crime to possess. Psilocybin and psilocin are on the controlled list of Decree 78/2022. Possession carries one to five years; a small amount for personal use carries up to two years, with diversion to treatment possible. Importing drugs carries two to eight years.",
+  "type": "rule"
+ }
+]

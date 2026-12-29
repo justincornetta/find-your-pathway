@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ky:ibogaine-research-fund",
+  "kind": "government",
+  "name": "Kentucky ibogaine research and intellectual property fund (Department of Agriculture)",
+  "notes": "Enacted over the governor's veto in April 2026, but the proposed $21 million a year was removed, so no state money is appropriated yet; the fund can take grants and gifts.",
+  "place": "place:us-ky",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:addiction-counselor",
+   "role:world:regulatory-affairs-specialist",
+   "role:world:policy-analyst",
+   "role:world:psychiatrist"
+  ],
+  "role": "A 2026 law letting the state partner with a drug developer on ibogaine trials for opioid use disorder and related conditions, run in Kentucky with in-state clinicians and a plan to train Kentucky providers after approval.",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-sb77-ch158"
+   },
+   {
+    "source": "source:us-ky:loubar-sb77"
+   }
+  ],
+  "type": "organization",
+  "url": "https://apps.legislature.ky.gov/law/acts/26RS/documents/0158.pdf"
+ }
+]

@@ -1,0 +1,325 @@
+[
+ {
+  "abbrev": "BCPA",
+  "checked": "2026-12-04",
+  "id": "credential:us:bcpa",
+  "issuer": "organization:us:pacb",
+  "kind": "certification",
+  "name": "Board Certified Patient Advocate (BCPA)",
+  "place": "place:us",
+  "scope": "Patient advocacy board certification; education or experience pathway, two letters of recommendation and an exam.",
+  "sources": [
+   {
+    "source": "source:us:pacb"
+   }
+  ],
+  "type": "credential",
+  "url": "https://www.pacboard.org/get-certified/"
+ },
+ {
+  "abbrev": "CFRE",
+  "checked": "2026-12-04",
+  "id": "credential:us:cfre",
+  "issuer": "organization:us:cfre",
+  "kind": "certification",
+  "name": "Certified Fund Raising Executive (CFRE)",
+  "notes": "Application fees are listed on cfre.org; not recorded here yet.",
+  "place": "place:us",
+  "scope": "Points-based application plus an exam at Pearson VUE centers; for fundraisers with several years of experience.",
+  "sources": [
+   {
+    "source": "source:us:cfre-pearson"
+   }
+  ],
+  "type": "credential",
+  "url": "https://www.cfre.org/certification/initial-certification"
+ },
+ {
+  "abbrev": "CVA",
+  "checked": "2026-12-04",
+  "id": "credential:us:cva",
+  "issuer": "organization:us:ccva",
+  "kind": "certification",
+  "name": "Certified in Volunteer Administration (CVA)",
+  "place": "place:us",
+  "scope": "International certification for leaders of volunteers.",
+  "sources": [
+   {
+    "source": "source:us:ccva"
+   }
+  ],
+  "type": "credential",
+  "url": "https://cvacert.org/?p=1363"
+ },
+ {
+  "amount": 425,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us:bcpa",
+  "id": "fee:us:bcpa",
+  "name": "BCPA application and exam",
+  "notes": "Reschedule $125.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:pacb"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "member",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us:cva",
+  "id": "fee:us:cva-member",
+  "name": "CVA exam, partner member",
+  "notes": "The exam fee is $400; no separate member price is listed.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ccva"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "nonmember",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us:cva",
+  "id": "fee:us:cva-nonmember",
+  "name": "CVA exam, regular",
+  "notes": "Confirm on cvacert.org.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ccva"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:ccva",
+  "kind": "certifying_body",
+  "name": "Council for Certification in Volunteer Administration (CCVA)",
+  "place": "place:us",
+  "role": "Awards the international Certified in Volunteer Administration (CVA).",
+  "sources": [
+   {
+    "source": "source:us:ccva"
+   }
+  ],
+  "type": "organization",
+  "url": "https://cvacert.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:cfre",
+  "kind": "certifying_body",
+  "name": "CFRE International",
+  "place": "place:us",
+  "role": "Awards the Certified Fund Raising Executive (CFRE), recognized internationally.",
+  "sources": [
+   {
+    "source": "source:us:cfre-pearson"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.cfre.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:pacb",
+  "kind": "certifying_body",
+  "name": "Patient Advocate Certification Board (PACB)",
+  "place": "place:us",
+  "role": "Awards the Board Certified Patient Advocate (BCPA).",
+  "sources": [
+   {
+    "source": "source:us:pacb"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.pacboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:bcpa-exam",
+  "kind": "exam",
+  "name": "Pass the BCPA exam",
+  "place": "place:us",
+  "refs": [
+   "credential:us:bcpa"
+  ],
+  "sources": [
+   {
+    "source": "source:us:pacb"
+   }
+  ],
+  "summary": "After an approved application with two recommendation letters (bachelor's pathway, or experience only for seasoned practitioners).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:cfre-exam",
+  "kind": "exam",
+  "name": "Earn the CFRE",
+  "place": "place:us",
+  "refs": [
+   "credential:us:cfre"
+  ],
+  "sources": [
+   {
+    "source": "source:us:cfre-pearson"
+   }
+  ],
+  "summary": "Meet the points requirements for education, professional practice and results, then pass the exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:cva-exam",
+  "kind": "exam",
+  "name": "Pass the CVA exam",
+  "place": "place:us",
+  "refs": [
+   "credential:us:cva"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ccva"
+   }
+  ],
+  "summary": "Offered in set exam windows.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us:cfre",
+  "id": "route:us:fundraiser",
+  "kind": "typical",
+  "name": "Certified fundraiser",
+  "place": "place:us",
+  "role": "role:world:fundraiser",
+  "sources": [
+   {
+    "source": "source:us:cfre-pearson"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:fundraising-experience"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:us:cfre-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us:bcpa",
+  "fees": [
+   "fee:us:bcpa"
+  ],
+  "id": "route:us:patient-advocate",
+  "kind": "typical",
+  "name": "Board certified patient advocate in the US",
+  "place": "place:us",
+  "role": "role:world:patient-advocate",
+  "sources": [
+   {
+    "source": "source:us:pacb"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:industry-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:bcpa-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us:cva",
+  "fees": [
+   "fee:us:cva-member",
+   "fee:us:cva-nonmember"
+  ],
+  "id": "route:us:volunteer-coordinator",
+  "kind": "typical",
+  "name": "Certified volunteer administrator",
+  "place": "place:us",
+  "role": "role:world:volunteer-coordinator",
+  "sources": [
+   {
+    "source": "source:us:ccva"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:organizing-experience"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:us:cva-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:us:ccva",
+  "kind": "agency_page",
+  "name": "Ohio Volunteer Management Association: professional certification chart (CVA fees)",
+  "notes": "CVA fees; confirm on cvacert.org.",
+  "place": "place:us",
+  "publisher": "Council for Certification in Volunteer Administration",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cvacert.org/certification"
+ },
+ {
+  "id": "source:us:cfre-pearson",
+  "kind": "agency_page",
+  "name": "Pearson VUE: Certified Fund Raising Executive (CFRE)",
+  "place": "place:us",
+  "publisher": "CFRE International",
+  "retrieved": "2026-12-04",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://www.pearsonvue.com/us/en/cfre.html"
+ },
+ {
+  "id": "source:us:pacb",
+  "kind": "fee_schedule",
+  "name": "Patient Advocate Certification Board: Earning the BCPA credential",
+  "place": "place:us",
+  "publisher": "organization:us:pacb",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.pacboard.org/get-certified/"
+ }
+]

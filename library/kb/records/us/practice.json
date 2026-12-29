@@ -1,0 +1,104 @@
+[
+ {
+  "checked": "2026-12-22",
+  "fields": [
+   "facilitation",
+   "clinical",
+   "media",
+   "education"
+  ],
+  "id": "practice:us:business-insurance",
+  "name": "Insurance when you work for yourself",
+  "place": "place:us",
+  "roles": [
+   "role:world:founder-executive",
+   "role:world:retreat-center-operator",
+   "role:world:integration-coach"
+  ],
+  "sources": [
+   {
+    "source": "source:us:sba-launch-business"
+   }
+  ],
+  "summary": "A company structure protects personal property from lawsuits only up to a point; insurance fills the gaps. Every business with employees must carry workers' compensation, unemployment and disability insurance, and some states require more.",
+  "topic": "insurance",
+  "type": "practice"
+ },
+ {
+  "checked": "2026-12-22",
+  "fields": [
+   "facilitation",
+   "clinical",
+   "media",
+   "education"
+  ],
+  "id": "practice:us:business-setup",
+  "name": "Setting up on your own: structure, registration and permits",
+  "place": "place:us",
+  "roles": [
+   "role:world:founder-executive",
+   "role:world:retreat-center-operator",
+   "role:world:integration-coach"
+  ],
+  "sources": [
+   {
+    "source": "source:us:sba-launch-business"
+   }
+  ],
+  "summary": "Choose a business structure first (it decides taxes, paperwork and personal liability), register with your state if you form a company, get federal and state tax identification numbers, and check which federal, state, county and city licenses or permits your work needs. Working under your own legal name needs no registration, but gives no liability protection.",
+  "topic": "business",
+  "type": "practice"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "practice:us:counseling-compact",
+  "name": "Seeing clients in other states: the Counseling Compact",
+  "place": "place:us",
+  "roles": [
+   "role:world:mental-health-counselor"
+  ],
+  "sources": [
+   {
+    "source": "source:us-oh:orc-4757-51-counseling-compact"
+   }
+  ],
+  "summary": "Licensed professional counselors in member states can apply for a privilege to practice, including by telehealth, in other member states. You must hold a license in your home state, pay any fees, meet the other state's law exam if it has one, and follow the law of the state where the client is.",
+  "topic": "telehealth",
+  "type": "practice"
+ },
+ {
+  "checked": "2026-12-22",
+  "fields": [
+   "clinical"
+  ],
+  "id": "practice:us:hipaa-covered-entity",
+  "licensed": true,
+  "name": "Health privacy rules once you bill electronically",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ecfr-45-160-103"
+   }
+  ],
+  "summary": "Under federal health privacy rules, a health care provider who sends health information electronically in a standard transaction, such as an insurance claim, is a covered entity and must follow those rules; outside services that handle that information for you become business associates.",
+  "topic": "records",
+  "type": "practice"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "practice:us:psypact",
+  "name": "Seeing clients in other states: PSYPACT",
+  "place": "place:us",
+  "roles": [
+   "role:world:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:us:psypact-telepsychology"
+   }
+  ],
+  "summary": "Psychologists with a doctoral-level license in a participating state can apply for authority to provide telepsychology to clients in other participating states, while working from their declared home state. You still follow each state's laws.",
+  "topic": "telehealth",
+  "type": "practice"
+ }
+]

@@ -1,0 +1,30 @@
+{
+ "_about": "Default re-check cycles, in days, from the Sourcing and upkeep table in the Pathway Breakdown Engine concept doc. A record's own recheckDays overrides these.",
+ "announcedChange": "Any rule with status proposed or adopted_pending puts every record it governs on the watch list until the change lands.",
+ "days": {
+  "credential": 365,
+  "exam": 90,
+  "fee": 90,
+  "issuer": 365,
+  "organization": 180,
+  "psychedelic": 30,
+  "question": 90,
+  "requirement": 365,
+  "route": 365,
+  "rule": 365,
+  "source": 365,
+  "standard": 180,
+  "role": 180,
+  "tuition": 365,
+  "funding": 180,
+  "program": 90,
+  "practice": 365,
+  "signal": 30
+ },
+ "applicationRequirementKinds": [
+  "application",
+  "exam"
+ ],
+ "placeOpportunitySearch": 90,
+ "_aboutPlaceSearch": "Every researched place is searched again for new opportunities this many days after the asOf date in tools/opportunities-checked.json."
+}

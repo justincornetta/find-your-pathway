@@ -1,0 +1,172 @@
+[
+ {
+  "about": [
+   "issuer:bg:bls"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bg:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Bulgaria?",
+  "notes": "None found.",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bg:bls"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bg:counselor-credential",
+  "name": "Is there a licence for counsellors in Bulgaria?",
+  "notes": "Not regulated.",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bg:bls"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bg:mft-credential",
+  "name": "Is there a licence for family therapists in Bulgaria?",
+  "notes": "None.",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bg:bls"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bg:np-credential",
+  "name": "Does Bulgaria license nurse practitioners?",
+  "notes": "No.",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "role:world:occupational-therapist"
+  ],
+  "checked": "2026-12-22",
+  "id": "question:bg:ot-regulation",
+  "name": "How is occupational therapy regulated in Bulgaria?",
+  "notes": "Bulgaria does not list occupational therapy as a regulated profession in the EU database.",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:eu:regprof-ot-generic"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bg:bls"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bg:pa-credential",
+  "name": "Does Bulgaria have physician assistants?",
+  "notes": "Bulgaria has feldshers (physician assistants) in its health professions association; their mental health role was not checked.",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bg:bls"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bg:peer-credential",
+  "name": "Is there a credential for peer workers in Bulgaria?",
+  "notes": "None found.",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bg:bls"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bg:pharmacist-credential",
+  "name": "What does the Bulgarian Pharmaceutical Union charge?",
+  "notes": "Not checked.",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bg:bls"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bg:psychologist-credential",
+  "name": "Is there a licence for psychologists in Bulgaria?",
+  "notes": "No statutory register was found; the Society of Psychologists is a voluntary association (40 euros a year in 2026). Clinical psychologists work in health care under specialisation rules not checked here.",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bg:bls"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bg:social-work-credential",
+  "name": "Is there a licence for social workers in Bulgaria?",
+  "notes": "Not checked.",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

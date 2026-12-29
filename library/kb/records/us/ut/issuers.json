@@ -1,0 +1,51 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-ut:bar-admissions",
+  "kind": "board",
+  "name": "Utah bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ut:dopl",
+  "kind": "agency",
+  "name": "Utah Division of Professional Licensing (DOPL)",
+  "notes": "Part of the Department of Commerce; licenses every mental health, nursing, medical and pharmacy profession here. Most licenses renew every two years.",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-dopl-fees"
+   },
+   {
+    "source": "source:us-ut:ut-dopl-renewal"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://commerce.utah.gov/dopl"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ut:sumh",
+  "kind": "agency",
+  "name": "Utah Department of Health and Human Services, Office of Substance Use and Mental Health",
+  "notes": "Certifies peer support specialists and runs the state-funded peer training.",
+  "place": "place:us-ut",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-peer-rule"
+   },
+   {
+    "source": "source:us-ut:ut-peer-page"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://sumh.utah.gov"
+ }
+]

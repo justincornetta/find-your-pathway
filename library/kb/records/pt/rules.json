@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Law 30/2000, arts. 1 and 2; Decree-Law 15/93, Tables I to IV",
+  "id": "rule:pt:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:pt",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:pt:lei-30-2000"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Decriminalised for personal use, illegal to supply. Since July 2001, using, buying or holding any controlled drug for one's own use, including psilocybin, LSD and MDMA, is an administrative offence handled by a commission for the dissuasion of drug addiction rather than a court. Holding more than ten days' average supply suggests the purpose may not be personal use, but proven personal use still goes to the commission. Production and supply remain crimes, and there is no therapeutic psychedelic route outside trials.",
+  "type": "rule"
+ }
+]

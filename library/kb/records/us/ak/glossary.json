@@ -1,0 +1,164 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Alaska's agency rules; licensing rules are in title 12.",
+  "id": "term:us-ak:aac",
+  "name": "AAC",
+  "place": "place:us-ak",
+  "refs": [
+   "credential:us-ak:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ak:pco-exam-app"
+   }
+  ],
+  "stands": "Alaska Administrative Code",
+  "type": "term",
+  "url": "https://www.akleg.gov/basis/aac.asp"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Certifies addiction counselors and peer support professionals in Alaska.",
+  "id": "term:us-ak:acbhc",
+  "name": "ACBHC",
+  "place": "place:us-ak",
+  "refs": [
+   "organization:us-ak:acbhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ak:post-disclosure"
+   }
+  ],
+  "stands": "Alaska Commission for Behavioral Health Certification",
+  "type": "term",
+  "url": "https://akcertification.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Alaska's written laws.",
+  "id": "term:us-ak:as",
+  "name": "AS",
+  "place": "place:us-ak",
+  "refs": [
+   "credential:us-ak:mft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ak:mft-exams"
+   }
+  ],
+  "stands": "Alaska Statutes",
+  "type": "term",
+  "url": "https://www.akleg.gov/basis/statutes.asp"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Runs Alaska's centralized licensing boards.",
+  "id": "term:us-ak:cbpl",
+  "name": "CBPL",
+  "place": "place:us-ak",
+  "refs": [
+   "issuer:us-ak:cbpl"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ak:pco-faq"
+   }
+  ],
+  "stands": "Alaska Division of Corporations, Business and Professional Licensing",
+  "type": "term",
+  "url": "https://www.commerce.alaska.gov/web/cbpl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Alaska's addiction counselor certification, in levels I and II.",
+  "id": "term:us-ak:cdc",
+  "name": "CDC",
+  "place": "place:us-ak",
+  "refs": [
+   "credential:us-ak:cdc-ii"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ak:post-disclosure"
+   }
+  ],
+  "stands": "Chemical Dependency Counselor",
+  "type": "term",
+  "url": "https://akcertification.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Alaska's highest addiction counselor certification.",
+  "id": "term:us-ak:cdcs",
+  "name": "CDCS",
+  "place": "place:us-ak",
+  "refs": [
+   "credential:us-ak:cdc-ii"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ak:post-disclosure"
+   }
+  ],
+  "stands": "Chemical Dependency Clinical Supervisor",
+  "type": "term",
+  "url": "https://akcertification.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Alaska's entry-level addiction counseling certification.",
+  "id": "term:us-ak:ct",
+  "name": "CT",
+  "place": "place:us-ak",
+  "refs": [
+   "credential:us-ak:cdc-ii"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ak:post-disclosure"
+   }
+  ],
+  "stands": "Counselor Technician",
+  "type": "term",
+  "url": "https://akcertification.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Alaska's name for its second controlled-substance schedule, which includes psilocybin, psilocyn and MDMA.",
+  "id": "term:us-ak:iia",
+  "name": "IIA",
+  "place": "place:us-ak",
+  "refs": [
+   "rule:us-ak:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ak:as-11-71-150"
+   }
+  ],
+  "stands": "Alaska Schedule IIA",
+  "type": "term",
+  "url": "https://law.justia.com/codes/alaska/2018/title-11/chapter-71/article-2/section-11.71.150/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The laws passed in each legislative session.",
+  "id": "term:us-ak:sla",
+  "name": "SLA",
+  "place": "place:us-ak",
+  "refs": [
+   "rule:us-ak:hb228-task-force"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ak:hb228"
+   }
+  ],
+  "stands": "Session Laws of Alaska",
+  "type": "term",
+  "url": "https://www.akleg.gov"
+ }
+]

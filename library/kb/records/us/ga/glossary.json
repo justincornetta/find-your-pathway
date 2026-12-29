@@ -1,0 +1,218 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Issues Georgia's addiction counselor certifications.",
+  "id": "term:us-ga:adacbga",
+  "name": "ADACBGA",
+  "place": "place:us-ga",
+  "refs": [
+   "issuer:us-ga:adacbga"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ga:ga-adacbga-cadc-ii"
+   }
+  ],
+  "stands": "Alcohol and Drug Abuse Certification Board of Georgia",
+  "type": "term",
+  "url": "https://adacbga.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Georgia's pre-licensure MFT license.",
+  "id": "term:us-ga:amft",
+  "name": "AMFT",
+  "place": "place:us-ga",
+  "refs": [
+   "credential:us-ga:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ga:ga-135-5-06"
+   }
+  ],
+  "stands": "Associate Marriage and Family Therapist",
+  "type": "term",
+  "url": "https://sos.ga.gov/board-professional-counselors-social-workers-and-marriage-family-therapists"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Georgia's pre-licensure counselor license.",
+  "id": "term:us-ga:apc",
+  "name": "APC",
+  "place": "place:us-ga",
+  "refs": [
+   "credential:us-ga:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ga:ga-135-5-02"
+   }
+  ],
+  "stands": "Associate Professional Counselor",
+  "type": "term",
+  "url": "https://sos.ga.gov/how-to-guide/how-guide-professional-counselor"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Georgia's master's-level addiction certification.",
+  "id": "term:us-ga:caadc",
+  "name": "CAADC",
+  "place": "place:us-ga",
+  "refs": [
+   "credential:us-ga:cadc-ii"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ga:ga-adacbga-cadc-ii"
+   }
+  ],
+  "stands": "Certified Advanced Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://adacbga.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Georgia addiction counselor certification levels (I and II).",
+  "id": "term:us-ga:cadc",
+  "name": "CADC",
+  "place": "place:us-ga",
+  "refs": [
+   "credential:us-ga:cadc-ii"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ga:ga-adacbga-cadc-ii"
+   }
+  ],
+  "stands": "Certified Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://adacbga.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Georgia's peer certification.",
+  "id": "term:us-ga:cps",
+  "name": "CPS",
+  "place": "place:us-ga",
+  "refs": [
+   "credential:us-ga:cps-mh"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ga:ga-dbhdd-cps"
+   }
+  ],
+  "stands": "Certified Peer Specialist",
+  "type": "term",
+  "url": "https://dbhdd.georgia.gov/node/16751"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Georgia's behavioral health agency.",
+  "id": "term:us-ga:dbhdd",
+  "name": "DBHDD",
+  "place": "place:us-ga",
+  "refs": [
+   "issuer:us-ga:dbhdd"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ga:ga-dbhdd-cps"
+   }
+  ],
+  "stands": "Department of Behavioral Health and Developmental Disabilities",
+  "type": "term",
+  "url": "https://dbhdd.georgia.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Emory's psychedelic clinical training program.",
+  "id": "term:us-ga:eptec",
+  "name": "EPTEC",
+  "place": "place:us-ga",
+  "refs": [
+   "organization:us-ga:emory-eptec"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ga:emory-eptec"
+   }
+  ],
+  "stands": "Emory Psychedelic Training and Education Center",
+  "type": "term",
+  "url": "https://med.emory.edu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses Georgia physicians and PAs.",
+  "id": "term:us-ga:gcmb",
+  "name": "GCMB",
+  "place": "place:us-ga",
+  "refs": [
+   "issuer:us-ga:medical-board"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ga:ga-physician"
+   }
+  ],
+  "stands": "Georgia Composite Medical Board",
+  "type": "term",
+  "url": "https://medicalboard.georgia.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Runs Georgia's CPS-MH training.",
+  "id": "term:us-ga:gmhcn",
+  "name": "GMHCN",
+  "place": "place:us-ga",
+  "refs": [
+   "credential:us-ga:cps-mh"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ga:ga-dbhdd-cps"
+   }
+  ],
+  "stands": "Georgia Mental Health Consumer Network",
+  "type": "term",
+  "url": "https://www.gmhcn.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A National Institutes of Health network studying psychedelics in adults 65 and older.",
+  "id": "term:us-ga:inspire",
+  "name": "INSPIRE",
+  "place": "place:us-ga",
+  "refs": [
+   "organization:us-ga:emory-ecps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ga:emory-ecps"
+   }
+  ],
+  "stands": "INnovative Science of Psychedelic Inclusive Research in Elders",
+  "type": "term",
+  "url": "https://news.emory.edu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Georgia's 1,500-hour postdoctoral requirement for psychologists.",
+  "id": "term:us-ga:pdswe",
+  "name": "PDSWE",
+  "place": "place:us-ga",
+  "refs": [
+   "credential:us-ga:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ga:ga-510-2"
+   }
+  ],
+  "stands": "Postdoctoral supervised work experience",
+  "type": "term",
+  "url": "https://rules.sos.ga.gov/gac/510-2."
+ }
+]

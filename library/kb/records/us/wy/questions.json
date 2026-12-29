@@ -1,0 +1,26 @@
+[
+ {
+  "about": [
+   "credential:us-wy:cps"
+  ],
+  "askOf": "issuer:us-wy:recover-wy",
+  "checked": "2026-12-04",
+  "id": "question:us-wy:cps-fees",
+  "name": "What does the Wyoming Certified Peer Specialist cost to apply for and renew?",
+  "notes": "Neither the Department of Health page nor Recover Wyoming's January 2024 initial and renewal applications list a fee; renewal requires 20 continuing education hours every two years.",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-peer-page"
+   },
+   {
+    "source": "source:us-wy:wy-peer-app"
+   },
+   {
+    "source": "source:us-wy:wy-peer-renew"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

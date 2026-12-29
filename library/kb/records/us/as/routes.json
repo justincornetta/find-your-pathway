@@ -1,0 +1,200 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-as:csac",
+  "id": "route:us-as:csac",
+  "kind": "original",
+  "name": "Certified Substance Abuse Counselor (CSAC)",
+  "place": "place:us-as",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-as:as-icrc"
+   },
+   {
+    "source": "source:us-as:as-pbhcc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-as:csac-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-as:np",
+  "id": "route:us-as:np",
+  "kind": "original",
+  "name": "Nurse Practitioner license",
+  "place": "place:us-as",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-as:np-elig"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-as:pa",
+  "id": "route:us-as:pa",
+  "kind": "original",
+  "name": "Physician Assistant license",
+  "place": "place:us-as",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-as:pharmacist",
+  "id": "route:us-as:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-as",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-as:pharm-elig"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-as:physician",
+  "id": "route:us-as:physician",
+  "kind": "original",
+  "name": "License to practice medicine",
+  "place": "place:us-as",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-as:md-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-as:prs",
+  "id": "route:us-as:prs",
+  "kind": "original",
+  "name": "Peer Recovery Specialist (PRS)",
+  "place": "place:us-as",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-as:as-icrc"
+   },
+   {
+    "source": "source:us-as:as-pbhcc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-as:prs-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-as:psychologist",
+  "id": "route:us-as:psychologist",
+  "kind": "original",
+  "name": "Licensed Clinical Psychologist",
+  "place": "place:us-as",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-as:psy-postdoc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-as:sw",
+  "id": "route:us-as:sw",
+  "kind": "original",
+  "name": "Licensed Social Worker",
+  "place": "place:us-as",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-as:sw-apply"
+   }
+  ],
+  "type": "route"
+ }
+]

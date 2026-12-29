@@ -1,0 +1,51 @@
+[
+ {
+  "checked": "2026-12-09",
+  "citation": "CDSA s. 4 and Schedules I and III",
+  "id": "rule:ca-nl:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:ca-nl",
+  "psychedelic": true,
+  "related": [
+   "rule:ca:cdsa",
+   "rule:ca:csr-2026",
+   "rule:ca:sap-restricted-drugs"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-cpsnl-fees"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd",
+   "ketamine",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal to possess without federal authorization. Newfoundland and Labrador has no provincial psychedelic licensing scheme or decriminalization; psychedelic therapy is limited to federal Special Access Program authorizations, section 56 exemptions and approved trials, delivered by licensed professionals. Federal law governs possession everywhere in Canada: psilocybin, psilocin, LSD, DMT and mescaline are Schedule III and MDMA and ketamine Schedule I under the Controlled Drugs and Substances Act. Legal paths that exist anyway: Health Canada's Special Access Program, individual section 56 exemptions, authorized clinical trials, and ketamine prescribed by a licensed clinician.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-09",
+  "citation": "Social Workers Act amendments, introduced October 2026",
+  "governs": [
+   "credential:ca-nl:rsw"
+  ],
+  "id": "rule:ca-nl:clinical-social-worker-category",
+  "kind": "statute",
+  "name": "Registered Clinical Social Worker category (Social Workers Act amendments)",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-sw-amendments"
+   }
+  ],
+  "status": "proposed",
+  "summary": "Would let the college create a Registered Clinical Social Worker category requiring a Master of Social Work, clinical experience and a recognized clinical exam, with details set in the Social Workers Regulations.",
+  "type": "rule"
+ }
+]

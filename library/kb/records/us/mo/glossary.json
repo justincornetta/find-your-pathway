@@ -1,0 +1,146 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Missouri's non-reciprocal addiction counselor credential.",
+  "id": "term:us-mo:cadc",
+  "name": "CADC",
+  "place": "place:us-mo",
+  "refs": [
+   "credential:us-mo:cradc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mo:mo-mcb-cradc"
+   }
+  ],
+  "stands": "Certified Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://missouricb.com/credentials/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Missouri's peer credential.",
+  "id": "term:us-mo:cps",
+  "name": "CPS",
+  "place": "place:us-mo",
+  "refs": [
+   "credential:us-mo:cps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mo:mo-dmh-peer"
+   }
+  ],
+  "stands": "Certified Peer Specialist",
+  "type": "term",
+  "url": "https://missouricb.com/credentials/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Missouri's reciprocal addiction counselor credential.",
+  "id": "term:us-mo:cradc",
+  "name": "CRADC",
+  "place": "place:us-mo",
+  "refs": [
+   "credential:us-mo:cradc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mo:mo-mcb-cradc"
+   }
+  ],
+  "stands": "Certified Reciprocal Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://missouricb.com/credentials/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Missouri's entry-level addiction counselor credential (levels I and II).",
+  "id": "term:us-mo:maadc",
+  "name": "MAADC",
+  "place": "place:us-mo",
+  "refs": [
+   "credential:us-mo:cradc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mo:mo-mcb-cradc"
+   }
+  ],
+  "stands": "Missouri Associate Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://missouricb.com/credentials/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Credentials Missouri addiction counselors and peer specialists.",
+  "id": "term:us-mo:mcb",
+  "name": "MCB",
+  "place": "place:us-mo",
+  "refs": [
+   "issuer:us-mo:mcb"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mo:mo-mcb-cradc"
+   }
+  ],
+  "stands": "Missouri Credentialing Board",
+  "type": "term",
+  "url": "https://missouricb.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Missouri's pre-licensure MFT license.",
+  "id": "term:us-mo:plmft",
+  "name": "PLMFT",
+  "place": "place:us-mo",
+  "refs": [
+   "credential:us-mo:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2233-2-020"
+   }
+  ],
+  "stands": "Provisional Licensed Marital and Family Therapist",
+  "type": "term",
+  "url": "https://pr.mo.gov/marital.asp"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Missouri's pre-licensure counselor license.",
+  "id": "term:us-mo:plpc",
+  "name": "PLPC",
+  "place": "place:us-mo",
+  "refs": [
+   "credential:us-mo:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2095-2-020"
+   }
+  ],
+  "stands": "Provisional Licensed Professional Counselor",
+  "type": "term",
+  "url": "https://pr.mo.gov/counselors.asp"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A private research university in St. Louis.",
+  "id": "term:us-mo:washu",
+  "name": "WashU",
+  "place": "place:us-mo",
+  "refs": [
+   "organization:us-mo:wustl-chirp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mo:wustl-chirp-research"
+   }
+  ],
+  "stands": "Washington University in St. Louis",
+  "type": "term",
+  "url": "https://wustl.edu"
+ }
+]

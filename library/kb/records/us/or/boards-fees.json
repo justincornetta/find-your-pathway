@@ -1,0 +1,481 @@
+[
+ {
+  "amount": 210,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-or:cadc",
+  "id": "fee:us-or:cadc-exam",
+  "name": "Testing fee",
+  "per": "attempt",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-mhacbo-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 195,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-or:cadc",
+  "id": "fee:us-or:cadc-recert",
+  "name": "Recertification (every two years)",
+  "notes": "The board lists $195 to $205 depending on level.",
+  "per": "period",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-mhacbo-fees"
+   },
+   {
+    "source": "source:us-or:or-mhacbo-recert"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-or:cadc",
+  "id": "fee:us-or:cadc-registration",
+  "name": "Registration (candidate status)",
+  "notes": "Effective February 1, 2026; candidate status lasts two years.",
+  "per": "once",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-mhacbo-cadc-r"
+   },
+   {
+    "source": "source:us-or:or-mhacbo-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-or:lcsw",
+  "id": "fee:us-or:lcsw-application",
+  "name": "Application",
+  "notes": "The board's page lists $260 for associates and $460 for applicants licensed elsewhere.",
+  "per": "once",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-blsw-fees"
+   },
+   {
+    "source": "source:us-or:or-blsw-lcsw"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 260,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-or:lcsw",
+  "id": "fee:us-or:lcsw-initial",
+  "name": "Initial license",
+  "per": "once",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-blsw-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 343,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-or:lcsw",
+  "id": "fee:us-or:lcsw-renewal",
+  "name": "Biennial renewal (active)",
+  "notes": "Late renewal adds $200.",
+  "per": "period",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-blsw-fees"
+   },
+   {
+    "source": "source:us-or:or-blsw-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-or:lmft",
+  "id": "fee:us-or:lmft-application",
+  "name": "Application",
+  "notes": "Plus a $45 fingerprint background check.",
+  "per": "once",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-lpct-apply"
+   },
+   {
+    "source": "source:us-or:or-lpct-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 115,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-or:lmft",
+  "id": "fee:us-or:lmft-initial",
+  "name": "Initial license",
+  "per": "once",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-lpct-fee-qa"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 290,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-or:lmft",
+  "id": "fee:us-or:lmft-renewal",
+  "name": "Biennial renewal (active)",
+  "per": "period",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-lpct-fees"
+   },
+   {
+    "source": "source:us-or:or-lpct-fee-qa"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-or:lpc",
+  "id": "fee:us-or:lpc-application",
+  "name": "Application",
+  "notes": "Plus a $45 fingerprint background check.",
+  "per": "once",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-lpct-apply"
+   },
+   {
+    "source": "source:us-or:or-lpct-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 115,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-or:lpc",
+  "id": "fee:us-or:lpc-initial",
+  "name": "Initial license",
+  "per": "once",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-lpct-fee-qa"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 290,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-or:lpc",
+  "id": "fee:us-or:lpc-renewal",
+  "name": "Biennial renewal (active)",
+  "notes": "Late renewal adds $50.",
+  "per": "period",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-lpct-fees"
+   },
+   {
+    "source": "source:us-or:or-lpct-fee-qa"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 375,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-or:physician",
+  "id": "fee:us-or:md-application",
+  "name": "Initial license application",
+  "notes": "Registration fees are paid separately once the file is complete.",
+  "per": "once",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-omb-fees-rule"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 608,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-or:physician",
+  "id": "fee:us-or:md-renewal",
+  "name": "Two-year registration (active)",
+  "notes": "Total to renew is $756 with the health professionals' program, library, prescription monitoring and workforce fees.",
+  "per": "period",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-omb-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-or:np",
+  "id": "fee:us-or:np-initial",
+  "name": "Initial NP license",
+  "notes": "Current text of OAR 851-002-0020 in the Board's August 2026 packet, in effect from January 1, 2026; the August 2026 rulemaking left nurse practitioner fees unchanged. Prescriptive authority application $75.",
+  "per": "once",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-osbn-aug2026"
+   },
+   {
+    "source": "source:us-or:or-np-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 205,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-or:np",
+  "id": "fee:us-or:np-renewal",
+  "name": "Biennial NP renewal",
+  "notes": "Plus the $70 prescription monitoring surcharge.",
+  "per": "period",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-osbn-aug2026"
+   },
+   {
+    "source": "source:us-or:or-np-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 245,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-or:pa",
+  "id": "fee:us-or:pa-application",
+  "name": "Initial license application",
+  "per": "once",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-omb-fees-rule"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 478,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-or:pa",
+  "id": "fee:us-or:pa-renewal",
+  "name": "Two-year registration (active)",
+  "notes": "Total to renew is $606 with pass-through fees.",
+  "per": "period",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-omb-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-or:pharmacist",
+  "id": "fee:us-or:pharm-exam",
+  "name": "Initial license examination board processing",
+  "notes": "Exam fees themselves are paid to NABP.",
+  "per": "attempt",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-pharm-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 350,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-or:pharmacist",
+  "id": "fee:us-or:pharm-renewal",
+  "name": "Biennial renewal",
+  "notes": "Plus the $70 prescription monitoring and $4 workforce fees.",
+  "per": "period",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-pharm-faq"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-or:pss",
+  "id": "fee:us-or:pss-application",
+  "name": "Certification application",
+  "notes": "OHA lists no application or renewal fee, and the background check is free; renewal every three years needs 20 continuing education hours.",
+  "per": "once",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-thw-faq"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-or:psychologist",
+  "id": "fee:us-or:psy-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-psy-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 155,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-or:psychologist",
+  "id": "fee:us-or:psy-oje",
+  "name": "Jurisprudence examination",
+  "per": "attempt",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-psy-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 600,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "effective": "2027-01-01",
+  "for": "credential:us-or:psychologist",
+  "id": "fee:us-or:psy-renewal",
+  "name": "Biennial renewal (active)",
+  "notes": "Delinquency fee $210. $600 from January 1, 2027 (it was $780 before).",
+  "per": "period",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:or-psy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

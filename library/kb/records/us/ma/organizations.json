@@ -1,0 +1,119 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ma:harvard-poplar",
+  "kind": "research",
+  "name": "Project on Psychedelics Law and Regulation (Petrie-Flom Center, Harvard Law School)",
+  "notes": "Its directors teach a Psychedelic Law and Policy course at Harvard Law School; the center has run an intensive psychedelics law bootcamp.",
+  "offers": [
+   "projecttype:world:policy-research-brief",
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-ma",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:drug-policy-attorney",
+   "role:world:regulatory-attorney",
+   "role:world:patent-attorney",
+   "role:world:bioethicist",
+   "role:world:policy-analyst",
+   "role:world:psychedelic-business-attorney"
+  ],
+  "role": "Researches the ethics, law and regulation of psychedelic research, business and therapy, including intellectual property, equity and federal research policy.",
+  "sources": [
+   {
+    "source": "source:us-ma:hls-poplar"
+   },
+   {
+    "source": "source:us-ma:harvard-study"
+   }
+  ],
+  "type": "organization",
+  "url": "https://petrieflom.law.harvard.edu/the-project-on-psychedelics-law-and-regulation-poplar/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ma:harvard-psychedelics-society",
+  "kind": "research",
+  "name": "Harvard Study of Psychedelics in Society and Culture (incl. Divinity School chaplaincy work)",
+  "notes": "Funded projects have been led by faculty, graduate students and undergraduates; spiritual care workshops trained chaplains, clinicians and harm reduction workers.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-ma",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:chaplain",
+   "role:world:spiritual-director",
+   "role:world:psychedelic-social-scientist",
+   "role:world:psychedelic-studies-professor",
+   "role:world:writer-author"
+  ],
+  "role": "A cross-Harvard effort in the humanities, religion and law; the Divinity School's program developed psychedelic chaplaincy training and runs the Psychedelic Intersections conference.",
+  "sources": [
+   {
+    "source": "source:us-ma:harvard-study"
+   },
+   {
+    "source": "source:us-ma:cswr-program"
+   }
+  ],
+  "type": "organization",
+  "url": "https://psychedelics-study.harvard.edu/about/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ma:mgh-atai-fellowship",
+  "kind": "training_program",
+  "name": "atai Fellowship in Psychedelic Neuroscience (Mass General)",
+  "notes": "Fellows are recruited mainly from Greater Boston universities.",
+  "place": "place:us-ma",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-neuroscientist",
+   "role:world:pharmacologist",
+   "role:world:drug-development-scientist",
+   "role:world:psychedelic-researcher"
+  ],
+  "role": "Funds graduate students, postdocs and other trainees to research how psychedelics and other neuroplasticity drugs work, paired with a mentor.",
+  "sources": [
+   {
+    "source": "source:us-ma:mgh-atai"
+   },
+   {
+    "source": "source:us-ma:mgh-cnp"
+   }
+  ],
+  "type": "organization",
+  "url": "https://research.massgeneralbrigham.org/en/education-and-training/graduate-medical-education/psychiatry/atai-fellowship-in-psychedelic-neuroscience"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ma:mgh-cnp",
+  "kind": "research_center",
+  "name": "Mass General Center for the Neuroscience of Psychedelics",
+  "notes": "Its faculty run Harvard's interdisciplinary psychedelic education for clinicians across Harvard Medical School hospitals and an annual psychedelic medicine conference, and sat on the state's veterans alternative therapy working group.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-ma",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-neuroscientist",
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-coordinator",
+   "role:world:integration-coach",
+   "role:world:ketamine-assisted-clinician",
+   "role:world:medicinal-chemist",
+   "role:world:psychiatrist"
+  ],
+  "role": "Studies how psilocybin, MDMA and DMT change the brain, combining psychiatry, chemical neurobiology and brain imaging; enrolling a psilocybin study on rumination and a pilot of integration coaching alongside ketamine.",
+  "sources": [
+   {
+    "source": "source:us-ma:mgh-cnp"
+   }
+  ],
+  "type": "organization",
+  "url": "https://research.massgeneralbrigham.org/en/institutes-centers/department-of-psychiatry/mgh-center-for-the-neuroscience-of-psychedelics"
+ }
+]

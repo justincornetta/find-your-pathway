@@ -1,0 +1,70 @@
+[
+ {
+  "about": [
+   "credential:us-gu:csac"
+  ],
+  "askOf": "issuer:us-gu:psamhcb",
+  "checked": "2026-12-04",
+  "id": "question:us-gu:csac-fees",
+  "name": "What does the Certified Substance Abuse Counselor (CSAC) cost to apply for and renew?",
+  "notes": "The regional certification board publishes no application, exam or renewal amounts.",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-icrc"
+   },
+   {
+    "source": "source:us-gu:gu-pbhcc"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-gu:lcsw"
+  ],
+  "answer": "None. The Guam Board of Social Work says it currently charges no fee for any licensing service; licenses renew every two years.",
+  "answered": "2026-12-07",
+  "askOf": "issuer:us-gu:gbsw",
+  "checked": "2026-12-04",
+  "id": "question:us-gu:lcsw-fees-verify",
+  "name": "What does the Guam Board of Social Work charge to apply for and renew an LCSW license?",
+  "notes": "No GBSW fee schedule is posted with the board's forms.",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-gbsw-001"
+   },
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   },
+   {
+    "source": "source:us-gu:gbsw-faq"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-gu:prs"
+  ],
+  "askOf": "issuer:us-gu:psamhcb",
+  "checked": "2026-12-04",
+  "id": "question:us-gu:prs-fees",
+  "name": "What does the Peer Recovery Specialist (PRS) cost to apply for and renew?",
+  "notes": "The regional certification board publishes no application, exam or renewal amounts.",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-icrc"
+   },
+   {
+    "source": "source:us-gu:gu-gbhwc-rfp"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

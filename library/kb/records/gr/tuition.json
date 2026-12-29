@@ -1,0 +1,70 @@
+[
+ {
+  "id": "source:gr:eurydice-fees",
+  "kind": "agency_page",
+  "name": "Greece: national student fees",
+  "place": "place:gr",
+  "publisher": "Eurydice (European Commission)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://eurydice.eacea.ec.europa.eu/countries/greece/national-student-fee"
+ },
+ {
+  "basis": "First-cycle study at public universities is free (except the Hellenic Open University and foreign-language programmes).",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:gr:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Greece",
+  "per": "year",
+  "place": "place:gr",
+  "sources": [
+   {
+    "source": "source:gr:eurydice-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "First-cycle study at public universities is free (except the Hellenic Open University and foreign-language programmes). The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:gr:medicine",
+  "level": "medicine",
+  "low": 0,
+  "name": "Medical school tuition, Greece",
+  "per": "year",
+  "place": "place:gr",
+  "sources": [
+   {
+    "source": "source:gr:eurydice-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "First-cycle study at public universities is free (except the Hellenic Open University and foreign-language programmes). The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:gr:professional",
+  "level": "professional",
+  "low": 0,
+  "name": "Law and pharmacy degree tuition, Greece",
+  "per": "year",
+  "place": "place:gr",
+  "sources": [
+   {
+    "source": "source:gr:eurydice-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

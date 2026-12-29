@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-24",
+  "covers": "Free first-time tuition credits, €1,700 tied to family income, and more for living away from home and for strong grades, toward a bachelor's or master's degree in 2026-2027.",
+  "eligibility": "Students below the family income and asset limits set each year who meet the academic requirements. Apply in spring for the following year.",
+  "id": "funding:es:becas-caracter-general",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Becas de carácter general (Ministerio de Educación)",
+  "place": "place:es",
+  "provider": "Ministerio de Educación, Formación Profesional y Deportes",
+  "sources": [
+   {
+    "source": "source:es:boe-becas-2026-27"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.boe.es/boe/dias/2026/03/25/pdfs/BOE-B-2026-9261.pdf"
+ }
+]

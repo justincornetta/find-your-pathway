@@ -1,0 +1,148 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:tt:apn",
+  "fees": [
+   "fee:tt:np-psych-annual"
+  ],
+  "id": "route:tt:apn",
+  "kind": "original",
+  "name": "Advanced Practice Nurse (psychiatric nurse registration)",
+  "place": "place:tt",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:tt:nursing-act"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:tt:attorney-at-law",
+  "id": "route:tt:attorney-at-law",
+  "kind": "original",
+  "name": "Attorney-at-law (Trinidad and Tobago)",
+  "place": "place:tt",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   },
+   {
+    "source": "source:jm:nmls-two-year"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:legal-education-certificate"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:tt:pharmacist",
+  "fees": [
+   "fee:tt:pharm-registration",
+   "fee:tt:pharm-retention"
+  ],
+  "id": "route:tt:pharmacist",
+  "kind": "original",
+  "name": "Registered Pharmacist",
+  "place": "place:tt",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:tt:pharmacy-regs"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:tt:physician",
+  "fees": [
+   "fee:tt:md-full",
+   "fee:tt:md-specialist",
+   "fee:tt:md-arf"
+  ],
+  "id": "route:tt:physician",
+  "kind": "original",
+  "name": "Medical practitioner full registration",
+  "place": "place:tt",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:tt:mbtt-registration"
+   },
+   {
+    "source": "source:tt:mbtt-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:tt:internship"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:tt:registered-nurse",
+  "id": "route:tt:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Trinidad and Tobago)",
+  "place": "place:tt",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:world:cxc-renr-guide"
+   },
+   {
+    "source": "source:world:cxc-renr-blueprint"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:caribbean-basic-nursing-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:renr"
+   }
+  ],
+  "type": "route"
+ }
+]

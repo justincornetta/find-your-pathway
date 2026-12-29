@@ -1,0 +1,36 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:gt:licenciatura-enfermeria",
+  "kind": "degree",
+  "name": "Licenciatura in nursing",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cpeg-estatutos"
+   }
+  ],
+  "summary": "A licenciatura in nursing from an authorised university (or a foreign degree incorporated at the Universidad de San Carlos).",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:gt:licenciatura-psicologia",
+  "kind": "degree",
+  "name": "Licenciatura in psychology with a thesis, registered title",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:cpg-inscripciones"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement"
+ }
+]

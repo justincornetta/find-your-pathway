@@ -1,0 +1,36 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Ley N° 8204, arts. 77 to 79",
+  "id": "rule:cr:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:cr",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:cr:ley-8204"
+   },
+   {
+    "source": "source:cr:tni-cr"
+   },
+   {
+    "source": "source:cr:larepublica-plantas"
+   },
+   {
+    "source": "source:cr:tico-warning"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "ibogaine",
+   "mdma",
+   "lsd",
+   "ketamine"
+  ],
+  "summary": "Production and trafficking of controlled substances are crimes under Law 8204, but personal consumption has not been criminally punished since 1988, and the law favours voluntary treatment. Pure DMT and other listed psychedelics are controlled; the traditional ayahuasca brew and psilocybin mushrooms are not expressly named, which lets ayahuasca and mushroom retreats operate in a tolerated grey area. In January 2025 the Ministry of Health warned the public against ayahuasca and ibogaine for therapeutic purposes. There is no regulatory framework for retreats.",
+  "type": "rule"
+ }
+]

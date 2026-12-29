@@ -1,0 +1,74 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "A type of Italian legal act.",
+  "id": "term:it:dpr",
+  "name": "DPR",
+  "place": "place:it",
+  "refs": [
+   "rule:it:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:it:dpr-309"
+   }
+  ],
+  "stands": "Decreto del Presidente della Repubblica (Presidential Decree)",
+  "type": "term",
+  "url": "https://www.normattiva.it"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "As in LM-51, the master's in psychology.",
+  "id": "term:it:lm",
+  "name": "LM",
+  "place": "place:it",
+  "refs": [
+   "credential:it:psicologo"
+  ],
+  "sources": [
+   {
+    "source": "source:it:psi-lazio-iscrizione"
+   }
+  ],
+  "stands": "Laurea magistrale (master's degree)",
+  "type": "term",
+  "url": "https://www.mur.gov.it"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Provincial order of physicians and dentists.",
+  "id": "term:it:omceo",
+  "name": "OMCeO",
+  "place": "place:it",
+  "refs": [
+   "issuer:it:omceo"
+  ],
+  "sources": [
+   {
+    "source": "source:it:omceo-roma"
+   }
+  ],
+  "stands": "Ordine dei Medici Chirurghi e degli Odontoiatri",
+  "type": "term",
+  "url": "https://portale.fnomceo.it"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Provincial order of nursing professions.",
+  "id": "term:it:opi",
+  "name": "OPI",
+  "place": "place:it",
+  "refs": [
+   "issuer:it:opi"
+  ],
+  "sources": [
+   {
+    "source": "source:it:opi-roma"
+   }
+  ],
+  "stands": "Ordine delle Professioni Infermieristiche",
+  "type": "term",
+  "url": "https://www.fnopi.it"
+ }
+]

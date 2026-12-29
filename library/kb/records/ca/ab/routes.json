@@ -1,0 +1,341 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-ab:lawyer",
+  "id": "route:ca-ab:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Alberta)",
+  "place": "place:ca-ab",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:bar-admission-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-ab:np",
+  "fees": [
+   "fee:ca-ab:np-account",
+   "fee:ca-ab:np-permit"
+  ],
+  "id": "route:ca-ab:np",
+  "kind": "original",
+  "name": "Nurse Practitioner (NP)",
+  "place": "place:ca-ab",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-crna-np"
+   },
+   {
+    "source": "source:ca-ab:ab-crna-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-ab:np-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca-ab:np-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-ab:occupational-therapist",
+  "id": "route:ca-ab:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Alberta)",
+  "place": "place:ca-ab",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:notce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-ab:pa",
+  "fees": [
+   "fee:ca-ab:pa-registration",
+   "fee:ca-ab:pa-annual"
+  ],
+  "id": "route:ca-ab:pa",
+  "kind": "original",
+  "name": "Physician Assistant registration",
+  "place": "place:ca-ab",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cpsa-pa"
+   },
+   {
+    "source": "source:ca-ab:ab-cpsa-2027"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-ab:pa-cert"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-ab:pdts-licence",
+  "id": "route:ca-ab:pdts-licence",
+  "kind": "original",
+  "name": "Psychedelic drug treatment services licence",
+  "place": "place:ca-ab",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-pdts-licensing"
+   },
+   {
+    "source": "source:ca-ab:ab-mhspr"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychiatry-residency"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-ab:pdts-application"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-ab:pharmacist",
+  "fees": [
+   "fee:ca-ab:pharm-registration",
+   "fee:ca-ab:pharm-permit"
+  ],
+  "id": "route:ca-ab:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist (clinical pharmacist register)",
+  "place": "place:ca-ab",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-acp-pharmacists"
+   },
+   {
+    "source": "source:ca-ab:ab-acp-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:pebc"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca-ab:acp-entry"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-ab:physician",
+  "fees": [
+   "fee:ca-ab:md-review",
+   "fee:ca-ab:md-registration",
+   "fee:ca-ab:md-annual"
+  ],
+  "id": "route:ca-ab:physician",
+  "kind": "original",
+  "name": "Physician practice permit (independent practice)",
+  "place": "place:ca-ab",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cpsa-fees"
+   },
+   {
+    "source": "source:ca-ab:ab-cpsa-2027"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:mccqe"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:ca:specialty-certification"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-ab:psychologist",
+  "fees": [
+   "fee:ca-ab:psy-credentials",
+   "fee:ca-ab:psy-application",
+   "fee:ca-ab:psy-eppp",
+   "fee:ca-ab:psy-leap",
+   "fee:ca-ab:psy-annual"
+  ],
+  "id": "route:ca-ab:psychologist",
+  "kind": "original",
+  "name": "Registered Psychologist",
+  "place": "place:ca-ab",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cap-process"
+   },
+   {
+    "source": "source:ca-ab:ab-cap-exams"
+   },
+   {
+    "source": "source:ca-ab:ab-cap-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ca-ab:psy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-ab:psy-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:ca-ab:leap"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-ab:rcsw",
+  "fees": [
+   "fee:ca-ab:rsw-application",
+   "fee:ca-ab:rsw-annual",
+   "fee:ca-ab:rcsw-application",
+   "fee:ca-ab:rcsw-annual"
+  ],
+  "id": "route:ca-ab:rcsw",
+  "kind": "original",
+  "name": "Registered Clinical Social Worker (RCSW)",
+  "place": "place:ca-ab",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-acsw-clinical"
+   },
+   {
+    "source": "source:ca-ab:ab-acsw-clinical-2026"
+   },
+   {
+    "source": "source:ca-ab:ab-acsw-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-ab:rsw"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca-ab:rcsw-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-ab:registered-nurse",
+  "id": "route:ca-ab:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Alberta)",
+  "place": "place:ca-ab",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ca:ccrnr-registered-nurses"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ca:rn-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:nclex-rn"
+   }
+  ],
+  "type": "route"
+ }
+]

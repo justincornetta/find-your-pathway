@@ -1,0 +1,28 @@
+[
+ {
+  "amount": {
+   "currency": "EUR",
+   "high": 2500,
+   "low": 1500,
+   "per": "year"
+  },
+  "checked": "2026-12-28",
+  "covers": "A yearly allowance of €1,500 for students who rent a home in another town to study, €2,000 outside Attica and Thessaloniki or when you share with another student, and €2,500 when both apply.",
+  "eligibility": "Undergraduates who are Greek or European Union nationals, whose family income last year was under €30,000 (plus €3,000 for each child after the first), who rent under a lease of at least six months and passed half their courses last year. Apply online at stegastiko.minedu.gov.gr, usually in June.",
+  "id": "funding:gr:stegastiko-epidoma",
+  "kind": "grant",
+  "levels": [
+   "bachelors"
+  ],
+  "name": "Student housing allowance (φοιτητικό στεγαστικό επίδομα)",
+  "place": "place:gr",
+  "provider": "Ministry of Education, Religious Affairs and Sports",
+  "sources": [
+   {
+    "source": "source:gr:mitos-housing-allowance"
+   }
+  ],
+  "type": "funding",
+  "url": "https://en.mitos.gov.gr/index.php/%CE%94%CE%94:Housing_allowance_for_university_students"
+ }
+]

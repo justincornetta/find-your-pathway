@@ -1,0 +1,306 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:aprn-rn",
+  "kind": "holds_credential",
+  "name": "Hold an Alaska RN license",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:aprn-instructions"
+   }
+  ],
+  "summary": "Required before APRN licensure; both can be applied for together.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:associate-counselor",
+  "kind": "holds_credential",
+  "name": "Hold an associate counselor license (from August 21, 2026)",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:pco-regs-2026"
+   }
+  ],
+  "summary": "Regulations effective August 21, 2026 created the associate counselor license; associates practice only under an approved counselor supervisor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:cdc-exam",
+  "kind": "exam",
+  "name": "Pass the national exam for the level (NCAC or MAC)",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:post-disclosure"
+   }
+  ],
+  "summary": "CDC II requires a national certification exam such as the NCAC or the Master Addiction Counselor exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:cdc-ii-hours",
+  "kind": "supervised_hours",
+  "name": "6,000 hours of work experience",
+  "place": "place:us-ak",
+  "quantity": {
+   "unit": "hours",
+   "value": 6000
+  },
+  "sources": [
+   {
+    "source": "source:us-ak:post-disclosure"
+   }
+  ],
+  "summary": "CDC II requires 6,000 hours of work experience (CDC I requires 4,000, reducible to 2,000 with education).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:cdc-training",
+  "kind": "coursework",
+  "name": "Commission-approved training hours",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:impactce-ak"
+   }
+  ],
+  "summary": "The training hours the Commission sets for each level.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:intern-hours",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of internship or pharmacy experience",
+  "place": "place:us-ak",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
+  "sources": [
+   {
+    "source": "source:us-ak:ttuhsc-pharm"
+   },
+   {
+    "source": "source:us-ak:pha-exam-app"
+   }
+  ],
+  "summary": "Verified under 12 AAC 52.080.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:lcsw-experience",
+  "kind": "supervised_hours",
+  "name": "Two years full-time (or 3,000 hours) of supervised postgraduate clinical social work",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:csw-faq"
+   },
+   {
+    "source": "source:us-ak:csw-exam-app"
+   }
+  ],
+  "summary": "Under an LCSW, psychologist or psychiatrist (LMFTs and LPCs may also supervise), within ten years before applying, with 100 hours of face-to-face supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised post-degree counseling",
+  "place": "place:us-ak",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-ak:pco-exam-app"
+   },
+   {
+    "source": "source:us-ak:pco-faq"
+   }
+  ],
+  "summary": "At least 3,000 hours of supervised professional counseling after the degree, with 60 graduate credit hours of counseling education.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:mft-associate",
+  "kind": "holds_credential",
+  "name": "Hold a four-year marital and family therapy associate license",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:mft-statutes"
+   }
+  ],
+  "summary": "Hours count only after associate licensure, under a board-approved supervisor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:mft-hours",
+  "kind": "supervised_hours",
+  "name": "1,700 hours of clinical contact and 200 hours of supervision",
+  "place": "place:us-ak",
+  "quantity": {
+   "unit": "hours",
+   "value": 1700
+  },
+  "sources": [
+   {
+    "source": "source:us-ak:mft-exams"
+   },
+   {
+    "source": "source:us-ak:mft-statutes"
+   }
+  ],
+  "summary": "1,700 hours of clinical contact with couples, individuals and families, with at least 100 hours of individual supervision and 100 more individual or group.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:mft-jurisprudence",
+  "kind": "exam",
+  "name": "Pass the Alaska MFT jurisprudence exam",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:mft-exams"
+   }
+  ],
+  "summary": "Required alongside the AMFTRB exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:pa-collab-plan",
+  "kind": "application",
+  "name": "Approved collaborative plan with an Alaska physician",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:med-4892"
+   }
+  ],
+  "summary": "PAs with under two years of full-time experience log supervised hours under the plan first.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:pain-opioid-education",
+  "kind": "coursework",
+  "name": "Education in pain management and opioid use and addiction",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:med-4105"
+   }
+  ],
+  "summary": "Required with the application.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:peer-training",
+  "kind": "training_program",
+  "name": "Commission-approved peer support training",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:doh-peer"
+   },
+   {
+    "source": "source:us-ak:impactce-ak"
+   }
+  ],
+  "summary": "Training and an online manual guide each step; see the Commission for the hours at each level.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:postgrad-training",
+  "kind": "position",
+  "name": "Two years of accredited postgraduate training (three for international graduates)",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:med-4105"
+   }
+  ],
+  "summary": "U.S. graduates since 1995 need two years in accredited programs; graduates of schools outside the U.S. and Canada need three.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:psy-hours",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of supervised experience",
+  "place": "place:us-ak",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
+  "sources": [
+   {
+    "source": "source:us-ak:aac-60-080"
+   },
+   {
+    "source": "source:us-ak:psy-temp-app"
+   }
+  ],
+  "summary": "At least 1,500 clock hours over 10 to 24 consecutive months, 20 to 40 hours a week.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:psy-law-ethics",
+  "kind": "exam",
+  "name": "Pass the Alaska state law and ethics exam",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:psy-exam-app"
+   }
+  ],
+  "summary": "Scheduled through the psychology board.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:psy-temp-license",
+  "kind": "holds_credential",
+  "name": "Temporary license to practice under supervision",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:psy-temp-app"
+   }
+  ],
+  "summary": "The board must approve a supervised practice plan before hours begin; the temporary license lasts two years and can be extended.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ak:rx-pharmacology",
+  "kind": "coursework",
+  "name": "15 contact hours of advanced pharmacology (for prescriptive authority)",
+  "place": "place:us-ak",
+  "sources": [
+   {
+    "source": "source:us-ak:aprn-instructions"
+   }
+  ],
+  "summary": "Advanced pharmacology and clinical management of drug therapy within the past two years; controlled substance authority also requires addiction education.",
+  "type": "requirement"
+ }
+]

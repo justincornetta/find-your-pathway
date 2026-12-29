@@ -1,0 +1,167 @@
+[
+ {
+  "id": "source:pt:acss-tdt",
+  "kind": "agency_page",
+  "name": "Diagnostic and therapeutic professions: cédula profissional and public register (includes occupational therapists)",
+  "place": "place:pt",
+  "publisher": "Administração Central do Sistema de Saúde",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.acss.min-saude.pt/2016/09/20/tecnico-de-diagnostico-e-terapeutica/"
+ },
+ {
+  "id": "source:pt:champalimaud-psypal",
+  "kind": "agency_page",
+  "name": "Champalimaud Foundation: first patient in EU-funded PsyPal psilocybin trial (Aug 11, 2025)",
+  "place": "place:pt",
+  "publisher": "Champalimaud Foundation",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.fchampalimaud.org/news/first-patient-included-marks-major-milestone-eu-funded-clinical-trial"
+ },
+ {
+  "id": "source:pt:dges-bolsas",
+  "kind": "agency_page",
+  "name": "Bolsas de estudo: candidatura na plataforma BeOn",
+  "place": "place:pt",
+  "publisher": "Direção-Geral do Ensino Superior (DGES), now Instituto para o Ensino Superior",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.dges.gov.pt/pt/pagina/bolsas-de-estudo"
+ },
+ {
+  "id": "source:pt:lei-30-2000",
+  "kind": "statute",
+  "name": "Law 30/2000 on drug consumption (decriminalisation; consolidated, last amended Oct 2023)",
+  "place": "place:pt",
+  "publisher": "Diário da República",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2000-34545875"
+ },
+ {
+  "id": "source:pt:oas",
+  "kind": "agency_page",
+  "name": "Order of Social Workers (Ordem dos Assistentes Sociais)",
+  "place": "place:pt",
+  "publisher": "Ordem dos Assistentes Sociais",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ordemassistentessociais.pt"
+ },
+ {
+  "id": "source:pt:oas-quotas-2025",
+  "kind": "fee_schedule",
+  "name": "Ordem dos Assistentes Sociais: Regulamento n.º 438/2025, quotas e taxas (registration 120 euros; annual dues 120 euros)",
+  "place": "place:pt",
+  "publisher": "Ordem dos Assistentes Sociais",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ordemassistentessociais.pt/documentos/Regulamento_n_ordm__438_2025_-_Quotas_e_Taxas_OAS.pdf"
+ },
+ {
+  "id": "source:pt:oe-2026",
+  "kind": "regulation",
+  "name": "Order of Nurses: Regulation 2/2026, fee table from Jan 1, 2026",
+  "place": "place:pt",
+  "publisher": "Ordem dos Enfermeiros",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://diariodarepublica.pt/dr/detalhe/regulamento/2-2026-993793861"
+ },
+ {
+  "id": "source:pt:of-quotas",
+  "kind": "regulation",
+  "name": "Order of Pharmacists: fee table (enrolment 150 euros; monthly dues)",
+  "place": "place:pt",
+  "publisher": "Ordem dos Farmacêuticos",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ordemfarmaceuticos.pt/fotos/editor2/2026/cp/20261007_rqt_of_track.pdf"
+ },
+ {
+  "id": "source:pt:om-quotas",
+  "kind": "regulation",
+  "name": "Order of Physicians: Regulation 1136/2024 on dues and fees (195.60 euros a year)",
+  "place": "place:pt",
+  "publisher": "Ordem dos Médicos",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.omsul.pt/Portals/0/docs/regulamento-de-quotas-e-taxas.pdf"
+ },
+ {
+  "id": "source:pt:opp-anexo-2026",
+  "kind": "fee_schedule",
+  "name": "Order of Portuguese Psychologists: 2026 fee table (Annex I)",
+  "place": "place:pt",
+  "publisher": "Ordem dos Psicólogos Portugueses",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ordemdospsicologos.pt/ficheiros/documentos/atualizaa_aao_anexo_i_2026.pdf"
+ },
+ {
+  "id": "source:pt:opp-faq",
+  "kind": "fee_schedule",
+  "name": "Order of Portuguese Psychologists: FAQ (registration 40 euros, enrolment 100 euros, 2026 annual dues)",
+  "place": "place:pt",
+  "publisher": "Ordem dos Psicólogos Portugueses",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ordemdospsicologos.pt/pt/faq"
+ },
+ {
+  "id": "source:pt:portaria-331-b-2026",
+  "kind": "regulation",
+  "name": "Portaria n.º 331-B/2026: regulamento de atribuição de bolsas de estudo, 2026-2027",
+  "place": "place:pt",
+  "publisher": "Direção-Geral do Ensino Superior (DGES)",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://wwwcdn.dges.gov.pt/sites/default/files/portaria_n._331_b_2026_1.pdf"
+ },
+ {
+  "id": "source:pt:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Portugal: Advogado",
+  "place": "place:pt",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/658191"
+ },
+ {
+  "id": "source:pt:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Portugal: Enfermeiro (nurse responsible for general care)",
+  "place": "place:pt",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655583"
+ },
+ {
+  "id": "source:pt:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Portugal: Terapeuta ocupacional (occupational therapist)",
+  "place": "place:pt",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656566"
+ }
+]

@@ -1,0 +1,464 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vt:aprn",
+  "fees": [
+   "fee:us-vt:aprn-application",
+   "fee:us-vt:aprn-renewal"
+  ],
+  "id": "route:us-vt:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-vt",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-aprn-ttp"
+   },
+   {
+    "source": "source:us-vt:vt-nursing-fees"
+   },
+   {
+    "source": "source:us-vt:vt-opr-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-vt:aprn-ttp"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-vt:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-vt:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-vt:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Vermont)",
+  "place": "place:us-vt",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vt:ladc",
+  "fees": [
+   "fee:us-vt:ladc-application",
+   "fee:us-vt:ladc-renewal"
+  ],
+  "id": "route:us-vt:ladc",
+  "kind": "original",
+  "name": "Licensed Alcohol and Drug Counselor (LADC)",
+  "place": "place:us-vt",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-ladc-statute"
+   },
+   {
+    "source": "source:us-vt:vt-ladc-faq"
+   },
+   {
+    "source": "source:us-vt:vt-3vsa125"
+   },
+   {
+    "source": "source:us-vt:vt-opr-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-vt:ladc-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-vt:ladc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-vt:ladc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vt:lcmhc",
+  "fees": [
+   "fee:us-vt:roster-entry",
+   "fee:us-vt:lcmhc-application",
+   "fee:us-vt:lcmhc-renewal"
+  ],
+  "id": "route:us-vt:lcmhc",
+  "kind": "original",
+  "name": "Licensed Clinical Mental Health Counselor (LCMHC)",
+  "place": "place:us-vt",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-cmhc-statute"
+   },
+   {
+    "source": "source:us-vt:vt-cmhc-fees"
+   },
+   {
+    "source": "source:us-vt:vt-opr-fees"
+   },
+   {
+    "source": "source:us-vt:vt-amh-apply"
+   },
+   {
+    "source": "source:us-vt:vt-amh-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-vt:lcmhc-roster"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-vt:lcmhc-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-vt:lcmhc-exams"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vt:licsw",
+  "fees": [
+   "fee:us-vt:licsw-application",
+   "fee:us-vt:licsw-renewal"
+  ],
+  "id": "route:us-vt:licsw",
+  "kind": "original",
+  "name": "Licensed Independent Clinical Social Worker (LICSW)",
+  "place": "place:us-vt",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-sw-statute"
+   },
+   {
+    "source": "source:us-vt:vt-3vsa125"
+   },
+   {
+    "source": "source:us-vt:vt-opr-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-vt:licsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vt:lmft",
+  "fees": [
+   "fee:us-vt:lmft-application",
+   "fee:us-vt:lmft-renewal"
+  ],
+  "id": "route:us-vt:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-vt",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-mft-statute"
+   },
+   {
+    "source": "source:us-vt:vt-mft-fees"
+   },
+   {
+    "source": "source:us-vt:vt-amh-apply"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-vt:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vt:pa",
+  "fees": [
+   "fee:us-vt:pa-application",
+   "fee:us-vt:pa-renewal"
+  ],
+  "id": "route:us-vt:pa",
+  "kind": "original",
+  "name": "Physician Assistant license",
+  "place": "place:us-vt",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-pa-fees"
+   },
+   {
+    "source": "source:us-vt:vt-pa-guidance"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-vt:pa-agreement"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vt:pharmacist",
+  "fees": [
+   "fee:us-vt:pharm-application",
+   "fee:us-vt:pharm-renewal"
+  ],
+  "id": "route:us-vt:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-vt",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-pharm-fees"
+   },
+   {
+    "source": "source:us-vt:vt-pharm-app"
+   },
+   {
+    "source": "source:us-vt:vt-pharm-intern"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-vt:pharm-intern"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vt:physician",
+  "fees": [
+   "fee:us-vt:md-application",
+   "fee:us-vt:md-renewal"
+  ],
+  "id": "route:us-vt:physician",
+  "kind": "original",
+  "name": "Physician license (MD)",
+  "place": "place:us-vt",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-bmp-fees"
+   },
+   {
+    "source": "source:us-vt:vt-md-training"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-vt:md-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vt:prss",
+  "fees": [
+   "fee:us-vt:prss-application",
+   "fee:us-vt:prss-renewal"
+  ],
+  "id": "route:us-vt:prss",
+  "kind": "original",
+  "name": "Certified Peer Recovery Support Specialist (PRSS)",
+  "place": "place:us-vt",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-peer-statute"
+   },
+   {
+    "source": "source:us-vt:vt-peer-rules"
+   },
+   {
+    "source": "source:us-vt:vt-prss-manual"
+   },
+   {
+    "source": "source:us-vt:vt-3vsa125"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-vt:prss-crc"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-vt:prss-apply"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vt:psychologist",
+  "fees": [
+   "fee:us-vt:psy-application",
+   "fee:us-vt:psy-renewal"
+  ],
+  "id": "route:us-vt:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist-Doctorate",
+  "place": "place:us-vt",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-psy-rules"
+   },
+   {
+    "source": "source:us-vt:vt-psy-app"
+   },
+   {
+    "source": "source:us-vt:vt-psy-fees"
+   },
+   {
+    "source": "source:us-vt:vt-opr-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-vt:psy-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-vt:psy-juris"
+   }
+  ],
+  "type": "route"
+ }
+]

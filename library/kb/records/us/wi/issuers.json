@@ -1,0 +1,130 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-wi:bar-admissions",
+  "kind": "board",
+  "name": "Wisconsin bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wi:dhs",
+  "kind": "agency",
+  "name": "Wisconsin Department of Health Services (DHS)",
+  "notes": "Sets the peer specialist certification; UW-Milwaukee runs the exam and recertification.",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dhs-peer"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.dhs.wisconsin.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wi:dsps",
+  "kind": "agency",
+  "name": "Wisconsin Department of Safety and Professional Services (DSPS)",
+  "notes": "Issues substance abuse counselor certifications directly and administers the state's licensing boards.",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-dsps-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dsps.wi.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wi:meb",
+  "kind": "board",
+  "name": "Wisconsin Medical Examining Board",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-448-05"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dsps.wi.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wi:mpsw",
+  "kind": "board",
+  "name": "Marriage and Family Therapy, Professional Counseling, and Social Work Examining Board (MPSW)",
+  "notes": "Administered by the Department of Safety and Professional Services (DSPS); credentials renew every two years.",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-457-12"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dsps.wi.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wi:nursing-board",
+  "kind": "board",
+  "name": "Wisconsin Board of Nursing",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-act17-memo"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dsps.wi.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wi:pa-board",
+  "kind": "board",
+  "name": "Physician Assistant Affiliated Credentialing Board",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-act23-memo"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dsps.wi.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wi:pharm-board",
+  "kind": "board",
+  "name": "Wisconsin Pharmacy Examining Board",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-phar-2"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dsps.wi.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wi:psy-board",
+  "kind": "board",
+  "name": "Wisconsin Psychology Examining Board",
+  "place": "place:us-wi",
+  "sources": [
+   {
+    "source": "source:us-wi:wi-psy-2"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dsps.wi.gov"
+ }
+]

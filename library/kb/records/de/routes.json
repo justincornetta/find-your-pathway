@@ -1,0 +1,294 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:de:addiction-therapist",
+  "fees": [
+   "fee:de:sucht-training"
+  ],
+  "id": "route:de:addiction-therapist",
+  "kind": "original",
+  "name": "Addiction therapist (Suchttherapeut, pension-insurance recognised further training)",
+  "place": "place:de",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:de:drv-sucht"
+   },
+   {
+    "source": "source:de:dgws"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:de:sucht-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:de:heilpraktiker-psychotherapy",
+  "fees": [
+   "fee:de:hp-total"
+  ],
+  "id": "route:de:heilpraktiker-psychotherapy",
+  "kind": "original",
+  "name": "Heilpraktiker restricted to psychotherapy (Heilpraktiker für Psychotherapie)",
+  "place": "place:de",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:de:berlin-hp-fees"
+   },
+   {
+    "source": "source:de:hamburg-hp-fees"
+   },
+   {
+    "source": "source:de:stuttgart-hp-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:de:hp-check"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:de:lawyer",
+  "id": "route:de:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Germany)",
+  "place": "place:de",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:de:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:de:occupational-therapist",
+  "id": "route:de:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Germany)",
+  "place": "place:de",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:de:regprof-ot"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:de:peer-support-worker",
+  "fees": [
+   "fee:de:exin-course"
+  ],
+  "id": "route:de:peer-support-worker",
+  "kind": "original",
+  "name": "EX-IN peer support worker (Genesungsbegleiterin or Genesungsbegleiter)",
+  "place": "place:de",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:de:exin-mv"
+   },
+   {
+    "source": "source:de:pinel-exin"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:de:exin-course"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:de:pharmacist",
+  "fees": [
+   "fee:de:pharm-approbation"
+  ],
+  "id": "route:de:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist (pharmazeutische Approbation)",
+  "place": "place:de",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:de:brd-approbation"
+   },
+   {
+    "source": "source:de:lsa-approbation"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:de:physician",
+  "fees": [
+   "fee:de:md-approbation",
+   "fee:de:md-specialist-exam"
+  ],
+  "id": "route:de:physician",
+  "kind": "original",
+  "name": "Physician (ärztliche Approbation) with specialist title in psychiatry and psychotherapy",
+  "place": "place:de",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:de:brd-approbation"
+   },
+   {
+    "source": "source:de:aekhh-fees"
+   },
+   {
+    "source": "source:de:aeksh-faq"
+   },
+   {
+    "source": "source:de:aekn-exam"
+   },
+   {
+    "source": "source:de:aekno-free"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:de:psychotherapist",
+  "fees": [
+   "fee:de:psychth-exam-admin",
+   "fee:de:psychth-approbation",
+   "fee:de:psychth-chamber"
+  ],
+  "id": "route:de:psychotherapist",
+  "kind": "original",
+  "name": "Psychotherapist (Approbation as Psychotherapeutin or Psychotherapeut)",
+  "place": "place:de",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:de:berlin-psychth-approbation"
+   },
+   {
+    "source": "source:de:berlin-psychth-exam"
+   },
+   {
+    "source": "source:de:nizza-approbation"
+   },
+   {
+    "source": "source:de:brd-approbation"
+   },
+   {
+    "source": "source:de:ptk-berlin-dues"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:de:psychotherapy-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:de:psychotherapy-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:de:registered-nurse",
+  "id": "route:de:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Germany)",
+  "place": "place:de",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:de:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:de:social-worker",
+  "fees": [
+   "fee:de:sw-recognition"
+  ],
+  "id": "route:de:social-worker",
+  "kind": "original",
+  "name": "State-recognised social worker (staatlich anerkannte Sozialarbeiterin or Sozialarbeiter)",
+  "place": "place:de",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:de:kassel-sozarb"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:de:social-work-bachelor"
+   }
+  ],
+  "type": "route"
+ }
+]

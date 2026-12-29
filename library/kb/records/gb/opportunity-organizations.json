@@ -1,0 +1,366 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:gb:beckley-foundation",
+  "kind": "research",
+  "name": "Beckley Foundation",
+  "offers": [
+   "projecttype:world:policy-research-brief",
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:gb",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:drug-policy-researcher"
+  ],
+  "role": "A UK nonprofit (Oxford) behind key studies of the psychedelic renaissance, with neuroimaging research and drug policy work.",
+  "sources": [
+   {
+    "source": "source:gb:beckley-foundation-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.beckleyfoundation.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:gb:breaking-convention",
+  "kind": "network",
+  "name": "Breaking Convention",
+  "offers": [
+   "projecttype:world:organizing-campaign"
+  ],
+  "place": "place:gb",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:event-producer",
+   "role:world:psychedelic-researcher",
+   "role:world:psychedelic-social-scientist",
+   "role:world:science-communicator"
+  ],
+  "role": "Europe's largest conference on psychedelic research: a multidisciplinary meeting with more than 200 presenters, held at UK universities.",
+  "sources": [
+   {
+    "source": "source:gb:breaking-convention-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.breakingconvention.co.uk/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:gb:compass-pathways",
+  "kind": "company",
+  "name": "Compass Pathways",
+  "notes": "Also hires in the United States; its US roles appear in the posted jobs feed.",
+  "offers": [
+   "projecttype:world:regulatory-quality-project",
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:gb",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:drug-development-scientist",
+   "role:world:regulatory-affairs-specialist",
+   "role:world:clinical-research-associate",
+   "role:world:medical-science-liaison",
+   "role:world:pharmacovigilance-specialist"
+  ],
+  "role": "A company developing psilocybin treatment for mental health conditions through clinical trials.",
+  "sources": [
+   {
+    "source": "source:gb:compass-pathways-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://compasspathways.com/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:gb:drug-science",
+  "kind": "research",
+  "name": "Drug Science",
+  "offers": [
+   "projecttype:world:policy-research-brief",
+   "projecttype:world:published-work",
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:gb",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:drug-policy-researcher",
+   "role:world:science-communicator",
+   "role:world:policy-analyst",
+   "role:world:psychedelic-researcher"
+  ],
+  "role": "An independent scientific body publishing evidence on drugs, including psychedelics, for the public, media and policy makers.",
+  "sources": [
+   {
+    "source": "source:gb:drug-science-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.drugscience.org.uk/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:gb:hri",
+  "kind": "advocacy",
+  "name": "Harm Reduction International",
+  "offers": [
+   "projecttype:world:policy-research-brief"
+  ],
+  "place": "place:gb",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:international-drug-policy-specialist",
+   "role:world:harm-reduction-program-manager",
+   "role:world:drug-policy-researcher",
+   "role:world:policy-analyst"
+  ],
+  "role": "Publishes the Global State of Harm Reduction and research on drug policy and human rights, and runs the international harm reduction conference.",
+  "serves": [
+   "place:world"
+  ],
+  "sources": [
+   {
+    "source": "source:gb:hri-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://hri.global/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:gb:idpc",
+  "kind": "advocacy",
+  "name": "International Drug Policy Consortium (IDPC)",
+  "notes": "Its members are organizations in many countries; a way in for policy work anywhere.",
+  "offers": [
+   "projecttype:world:organizing-campaign",
+   "projecttype:world:policy-research-brief"
+  ],
+  "place": "place:gb",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:international-drug-policy-specialist",
+   "role:world:policy-analyst",
+   "role:world:policy-advocate",
+   "role:world:drug-policy-researcher"
+  ],
+  "role": "A global network of organizations advocating for drug policies that advance social justice and human rights, including at the United Nations.",
+  "serves": [
+   "place:world"
+  ],
+  "sources": [
+   {
+    "source": "source:gb:idpc-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://idpc.net/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:gb:psychedelic-society",
+  "kind": "network",
+  "name": "The Psychedelic Society",
+  "offers": [
+   "projecttype:world:organizing-campaign"
+  ],
+  "place": "place:gb",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:integration-coach",
+   "role:world:community-organizer",
+   "role:world:event-producer"
+  ],
+  "role": "A UK community offering psychedelic education, integration circles and events.",
+  "sources": [
+   {
+    "source": "source:gb:psychedelic-society-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://psychedelicsociety.org.uk/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:gb:release",
+  "kind": "advocacy",
+  "name": "Release",
+  "offers": [
+   "projecttype:world:policy-research-brief"
+  ],
+  "place": "place:gb",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:drug-policy-attorney",
+   "role:world:criminal-defense-attorney",
+   "role:world:policy-analyst",
+   "role:world:paralegal"
+  ],
+  "role": "A UK charity giving legal advice to people who use drugs and doing research and campaigning on drug laws.",
+  "sources": [
+   {
+    "source": "source:gb:release-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.release.org.uk/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:gb:talkingdrugs",
+  "kind": "company",
+  "name": "TalkingDrugs",
+  "offers": [
+   "projecttype:world:published-work"
+  ],
+  "place": "place:gb",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:journalist",
+   "role:world:writer-author",
+   "role:world:editor",
+   "role:world:science-communicator"
+  ],
+  "role": "An online publication of drug policy and harm reduction stories from around the world, written by people in the field.",
+  "serves": [
+   "place:world"
+  ],
+  "sources": [
+   {
+    "source": "source:gb:talkingdrugs-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.talkingdrugs.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:gb:the-loop",
+  "kind": "network",
+  "name": "The Loop",
+  "offers": [
+   "projecttype:world:peer-support-volunteer"
+  ],
+  "place": "place:gb",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:drug-checking-technician",
+   "role:world:event-harm-reduction-worker",
+   "role:world:harm-reduction-educator"
+  ],
+  "role": "The UK's first dedicated drug checking charity, testing at events and in city services.",
+  "sources": [
+   {
+    "source": "source:gb:the-loop-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://wearetheloop.org/"
+ },
+ {
+  "id": "source:gb:beckley-foundation-home",
+  "kind": "agency_page",
+  "name": "Beckley Foundation: home page",
+  "place": "place:gb",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.beckleyfoundation.org/"
+ },
+ {
+  "id": "source:gb:breaking-convention-home",
+  "kind": "agency_page",
+  "name": "Breaking Convention: home page",
+  "place": "place:gb",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.breakingconvention.co.uk/"
+ },
+ {
+  "id": "source:gb:compass-pathways-home",
+  "kind": "agency_page",
+  "name": "Compass Pathways: home page",
+  "place": "place:gb",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://compasspathways.com/"
+ },
+ {
+  "id": "source:gb:drug-science-home",
+  "kind": "agency_page",
+  "name": "Drug Science: home page",
+  "place": "place:gb",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.drugscience.org.uk/"
+ },
+ {
+  "id": "source:gb:hri-home",
+  "kind": "agency_page",
+  "name": "Harm Reduction International: home page",
+  "place": "place:gb",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://hri.global/"
+ },
+ {
+  "id": "source:gb:idpc-home",
+  "kind": "agency_page",
+  "name": "International Drug Policy Consortium: home page",
+  "place": "place:gb",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://idpc.net/"
+ },
+ {
+  "id": "source:gb:psychedelic-society-home",
+  "kind": "agency_page",
+  "name": "The Psychedelic Society: home page",
+  "place": "place:gb",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psychedelicsociety.org.uk/"
+ },
+ {
+  "id": "source:gb:release-home",
+  "kind": "agency_page",
+  "name": "Release: home page",
+  "place": "place:gb",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.release.org.uk/"
+ },
+ {
+  "id": "source:gb:talkingdrugs-home",
+  "kind": "agency_page",
+  "name": "TalkingDrugs: home page",
+  "place": "place:gb",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.talkingdrugs.org/"
+ },
+ {
+  "id": "source:gb:the-loop-home",
+  "kind": "agency_page",
+  "name": "The Loop: home page",
+  "place": "place:gb",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://wearetheloop.org/"
+ }
+]

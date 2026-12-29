@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "O.C.G.A. 16-13-25(3); O.C.G.A. 16-13-30(c)",
+  "id": "rule:us-ga:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-ga",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ga:ga-16-13-25"
+   },
+   {
+    "source": "source:us-ga:ga-psilocybin-summary"
+   },
+   {
+    "source": "source:us-ga:ga-hb382"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Georgia's Schedule I (O.C.G.A. 16-13-25(3)) names psilocybin and psilocyn, and possessing any amount is a felony under O.C.G.A. 16-13-30(c): 1 to 3 years under a gram, rising to 1 to 15 years for 4 to 28 grams. HB 382 (2026) would remove only an FDA-approved psilocybin drug, once rescheduled federally. Georgia has no psychedelic program or decriminalization. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "HB 382 (2026), Act 476, amending O.C.G.A. 16-13-25",
+  "id": "rule:us-ga:hb382-psilocybin-trigger",
+  "kind": "statute",
+  "name": "HB 382 (2026): remove an FDA-approved psilocybin drug from Schedule I",
+  "place": "place:us-ga",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-ga:ga-psilocybin-summary"
+   },
+   {
+    "source": "source:us-ga:ga-hb382"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Signed as Act 476. It removes from Georgia's Schedule I a crystalline polymorph psilocybin drug once the FDA approves it and the DEA reschedules it. Until then it has no effect, and psilocybin mushrooms stay Schedule I.",
+  "type": "rule"
+ }
+]

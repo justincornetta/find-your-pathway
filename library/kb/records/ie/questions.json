@@ -1,0 +1,110 @@
+[
+ {
+  "about": [
+   "issuer:ie:coru"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ie:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Ireland?",
+  "notes": "Voluntary accreditation only.",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:coru-cp-open"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ie:coru"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ie:counselor-credential",
+  "name": "When will Ireland's counsellor and psychotherapist registers open?",
+  "notes": "No date; education providers have four years from July 2025 to align programmes. The fee will be 100 euros per register.",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:coru-cp-open"
+   },
+   {
+    "source": "source:ie:oireachtas-pq"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ie:coru"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ie:mft-credential",
+  "name": "Is there a credential for family therapists in Ireland?",
+  "notes": "Voluntary association membership only.",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:coru-cp-open"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ie:medical-council"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ie:pa-credential",
+  "name": "Are physician associates regulated in Ireland?",
+  "notes": "Not regulated.",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:medical-council-fees"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ie:coru"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ie:peer-credential",
+  "name": "Is there a credential for peer support workers in Ireland?",
+  "notes": "No statutory register.",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:coru-cp-open"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ie:coru"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ie:psychologist-credential",
+  "name": "When will Ireland's psychologist registers open?",
+  "notes": "Registers for clinical, counselling and educational psychologists are expected in 2027, followed by a two-year transition before titles are protected; the fee will be 100 euros a year per register.",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:coru-psy-open"
+   },
+   {
+    "source": "source:ie:coru-psy-fee"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:fi:bar",
+  "kind": "regulator",
+  "name": "Finland bar (bar association or law society)",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:fi:lvv",
+  "kind": "agency",
+  "name": "Licensing and Supervisory Agency (Lupa- ja valvontavirasto)",
+  "notes": "Took over professional licensing from Valvira on January 1, 2026.",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:lvv-rights"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://lvv.fi"
+ }
+]

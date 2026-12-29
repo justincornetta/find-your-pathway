@@ -1,0 +1,57 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Federal Narcotics Act (BetmG), arts. 8, 19a and 19b",
+  "id": "rule:ch:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:ch",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:ch:betmg"
+   },
+   {
+    "source": "source:ch:bag-limited-use"
+   },
+   {
+    "source": "source:ch:liechti-2025"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Prohibited, with a working medical exception. Psilocybin, LSD, MDMA and the other classic psychedelics are prohibited narcotics; using them is an offence usually punished by a fine. The Federal Office of Public Health can grant a treating physician an exceptional authorisation to use psilocybin, LSD or MDMA for one named patient when other treatments are exhausted, valid for 12 months. In 2024 it issued about 700 such authorisations to roughly 100 physicians, mostly for depression and PTSD.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "BetmG art. 8(5)",
+  "id": "rule:ch:limited-medical-use",
+  "kind": "regulation",
+  "name": "Limited medical use of prohibited narcotics (exceptional authorisations)",
+  "place": "place:ch",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:ch:bag-limited-use"
+   },
+   {
+    "source": "source:ch:liechti-2025"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma"
+  ],
+  "summary": "Only the treating physician may apply, with the patient's written consent, showing a mostly incurable illness, exhausted alternatives, expected relief and greater independence. Approvals name one patient and one substance; renewals need a progress report. Patients must live in Switzerland.",
+  "type": "rule"
+ }
+]

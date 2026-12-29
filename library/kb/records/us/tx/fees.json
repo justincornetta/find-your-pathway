@@ -1,0 +1,481 @@
+[
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:aprn",
+  "id": "fee:us-tx:aprn-application",
+  "name": "APRN licensure with prescriptive authority",
+  "notes": "$100 without prescriptive authority.",
+  "per": "once",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-aprn-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 54,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-tx:aprn",
+  "id": "fee:us-tx:aprn-renewal",
+  "name": "APRN renewal",
+  "notes": "Renewed with the RN license; a prescriptive authority surcharge of up to $15 applies.",
+  "per": "period",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bon-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 1290.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-tx:bar-admission",
+  "id": "fee:us-tx:bar-exam-high",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $450 / $640 / $1,290.",
+  "per": "attempt",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 450.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-tx:bar-admission",
+  "id": "fee:us-tx:bar-exam-low",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $450 / $640 / $1,290.",
+  "per": "attempt",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 25,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-tx:lcdc",
+  "id": "fee:us-tx:lcdc-application",
+  "name": "Initial LCDC application",
+  "notes": "Plus a $40 background check fee (paid as one $65 payment).",
+  "per": "once",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-lcdc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-tx:lcdc",
+  "id": "fee:us-tx:lcdc-license",
+  "name": "Initial licensure",
+  "notes": "Plus a $10 peer assistance surcharge.",
+  "per": "once",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-lcdc-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-tx:lcdc",
+  "id": "fee:us-tx:lcdc-renewal",
+  "name": "Renewal and renewal application",
+  "notes": "$128 online, including the Texas Online fee.",
+  "per": "period",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-lcdc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:lcsw",
+  "id": "fee:us-tx:lcsw-application",
+  "name": "LCSW application",
+  "per": "once",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bhec-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 108,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:lcsw",
+  "id": "fee:us-tx:lcsw-renewal",
+  "name": "Biennial renewal",
+  "notes": "Independent practice recognition adds to the renewal.",
+  "per": "period",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bhec-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 161,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:lmft",
+  "id": "fee:us-tx:lmft-application",
+  "name": "Initial LMFT application",
+  "per": "once",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bhec-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 141,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:lmft",
+  "id": "fee:us-tx:lmft-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bhec-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 165,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:lpc",
+  "id": "fee:us-tx:lpc-application",
+  "name": "LPC Associate or LPC application",
+  "notes": "Totals include state convenience and patient protection fees.",
+  "per": "once",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bhec-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 39,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:lpc",
+  "id": "fee:us-tx:lpc-juris",
+  "name": "Jurisprudence examination",
+  "per": "attempt",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bhec-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 141,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:lpc",
+  "id": "fee:us-tx:lpc-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bhec-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 817,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:physician",
+  "id": "fee:us-tx:md-application",
+  "name": "Physician application",
+  "notes": "Registration is paid separately when the license issues.",
+  "per": "once",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-tmb-faq"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 370,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:physician",
+  "id": "fee:us-tx:md-renewal",
+  "name": "Biennial registration (board portion)",
+  "notes": "Statutory add-ons ($80 Senate Bill 104 fee, $11.48 prescription monitoring, $21 data bank, $7 physician health program, $2 patient protection) bring the total to about $491.",
+  "per": "period",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-tmb-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 220,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:pa",
+  "id": "fee:us-tx:pa-application",
+  "name": "Application",
+  "notes": "Plus a $5.25 physician health program surcharge.",
+  "per": "once",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-pa-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 535,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-tx:pa",
+  "id": "fee:us-tx:pa-renewal",
+  "name": "Subsequent biennial registration",
+  "notes": "Plus about $41 in data bank, monitoring and other fees.",
+  "per": "period",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-pa-renewal"
+   },
+   {
+    "source": "source:us-tx:tx-pa-reg"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:peer-specialist",
+  "id": "fee:us-tx:peer-application",
+  "name": "Certification application",
+  "notes": "Covers both the six-month initial and the full certification.",
+  "per": "once",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-tcb-cert"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-tx:peer-specialist",
+  "id": "fee:us-tx:peer-renewal",
+  "name": "Recertification every two years",
+  "notes": "20 training hours every two years; late fees are extra.",
+  "per": "period",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-tcb-renewal"
+   },
+   {
+    "source": "source:us-tx:tx-peer-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 103,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:pharmacist",
+  "id": "fee:us-tx:pharm-exam",
+  "name": "License by examination application",
+  "per": "once",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-pharm-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 399,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:pharmacist",
+  "id": "fee:us-tx:pharm-initial",
+  "name": "Initial license (two-year registration)",
+  "notes": "Prorated to the assigned expiration date; effective September 1, 2025.",
+  "per": "once",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-pharm-2025"
+   },
+   {
+    "source": "source:us-tx:tx-pharm-adopted"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 396,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:pharmacist",
+  "id": "fee:us-tx:pharm-renewal",
+  "name": "Biennial renewal (base)",
+  "notes": "Effective September 1, 2025; Texas.gov, peer assistance and patient protection fees are added.",
+  "per": "period",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-pharm-2025"
+   },
+   {
+    "source": "source:us-tx:tx-pharm-adopted"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 425,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:psychologist",
+  "id": "fee:us-tx:psy-application",
+  "name": "Licensed psychologist application",
+  "per": "once",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bhec-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 295,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-tx:psychologist",
+  "id": "fee:us-tx:psy-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bhec-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

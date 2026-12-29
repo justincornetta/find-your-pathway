@@ -1,0 +1,27 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "practice:world:coaching-scope",
+  "licensed": false,
+  "name": "Coaching is not therapy: say which role you are in, and refer on",
+  "place": "place:world",
+  "roles": [
+   "role:world:integration-coach",
+   "role:world:somatic-practitioner",
+   "role:world:breathwork-facilitator",
+   "role:world:spiritual-director",
+   "role:world:retreat-facilitator",
+   "role:world:ceremony-facilitator",
+   "role:world:psychedelic-sitter",
+   "role:world:recovery-coach"
+  ],
+  "sources": [
+   {
+    "source": "source:world:icf-code-of-ethics"
+   }
+  ],
+  "summary": "Coaching and facilitation codes ask you to explain the nature of the work before you start, tell a client when you are acting in another role (such as therapist), and suggest a different professional or resource when coaching stops being the right help.",
+  "topic": "scope",
+  "type": "practice"
+ }
+]

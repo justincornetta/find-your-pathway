@@ -1,0 +1,19 @@
+[
+ {
+  "about": [
+   "rule:ni:baseline-legal-status"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ni:not-built",
+  "name": "Nicaragua's licensing layer has not been built: which regulators license the core roles, and at what cost?",
+  "notes": "Deferred by design (light-depth country): only the legal status of psychedelics is recorded.",
+  "place": "place:ni",
+  "sources": [
+   {
+    "source": "source:ni:codigo-penal-358"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

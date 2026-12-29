@@ -1,0 +1,136 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-nj:hmh-compass",
+  "kind": "clinic",
+  "name": "Hackensack Meridian Health psilocybin care model research (with Compass Pathways)",
+  "notes": "Delivery-model research rather than a trial; relevant to clinic, research and operations roles.",
+  "offers": [
+   "projecttype:world:clinical-practicum-site"
+  ],
+  "place": "place:us-nj",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinic-manager",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychiatrist",
+   "role:world:market-access-specialist"
+  ],
+  "role": "New Jersey's largest health network is studying how psilocybin treatment would be delivered in practice if the FDA approves it.",
+  "sources": [
+   {
+    "source": "source:us-nj:hmh-compass-2024"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.hackensackmeridianhealth.org/en/news/2024/01/16/compass-pathways-enters-into-research-collaboration-agreement-with-hmh"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-nj:princeton-engel-lab",
+  "kind": "research",
+  "name": "Engel lab, Princeton University (psychedelic brain states)",
+  "notes": "Ask about research assistant, graduate and postdoctoral positions.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-nj",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-neuroscientist",
+   "role:world:data-scientist",
+   "role:world:research-technician"
+  ],
+  "role": "Leads a National Institutes of Health computational neuroscience project, from 2026 to 2031, on how brain areas interact during psychedelic states.",
+  "sources": [
+   {
+    "source": "source:us-nj:rwnj-engel"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.researchwithnj.com/en/projects/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-nj:psilocybin-pilot",
+  "kind": "government",
+  "name": "New Jersey psilocybin therapy pilot (three hospitals, Department of Health)",
+  "notes": "Not running yet: no hospitals or board members had been announced as of November 20, 2026. Once hospitals are named, they will need therapists, research coordinators and psychiatrists trained in psychedelic trial protocols.",
+  "place": "place:us-nj",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:trial-session-therapist",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychiatrist",
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:government-regulator",
+   "role:world:policy-analyst"
+  ],
+  "role": "A $6 million state pilot funding psilocybin therapy research at one hospital each in North, Central and South Jersey, overseen by an 11-member advisory board.",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-pl2025-c296-text"
+   },
+   {
+    "source": "source:us-nj:dpw-nj-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://pub.njleg.state.nj.us/Bills/2024/PL25/296_.HTM"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-nj:rutgers-rarc",
+  "kind": "research_center",
+  "name": "Rutgers Addiction Research Center",
+  "notes": "Undergraduates can apply to the Training in Research Undergraduate Experience scholar program (two data-science courses, then a paid year-long lab internship) or the funded GREAT summer program; any Rutgers student can affiliate for free.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-nj",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:research-technician",
+   "role:world:public-health-researcher",
+   "role:world:psychedelic-researcher",
+   "role:world:data-scientist",
+   "role:world:clinical-research-coordinator"
+  ],
+  "role": "A hub of 126 Rutgers addiction researchers, including psychedelic science, with training programs for undergraduates through postdocs.",
+  "sources": [
+   {
+    "source": "source:us-nj:rarc-training"
+   },
+   {
+    "source": "source:us-nj:rarc-annual-2025"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.addiction.rutgers.edu/training-opportunities-2/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-nj:stockton-hughes-center",
+  "kind": "research",
+  "name": "William J. Hughes Center for Public Policy, Stockton University",
+  "notes": "Psychology students have co-written its psilocybin reports with faculty.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-nj",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:drug-policy-researcher",
+   "role:world:policy-analyst",
+   "role:world:psychedelic-social-scientist"
+  ],
+  "role": "Polls New Jersey residents and reviews evidence on psilocybin therapy policy, with undergraduate researchers as co-authors.",
+  "sources": [
+   {
+    "source": "source:us-nj:stockton-hughes-2024"
+   }
+  ],
+  "type": "organization",
+  "url": "https://stockton.edu/news/2024/hughes-center-medicinal-mushrooms.html"
+ }
+]

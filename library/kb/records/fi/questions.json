@@ -1,0 +1,70 @@
+[
+ {
+  "about": [
+   "issuer:fi:lvv"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:fi:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Finland?",
+  "notes": "None found.",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:lvv-rights"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:fi:lvv"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:fi:mft-credential",
+  "name": "Is there a licence for family therapists in Finland?",
+  "notes": "Family psychotherapy falls under the psychotherapist title.",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:lvv-rights"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:fi:lvv"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:fi:pa-credential",
+  "name": "Does Finland have physician assistants?",
+  "notes": "No licensed role.",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:lvv-rights"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:fi:lvv"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:fi:peer-credential",
+  "name": "Is there a credential for peer workers in Finland?",
+  "notes": "None found.",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:lvv-rights"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

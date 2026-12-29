@@ -1,0 +1,161 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sc:cpss-training",
+  "kind": "training_program",
+  "name": "Complete a 46-hour approved peer support specialist training and pass the certification test",
+  "place": "place:us-sc",
+  "quantity": {
+   "unit": "hours",
+   "value": 46
+  },
+  "sources": [
+   {
+    "source": "source:us-sc:sc-cpss-training"
+   }
+  ],
+  "summary": "Every session must be attended; a high school diploma or equivalent is required.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sc:lac-exam",
+  "kind": "exam",
+  "name": "Meet the board's examination requirement for associates",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-lac-pkg"
+   }
+  ],
+  "summary": "Associates must meet education and examination requirements before practicing under supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sc:lac-hours",
+  "kind": "supervised_hours",
+  "name": "1,120 hours of post-master's clinical experience and supervision in addiction counseling",
+  "place": "place:us-sc",
+  "quantity": {
+   "unit": "hours",
+   "value": 1120
+  },
+  "sources": [
+   {
+    "source": "source:us-sc:sc-lac-page"
+   },
+   {
+    "source": "source:us-sc:sc-lac-pkg"
+   }
+  ],
+  "summary": "Under a licensed addiction counselor supervisor or other board-approved practitioner.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sc:lisw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-master's clinical practice over two to four years, with 100 hours of supervision",
+  "place": "place:us-sc",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-sc:sc-lisw-req"
+   }
+  ],
+  "summary": "The supervision contract must be approved before supervision starts.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sc:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of post-master's clinical experience and supervision in MFT over at least two years",
+  "place": "place:us-sc",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 1500
+  },
+  "sources": [
+   {
+    "source": "source:us-sc:sc-mft-pkg"
+   },
+   {
+    "source": "source:us-sc:sc-mft-supv"
+   }
+  ],
+  "summary": "Including 120 hours of supervision by an LMFT supervisor, at least 100 of them individual.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sc:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of post-master's supervised clinical experience over at least two years, as an associate",
+  "place": "place:us-sc",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 1500
+  },
+  "sources": [
+   {
+    "source": "source:us-sc:sc-lpc-page"
+   },
+   {
+    "source": "source:us-sc:sc-cce-lpc"
+   }
+  ],
+  "summary": "With 120 hours of supervision, at least 60 individual or triadic.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sc:psy-oral",
+  "kind": "exam",
+  "name": "Pass an oral examination before the board",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-psy-licensure"
+   },
+   {
+    "source": "source:us-sc:sc-psy-regs"
+   }
+  ],
+  "summary": "Covers scope of practice, professional ethics and jurisprudence; taken after the EPPP, which needs a scaled score of 500. A failed oral exam can be retaken after six months.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-sc:psy-supervised",
+  "kind": "supervised_hours",
+  "name": "Two years and 3,000 hours of supervised experience, at least one year postdoctoral",
+  "place": "place:us-sc",
+  "sources": [
+   {
+    "source": "source:us-sc:sc-psy-licensure"
+   },
+   {
+    "source": "source:us-sc:sc-psy-regs"
+   }
+  ],
+  "summary": "The predoctoral internship can count as one year; postdoctoral supervision is at least one hour a week face to face.",
+  "type": "requirement"
+ }
+]

@@ -1,0 +1,228 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-dc:cac-degree",
+  "kind": "degree",
+  "name": "Bachelor's degree in health or human services with the required addiction coursework and supervised training",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-3-1208-52"
+   },
+   {
+    "source": "source:us-dc:dc-cac-regs"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-dc:cac-exam",
+  "kind": "exam",
+  "name": "Pass a board-approved national addiction counselor exam",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-3-1208-52"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-dc:cps-training",
+  "kind": "training_program",
+  "name": "Complete DBH's Peer Specialist Certification Training Program and exam",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-dbh-peer"
+   }
+  ],
+  "summary": "Experienced peers can test out through a waiver.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-dc:licsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised post-master's clinical experience over two to four years",
+  "place": "place:us-dc",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-dc:dc-3-1208-04"
+   },
+   {
+    "source": "source:us-dc:dc-sw-instr"
+   }
+  ],
+  "summary": "With 100 hours of immediate supervision by an LICSW.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-dc:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised post-graduate MFT practice, with 1,000 hours of face-to-face client contact",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-mft-regs"
+   },
+   {
+    "source": "source:us-dc:dc-mft-instr"
+   }
+  ],
+  "summary": "At least 300 hours of supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-dc:lpc-degree",
+  "kind": "degree",
+  "name": "60 graduate semester hours in a counseling program",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-lgpc-regs"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 2,
+    "note": "About two years full-time for a 60-credit master's, longer part-time.",
+    "sources": [
+     {
+      "source": "source:us:cacrep-2024-standards"
+     },
+     {
+      "source": "source:us:bu-mhcbm-2025"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-dc:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,500 hours of supervised post-master's experience",
+  "place": "place:us-dc",
+  "quantity": {
+   "unit": "hours",
+   "value": 3500
+  },
+  "sources": [
+   {
+    "source": "source:us-dc:dc-lgpc-regs"
+   },
+   {
+    "source": "source:us-dc:dc-lpc-regs"
+   }
+  ],
+  "summary": "Including 200 hours of supervision, while licensed as a graduate professional counselor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-dc:md-training",
+  "kind": "position",
+  "name": "Accredited postgraduate clinical training",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-bomed-regs"
+   }
+  ],
+  "summary": "Three failures of USMLE Step 3 add a year of training.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-dc:pharm-intern",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of supervised pre-licensure practice",
+  "place": "place:us-dc",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
+  "sources": [
+   {
+    "source": "source:us-dc:dc-pharm-checklist"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-dc:psy-juris",
+  "kind": "exam",
+  "name": "DC jurisprudence requirement (currently a signed attestation)",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-psy-checklist"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-dc:psy-ppe",
+  "kind": "supervised_hours",
+  "name": "4,000 hours of psychological practice experience, at least one year postdoctoral",
+  "place": "place:us-dc",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
+  "sources": [
+   {
+    "source": "source:us-dc:dc-psy-ppe"
+   },
+   {
+    "source": "source:us-dc:dc-3-1208-82"
+   }
+  ],
+  "summary": "Up to 2,000 hours before the doctorate.",
+  "type": "requirement"
+ }
+]

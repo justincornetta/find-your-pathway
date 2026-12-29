@@ -1,0 +1,423 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ky:aprn",
+  "fees": [
+   "fee:us-ky:aprn-application",
+   "fee:us-ky:aprn-renewal",
+   "fee:us-ky:aprn-capa-exempt"
+  ],
+  "id": "route:us-ky:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-ky",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-kbn-rx"
+   },
+   {
+    "source": "source:us-ky:ky-20-240"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ky:aprn-capa"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-ky:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-ky:bar-exam-low",
+   "fee:us-ky:bar-exam-high",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-ky:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Kentucky)",
+  "place": "place:us-ky",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ky:cpss",
+  "fees": [
+   "fee:us-ky:cpss-training"
+  ],
+  "id": "route:us-ky:cpss",
+  "kind": "original",
+  "name": "Certified Peer Support Specialist (CPSS)",
+  "place": "place:us-ky",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-908-2-220"
+   },
+   {
+    "source": "source:us-ky:ky-peer-faq"
+   },
+   {
+    "source": "source:us-ky:ky-radpss"
+   },
+   {
+    "source": "source:us-ky:ky-dbhdid-cap"
+   },
+   {
+    "source": "source:us-ky:ky-mctc-apss"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ky:cpss-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ky:cpss-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ky:lcadc",
+  "fees": [
+   "fee:us-ky:lcadc-application",
+   "fee:us-ky:lcadc-exam",
+   "fee:us-ky:lcadc-license"
+  ],
+  "id": "route:us-ky:lcadc",
+  "kind": "original",
+  "name": "Licensed Clinical Alcohol and Drug Counselor (LCADC)",
+  "place": "place:us-ky",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lcadc-instr"
+   },
+   {
+    "source": "source:us-ky:ky-35-020"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-ky:lcadc-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ky:lcadc-education"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ky:lcadc-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ky:icrc-aadc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ky:lcsw",
+  "fees": [
+   "fee:us-ky:lcsw-license",
+   "fee:us-ky:lcsw-renewal"
+  ],
+  "id": "route:us-ky:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-ky",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-bsw-licensure"
+   },
+   {
+    "source": "source:us-ky:ky-23-020"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ky:lcsw-supervision"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ky:lmft",
+  "fees": [
+   "fee:us-ky:lmft-application",
+   "fee:us-ky:lmft-license",
+   "fee:us-ky:lmft-renewal"
+  ],
+  "id": "route:us-ky:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-ky",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-32-030"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:amftrb"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ky:lmft-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ky:lpcc",
+  "fees": [
+   "fee:us-ky:lpcc-application",
+   "fee:us-ky:lpcc-renewal"
+  ],
+  "id": "route:us-ky:lpcc",
+  "kind": "original",
+  "name": "Licensed Professional Clinical Counselor (LPCC)",
+  "place": "place:us-ky",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lpcc-app"
+   },
+   {
+    "source": "source:us-ky:ky-36-020"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ky:lpcc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ky:lpcc-exams"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ky:pa",
+  "fees": [
+   "fee:us-ky:pa-application",
+   "fee:us-ky:pa-renewal"
+  ],
+  "id": "route:us-ky:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-ky",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-9-084"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ky:pa-supervising"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ky:pharmacist",
+  "fees": [
+   "fee:us-ky:pharm-application",
+   "fee:us-ky:pharm-renewal"
+  ],
+  "id": "route:us-ky:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-ky",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-2-050"
+   },
+   {
+    "source": "source:us-ky:ky-2-050-old"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ky:physician",
+  "fees": [
+   "fee:us-ky:md-license",
+   "fee:us-ky:md-renewal"
+  ],
+  "id": "route:us-ky:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-ky",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-9-041"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ky:pgy"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ky:psychologist",
+  "fees": [
+   "fee:us-ky:psy-application",
+   "fee:us-ky:psy-ky-exams",
+   "fee:us-ky:psy-renewal"
+  ],
+  "id": "route:us-ky:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-ky",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-26-190"
+   },
+   {
+    "source": "source:us-ky:ky-26-230"
+   },
+   {
+    "source": "source:us-ky:ky-26-160"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ky:psy-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ky:psy-ky-exams"
+   }
+  ],
+  "type": "route"
+ }
+]

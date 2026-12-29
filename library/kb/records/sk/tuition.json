@@ -1,0 +1,89 @@
+[
+ {
+  "id": "source:sk:minedu-skolne",
+  "kind": "agency_page",
+  "name": "Školné na vysokých školách v SR",
+  "place": "place:sk",
+  "publisher": "Ministerstvo školstva, výskumu, vývoja a mládeže SR",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.minedu.sk/skolne-na-vysokych-skolach-v-sr/"
+ },
+ {
+  "basis": "Full-time study at public universities is free within the standard length of study.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:sk:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Slovakia",
+  "per": "year",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:minedu-skolne"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Full-time study at public universities is free within the standard length of study.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:sk:graduate",
+  "level": "graduate",
+  "low": 0,
+  "name": "Graduate degree tuition, Slovakia",
+  "per": "year",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:minedu-skolne"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Full-time study at public universities is free within the standard length of study. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:sk:medicine",
+  "level": "medicine",
+  "low": 0,
+  "name": "Medical school tuition, Slovakia",
+  "per": "year",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:minedu-skolne"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Full-time study at public universities is free within the standard length of study. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 0,
+  "id": "tuition:sk:professional",
+  "level": "professional",
+  "low": 0,
+  "name": "Law and pharmacy degree tuition, Slovakia",
+  "per": "year",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:minedu-skolne"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

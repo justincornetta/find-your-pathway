@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "9 GCA §§ 67.401.2 (possession) and ch. 67 Appendix A (Schedule I)",
+  "id": "rule:us-gu:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-gu",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-gu:gu-9gca-67"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin is listed in Schedule I of the Guam Uniform Controlled Substances Act, and knowing possession of any controlled substance without a prescription is a felony of the third degree. Guam legalized adult-use cannabis in 2019 but has no psychedelic carve-out. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

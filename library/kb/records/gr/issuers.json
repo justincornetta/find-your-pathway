@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:gr:bar",
+  "kind": "regulator",
+  "name": "Greece bar (bar association or law society)",
+  "place": "place:gr",
+  "sources": [
+   {
+    "source": "source:gr:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:gr:regions",
+  "kind": "agency",
+  "name": "Regional public health directorates",
+  "place": "place:gr",
+  "sources": [
+   {
+    "source": "source:gr:pste-psych"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://eservices.pste.gov.gr"
+ }
+]

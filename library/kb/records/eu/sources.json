@@ -1,0 +1,233 @@
+[
+ {
+  "id": "source:eu:ctr-536",
+  "kind": "regulation",
+  "name": "Regulation (EU) No 536/2014 on clinical trials on medicinal products for human use",
+  "place": "place:eu",
+  "publisher": "EUR-Lex",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://eur-lex.europa.eu/eli/reg/2014/536/oj/eng"
+ },
+ {
+  "id": "source:eu:dir-2005-36",
+  "kind": "statute",
+  "name": "Directive 2005/36/EC on the recognition of professional qualifications (consolidated text, July 10, 2025)",
+  "place": "place:eu",
+  "publisher": "EUR-Lex",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02005L0036-20250710"
+ },
+ {
+  "id": "source:eu:ec-blue-book",
+  "kind": "agency_page",
+  "name": "Blue Book traineeship programme (five months, paid)",
+  "place": "place:eu",
+  "publisher": "European Commission",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://traineeships.ec.europa.eu/index_en"
+ },
+ {
+  "id": "source:eu:ecp-doc",
+  "kind": "standard_doc",
+  "name": "The European Certificate of Psychotherapy, version 9.0 (voted March 2025)",
+  "place": "place:eu",
+  "publisher": "European Association for Psychotherapy",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.europsyche.org/Portals/0/media/docs/ECP-document-version-9-0-voted-AGM-Vienna-March-2025.pdf"
+ },
+ {
+  "id": "source:eu:ecp-fees",
+  "kind": "fee_schedule",
+  "name": "EAP: ECP schedule of fees",
+  "place": "place:eu",
+  "publisher": "European Association for Psychotherapy",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.europsyche.org/ECP/About-ECP/ECP-Fees"
+ },
+ {
+  "id": "source:eu:ema-spravato",
+  "kind": "agency_page",
+  "name": "EMA: Spravato (esketamine) European public assessment report",
+  "place": "place:eu",
+  "publisher": "European Medicines Agency",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/spravato"
+ },
+ {
+  "id": "source:eu:ema-traineeship",
+  "kind": "agency_page",
+  "name": "Traineeship programme (ten months in Amsterdam, monthly stipend)",
+  "place": "place:eu",
+  "publisher": "European Medicines Agency",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://careers.ema.europa.eu/content/Traineeship/"
+ },
+ {
+  "id": "source:eu:ema-under-evaluation",
+  "kind": "dataset",
+  "name": "EMA: Applications for new human medicines under evaluation (monthly list)",
+  "place": "place:eu",
+  "publisher": "European Medicines Agency",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation"
+ },
+ {
+  "id": "source:eu:ema-workshop",
+  "kind": "meeting_record",
+  "name": "EMA multi-stakeholder workshop on psychedelics: workshop report (April 16-17, 2024)",
+  "place": "place:eu",
+  "publisher": "European Medicines Agency",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ema.europa.eu/system/files/documents/report/ema_multistakeholder-workshop-psychedelics-report_en.pdf"
+ },
+ {
+  "id": "source:eu:epc",
+  "kind": "agency_page",
+  "name": "Your Europe: European Professional Card (nurses, pharmacists, physiotherapists, mountain guides, real estate agents)",
+  "place": "place:eu",
+  "publisher": "European Commission",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://europa.eu/youreurope/citizens/work/professional-qualifications/european-professional-card/index_en.htm"
+ },
+ {
+  "id": "source:eu:erasmus-traineeships",
+  "kind": "agency_page",
+  "name": "Traineeships abroad for students",
+  "place": "place:eu",
+  "publisher": "European Commission (Erasmus+)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/traineeships-abroad-for-students"
+ },
+ {
+  "id": "source:eu:euda-cannabis-faq",
+  "kind": "agency_page",
+  "name": "EUDA: How do EU countries respond to illegal use and supply of cannabis? (no harmonised EU law on personal possession)",
+  "place": "place:eu",
+  "publisher": "European Union Drugs Agency",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.euda.europa.eu/publications/faqs/cannabis-laws-in-europe-faq/how-do-eu-countries-respond-illegal-use-and-supply-cannabis_en"
+ },
+ {
+  "id": "source:eu:euda-jobs",
+  "kind": "agency_page",
+  "name": "Job vacancies at the EUDA: traineeships",
+  "place": "place:eu",
+  "publisher": "European Union Drugs Agency",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.euda.europa.eu/about/jobs_en"
+ },
+ {
+  "id": "source:eu:euraxess-funding",
+  "kind": "agency_page",
+  "name": "EURAXESS jobs and funding: national and European research funding and fellowships",
+  "place": "place:eu",
+  "publisher": "European Commission (EURAXESS)",
+  "retrieved": "2026-12-24",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://euraxess.ec.europa.eu/jobs"
+ },
+ {
+  "id": "source:eu:europsy-apply",
+  "kind": "agency_page",
+  "name": "EFPA: How to apply for EuroPsy (not a licence to practise)",
+  "place": "place:eu",
+  "publisher": "European Federation of Psychologists' Associations",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.efpa.eu/apply-to-europsy-certificate/"
+ },
+ {
+  "id": "source:eu:europsy-regs",
+  "kind": "standard_doc",
+  "name": "EuroPsy Regulations (European EuroPsy Committee, July 2025)",
+  "place": "place:eu",
+  "publisher": "European Federation of Psychologists' Associations",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://efpa.eu/wp-content/uploads/2026/04/EuroPsy-Regulations-2025.pdf"
+ },
+ {
+  "id": "source:eu:fd-2004-757",
+  "kind": "statute",
+  "name": "Council Framework Decision 2004/757/JHA on illicit drug trafficking (consolidated, as amended by Directive (EU) 2017/2103)",
+  "place": "place:eu",
+  "publisher": "EUR-Lex",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004F0757"
+ },
+ {
+  "id": "source:eu:psyche-tracker",
+  "kind": "agency_page",
+  "name": "Psyche Insights: When will psilocybin, MDMA or LSD be approved in Europe? (data as of Dec 3, 2026)",
+  "place": "place:eu",
+  "publisher": "Psyche Vibes Ltd",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://psycheinsights.com/europe/psychedelic-approval-status-ema"
+ },
+ {
+  "id": "source:eu:regprof-arts-therapist-generic",
+  "kind": "dataset",
+  "name": "Arts therapist in the health service: regulated only in Austria (music therapy) and the United Kingdom (archived data)",
+  "place": "place:eu",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/generic/profession/1660"
+ },
+ {
+  "id": "source:eu:regprof-lawyer-generic",
+  "kind": "dataset",
+  "name": "Lawyer / barrister / solicitor: countries where the profession is regulated",
+  "place": "place:eu",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/generic/profession/2010"
+ },
+ {
+  "id": "source:eu:regprof-ot-generic",
+  "kind": "dataset",
+  "name": "Occupational therapist: countries where the profession is regulated",
+  "place": "place:eu",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/generic/profession/1300"
+ }
+]

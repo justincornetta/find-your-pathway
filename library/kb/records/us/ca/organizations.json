@@ -1,0 +1,137 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ca:berkeley-bcsp",
+  "kind": "research_center",
+  "name": "UC Berkeley Center for the Science of Psychedelics",
+  "notes": "Undergraduates work as research assistants; no clinical trials or treatment. Journalism fellows report independently for outside outlets.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-ca",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-neuroscientist",
+   "role:world:research-technician",
+   "role:world:journalist",
+   "role:world:policy-analyst",
+   "role:world:drug-policy-researcher",
+   "role:world:health-education-specialist"
+  ],
+  "role": "Four strands of work: brain imaging research with healthy volunteers, a psychedelic journalism fellowship, applied policy research for state and local decision-makers, and public courses and events.",
+  "sources": [
+   {
+    "source": "source:us-ca:bcsp-home"
+   },
+   {
+    "source": "source:us-ca:bcsp-research"
+   },
+   {
+    "source": "source:us-ca:bcsp-staff"
+   }
+  ],
+  "type": "organization",
+  "url": "https://psychedelics.berkeley.edu/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ca:ciis-bs",
+  "kind": "school",
+  "name": "CIIS Bachelor of Science in Psychedelic Studies",
+  "notes": "For transfer students finishing a bachelor's; not a facilitator training. Applications open for spring and fall 2027.",
+  "place": "place:us-ca",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psilocybin-facilitator",
+   "role:world:psychedelic-social-scientist",
+   "role:world:clinic-manager",
+   "role:world:policy-advocate",
+   "role:world:health-education-specialist"
+  ],
+  "role": "The first US bachelor's degree in psychedelic studies: an online degree-completion program in three or four semesters covering neuroscience, pharmacology, Indigenous history, ethics, law, research methods and advocacy.",
+  "sources": [
+   {
+    "source": "source:us-ca:ciis-bs"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.ciis.edu/academics/continuing-undergraduate-programs/bachelor-science-psychedelic-studies"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ca:ciis-cert",
+  "kind": "training_program",
+  "name": "CIIS Certificate in Psychedelic-Assisted Therapies and Research",
+  "notes": "For clinicians, researchers, clergy and related professionals; graduate students and some bachelor's holders considered case by case. The 2026-2027 cohort is closed; the 2027-2028 cycle opens January 15, 2027. Some graduates have gone on to be study therapists.",
+  "offers": [
+   "projecttype:world:legal-setting-placement"
+  ],
+  "place": "place:us-ca",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:trial-session-therapist",
+   "role:world:psychologist",
+   "role:world:clinical-social-worker",
+   "role:world:chaplain",
+   "role:world:psilocybin-facilitator"
+  ],
+  "role": "The first university-affiliated psychedelic therapy certificate: 12 months, about 140 to 150 hours over eight weekends, hybrid in San Francisco or online, with a mentor and a final exam.",
+  "sources": [
+   {
+    "source": "source:us-ca:ciis-cert"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.ciis.edu/continuing-education/center-for-psychedelic-therapies-and-research/about-the-certificate"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ca:ucsd-mindfulness-psychedelics",
+  "kind": "training_program",
+  "name": "UC San Diego Psychedelics and Mindfulness course",
+  "notes": "Open to the public; a short introduction rather than a professional credential.",
+  "place": "place:us-ca",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:integration-coach",
+   "role:world:health-education-specialist"
+  ],
+  "role": "A six-week online course pairing mindfulness training with psychedelic science, preparation and integration skills.",
+  "sources": [
+   {
+    "source": "source:us-ca:ucsd-mindful"
+   }
+  ],
+  "type": "organization",
+  "url": "https://cih-stage.ucsd.edu/mindfulness/programs/psychedelics-mindfulness"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ca:ucsf-trpr",
+  "kind": "research_center",
+  "name": "UCSF Translational Psychedelic Research Program",
+  "notes": "Takes practicum trainees and master's student researchers; postdoctoral applicants send a résumé and cover letter to psilocybinstudies@ucsf.edu.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-ca",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:clinical-research-coordinator",
+   "role:world:trial-session-therapist",
+   "role:world:psychologist",
+   "role:world:research-technician"
+  ],
+  "role": "Studies how psilocybin, LSD, ketamine and MDMA affect the brain and body, from lab mechanisms to clinical trials.",
+  "sources": [
+   {
+    "source": "source:us-ca:ucsf-trpr"
+   }
+  ],
+  "type": "organization",
+  "url": "https://psychedelics.ucsf.edu/"
+ }
+]

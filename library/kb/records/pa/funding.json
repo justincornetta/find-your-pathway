@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "Low-interest government loans for a bachelor's, master's or other higher education programme in Panama or abroad, with long repayment terms. IFARHU also runs a yearly scholarship contest (Concurso General de Becas).",
+  "eligibility": "Panamanian citizens, or foreign nationals with more than ten years of legal residence, who provide a guarantor or financial guarantee. Documents are taken each year from mid-November.",
+  "id": "funding:pa:ifarhu-credito-educativo",
+  "kind": "loan",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Crédito educativo del Instituto para la Formación y Aprovechamiento de Recursos Humanos (IFARHU)",
+  "place": "place:pa",
+  "provider": "IFARHU, Dirección de Crédito Educativo",
+  "sources": [
+   {
+    "source": "source:pa:ifarhu-reglamento-credito"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.ifarhu.gob.pa/"
+ }
+]

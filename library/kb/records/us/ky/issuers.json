@@ -1,0 +1,144 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ky:adc-board",
+  "kind": "board",
+  "name": "Kentucky Board of Alcohol and Drug Counselors (KBADC)",
+  "notes": "Licenses addiction counselors and registers alcohol and drug peer support specialists.",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lcadc-instr"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://adc.ky.gov"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-ky:bar-admissions",
+  "kind": "board",
+  "name": "Kentucky bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ky:dbhdid",
+  "kind": "agency",
+  "name": "Kentucky Department for Behavioral Health, Developmental and Intellectual Disabilities (DBHDID)",
+  "notes": "Certifies adult, family and youth peer support specialists.",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-908-2-220"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dbhdid.ky.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ky:lpc-board",
+  "kind": "board",
+  "name": "Kentucky Board of Licensed Professional Counselors",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lpcc-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://lpc.ky.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ky:medical-board",
+  "kind": "board",
+  "name": "Kentucky Board of Medical Licensure",
+  "notes": "Licenses physicians and physician assistants.",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-9-041"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://kbml.ky.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ky:mft-board",
+  "kind": "board",
+  "name": "Kentucky Board of Licensure of Marriage and Family Therapists",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-32-030"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mft.ky.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ky:nursing-board",
+  "kind": "board",
+  "name": "Kentucky Board of Nursing (KBN)",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-kbn-rx"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://kbn.ky.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ky:pharmacy-board",
+  "kind": "board",
+  "name": "Kentucky Board of Pharmacy",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-2-050"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://pharmacy.ky.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ky:psychology-board",
+  "kind": "board",
+  "name": "Kentucky Board of Examiners of Psychology",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-26-160"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://psy.ky.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ky:sw-board",
+  "kind": "board",
+  "name": "Kentucky Board of Social Work",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-bsw-licensure"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://bsw.ky.gov"
+ }
+]

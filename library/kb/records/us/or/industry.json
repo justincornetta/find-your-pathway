@@ -1,0 +1,34 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-or:marijuana-worker-permit",
+  "fees": [
+   "fee:us-or:marijuana-worker-permit"
+  ],
+  "id": "route:us-or:cannabis-retail",
+  "kind": "typical",
+  "name": "Cannabis retail work in Oregon",
+  "place": "place:us-or",
+  "role": "role:world:cannabis-retail-worker",
+  "sources": [
+   {
+    "source": "source:us-or:olcc-worker-permit"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-or:mwp-age"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-or:mwp-course"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-or:mwp-application"
+   }
+  ],
+  "type": "route"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "checked": "2026-12-09",
+  "id": "requirement:ca-sk:np-program",
+  "kind": "degree",
+  "name": "Complete a nurse practitioner program CRNS approves",
+  "place": "place:ca-sk",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-gov-np"
+   }
+  ],
+  "summary": "A graduate nurse practitioner program; CRNS sets which programs qualify.",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 2,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:ca:ubc-mn-np"
+     },
+     {
+      "source": "source:ca:umanitoba-mn-np"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-09",
+  "id": "requirement:ca-sk:scpp-jurisprudence",
+  "kind": "exam",
+  "name": "Pass the SCPP jurisprudence exam",
+  "place": "place:ca-sk",
+  "sources": [
+   {
+    "source": "source:ca-sk:sk-scpp-out-of-province"
+   }
+  ],
+  "summary": "A closed-book multiple-choice exam on ethics and Saskatchewan pharmacy law, taken at the College office in Regina.",
+  "type": "requirement"
+ }
+]

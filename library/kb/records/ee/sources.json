@@ -1,0 +1,113 @@
+[
+ {
+  "id": "source:ee:epl-clinical",
+  "kind": "agency_page",
+  "name": "Estonian Psychologists' Association: clinical psychology professional qualifications 2026",
+  "place": "place:ee",
+  "publisher": "Eesti Psühholoogide Liit",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.epl.org.ee/wb/pages/kutsete-andmine/kliinilise-psuehholoogia-kutsed.php"
+ },
+ {
+  "id": "source:ee:epl-kord",
+  "kind": "standard_doc",
+  "name": "Procedure for awarding clinical psychology qualifications (certificates valid seven years; fee set by the awarding body)",
+  "place": "place:ee",
+  "publisher": "Tervishoiu Kutsenõukogu",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.kutseregister.ee/ctrl/et/KAO_Fail/downloadFile/10742096"
+ },
+ {
+  "id": "source:ee:err-tartu-2026",
+  "kind": "agency_page",
+  "name": "ERR News: study on how psychedelics help the brain break out of old patterns (University of Tartu doctoral thesis, Psyrreal VR; Aug 27, 2026)",
+  "place": "place:ee",
+  "publisher": "ERR News",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://news.err.ee/1610119792/study-psychedelics-help-the-brain-break-out-of-old-patterns"
+ },
+ {
+  "id": "source:ee:euda-penalties",
+  "kind": "dataset",
+  "name": "EUDA: Penalties for drug law offences at a glance (possession for personal use; updated Sept 4, 2024)",
+  "notes": "Data submitted by national legal correspondents; amounts may predate later amendments.",
+  "place": "place:ee",
+  "publisher": "European Union Drugs Agency",
+  "retrieved": "2026-12-07",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://www.euda.europa.eu/publications/topic-overviews/content/drug-law-penalties-at-a-glance_en"
+ },
+ {
+  "id": "source:ee:eurydice-rahastamine",
+  "kind": "agency_page",
+  "name": "Estonia: higher education funding (needs-based study allowance and state-guaranteed study loan)",
+  "place": "place:ee",
+  "publisher": "Eurydice, European Commission",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://eurydice.eacea.ec.europa.eu/et/eurypedia/estonia/32-korghariduse-rahastamine"
+ },
+ {
+  "id": "source:ee:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:ee",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:ee:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Estonia: Advokaat",
+  "place": "place:ee",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656731"
+ },
+ {
+  "id": "source:ee:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Estonia: Õde (nurse responsible for general care)",
+  "place": "place:ee",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655175"
+ },
+ {
+  "id": "source:ee:rt-npals",
+  "kind": "statute",
+  "name": "Narcotic Drugs and Psychotropic Substances and Precursors Act, § 15-1 (in force from April 1, 2026)",
+  "place": "place:ee",
+  "publisher": "Riigi Teataja",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.riigiteataja.ee/akt/117032026007"
+ },
+ {
+  "id": "source:ee:terviseamet-reg",
+  "kind": "fee_schedule",
+  "name": "Health Board: registration of health care professionals (state fee 15 euros for Estonian-trained)",
+  "place": "place:ee",
+  "publisher": "Terviseamet",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.terviseamet.ee/tervishoiukorraldus/tervishoiutootajale/tervishoiutootajate-registreerimine"
+ }
+]

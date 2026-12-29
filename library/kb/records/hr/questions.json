@@ -1,0 +1,138 @@
+[
+ {
+  "about": [
+   "issuer:hr:hpk"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hr:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Croatia?",
+  "notes": "None found.",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:hr:hpk"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hr:counselor-credential",
+  "name": "Is there a licence for counsellors or psychotherapists in Croatia?",
+  "notes": "Psychotherapy has its own act but was not checked here.",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:hr:hpk"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hr:mft-credential",
+  "name": "Is there a licence for family therapists in Croatia?",
+  "notes": "None found.",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:hr:hpk"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hr:np-credential",
+  "name": "Does Croatia license nurse practitioners?",
+  "notes": "No nurse practitioner title found.",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:hr:hpk"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hr:pa-credential",
+  "name": "Does Croatia have physician assistants?",
+  "notes": "No.",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:hr:hpk"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hr:peer-credential",
+  "name": "Is there a credential for peer workers in Croatia?",
+  "notes": "None found.",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:hr:hpk"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hr:pharmacist-credential",
+  "name": "What does the Croatian Chamber of Pharmacists charge?",
+  "notes": "Not checked.",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:hr:hpk"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hr:social-work-credential",
+  "name": "What does the Croatian Chamber of Social Workers charge?",
+  "notes": "Social workers have a chamber; fees were not checked.",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

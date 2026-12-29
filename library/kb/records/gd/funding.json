@@ -1,0 +1,24 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "A government student loan programme for students from poor and vulnerable households.",
+  "eligibility": "Grenadian students from poor and vulnerable households.",
+  "id": "funding:gd:development-bank-student-loan",
+  "kind": "loan",
+  "levels": [
+   "associate",
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Grenada Development Bank student loan programme",
+  "place": "place:gd",
+  "provider": "Government of Grenada with the Grenada Development Bank",
+  "sources": [
+   {
+    "source": "source:gd:hepo-financing"
+   }
+  ],
+  "type": "funding",
+  "url": "https://education-profiles.org/node/2075"
+ }
+]

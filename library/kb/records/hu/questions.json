@@ -1,0 +1,172 @@
+[
+ {
+  "about": [
+   "issuer:hu:mok"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hu:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Hungary?",
+  "notes": "Not checked.",
+  "place": "place:hu",
+  "sources": [
+   {
+    "source": "source:hu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:hu:mok"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hu:counselor-credential",
+  "name": "Is there a licence for counsellors or psychotherapists in Hungary?",
+  "notes": "Psychotherapy is a further specialisation for clinical psychologists and psychiatrists; not checked further.",
+  "place": "place:hu",
+  "sources": [
+   {
+    "source": "source:hu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:hu:mok"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hu:mft-credential",
+  "name": "Is there a licence for family therapists in Hungary?",
+  "notes": "None found.",
+  "place": "place:hu",
+  "sources": [
+   {
+    "source": "source:hu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:hu:mok"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hu:np-credential",
+  "name": "Does Hungary license advanced practice nurses?",
+  "notes": "Hungary trains advanced practice nurses at master's level; licensing was not checked.",
+  "place": "place:hu",
+  "sources": [
+   {
+    "source": "source:hu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:hu:mok"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hu:pa-credential",
+  "name": "Does Hungary have physician assistants?",
+  "notes": "No.",
+  "place": "place:hu",
+  "sources": [
+   {
+    "source": "source:hu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:hu:mok"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hu:peer-credential",
+  "name": "Is there a credential for peer workers in Hungary?",
+  "notes": "None found.",
+  "place": "place:hu",
+  "sources": [
+   {
+    "source": "source:hu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:hu:mok"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hu:pharmacist-credential",
+  "name": "What does pharmacist licensing cost in Hungary?",
+  "notes": "Not checked.",
+  "place": "place:hu",
+  "sources": [
+   {
+    "source": "source:hu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:hu:mok"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hu:physician-credential",
+  "name": "What do physicians pay the Hungarian Medical Chamber?",
+  "notes": "Membership dues were not found on the chamber's public pages.",
+  "place": "place:hu",
+  "sources": [
+   {
+    "source": "source:hu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:hu:mok"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hu:psychologist-credential",
+  "name": "What does registration as a clinical psychologist cost in Hungary?",
+  "notes": "Clinical psychologists hold a postgraduate health specialisation and belong to the Hungarian Medical Chamber; registration fees were not found.",
+  "place": "place:hu",
+  "sources": [
+   {
+    "source": "source:hu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:hu:mok"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:hu:social-work-credential",
+  "name": "Is there a licence for social workers in Hungary?",
+  "notes": "Not checked.",
+  "place": "place:hu",
+  "sources": [
+   {
+    "source": "source:hu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

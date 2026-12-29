@@ -1,0 +1,60 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "AS 11.71.150(b); AS 11.71.050",
+  "id": "rule:us-ak:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-ak",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ak:as-11-71-150"
+   },
+   {
+    "source": "source:us-ak:as-11-71-050"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma"
+  ],
+  "summary": "Illegal. Alaska uses its own schedule names: psilocybin, psilocyn and MDMA are in Schedule IIA, and possessing any amount of a Schedule IIA substance is fifth-degree misconduct, a class A misdemeanor. The 2024 to 2026 psychedelic task force made recommendations but changed no law. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Ch. 60, SLA 2024 (HB 228)",
+  "id": "rule:us-ak:hb228-task-force",
+  "kind": "statute",
+  "name": "HB 228 (2024): psychedelic medicine task force",
+  "place": "place:us-ak",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-ak:hb228"
+   },
+   {
+    "source": "source:us-ak:task-force-release"
+   },
+   {
+    "source": "source:us-ak:berkeley-ak"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma"
+  ],
+  "summary": "Became law without the governor's signature in September 2024. It created a task force to prepare for FDA-approved psychedelic medicines, and did not change any drug's legal status. The task force's final report, released February 4, 2026, made 25 recommendations; the first is that Alaska allow, not prohibit, psychedelic therapies once the FDA approves them. A citizen initiative, the Alaska Natural Medicine Act, missed the 2026 ballot and is aiming for 2028.",
+  "type": "rule"
+ }
+]

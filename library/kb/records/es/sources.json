@@ -1,0 +1,211 @@
+[
+ {
+  "id": "source:es:boe-becas-2026-27",
+  "kind": "regulation",
+  "name": "Extracto de la convocatoria de becas de carácter general 2026-2027 (beca de matrícula; 1.700 euros ligada a la renta; residencia)",
+  "place": "place:es",
+  "publisher": "Boletín Oficial del Estado (BOE)",
+  "retrieved": "2026-12-24",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.boe.es/boe/dias/2026/03/25/pdfs/BOE-B-2026-9261.pdf"
+ },
+ {
+  "id": "source:es:codem-eir",
+  "kind": "exam_bulletin",
+  "name": "College of Nursing of Madrid: EIR 2026 specialist training places (exam fee 23.33 euros)",
+  "place": "place:es",
+  "publisher": "Colegio Oficial de Enfermería de Madrid",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.codem.es/actualidad/eir-2026-sanidad-oferta-258-plazas-formacion-sanitaria-especializada-en-comunidad-madrid"
+ },
+ {
+  "id": "source:es:codem-ingreso",
+  "kind": "fee_schedule",
+  "name": "Official College of Nursing of Madrid: new members (18.19 euros a month; entry fee waived)",
+  "place": "place:es",
+  "publisher": "Colegio Oficial de Enfermería de Madrid",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.codem.es/ingeso"
+ },
+ {
+  "id": "source:es:cofm-cuotas",
+  "kind": "fee_schedule",
+  "name": "Official College of Pharmacists of Madrid: 2026 dues",
+  "place": "place:es",
+  "publisher": "Colegio Oficial de Farmacéuticos de Madrid",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cofm.es/resources/doc/portal/2026/01/09/cuotas-colegiales.pdf"
+ },
+ {
+  "id": "source:es:copm-cuotas",
+  "kind": "fee_schedule",
+  "name": "Official College of Psychology of Madrid: fees (July 2026 to June 2027)",
+  "place": "place:es",
+  "publisher": "Colegio Oficial de la Psicología de Madrid",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://web.copmadrid.org/colegiacion-y-tramites/alta/cuotas"
+ },
+ {
+  "id": "source:es:cts-madrid",
+  "kind": "fee_schedule",
+  "name": "Official College of Social Work of Madrid: join (40 euros plus 65 a semester)",
+  "place": "place:es",
+  "publisher": "Colegio Oficial de Trabajo Social de Madrid",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.comtrabajosocial.com/profesionales-y-futuras-profesionales/colegiate/"
+ },
+ {
+  "id": "source:es:ejustice-lawyer-training",
+  "kind": "agency_page",
+  "name": "Initial training of lawyers in the European Union: Spain",
+  "place": "place:es",
+  "publisher": "European e-Justice Portal",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://e-justice.europa.eu/topics/trainings-judicial-networks-and-agencies/training-justice-professionals/national-training-systems/initial-training-lawyers-european-union/es_en"
+ },
+ {
+  "id": "source:es:hongos-ley",
+  "kind": "agency_page",
+  "name": "Hallucinogenic mushrooms and the law in Spain (Royal Decree 2829/1977, List I; texts reviewed Oct 10, 2026)",
+  "place": "place:es",
+  "publisher": "hongosmagicos.es",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://hongosmagicos.es/ley"
+ },
+ {
+  "id": "source:es:iceers-research",
+  "kind": "agency_page",
+  "name": "ICEERS: research and innovation",
+  "place": "place:es",
+  "publisher": "ICEERS",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.iceers.org/en/how-we-help/research-and-innovation/"
+ },
+ {
+  "id": "source:es:icomem-cuotas",
+  "kind": "agency_page",
+  "name": "Official College of Physicians of Madrid: membership dues",
+  "place": "place:es",
+  "publisher": "Ilustre Colegio Oficial de Médicos de Madrid",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.icomem.es/seccion/acceso-profesion-medica-y-ejercicio/cuotas-colegiacion"
+ },
+ {
+  "id": "source:es:icomem-tipo-cuota",
+  "kind": "fee_schedule",
+  "name": "ICOMEM: quarterly membership dues by years since graduation (from Q2 2025)",
+  "place": "place:es",
+  "publisher": "Ilustre Colegio Oficial de Médicos de Madrid",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.icomem.es/seccion/Recuperacion-de-impagos/tipo-cuota"
+ },
+ {
+  "id": "source:es:irsjd-anima",
+  "kind": "agency_page",
+  "name": "Institut de Recerca Sant Joan de Déu: ANIMA psychedelic research program",
+  "place": "place:es",
+  "publisher": "Institut de Recerca Sant Joan de Déu",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.irsjd.org/en/research/74/advanced-new-interventions-for-the-mind-and-awareness-anima"
+ },
+ {
+  "id": "source:es:ley-24-2014",
+  "kind": "statute",
+  "name": "Ley 24/2014, creating the General Council of Colleges of Occupational Therapists",
+  "place": "place:es",
+  "publisher": "Boletín Oficial del Estado",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12030"
+ },
+ {
+  "id": "source:es:lo-4-2015",
+  "kind": "statute",
+  "name": "Organic Law 4/2015 on public safety, arts. 36.16 and 39 (consolidated)",
+  "place": "place:es",
+  "publisher": "Boletín Oficial del Estado",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442"
+ },
+ {
+  "id": "source:es:pnsd-delitos",
+  "kind": "agency_page",
+  "name": "National Plan on Drugs: drug offences and penalties in Spain",
+  "place": "place:es",
+  "publisher": "Ministerio de Sanidad",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://pnsd.sanidad.gob.es/ciudadanos/legislacion/delitos/home.htm"
+ },
+ {
+  "id": "source:es:psicologia-colegiarse",
+  "kind": "agency_page",
+  "name": "Registering as a psychologist in Spain: requirements (general health psychologist master's)",
+  "place": "place:es",
+  "publisher": "psicologiasanitaria.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://psicologiasanitaria.eu/colegiarse-psicologo-espana-requisitos-precio/"
+ },
+ {
+  "id": "source:es:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Spain: Abogado",
+  "place": "place:es",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/660891"
+ },
+ {
+  "id": "source:es:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Spain: Enfermero/a responsable de cuidados generales (nurse responsible for general care)",
+  "place": "place:es",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655578"
+ },
+ {
+  "id": "source:es:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Spain: Terapeuta ocupacional (occupational therapist)",
+  "place": "place:es",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656438"
+ }
+]

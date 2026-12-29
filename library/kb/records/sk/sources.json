@@ -1,0 +1,158 @@
+[
+ {
+  "id": "source:sk:baselex-tz-171",
+  "kind": "statute",
+  "name": "Criminal Code 300/2005, § 171 as in force from Aug 18, 2026 (amended by 168/2026)",
+  "notes": "Reproduces the consolidated statute; the official Slov-Lex page could not be read.",
+  "place": "place:sk",
+  "publisher": "BaseLex",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://baselex.sk/pravo/300-2005/par-171"
+ },
+ {
+  "id": "source:sk:ejustice-lawyer-training",
+  "kind": "agency_page",
+  "name": "Initial training of lawyers in the European Union: Slovakia",
+  "place": "place:sk",
+  "publisher": "European e-Justice Portal",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://e-justice.europa.eu/topics/trainings-judicial-networks-and-agencies/training-justice-professionals/national-training-systems/initial-training-lawyers-european-union/sk_en"
+ },
+ {
+  "id": "source:sk:euda-penalties",
+  "kind": "dataset",
+  "name": "EUDA: Penalties for drug law offences at a glance (possession for personal use; updated Sept 4, 2024)",
+  "notes": "Data submitted by national legal correspondents; amounts may predate later amendments.",
+  "place": "place:sk",
+  "publisher": "European Union Drugs Agency",
+  "retrieved": "2026-12-07",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://www.euda.europa.eu/publications/topic-overviews/content/drug-law-penalties-at-a-glance_en"
+ },
+ {
+  "id": "source:sk:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:sk",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:sk:meicogsci-2025",
+  "kind": "dataset",
+  "name": "MEi:CogSci proceedings: Slovak attitudes toward medicalization of natural psychedelics (Comenius University, 2025)",
+  "place": "place:sk",
+  "publisher": "University of Vienna",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://journals.phl.univie.ac.at/meicogsci/article/view/935"
+ },
+ {
+  "id": "source:sk:prouctovnik",
+  "kind": "agency_page",
+  "name": "ProÚčtovník: private psychological practice 2026 (health-sector licence 66 euros)",
+  "place": "place:sk",
+  "publisher": "ProÚčtovník",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://prouctovnik.sk/sukromna-psychologicka-prax-2026/"
+ },
+ {
+  "id": "source:sk:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Slovakia: Advokát",
+  "place": "place:sk",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/657035"
+ },
+ {
+  "id": "source:sk:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Slovakia: Sestra (nurse responsible for general care)",
+  "place": "place:sk",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655581"
+ },
+ {
+  "id": "source:sk:skp-faq",
+  "kind": "agency_page",
+  "name": "Slovak Chamber of Psychologists: registration FAQ (non-health licences not yet available)",
+  "place": "place:sk",
+  "publisher": "Slovenská komora psychológov",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.komorapsychologov.sk/caste-otazky-registracia/"
+ },
+ {
+  "id": "source:sk:skp-register",
+  "kind": "fee_schedule",
+  "name": "Slovak Chamber of Psychologists: how to register (13 euros; 15 euros a year; membership 195 euros)",
+  "place": "place:sk",
+  "publisher": "Slovenská komora psychológov",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.komorapsychologov.sk/ako-sa-registrovat/"
+ },
+ {
+  "id": "source:sk:sksapa-registration",
+  "kind": "agency_page",
+  "name": "SKSaPA: registration of nurses (13 euro fee)",
+  "place": "place:sk",
+  "publisher": "Slovak Chamber of Nurses and Midwives (SKSaPA)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.sksapa.sk/odborna-verejnost/registracia"
+ },
+ {
+  "id": "source:sk:slk-fees",
+  "kind": "fee_schedule",
+  "name": "Slovak Medical Chamber: dues and fees (registration 13 euros; dues 165 euros; licence 66 euros)",
+  "place": "place:sk",
+  "publisher": "Slovenská lekárska komora",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.lekom.sk/pre-lekarov/prispevky-a-poplatky"
+ },
+ {
+  "id": "source:sk:uniba-takac-theses",
+  "kind": "agency_page",
+  "name": "Comenius University Bratislava, Martin Takáč: supervised PhD and Erasmus projects (computational modelling of psychedelics)",
+  "place": "place:sk",
+  "publisher": "Comenius University Bratislava",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dai.fmph.uniba.sk/~takac/theses.html"
+ },
+ {
+  "id": "source:sk:vyhlaska-102-2006",
+  "kind": "regulation",
+  "name": "Vyhláška č. 102/2006 Z. z. o priznávaní sociálneho štipendia študentom vysokých škôl",
+  "place": "place:sk",
+  "publisher": "Ministerstvo školstva Slovenskej republiky (Slov-Lex)",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://static.slov-lex.sk/pdf/SK/ZZ/2006/102/ZZ_2006_102_20130901.pdf"
+ }
+]

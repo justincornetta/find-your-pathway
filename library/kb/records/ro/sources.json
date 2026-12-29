@@ -1,0 +1,91 @@
+[
+ {
+  "id": "source:ro:cmb-fees",
+  "kind": "fee_schedule",
+  "name": "Bucharest College of Physicians: fees and dues (enrolment 50 lei; 100 lei a month)",
+  "place": "place:ro",
+  "publisher": "Colegiul Medicilor din Municipiul București",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cmb.ro/taxe-si-cotizatii/"
+ },
+ {
+  "id": "source:ro:euda-penalties",
+  "kind": "dataset",
+  "name": "EUDA: Penalties for drug law offences at a glance (possession for personal use; updated Sept 4, 2024)",
+  "notes": "Data submitted by national legal correspondents; amounts may predate later amendments.",
+  "place": "place:ro",
+  "publisher": "European Union Drugs Agency",
+  "retrieved": "2026-12-07",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://www.euda.europa.eu/publications/topic-overviews/content/drug-law-penalties-at-a-glance_en"
+ },
+ {
+  "id": "source:ro:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:ro",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:ro:mypraxio-cotizatie",
+  "kind": "agency_page",
+  "name": "Colegiul Psihologilor din România: fees and requirements",
+  "place": "place:ro",
+  "publisher": "Colegiul Psihologilor din România (taxe profesionale)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://copsi.ro/index.php/taxe-profesionale"
+ },
+ {
+  "id": "source:ro:oamgmamr-authorisation",
+  "kind": "agency_page",
+  "name": "OAMGMAMR: authorisation to practise (membership certificate, approved yearly)",
+  "place": "place:ro",
+  "publisher": "Order of General Nurses, Midwives and Nurses of Romania (OAMGMAMR)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.oamr.ro/autorizarea-exercitarii-profesiei/"
+ },
+ {
+  "id": "source:ro:ordin-5732-2026",
+  "kind": "regulation",
+  "name": "Ordin nr. 5732/2026 privind cuantumurile burselor pentru studenți în anul universitar 2026-2027",
+  "place": "place:ro",
+  "publisher": "Ministerul Educației și Cercetării",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://edu.ro/sites/default/files/fisiere/Ordin_5732-2026.pdf"
+ },
+ {
+  "id": "source:ro:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Romania: Avocat",
+  "place": "place:ro",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/658374"
+ },
+ {
+  "id": "source:ro:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Romania: Asistent medical generalist (nurse responsible for general care)",
+  "place": "place:ro",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/654682"
+ }
+]

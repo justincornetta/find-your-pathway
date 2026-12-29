@@ -1,0 +1,206 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-me:aprn-24",
+  "kind": "position",
+  "name": "24 months of practice under a physician or supervising nurse practitioner",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-np-supervision"
+   }
+  ],
+  "summary": "Or employment by a clinic or hospital with a physician medical director; the board is sent a verification form at the end.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-me:cipss-101",
+  "kind": "training_program",
+  "name": "Take Peer Support 101",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-obh-ips"
+   }
+  ],
+  "summary": "A 3-hour introductory class required before applying.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-me:cipss-core",
+  "kind": "training_program",
+  "name": "Complete the eight-day CIPSS training",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-obh-ips"
+   }
+  ],
+  "summary": "Applications are due January 15, May 1, August 1 or November 1. The office also runs monthly co-reflection, a form of peer supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-me:icrc-aadc",
+  "kind": "exam",
+  "name": "Pass the IC&RC Advanced Alcohol and Drug Counselor (AADC) exam",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-adc-forms"
+   }
+  ],
+  "summary": "The CADC takes the ADC exam instead.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-me:ladc-route",
+  "kind": "supervised_hours",
+  "name": "Degree and coursework with supervised hours, or 2,000 hours as a CADC",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-6214-d"
+   }
+  ],
+  "summary": "Master's in a clinically based behavioral science plus 2,000 supervised hours (1,500 with 12 credits in addiction counseling); a bachelor's or associate degree needs 4,000 hours (2,000 with 18 credits); or 2,000 supervised hours as a CADC.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-me:lcpc-dv",
+  "kind": "coursework",
+  "name": "12 hours of training on family or intimate partner violence",
+  "place": "place:us-me",
+  "quantity": {
+   "unit": "hours",
+   "value": 12
+  },
+  "sources": [
+   {
+    "source": "source:us-me:me-13858"
+   }
+  ],
+  "summary": "Can be shown at the first renewal if not done at application.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-me:lcpc-exam",
+  "kind": "exam",
+  "name": "Pass the board's exam",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-counsel-forms"
+   }
+  ],
+  "summary": "Exams are run by CCE, not the board.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-me:lcpc-hours",
+  "kind": "supervised_hours",
+  "name": "Two years and 3,000 hours of supervised clinical experience",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-13858"
+   },
+   {
+    "source": "source:us-me:me-counsel-faq"
+   }
+  ],
+  "summary": "With at least 100 hours of supervision, 50 of them individual.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-me:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,200 hours of social work over at least two years, with 96 hours of supervision",
+  "place": "place:us-me",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3200
+  },
+  "sources": [
+   {
+    "source": "source:us-me:me-416-13-5"
+   },
+   {
+    "source": "source:us-me:me-7053"
+   }
+  ],
+  "summary": "For clinical-concentration graduates, the consultation runs concurrently with the 3,200 hours of employment.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-me:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "Two years with 1,000 hours of direct clinical contact with couples and families",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-13858"
+   }
+  ],
+  "summary": "With 200 hours of supervision, at least 100 of them individual.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-me:pgy",
+  "kind": "position",
+  "name": "Postgraduate training",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-pfr-fee-report"
+   }
+  ],
+  "summary": "Accredited residency training before full licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-me:psy-experience",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of predoctoral and 1,500 hours of postdoctoral supervised experience",
+  "place": "place:us-me",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
+  "sources": [
+   {
+    "source": "source:us-me:me-psy-app"
+   }
+  ],
+  "summary": "Documented on board forms.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-me:psy-jurisprudence",
+  "kind": "exam",
+  "name": "Pass the Maine jurisprudence exam",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-415-3-2"
+   }
+  ],
+  "summary": "Passing score 80%.",
+  "type": "requirement"
+ }
+]

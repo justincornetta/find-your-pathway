@@ -1,0 +1,148 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:ca:cdpc",
+  "kind": "advocacy",
+  "name": "Canadian Drug Policy Coalition",
+  "offers": [
+   "projecttype:world:policy-research-brief"
+  ],
+  "place": "place:ca",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:policy-advocate",
+   "role:world:policy-analyst",
+   "role:world:drug-policy-researcher"
+  ],
+  "role": "A coalition of more than 100 organizations and 7,000 people advocating for drug policy grounded in human rights and public health.",
+  "sources": [
+   {
+    "source": "source:ca:cdpc-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.drugpolicy.ca/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:ca:cssdp",
+  "kind": "advocacy",
+  "name": "Canadian Students for Sensible Drug Policy (CSSDP)",
+  "offers": [
+   "projecttype:world:organizing-campaign",
+   "projecttype:world:policy-research-brief"
+  ],
+  "place": "place:ca",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:student-organizer",
+   "role:world:community-organizer",
+   "role:world:policy-advocate"
+  ],
+  "role": "A grassroots youth and student network with chapters across Canada working on drug policy as a health issue.",
+  "sources": [
+   {
+    "source": "source:ca:cssdp-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://cssdp.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:ca:psycan",
+  "kind": "network",
+  "name": "PsyCan (Psychedelic Medicine and Therapy trade association)",
+  "offers": [
+   "projecttype:world:legal-setting-placement",
+   "projecttype:world:regulatory-quality-project"
+  ],
+  "place": "place:ca",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:regulatory-affairs-specialist",
+   "role:world:compliance-officer",
+   "role:world:business-development",
+   "role:world:founder-executive"
+  ],
+  "role": "The not-for-profit trade association for legally operating Canadian psychedelic medicine and therapy companies.",
+  "sources": [
+   {
+    "source": "source:ca:psycan-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.psychedelicscanada.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:ca:therapsil",
+  "kind": "training_program",
+  "name": "TheraPsil",
+  "notes": "Canada allows psilocybin therapy case by case through Special Access and section 56 exemptions.",
+  "offers": [
+   "projecttype:world:legal-setting-placement",
+   "projecttype:world:organizing-campaign",
+   "projecttype:world:own-practice-supervision"
+  ],
+  "place": "place:ca",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:patient-advocate",
+   "role:world:policy-advocate",
+   "role:world:facilitator-trainer"
+  ],
+  "role": "A Canadian nonprofit that trains clinicians in psilocybin and MDMA-assisted therapy, helps patients apply for legal access and works with volunteers and committees worldwide.",
+  "serves": [
+   "place:world"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:therapsil-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://therapsil.ca/"
+ },
+ {
+  "id": "source:ca:cdpc-home",
+  "kind": "agency_page",
+  "name": "Canadian Drug Policy Coalition: home page",
+  "place": "place:ca",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.drugpolicy.ca/"
+ },
+ {
+  "id": "source:ca:cssdp-home",
+  "kind": "agency_page",
+  "name": "CSSDP: home page",
+  "place": "place:ca",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cssdp.org/"
+ },
+ {
+  "id": "source:ca:psycan-home",
+  "kind": "agency_page",
+  "name": "PsyCan: home page",
+  "place": "place:ca",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.psychedelicscanada.org/"
+ },
+ {
+  "id": "source:ca:therapsil-home",
+  "kind": "agency_page",
+  "name": "TheraPsil: home page",
+  "place": "place:ca",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://therapsil.ca/"
+ }
+]

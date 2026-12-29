@@ -1,0 +1,209 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:it:assistente-sociale",
+  "fees": [
+   "fee:it:as-annual"
+  ],
+  "id": "route:it:assistente-sociale",
+  "kind": "original",
+  "name": "Social worker (assistente sociale, registered with the regional order)",
+  "place": "place:it",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:it:croas-lazio"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:it:social-work-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:it:farmacista",
+  "fees": [
+   "fee:it:pharm-first",
+   "fee:it:pharm-cg",
+   "fee:it:pharm-annual"
+  ],
+  "id": "route:it:farmacista",
+  "kind": "original",
+  "name": "Pharmacist registered with the order",
+  "place": "place:it",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:it:farm-roma"
+   },
+   {
+    "source": "source:it:farm-roma-iscrizione"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:it:lawyer",
+  "id": "route:it:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Italy)",
+  "place": "place:it",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:it:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:it:occupational-therapist",
+  "id": "route:it:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Italy)",
+  "place": "place:it",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:it:regprof-ot"
+   },
+   {
+    "source": "source:it:wfot-working-in"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:it:psichiatra",
+  "fees": [
+   "fee:it:md-annual"
+  ],
+  "id": "route:it:psichiatra",
+  "kind": "original",
+  "name": "Physician registered with the order, specialist in psychiatry",
+  "place": "place:it",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:it:omceo-roma"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:it:psicologo",
+  "fees": [
+   "fee:it:psi-cg",
+   "fee:it:psi-bollo",
+   "fee:it:psi-annual"
+  ],
+  "id": "route:it:psicologo",
+  "kind": "original",
+  "name": "Psychologist (registered in section A of the Albo)",
+  "place": "place:it",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:it:psi-lazio-iscrizione"
+   },
+   {
+    "source": "source:it:psi-lazio-quota"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:it:lm51"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:it:psicoterapeuta",
+  "fees": [
+   "fee:it:annotation-stamp"
+  ],
+  "id": "route:it:psicoterapeuta",
+  "kind": "original",
+  "name": "Psychotherapist (annotation on the psychologists' or physicians' register)",
+  "place": "place:it",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:it:fuoriseduta-albo"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:it:psychotherapy-school"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:it:registered-nurse",
+  "id": "route:it:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Italy)",
+  "place": "place:it",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:it:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
+   }
+  ],
+  "type": "route"
+ }
+]

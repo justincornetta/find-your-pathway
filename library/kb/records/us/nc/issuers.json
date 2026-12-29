@@ -1,0 +1,145 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nc:addictions-board",
+  "kind": "board",
+  "name": "North Carolina Addictions Specialist Professional Practice Board",
+  "notes": "IC&RC member board for North Carolina's addiction counselor and clinical addictions specialist credentials.",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcas-statute"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ncsappb.org"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-nc:bar-admissions",
+  "kind": "board",
+  "name": "North Carolina bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nc:lcmhc-board",
+  "kind": "board",
+  "name": "North Carolina Board of Licensed Clinical Mental Health Counselors",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcmhc-applying"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ncblcmhc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nc:medical-board",
+  "kind": "board",
+  "name": "North Carolina Medical Board",
+  "notes": "Licenses physicians and physician assistants.",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-ncmb-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ncmedboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nc:mft-board",
+  "kind": "board",
+  "name": "North Carolina Marriage and Family Therapy Licensure Board",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-mft-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.nclmft.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nc:nursing-board",
+  "kind": "board",
+  "name": "North Carolina Board of Nursing",
+  "notes": "Approves nurse practitioners to practice jointly with the North Carolina Medical Board.",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-np-rules"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ncbon.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nc:pharmacy-board",
+  "kind": "board",
+  "name": "North Carolina Board of Pharmacy",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-pharm-exam"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ncbop.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nc:pss-program",
+  "kind": "certifying_body",
+  "name": "University of North Carolina Peer Support Specialist Program",
+  "notes": "Administers North Carolina's peer support specialist certification for the state's Division of Mental Health, Developmental Disabilities, and Substance Use Services.",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-cpss"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://pss.unc.edu"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nc:psychology-board",
+  "kind": "board",
+  "name": "North Carolina Psychology Board",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-psy-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ncpsychologyboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nc:sw-board",
+  "kind": "board",
+  "name": "North Carolina Social Work Certification and Licensure Board",
+  "place": "place:us-nc",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-sw-cert"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ncswboard.gov"
+ }
+]

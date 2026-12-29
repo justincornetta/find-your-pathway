@@ -1,0 +1,485 @@
+[
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ms:aprn",
+  "id": "fee:us-ms:aprn-cert",
+  "name": "APRN state certification (initial)",
+  "notes": "Controlled substance prescriptive authority is another $100; each physician added to the protocol is $25.",
+  "per": "once",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-nursing-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ms:aprn",
+  "id": "fee:us-ms:aprn-renewal",
+  "name": "State certification renewal",
+  "notes": "$50 for each additional certification.",
+  "per": "period",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-nursing-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 825.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-ms:bar-admission",
+  "id": "fee:us-ms:bar-exam-high",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $525 / $825.",
+  "per": "attempt",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 525.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-ms:bar-admission",
+  "id": "fee:us-ms:bar-exam-low",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $525 / $825.",
+  "per": "attempt",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 90,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ms:cat",
+  "id": "fee:us-ms:cat-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-dmh-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ms:cat",
+  "id": "fee:us-ms:cat-exam",
+  "name": "DMH Substance Use Therapist exam (formerly Addictions Therapist)",
+  "notes": "Retakes are $25.",
+  "per": "attempt",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-dmh-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ms:cat",
+  "id": "fee:us-ms:cat-renewal",
+  "name": "Renewal (two years)",
+  "notes": "The July 2026 rules rename the program the DMH Substance Use Therapist program; the renewal fee is set at renewal.",
+  "per": "period",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-dmh-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 30,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ms:cpssp",
+  "id": "fee:us-ms:cpssp-application",
+  "name": "Application (one time)",
+  "notes": "The state CPSS training also costs $50; renewal is $40.",
+  "per": "once",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-cpss-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 27,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ms:lcsw",
+  "id": "fee:us-ms:lcsw-application",
+  "name": "Application",
+  "notes": "Upgrading an LMSW to LCSW is $32.",
+  "per": "once",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-1902-4-3"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 110,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ms:lcsw",
+  "id": "fee:us-ms:lcsw-license",
+  "name": "Initial LMSW or LCSW license",
+  "per": "once",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-1902-4-3"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 110,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ms:lcsw",
+  "id": "fee:us-ms:lcsw-renewal",
+  "name": "LCSW renewal",
+  "per": "period",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-1902-4-3"
+   },
+   {
+    "source": "source:us-ms:ms-sw-renewal-form"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ms:lmft",
+  "id": "fee:us-ms:lmft-application",
+  "name": "LMFT application",
+  "notes": "The AMFTRB exam application is $25.",
+  "per": "once",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-mft-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ms:lmft",
+  "id": "fee:us-ms:lmft-license",
+  "name": "Initial LMFT license (may be prorated)",
+  "per": "once",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-mft-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ms:lmft",
+  "id": "fee:us-ms:lmft-renewal",
+  "name": "Renewal (two years)",
+  "per": "period",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-mft-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ms:lpc",
+  "id": "fee:us-ms:lpc-application",
+  "name": "Application for full licensure",
+  "notes": "The provisional (P-LPC) application is $50 and renews yearly for $50.",
+  "per": "once",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-2201-2-1"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 220,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ms:lpc",
+  "id": "fee:us-ms:lpc-license",
+  "name": "Initial LPC license",
+  "per": "once",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-2201-2-1"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 220,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ms:lpc",
+  "id": "fee:us-ms:lpc-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-2201-2-1"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 550,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ms:physician",
+  "id": "fee:us-ms:md-license",
+  "name": "Initial license",
+  "per": "once",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-msbml-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ms:physician",
+  "id": "fee:us-ms:md-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-msbml-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 550,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ms:pa",
+  "id": "fee:us-ms:pa-license",
+  "name": "Initial license",
+  "per": "once",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-msbml-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ms:pa",
+  "id": "fee:us-ms:pa-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-msbml-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ms:pharmacist",
+  "id": "fee:us-ms:pharm-license",
+  "name": "Initial license",
+  "notes": "Plus $40 background check, and $50 controlled substance registration if needed.",
+  "per": "once",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-pharm-harbor"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 105,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ms:pharmacist",
+  "id": "fee:us-ms:pharm-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-pharm-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ms:psychologist",
+  "id": "fee:us-ms:psy-application",
+  "name": "Application",
+  "notes": "Plus a $50 background check.",
+  "per": "once",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-psy-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ms:psychologist",
+  "id": "fee:us-ms:psy-oral",
+  "name": "Oral exam",
+  "per": "attempt",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-psy-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 275,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ms:psychologist",
+  "id": "fee:us-ms:psy-renewal",
+  "name": "Yearly renewal",
+  "per": "year",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-psy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

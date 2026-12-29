@@ -1,0 +1,44 @@
+[
+ {
+  "about": [
+   "credential:us-az:prss"
+  ],
+  "askOf": "issuer:us-az:ahcccs",
+  "checked": "2026-12-04",
+  "id": "question:us-az:prss-fees",
+  "name": "What does the Peer and Recovery Support Specialist (PRSS) credential cost to apply for and renew?",
+  "notes": "No state fee: AHCCCS sets the standards, but the credential is issued by approved training programs that set their own prices (the OIFA program list gives no costs), and the credential does not expire or renew.",
+  "place": "place:us-az",
+  "sources": [
+   {
+    "source": "source:us-az:ahcccs-prss"
+   },
+   {
+    "source": "source:us-az:ahcccs-963"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "rule:us-az:psilocybin-research-grants"
+  ],
+  "askOf": "issuer:us-az:dhs",
+  "checked": "2026-12-04",
+  "id": "question:us-az:psilocybin-grants-after-2026",
+  "name": "Was the psilocybin research grant program extended past July 1, 2026, and which trials were funded?",
+  "place": "place:us-az",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-az:sb1555-fact"
+   }
+  ],
+  "status": "open",
+  "substances": [
+   "psilocybin"
+  ],
+  "type": "question"
+ }
+]

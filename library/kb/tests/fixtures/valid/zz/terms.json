@@ -1,0 +1,21 @@
+[
+ {
+  "checked": "2026-12-01",
+  "definition": "The fixture's counselor license.",
+  "id": "term:zz:lc",
+  "name": "LC",
+  "place": "place:zz",
+  "refs": [
+   "credential:zz-test:lc"
+  ],
+  "sources": [
+   {
+    "locator": "section 2",
+    "source": "source:zz:act"
+   }
+  ],
+  "stands": "Licensed Counselor",
+  "type": "term",
+  "url": "https://example.org/board"
+ }
+]

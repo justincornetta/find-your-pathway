@@ -1,0 +1,406 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:addc",
+  "kind": "application",
+  "name": "Register as an Addiction Counselor Candidate (ADDC)",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:bha-cac-handbook"
+   }
+  ],
+  "summary": "Performs LAC duties under supervision while completing the licensure requirements.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:aprn-registry",
+  "kind": "application",
+  "name": "Join the Colorado Advanced Practice Registry",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-nursing"
+   }
+  ],
+  "summary": "Requires an RN license, a graduate or post-graduate nursing degree and national certification in the role.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:behavioral-bachelors",
+  "kind": "degree",
+  "name": "Bachelor's degree in a behavioral health field",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:crs-12-245-804"
+   }
+  ],
+  "summary": "A bachelor's in a behavioral health concentration or human services equivalent.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:cac-training",
+  "kind": "coursework",
+  "name": "BHA addiction counselor training classes",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:bha-cac-handbook"
+   }
+  ],
+  "summary": "The required training classes for each level, approved through the Behavioral Health Administration's Certified Addiction Counselor Clinical Training Program.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:cas-hours",
+  "kind": "supervised_hours",
+  "name": "Supervised work experience through the CAS level",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:bha-cac-handbook"
+   }
+  ],
+  "summary": "The CAT-level 1,000 hours plus the additional supervised hours the BHA handbook sets for CAS.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:cat-hours",
+  "kind": "supervised_hours",
+  "name": "1,000 hours of supervised work experience",
+  "place": "place:us-co",
+  "quantity": {
+   "unit": "hours",
+   "value": 1000
+  },
+  "sources": [
+   {
+    "source": "source:us-co:bha-cac-handbook"
+   }
+  ],
+  "summary": "1,000 hours of supervised addiction counseling work at the CAT level.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:collaborative-agreement",
+  "kind": "affiliation",
+  "name": "Collaborative agreement with a physician",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-pa"
+   }
+  ],
+  "summary": "A collaborative agreement with a physician, podiatrist or physician group; in some circumstances it must take the form of a supervising agreement.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:cpfs-training",
+  "kind": "training_program",
+  "name": "Peer training, supervision and continuing education reviewed by the CPFS Committee",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:copa-cpfs"
+   }
+  ],
+  "summary": "The CPFS Committee reviews an applicant's training, supervision and continuing education before approving certification.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:hs-diploma",
+  "kind": "degree",
+  "name": "High school diploma or equivalent",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:bha-cac-handbook"
+   }
+  ],
+  "summary": "High school diploma or GED.",
+  "tuitionLevel": [
+   "secondary"
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:intern-hours",
+  "kind": "supervised_hours",
+  "name": "1,500 pharmacy intern hours",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-pharmacy"
+   }
+  ],
+  "summary": "1,500 intern hours within five years of graduating from a board-approved pharmacy school (or of foreign-graduate certification).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:jurisprudence",
+  "kind": "exam",
+  "name": "Pass the Colorado Mental Health Jurisprudence Examination",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:mycoloradojourney-lpc"
+   },
+   {
+    "source": "source:us-co:msud-sw-flowchart"
+   }
+  ],
+  "summary": "Open-book online exam on Colorado mental health law, required for candidate registration and licensure in every mental health profession.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:lac-hours",
+  "kind": "supervised_hours",
+  "name": "Supervised addiction counseling experience for licensure",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:bha-cac-handbook"
+   }
+  ],
+  "summary": "The supervised hours the BHA handbook sets for the LAC, completed after the clinical master's.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,360 hours of supervised clinical social work",
+  "place": "place:us-co",
+  "quantity": {
+   "unit": "hours",
+   "value": 3360
+  },
+  "sources": [
+   {
+    "source": "source:us-co:ccr-726-1-14"
+   }
+  ],
+  "summary": "At least 3,360 hours spread over at least 24 months, with 96 hours of clinical supervision (48 face-to-face individual).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "Two years (2,000 hours) of supervised post-master's practice",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:aamft-co"
+   },
+   {
+    "source": "source:us-co:hb26-1228"
+   }
+  ],
+  "summary": "2,000 hours over two years after a master's, or 1,500 hours over one year after a doctorate, in individual, couples and family therapy. HB26-1228 proposed changing this.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "2,000 hours of supervised post-degree experience",
+  "place": "place:us-co",
+  "quantity": {
+   "unit": "hours",
+   "value": 2000
+  },
+  "sources": [
+   {
+    "source": "source:us-co:mycoloradojourney-lpc"
+   }
+  ],
+  "summary": "At least 2,000 hours over at least 24 months, including 100 hours of supervision, 70 of them face-to-face individual supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:lpcc",
+  "kind": "application",
+  "name": "Register as a Licensed Professional Counselor Candidate (LPCC)",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:mycoloradojourney-lpc"
+   },
+   {
+    "source": "source:us-co:dpo-lpc"
+   }
+  ],
+  "summary": "Post-degree hours count toward licensure only after you are registered as a candidate (or hold a provisional license).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:lsw-or-swc",
+  "kind": "holds_credential",
+  "name": "Hold a Licensed Social Worker (LSW) license or register as a Clinical Social Worker Candidate (SWC)",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:msud-sw-flowchart"
+   }
+  ],
+  "summary": "Supervised hours count only while you hold the LSW or are registered as an SWC.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:mac-exam",
+  "kind": "exam",
+  "name": "Pass the Master Addiction Counselor (MAC) exam",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:bha-cac-handbook"
+   }
+  ],
+  "summary": "The NAADAC/NBCC Master Addiction Counselor exam, taken after the master's degree is conferred.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:malpractice",
+  "kind": "other",
+  "name": "Malpractice coverage",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-physician"
+   }
+  ],
+  "summary": "At least $1,000,000 per incident and $3,000,000 annual aggregate, or an approved alternative.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:mftc",
+  "kind": "application",
+  "name": "Register as a Marriage and Family Therapist Candidate (MFTC)",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:aamft-co"
+   }
+  ],
+  "summary": "Supervised hours count only while registered as a candidate.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:postgrad-year",
+  "kind": "position",
+  "name": "At least one year of approved postgraduate training",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:crs-12-240-110"
+   },
+   {
+    "source": "source:us-co:dpo-physician"
+   }
+  ],
+  "summary": "An approved internship or at least one year of board-approved postgraduate training (internship, residency or fellowship).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:psy-hours",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of supervised postdoctoral experience",
+  "place": "place:us-co",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
+  "sources": [
+   {
+    "source": "source:us-co:odu-psy-disclosure"
+   },
+   {
+    "source": "source:us-co:crs-12-245-304"
+   }
+  ],
+  "summary": "At least 1,500 hours over at least 12 months, including 75 hours of supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:psyc",
+  "kind": "application",
+  "name": "Register as a Psychologist Candidate (PSYC)",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:crs-12-245-304"
+   }
+  ],
+  "summary": "Candidate registration expires after four years if the remaining requirements are not met.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:rx-mentorship",
+  "kind": "supervised_hours",
+  "name": "750-hour prescribing mentorship",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:crs-12-255-112"
+   },
+   {
+    "source": "source:us-co:dpo-nursing"
+   }
+  ],
+  "summary": "750 hours of documented experience in a prescribing mentorship with a physician or an APRN with full prescriptive authority, within three years of provisional authority.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-co:rxn-p",
+  "kind": "application",
+  "name": "Obtain provisional prescriptive authority (RXN-P)",
+  "place": "place:us-co",
+  "sources": [
+   {
+    "source": "source:us-co:crs-12-255-112"
+   }
+  ],
+  "summary": "Granted after the graduate program, the certification exam and registry admission.",
+  "type": "requirement"
+ }
+]

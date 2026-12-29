@@ -1,0 +1,369 @@
+[
+ {
+  "amount": 460,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:lct",
+  "id": "fee:ca-nb:lct-annual",
+  "name": "Annual membership dues",
+  "notes": "Pro-rated in the first year; due April 30.",
+  "per": "year",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cctnb-apply"
+   },
+   {
+    "source": "source:ca-nb:nb-cctnb-rules"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:lct",
+  "id": "fee:ca-nb:lct-application",
+  "name": "Registration application",
+  "notes": "Non-refundable; $100 for inter-provincial applicants.",
+  "per": "once",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cctnb-apply"
+   },
+   {
+    "source": "source:ca-nb:nb-cctnb-rules"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 450,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:physician",
+  "id": "fee:ca-nb:md-application",
+  "name": "Application and review of credentials",
+  "per": "once",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cpsnb-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 2300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:physician",
+  "id": "fee:ca-nb:md-licence",
+  "name": "Annual licence",
+  "per": "year",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cpsnb-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:physician",
+  "id": "fee:ca-nb:md-registration",
+  "name": "Registration on the medical or specialist register",
+  "per": "once",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cpsnb-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:np",
+  "id": "fee:ca-nb:np-application",
+  "name": "Application processing fee (NP)",
+  "notes": "Plus taxes.",
+  "per": "once",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cnnb-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 375,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:np",
+  "id": "fee:ca-nb:np-registration",
+  "name": "Annual NP registration (December 1 to November 30)",
+  "notes": "Plus taxes; $225 from June 1.",
+  "per": "year",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cnnb-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:pa",
+  "id": "fee:ca-nb:pa-licence",
+  "name": "Annual physician assistant licence",
+  "per": "year",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cpsnb-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:pa",
+  "id": "fee:ca-nb:pa-registration",
+  "name": "Registration on the physician assistants register",
+  "per": "once",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cpsnb-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 1141,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:pharmacist",
+  "id": "fee:ca-nb:pharm-annual",
+  "name": "Annual active pharmacist licence (2026)",
+  "notes": "Plus HST; 60% after July 1.",
+  "per": "year",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-nbcp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 255,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:pharmacist",
+  "id": "fee:ca-nb:pharm-exam",
+  "name": "Exam, scheduled sitting",
+  "notes": "Plus HST.",
+  "per": "attempt",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-nbcp-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 635,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:pharmacist",
+  "id": "fee:ca-nb:pharm-registration",
+  "name": "One-time registration fee",
+  "notes": "Plus HST.",
+  "per": "once",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-nbcp-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 1200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:psychologist",
+  "id": "fee:ca-nb:psy-annual",
+  "name": "Annual renewal, licensed member",
+  "notes": "20% surcharge if paid after December 31.",
+  "per": "year",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cpnb-bylaws"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:psychologist",
+  "id": "fee:ca-nb:psy-application",
+  "name": "Application fee (interim and CFTA)",
+  "per": "once",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cpnb-fees"
+   },
+   {
+    "source": "source:ca-nb:nb-cpnb-bylaws"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 315,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:psychologist",
+  "id": "fee:ca-nb:psy-interim",
+  "name": "Interim membership on admission",
+  "per": "once",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cpnb-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 800,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:psychologist",
+  "id": "fee:ca-nb:psy-interim-annual",
+  "name": "Annual renewal, interim member",
+  "per": "year",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cpnb-bylaws"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 360,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:psychologist",
+  "id": "fee:ca-nb:psy-oral",
+  "name": "Oral exam or interview",
+  "per": "attempt",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cpnb-fees"
+   },
+   {
+    "source": "source:ca-nb:nb-cpnb-bylaws"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 450,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:rsw",
+  "id": "fee:ca-nb:sw-annual",
+  "name": "Practising member dues (2026-2027)",
+  "notes": "$225 if registration starts after September 30.",
+  "per": "year",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-nbasw-apply"
+   },
+   {
+    "source": "source:ca-nb:nb-nbasw-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 110,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-nb:rsw",
+  "id": "fee:ca-nb:sw-application",
+  "name": "Application fee",
+  "notes": "Non-refundable.",
+  "per": "once",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-nbasw-apply"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

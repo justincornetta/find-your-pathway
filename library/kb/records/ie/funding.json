@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-24",
+  "covers": "For postgraduates in 2026/27: up to €4,500 toward fees, or up to €6,270 at the special rate, plus a maintenance grant of up to €7,936 a year if household income is low enough. Undergraduates can get fee and maintenance grants too.",
+  "eligibility": "Students on approved courses in Ireland or the UK who meet the nationality, residence and household income rules. Apply online each year.",
+  "id": "funding:ie:susi-grant",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Student Universal Support Ireland (SUSI) student grant",
+  "place": "place:ie",
+  "provider": "Student Universal Support Ireland (SUSI)",
+  "sources": [
+   {
+    "source": "source:ie:susi-postgraduate-rates"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.susi.ie/eligibility-criteria/income/postgraduate-income-thresholds-and-grant-award-rates/"
+ }
+]

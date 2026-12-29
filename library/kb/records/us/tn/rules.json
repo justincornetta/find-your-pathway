@@ -1,0 +1,55 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Tenn. Code Ann. § 39-17-406(d) (schedule I); § 39-17-418",
+  "id": "rule:us-tn:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-tn",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-tn:tn-psilocybin-summary"
+   },
+   {
+    "source": "source:us-tn:tn-sb2149"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I, and simple possession is a Class A misdemeanor; sale, manufacture and possession with intent are felonies. Tennessee's 2026 HOPE Treatment Act funds ibogaine clinical trials but legalizes nothing. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Tenn. Senate Bill 2149 (114th General Assembly), enacted May 27, 2026",
+  "id": "rule:us-tn:hope-treatment-act",
+  "kind": "statute",
+  "name": "HOPE Treatment Act and Tennessee Mental Health Innovation Fund (SB 2149, 2026): ibogaine clinical trials",
+  "place": "place:us-tn",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-tn:tn-sb2149"
+   },
+   {
+    "source": "source:us-tn:tn-hope-terry"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "ibogaine"
+  ],
+  "summary": "Creates the Tennessee mental health innovation fund to support FDA-approved ibogaine clinical trials, with the department accepting cohort proposals by September 1, 2026; any clinical use outside trials applies only if the FDA approves ibogaine for a medical condition. Ibogaine stays Schedule I.",
+  "type": "rule"
+ }
+]

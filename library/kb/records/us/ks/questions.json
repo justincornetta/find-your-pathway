@@ -1,0 +1,23 @@
+[
+ {
+  "about": [
+   "credential:us-ks:kcps"
+  ],
+  "askOf": "issuer:us-ks:kdads",
+  "checked": "2026-12-04",
+  "id": "question:us-ks:kcps-fees",
+  "name": "What does the Kansas Certified Peer Specialist (KCPS) cost to apply for and renew?",
+  "notes": "KDADS lists no application, certification or exam fee: the 2024 certification and in-training applications, the certification pages and the training schedule are silent, and the Copeland Center lists the exam cost as unknown. KDADS says its parent peer training is free; training for this credential is run by Wichita State University. Ask KDADS Behavioral Health Services.",
+  "place": "place:us-ks",
+  "sources": [
+   {
+    "source": "source:us-ks:ks-kcps-app"
+   },
+   {
+    "source": "source:us-ks:ks-kdads-certs"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

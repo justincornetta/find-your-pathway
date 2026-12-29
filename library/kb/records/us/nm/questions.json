@@ -1,0 +1,89 @@
+[
+ {
+  "about": [
+   "credential:us-nm:cpsw"
+  ],
+  "askOf": "organization:us-nm:nmcbbhp",
+  "checked": "2026-12-04",
+  "id": "question:us-nm:cpsw-fees",
+  "name": "What does the Certified Peer Support Worker (CPSW) cost to apply for and renew?",
+  "notes": "NMCBBHP's CPSW page lists no registration, exam or certification fee (only $5 per credit to review non-approved CE) and refers fee questions to the Office of Peer Recovery and Engagement, which runs the training.",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:hca-cpsw"
+   },
+   {
+    "source": "source:us-nm:nmac-8-321-2-42"
+   },
+   {
+    "source": "source:us-nm:copeland-nm"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "rule:us-nm:medical-psilocybin-act"
+  ],
+  "askOf": "issuer:us-nm:doh",
+  "checked": "2026-12-04",
+  "id": "question:us-nm:harm-reduction-law",
+  "name": "What does New Mexico law allow for syringe services and drug-checking equipment?",
+  "notes": "Harm reduction statutes were not checked in this pass; New Mexico runs a Harm Reduction Program under the Department of Health.",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:hca-cpsw"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-nm:psilocybin-clinician-permit"
+  ],
+  "askOf": "issuer:us-nm:doh",
+  "checked": "2026-12-04",
+  "id": "question:us-nm:psilocybin-clinician-permit-fees",
+  "name": "What does the Medical psilocybin clinician permit cost to apply for and renew?",
+  "notes": "No fee in the proposed rule: 7.35.3 NMAC lists application documents but no permit fee, and the Department's November 9, 2026 response to public comment said it does not intend to charge for permits, certificates or applications. Final adoption was not confirmed in a Department or New Mexico Register source as of December 6, 2026.",
+  "place": "place:us-nm",
+  "sources": [
+   {
+    "source": "source:us-nm:sb219"
+   },
+   {
+    "source": "source:us-nm:doh-mpp"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-nm:psilocybin-clinician-permit"
+  ],
+  "askOf": "issuer:us-nm:doh",
+  "checked": "2026-12-04",
+  "id": "question:us-nm:psilocybin-clinician-rules",
+  "name": "Which licenses qualify for New Mexico's psilocybin clinician permit, and what training will be required?",
+  "place": "place:us-nm",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-nm:doh-mpp"
+   },
+   {
+    "source": "source:us-nm:sb219"
+   }
+  ],
+  "status": "open",
+  "substances": [
+   "psilocybin"
+  ],
+  "type": "question"
+ }
+]

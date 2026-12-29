@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Royal Decree 2829/1977, List I; Organic Law 4/2015, art. 36.16; Penal Code art. 368",
+  "id": "rule:es:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:es",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:es:pnsd-delitos"
+   },
+   {
+    "source": "source:es:lo-4-2015"
+   },
+   {
+    "source": "source:es:hongos-ley"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal to sell or cultivate, but personal possession is not a crime. Psilocybin and psilocin are on List I, which reaches mushrooms containing them; LSD, MDMA and other psychedelics are also controlled. Using or carrying drugs in public is a serious administrative offence fined from 601 euros; possession in private for one's own use is not penalised. Cultivation, sale or possession to supply is a crime under the Penal Code. Spores contain no listed substance, and harm-reduction groups say selling them is not a crime, though no law or ruling confirms this.",
+  "type": "rule"
+ }
+]

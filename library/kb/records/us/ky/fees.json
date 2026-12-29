@@ -1,0 +1,472 @@
+[
+ {
+  "amount": 165,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ky:aprn",
+  "id": "fee:us-ky:aprn-application",
+  "name": "APRN licensure application",
+  "per": "once",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-20-240"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ky:aprn",
+  "id": "fee:us-ky:aprn-capa-exempt",
+  "name": "Request to be exempt from the collaborative agreement",
+  "per": "once",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-20-240"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 55,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ky:aprn",
+  "id": "fee:us-ky:aprn-renewal",
+  "name": "APRN renewal",
+  "per": "period",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-20-240"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 1375.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-ky:bar-admission",
+  "id": "fee:us-ky:bar-exam-high",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $875 / $1,125 / $1,375.",
+  "per": "attempt",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 875.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-ky:bar-admission",
+  "id": "fee:us-ky:bar-exam-low",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $875 / $1,125 / $1,375.",
+  "per": "attempt",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:cpss",
+  "id": "fee:us-ky:cpss-training",
+  "name": "Adult peer support specialist course (example provider)",
+  "notes": "Training providers set their own prices; this is Maysville Community and Technical College's registration fee. The state rule sets no certification fee. The KBADC peer registration (RADPSS) is $50 to apply, $150 for the exam and $100 to issue.",
+  "per": "once",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-mctc-apss"
+   },
+   {
+    "source": "source:us-ky:ky-908-2-220"
+   },
+   {
+    "source": "source:us-ky:ky-radpss"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:lcadc",
+  "id": "fee:us-ky:lcadc-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lcadc-instr"
+   },
+   {
+    "source": "source:us-ky:ky-35-020"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:lcadc",
+  "id": "fee:us-ky:lcadc-exam",
+  "name": "Licensure exam",
+  "per": "attempt",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lcadc-instr"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:lcadc",
+  "id": "fee:us-ky:lcadc-license",
+  "name": "License issuance (three years)",
+  "per": "once",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lcadc-instr"
+   },
+   {
+    "source": "source:us-ky:ky-35-020"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:lcsw",
+  "id": "fee:us-ky:lcsw-license",
+  "name": "LCSW initial license",
+  "notes": "Plus a $25 nonrefundable application fee.",
+  "per": "once",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-23-020"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:lcsw",
+  "id": "fee:us-ky:lcsw-renewal",
+  "name": "LCSW renewal",
+  "per": "period",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-23-020"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:lmft",
+  "id": "fee:us-ky:lmft-application",
+  "name": "Initial application",
+  "per": "once",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-32-030"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:lmft",
+  "id": "fee:us-ky:lmft-license",
+  "name": "Initial license",
+  "per": "once",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-32-030"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:lmft",
+  "id": "fee:us-ky:lmft-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-32-030"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:lpcc",
+  "id": "fee:us-ky:lpcc-application",
+  "name": "LPCC application",
+  "notes": "The LPCA application is $50.",
+  "per": "once",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-36-020"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:lpcc",
+  "id": "fee:us-ky:lpcc-renewal",
+  "name": "LPCC annual renewal",
+  "notes": "LPCA renewal is $50.",
+  "per": "year",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-36-020"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:physician",
+  "id": "fee:us-ky:md-license",
+  "name": "Initial issuance of regular license",
+  "per": "once",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-9-041"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:physician",
+  "id": "fee:us-ky:md-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-9-041"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:pa",
+  "id": "fee:us-ky:pa-application",
+  "name": "PA license application",
+  "per": "once",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-9-084"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:pa",
+  "id": "fee:us-ky:pa-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-9-084"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:pharmacist",
+  "id": "fee:us-ky:pharm-application",
+  "name": "Initial pharmacist license application",
+  "notes": "$250 by license transfer.",
+  "per": "once",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-2-050"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 95,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:pharmacist",
+  "id": "fee:us-ky:pharm-renewal",
+  "name": "Annual renewal",
+  "notes": "From an earlier version of the rule.",
+  "per": "year",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-2-050-old"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:psychologist",
+  "id": "fee:us-ky:psy-application",
+  "name": "Application review",
+  "per": "once",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-26-160"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:psychologist",
+  "id": "fee:us-ky:psy-ky-exams",
+  "name": "Jurisprudence and competency exams",
+  "per": "once",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-26-160"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 795,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ky:psychologist",
+  "id": "fee:us-ky:psy-renewal",
+  "name": "Renewal (every three years)",
+  "per": "period",
+  "place": "place:us-ky",
+  "sources": [
+   {
+    "source": "source:us-ky:ky-26-160"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

@@ -1,0 +1,156 @@
+[
+ {
+  "checked": "2026-12-02",
+  "id": "requirement:us:dea-form-224",
+  "kind": "application",
+  "name": "Apply on DEA Form 224",
+  "place": "place:us",
+  "sources": [
+   {
+    "locator": "New Applications",
+    "source": "source:us:dea-registration"
+   }
+  ],
+  "summary": "Practitioners, hospitals and clinics apply for registration on DEA Form 224.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-02",
+  "id": "requirement:us:dea-state-authority-first",
+  "kind": "holds_credential",
+  "name": "State controlled substance authority before DEA registration",
+  "place": "place:us",
+  "sources": [
+   {
+    "locator": "How to Apply",
+    "source": "source:us:dea-registration-2019"
+   }
+  ],
+  "substances": [
+   "ketamine",
+   "esketamine"
+  ],
+  "summary": "DEA cannot consider a practitioner's application until the practitioner holds controlled substance authority from the state where they practice. The state layer comes first.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-02",
+  "id": "requirement:us:rems-monitoring",
+  "kind": "other",
+  "name": "On-site monitoring after each dose",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:va-esketamine-protocol"
+   },
+   {
+    "source": "source:us:spravato-rems"
+   }
+  ],
+  "substances": [
+   "esketamine"
+  ],
+  "summary": "Patients are monitored by a healthcare provider in the setting for at least two hours after each dose, until judged ready to leave.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-02",
+  "id": "requirement:us:rems-setting-enrollment",
+  "kind": "application",
+  "name": "Enroll the setting in the SPRAVATO REMS",
+  "place": "place:us",
+  "sources": [
+   {
+    "locator": "REMS section",
+    "source": "source:us:va-esketamine-protocol"
+   },
+   {
+    "source": "source:us:spravato-rems"
+   }
+  ],
+  "substances": [
+   "esketamine"
+  ],
+  "summary": "Each healthcare setting and pharmacy enrolls through a designated authorized representative before it can buy, dispense or supervise administration; each patient is enrolled before treatment.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-02",
+  "id": "requirement:us:schedule-i-protocol",
+  "kind": "other",
+  "name": "Approved Schedule I research protocol",
+  "place": "place:us",
+  "psychedelic": true,
+  "sources": [
+   {
+    "locator": "1301.18(a), (b)",
+    "source": "source:us:cfr-1301-18"
+   },
+   {
+    "source": "source:us:dea-research-registration"
+   }
+  ],
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "ayahuasca",
+   "5-meo-dmt",
+   "mdma",
+   "lsd",
+   "mescaline",
+   "peyote",
+   "ibogaine"
+  ],
+  "summary": "Schedule I researchers apply on DEA Form 225 with a research protocol in the form set by 21 CFR 1301.18; a clinical investigation also needs an FDA investigational new drug submission.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-02",
+  "id": "requirement:us:state-medical-marijuana-license",
+  "kind": "holds_credential",
+  "name": "Hold a state medical marijuana license",
+  "place": "place:us",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us:fr-2026-08176"
+   }
+  ],
+  "substances": [
+   "cannabis"
+  ],
+  "summary": "The expedited DEA registration is open only to holders of a state license to manufacture, distribute or dispense marijuana for medical purposes. The state layer comes first.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-02",
+  "id": "requirement:us:telemedicine-apply-by",
+  "kind": "application",
+  "name": "Apply for the special registration by Aug 15, 2027",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:fr-2026-24421"
+   }
+  ],
+  "substances": [
+   "ketamine"
+  ],
+  "summary": "Practitioners who file by Aug 15, 2027 may keep prescribing by telemedicine while DEA reviews the application.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:us:ube",
+  "kind": "exam",
+  "name": "Pass the Uniform Bar Examination (UBE)",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "summary": "The Uniform Bar Examination, plus any state-specific component. Scores can transfer between UBE jurisdictions.",
+  "type": "requirement"
+ }
+]

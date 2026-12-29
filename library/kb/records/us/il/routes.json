@@ -1,0 +1,471 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-il:aprn",
+  "fees": [
+   "fee:us-il:aprn-application",
+   "fee:us-il:aprn-renewal"
+  ],
+  "id": "route:us-il:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-il",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-il:il-aprn-fpa-quals"
+   },
+   {
+    "source": "source:us-il:il-1300-465"
+   },
+   {
+    "source": "source:us-il:il-1300-30"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:us-il:aprn-fpa"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-il:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-il:bar-exam-low",
+   "fee:us-il:bar-exam-high",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-il:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Illinois)",
+  "place": "place:us-il",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-il:cadc",
+  "fees": [
+   "fee:us-il:cadc-application",
+   "fee:us-il:cadc-exam",
+   "fee:us-il:cadc-certification",
+   "fee:us-il:cadc-renewal"
+  ],
+  "id": "route:us-il:cadc",
+  "kind": "original",
+  "name": "Certified Alcohol and Other Drug Counselor (CADC)",
+  "place": "place:us-il",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-cadc-model"
+   },
+   {
+    "source": "source:us-il:il-icb-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-il:cadc-training"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-il:cadc-work"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-il:icrc-adc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-il:crss",
+  "fees": [
+   "fee:us-il:crss-application",
+   "fee:us-il:crss-exam",
+   "fee:us-il:crss-certification",
+   "fee:us-il:crss-renewal"
+  ],
+  "id": "route:us-il:crss",
+  "kind": "original",
+  "name": "Certified Recovery Support Specialist (CRSS)",
+  "place": "place:us-il",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-crss"
+   },
+   {
+    "source": "source:us-il:il-govst-icb"
+   },
+   {
+    "source": "source:us-il:il-77-380-130"
+   },
+   {
+    "source": "source:us-il:il-icb-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-il:crss-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-il:crss-work"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-il:crss-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-il:lcpc",
+  "fees": [
+   "fee:us-il:lcpc-application",
+   "fee:us-il:lcpc-renewal"
+  ],
+  "id": "route:us-il:lcpc",
+  "kind": "original",
+  "name": "Licensed Clinical Professional Counselor (LCPC)",
+  "place": "place:us-il",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-il:il-lcpc-quals"
+   },
+   {
+    "source": "source:us-il:il-imhca-guide"
+   },
+   {
+    "source": "source:us-il:il-1375-205"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:nce"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-il:lcpc-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-il:ncmhce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-il:lcsw",
+  "fees": [
+   "fee:us-il:lcsw-application",
+   "fee:us-il:lcsw-renewal"
+  ],
+  "id": "route:us-il:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-il",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-il:il-lcsw-quals"
+   },
+   {
+    "source": "source:us-il:il-1470-55"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-il:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-il:lmft",
+  "fees": [
+   "fee:us-il:lmft-application",
+   "fee:us-il:lmft-renewal"
+  ],
+  "id": "route:us-il:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-il",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-il:il-lmft-quals"
+   },
+   {
+    "source": "source:us-il:il-1283-20"
+   },
+   {
+    "source": "source:us-il:il-1283-95"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-il:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-il:pa",
+  "fees": [
+   "fee:us-il:pa-application",
+   "fee:us-il:pa-renewal"
+  ],
+  "id": "route:us-il:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-il",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-il:il-1350-40"
+   },
+   {
+    "source": "source:us-il:il-1350-25"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-il:pa-collab"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-il:pharmacist",
+  "fees": [
+   "fee:us-il:pharm-application",
+   "fee:us-il:pharm-renewal"
+  ],
+  "id": "route:us-il:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-il",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-il:il-idfpr-pharmacy"
+   },
+   {
+    "source": "source:us-il:il-1330-200"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-il:physician",
+  "fees": [
+   "fee:us-il:md-application"
+  ],
+  "id": "route:us-il:physician",
+  "kind": "original",
+  "name": "Physician license (medicine in all its branches)",
+  "place": "place:us-il",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-il:il-1285-70"
+   },
+   {
+    "source": "source:us-il:il-60-21"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-il:pgy"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-il:prescribing-psychologist",
+  "fees": [
+   "fee:us-il:rxp-application",
+   "fee:us-il:rxp-renewal"
+  ],
+  "id": "route:us-il:prescribing-psychologist",
+  "kind": "original",
+  "name": "Prescribing psychologist license",
+  "place": "place:us-il",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-il:il-1400-210"
+   },
+   {
+    "source": "source:us-il:il-1400-40"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-il:rxp-licensed"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-il:rxp-rotations"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-il:psychologist",
+  "fees": [
+   "fee:us-il:psy-application",
+   "fee:us-il:psy-renewal"
+  ],
+  "id": "route:us-il:psychologist",
+  "kind": "original",
+  "name": "Licensed Clinical Psychologist",
+  "place": "place:us-il",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-il:il-psy-quals"
+   },
+   {
+    "source": "source:us-il:il-1400-100"
+   },
+   {
+    "source": "source:us-il:il-1400-40"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-il:psy-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ }
+]

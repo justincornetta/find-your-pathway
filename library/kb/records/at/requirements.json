@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:at:clinical-psych-training",
+  "kind": "training_program",
+  "name": "Master's in psychology and postgraduate clinical psychology training",
+  "place": "place:at",
+  "sources": [
+   {
+    "source": "source:at:plg-27"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:at:psychotherapy-training",
+  "kind": "training_program",
+  "name": "Psychotherapy training under the Psychotherapy Act",
+  "place": "place:at",
+  "sources": [
+   {
+    "source": "source:at:pthg-2024"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:at:rechtsanwalt-training",
+  "kind": "supervised_hours",
+  "name": "Five years of practical legal training and the bar exam",
+  "place": "place:at",
+  "sources": [
+   {
+    "source": "source:at:ejustice-lawyer-training"
+   }
+  ],
+  "summary": "Seven months at a court, at least three years as a trainee lawyer (Rechtsanwaltsanwärter) with an Austrian lawyer, 42 half-days of training events, and the bar exam before a higher regional court.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 5,
+    "low": 5,
+    "note": "Five years in total.",
+    "sources": [
+     {
+      "source": "source:at:ejustice-lawyer-training"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ }
+]

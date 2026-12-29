@@ -1,0 +1,24 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "Development Bank student loans at 5% interest, and a government grant of EC$25,000 for students in studies relevant to national development.",
+  "eligibility": "Nationals of St Kitts and Nevis.",
+  "id": "funding:kn:development-bank-student-loans",
+  "kind": "loan",
+  "levels": [
+   "associate",
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Development Bank student loans and national development grant",
+  "place": "place:kn",
+  "provider": "Development Bank of St Kitts and Nevis, with the Government of St Kitts and Nevis",
+  "sources": [
+   {
+    "source": "source:kn:gov-education-scholarships"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.gov.kn/?p=16585"
+ }
+]

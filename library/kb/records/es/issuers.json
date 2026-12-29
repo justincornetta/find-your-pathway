@@ -1,0 +1,99 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:es:bar",
+  "kind": "regulator",
+  "name": "Spain bar (bar association or law society)",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:es:colegios-to",
+  "kind": "regulator",
+  "name": "Regional colleges of occupational therapists (Consejo General de Colegios de Terapeutas Ocupacionales)",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:ley-24-2014"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:es:cop",
+  "kind": "regulator",
+  "name": "Official Colleges of Psychology (regional), e.g. Madrid",
+  "notes": "Membership in the college of the region where one practises is compulsory and allows practice throughout Spain.",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:copm-cuotas"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://web.copmadrid.org"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:es:enfermeria",
+  "kind": "regulator",
+  "name": "Official Colleges of Nursing (provincial), e.g. Madrid",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:codem-ingreso"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.codem.es"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:es:farmaceuticos",
+  "kind": "regulator",
+  "name": "Official Colleges of Pharmacists (provincial), e.g. Madrid",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:cofm-cuotas"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.cofm.es"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:es:medicos",
+  "kind": "regulator",
+  "name": "Official Colleges of Physicians (provincial), e.g. Madrid",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:icomem-cuotas"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.icomem.es"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:es:trabajo-social",
+  "kind": "regulator",
+  "name": "Official Colleges of Social Work (regional), e.g. Madrid",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:cts-madrid"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.comtrabajosocial.com"
+ }
+]

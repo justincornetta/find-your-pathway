@@ -1,0 +1,71 @@
+[
+ {
+  "about": [
+   "rule:ca-ab:counselling-therapy-regulation"
+  ],
+  "checked": "2026-12-04",
+  "id": "question:ca-ab:mft-credential",
+  "name": "How do marriage and family therapists practise in Alberta, which regulates no MFT title?",
+  "notes": "Couple and family therapists in Alberta usually register as psychologists or social workers, or practise unregulated; confirm whether the CAP counselling regulation will cover them.",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-ccpa-regulation"
+   },
+   {
+    "source": "source:ca-ab:ab-counselling-cap"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-ab:pdts-licence"
+  ],
+  "askOf": "issuer:ca-ab:mha",
+  "checked": "2026-12-04",
+  "id": "question:ca-ab:pdts-licence-fees",
+  "name": "What does the Psychedelic drug treatment services licence cost to apply for and renew?",
+  "notes": "Alberta's licensing page and the regulation set no application or licence fee; the application form is requested from the ministry.",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-pdts-licensing"
+   },
+   {
+    "source": "source:ca-ab:ab-mhspr"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "rule:ca-ab:psychedelic-treatment-services",
+   "credential:ca-ab:pdts-licence"
+  ],
+  "answer": "The Standards (January 16, 2023) name no course or hours. Section 23 requires personnel to be qualified or trained in whatever the medical director requires; the regulation itself requires prescribers to be psychiatrists (or physicians consulting one) and therapists to hold a regulated psychosocial-intervention licence plus a clinical master's or five years' experience.",
+  "answered": "2026-12-07",
+  "askOf": "issuer:ca-ab:mha",
+  "checked": "2026-12-04",
+  "id": "question:ca-ab:pdts-standards-verify",
+  "name": "What training and qualifications do the Psychedelic Drug Treatment Services Standards require of medical directors, prescribers and therapists?",
+  "notes": "The regulation defers training details to the Standards, which are published separately by the ministry.",
+  "place": "place:ca-ab",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-pdts-licensing"
+   },
+   {
+    "source": "source:ca-ab:ab-mhspr"
+   },
+   {
+    "source": "source:ca-ab:ab-pdts-standards"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ }
+]

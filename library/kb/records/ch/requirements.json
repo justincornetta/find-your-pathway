@@ -1,0 +1,82 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:ch:nursing-education",
+  "kind": "degree",
+  "name": "Bachelor of Science in nursing (FH or university) or nursing diploma (HF)",
+  "place": "place:ch",
+  "sources": [
+   {
+    "locator": "Art. 12(2)(a)",
+    "source": "source:ch:gesbg"
+   }
+  ],
+  "summary": "A nursing bachelor's from a university of applied sciences or a university, or a diploma from a higher technical college.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "A three-year bachelor's or college diploma, full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:ch:psych-masters",
+  "kind": "degree",
+  "name": "Recognised master's in psychology with clinical psychology and psychopathology",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:psyg"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1.5,
+    "note": "The usual length of a master's (second cycle, 90 to 120 credits), full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:ch:psychotherapy-postgrad",
+  "kind": "training_program",
+  "name": "Accredited postgraduate psychotherapy programme",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:bag-psyg-faq"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

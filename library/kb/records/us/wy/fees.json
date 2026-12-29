@@ -1,0 +1,419 @@
+[
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-wy:aprn",
+  "id": "fee:us-wy:aprn-application",
+  "name": "APRN licensure by examination",
+  "notes": "Includes the first national certification; RN license fees are separate.",
+  "per": "once",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-nursing-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 180,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-wy:aprn",
+  "id": "fee:us-wy:aprn-renewal",
+  "name": "APRN renewal",
+  "per": "period",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-nursing-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 70,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-wy:aprn",
+  "id": "fee:us-wy:aprn-rx",
+  "name": "Prescriptive authority",
+  "notes": "Renewed for $70.",
+  "per": "once",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-nursing-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 600.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-wy:bar-admission",
+  "id": "fee:us-wy:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $600 (plus character and fitness fee).",
+  "per": "attempt",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 375,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wy:lat",
+  "id": "fee:us-wy:lat-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lpc-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 205,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wy:lat",
+  "id": "fee:us-wy:lat-renewal",
+  "name": "Renewal every two years",
+  "notes": "$244 with the background check; the CAP renews for $130.",
+  "per": "period",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lat-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 375,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wy:lcsw",
+  "id": "fee:us-wy:lcsw-application",
+  "name": "Application",
+  "notes": "The board's license applications list $375 plus $44 in check fees.",
+  "per": "once",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lpc-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 205,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wy:lcsw",
+  "id": "fee:us-wy:lcsw-renewal",
+  "name": "Renewal every two years",
+  "notes": "$244 with the background check.",
+  "per": "period",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-renewal-form"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 375,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wy:lmft",
+  "id": "fee:us-wy:lmft-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lpc-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 205,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wy:lmft",
+  "id": "fee:us-wy:lmft-renewal",
+  "name": "Renewal every two years",
+  "notes": "$244 with the background check.",
+  "per": "period",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-renewal-form"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 375,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-wy:lpc",
+  "id": "fee:us-wy:lpc-application",
+  "name": "Application",
+  "notes": "Plus $39 background check and $5 NPDB query ($419 total). The rule copy last amended in 2021 shows $350.",
+  "per": "once",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lpc-app"
+   },
+   {
+    "source": "source:us-wy:wy-mh-fees-rule"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-wy:lpc",
+  "id": "fee:us-wy:lpc-license",
+  "name": "License (initial discipline)",
+  "per": "once",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lpc-app"
+   },
+   {
+    "source": "source:us-wy:wy-mh-fees-rule"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 205,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wy:lpc",
+  "id": "fee:us-wy:lpc-renewal",
+  "name": "Renewal every two years",
+  "notes": "$244 with the background check due every four years; $75 for each added license.",
+  "per": "period",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-renewal-form"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wy:physician",
+  "id": "fee:us-wy:md-application",
+  "name": "Application and initial license",
+  "per": "once",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-bom-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 155,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wy:physician",
+  "id": "fee:us-wy:md-renewal",
+  "name": "Annual renewal",
+  "notes": "Cut to $10 for July 2025 to June 2026 only.",
+  "per": "year",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-bom-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-wy:pa",
+  "id": "fee:us-wy:pa-application",
+  "name": "Application",
+  "notes": "Includes a temporary license if approved.",
+  "per": "once",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-pa-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 80,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-wy:pa",
+  "id": "fee:us-wy:pa-renewal",
+  "name": "Annual renewal",
+  "notes": "The board cut it to $10 for calendar year 2026 only.",
+  "per": "year",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-pa-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-wy:pharmacist",
+  "id": "fee:us-wy:pharm-initial",
+  "name": "Licensure by examination",
+  "notes": "$200 by reciprocity.",
+  "per": "once",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-pharm-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-wy:pharmacist",
+  "id": "fee:us-wy:pharm-renewal",
+  "name": "Annual renewal",
+  "notes": "$75 late fee after December 31.",
+  "per": "year",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-pharm-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 275,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-wy:psychologist",
+  "id": "fee:us-wy:psy-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-psy-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-wy:psychologist",
+  "id": "fee:us-wy:psy-initial",
+  "name": "Initial license",
+  "notes": "Prorated by month of issue, down to $17.",
+  "per": "once",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-psy-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-wy:psychologist",
+  "id": "fee:us-wy:psy-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-psy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

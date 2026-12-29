@@ -1,0 +1,155 @@
+[
+ {
+  "about": [
+   "issuer:ro:copsi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ro:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Romania?",
+  "notes": "Not checked.",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ro:copsi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ro:counselor-credential",
+  "name": "Is there a separate licence for counsellors in Romania?",
+  "notes": "Psychotherapy and counselling are COPSI specialties for psychologists; no separate counsellor licence.",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ro:copsi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ro:mft-credential",
+  "name": "Is there a licence for family therapists in Romania?",
+  "notes": "Family therapy is a psychotherapy specialty within COPSI.",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ro:copsi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ro:np-credential",
+  "name": "Does Romania license nurse practitioners?",
+  "notes": "No nurse practitioner title found.",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "role:world:occupational-therapist"
+  ],
+  "checked": "2026-12-22",
+  "id": "question:ro:ot-regulation",
+  "name": "How is occupational therapy regulated in Romania?",
+  "notes": "Romania does not list occupational therapy as a regulated profession in the EU database.",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:eu:regprof-ot-generic"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ro:copsi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ro:pa-credential",
+  "name": "Does Romania have physician assistants?",
+  "notes": "No.",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ro:copsi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ro:peer-credential",
+  "name": "Is there a credential for peer workers in Romania?",
+  "notes": "None found.",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ro:copsi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ro:pharmacist-credential",
+  "name": "What does the Romanian College of Pharmacists charge?",
+  "notes": "Not checked.",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:ro:copsi"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:ro:social-work-credential",
+  "name": "What does the Romanian College of Social Workers charge?",
+  "notes": "Social workers have a college; fees were not checked.",
+  "place": "place:ro",
+  "sources": [
+   {
+    "source": "source:ro:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

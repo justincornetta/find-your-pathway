@@ -1,0 +1,74 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:es:energy-control",
+  "kind": "network",
+  "name": "Energy Control",
+  "offers": [
+   "projecttype:world:peer-support-volunteer"
+  ],
+  "place": "place:es",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:drug-checking-technician",
+   "role:world:analytical-chemist",
+   "role:world:harm-reduction-educator"
+  ],
+  "role": "A Spanish harm reduction project whose lab runs an international mail-in drug checking service.",
+  "sources": [
+   {
+    "source": "source:es:energy-control-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://energycontrol-international.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:es:sempsi",
+  "kind": "professional_association",
+  "name": "Spanish Society of Psychedelic Medicine (Sociedad Española de Medicina Psicodélica)",
+  "notes": "Site in Spanish. Membership has professional requirements.",
+  "offers": [
+   "projecttype:world:own-practice-supervision",
+   "projecttype:world:research-team-project",
+   "projecttype:world:teaching-project"
+  ],
+  "place": "place:es",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychiatrist",
+   "role:world:psychologist",
+   "role:world:psychedelic-researcher",
+   "role:world:psychedelic-assisted-therapist"
+  ],
+  "role": "A nonprofit society of clinicians and researchers promoting evidence-based therapeutic use of and research with psychedelics, with working groups on clinical practice, research, ethics and training.",
+  "sources": [
+   {
+    "source": "source:es:sempsi-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://sempsi.org/"
+ },
+ {
+  "id": "source:es:energy-control-home",
+  "kind": "agency_page",
+  "name": "Energy Control International: home page",
+  "place": "place:es",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://energycontrol-international.org/"
+ },
+ {
+  "id": "source:es:sempsi-home",
+  "kind": "agency_page",
+  "name": "Spanish Society of Psychedelic Medicine: join",
+  "place": "place:es",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://sempsi.org/hazte-socio/"
+ }
+]

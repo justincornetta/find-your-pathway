@@ -1,0 +1,505 @@
+[
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:aprn",
+  "id": "fee:us-mo:aprn-application",
+  "name": "APRN license application",
+  "per": "once",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2200-4"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:aprn",
+  "id": "fee:us-mo:aprn-renewal",
+  "name": "Biennial renewal (RN with APRN license)",
+  "per": "period",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2200-4"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 1400.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-mo:bar-admission",
+  "id": "fee:us-mo:bar-exam-high",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $560 – $1,400.",
+  "per": "attempt",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 560.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-mo:bar-admission",
+  "id": "fee:us-mo:bar-exam-low",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $560 – $1,400.",
+  "per": "attempt",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:cps",
+  "id": "fee:us-mo:cps-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-dmh-peer"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 70,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:cps",
+  "id": "fee:us-mo:cps-renewal",
+  "name": "Renewal (two years)",
+  "per": "period",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-dmh-peer"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 209,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:cradc",
+  "id": "fee:us-mo:cradc-renewal",
+  "name": "Renewal every two years",
+  "notes": "Standard fee for one credential when filed by September 30 in the fall cycle; filing in October adds a processing fee.",
+  "per": "period",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-mcb-fall-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 440,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:cradc",
+  "id": "fee:us-mo:cradc-total",
+  "name": "Total CRADC fee, new applicant",
+  "notes": "Upgrading from MAADC I or II is $357.50 and from the CADC $137.50.",
+  "per": "once",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-mcb-cradc"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 70,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:lcsw",
+  "id": "fee:us-mo:lcsw-application",
+  "name": "Application and initial license",
+  "per": "once",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2263-1"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 45,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:lcsw",
+  "id": "fee:us-mo:lcsw-renewal",
+  "name": "Two-year renewal",
+  "per": "period",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2263-1"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 25,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:lcsw",
+  "id": "fee:us-mo:lcsw-supervision",
+  "name": "Registration of supervision (per setting)",
+  "per": "once",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2263-1"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:lmft",
+  "id": "fee:us-mo:lmft-application",
+  "name": "Application for licensure",
+  "per": "once",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2233-1"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:lmft",
+  "id": "fee:us-mo:lmft-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2233-1"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:lmft",
+  "id": "fee:us-mo:lmft-supervision",
+  "name": "Registration of supervision",
+  "notes": "Changing supervisors is $25.",
+  "per": "once",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2233-1"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:lpc",
+  "id": "fee:us-mo:lpc-application",
+  "name": "Application",
+  "notes": "Fingerprinting is charged separately by the Missouri State Highway Patrol.",
+  "per": "once",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2095-1"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:lpc",
+  "id": "fee:us-mo:lpc-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2095-1"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:lpc",
+  "id": "fee:us-mo:lpc-supervision",
+  "name": "Registration of supervision (includes educational evaluation)",
+  "notes": "Changing supervisors is $25.",
+  "per": "once",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2095-1"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 102,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:physician",
+  "id": "fee:us-mo:md-license",
+  "name": "Permanent license",
+  "per": "once",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2150-2"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 147,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:physician",
+  "id": "fee:us-mo:md-renewal",
+  "name": "Annual renewal",
+  "notes": "Due by January 31.",
+  "per": "year",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2150-2"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 28,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:pa",
+  "id": "fee:us-mo:pa-license",
+  "name": "License",
+  "notes": "A certificate of controlled substance prescriptive authority is $25.",
+  "per": "once",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2150-7"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 28,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:pa",
+  "id": "fee:us-mo:pa-renewal",
+  "name": "Annual renewal",
+  "notes": "All physician assistant licenses expire January 31.",
+  "per": "year",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2150-7"
+   },
+   {
+    "source": "source:us-mo:mo-pa-instructions"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 180,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:pharmacist",
+  "id": "fee:us-mo:pharm-exam",
+  "name": "Licensure by examination",
+  "notes": "Exam fees charged by the national pharmacy boards association are extra.",
+  "per": "once",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2220-4"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 240,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:pharmacist",
+  "id": "fee:us-mo:pharm-renewal",
+  "name": "License renewal",
+  "per": "period",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2220-4"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:psychologist",
+  "id": "fee:us-mo:psy-application",
+  "name": "Application (provisional, temporary or full licensure)",
+  "per": "once",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2235-1"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:psychologist",
+  "id": "fee:us-mo:psy-juris",
+  "name": "Jurisprudence exam",
+  "notes": "Retakes are $50.",
+  "per": "attempt",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2235-1"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:psychologist",
+  "id": "fee:us-mo:psy-oral",
+  "name": "Oral exam",
+  "notes": "Retakes are $50.",
+  "per": "attempt",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2235-1"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-mo:psychologist",
+  "id": "fee:us-mo:psy-renewal",
+  "name": "Biennial renewal",
+  "notes": "Health service provider certification is $100 to apply and $100 to renew.",
+  "per": "period",
+  "place": "place:us-mo",
+  "sources": [
+   {
+    "source": "source:us-mo:mo-2235-1"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

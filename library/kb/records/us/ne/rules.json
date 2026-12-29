@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Neb. Rev. Stat. §28-405; §28-416(3)",
+  "id": "rule:us-ne:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-ne",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ne:ne-psilocybin-summary"
+   },
+   {
+    "source": "source:us-ne:ne-lb795"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocin are Schedule I in Nebraska, and knowingly possessing any amount without a valid medical order is a Class IV felony; distribution is a Class IIA felony. The 2026 schedule acts (Legislative Bills 795 and 877) only updated the spelling of psilocin, and an FDA-approved crystalline psilocybin product would be moved to Schedule IV only upon approval. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

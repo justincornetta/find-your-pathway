@@ -1,0 +1,77 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:cz:czeps",
+  "kind": "network",
+  "name": "Czech Psychedelic Society (CZEPS)",
+  "notes": "Site in Czech.",
+  "offers": [
+   "projecttype:world:organizing-campaign",
+   "projecttype:world:published-work"
+  ],
+  "place": "place:cz",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:community-organizer",
+   "role:world:science-communicator",
+   "role:world:harm-reduction-educator",
+   "role:world:psychedelic-researcher"
+  ],
+  "role": "Shares information on the benefits and risks of psychedelics, works to bring them into therapy and to reduce risks, and connects experts with the public.",
+  "sources": [
+   {
+    "source": "source:cz:czeps-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://czeps.org/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:cz:psyon",
+  "kind": "clinic",
+  "name": "Psyon",
+  "offers": [
+   "projecttype:world:clinical-practicum-site",
+   "projecttype:world:legal-setting-placement",
+   "projecttype:world:own-practice-supervision",
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:cz",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:psychiatrist",
+   "role:world:psychologist",
+   "role:world:trial-session-therapist"
+  ],
+  "role": "A Czech clinic working legally with psychedelics: a two-year training in psychedelic-assisted psychotherapy and clinical trials of MDMA, psilocybin and 5-MeO-DMT.",
+  "sources": [
+   {
+    "source": "source:cz:psyon-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.psyon.cz/en/education-and-collaboration/"
+ },
+ {
+  "id": "source:cz:czeps-home",
+  "kind": "agency_page",
+  "name": "CZEPS: home page",
+  "place": "place:cz",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://czeps.org/"
+ },
+ {
+  "id": "source:cz:psyon-home",
+  "kind": "agency_page",
+  "name": "Psyon: education and collaboration",
+  "place": "place:cz",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.psyon.cz/en/education-and-collaboration/"
+ }
+]

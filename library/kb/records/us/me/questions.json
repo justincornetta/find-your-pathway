@@ -1,0 +1,20 @@
+[
+ {
+  "about": [
+   "credential:us-me:cipss"
+  ],
+  "askOf": "issuer:us-me:obh",
+  "checked": "2026-12-04",
+  "id": "question:us-me:cipss-fees",
+  "name": "What does the Certified Intentional Peer Support Specialist (CIPSS) cost to apply for and renew?",
+  "notes": "The Office of Behavioral Health's page lists no cost for Peer Support 101, the eight-day training or certification.",
+  "place": "place:us-me",
+  "sources": [
+   {
+    "source": "source:us-me:me-obh-ips"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

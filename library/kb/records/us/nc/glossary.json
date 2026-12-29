@@ -1,0 +1,201 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Short name of North Carolina Senate Bill 1018 (2025-2026).",
+  "id": "term:us-nc:heal",
+  "name": "HEAL",
+  "place": "place:us-nc",
+  "refs": [
+   "place:us-nc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nc:nc-s1018"
+   }
+  ],
+  "stands": "Healing Through Evidence-Based Access to Lifesaving Care",
+  "type": "term",
+  "url": "https://www.ncleg.gov/BillLookUp/2025/S1018"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "North Carolina's master's-level clinical addiction license.",
+  "id": "term:us-nc:lcas",
+  "name": "LCAS",
+  "place": "place:us-nc",
+  "refs": [
+   "credential:us-nc:lcas"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcas-statute"
+   }
+  ],
+  "stands": "Licensed Clinical Addictions Specialist",
+  "type": "term",
+  "url": "https://www.ncsappb.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "North Carolina's independent counselor license.",
+  "id": "term:us-nc:lcmhc",
+  "name": "LCMHC",
+  "place": "place:us-nc",
+  "refs": [
+   "credential:us-nc:lcmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcmhc-applying"
+   }
+  ],
+  "stands": "Licensed Clinical Mental Health Counselor",
+  "type": "term",
+  "url": "https://www.ncblcmhc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "North Carolina's restricted pre-licensure counselor license.",
+  "id": "term:us-nc:lcmhca",
+  "name": "LCMHCA",
+  "place": "place:us-nc",
+  "refs": [
+   "credential:us-nc:lcmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcmhc-applying"
+   }
+  ],
+  "stands": "Licensed Clinical Mental Health Counselor Associate",
+  "type": "term",
+  "url": "https://www.ncblcmhc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "North Carolina's pre-licensure clinical social work license.",
+  "id": "term:us-nc:lcswa",
+  "name": "LCSWA",
+  "place": "place:us-nc",
+  "refs": [
+   "credential:us-nc:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nc:nc-sw-cert"
+   }
+  ],
+  "stands": "Licensed Clinical Social Worker Associate",
+  "type": "term",
+  "url": "https://www.ncswboard.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "North Carolina's pre-licensure MFT license.",
+  "id": "term:us-nc:lmfta",
+  "name": "LMFTA",
+  "place": "place:us-nc",
+  "refs": [
+   "credential:us-nc:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nc:nc-mft-fees"
+   }
+  ],
+  "stands": "Licensed Marriage and Family Therapy Associate",
+  "type": "term",
+  "url": "https://www.nclmft.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses counselors in North Carolina.",
+  "id": "term:us-nc:ncblcmhc",
+  "name": "NCBLCMHC",
+  "place": "place:us-nc",
+  "refs": [
+   "credential:us-nc:lcmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcmhc-applying"
+   }
+  ],
+  "stands": "North Carolina Board of Licensed Clinical Mental Health Counselors",
+  "type": "term",
+  "url": "https://www.ncblcmhc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "North Carolina's peer support credential.",
+  "id": "term:us-nc:nccpss",
+  "name": "NCCPSS",
+  "place": "place:us-nc",
+  "refs": [
+   "credential:us-nc:cpss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nc:nc-cpss"
+   }
+  ],
+  "stands": "North Carolina Certified Peer Support Specialist",
+  "type": "term",
+  "url": "https://pss.unc.edu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses physicians and physician assistants in North Carolina.",
+  "id": "term:us-nc:ncmb",
+  "name": "NCMB",
+  "place": "place:us-nc",
+  "refs": [
+   "credential:us-nc:physician",
+   "credential:us-nc:pa"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nc:nc-ncmb-fees"
+   }
+  ],
+  "stands": "North Carolina Medical Board",
+  "type": "term",
+  "url": "https://www.ncmedboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Certifies and licenses social workers in North Carolina.",
+  "id": "term:us-nc:ncswclb",
+  "name": "NCSWCLB",
+  "place": "place:us-nc",
+  "refs": [
+   "credential:us-nc:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nc:nc-sw-cert"
+   }
+  ],
+  "stands": "North Carolina Social Work Certification and Licensure Board",
+  "type": "term",
+  "url": "https://www.ncswboard.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "North Carolina's public university system; here, the Chapel Hill campus.",
+  "id": "term:us-nc:unc",
+  "name": "UNC",
+  "place": "place:us-nc",
+  "refs": [
+   "organization:us-nc:unc-psilocybin-trd"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nc:unc-trd-pilot"
+   }
+  ],
+  "stands": "University of North Carolina",
+  "type": "term",
+  "url": "https://www.unc.edu"
+ }
+]

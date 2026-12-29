@@ -1,0 +1,345 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "British Columbia's public health agency.",
+  "id": "term:ca:bccdc",
+  "name": "BCCDC",
+  "place": "place:ca",
+  "refs": [
+   "rule:ca:bc-decriminalization"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:bc-decrim"
+   }
+  ],
+  "stands": "BC Centre for Disease Control",
+  "type": "term",
+  "url": "https://www.bccdc.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "National addiction counsellor and peer certifying body.",
+  "id": "term:ca:caccf",
+  "name": "CACCF",
+  "place": "place:ca",
+  "refs": [
+   "issuer:ca:caccf"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:caccf-certs"
+   }
+  ],
+  "stands": "Canadian Addiction Counsellors Certification Federation",
+  "type": "term",
+  "url": "https://caccf.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "National PA association.",
+  "id": "term:ca:capa",
+  "name": "CAPA",
+  "place": "place:ca",
+  "refs": [
+   "organization:ca:capa"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:capa-membership"
+   }
+  ],
+  "stands": "Canadian Association of Physician Assistants",
+  "type": "term",
+  "url": "https://capa-acam.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The national counselling association, and separately the national PA designation.",
+  "id": "term:ca:ccpa",
+  "name": "CCPA",
+  "place": "place:ca",
+  "refs": [
+   "issuer:ca:ccpa",
+   "credential:ca:ccpa-pa"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:ccpa-fees"
+   }
+  ],
+  "stands": "Canadian Counselling and Psychotherapy Association; also Canadian Certified Physician Assistant",
+  "type": "term",
+  "url": "https://www.ccpa-accp.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Canada's federal drug law.",
+  "id": "term:ca:cdsa",
+  "name": "CDSA",
+  "place": "place:ca",
+  "refs": [
+   "rule:ca:cdsa"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:cdsa"
+   }
+  ],
+  "stands": "Controlled Drugs and Substances Act",
+  "type": "term",
+  "url": "https://laws-lois.justice.gc.ca/eng/acts/c-38.8/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Certifies family physicians.",
+  "id": "term:ca:cfpc",
+  "name": "CFPC",
+  "place": "place:ca",
+  "refs": [
+   "exam:ca:cfpc-certification"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:cfpc-fees"
+   }
+  ],
+  "stands": "College of Family Physicians of Canada",
+  "type": "term",
+  "url": "https://www.cfpc.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Canada's consolidated controlled substances rules, in force Oct 1, 2026.",
+  "id": "term:ca:csr",
+  "name": "CSR",
+  "place": "place:ca",
+  "refs": [
+   "rule:ca:csr-2026"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:csr"
+   }
+  ],
+  "stands": "Controlled Substances Regulations",
+  "type": "term",
+  "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors242-eng.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Combined federal and provincial sales tax in several provinces.",
+  "id": "term:ca:hst",
+  "name": "HST",
+  "place": "place:ca",
+  "refs": [
+   "fee:ca:psc-application"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:psc-faq"
+   }
+  ],
+  "stands": "Harmonized Sales Tax",
+  "type": "term",
+  "url": "https://www.canada.ca/en/revenue-agency.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "IC&RC-reciprocal addiction counsellor credential.",
+  "id": "term:ca:icadc",
+  "name": "ICADC",
+  "place": "place:ca",
+  "refs": [
+   "credential:ca:ccac"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:caccf-certs"
+   }
+  ],
+  "stands": "International Certified Alcohol and Drug Counsellor",
+  "type": "term",
+  "url": "https://caccf.ca/for-professionals/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Qualification granted after passing the MCCQE with a verified medical degree.",
+  "id": "term:ca:lmcc",
+  "name": "LMCC",
+  "place": "place:ca",
+  "refs": [
+   "requirement:ca:mccqe"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:mcc-fees"
+   }
+  ],
+  "stands": "Licentiate of the Medical Council of Canada",
+  "type": "term",
+  "url": "https://mcc.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Runs Canada's medical qualifying exams.",
+  "id": "term:ca:mcc",
+  "name": "MCC",
+  "place": "place:ca",
+  "refs": [
+   "organization:ca:mcc"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:mcc-fees"
+   }
+  ],
+  "stands": "Medical Council of Canada",
+  "type": "term",
+  "url": "https://mcc.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Canada's medical licensing knowledge exam.",
+  "id": "term:ca:mccqe",
+  "name": "MCCQE",
+  "place": "place:ca",
+  "refs": [
+   "exam:ca:mccqe"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:mcc-fees"
+   }
+  ],
+  "stands": "Medical Council of Canada Qualifying Examination",
+  "type": "term",
+  "url": "https://mcc.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A written exam format.",
+  "id": "term:ca:mcq",
+  "name": "MCQ",
+  "place": "place:ca",
+  "refs": [
+   "exam:ca:pebc-qualifying"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:pebc-fees"
+   }
+  ],
+  "stands": "Multiple-choice questions",
+  "type": "term",
+  "url": "https://pebc.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A practical exam made of timed clinical stations.",
+  "id": "term:ca:osce",
+  "name": "OSCE",
+  "place": "place:ca",
+  "refs": [
+   "exam:ca:pebc-qualifying"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:pebc-fees"
+   }
+  ],
+  "stands": "Objective Structured Clinical Examination",
+  "type": "term",
+  "url": "https://pebc.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Runs Canada's PA certification exam.",
+  "id": "term:ca:paccc",
+  "name": "PACCC",
+  "place": "place:ca",
+  "refs": [
+   "issuer:ca:paccc"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:paccc-exam"
+   }
+  ],
+  "stands": "Physician Assistant Certification Council of Canada",
+  "type": "term",
+  "url": "https://capa-acam.ca/paccc/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Canada's PA certification exam.",
+  "id": "term:ca:pace",
+  "name": "PACE",
+  "place": "place:ca",
+  "refs": [
+   "exam:ca:paccc-pace"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:paccc-exam"
+   }
+  ],
+  "stands": "Physician Assistant Entry to Practice Certification Examination",
+  "type": "term",
+  "url": "https://capa-acam.ca/paccc/pa-cert-exam"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "National pharmacy exam board.",
+  "id": "term:ca:pebc",
+  "name": "PEBC",
+  "place": "place:ca",
+  "refs": [
+   "exam:ca:pebc-qualifying"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:pebc-fees"
+   }
+  ],
+  "stands": "Pharmacy Examining Board of Canada",
+  "type": "term",
+  "url": "https://pebc.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Health Canada's case-by-case access route for drugs not sold in Canada.",
+  "id": "term:ca:sap",
+  "name": "SAP",
+  "place": "place:ca",
+  "refs": [
+   "rule:ca:sap-restricted-drugs"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:sap-psychedelic-notice"
+   }
+  ],
+  "stands": "Special Access Program",
+  "type": "term",
+  "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/special-access.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Citation prefix for federal regulations in Canada.",
+  "id": "term:ca:sor",
+  "name": "SOR",
+  "place": "place:ca",
+  "refs": [
+   "rule:ca:csr-2026"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:csr"
+   }
+  ],
+  "stands": "Statutory Orders and Regulations",
+  "type": "term",
+  "url": "https://gazette.gc.ca"
+ }
+]

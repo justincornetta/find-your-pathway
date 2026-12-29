@@ -1,0 +1,35 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Mo. Rev. Stat. §195.017; §579.015",
+  "id": "rule:us-mo:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-mo",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-mo:mo-psilocybin-summary"
+   },
+   {
+    "source": "source:us-mo:mo-hb1717-status"
+   },
+   {
+    "source": "source:us-mo:mo-hb1717-kcur"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I in Missouri, and possessing any amount is a class D felony punishable by up to 7 years in prison and a $10,000 fine. In 2026 the House passed HB 1717, which would have created a psilocybin and ibogaine research and treatment pathway for veterans and first responders, but it died in the Senate. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

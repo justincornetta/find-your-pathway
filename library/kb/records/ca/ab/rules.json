@@ -1,0 +1,95 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "CDSA s. 4 and Schedules I and III; Mental Health Services Protection Regulation, Alta Reg 114/2021, Part 4.1 (ss. 33 to 47)",
+  "id": "rule:ca-ab:baseline-legal-status",
+  "kind": "regulation",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:ca-ab",
+  "psychedelic": true,
+  "related": [
+   "rule:ca:cdsa",
+   "rule:ca:csr-2026",
+   "rule:ca:sap-restricted-drugs"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-mhspr"
+   },
+   {
+    "source": "source:ca-ab:ab-pdts-licensing"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd",
+   "ketamine",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal to possess without federal authorization. Alberta adds its own layer on top of federal law: since January 16, 2023, any clinic treating a psychiatric disorder with a designated psychedelic drug (including psilocybin, MDMA, LSD and ketamine used in psychedelic-assisted psychotherapy) must hold a provincial licence, appoint a psychiatrist as medical director and use only qualified regulated professionals as therapists. Approved clinical trials and ketamine used outside psychotherapy are exempt. Federal law governs possession everywhere in Canada: psilocybin, psilocin, LSD, DMT and mescaline are Schedule III and MDMA and ketamine Schedule I under the Controlled Drugs and Substances Act. Legal paths that exist anyway: Health Canada's Special Access Program, individual section 56 exemptions, authorized clinical trials, and ketamine prescribed by a licensed clinician.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Mental Health Services Protection Act, S.A. 2018, c. M-13.2 (Health Professions Act amendments, not proclaimed)",
+  "id": "rule:ca-ab:counselling-therapy-regulation",
+  "kind": "statute",
+  "name": "Regulation of counselling therapists",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-counselling-cap"
+   },
+   {
+    "source": "source:ca-ab:ab-acta"
+   },
+   {
+    "source": "source:ca-ab:ab-ccpa-regulation"
+   }
+  ],
+  "status": "unimplemented",
+  "summary": "The 2018 Act would have created a College of Counselling Therapy of Alberta, but the provision was never proclaimed. In March 2024 the province instead asked the College of Alberta Psychologists to regulate counselling therapists. As of late 2026 no regulation is in force: counselling therapy, addiction counselling and child and youth care counselling remain unregulated titles in Alberta, and practitioners rely on voluntary national certification.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Alta Reg 114/2021, Part 4.1 (added in 2022)",
+  "id": "rule:ca-ab:psychedelic-treatment-services",
+  "kind": "regulation",
+  "name": "Psychedelic drug treatment services licensing",
+  "place": "place:ca-ab",
+  "psychedelic": true,
+  "related": [
+   "rule:ca:sap-restricted-drugs",
+   "rule:ca:csr-2026"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-mhspr"
+   },
+   {
+    "source": "source:ca-ab:ab-mhspr-canlii"
+   },
+   {
+    "source": "source:ca-ab:ab-pdts-licensing"
+   },
+   {
+    "source": "source:ca-ab:ab-pat-factsheet"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd",
+   "ketamine",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "In force since January 16, 2023, the first provincial framework for psychedelic therapy in Canada. A provider treating a psychiatric disorder with a designated psychedelic drug needs a provincial licence and a psychiatrist as medical director. Only a psychiatrist, or a physician consulting a psychiatrist, may prescribe a psychedelic drug for a psychiatric disorder (ketamine outside psychotherapy excepted). Psychedelic doses must be given in an approved hospital, accredited facility or licensed clinic, except near the end of life, and patients must be monitored throughout the altered state. Therapists must be authorized for psychosocial intervention and registered with one of six colleges (occupational therapists, physicians, psychologists, registered nurses, psychiatric nurses or social workers), hold a clinical master's or doctorate or have five years treating PTSD or mood disorders, and have the training the medical director requires. Approved clinical trials are exempt but must be reported to the province. The drug itself still needs federal authorization, such as a Special Access Program letter.",
+  "type": "rule"
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "id": "source:bb:2cb-barbados",
+  "kind": "agency_page",
+  "name": "Is psilocybin legal in Barbados? (Cap. 131, First Schedule Part II; verified Oct 8, 2026)",
+  "place": "place:bb",
+  "publisher": "2CB.com",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://2cb.com/legality/psilocybin/barbados"
+ },
+ {
+  "id": "source:bb:cap-131",
+  "kind": "statute",
+  "name": "Drug Abuse (Prevention and Control) Act, Cap. 131",
+  "place": "place:bb",
+  "publisher": "Government of Barbados",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/statutes/DrugAbuse(PreventionandControl)CAP131.pdf"
+ },
+ {
+  "id": "source:bb:cap-372c",
+  "kind": "statute",
+  "name": "Paramedical Professions Act, Cap. 372C (First Schedule includes clinical and counselling psychology)",
+  "place": "place:bb",
+  "publisher": "Government of Barbados",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/statutes/ParamedicalProfessionsCAP372C.pdf"
+ },
+ {
+  "id": "source:bb:cap-372d",
+  "kind": "statute",
+  "name": "Pharmacy Act, Cap. 372D",
+  "place": "place:bb",
+  "publisher": "Government of Barbados",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "http://drugservice.gov.bb/fileadmin/filesDrug/templates/pdfs/Pharmacy%20Act.pdf"
+ },
+ {
+  "id": "source:bb:cap-373",
+  "kind": "statute",
+  "name": "Profession, Trade and Business Registration Act, Cap. 373 (Fourth Schedule fees; psychologist and pharmacist in Second Schedule Part I)",
+  "place": "place:bb",
+  "publisher": "Government of Barbados",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/statutes/Profession,TradeandBusinessRegistrationCAP373.pdf"
+ },
+ {
+  "id": "source:bb:cavehill-fees-2025",
+  "kind": "agency_page",
+  "name": "Undergraduate financial information 2025/2026: nationals of Barbados",
+  "place": "place:bb",
+  "publisher": "The University of the West Indies, Cave Hill Campus",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cavehill.uwi.edu/studentfinancing/wp-content/uploads/sites/95/Resources/Fees/CH_UG_FeeBooklet_2025-26.pdf"
+ },
+ {
+  "id": "source:bb:cavehill-llb",
+  "kind": "agency_page",
+  "name": "LL.B. degree (Bachelor of Laws): full-time, 3 years",
+  "place": "place:bb",
+  "publisher": "The University of the West Indies, Cave Hill (Faculty of Law)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cavehill.uwi.edu/law/programme/ll-b-degree-bachelor-of-laws/"
+ },
+ {
+  "id": "source:bb:hepo-financing",
+  "kind": "agency_page",
+  "name": "Barbados: financing for equity in higher education",
+  "place": "place:bb",
+  "publisher": "UNESCO International Institute for Higher Education in Latin America and the Caribbean",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://education-profiles.org/node/2070"
+ },
+ {
+  "id": "source:bb:pharmacy-council",
+  "kind": "agency_page",
+  "name": "Ministry of Health and Wellness: Pharmacy Council of Barbados",
+  "place": "place:bb",
+  "publisher": "Ministry of Health and Wellness, Barbados",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.health.gov.bb/Councils/Pharmacy-Council"
+ },
+ {
+  "id": "source:bb:ppc",
+  "kind": "agency_page",
+  "name": "Ministry of Health and Wellness: Paramedical Professions Council",
+  "place": "place:bb",
+  "publisher": "Ministry of Health and Wellness, Barbados",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.health.gov.bb/Councils/Paramedical-Professions-Council"
+ }
+]

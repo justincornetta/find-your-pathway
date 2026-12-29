@@ -1,0 +1,501 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:aprn-rx",
+  "id": "route:us-co:aprn-rx",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse with prescriptive authority (RXN)",
+  "place": "place:us-co",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-nursing"
+   },
+   {
+    "source": "source:us-co:crs-12-255-112"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-co:aprn-registry"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-co:rxn-p"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-co:rx-mentorship"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:cas",
+  "id": "route:us-co:cas",
+  "kind": "original",
+  "name": "Certified Addiction Specialist (CAS)",
+  "place": "place:us-co",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-co:bha-cac-handbook"
+   },
+   {
+    "source": "source:us-co:crs-12-245-804"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-co:behavioral-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-co:cac-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-co:cas-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ncac"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-co:jurisprudence"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:cat",
+  "id": "route:us-co:cat",
+  "kind": "original",
+  "name": "Certified Addiction Technician (CAT)",
+  "place": "place:us-co",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-co:bha-cac-handbook"
+   },
+   {
+    "source": "source:us-co:crs-12-245-804"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-co:hs-diploma"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-co:cac-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-co:cat-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ncac"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-co:jurisprudence"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:cpfs",
+  "fees": [
+   "fee:us-co:cpfs-registration",
+   "fee:us-co:cpfs-application"
+  ],
+  "id": "route:us-co:cpfs",
+  "kind": "original",
+  "name": "Certified Peer and Family Specialist (CPFS)",
+  "place": "place:us-co",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-co:copa-cpfs"
+   },
+   {
+    "source": "source:us-co:hcpf-peer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-co:cpfs-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:lac",
+  "id": "route:us-co:lac",
+  "kind": "original",
+  "name": "Licensed Addiction Counselor (LAC)",
+  "place": "place:us-co",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-co:bha-cac-handbook"
+   },
+   {
+    "source": "source:us-co:crs-12-245-804"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-co:addc"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-co:lac-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-co:mac-exam"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-co:jurisprudence"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:lcsw",
+  "fees": [
+   "fee:us-co:lcsw-application",
+   "fee:us-co:swc-application",
+   "fee:us-co:mh-jurisprudence"
+  ],
+  "id": "route:us-co:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-co",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-co:ccr-726-1-14"
+   },
+   {
+    "source": "source:us-co:msud-sw-flowchart"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-co:jurisprudence"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-co:lsw-or-swc"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-co:lcsw-hours"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:lmft",
+  "id": "route:us-co:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-co",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-co:aamft-co"
+   },
+   {
+    "source": "source:us-co:ccr-736-1-14"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-co:jurisprudence"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-co:mftc"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-co:lmft-hours"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:lpc",
+  "id": "route:us-co:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-co",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-co:mycoloradojourney-lpc"
+   },
+   {
+    "source": "source:us-co:ccr-737-1-14"
+   },
+   {
+    "source": "source:us-co:dpo-lpc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-co:jurisprudence"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-co:lpcc"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-co:lpc-hours"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us:nce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:pa",
+  "id": "route:us-co:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-co",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-pa"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-co:collaborative-agreement"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:pharmacist",
+  "id": "route:us-co:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-co",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-pharmacy"
+   },
+   {
+    "source": "source:us-co:dpo-pharmacy-vocal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-co:intern-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:physician",
+  "id": "route:us-co:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-co",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-physician"
+   },
+   {
+    "source": "source:us-co:crs-12-240-110"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-co:postgrad-year"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-co:malpractice"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:psychologist",
+  "fees": [
+   "fee:us-co:psy-application",
+   "fee:us-co:psy-license",
+   "fee:us-co:psy-jurisprudence",
+   "fee:us-co:psy-renewal"
+  ],
+  "id": "route:us-co:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-co",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-co:crs-12-245-304"
+   },
+   {
+    "source": "source:us-co:dpo-psychology"
+   },
+   {
+    "source": "source:us-co:odu-psy-disclosure"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-co:jurisprudence"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-co:psyc"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-co:psy-hours"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-co:rn",
+  "id": "route:us-co:rn",
+  "kind": "original",
+  "name": "Registered Nurse (RN) license",
+  "place": "place:us-co",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:us-co:dpo-nursing"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:nclex"
+   }
+  ],
+  "type": "route"
+ }
+]

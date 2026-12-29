@@ -1,0 +1,1553 @@
+[
+ {
+  "abbrev": "CPGP",
+  "checked": "2026-12-04",
+  "id": "credential:world:cpgp",
+  "issuer": "organization:world:asq",
+  "kind": "certification",
+  "name": "Certified Pharmaceutical GMP Professional (CPGP)",
+  "place": "place:world",
+  "scope": "International certification in pharmaceutical Good Manufacturing Practice; an open-book exam.",
+  "sources": [
+   {
+    "source": "source:world:asq-cpgp"
+   }
+  ],
+  "type": "credential",
+  "url": "https://asq.org/cert/pharmaceutical-gmp"
+ },
+ {
+  "amount": 450,
+  "audience": "member",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:world:cpgp",
+  "id": "fee:world:cpgp-member",
+  "name": "CPGP exam, ASQ member",
+  "notes": "Retake $350.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:asq-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 550,
+  "audience": "nonmember",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:world:cpgp",
+  "id": "fee:world:cpgp-nonmember",
+  "name": "CPGP exam, nonmember",
+  "notes": "Retake $350.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:asq-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:world:asq",
+  "kind": "certifying_body",
+  "name": "ASQ (American Society for Quality)",
+  "place": "place:world",
+  "role": "Awards the Certified Pharmaceutical GMP Professional (CPGP); exams are given worldwide through Prometric.",
+  "sources": [
+   {
+    "source": "source:world:asq-cpgp"
+   }
+  ],
+  "type": "organization",
+  "url": "https://asq.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:access-benefit-sharing",
+  "kind": "other",
+  "name": "Access and benefit-sharing with source communities",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:nagoya-protocol"
+   }
+  ],
+  "summary": "Research using plants, fungi or traditional knowledge from another country falls under the Nagoya Protocol: get prior informed consent and agree fair benefit-sharing with the providing country and communities.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:chemistry-degree",
+  "kind": "degree",
+  "name": "Degree in chemistry",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-chemists"
+   }
+  ],
+  "summary": "At least a bachelor's in chemistry or a related field; many research and development jobs need a master's or PhD.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:ku-bachelors-length"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Three years in England, Wales and Northern Ireland; four in Scotland.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "locator": "Annex D",
+      "quote": "full-time honours degrees usually take place over three years; in Scotland, they take place over four years",
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:qld-qualifications"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Bachelor's degrees in Europe are typically three or four years of full-time study.",
+    "sources": [
+     {
+      "quote": "first cycle (typically 180-240 ECTS credits)",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "quote": "60 ECTS credits are the equivalent of a full year of study",
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:cpgp-exam",
+  "kind": "exam",
+  "name": "Pass the CPGP exam",
+  "place": "place:world",
+  "refs": [
+   "credential:world:cpgp"
+  ],
+  "sources": [
+   {
+    "source": "source:world:asq-cpgp"
+   }
+  ],
+  "summary": "Computer-based exam given in testing windows through Prometric.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:gmp-experience",
+  "kind": "experience_hours",
+  "name": "Work experience in GMP areas",
+  "place": "place:world",
+  "quantity": {
+   "unit": "years",
+   "value": 5
+  },
+  "sources": [
+   {
+    "source": "source:world:asq-cpgp"
+   }
+  ],
+  "summary": "Five years of work in one or more areas of the CPGP body of knowledge (quality systems, manufacturing, laboratory controls, regulatory inspections).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:mycology-skills",
+  "kind": "skill",
+  "name": "Mushroom cultivation and sterile technique",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:us-or:ors-475a"
+   }
+  ],
+  "summary": "Sterile lab technique, substrate and strain management and record keeping. Learned through mycology courses and supervised work at a licensed manufacturer.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:pharmacology-phd",
+  "kind": "degree",
+  "name": "PhD in pharmacology or a related life science",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-medical-scientists"
+   }
+  ],
+  "summary": "Most pharmacologists hold a PhD in pharmacology, biology or a related life science; some also hold a medical degree.",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 5,
+    "note": "Median of 5.6 years from starting a doctoral program (2023).",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "locator": "All fields, since starting doctoral program",
+      "quote": "5.6",
+      "source": "source:us:ncses-sed-2023-time-to-degree"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:glasgow-scqf-levels"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 3,
+    "note": "Three to four years in the UK and Australia; longer in the US.",
+    "sources": [
+     {
+      "source": "source:us:ncses-sed-2023-time-to-degree"
+     },
+     {
+      "source": "source:gb:glasgow-scqf-levels"
+     },
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:pharmacovigilance-skills",
+  "kind": "skill",
+  "name": "Pharmacovigilance and drug safety knowledge",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:ich-e2e"
+   }
+  ],
+  "summary": "Adverse event case handling, safety signals and pharmacovigilance planning to the ICH E2E standard. Usually learned on the job after a life science, nursing or pharmacy degree.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:pharmacy-degree",
+  "kind": "degree",
+  "name": "Professional pharmacy degree",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-pharmacists"
+   }
+  ],
+  "summary": "A professional pharmacy degree (a Doctor of Pharmacy in the US; a master's-level pharmacy degree in many other countries).",
+  "tuitionLevel": [
+   "professional"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4,
+    "note": "Four professional years, plus at least two years of pre-pharmacy study if not done already.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "quote": "at least 2-years of specific pre-professional (undergraduate) coursework followed by 4-academic years",
+      "source": "source:us:aacp-pharmd-length"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4,
+    "note": "Four years of pharmacy school, after at least two years of university study.",
+    "places": [
+     "place:ca"
+    ],
+    "sources": [
+     {
+      "source": "source:ca:cpha-pharmd-position"
+     },
+     {
+      "source": "source:ca:ubc-pharmd"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 5,
+    "low": 5,
+    "note": "A four-year degree and a foundation training year.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:prospects-pharmacy"
+     },
+     {
+      "source": "source:gb:sheffield-health-programmes"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4,
+    "note": "Four to five years of pharmacy study, plus any required pre-pharmacy years.",
+    "sources": [
+     {
+      "source": "source:us:aacp-pharmd-length"
+     },
+     {
+      "source": "source:ca:cpha-pharmd-position"
+     },
+     {
+      "source": "source:gb:prospects-pharmacy"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:pharmacy-residency",
+  "kind": "supervised_hours",
+  "name": "Pharmacy residency",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-pharmacists"
+   }
+  ],
+  "summary": "Optional postgraduate residency training; the usual path into clinical and specialty pharmacy.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:pharmacy-tech-training",
+  "kind": "training_program",
+  "name": "Pharmacy technician training",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-pharmacy-technicians"
+   }
+  ],
+  "summary": "A recognized education or training program, or equivalent on-the-job experience; rules differ by country and state.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 2,
+    "low": 1,
+    "note": "Certificate programs usually take a year or less; some lead to a two-year associate's degree.",
+    "sources": [
+     {
+      "source": "source:world:bls-pharmacy-technicians"
+     },
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:psychiatric-pharmacy-experience",
+  "kind": "experience_hours",
+  "name": "Psychiatric pharmacy experience",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:us:bps-bcpp-eligibility"
+   }
+  ],
+  "summary": "For board certification in psychiatric pharmacy: four years of licensed practice with at least half in psychiatric pharmacy, or a PGY1 residency plus two such years, or a PGY2 psychiatric pharmacy residency.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 4,
+    "low": 3,
+    "note": "Four years of practice after licensure, or a first-year residency plus two years.",
+    "sources": [
+     {
+      "source": "source:us:bps-bcpp-eligibility"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:toxicology-experience",
+  "kind": "experience_hours",
+  "name": "Professional toxicology experience",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:us:abt-handbook"
+   }
+  ],
+  "summary": "For DABT certification: a doctorate plus three years of toxicology work, a master's plus seven, or a bachelor's plus ten.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 10,
+    "low": 3,
+    "note": "Three years after a doctorate, seven after a master's, ten after a bachelor's.",
+    "sources": [
+     {
+      "source": "source:us:abt-handbook"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "alsoIn": [
+   "industry",
+   "harm-reduction"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Analytical chemists usually hold a chemistry degree and run accredited lab methods; drug checking technicians test at the point of care and explain results with harm reduction advice, often without a chemistry degree.",
+    "role": "role:world:drug-checking-technician"
+   },
+   {
+    "difference": "Forensic chemists analyze casework evidence for courts in crime labs; analytical chemists test products and quality in pharmaceutical or regulated testing labs.",
+    "role": "role:world:forensic-chemist"
+   }
+  ],
+  "field": "pharmacology",
+  "id": "role:world:analytical-chemist",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data"
+  ],
+  "libraryOutcome": "drugdev",
+  "name": "Analytical or testing chemist",
+  "outlook": {
+   "growth": {
+    "code": "19-2031",
+    "percent": 6.4,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Chemists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:medicinal-chemist",
+   "role:world:gmp-quality-specialist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-chemists"
+   }
+  ],
+  "summary": "Tests what a substance contains and how strong it is. Works in pharmaceutical quality labs, regulated psilocybin and cannabis testing labs, and drug-checking services.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research",
+   "industry"
+  ],
+  "checked": "2026-12-04",
+  "field": "pharmacology",
+  "id": "role:world:drug-development-scientist",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data"
+  ],
+  "libraryOutcome": "drugdev",
+  "name": "Drug development scientist",
+  "outlook": {
+   "growth": {
+    "code": "19-1042",
+    "percent": 12.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Medical scientists, except epidemiologists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:regulatory-affairs-specialist",
+   "role:world:pharmacologist",
+   "role:world:clinical-research-associate"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-medical-scientists"
+   }
+  ],
+  "summary": "Moves a compound from the lab through trials toward approval: study design, regulatory strategy and manufacturing. The core role in psychedelic medicine companies.",
+  "supports": [
+   {
+    "library": "uwm",
+    "why": "Graduate training built for psychedelic drug development"
+   },
+   {
+    "library": "uwm-capstone",
+    "why": "Graduate training built for psychedelic drug development"
+   },
+   {
+    "library": "wisc-cpre",
+    "why": "Research centers doing psychedelic pharmacology and drug development"
+   },
+   {
+    "library": "ucdavis",
+    "why": "Research centers doing psychedelic pharmacology and drug development"
+   },
+   {
+    "library": "basel-liechti",
+    "why": "Research centers doing psychedelic pharmacology and drug development"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research",
+   "advocacy"
+  ],
+  "checked": "2026-12-04",
+  "field": "pharmacology",
+  "id": "role:world:ethnobotanist",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data",
+   "spirituality-and-ritual"
+  ],
+  "libraryOutcome": "anthro",
+  "name": "Ethnobotanist",
+  "outlook": {
+   "growth": {
+    "code": "19-1029",
+    "percent": 4.7,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Biological scientists, all other",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-social-scientist",
+   "role:world:mycologist-cultivator"
+  ],
+  "sources": [
+   {
+    "source": "source:world:nagoya-protocol"
+   }
+  ],
+  "substances": [
+   "ayahuasca",
+   "peyote",
+   "mescaline",
+   "ibogaine",
+   "psilocybin",
+   "dmt"
+  ],
+  "summary": "Studies how cultures use plants and fungi, including traditional psychedelic medicines. Works with Indigenous communities on research, conservation and fair benefit-sharing.",
+  "supports": [
+   {
+    "library": "exeter",
+    "why": "Programs and research groups covering the anthropology and traditional use of psychedelics"
+   },
+   {
+    "library": "ciis-bs",
+    "why": "Programs and research groups covering the anthropology and traditional use of psychedelics"
+   },
+   {
+    "library": "brazil",
+    "why": "Programs and research groups covering the anthropology and traditional use of psychedelics"
+   },
+   {
+    "library": "iceers",
+    "why": "Organizations working on traditional plant medicines, Indigenous reciprocity and conservation"
+   },
+   {
+    "library": "chacruna",
+    "why": "Organizations working on traditional plant medicines, Indigenous reciprocity and conservation"
+   },
+   {
+    "library": "indigenous-medicine-conservation-fund",
+    "why": "Organizations working on traditional plant medicines, Indigenous reciprocity and conservation"
+   },
+   {
+    "library": "takiwasi",
+    "why": "Organizations working on traditional plant medicines, Indigenous reciprocity and conservation"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry"
+  ],
+  "checked": "2026-12-04",
+  "field": "pharmacology",
+  "id": "role:world:gmp-quality-specialist",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data"
+  ],
+  "libraryOutcome": "drugdev",
+  "name": "GMP quality and manufacturing specialist",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:analytical-chemist",
+   "role:world:regulatory-affairs-specialist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:asq-cpgp"
+   }
+  ],
+  "summary": "Makes sure medicines are made to Good Manufacturing Practice. Trial-grade psilocybin, MDMA and other compounds must be made under GMP.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry"
+  ],
+  "checked": "2026-12-04",
+  "field": "pharmacology",
+  "id": "role:world:medicinal-chemist",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data"
+  ],
+  "libraryOutcome": "drugdev",
+  "name": "Medicinal chemist",
+  "outlook": {
+   "growth": {
+    "code": "19-2031",
+    "percent": 6.4,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Chemists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:pharmacologist",
+   "role:world:analytical-chemist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-chemists"
+   }
+  ],
+  "summary": "Designs and makes new drug molecules. In psychedelics: new compounds, shorter-acting analogues and non-hallucinogenic variants.",
+  "supports": [
+   {
+    "library": "uwm",
+    "why": "Graduate training built for psychedelic drug development"
+   },
+   {
+    "library": "uwm-capstone",
+    "why": "Graduate training built for psychedelic drug development"
+   },
+   {
+    "library": "wisc-cpre",
+    "why": "Research centers doing psychedelic pharmacology and drug development"
+   },
+   {
+    "library": "ucdavis",
+    "why": "Research centers doing psychedelic pharmacology and drug development"
+   },
+   {
+    "library": "basel-liechti",
+    "why": "Research centers doing psychedelic pharmacology and drug development"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry"
+  ],
+  "checked": "2026-12-04",
+  "field": "pharmacology",
+  "id": "role:world:mycologist-cultivator",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data",
+   "business-and-building"
+  ],
+  "libraryOutcome": "drugdev",
+  "name": "Mycologist or psilocybin cultivator",
+  "outlook": {
+   "psychedelicWork": "emerging",
+   "why": "This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:analytical-chemist",
+   "role:world:ethnobotanist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:ors-475a"
+   }
+  ],
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Grows and studies fungi. Licensed psilocybin manufacturers employ cultivators where it is legal; mycologists also work in research and natural products.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Psychiatric pharmacists are licensed pharmacists who add psychiatric practice experience and the BCPP board certification.",
+    "role": "role:world:psychiatric-pharmacist"
+   },
+   {
+    "difference": "Compounding pharmacists are licensed pharmacists who prepare custom medicines; sterile compounding has its own board certification (BCSCP).",
+    "role": "role:world:compounding-pharmacist"
+   }
+  ],
+  "field": "pharmacology",
+  "id": "role:world:pharmacist",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data",
+   "one-on-one-care"
+  ],
+  "libraryOutcome": "drugdev",
+  "licensed": true,
+  "name": "Pharmacist",
+  "outlook": {
+   "growth": {
+    "code": "29-1051",
+    "percent": 5.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Pharmacists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:psychiatric-pharmacist",
+   "role:world:pharmacy-technician"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-pharmacists"
+   }
+  ],
+  "summary": "Dispenses medicines and advises on safe use. Pharmacists handle esketamine and ketamine today and would dispense any approved psychedelic medicine.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Pharmacologists mostly study drugs in the lab and in models; clinical pharmacologists study how drugs act in people, during trials and in care.",
+    "role": "role:world:clinical-pharmacologist"
+   }
+  ],
+  "field": "pharmacology",
+  "id": "role:world:pharmacologist",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data"
+  ],
+  "libraryOutcome": "drugdev",
+  "name": "Pharmacologist",
+  "outlook": {
+   "growth": {
+    "code": "19-1042",
+    "percent": 12.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Medical scientists, except epidemiologists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:psychedelic-neuroscientist",
+   "role:world:drug-development-scientist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-medical-scientists"
+   }
+  ],
+  "summary": "Studies how drugs act on the body and brain. Psychedelic pharmacology covers receptor targets, dosing, interactions and new compounds.",
+  "supports": [
+   {
+    "library": "uwm",
+    "why": "Graduate training built for psychedelic drug development"
+   },
+   {
+    "library": "uwm-capstone",
+    "why": "Graduate training built for psychedelic drug development"
+   },
+   {
+    "library": "wisc-cpre",
+    "why": "Research centers doing psychedelic pharmacology and drug development"
+   },
+   {
+    "library": "ucdavis",
+    "why": "Research centers doing psychedelic pharmacology and drug development"
+   },
+   {
+    "library": "basel-liechti",
+    "why": "Research centers doing psychedelic pharmacology and drug development"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry",
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "field": "pharmacology",
+  "id": "role:world:pharmacovigilance-specialist",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data"
+  ],
+  "libraryOutcome": "drugdev",
+  "name": "Pharmacovigilance or drug safety specialist",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:clinical-research-associate",
+   "role:world:toxicologist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:ich-e2e"
+   }
+  ],
+  "summary": "Tracks and reports side effects during trials and after approval. Every psychedelic medicine program needs a drug safety function.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "pharmacology",
+  "id": "role:world:pharmacy-technician",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data"
+  ],
+  "libraryOutcome": "drugdev",
+  "name": "Pharmacy technician",
+  "outlook": {
+   "growth": {
+    "code": "29-2052",
+    "percent": 6.4,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Pharmacy technicians",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:pharmacist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-pharmacy-technicians"
+   }
+  ],
+  "summary": "Prepares and dispenses medicines under a pharmacist. An accessible entry point into pharmacy, including compounding pharmacies that prepare ketamine.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical"
+  ],
+  "checked": "2026-12-18",
+  "distinctions": [
+   {
+    "difference": "Psychiatric pharmacists are licensed pharmacists who add psychiatric practice experience and the BCPP board certification.",
+    "role": "role:world:pharmacist"
+   }
+  ],
+  "field": "pharmacology",
+  "id": "role:world:psychiatric-pharmacist",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data",
+   "one-on-one-care"
+  ],
+  "libraryOutcome": "drugdev",
+  "licenseVia": [
+   "role:world:pharmacist"
+  ],
+  "licensed": true,
+  "name": "Psychiatric pharmacist",
+  "outlook": {
+   "growth": {
+    "code": "29-1051",
+    "percent": 5.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Pharmacists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:psychiatrist",
+   "role:world:psychiatric-nurse-practitioner",
+   "role:world:ketamine-assisted-clinician"
+  ],
+  "sources": [
+   {
+    "source": "source:us:bps-bcpp-eligibility"
+   }
+  ],
+  "summary": "Specializes in medicines for mental health. Covers interactions, medication tapering before psychedelic treatment, and serving on trial and treatment teams.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research",
+   "harm-reduction"
+  ],
+  "checked": "2026-12-04",
+  "field": "pharmacology",
+  "id": "role:world:toxicologist",
+  "interests": [
+   "plants-and-chemistry",
+   "science-and-data"
+  ],
+  "libraryOutcome": "drugdev",
+  "name": "Toxicologist",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:pharmacologist",
+   "role:world:pharmacovigilance-specialist"
+  ],
+  "sources": [
+   {
+    "source": "source:us:abt-handbook"
+   }
+  ],
+  "summary": "Studies how substances cause harm and at what doses. Needed for drug safety studies, poison centers and harm reduction evidence.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:analytical-chemist-typical",
+  "kind": "typical",
+  "name": "Typical road to analytical chemistry",
+  "place": "place:world",
+  "role": "role:world:analytical-chemist",
+  "sources": [
+   {
+    "source": "source:world:bls-chemists"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:chemistry-degree"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:lab-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:drug-development-typical",
+  "kind": "typical",
+  "name": "Typical road to drug development",
+  "place": "place:world",
+  "role": "role:world:drug-development-scientist",
+  "sources": [
+   {
+    "source": "source:world:bls-medical-scientists"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:graduate-research-degree"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:gcp-training"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:regulatory-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:ethnobotanist-typical",
+  "kind": "typical",
+  "name": "Typical road to ethnobotany",
+  "place": "place:world",
+  "role": "role:world:ethnobotanist",
+  "sources": [
+   {
+    "source": "source:world:nagoya-protocol"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:social-science-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:graduate-research-degree"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:access-benefit-sharing"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:world:cpgp",
+  "fees": [
+   "fee:world:cpgp-member",
+   "fee:world:cpgp-nonmember"
+  ],
+  "id": "route:world:gmp-typical",
+  "kind": "typical",
+  "name": "Typical road to GMP quality",
+  "place": "place:world",
+  "role": "role:world:gmp-quality-specialist",
+  "sources": [
+   {
+    "source": "source:world:asq-cpgp"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:gmp-experience"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:cpgp-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:medicinal-chemist-typical",
+  "kind": "typical",
+  "name": "Typical road to medicinal chemistry",
+  "place": "place:world",
+  "role": "role:world:medicinal-chemist",
+  "sources": [
+   {
+    "source": "source:world:bls-chemists"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:chemistry-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:graduate-research-degree"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:schedule-i-authority"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:mycologist-typical",
+  "kind": "typical",
+  "name": "Typical road to mycology and cultivation",
+  "place": "place:world",
+  "role": "role:world:mycologist-cultivator",
+  "sources": [
+   {
+    "source": "source:us-or:ors-475a"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:mycology-skills"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:legal-psychedelic-setting"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:pharmacist-typical",
+  "kind": "typical",
+  "name": "Typical road to pharmacy",
+  "place": "place:world",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:world:bls-pharmacists"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:pharmacy-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:pharmacologist-typical",
+  "kind": "typical",
+  "name": "Typical road to pharmacology",
+  "place": "place:world",
+  "role": "role:world:pharmacologist",
+  "sources": [
+   {
+    "source": "source:world:bls-medical-scientists"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pharmacology-phd"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:research-fellowship"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:schedule-i-authority"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:pharmacovigilance-typical",
+  "kind": "typical",
+  "name": "Typical road to pharmacovigilance",
+  "place": "place:world",
+  "role": "role:world:pharmacovigilance-specialist",
+  "sources": [
+   {
+    "source": "source:world:ich-e2e"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:gcp-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:pharmacovigilance-skills"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:pharmacy-technician-typical",
+  "kind": "typical",
+  "name": "Typical road to pharmacy technician",
+  "place": "place:world",
+  "role": "role:world:pharmacy-technician",
+  "sources": [
+   {
+    "source": "source:world:bls-pharmacy-technicians"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-tech-training"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:professional-license"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:psychiatric-pharmacist-typical",
+  "kind": "typical",
+  "name": "Typical road to psychiatric pharmacy",
+  "place": "place:world",
+  "role": "role:world:psychiatric-pharmacist",
+  "sources": [
+   {
+    "source": "source:us:bps-bcpp-eligibility"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:pharmacy-residency"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:psychiatric-pharmacy-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:toxicologist-typical",
+  "kind": "typical",
+  "name": "Typical road to toxicology",
+  "place": "place:world",
+  "role": "role:world:toxicologist",
+  "sources": [
+   {
+    "source": "source:us:abt-handbook"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pharmacology-phd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:toxicology-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:world:asq-cpgp",
+  "kind": "agency_page",
+  "name": "ASQ: Pharmaceutical GMP Professional Certification (CPGP)",
+  "place": "place:world",
+  "publisher": "organization:world:asq",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://asq.org/cert/pharmaceutical-gmp"
+ },
+ {
+  "id": "source:world:asq-fees",
+  "kind": "fee_schedule",
+  "name": "ASQ: Apply for certification (fees)",
+  "place": "place:world",
+  "publisher": "organization:world:asq",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://asq.org/cert/apply-certification"
+ },
+ {
+  "id": "source:world:bls-chemists",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Chemists and Materials Scientists",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/life-physical-and-social-science/chemists-and-materials-scientists.htm"
+ },
+ {
+  "id": "source:world:bls-medical-scientists",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Medical Scientists",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm"
+ },
+ {
+  "id": "source:world:bls-pharmacists",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Pharmacists",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/healthcare/pharmacists.htm"
+ },
+ {
+  "id": "source:world:bls-pharmacy-technicians",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Pharmacy Technicians",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/healthcare/pharmacy-technicians.htm"
+ },
+ {
+  "id": "source:world:ich-e2e",
+  "kind": "standard_doc",
+  "name": "ICH E2E Pharmacovigilance Planning (EMA page)",
+  "place": "place:world",
+  "publisher": "International Council for Harmonisation",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ema.europa.eu/sl/node/68997"
+ },
+ {
+  "id": "source:world:nagoya-protocol",
+  "kind": "agency_page",
+  "name": "CBD: About the Nagoya Protocol on Access and Benefit-sharing",
+  "place": "place:world",
+  "publisher": "Secretariat of the Convention on Biological Diversity",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cbd.int/abs/about/default.shtml"
+ }
+]

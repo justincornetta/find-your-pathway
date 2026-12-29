@@ -1,0 +1,272 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Kentucky's certified addiction counselor level.",
+  "id": "term:us-ky:cadc",
+  "name": "CADC",
+  "place": "place:us-ky",
+  "refs": [
+   "credential:us-ky:lcadc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lcadc-instr"
+   }
+  ],
+  "stands": "Certified Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://adc.ky.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Kentucky APRN-physician prescribing agreement, one for non-controlled drugs and one for controlled substances.",
+  "id": "term:us-ky:capa",
+  "name": "CAPA",
+  "place": "place:us-ky",
+  "refs": [
+   "credential:us-ky:aprn"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ky:ky-kbn-rx"
+   }
+  ],
+  "stands": "Collaborative Agreement for Prescriptive Authority",
+  "type": "term",
+  "url": "https://kbn.ky.gov/advanced-practice-registered-nurse/Pages/prescriptive-authority.aspx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Kentucky APRN-physician agreement for controlled substance prescribing.",
+  "id": "term:us-ky:capa-cs",
+  "name": "CAPA-CS",
+  "place": "place:us-ky",
+  "refs": [
+   "credential:us-ky:aprn"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ky:ky-kbn-rx"
+   }
+  ],
+  "stands": "Collaborative Agreement for Prescriptive Authority, Controlled Substances",
+  "type": "term",
+  "url": "https://kbn.ky.gov/advanced-practice-registered-nurse/Pages/prescriptive-authority.aspx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Kentucky APRN-physician agreement for non-controlled prescribing.",
+  "id": "term:us-ky:capa-ns",
+  "name": "CAPA-NS",
+  "place": "place:us-ky",
+  "refs": [
+   "credential:us-ky:aprn"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ky:ky-kbn-rx"
+   }
+  ],
+  "stands": "Collaborative Agreement for Prescriptive Authority, Nonscheduled legend drugs",
+  "type": "term",
+  "url": "https://kbn.ky.gov/advanced-practice-registered-nurse/Pages/prescriptive-authority.aspx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Kentucky's state peer certification.",
+  "id": "term:us-ky:cpss",
+  "name": "CPSS",
+  "place": "place:us-ky",
+  "refs": [
+   "credential:us-ky:cpss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ky:ky-908-2-220"
+   }
+  ],
+  "stands": "Certified Peer Support Specialist",
+  "type": "term",
+  "url": "https://dbhdid.ky.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Kentucky's behavioral health agency.",
+  "id": "term:us-ky:dbhdid",
+  "name": "DBHDID",
+  "place": "place:us-ky",
+  "refs": [
+   "issuer:us-ky:dbhdid"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ky:ky-908-2-220"
+   }
+  ],
+  "stands": "Department for Behavioral Health, Developmental and Intellectual Disabilities",
+  "type": "term",
+  "url": "https://dbhdid.ky.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Citation prefix for Kentucky regulations.",
+  "id": "term:us-ky:kar",
+  "name": "KAR",
+  "place": "place:us-ky",
+  "refs": [
+   "credential:us-ky:lpcc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lpcc-app"
+   }
+  ],
+  "stands": "Kentucky Administrative Regulations",
+  "type": "term",
+  "url": "https://apps.legislature.ky.gov/law/kar"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses Kentucky addiction counselors.",
+  "id": "term:us-ky:kbadc",
+  "name": "KBADC",
+  "place": "place:us-ky",
+  "refs": [
+   "issuer:us-ky:adc-board"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lcadc-instr"
+   }
+  ],
+  "stands": "Kentucky Board of Alcohol and Drug Counselors",
+  "type": "term",
+  "url": "https://adc.ky.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses Kentucky nurses and APRNs.",
+  "id": "term:us-ky:kbn",
+  "name": "KBN",
+  "place": "place:us-ky",
+  "refs": [
+   "issuer:us-ky:nursing-board"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ky:ky-kbn-rx"
+   }
+  ],
+  "stands": "Kentucky Board of Nursing",
+  "type": "term",
+  "url": "https://kbn.ky.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Citation prefix for Kentucky statutes.",
+  "id": "term:us-ky:krs",
+  "name": "KRS",
+  "place": "place:us-ky",
+  "refs": [
+   "rule:us-ky:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ky:ky-psilocybin-summary"
+   }
+  ],
+  "stands": "Kentucky Revised Statutes",
+  "type": "term",
+  "url": "https://apps.legislature.ky.gov/law/statutes/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Kentucky's bachelor's-level addiction counselor license.",
+  "id": "term:us-ky:ladc",
+  "name": "LADC",
+  "place": "place:us-ky",
+  "refs": [
+   "credential:us-ky:lcadc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lcadc-instr"
+   }
+  ],
+  "stands": "Licensed Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://adc.ky.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Kentucky's master's-level addiction counselor license.",
+  "id": "term:us-ky:lcadc",
+  "name": "LCADC",
+  "place": "place:us-ky",
+  "refs": [
+   "credential:us-ky:lcadc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lcadc-instr"
+   }
+  ],
+  "stands": "Licensed Clinical Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://adc.ky.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Kentucky's associate counselor license.",
+  "id": "term:us-ky:lpca",
+  "name": "LPCA",
+  "place": "place:us-ky",
+  "refs": [
+   "credential:us-ky:lpcc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lpcc-app"
+   }
+  ],
+  "stands": "Licensed Professional Counselor Associate",
+  "type": "term",
+  "url": "https://lpc.ky.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Kentucky's independent counselor license.",
+  "id": "term:us-ky:lpcc",
+  "name": "LPCC",
+  "place": "place:us-ky",
+  "refs": [
+   "credential:us-ky:lpcc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ky:ky-lpcc-app"
+   }
+  ],
+  "stands": "Licensed Professional Clinical Counselor",
+  "type": "term",
+  "url": "https://lpc.ky.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "KBADC registration for substance use peers.",
+  "id": "term:us-ky:radpss",
+  "name": "RADPSS",
+  "place": "place:us-ky",
+  "refs": [
+   "credential:us-ky:cpss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ky:ky-908-2-220"
+   }
+  ],
+  "stands": "Registered Alcohol and Drug Peer Support Specialist",
+  "type": "term",
+  "url": "https://adc.ky.gov"
+ }
+]

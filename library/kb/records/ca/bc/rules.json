@@ -1,0 +1,83 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "CDSA s. 4 and Schedules I and III; s. 56(1) exemption to British Columbia (expired January 31, 2026)",
+  "id": "rule:ca-bc:baseline-legal-status",
+  "kind": "regulation",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:ca-bc",
+  "psychedelic": true,
+  "related": [
+   "rule:ca:cdsa",
+   "rule:ca:csr-2026",
+   "rule:ca:sap-restricted-drugs"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-decrim"
+   },
+   {
+    "source": "source:ca-bc:bc-cpsbc-ketamine-iv"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd",
+   "ketamine",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal to possess without federal authorization. British Columbia's three-year decriminalization pilot (up to 2.5 grams of opioids, cocaine, methamphetamine and MDMA) expired on January 31, 2026 and was not renewed, and it never covered psilocybin. The province has no psychedelic licensing scheme; ketamine clinics follow College of Physicians and Surgeons of BC standards. Federal law governs possession everywhere in Canada: psilocybin, psilocin, LSD, DMT and mescaline are Schedule III and MDMA and ketamine Schedule I under the Controlled Drugs and Substances Act. Legal paths that exist anyway: Health Canada's Special Access Program, individual section 56 exemptions, authorized clinical trials, and ketamine prescribed by a licensed clinician.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "CPSBC accreditation standards (IV ketamine) and interim guidance (other routes)",
+  "id": "rule:ca-bc:ketamine-standards",
+  "kind": "guidance",
+  "name": "CPSBC ketamine standards for mood disorders",
+  "place": "place:ca-bc",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-cpsbc-ketamine-iv"
+   },
+   {
+    "source": "source:ca-bc:bc-cpsbc-ketamine-ig"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "ketamine"
+  ],
+  "summary": "Intravenous ketamine for mood disorders outside a hospital must be given in a facility accredited under CPSBC's non-hospital facilities program, which sets standards for staff, monitoring and equipment. Intramuscular, oral, sublingual and intranasal ketamine in physicians' offices are covered by separate CPSBC interim guidance. British Columbia has no provincial licensing scheme for psilocybin or MDMA therapy; access runs through federal Special Access Program authorizations and trials.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Health Professions and Occupations Act, S.B.C. 2022, c. 43; B.C. Reg. 131/2025, Part 10",
+  "id": "rule:ca-bc:psychotherapy-regulation",
+  "kind": "regulation",
+  "name": "Regulation of psychotherapy",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-psychotherapy-qa"
+   },
+   {
+    "source": "source:ca-bc:bc-chcpbc-psychotherapy"
+   },
+   {
+    "source": "source:ca-bc:bc-hcpr-nif"
+   },
+   {
+    "source": "source:ca-bc:bc-psychotherapy-ra"
+   }
+  ],
+  "status": "adopted_pending",
+  "summary": "Psychotherapy was designated a health profession in July 2024 and will be regulated by the College of Health and Care Professionals of BC from November 29, 2027, when Part 10 of the Health and Care Professionals Regulation takes effect. The ministry has also consulted on making high-risk psychotherapeutic interventions a restricted activity. Until then counselling and psychotherapy titles are unregulated, and most counsellors hold the voluntary RCC designation.",
+  "type": "rule"
+ }
+]

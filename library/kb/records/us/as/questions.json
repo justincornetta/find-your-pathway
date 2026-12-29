@@ -1,0 +1,209 @@
+[
+ {
+  "about": [
+   "issuer:us-as:hsrb"
+  ],
+  "askOf": "issuer:us-as:hsrb",
+  "checked": "2026-12-04",
+  "id": "question:us-as:counselor-credential",
+  "name": "American Samoa does not license professional counselors. Which credential do counselors practice under?",
+  "notes": "No counseling board exists.",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-liberty"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-as:csac"
+  ],
+  "askOf": "issuer:us-as:psamhcb",
+  "checked": "2026-12-04",
+  "id": "question:us-as:csac-fees",
+  "name": "What does the Certified Substance Abuse Counselor (CSAC) cost to apply for and renew?",
+  "notes": "The regional certification board publishes no application, exam or renewal amounts.",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-icrc"
+   },
+   {
+    "source": "source:us-as:as-pbhcc"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:us-as:hsrb"
+  ],
+  "askOf": "issuer:us-as:hsrb",
+  "checked": "2026-12-04",
+  "id": "question:us-as:mft-credential",
+  "name": "American Samoa does not license marriage and family therapists. Which credential do family therapists practice under?",
+  "notes": "The health services rules list no marriage and family therapy occupation.",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   },
+   {
+    "source": "source:us-as:as-liberty"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-as:np"
+  ],
+  "askOf": "issuer:us-as:hsrb",
+  "checked": "2026-12-04",
+  "id": "question:us-as:np-fees",
+  "name": "What does the Nurse Practitioner license cost to apply for and renew?",
+  "notes": "American Samoa's health licensing rules set no fee amounts, and the Health Services Regulatory Board publishes no fee schedule.",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-as:pa"
+  ],
+  "askOf": "issuer:us-as:hsrb",
+  "checked": "2026-12-04",
+  "id": "question:us-as:pa-fees",
+  "name": "What does the Physician Assistant license cost to apply for and renew?",
+  "notes": "American Samoa's health licensing rules set no fee amounts, and the Health Services Regulatory Board publishes no fee schedule.",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-as:pharmacist"
+  ],
+  "askOf": "issuer:us-as:hsrb",
+  "checked": "2026-12-04",
+  "id": "question:us-as:pharmacist-fees",
+  "name": "What does the Pharmacist license cost to apply for and renew?",
+  "notes": "American Samoa's health licensing rules set no fee amounts, and the Health Services Regulatory Board publishes no fee schedule.",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-as:physician"
+  ],
+  "askOf": "issuer:us-as:hsrb",
+  "checked": "2026-12-04",
+  "id": "question:us-as:physician-fees",
+  "name": "What does the License to practice medicine cost to apply for and renew?",
+  "notes": "American Samoa's health licensing rules set no fee amounts, and the Health Services Regulatory Board publishes no fee schedule.",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-as:prs"
+  ],
+  "askOf": "issuer:us-as:psamhcb",
+  "checked": "2026-12-04",
+  "id": "question:us-as:prs-fees",
+  "name": "What does the Peer Recovery Specialist (PRS) cost to apply for and renew?",
+  "notes": "The regional certification board publishes no application, exam or renewal amounts.",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-icrc"
+   },
+   {
+    "source": "source:us-as:as-pbhcc"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-as:psychologist"
+  ],
+  "askOf": "issuer:us-as:hsrb",
+  "checked": "2026-12-04",
+  "id": "question:us-as:psychologist-fees",
+  "name": "What does the Licensed Clinical Psychologist cost to apply for and renew?",
+  "notes": "American Samoa's health licensing rules set no fee amounts, and the Health Services Regulatory Board publishes no fee schedule.",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-as:sw"
+  ],
+  "askOf": "issuer:us-as:hsrb",
+  "checked": "2026-12-04",
+  "id": "question:us-as:sw-fees",
+  "name": "What does the Licensed Social Worker cost to apply for and renew?",
+  "notes": "American Samoa's health licensing rules set no fee amounts, and the Health Services Regulatory Board publishes no fee schedule.",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-as:sw"
+  ],
+  "askOf": "issuer:us-as:hsrb",
+  "checked": "2026-12-04",
+  "id": "question:us-as:sw-levels-verify",
+  "name": "What levels of social work license does the board issue, and what does each require?",
+  "notes": "Parked Dec 7, 2026: the published rules (ASAC 31.0403) refer to social work licensing levels without defining them, and the board publishes no requirements page. Ask the Health Services Regulatory Board.",
+  "place": "place:us-as",
+  "sources": [
+   {
+    "source": "source:us-as:as-asac-31-4"
+   }
+  ],
+  "status": "parked",
+  "type": "question"
+ }
+]

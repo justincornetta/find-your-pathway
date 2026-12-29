@@ -1,0 +1,124 @@
+[
+ {
+  "id": "source:si:euda-penalties",
+  "kind": "dataset",
+  "name": "EUDA: Penalties for drug law offences at a glance (possession for personal use; updated Sept 4, 2024)",
+  "notes": "Data submitted by national legal correspondents; amounts may predate later amendments.",
+  "place": "place:si",
+  "publisher": "European Union Drugs Agency",
+  "retrieved": "2026-12-07",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://www.euda.europa.eu/publications/topic-overviews/content/drug-law-penalties-at-a-glance_en"
+ },
+ {
+  "id": "source:si:gov-drzavna-stipendija",
+  "kind": "agency_page",
+  "name": "Državna štipendija: cenzus in višina",
+  "place": "place:si",
+  "publisher": "Vlada Republike Slovenije",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.gov.si/teme/drzavna-stipendija/"
+ },
+ {
+  "id": "source:si:inst-krim-psychedelics",
+  "kind": "agency_page",
+  "name": "Institute of Criminology, Ljubljana: unofficial psychedelic-assisted therapy in the Slovenian legal framework (2023-2026)",
+  "place": "place:si",
+  "publisher": "Inštitut za kriminologijo pri Pravni fakulteti v Ljubljani",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.inst-krim.si/en/project/unofficial-psychedelic-assisted-therapy-in-slovenian-legal-framework/"
+ },
+ {
+  "id": "source:si:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:si",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:si:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Slovenia: Odvetnik",
+  "place": "place:si",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/657307"
+ },
+ {
+  "id": "source:si:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Slovenia: Diplomirana medicinska sestra / diplomirani zdravstvenik (nurse responsible for general care)",
+  "place": "place:si",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655582"
+ },
+ {
+  "id": "source:si:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Slovenia: Delovni terapevt (occupational therapist)",
+  "place": "place:si",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656988"
+ },
+ {
+  "id": "source:si:wfot-working-in",
+  "kind": "agency_page",
+  "name": "Working in Slovenia: registration requirements for occupational therapists",
+  "place": "place:si",
+  "publisher": "World Federation of Occupational Therapists",
+  "retrieved": "2026-12-22",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://wfot.org/member-organisations/slovenia-slovenian-association-of-occupational-therapists"
+ },
+ {
+  "id": "source:si:zbornica-register",
+  "kind": "agency_page",
+  "name": "Zbornica – Zveza: entry in the register and licence for registered nurses",
+  "place": "place:si",
+  "publisher": "Nurses and Midwives Association of Slovenia (Zbornica – Zveza), register and licences",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://zbornica-zveza.si/register/"
+ },
+ {
+  "id": "source:si:zzs-dues",
+  "kind": "regulation",
+  "name": "Decision on membership fees of the Medical Chamber of Slovenia (consolidated; applies from 2023)",
+  "place": "place:si",
+  "publisher": "PISRS",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://pisrs.si/pregledPredpisa?id=SKLE6761&tab=analiticni"
+ },
+ {
+  "id": "source:si:zzs-register",
+  "kind": "agency_page",
+  "name": "Medical Chamber of Slovenia: register entry and membership",
+  "place": "place:si",
+  "publisher": "Zdravniška zbornica Slovenije",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.zdravniskazbornica.si/register-in-licence/clanstvo-in-registracija"
+ }
+]

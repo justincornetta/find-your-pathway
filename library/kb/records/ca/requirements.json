@@ -1,0 +1,253 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:ca:bar-admission-program",
+  "kind": "supervised_hours",
+  "name": "The law society's bar admission program and articling",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "summary": "A bar admission course or practice-readiness program, plus articling or a law practice program, as the law society sets.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:ca:ccac-exam",
+  "kind": "exam",
+  "name": "Pass the CCAC exam",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:caccf-certs"
+   }
+  ],
+  "summary": "150 multiple-choice questions, proctored online.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:ca:ccac-experience",
+  "kind": "supervised_hours",
+  "name": "4,000 hours of supervised addiction counselling, 270 education hours and 300 hours of supervision",
+  "place": "place:ca",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
+  "sources": [
+   {
+    "source": "source:ca:caccf-certs"
+   }
+  ],
+  "summary": "Two years' full-time equivalent within the past five years, with at least ten hours of supervision in each of the Twelve Core Functions.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:ca:ccc",
+  "kind": "holds_credential",
+  "name": "Hold the Canadian Certified Counsellor designation",
+  "place": "place:ca",
+  "refs": [
+   "credential:ca:ccc"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:ccpa-ccc-form"
+   }
+  ],
+  "summary": "Some provincial regulators accept or ask for the CCC.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:ca:ccpss-hours",
+  "kind": "experience_hours",
+  "name": "500 hours of peer support work and approved training",
+  "place": "place:ca",
+  "quantity": {
+   "unit": "hours",
+   "value": 500
+  },
+  "sources": [
+   {
+    "source": "source:ca:caccf-certs"
+   }
+  ],
+  "summary": "Plus a supervisor evaluation and a character reference confirming at least two years of recovery.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:ca:mccqe",
+  "kind": "exam",
+  "name": "Pass the MCCQE",
+  "place": "place:ca",
+  "refs": [
+   "exam:ca:mccqe"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:mcc-fees"
+   }
+  ],
+  "summary": "The Medical Council of Canada's qualifying exam; a pass and a verified medical degree lead to the LMCC.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:ca:nclex-rn",
+  "kind": "exam",
+  "name": "Pass the NCLEX-RN",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:ccrnr-registered-nurses"
+   }
+  ],
+  "summary": "The national entry-to-practice exam for registered nurses everywhere in Canada except Quebec.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:ca:notce",
+  "kind": "exam",
+  "name": "Pass the National Occupational Therapy Certification Exam (NOTCE)",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "summary": "The national exam needed to register as an occupational therapist anywhere in Canada except Quebec.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:ca:paccc",
+  "kind": "exam",
+  "name": "Pass the PACCC PA certification exam",
+  "place": "place:ca",
+  "refs": [
+   "exam:ca:paccc-pace"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:paccc-exam"
+   },
+   {
+    "source": "source:ca:paccc-eligibility"
+   }
+  ],
+  "summary": "Open to CAPA members who graduated from a recognized Canadian PA program (or an accredited U.S. PA program with NCCPA certification).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:ca:pebc",
+  "kind": "exam",
+  "name": "Pass the PEBC Pharmacist Qualifying Examination",
+  "place": "place:ca",
+  "refs": [
+   "exam:ca:pebc-qualifying"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:pebc-fees"
+   }
+  ],
+  "summary": "Part I (MCQ) and Part II (OSCE), required for pharmacist licensure outside Quebec.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:ca:psc-hours",
+  "kind": "experience_hours",
+  "name": "200 hours of formalized peer support, then written and verbal assessments",
+  "place": "place:ca",
+  "quantity": {
+   "unit": "hours",
+   "value": 200
+  },
+  "sources": [
+   {
+    "source": "source:ca:psc-faq"
+   }
+  ],
+  "summary": "Without the 200 hours, candidates who pass receive provisional certification.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:ca:rn-program",
+  "kind": "degree",
+  "name": "Approved registered nursing education program",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:ccrnr-registered-nurses"
+   }
+  ],
+  "summary": "A nursing program the provincial or territorial regulator approves for registered nurse registration.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:ca:cicic-bachelors"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:ca:sap-request",
+  "kind": "application",
+  "name": "Practitioner submits a patient-specific SAP request",
+  "place": "place:ca",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:ca:sap-psychedelic-notice"
+   },
+   {
+    "source": "source:ca:csr"
+   }
+  ],
+  "substances": [
+   "psilocybin",
+   "mdma"
+  ],
+  "summary": "A practitioner licensed to prescribe applies on the patient's behalf, with evidence supporting the drug for the patient's serious or life-threatening condition, and reports on outcomes afterward.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:ca:specialty-certification",
+  "kind": "exam",
+  "name": "Royal College or CFPC certification",
+  "place": "place:ca",
+  "refs": [
+   "exam:ca:cfpc-certification"
+  ],
+  "sources": [
+   {
+    "source": "source:ca:cfpc-fees"
+   }
+  ],
+  "summary": "Certification by the Royal College of Physicians and Surgeons of Canada (for example in psychiatry) or by the College of Family Physicians of Canada after residency.",
+  "type": "requirement"
+ }
+]

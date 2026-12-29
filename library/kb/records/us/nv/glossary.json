@@ -1,0 +1,110 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Nevada's peer credential.",
+  "id": "term:us-nv:cprss",
+  "name": "CPRSS",
+  "place": "place:us-nv",
+  "refs": [
+   "credential:us-nv:cprss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nv:nv-prss-pamphlet"
+   }
+  ],
+  "stands": "Certified Peer Recovery Support Specialist",
+  "type": "term",
+  "url": "https://nevadacertboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Nevada's clinical addiction counselor license.",
+  "id": "term:us-nv:lcadc",
+  "name": "LCADC",
+  "place": "place:us-nv",
+  "refs": [
+   "credential:us-nv:lcadc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nrs-641c-330"
+   }
+  ],
+  "stands": "Licensed Clinical Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://alcohol.nv.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Nevada's compiled agency regulations.",
+  "id": "term:us-nv:nac",
+  "name": "NAC",
+  "place": "place:us-nv",
+  "refs": [
+   "place:us-nv"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nv:nv-psilocybin-summary"
+   }
+  ],
+  "stands": "Nevada Administrative Code",
+  "type": "term",
+  "url": "https://www.leg.state.nv.us/NAC/CHAPTERS.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "IC&RC member board that certifies Nevada peer specialists.",
+  "id": "term:us-nv:ncb",
+  "name": "NCB",
+  "place": "place:us-nv",
+  "refs": [
+   "issuer:us-nv:ncb"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nv:nv-prss-sab"
+   }
+  ],
+  "stands": "Nevada Certification Board",
+  "type": "term",
+  "url": "https://nevadacertboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Nevada's compiled statutes.",
+  "id": "term:us-nv:nrs",
+  "name": "NRS",
+  "place": "place:us-nv",
+  "refs": [
+   "place:us-nv"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nv:nv-psilocybin-summary"
+   }
+  ],
+  "stands": "Nevada Revised Statutes",
+  "type": "term",
+  "url": "https://www.leg.state.nv.us/NRS/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A public research university in Las Vegas.",
+  "id": "term:us-nv:unlv",
+  "name": "UNLV",
+  "place": "place:us-nv",
+  "refs": [
+   "organization:us-nv:unlv-psychedelic-education"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nv:unlv-nursing-upep-2026"
+   }
+  ],
+  "stands": "University of Nevada, Las Vegas",
+  "type": "term",
+  "url": "https://www.unlv.edu"
+ }
+]

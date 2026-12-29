@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Law of Feb 19, 1973; Grand-Ducal Regulation of March 20, 1974",
+  "id": "rule:lu:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:lu",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:lu:euda-penalties"
+   },
+   {
+    "source": "source:lu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal and a crime to possess. Psilocybin, psilocin and organisms naturally containing them are controlled, including material for growing them. Possession carries eight days to six months and/or a fine of 251 to 2,500 euros.",
+  "type": "rule"
+ }
+]

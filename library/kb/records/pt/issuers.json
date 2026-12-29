@@ -1,0 +1,99 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:pt:acss",
+  "kind": "agency",
+  "name": "Central Administration of the Health System (ACSS)",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:acss-tdt"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.acss.min-saude.pt"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:pt:bar",
+  "kind": "regulator",
+  "name": "Portugal bar (bar association or law society)",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:pt:oas",
+  "kind": "regulator",
+  "name": "Order of Social Workers (Ordem dos Assistentes Sociais)",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:oas"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ordemassistentessociais.pt"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:pt:oe",
+  "kind": "regulator",
+  "name": "Order of Nurses (Ordem dos Enfermeiros)",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:oe-2026"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ordemenfermeiros.pt"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:pt:of",
+  "kind": "regulator",
+  "name": "Order of Pharmacists (Ordem dos Farmacêuticos)",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:of-quotas"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ordemfarmaceuticos.pt"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:pt:om",
+  "kind": "regulator",
+  "name": "Order of Physicians (Ordem dos Médicos)",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:om-quotas"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ordemdosmedicos.pt"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:pt:opp",
+  "kind": "regulator",
+  "name": "Order of Portuguese Psychologists (OPP)",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:opp-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ordemdospsicologos.pt"
+ }
+]

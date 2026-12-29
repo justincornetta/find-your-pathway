@@ -1,0 +1,56 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:eu:eap",
+  "kind": "certifying_body",
+  "name": "European Association for Psychotherapy (EAP)",
+  "notes": "Awards the European Certificate of Psychotherapy through National Awarding Organisations and European-wide accrediting organisations for each modality.",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:ecp-doc"
+   },
+   {
+    "source": "source:eu:ecp-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.europsyche.org"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:eu:european-commission",
+  "kind": "agency",
+  "name": "European Commission",
+  "notes": "Grants EU-wide marketing authorisations on the EMA's opinion and runs the European Professional Card system with national authorities.",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:dir-2005-36"
+   },
+   {
+    "source": "source:eu:ema-spravato"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://commission.europa.eu"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:eu:national-europsy-committees",
+  "kind": "certifying_body",
+  "name": "National EuroPsy Committees (under licence from EFPA)",
+  "notes": "Each EFPA member country's committee assesses applicants, sets the fee and enters names on the European Register of EuroPsy Psychologists.",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:europsy-regs"
+   },
+   {
+    "source": "source:eu:europsy-apply"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.efpa.eu/apply-to-europsy-certificate/"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "19 V.I.C. §§ 595 (Schedule I) and 607(a) (possession)",
+  "id": "rule:us-vi:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-vi",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-vi:vi-19-595"
+   },
+   {
+    "source": "source:us-vi:vi-19-607"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocin are in Schedule I of the Virgin Islands Controlled Substances Law, and simple possession is punishable by up to one year in prison and a $5,000 fine (up to two years and $10,000 after a prior conviction), with conditional discharge available for first offenses. Adult-use cannabis is legal, but there is no psychedelic carve-out. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

@@ -1,0 +1,1454 @@
+[
+ {
+  "abbrev": "BCMAS",
+  "checked": "2026-12-04",
+  "id": "credential:world:bcmas",
+  "issuer": "organization:world:acma",
+  "kind": "certification",
+  "name": "Board Certified Medical Affairs Specialist (BCMAS)",
+  "place": "place:world",
+  "scope": "Online program and board exam for medical affairs and MSL professionals.",
+  "sources": [
+   {
+    "source": "source:world:acma-bcmas-fees"
+   }
+  ],
+  "type": "credential",
+  "url": "https://medicalaffairsspecialist.org/bcmas-with-free-book"
+ },
+ {
+  "abbrev": "CFA",
+  "checked": "2026-12-04",
+  "id": "credential:world:cfa",
+  "issuer": "organization:world:cfa",
+  "kind": "certification",
+  "name": "Chartered Financial Analyst (CFA) charter",
+  "place": "place:world",
+  "scope": "Three exam levels plus work experience; widely held by investment analysts, including at venture and life sciences funds.",
+  "sources": [
+   {
+    "source": "source:world:cfa-pricing"
+   }
+  ],
+  "type": "credential",
+  "url": "https://www.cfainstitute.org/programs/cfa"
+ },
+ {
+  "amount": 79,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:world:bcmas",
+  "id": "fee:world:bcmas-application",
+  "name": "BCMAS application",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:acma-bcmas-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 900,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:world:bcmas",
+  "id": "fee:world:bcmas-exam",
+  "name": "BCMAS examination",
+  "notes": "Credentialing fee $200 on passing.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:acma-bcmas-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 1220,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:world:bcmas",
+  "id": "fee:world:bcmas-program",
+  "name": "BCMAS online program",
+  "per": "once",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:acma-bcmas-fees"
+   }
+  ],
+  "stage": "training",
+  "type": "fee"
+ },
+ {
+  "amount": 1140,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:world:cfa",
+  "id": "fee:world:cfa-level1-early",
+  "name": "CFA Level I, early registration",
+  "notes": "Standard registration $1,490 (per study guides; confirm on cfainstitute.org). The one-time $350 enrollment fee ended April 29, 2025.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:cfa-pricing"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:world:acma",
+  "kind": "certifying_body",
+  "name": "Accreditation Council for Medical Affairs (ACMA)",
+  "place": "place:world",
+  "role": "Awards the BCMAS board certification for medical affairs and medical science liaison professionals, online and worldwide.",
+  "sources": [
+   {
+    "source": "source:world:acma-bcmas-fees"
+   }
+  ],
+  "type": "organization",
+  "url": "https://medicalaffairsspecialist.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:world:cfa",
+  "kind": "certifying_body",
+  "name": "CFA Institute",
+  "place": "place:world",
+  "role": "Runs the three-level CFA Program for investment professionals worldwide.",
+  "sources": [
+   {
+    "source": "source:world:cfa-pricing"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.cfainstitute.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:advanced-science-degree",
+  "kind": "degree",
+  "name": "Advanced science or clinical degree",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:acma-bcmas-fees"
+   }
+  ],
+  "summary": "Most medical science liaisons hold a PharmD, PhD, MD or other doctorate.",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:bcmas-exam",
+  "kind": "exam",
+  "name": "Complete the BCMAS program and exam",
+  "place": "place:world",
+  "refs": [
+   "credential:world:bcmas"
+  ],
+  "sources": [
+   {
+    "source": "source:world:acma-bcmas-fees"
+   }
+  ],
+  "summary": "Online, self-paced modules, then a proctored board exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:business-degree",
+  "kind": "degree",
+  "name": "Degree in business, economics or a related field",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-financial-analysts"
+   }
+  ],
+  "summary": "A bachelor's for most entry roles; an MBA or master's for many investment and leadership roles.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:ku-bachelors-length"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Three years in England, Wales and Northern Ireland; four in Scotland.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "locator": "Annex D",
+      "quote": "full-time honours degrees usually take place over three years; in Scotland, they take place over four years",
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:qld-qualifications"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Bachelor's degrees in Europe are typically three or four years of full-time study.",
+    "sources": [
+     {
+      "quote": "first cycle (typically 180-240 ECTS credits)",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "quote": "60 ECTS credits are the equivalent of a full year of study",
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:cfa-exams",
+  "kind": "exam",
+  "name": "Pass the CFA exams",
+  "place": "place:world",
+  "refs": [
+   "credential:world:cfa"
+  ],
+  "sources": [
+   {
+    "source": "source:world:cfa-pricing"
+   }
+  ],
+  "summary": "Levels I, II and III, plus qualifying work experience, for the charter.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:computing-degree",
+  "kind": "degree",
+  "name": "Degree or training in computing",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-software-developers"
+   }
+  ],
+  "summary": "Usually a bachelor's in computer science, data science or a related field, though bootcamps and portfolios also open doors.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:ku-bachelors-length"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Three years in England, Wales and Northern Ireland; four in Scotland.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "locator": "Annex D",
+      "quote": "full-time honours degrees usually take place over three years; in Scotland, they take place over four years",
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:qld-qualifications"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Bachelor's degrees in Europe are typically three or four years of full-time study.",
+    "sources": [
+     {
+      "quote": "first cycle (typically 180-240 ECTS credits)",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "quote": "60 ECTS credits are the equivalent of a full year of study",
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "conditions": "Degree structures, supervised-practice hours and licensing differ by country and state; the place layer for where you practice adds them.",
+  "id": "requirement:world:controlled-substance-handling",
+  "kind": "holds_credential",
+  "name": "Controlled substance handling and registration",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:us:dea-registration"
+   }
+  ],
+  "summary": "Working under the registrations a business needs to make, distribute or store controlled substances, with the record keeping and security they require.",
+  "timing": "alongside",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:industry-experience",
+  "kind": "experience_hours",
+  "name": "Experience in healthcare, life sciences or a regulated industry",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-health-managers"
+   }
+  ],
+  "summary": "Work in a clinic, pharmaceutical or cannabis company, or similar regulated business before moving into management.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 5,
+    "low": 0,
+    "note": "Usually less than five years of related work experience.",
+    "sources": [
+     {
+      "source": "source:world:bls-health-managers"
+     },
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "industry",
+  "id": "role:world:business-development",
+  "interests": [
+   "business-and-building"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Business development and partnerships",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:founder-executive"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-sales-reps"
+   }
+  ],
+  "summary": "Finds and negotiates partnerships, licensing deals and customers for psychedelic companies and service providers.",
+  "supports": [
+   {
+    "library": "palpha",
+    "why": "Psychedelic Alpha: industry news, company trackers and opportunities"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "industry",
+  "id": "role:world:cannabis-retail-worker",
+  "interests": [
+   "business-and-building"
+  ],
+  "libraryOutcome": "harm",
+  "name": "Cannabis retail worker",
+  "outlook": {
+   "growth": {
+    "code": "41-2031",
+    "percent": -0.3,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Retail salespersons",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:cannabis-cultivator"
+  ],
+  "sources": [
+   {
+    "source": "source:us-or:olcc-worker-permit"
+   }
+  ],
+  "substances": [
+   "cannabis"
+  ],
+  "summary": "Serves customers at a licensed cannabis retailer, including product guidance within legal limits; an accessible entry into regulated plant medicine.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Operations managers run a company's supply, staff and logistics; clinic managers run a healthcare practice, including billing and clinical compliance.",
+    "role": "role:world:operations-manager"
+   }
+  ],
+  "field": "industry",
+  "id": "role:world:clinic-manager",
+  "interests": [
+   "business-and-building"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Clinic or practice manager",
+  "outlook": {
+   "growth": {
+    "code": "11-9111",
+    "percent": 24.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Medical and health services managers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:operations-manager",
+   "role:world:retreat-center-operator"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-health-managers"
+   }
+  ],
+  "summary": "Manages a ketamine clinic, trial site or psychedelic treatment center: scheduling, billing, staff and regulatory compliance.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "field": "industry",
+  "id": "role:world:data-scientist",
+  "interests": [
+   "business-and-building",
+   "technology",
+   "science-and-data"
+  ],
+  "libraryOutcome": "researcher",
+  "name": "Data scientist",
+  "outlook": {
+   "growth": {
+    "code": "15-2051",
+    "percent": 34.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Data scientists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:biostatistician",
+   "role:world:software-engineer"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-data-scientists"
+   }
+  ],
+  "summary": "Analyzes clinical, real-world and business data for psychedelic companies and research groups.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "advocacy"
+  ],
+  "checked": "2026-12-04",
+  "field": "industry",
+  "id": "role:world:founder-executive",
+  "interests": [
+   "business-and-building"
+  ],
+  "libraryOutcome": "drugdev",
+  "name": "Founder or executive",
+  "outlook": {
+   "growth": {
+    "code": "11-1011",
+    "percent": 3.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Chief executives",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:operations-manager",
+   "role:world:venture-investor"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-top-executives"
+   }
+  ],
+  "summary": "Starts or leads a psychedelic company, clinic, service center or nonprofit: strategy, funding, hiring and compliance.",
+  "supports": [
+   {
+    "library": "palpha",
+    "why": "Psychedelic Alpha: industry news, company trackers and opportunities"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "media"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Investors decide where money goes and take board roles; analysts research and report on the market for others to act on.",
+    "role": "role:world:venture-investor"
+   }
+  ],
+  "field": "industry",
+  "id": "role:world:industry-analyst",
+  "interests": [
+   "business-and-building"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Industry and market analyst",
+  "outlook": {
+   "growth": {
+    "code": "13-1161",
+    "percent": 7.0,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Market research analysts and marketing specialists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:venture-investor",
+   "role:world:policy-analyst"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-market-research"
+   }
+  ],
+  "summary": "Tracks the psychedelic market, companies and regulation for investors, companies and media.",
+  "supports": [
+   {
+    "library": "palpha",
+    "why": "Psychedelic Alpha: industry news, company trackers and opportunities"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research",
+   "law-policy"
+  ],
+  "checked": "2026-12-04",
+  "field": "industry",
+  "id": "role:world:market-access-specialist",
+  "interests": [
+   "business-and-building",
+   "law-and-policy"
+  ],
+  "libraryOutcome": "drugdev",
+  "name": "Market access and health economics specialist",
+  "outlook": {
+   "psychedelicWork": "awaiting_approval",
+   "why": "Most of this work happens in clinical trials today. It grows beyond them only if regulators approve psychedelic medicines that are now in trials or under review."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:drug-development-scientist",
+   "role:world:policy-analyst"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-economists"
+   }
+  ],
+  "summary": "Builds the evidence that payers and health systems need to cover a new treatment, such as cost-effectiveness models for psychedelic therapy.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "pharmacology",
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "MSLs are scientific experts (usually doctorates) who discuss research with clinicians and do not sell; sales representatives promote approved products and carry sales targets.",
+    "role": "role:world:pharmaceutical-sales-rep"
+   }
+  ],
+  "field": "industry",
+  "id": "role:world:medical-science-liaison",
+  "interests": [
+   "business-and-building",
+   "science-and-data"
+  ],
+  "libraryOutcome": "drugdev",
+  "name": "Medical science liaison (MSL)",
+  "outlook": {
+   "psychedelicWork": "awaiting_approval",
+   "why": "Most of this work happens in clinical trials today. It grows beyond them only if regulators approve psychedelic medicines that are now in trials or under review."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:pharmaceutical-sales-rep",
+   "role:world:drug-development-scientist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:acma-bcmas-fees"
+   }
+  ],
+  "summary": "A scientific expert who explains a company's medicines and research to clinicians and researchers; psychedelic drug developers are building MSL teams.",
+  "supports": [
+   {
+    "library": "palpha",
+    "why": "Psychedelic Alpha: industry news, company trackers and opportunities"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Operations managers run a company's supply, staff and logistics; clinic managers run a healthcare practice, including billing and clinical compliance.",
+    "role": "role:world:clinic-manager"
+   }
+  ],
+  "field": "industry",
+  "id": "role:world:operations-manager",
+  "interests": [
+   "business-and-building"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Operations manager",
+  "outlook": {
+   "growth": {
+    "code": "11-1021",
+    "percent": 5.0,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "General and operations managers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:clinic-manager",
+   "role:world:compliance-officer"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-health-managers"
+   }
+  ],
+  "summary": "Runs day-to-day operations at a psychedelic company or treatment provider: staffing, supply, quality and logistics.",
+  "supports": [
+   {
+    "library": "palpha",
+    "why": "Psychedelic Alpha: industry news, company trackers and opportunities"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "MSLs are scientific experts (usually doctorates) who discuss research with clinicians and do not sell; sales representatives promote approved products and carry sales targets.",
+    "role": "role:world:medical-science-liaison"
+   }
+  ],
+  "field": "industry",
+  "id": "role:world:pharmaceutical-sales-rep",
+  "interests": [
+   "business-and-building"
+  ],
+  "libraryOutcome": "drugdev",
+  "name": "Pharmaceutical sales representative",
+  "outlook": {
+   "growth": {
+    "code": "41-4011",
+    "percent": 1.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Sales representatives, wholesale and manufacturing, technical and scientific products",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:medical-science-liaison"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-sales-reps"
+   }
+  ],
+  "summary": "Sells approved medicines and devices to clinics and health systems, within strict promotion rules.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "industry",
+  "id": "role:world:product-manager",
+  "interests": [
+   "business-and-building"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Product manager",
+  "notes": "BLS has no separate profile; grouped with software developers.",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:software-engineer"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-software-developers"
+   }
+  ],
+  "summary": "Decides what a digital product or service should do and leads the team that builds it.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "field": "industry",
+  "id": "role:world:software-engineer",
+  "interests": [
+   "business-and-building",
+   "technology"
+  ],
+  "libraryOutcome": "researcher",
+  "name": "Software engineer (digital mental health)",
+  "outlook": {
+   "growth": {
+    "code": "15-1252",
+    "percent": 10.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Software developers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:data-scientist",
+   "role:world:product-manager"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-software-developers"
+   }
+  ],
+  "summary": "Builds apps, platforms and tools for psychedelic care, research data and training, such as integration apps and clinical trial software.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "pharmacology",
+   "law-policy"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Supply chain specialists physically move and document controlled substances under DEA rules; compliance officers oversee whether the whole organization follows the rules.",
+    "role": "role:world:compliance-officer"
+   }
+  ],
+  "field": "industry",
+  "id": "role:world:supply-chain-specialist",
+  "interests": [
+   "business-and-building"
+  ],
+  "libraryOutcome": "drugdev",
+  "name": "Controlled substances supply chain specialist",
+  "outlook": {
+   "growth": {
+    "code": "13-1081",
+    "percent": 17.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Logisticians",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:compliance-officer",
+   "role:world:gmp-quality-specialist"
+  ],
+  "sources": [
+   {
+    "source": "source:us:dea-registration"
+   }
+  ],
+  "summary": "Moves controlled substances legally from manufacturer to trial site or clinic: registrations, import and export permits, storage and records.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Investors decide where money goes and take board roles; analysts research and report on the market for others to act on.",
+    "role": "role:world:industry-analyst"
+   }
+  ],
+  "field": "industry",
+  "id": "role:world:venture-investor",
+  "interests": [
+   "business-and-building"
+  ],
+  "libraryOutcome": "drugdev",
+  "name": "Venture investor or investment analyst",
+  "outlook": {
+   "growth": {
+    "code": "13-2051",
+    "percent": 7.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Financial and investment analysts",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:industry-analyst",
+   "role:world:founder-executive"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-financial-analysts"
+   }
+  ],
+  "summary": "Evaluates and funds psychedelic companies at venture funds, family offices or life sciences investors.",
+  "supports": [
+   {
+    "library": "palpha",
+    "why": "Psychedelic Alpha: industry news, company trackers and opportunities"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:bizdev-typical",
+  "kind": "typical",
+  "name": "Typical road to business development",
+  "place": "place:world",
+  "role": "role:world:business-development",
+  "sources": [
+   {
+    "source": "source:world:bls-sales-reps"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:business-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:industry-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:clinic-manager-typical",
+  "kind": "typical",
+  "name": "Typical road to clinic management",
+  "place": "place:world",
+  "role": "role:world:clinic-manager",
+  "sources": [
+   {
+    "source": "source:world:bls-health-managers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:business-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:industry-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "route:world:data-science-typical",
+  "kind": "typical",
+  "name": "Typical road to data science",
+  "place": "place:world",
+  "role": "role:world:data-scientist",
+  "sources": [
+   {
+    "source": "source:world:bls-data-scientists"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:computing-degree"
+   },
+   {
+    "order": 1,
+    "requirement": "requirement:world:stats-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "route:world:founder-typical",
+  "kind": "typical",
+  "name": "Typical road to founding or leading",
+  "place": "place:world",
+  "role": "role:world:founder-executive",
+  "sources": [
+   {
+    "source": "source:world:bls-top-executives"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:bachelors-any"
+   },
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:business-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:industry-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:industry-analyst-typical",
+  "kind": "typical",
+  "name": "Typical road to industry analysis",
+  "place": "place:world",
+  "role": "role:world:industry-analyst",
+  "sources": [
+   {
+    "source": "source:world:bls-market-research"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:business-degree"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:drug-control-law"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "fees": [
+   "fee:world:cfa-level1-early"
+  ],
+  "id": "route:world:investor-typical",
+  "kind": "typical",
+  "name": "Typical road to venture investing",
+  "place": "place:world",
+  "role": "role:world:venture-investor",
+  "sources": [
+   {
+    "source": "source:world:bls-financial-analysts"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:business-degree"
+   },
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:cfa-exams"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:industry-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:market-access-typical",
+  "kind": "typical",
+  "name": "Typical road to market access and health economics",
+  "place": "place:world",
+  "role": "role:world:market-access-specialist",
+  "sources": [
+   {
+    "source": "source:world:bls-economists"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:business-degree"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:public-health-graduate"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:world:bcmas",
+  "fees": [
+   "fee:world:bcmas-application",
+   "fee:world:bcmas-program",
+   "fee:world:bcmas-exam"
+  ],
+  "id": "route:world:msl-typical",
+  "kind": "typical",
+  "name": "Typical road to medical science liaison",
+  "place": "place:world",
+  "role": "role:world:medical-science-liaison",
+  "sources": [
+   {
+    "source": "source:world:acma-bcmas-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:advanced-science-degree"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:bcmas-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:operations-typical",
+  "kind": "typical",
+  "name": "Typical road to operations management",
+  "place": "place:world",
+  "role": "role:world:operations-manager",
+  "sources": [
+   {
+    "source": "source:world:bls-health-managers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:business-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:industry-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:product-typical",
+  "kind": "typical",
+  "name": "Typical road to product management",
+  "place": "place:world",
+  "role": "role:world:product-manager",
+  "sources": [
+   {
+    "source": "source:world:bls-software-developers"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:computing-degree"
+   },
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:business-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:industry-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "route:world:sales-typical",
+  "kind": "typical",
+  "name": "Typical road to pharmaceutical sales",
+  "place": "place:world",
+  "role": "role:world:pharmaceutical-sales-rep",
+  "sources": [
+   {
+    "source": "source:world:bls-sales-reps"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:business-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:software-typical",
+  "kind": "typical",
+  "name": "Typical road to software engineering",
+  "place": "place:world",
+  "role": "role:world:software-engineer",
+  "sources": [
+   {
+    "source": "source:world:bls-software-developers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:computing-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:supply-chain-typical",
+  "kind": "typical",
+  "name": "Typical road to controlled substances supply chain work",
+  "place": "place:world",
+  "role": "role:world:supply-chain-specialist",
+  "sources": [
+   {
+    "source": "source:us:dea-registration"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:business-degree"
+   },
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:controlled-substance-handling"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:world:acma-bcmas-fees",
+  "kind": "fee_schedule",
+  "name": "ACMA: BCMAS program and fees",
+  "place": "place:world",
+  "publisher": "organization:world:acma",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://medicalaffairsspecialist.org/bcmas-with-free-book"
+ },
+ {
+  "id": "source:world:bls-data-scientists",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Data Scientists",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/math/data-scientists.htm"
+ },
+ {
+  "id": "source:world:bls-economists",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Economists",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/life-physical-and-social-science/economists.htm"
+ },
+ {
+  "id": "source:world:bls-financial-analysts",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Financial Analysts",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/business-and-financial/financial-analysts.htm"
+ },
+ {
+  "id": "source:world:bls-health-managers",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Medical and Health Services Managers",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm"
+ },
+ {
+  "id": "source:world:bls-market-research",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Market Research Analysts",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm"
+ },
+ {
+  "id": "source:world:bls-sales-reps",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Wholesale and Manufacturing Sales Representatives",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/sales/wholesale-and-manufacturing-sales-representatives.htm"
+ },
+ {
+  "id": "source:world:bls-software-developers",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Software Developers",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm"
+ },
+ {
+  "id": "source:world:bls-top-executives",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Top Executives",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/management/top-executives.htm"
+ },
+ {
+  "id": "source:world:cfa-fees-guide",
+  "kind": "agency_page",
+  "name": "UWorld: CFA exam fees 2026",
+  "notes": "Standard registration figure; confirm on cfainstitute.org.",
+  "place": "place:world",
+  "publisher": "UWorld",
+  "retrieved": "2026-12-04",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://finance.uworld.com/cfa/registration-cost-fees/"
+ },
+ {
+  "id": "source:world:cfa-pricing",
+  "kind": "fee_schedule",
+  "name": "CFA Institute: Pricing changes for the CFA Program",
+  "place": "place:world",
+  "publisher": "organization:world:cfa",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.cfainstitute.org/about/press-room/2024/pricing-changes-for-cfa-program"
+ }
+]

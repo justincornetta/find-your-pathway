@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Law 4139/2013, arts. 20 and 29",
+  "id": "rule:gr:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:gr",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:gr:euda-penalties"
+   },
+   {
+    "source": "source:gr:magic-mushrooms-eu"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal, with lenient personal-use rules. Psilocybin and psilocin are in Table A (mushrooms are not named). Possession for own use carries up to five months, and a court can leave occasional use unpunished; trafficking is punished severely.",
+  "type": "rule"
+ }
+]

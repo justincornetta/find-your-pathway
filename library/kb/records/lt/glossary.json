@@ -1,0 +1,56 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "An EU funding program for research networks.",
+  "id": "term:lt:cost",
+  "name": "COST",
+  "place": "place:lt",
+  "refs": [
+   "organization:lt:lithuania-psynet"
+  ],
+  "sources": [
+   {
+    "source": "source:lt:ktu-psynet"
+   }
+  ],
+  "stands": "European Cooperation in Science and Technology",
+  "type": "term",
+  "url": "https://www.cost.eu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A recording of the brain's electrical activity.",
+  "id": "term:lt:eeg",
+  "name": "EEG",
+  "place": "place:lt",
+  "refs": [
+   "organization:lt:lithuania-psynet"
+  ],
+  "sources": [
+   {
+    "source": "source:lt:ktu-psynet"
+   }
+  ],
+  "stands": "electroencephalography",
+  "type": "term",
+  "url": "https://www.gmc.vu.lt"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A European psychedelic research network funded as a COST Action.",
+  "id": "term:lt:psy-net",
+  "name": "PSY-NET",
+  "place": "place:lt",
+  "refs": [
+   "organization:lt:lithuania-psynet"
+  ],
+  "sources": [
+   {
+    "source": "source:lt:ktu-psynet"
+   }
+  ],
+  "stands": "PSY-NET",
+  "type": "term",
+  "url": "https://www.cost.eu/actions/CA24130/"
+ }
+]

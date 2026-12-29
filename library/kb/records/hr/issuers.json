@@ -1,0 +1,71 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:hr:bar",
+  "kind": "regulator",
+  "name": "Croatia bar (bar association or law society)",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:hr:hkms",
+  "kind": "regulator",
+  "name": "Croatian Nursing Council (Hrvatska komora medicinskih sestara, HKMS)",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:hkms-licence"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.hkms.hr"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:hr:hkzr",
+  "kind": "regulator",
+  "name": "Croatian Chamber of Health Professionals (Hrvatska komora zdravstvenih radnika), occupational therapy section",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:wfot-working-in"
+   }
+  ],
+  "type": "issuer",
+  "url": "http://drt.hkzr.hr/"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:hr:hlk",
+  "kind": "regulator",
+  "name": "Croatian Medical Chamber (HLK)",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:hlk-dues"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.hlk.hr"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:hr:hpk",
+  "kind": "regulator",
+  "name": "Croatian Psychological Chamber (HPK)",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:hpk-register"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.psiholoska-komora.hr"
+ }
+]

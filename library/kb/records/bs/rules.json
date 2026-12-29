@@ -1,0 +1,41 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Dangerous Drugs Act, Ch. 228; Dangerous Drugs (Application) Orders 1994 and 2024",
+  "id": "rule:bs:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:bs",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:bs:dda-application-2024"
+   },
+   {
+    "source": "source:bs:2cb-bahamas"
+   },
+   {
+    "source": "source:bs:dda-bill-2023"
+   },
+   {
+    "source": "source:bs:psilocybinalpha"
+   },
+   {
+    "source": "source:bs:ewnews-mushrooms"
+   },
+   {
+    "source": "source:bs:cannabis-bill-2023"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd",
+   "dmt",
+   "cannabis"
+  ],
+  "summary": "Illegal. Ministerial orders under the Dangerous Drugs Act apply its controls to psilocybine and psilocine (1994) and psilocybine (2024 order); the mushrooms are not named but are reached as preparations containing the drug, and police seized mushrooms and arrested the operators of an unlicensed retreat in 2024. MDMA, LSD and DMT are controlled. The 2023 reforms moved cannabis to a separate medical and religious-use framework.",
+  "type": "rule"
+ }
+]

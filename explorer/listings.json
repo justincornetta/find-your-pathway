@@ -1,0 +1,897 @@
+{
+ "asOf": "2026-12-16",
+ "about": "Live listings feed for Find Your Pathway, supplied by IPN Labs Open Projects. In this prototype every IPN project is an example, not a real posting. The posted jobs were read from Work in Psychedelics on 2026-12-07 as examples; that feed is on hold while a direct partnership is discussed.",
+ "listings": [
+  {
+   "city": "",
+   "place": null,
+   "pay": "",
+   "pref": [
+    "coursework"
+   ],
+   "req": [
+    "age18"
+   ],
+   "stage": [
+    1,
+    2
+   ],
+   "lang": "",
+   "elig": "",
+   "training": "Two weeks of screening training at the start",
+   "timeText": "",
+   "roles": [
+    "role:world:psychedelic-researcher",
+    "role:world:psychedelic-social-scientist",
+    "role:world:public-health-researcher",
+    "role:world:research-technician"
+   ],
+   "example": true,
+   "id": "p1",
+   "title": "Systematic review: long-term outcomes after psilocybin therapy",
+   "host": "University psychedelic student org",
+   "trust": "Faculty-supervised; review protocol registered before screening",
+   "desc": "Screen abstracts and extract outcome data with a team of four.",
+   "mode": "remote",
+   "hours": 5,
+   "weeks": 16,
+   "type": "research",
+   "credit": "Co-authorship on the published review",
+   "supervisor": "Faculty advisor, psychology department",
+   "ethics": "na",
+   "posted": "2026-12-05",
+   "closes": "2027-01-26",
+   "src": "ipn",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:research-team-project"
+   ]
+  },
+  {
+   "city": "",
+   "place": null,
+   "pay": "",
+   "pref": [
+    "grad"
+   ],
+   "req": [
+    "coursework"
+   ],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "",
+   "timeText": "",
+   "roles": [
+    "role:world:psychedelic-neuroscientist",
+    "role:world:psychedelic-researcher",
+    "role:world:clinical-research-coordinator"
+   ],
+   "example": true,
+   "id": "p2",
+   "title": "Scoping review: how trauma and biomarkers are reported together",
+   "host": "Psychiatric neuroscience PhD team",
+   "trust": "Supervised by a PhD candidate and their PI",
+   "desc": "Chart how published trials report trauma history alongside stress and inflammation markers.",
+   "mode": "remote",
+   "hours": 6,
+   "weeks": 12,
+   "type": "research",
+   "credit": "Co-authorship and a reference letter",
+   "supervisor": "PhD candidate (lead), PI (senior author)",
+   "ethics": "na",
+   "posted": "2026-12-12",
+   "closes": "2027-01-16",
+   "src": "ipn",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:research-team-project"
+   ]
+  },
+  {
+   "city": "",
+   "place": null,
+   "pay": "",
+   "pref": [],
+   "req": [
+    "qual"
+   ],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "",
+   "timeText": "",
+   "roles": [
+    "role:world:psychedelic-social-scientist",
+    "role:world:public-health-researcher"
+   ],
+   "example": true,
+   "id": "p3",
+   "title": "Code interview transcripts for a conference-participant study",
+   "host": "IPN conference research team",
+   "trust": "Run by IPN leadership with faculty oversight",
+   "desc": "Code qualitative interviews with past conference participants and help summarize survey data.",
+   "mode": "remote",
+   "hours": 4,
+   "weeks": 10,
+   "type": "research",
+   "credit": "Acknowledgment and a reference",
+   "supervisor": "Study lead",
+   "ethics": "pending",
+   "posted": "2026-12-14",
+   "closes": "2027-02-05",
+   "src": "ipn",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:research-team-project"
+   ]
+  },
+  {
+   "city": "",
+   "place": null,
+   "pay": "",
+   "pref": [],
+   "req": [
+    "age18"
+   ],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "Free 36-hour volunteer training",
+   "timeText": "",
+   "roles": [
+    "role:world:peer-support-line-volunteer",
+    "role:world:peer-support-specialist",
+    "role:world:integration-coach",
+    "role:world:mental-health-counselor"
+   ],
+   "example": true,
+   "id": "p4",
+   "title": "Support-line volunteer path",
+   "host": "Psychedelic peer support line",
+   "trust": "Established nonprofit; every shift is supervised",
+   "desc": "Complete a free 36-hour training, then take supervised shifts on a peer support line.",
+   "mode": "remote",
+   "hours": 3,
+   "weeks": 24,
+   "type": "support",
+   "credit": "Training certificate and supervised practice hours",
+   "supervisor": "Volunteer program manager",
+   "ethics": "na",
+   "posted": "2026-11-27",
+   "closes": "2027-01-11",
+   "src": "ipn",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:peer-support-volunteer"
+   ]
+  },
+  {
+   "city": "",
+   "place": null,
+   "pay": "",
+   "pref": [
+    "coursework"
+   ],
+   "req": [
+    "python"
+   ],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "",
+   "timeText": "",
+   "roles": [
+    "role:world:psychedelic-neuroscientist",
+    "role:world:research-technician",
+    "role:world:data-scientist",
+    "role:world:clinical-data-manager"
+   ],
+   "example": true,
+   "id": "p5",
+   "title": "Clean and document an EEG meditation dataset",
+   "host": "Consciousness research lab",
+   "trust": "Independent research institute with published EEG work",
+   "desc": "Tidy a shared EEG dataset, write a data dictionary and a short methods note.",
+   "mode": "remote",
+   "hours": 8,
+   "weeks": 12,
+   "type": "research",
+   "credit": "Named contributor on the dataset release",
+   "supervisor": "Lab research scientist",
+   "ethics": "yes",
+   "posted": "2026-12-09",
+   "closes": "2027-01-07",
+   "src": "ipn",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:research-team-project"
+   ]
+  },
+  {
+   "city": "",
+   "place": null,
+   "pay": "",
+   "pref": [],
+   "req": [],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "",
+   "timeText": "",
+   "roles": [
+    "role:world:policy-analyst",
+    "role:world:legislative-staffer",
+    "role:world:policy-advocate",
+    "role:world:drug-policy-researcher"
+   ],
+   "example": true,
+   "id": "p6",
+   "title": "Track state psychedelic bills for a policy explainer",
+   "host": "Drug policy nonprofit",
+   "trust": "Registered nonprofit with a public policy team",
+   "desc": "Keep a tracker of state bills current and draft short plain-language summaries.",
+   "mode": "remote",
+   "hours": 4,
+   "weeks": null,
+   "type": "policy",
+   "credit": "Byline on the explainer series",
+   "supervisor": "Policy associate",
+   "ethics": "na",
+   "posted": "2026-12-02",
+   "closes": "2027-02-10",
+   "src": "ipn",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:policy-research-brief"
+   ]
+  },
+  {
+   "city": "Live Oak, Florida",
+   "place": "us-fl",
+   "pay": "",
+   "pref": [],
+   "req": [
+    "peer"
+   ],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "Pre-event team briefing",
+   "timeText": "Three overnight shifts over one weekend",
+   "roles": [
+    "role:world:event-harm-reduction-worker",
+    "role:world:psychedelic-sitter",
+    "role:world:peer-support-specialist"
+   ],
+   "example": true,
+   "id": "p7",
+   "title": "Peer support volunteer at a summer festival",
+   "host": "Festival peer-support team",
+   "trust": "Harm reduction team with on-site medical partners",
+   "desc": "Hold space for attendees in a care tent across three overnight shifts.",
+   "mode": "in-person",
+   "hours": 10,
+   "weeks": 1,
+   "type": "support",
+   "credit": "Supervised hours and a reference",
+   "supervisor": "Care team lead",
+   "ethics": "na",
+   "posted": "2026-11-29",
+   "closes": "2027-02-15",
+   "src": "ipn",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:peer-support-volunteer"
+   ]
+  },
+  {
+   "city": "Austin, Texas",
+   "place": "us-tx",
+   "pay": "",
+   "pref": [],
+   "req": [
+    "grad"
+   ],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "",
+   "timeText": "",
+   "roles": [
+    "role:world:clinic-manager",
+    "role:world:operations-manager"
+   ],
+   "example": true,
+   "id": "p8",
+   "title": "Workflow audit at a ketamine clinic",
+   "host": "Outpatient ketamine clinic",
+   "trust": "Licensed medical practice",
+   "desc": "Map intake-to-follow-up steps and suggest where patients drop off.",
+   "mode": "hybrid",
+   "hours": 12,
+   "weeks": 8,
+   "type": "operations",
+   "credit": "",
+   "supervisor": "",
+   "ethics": "na",
+   "posted": "2026-12-15",
+   "closes": "2027-01-21",
+   "src": "ipn",
+   "component": "project",
+   "projectTypes": []
+  },
+  {
+   "city": "",
+   "place": null,
+   "pay": "",
+   "pref": [],
+   "req": [
+    "none"
+   ],
+   "stage": [
+    0,
+    1
+   ],
+   "lang": "",
+   "elig": "",
+   "training": "Style guide and one edit round per piece",
+   "timeText": "",
+   "roles": [
+    "role:world:science-communicator",
+    "role:world:writer-author",
+    "role:world:journalist",
+    "role:world:editor"
+   ],
+   "example": true,
+   "id": "p9",
+   "title": "Write plain-language summaries for the spring seminar season",
+   "host": "IPN Labs",
+   "trust": "IPN program, edited by the Research & Communications Coordinator",
+   "desc": "Summarize each speaker's key papers before their session, for the IPN site.",
+   "mode": "remote",
+   "hours": 2,
+   "weeks": 12,
+   "type": "communications",
+   "credit": "Published byline on the IPN site",
+   "supervisor": "Research & Communications Coordinator",
+   "ethics": "na",
+   "posted": "2026-12-16",
+   "closes": "2027-01-14",
+   "src": "ipn",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:published-work"
+   ]
+  },
+  {
+   "city": "Toronto, Ontario",
+   "place": "ca-on",
+   "pay": "",
+   "pref": [
+    "coursework"
+   ],
+   "req": [
+    "bachelor"
+   ],
+   "stage": [],
+   "lang": "",
+   "elig": "Must be able to work in Canada",
+   "training": "Site orientation",
+   "timeText": "",
+   "roles": [
+    "role:world:clinical-research-coordinator",
+    "role:world:clinical-research-associate",
+    "role:world:research-technician",
+    "role:world:trial-session-therapist"
+   ],
+   "example": true,
+   "id": "p10",
+   "title": "Research assistant at a psilocybin trial site",
+   "host": "Academic hospital trial unit",
+   "trust": "Hospital research unit with ethics-approved trials",
+   "desc": "Help with participant scheduling, data entry and visit preparation.",
+   "mode": "in-person",
+   "hours": 8,
+   "weeks": 16,
+   "type": "research",
+   "credit": "Reference letter and acknowledgment in publications",
+   "supervisor": "Clinical research coordinator",
+   "ethics": "yes",
+   "posted": "2026-12-11",
+   "closes": "2027-01-19",
+   "src": "ipn",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:research-team-project"
+   ]
+  },
+  {
+   "city": "Amsterdam",
+   "place": "nl",
+   "pay": "",
+   "pref": [],
+   "req": [
+    "peer",
+    "lang"
+   ],
+   "stage": [],
+   "lang": "Dutch",
+   "elig": "",
+   "training": "Two evening trainings",
+   "timeText": "",
+   "roles": [
+    "role:world:drug-checking-technician",
+    "role:world:harm-reduction-educator",
+    "role:world:outreach-worker"
+   ],
+   "example": true,
+   "id": "p11",
+   "title": "Harm reduction volunteer at drug-checking events",
+   "host": "City harm reduction service",
+   "trust": "Publicly funded service with trained staff on every shift",
+   "desc": "Greet visitors, share safer-use information and log anonymous visit data.",
+   "mode": "in-person",
+   "hours": 4,
+   "weeks": 12,
+   "type": "support",
+   "credit": "Training certificate and a reference",
+   "supervisor": "Shift coordinator",
+   "ethics": "na",
+   "posted": "2026-12-08",
+   "closes": "2027-01-31",
+   "src": "ipn",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:peer-support-volunteer"
+   ]
+  },
+  {
+   "city": "London",
+   "place": "gb",
+   "pay": "stipend",
+   "pref": [
+    "python"
+   ],
+   "req": [
+    "coursework"
+   ],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "Scoring protocol training",
+   "timeText": "",
+   "roles": [
+    "role:world:psychedelic-neuroscientist",
+    "role:world:research-technician",
+    "role:world:pharmacologist"
+   ],
+   "example": true,
+   "id": "p12",
+   "title": "Score behavior videos for a preclinical psychedelic study",
+   "host": "University neuroscience lab",
+   "trust": "University lab with animal ethics approval",
+   "desc": "Score recorded behavior tests blind to condition, with double-coding checks.",
+   "mode": "in-person",
+   "hours": 6,
+   "weeks": 10,
+   "type": "research",
+   "credit": "Acknowledgment and a reference",
+   "supervisor": "Postdoctoral researcher",
+   "ethics": "na",
+   "posted": "2026-12-13",
+   "closes": "2027-01-12",
+   "src": "ipn",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:research-team-project"
+   ]
+  },
+  {
+   "city": "Mexico City",
+   "place": "mx",
+   "pay": "",
+   "pref": [
+    "peer"
+   ],
+   "req": [
+    "lang"
+   ],
+   "stage": [],
+   "lang": "Spanish",
+   "elig": "",
+   "training": "",
+   "timeText": "",
+   "roles": [
+    "role:world:translator-interpreter",
+    "role:world:harm-reduction-educator"
+   ],
+   "example": true,
+   "id": "p13",
+   "title": "Translate harm reduction guides into Spanish",
+   "host": "Latin American harm reduction network",
+   "trust": "Regional nonprofit network",
+   "desc": "Translate and adapt three short safer-use guides; review with local partners.",
+   "mode": "hybrid",
+   "hours": 3,
+   "weeks": 8,
+   "type": "communications",
+   "credit": "Translator credit on each guide",
+   "supervisor": "Program officer",
+   "ethics": "na",
+   "posted": "2026-12-10",
+   "closes": "2027-01-26",
+   "src": "ipn",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:published-work"
+   ]
+  },
+  {
+   "city": "Orlando, Florida",
+   "place": "us-fl",
+   "pay": "",
+   "pref": [
+    "grad"
+   ],
+   "req": [
+    "peer"
+   ],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "Shadow two circles first",
+   "timeText": "",
+   "roles": [
+    "role:world:integration-coach",
+    "role:world:psychedelic-sitter",
+    "role:world:peer-support-specialist",
+    "role:world:mental-health-counselor"
+   ],
+   "example": true,
+   "id": "p14",
+   "title": "Co-facilitate a monthly community integration circle",
+   "host": "Community psychedelic society",
+   "trust": "Circle led by a licensed counselor",
+   "desc": "Help set up, hold space and take notes at a monthly peer integration circle.",
+   "mode": "in-person",
+   "hours": 3,
+   "weeks": 24,
+   "type": "support",
+   "credit": "Supervised group hours and a reference",
+   "supervisor": "Licensed mental health counselor",
+   "ethics": "na",
+   "posted": "2026-12-07",
+   "closes": "2027-02-05",
+   "src": "ipn",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:peer-support-volunteer"
+   ]
+  },
+  {
+   "city": "Denver, Colorado",
+   "place": "us-co",
+   "pay": "",
+   "pref": [],
+   "req": [
+    "age18"
+   ],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "Volunteer briefing on day one",
+   "timeText": "Two days, about 8 hours each",
+   "roles": [
+    "role:world:event-producer",
+    "role:world:volunteer-coordinator",
+    "role:world:student-organizer"
+   ],
+   "example": true,
+   "id": "p15",
+   "title": "Volunteer at a psychedelic science conference",
+   "host": "Science conference volunteer team",
+   "trust": "Established nonprofit conference",
+   "desc": "Staff registration and session rooms; free conference access in return.",
+   "mode": "in-person",
+   "hours": 16,
+   "weeks": 1,
+   "type": "events",
+   "credit": "Free conference pass",
+   "supervisor": "Volunteer manager",
+   "ethics": "na",
+   "posted": "2026-12-03",
+   "closes": "2027-02-25",
+   "src": "ipn",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:organizing-campaign"
+   ]
+  },
+  {
+   "city": "Melbourne, Victoria",
+   "place": "au",
+   "pay": "",
+   "pref": [],
+   "req": [
+    "license"
+   ],
+   "stage": [],
+   "lang": "",
+   "elig": "Must hold registration in Australia",
+   "training": "Clinic orientation",
+   "timeText": "",
+   "roles": [
+    "role:world:psychologist",
+    "role:world:trial-session-therapist",
+    "role:world:psychedelic-assisted-therapist",
+    "role:world:clinical-social-worker"
+   ],
+   "example": true,
+   "id": "p16",
+   "title": "Observe and assist in a psychedelic therapy research clinic",
+   "host": "University psychiatry clinic",
+   "trust": "University clinic running ethics-approved studies",
+   "desc": "Assist licensed staff with preparation sessions and patient follow-up notes.",
+   "mode": "in-person",
+   "hours": 6,
+   "weeks": 12,
+   "type": "clinical",
+   "credit": "Supervised clinical hours",
+   "supervisor": "Clinical psychologist (study lead)",
+   "ethics": "yes",
+   "posted": "2026-12-06",
+   "closes": "2027-01-28",
+   "src": "ipn",
+   "component": "project",
+   "projectTypes": [
+    "projecttype:world:clinical-practicum-site"
+   ]
+  },
+  {
+   "city": "Southern California",
+   "place": "us-ca",
+   "pay": "paid",
+   "pref": [],
+   "req": [],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "",
+   "timeText": "",
+   "roles": [
+    "role:world:medical-science-liaison"
+   ],
+   "example": false,
+   "id": "w0",
+   "src": "wip",
+   "title": "Medical Science Liaison, CNS – Southern California",
+   "host": "Otsuka",
+   "remoteIn": null,
+   "mode": "in-person",
+   "category": "Sales & Client Relations",
+   "type": "job",
+   "apply": "https://workinpsychedelics.com/",
+   "readOn": "2026-12-07",
+   "component": "posted",
+   "projectTypes": []
+  },
+  {
+   "city": "Los Angeles, California",
+   "place": "us-ca",
+   "pay": "paid",
+   "pref": [],
+   "req": [],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "",
+   "timeText": "",
+   "roles": [
+    "role:world:ketamine-assisted-clinician",
+    "role:world:psychedelic-assisted-therapist",
+    "role:world:mental-health-counselor",
+    "role:world:clinical-social-worker",
+    "role:world:marriage-family-therapist"
+   ],
+   "example": false,
+   "id": "w1",
+   "src": "wip",
+   "title": "Associate Therapist-Hybrid (Los Angeles, California)",
+   "host": "Field Trip Health",
+   "remoteIn": null,
+   "mode": "hybrid",
+   "category": "Medical & Clinical",
+   "type": "job",
+   "apply": "https://workinpsychedelics.com/",
+   "readOn": "2026-12-07",
+   "component": "posted",
+   "projectTypes": []
+  },
+  {
+   "city": "Aspen, Colorado",
+   "place": "us-co",
+   "pay": "paid",
+   "pref": [],
+   "req": [],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "",
+   "timeText": "",
+   "roles": [
+    "role:world:business-development",
+    "role:world:retreat-center-operator"
+   ],
+   "example": false,
+   "id": "w2",
+   "src": "wip",
+   "title": "Founding Sales Executive, Independent Contractor",
+   "host": "SANCTUM Aspen",
+   "remoteIn": null,
+   "mode": "in-person",
+   "category": "Sales & Client Relations",
+   "type": "job",
+   "apply": "https://workinpsychedelics.com/",
+   "readOn": "2026-12-07",
+   "component": "posted",
+   "projectTypes": []
+  },
+  {
+   "city": "Tucson, Arizona",
+   "place": "us-az",
+   "pay": "paid",
+   "pref": [],
+   "req": [],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "",
+   "timeText": "",
+   "roles": [
+    "role:world:physician-assistant-psychiatry",
+    "role:world:ketamine-assisted-clinician"
+   ],
+   "example": false,
+   "id": "w3",
+   "src": "wip",
+   "title": "Physician Assistant (PA) – Spravato Clinic Provider – Tucson, Arizona",
+   "host": "Anywhere Clinic",
+   "remoteIn": null,
+   "mode": "in-person",
+   "category": "Medical & Clinical",
+   "type": "job",
+   "apply": "https://workinpsychedelics.com/",
+   "readOn": "2026-12-07",
+   "component": "posted",
+   "projectTypes": []
+  },
+  {
+   "city": "Remote in the United States",
+   "place": null,
+   "pay": "paid",
+   "pref": [],
+   "req": [],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "",
+   "timeText": "",
+   "roles": [
+    "role:world:community-organizer",
+    "role:world:marketing-communications",
+    "role:world:patient-advocate"
+   ],
+   "example": false,
+   "id": "w4",
+   "src": "wip",
+   "title": "Community Engagement",
+   "host": "Compass Pathways",
+   "remoteIn": "us",
+   "mode": "remote",
+   "category": "Community Outreach & Support",
+   "type": "job",
+   "apply": "https://workinpsychedelics.com/",
+   "readOn": "2026-12-07",
+   "component": "posted",
+   "projectTypes": [
+    "projecttype:world:organizing-campaign",
+    "projecttype:world:published-work"
+   ]
+  },
+  {
+   "city": "Remote in the Western US",
+   "place": null,
+   "pay": "paid",
+   "pref": [],
+   "req": [],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "",
+   "timeText": "",
+   "roles": [
+    "role:world:lobbyist",
+    "role:world:policy-advocate",
+    "role:world:market-access-specialist"
+   ],
+   "example": false,
+   "id": "w5",
+   "src": "wip",
+   "title": "Senior Manager, State Government Affairs",
+   "host": "Compass Pathways",
+   "remoteIn": "us",
+   "mode": "remote",
+   "category": "Operations",
+   "type": "job",
+   "apply": "https://workinpsychedelics.com/",
+   "readOn": "2026-12-07",
+   "component": "posted",
+   "projectTypes": [
+    "projecttype:world:policy-research-brief",
+    "projecttype:world:organizing-campaign"
+   ]
+  },
+  {
+   "city": "Remote, United States",
+   "place": null,
+   "pay": "paid",
+   "pref": [],
+   "req": [],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "",
+   "timeText": "",
+   "roles": [
+    "role:world:software-engineer",
+    "role:world:operations-manager"
+   ],
+   "example": false,
+   "id": "w6",
+   "src": "wip",
+   "title": "Head of IT",
+   "host": "Radial",
+   "remoteIn": "us",
+   "mode": "remote",
+   "category": "Information Technology",
+   "type": "job",
+   "apply": "https://workinpsychedelics.com/",
+   "readOn": "2026-12-07",
+   "component": "posted",
+   "projectTypes": []
+  },
+  {
+   "city": "Atlanta, Georgia",
+   "place": "us-ga",
+   "pay": "paid",
+   "pref": [],
+   "req": [],
+   "stage": [],
+   "lang": "",
+   "elig": "",
+   "training": "",
+   "timeText": "",
+   "roles": [
+    "role:world:psychedelic-researcher",
+    "role:world:psychedelic-neuroscientist"
+   ],
+   "example": false,
+   "id": "w7",
+   "src": "wip",
+   "title": "Post Doctoral Fellow, Psychedelic",
+   "host": "Emory University",
+   "remoteIn": null,
+   "mode": "in-person",
+   "category": "Research & Innovation",
+   "type": "job",
+   "apply": "https://workinpsychedelics.com/",
+   "readOn": "2026-12-07",
+   "component": "posted",
+   "projectTypes": [
+    "projecttype:world:research-fellowship-placement",
+    "projecttype:world:research-team-project"
+   ]
+  }
+ ]
+}

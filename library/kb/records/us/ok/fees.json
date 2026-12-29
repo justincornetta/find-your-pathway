@@ -1,0 +1,524 @@
+[
+ {
+  "amount": 70,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ok:aprn-cnp",
+  "id": "fee:us-ok:aprn-initial",
+  "name": "Initial APRN licensure",
+  "per": "once",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-bon-rules"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 40,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ok:aprn-cnp",
+  "id": "fee:us-ok:aprn-renewal",
+  "name": "Biennial APRN renewal",
+  "notes": "The RN license renews for $75.",
+  "per": "period",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-bon-rules"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ok:aprn-cnp",
+  "id": "fee:us-ok:aprn-rx-initial",
+  "name": "Prescriptive authority (supervised or independent)",
+  "per": "once",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-bon-rules"
+   },
+   {
+    "source": "source:us-ok:ok-hb2298-faq"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 40,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ok:aprn-cnp",
+  "id": "fee:us-ok:aprn-rx-renewal",
+  "name": "Biennial prescriptive authority renewal",
+  "per": "period",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-bon-rules"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 650.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-ok:bar-admission",
+  "id": "fee:us-ok:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $650 (plus character and fitness fee).",
+  "per": "attempt",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ok:ladc",
+  "id": "fee:us-ok:ladc-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-ladc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ok:ladc",
+  "id": "fee:us-ok:ladc-initial",
+  "name": "Initial license",
+  "per": "once",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-ladc-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ok:ladc",
+  "id": "fee:us-ok:ladc-renewal",
+  "name": "Annual renewal",
+  "notes": "LADC/MH renews for $175; $25 a month late.",
+  "per": "period",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-ladc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ok:lcsw",
+  "id": "fee:us-ok:lcsw-application",
+  "name": "Application processing",
+  "notes": "Plus the national criminal history check at cost.",
+  "per": "once",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-sw-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ok:lcsw",
+  "id": "fee:us-ok:lcsw-renewal",
+  "name": "License renewal",
+  "notes": "Late fee $50.",
+  "per": "period",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-sw-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ok:lmft",
+  "id": "fee:us-ok:lmft-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-mft-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 295,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ok:lmft",
+  "id": "fee:us-ok:lmft-exam",
+  "name": "License examination",
+  "per": "attempt",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-mft-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ok:lmft",
+  "id": "fee:us-ok:lmft-initial",
+  "name": "License fee (first two years)",
+  "per": "once",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-mft-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ok:lmft",
+  "id": "fee:us-ok:lmft-renewal",
+  "name": "Annual renewal",
+  "notes": "Due December 31; late renewal adds $25.",
+  "per": "period",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-mft-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 145,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ok:lpc",
+  "id": "fee:us-ok:lpc-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-lpc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ok:lpc",
+  "id": "fee:us-ok:lpc-exam",
+  "name": "Examination",
+  "per": "attempt",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-lpc-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 90,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ok:lpc",
+  "id": "fee:us-ok:lpc-initial",
+  "name": "Initial license (first two years)",
+  "per": "once",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-lpc-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 80,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ok:lpc",
+  "id": "fee:us-ok:lpc-renewal",
+  "name": "Annual renewal",
+  "notes": "Due June 30; late renewal adds $25.",
+  "per": "period",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-lpc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ok:physician",
+  "id": "fee:us-ok:md-application",
+  "name": "Full license application",
+  "per": "once",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-md-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ok:physician",
+  "id": "fee:us-ok:md-renewal",
+  "name": "Annual reregistration",
+  "per": "period",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-md-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ok:pa",
+  "id": "fee:us-ok:pa-application",
+  "name": "Initial application",
+  "per": "once",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-pa-page"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ok:pa",
+  "id": "fee:us-ok:pa-renewal",
+  "name": "Annual renewal",
+  "per": "period",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-pa-page"
+   },
+   {
+    "source": "source:us-ok:ok-md-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ok:pharmacist",
+  "id": "fee:us-ok:pharm-initial",
+  "name": "Registration by examination",
+  "notes": "Plus the examination cost.",
+  "per": "once",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-pharm-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ok:pharmacist",
+  "id": "fee:us-ok:pharm-renewal",
+  "name": "Annual renewal",
+  "notes": "A $100 late fee applies 16 days after expiration.",
+  "per": "period",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-pharm-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 25,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ok:prss",
+  "id": "fee:us-ok:prss-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-prss-page"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 15,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ok:prss",
+  "id": "fee:us-ok:prss-renewal",
+  "name": "Annual renewal",
+  "notes": "Due December 31; a $25 late fee applies.",
+  "per": "period",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-prss-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ok:psychologist",
+  "id": "fee:us-ok:psy-application",
+  "name": "Licensure application",
+  "notes": "The application service collects a separate $200.",
+  "per": "once",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-psy-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ok:psychologist",
+  "id": "fee:us-ok:psy-renewal",
+  "name": "Annual renewal",
+  "notes": "Late renewal adds $40 a month; jurisprudence re-examination is $100.",
+  "per": "period",
+  "place": "place:us-ok",
+  "sources": [
+   {
+    "source": "source:us-ok:ok-psy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

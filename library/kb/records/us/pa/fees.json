@@ -1,0 +1,437 @@
+[
+ {
+  "amount": 750.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-pa:bar-admission",
+  "id": "fee:us-pa:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $750.",
+  "per": "attempt",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 375,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pa:caadc",
+  "id": "fee:us-pa:caadc-application",
+  "name": "Application",
+  "notes": "$275 for applicants who already hold the CADC.",
+  "per": "once",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-caadc"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pa:caadc",
+  "id": "fee:us-pa:caadc-recert",
+  "name": "Recertification (every two years)",
+  "notes": "Needs 40 hours of education, 3 in ethics.",
+  "per": "period",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-recert"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pa:cps",
+  "id": "fee:us-pa:cps-application",
+  "name": "Certification application (includes exam)",
+  "per": "once",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-cps"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pa:cps",
+  "id": "fee:us-pa:cps-recert",
+  "name": "Recertification (every two years)",
+  "notes": "Needs 36 hours of education.",
+  "per": "period",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pcb-recert"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pa:crnp",
+  "id": "fee:us-pa:crnp-application",
+  "name": "Initial certification",
+  "notes": "$140 for applicants educated in another state.",
+  "per": "once",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-crnp-snapshot"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 95,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pa:crnp",
+  "id": "fee:us-pa:crnp-prescriptive",
+  "name": "Initial prescriptive authority",
+  "per": "once",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-crnp-fee-rule"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 81,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-pa:crnp",
+  "id": "fee:us-pa:crnp-renewal",
+  "name": "Biennial renewal",
+  "notes": "Prescriptive authority renewal adds $41.",
+  "per": "period",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-crnp-fees"
+   },
+   {
+    "source": "source:us-pa:pa-crnp-snapshot"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 90,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-pa:lcsw",
+  "id": "fee:us-pa:lcsw-application",
+  "name": "Application and original license",
+  "per": "once",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-sw-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 95,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-pa:lcsw",
+  "id": "fee:us-pa:lcsw-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-sw-fees"
+   },
+   {
+    "source": "source:us-pa:pa-sw-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-pa:lmft",
+  "id": "fee:us-pa:lmft-application",
+  "name": "Application and original license",
+  "per": "once",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-sw-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 95,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-pa:lmft",
+  "id": "fee:us-pa:lmft-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-sw-fees"
+   },
+   {
+    "source": "source:us-pa:pa-sw-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-pa:lpc",
+  "id": "fee:us-pa:lpc-application",
+  "name": "Application and original license",
+  "per": "once",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-sw-fees"
+   },
+   {
+    "source": "source:us-pa:pa-lpc-snapshot"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 95,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-pa:lpc",
+  "id": "fee:us-pa:lpc-renewal",
+  "name": "Biennial renewal",
+  "notes": "Late renewal $5 per month.",
+  "per": "period",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-sw-fees"
+   },
+   {
+    "source": "source:us-pa:pa-sw-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 35,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-pa:physician",
+  "id": "fee:us-pa:md-application",
+  "name": "Application (US or Canadian graduate)",
+  "notes": "$85 for graduates of schools elsewhere.",
+  "per": "once",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-med-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 360,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-pa:physician",
+  "id": "fee:us-pa:md-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-med-fees"
+   },
+   {
+    "source": "source:us-pa:pa-med-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 30,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-pa:pa",
+  "id": "fee:us-pa:pa-application",
+  "name": "Application",
+  "notes": "Supervising physician registration $35.",
+  "per": "once",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-med-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 40,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-pa:pa",
+  "id": "fee:us-pa:pa-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-med-fees"
+   },
+   {
+    "source": "source:us-pa:pa-med-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 45,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-pa:pharmacist",
+  "id": "fee:us-pa:pharm-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pharm-snapshot"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 190,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-pa:pharmacist",
+  "id": "fee:us-pa:pharm-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-pharm-snapshot"
+   },
+   {
+    "source": "source:us-pa:pa-pharm-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 105,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-pa:psychologist",
+  "id": "fee:us-pa:psy-application",
+  "name": "Initial application",
+  "per": "once",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-psy-fees"
+   },
+   {
+    "source": "source:us-pa:pa-psy-snapshot"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-pa:psychologist",
+  "id": "fee:us-pa:psy-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-pa",
+  "sources": [
+   {
+    "source": "source:us-pa:pa-psy-fees"
+   },
+   {
+    "source": "source:us-pa:pa-psy-snapshot"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

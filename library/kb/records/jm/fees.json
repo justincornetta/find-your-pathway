@@ -1,0 +1,196 @@
+[
+ {
+  "amount": 16000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "JMD",
+  "for": "credential:jm:physician",
+  "id": "fee:jm:md-cert-mid",
+  "name": "Annual practising certificate, qualified 4 to 9 years",
+  "per": "year",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:mcj-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 10000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "JMD",
+  "for": "credential:jm:physician",
+  "id": "fee:jm:md-cert-new",
+  "name": "Annual practising certificate, qualified under 4 years",
+  "notes": "Increased by 50% if renewed after February 28.",
+  "per": "year",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:mcj-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 24000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "JMD",
+  "for": "credential:jm:physician",
+  "id": "fee:jm:md-cert-senior",
+  "name": "Annual practising certificate, qualified 10 years or more",
+  "per": "year",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:mcj-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 2000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "JMD",
+  "for": "credential:jm:mhpnp",
+  "id": "fee:jm:np-renewal",
+  "name": "Biennial renewal of licensure",
+  "notes": "Per licence; foreign-trained nurses pay USD 100 to 150 processing and USD 150 to 200 registration.",
+  "per": "period",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:ncj-fees"
+   },
+   {
+    "source": "source:jm:ncj-faq"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 4000,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "JMD",
+  "for": "credential:jm:professional-counsellor",
+  "id": "fee:jm:pc-application",
+  "name": "Application for registration",
+  "notes": "USD 120 for overseas applicants.",
+  "per": "once",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:cpsm-services"
+   },
+   {
+    "source": "source:jm:jampsych-licensure"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 2500,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "JMD",
+  "for": "credential:jm:professional-counsellor",
+  "id": "fee:jm:pc-renewal",
+  "name": "Annual renewal",
+  "notes": "Late penalty of JMD 2,500 after June 30.",
+  "per": "year",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:cpsm-services"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 10000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "JMD",
+  "for": "credential:jm:pharmacist",
+  "id": "fee:jm:pharm-internship",
+  "name": "Pharmacy internship",
+  "per": "once",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:pcoj-fees"
+   }
+  ],
+  "stage": "training",
+  "type": "fee"
+ },
+ {
+  "amount": 6500,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "JMD",
+  "for": "credential:jm:pharmacist",
+  "id": "fee:jm:pharm-registration",
+  "name": "Registration of pharmacist",
+  "per": "year",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:pcoj-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 4000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "JMD",
+  "for": "credential:jm:psychologist",
+  "id": "fee:jm:psy-application",
+  "name": "Application for registration as a psychologist",
+  "notes": "USD 120 for overseas applicants.",
+  "per": "once",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:cpsm-services"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 2500,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "JMD",
+  "for": "credential:jm:psychologist",
+  "id": "fee:jm:psy-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:cpsm-services"
+   },
+   {
+    "source": "source:jm:jampsych-licensure"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

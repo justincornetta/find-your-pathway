@@ -1,0 +1,68 @@
+[
+ {
+  "id": "source:do:becas-gob-do",
+  "kind": "agency_page",
+  "name": "Portal de becas nacionales e internacionales",
+  "place": "place:do",
+  "publisher": "Ministerio de Educación Superior, Ciencia y Tecnología (MESCYT)",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://becas.gob.do/"
+ },
+ {
+  "id": "source:do:diariolibre-2026",
+  "kind": "agency_page",
+  "name": "Diario Libre (Mar 14, 2026): Senate studies bill to end prison for drug users (simple possession 6 months to 2 years)",
+  "place": "place:do",
+  "publisher": "Diario Libre",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.diariolibre.com/politica/congreso-nacional/2026/03/14/senado-estudia-proyecto-para-despenalizar-a-consumidores-de-drogas/3468681"
+ },
+ {
+  "id": "source:do:ley-22-01",
+  "kind": "statute",
+  "name": "Ley 22-01 creating the Colegio Dominicano de Psicólogos (CODOPSI)",
+  "place": "place:do",
+  "publisher": "Congreso Nacional (via Ministerio de Salud Pública)",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dhses.msp.gob.do/wp-content/uploads/2025/11/5.-Ley-22-01-Colegio-Dominicano-de-Psicologos-2001.pdf"
+ },
+ {
+  "id": "source:do:ley-50-88",
+  "kind": "statute",
+  "name": "Ley 50-88 sobre Drogas y Sustancias Controladas (30 May 1988)",
+  "place": "place:do",
+  "publisher": "Congreso Nacional (via WTO)",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.importlicensing.wto.org/sites/default/files/members/44/Ley%20No.50%20-%20Drogas%20y%20sustancias%20controladas_30.05.1988.pdf"
+ },
+ {
+  "id": "source:do:mescyt-exequatur",
+  "kind": "agency_page",
+  "name": "MESCyT: application for exequátur (all professions; Ley 111-42)",
+  "place": "place:do",
+  "publisher": "Ministerio de Educación Superior, Ciencia y Tecnología",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://mescyt.gob.do/servicios/solicitud-de-exequatur/"
+ },
+ {
+  "id": "source:do:msp-exequatur",
+  "kind": "agency_page",
+  "name": "Ministerio de Salud Pública: Exequátur de Ley for health professionals (RD$500)",
+  "place": "place:do",
+  "publisher": "Ministerio de Salud Pública",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.msp.gob.do/web/?page_id=5759"
+ }
+]

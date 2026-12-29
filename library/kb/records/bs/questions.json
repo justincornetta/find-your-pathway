@@ -1,0 +1,191 @@
+[
+ {
+  "about": [
+   "issuer:bs:hpc"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bs:addiction-credential",
+  "name": "Is there a certification for addiction counsellors in The Bahamas?",
+  "notes": "None found.",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:hpc-home"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bs:hpc"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bs:counselor-credential",
+  "name": "Are counsellors regulated in The Bahamas?",
+  "notes": "Only clinical psychology is listed among HPC professions.",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:hpc-home"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:bs:clinical-psychologist"
+  ],
+  "answer": "The government's licensing service page lists BS$210 a year for HPC professions, including clinical psychology: the $200 licence plus a $10 licence identification fee. Registration is a one-time fee equal to the annual licence fee. The council's own 2020 fee schedule could not be read.",
+  "answered": "2026-12-07",
+  "askOf": "issuer:bs:hpc",
+  "checked": "2026-12-07",
+  "id": "question:bs:hpc-fees-verify",
+  "name": "What are the current HPC registration and licence fees for clinical psychologists?",
+  "notes": "Amounts come from the 2000 regulations; the council publishes a newer schedule.",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:hpc-fees"
+   },
+   {
+    "source": "source:bs:gov-hpc-annual"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bs:hpc"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bs:mft-credential",
+  "name": "Are family therapists regulated in The Bahamas?",
+  "notes": "None found.",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:hpc-home"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "rule:bs:baseline-legal-status"
+  ],
+  "answer": "Psilocybin is controlled. The Dangerous Drugs (Application) Order, 1994 (S.I. 77 of 1994) applies Part IV of the Act to psilocybine and psilocine, and the 2024 replacement order also lists psilocybine. Neither names the mushrooms, which are reached as preparations containing the drug. Police seized psilocybin mushrooms and arrested the operators of an unlicensed retreat in August 2024.",
+  "answered": "2026-12-07",
+  "checked": "2026-12-07",
+  "id": "question:bs:mushrooms-verify",
+  "name": "Are psilocybin mushrooms a dangerous drug under the Bahamas Dangerous Drugs Act?",
+  "notes": "Sources conflict; read the Act's schedule and the outcome of the mushroom prosecution.",
+  "place": "place:bs",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:bs:psilocybinalpha"
+   },
+   {
+    "source": "source:bs:ewnews-mushrooms"
+   },
+   {
+    "source": "source:bs:dda-application-2024"
+   },
+   {
+    "source": "source:bs:2cb-bahamas"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bs:hpc"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bs:np-credential",
+  "name": "Does The Bahamas license nurse practitioners?",
+  "notes": "Check the Nursing Council of The Bahamas.",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:hpc-home"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bs:medical-council"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bs:pa-credential",
+  "name": "Does The Bahamas recognize physician assistants?",
+  "notes": "None found.",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:mohw-medical"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bs:hpc"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bs:peer-credential",
+  "name": "Is there a certification for peer support workers in The Bahamas?",
+  "notes": "None found.",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:hpc-home"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:bs:pharmacist"
+  ],
+  "askOf": "issuer:bs:hpc",
+  "checked": "2026-12-07",
+  "id": "question:bs:pharmacist-fees",
+  "name": "What does the Pharmacist (HPC registration) cost to apply for and renew?",
+  "notes": "The HPC links a licence fee schedule per profession, but the pharmacist amount was not readable from the published pages.",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:gov-hpc"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bs:hpc"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bs:social-work-credential",
+  "name": "Are social workers regulated in The Bahamas?",
+  "notes": "Not an HPC profession.",
+  "place": "place:bs",
+  "sources": [
+   {
+    "source": "source:bs:hpc-home"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

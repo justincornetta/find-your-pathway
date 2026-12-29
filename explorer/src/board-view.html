@@ -1,0 +1,246 @@
+<style>
+.ob{padding-block:24px 64px}
+.ob .intro{max-width:72ch;margin:0 0 14px;font-size:17px}
+.obsub{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.obsub button{height:40px;border-radius:999px;border:1px solid #CBB8E0;background:var(--sf);color:var(--ink);padding:0 16px;font-weight:600;cursor:pointer}
+.obsub button[aria-pressed=true]{background:var(--vi);border-color:var(--vi);color:#fff}
+:root[data-theme=dark] .obsub button[aria-pressed=true]{color:#2B1A40}
+.obf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;background:var(--sf);border:1px solid var(--rule);border-radius:12px;padding:14px 16px}
+.obf label{display:block;font-size:13px;font-weight:600;color:var(--mut);margin:0 0 4px}
+.obf select{width:100%;height:42px;border:1px solid #CBB8E0;border-radius:8px;padding:0 8px;background:var(--bg);color:var(--ink)}
+.obf .ck{display:flex;flex-direction:column;gap:4px;font-size:14px}
+.obf .ck label{display:flex;gap:8px;align-items:center;font-weight:400;color:var(--body);margin:0}
+.obf .ck input{width:18px;height:18px}
+.obf .ck small{color:var(--mut);font-size:13px;padding-left:26px;line-height:1.35}
+.oc{border:1px solid var(--rule);border-radius:12px;padding:14px 16px;margin-top:12px;background:var(--sf)}
+.oc h4{font:600 18px/1.3 Poppins,sans-serif;color:var(--ink);margin:0}
+.oc .host{color:var(--mut);font-size:14px;margin:2px 0 8px}
+.oc .row{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;background:var(--lav);color:var(--ink)}
+.pill.ex{background:var(--stint);color:var(--sdeep)}
+.pill.paid{background:#DDEFE3;color:#1F5E3A}
+.oc dl{display:grid;grid-template-columns:9em minmax(0,1fr);gap:4px 12px;font-size:14px;margin:8px 0 0}
+.oc dt{color:var(--mut)}.oc dd{margin:0;color:var(--body)}
+.oc .miss{font-size:14px;margin-top:8px}
+.oc .act{margin-top:10px;display:flex;gap:10px;flex-wrap:wrap}
+.oc .act a,.oc .act button{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:8px;border:1px solid var(--vi);color:var(--vi);background:transparent;font-weight:600;text-decoration:none;cursor:pointer}
+.obform{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}
+.obform label{display:block;font-size:13px;font-weight:600;color:var(--mut);margin:0 0 4px}
+.obform input,.obform select,.obform textarea{width:100%;min-height:42px;border:1px solid #CBB8E0;border-radius:8px;padding:8px 10px;background:var(--bg);color:var(--ink);font:inherit}
+.obform .full{grid-column:1/-1}
+.obform .cks{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
+.obform .cks label{display:flex;gap:6px;align-items:center;font-weight:400;color:var(--body);margin:0}
+.chk li{margin:3px 0;font-size:14px}
+.rework{border:1px dashed var(--rule);border-radius:8px;padding:10px 12px;margin:0 0 14px;font-size:14px;color:var(--mut)}
+.rework b{color:var(--ink)}
+.st{font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px}
+.st.live,.st.soon{background:#DDEFE3;color:#1F5E3A}.st.held,.st.review{background:var(--stint);color:var(--sdeep)}.st.paused,.st.closed{background:var(--lav);color:var(--mut)}
+@media(max-width:900px){.obf{grid-template-columns:1fr 1fr}.obform{grid-template-columns:1fr}}
+@media(max-width:560px){.obf{grid-template-columns:1fr}.oc dl{grid-template-columns:1fr}}
+.comp{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.comp>*{display:block;border:1px solid var(--rule);border-radius:8px;padding:10px 12px;background:var(--sf);font-family:inherit;font-size:13px;line-height:1.4;text-align:left;color:inherit;text-decoration:none;cursor:pointer}
+.comp>*:hover{border-color:var(--vi)}
+.comp>[aria-pressed=true]{border-color:var(--vi);box-shadow:inset 0 0 0 1px var(--vi)}
+.comp>.h{background:var(--lav)}
+.comp>.idea{border-style:dashed;background:transparent;cursor:default}
+.comp>.idea:hover{border-color:var(--rule)}
+.comp b{display:block;color:var(--ink);font-size:14px;margin-bottom:2px}.comp span{color:var(--mut)}
+.wt .pri{display:inline-block;padding:0 6px;border-radius:5px;background:var(--stint);color:var(--sdeep);font-size:12px;font-weight:700}
+@media(max-width:900px){.comp{grid-template-columns:1fr 1fr}}
+</style>
+<section class="view wrap ob" id="v-board">
+<p class="intro">Open projects fills the "get experience" steps of your route. IPN Connect has five parts: three run automatically and two are filled by IPN people. Every listing names the kind of experience it gives, so it shows up inside Build my route on the step that needs it.</p>
+<div class="comp" aria-label="The five parts of IPN Connect">
+<a href="#route"><b>Career routes</b><span>Automated. Steps, laws and costs for each career, from primary sources.</span></a>
+<a href="#explore"><b>Organizations doing this work</b><span>Automated. Vetted organizations, tagged with the experience they offer.</span></a>
+<button type="button" data-c="posted" aria-pressed="false"><b>Recently posted jobs</b><span>Automated feed. On hold while a direct partnership with Work in Psychedelics is discussed; the jobs shown are examples read December 7.</span></button>
+<button type="button" class="h" data-c="project" aria-pressed="false"><b>IPN live projects</b><span>Filled by IPN. Projects from U-PEP faculty, investigators and IPN teams, checked before they go live.</span></button>
+<button type="button" class="h" data-c="fellowship" aria-pressed="false"><b>IPN Labs Fellowship</b><span>Filled by IPN. Shown here when a cohort opens.</span></button>
+<div class="idea"><b>What else could go here?</b><span>For discussion: mentorship, pods, other IPN projects, PsychedelX or similar. Ideas only, nothing decided.</span></div>
+</div>
+<div class="next" style="margin:0 0 14px">Prototype. Every IPN project here is an example, not a real posting, and the Work in Psychedelics feed is on hold while a direct partnership is discussed. Applying will happen through the IPN member portal.</div>
+<div class="obsub" role="group" aria-label="Open projects views"><button data-v="list" aria-pressed="true">Board</button><button data-v="post" aria-pressed="false">Post a project</button><button data-v="wanted" aria-pressed="false">Projects wanted</button><button data-v="coord" aria-pressed="false">Coordinator view <span id="obhc"></span></button></div>
+<div id="ob-list">
+<div class="obf">
+<div><label for="obfield">Field</label><select id="obfield"></select></div>
+<div><label for="obplace">Place</label><select id="obplace"></select></div>
+<div><label for="obstage">Career stage</label><select id="obstage"><option value="">Any stage</option></select></div>
+<div class="ck"><label><input type="checkbox" id="obremote" checked> Include remote</label><label><input type="checkbox" id="obipn" checked> IPN projects and Fellowship</label><label><input type="checkbox" id="obwip" checked> Recently posted jobs</label><label><input type="checkbox" id="obqual"> Only ones I qualify for</label><small id="obusing"></small></div>
+</div>
+<p class="empty" id="obcount" style="margin:12px 0 0;font-size:14px"></p>
+<div id="oblist" aria-live="polite"><p class="empty">Loading listings…</p></div>
+</div>
+<div id="ob-post" hidden>
+<div class="card"><h3 style="font-size:20px">Post a project</h3><p class="empty" style="font-size:14px">For labs, student orgs, nonprofits and companies, and the internal route IPN admins use to post IPN live projects and Fellowship cohorts. Every listing is checked against the listing standard; outside postings are also reviewed by the Connections Coordinator before they go live. In this prototype a posting stays in your browser only.</p>
+<div class="rework"><b>To rework, for the meeting.</b> This form is a placeholder for now. Points to settle: a simple upload or AI intake that adds listings as they come in, in place of a long form; whether IPN admins and outside hosts should share one route; how posting ties into the IPN member portal; and whether this sits with systems and operations rather than this build. Nothing decided.</div>
+<form id="obform" class="obform">
+<div class="full"><label for="pf-who">Posting as</label><select id="pf-who"><option value="host">Outside host: lab, student org, nonprofit or company</option><option value="project">IPN admin: IPN live project</option><option value="fellowship">IPN admin: IPN Labs Fellowship cohort</option></select></div>
+<div class="full"><label for="pf-title">Project title</label><input id="pf-title" required></div>
+<div><label for="pf-host">Host organization</label><input id="pf-host" required></div>
+<div><label for="pf-type">Project type</label><select id="pf-type"></select></div>
+<div><label for="pf-pt">Experience it gives</label><select id="pf-pt"></select></div>
+<div class="full"><label for="pf-desc">What the member will do and deliver</label><textarea id="pf-desc" rows="3"></textarea></div>
+<div><label for="pf-mode">Where</label><select id="pf-mode"><option value="remote">Remote</option><option value="in-person">In person</option><option value="hybrid">Hybrid</option></select></div>
+<div><label for="pf-place">Place (for in-person or hybrid)</label><select id="pf-place"></select></div>
+<div><label for="pf-city">City</label><input id="pf-city"></div>
+<div><label for="pf-hours">Hours per week</label><input id="pf-hours" type="number" min="1" max="40"></div>
+<div><label for="pf-weeks">Length in weeks</label><input id="pf-weeks" type="number" min="1" max="104"></div>
+<div><label for="pf-pay">Pay</label><select id="pf-pay"><option value="">Unpaid</option><option value="stipend">Stipend</option><option value="paid">Paid</option></select></div>
+<div class="full"><label>Careers this fits (Find Your Pathway roles)</label><select id="pf-roles" multiple size="6" style="height:auto"></select></div>
+<div class="full"><label>Must-haves</label><div class="cks" id="pf-req"></div></div>
+<div><label for="pf-lang">Language needed (if any)</label><input id="pf-lang"></div>
+<div><label for="pf-training">Training provided</label><input id="pf-training"></div>
+<div><label for="pf-credit">What the member gets back</label><input id="pf-credit" placeholder="Authorship, reference letter, certificate, mentorship"></div>
+<div><label for="pf-sup">Supervisor name and role</label><input id="pf-sup"></div>
+<div><label for="pf-elig">Limits on who can apply</label><input id="pf-elig" placeholder="Affiliates only, work permit…"></div>
+<div><label for="pf-ethics">Ethics approval</label><select id="pf-ethics"><option value="na">Not needed</option><option value="yes">Approved</option><option value="pending">Pending</option></select></div>
+<div><label for="pf-close">Closing date</label><input id="pf-close" type="date"></div>
+<div class="full"><button type="submit" class="btn" style="height:44px;padding:0 20px;border-radius:8px;border:0;background:var(--vi);color:#fff;font-weight:600;cursor:pointer">Submit for review</button></div>
+</form>
+<div id="obpostout" aria-live="polite"></div></div>
+</div>
+<div id="ob-wanted" hidden>
+<div class="card"><h3 style="font-size:20px">Projects wanted</h3><p class="empty" style="font-size:14px">Worked backwards from every career in the library, for any country: the kinds of hands-on experience routes require, what already supplies them, and where IPN live projects are still needed. Marked rows are the recruiting list for U-PEP faculty, investigators and IPN teams.</p>
+<div class="row" style="margin:6px 0 12px"><label for="obwp" style="margin-right:8px">Country</label><select id="obwp"></select> <span id="obwsum" class="empty" style="font-size:14px;margin-left:8px"></span></div>
+<div id="obwanted"></div></div>
+</div>
+<div id="ob-coord" hidden>
+<div class="card"><h3 style="font-size:20px">Coordinator view</h3><p class="empty" style="font-size:14px">The checker runs on every listing when the board loads. It fixes what it safely can, holds anything that breaks the listing standard, and flags what is worth a look.</p>
+<div style="overflow:auto"><table class="stack"><thead><tr><th>Listing</th><th>Status</th><th>Fixed automatically</th><th>Needs a person</th><th>Worth a look</th></tr></thead><tbody id="obcoord"></tbody></table></div></div>
+</div>
+</section>
+<script>
+{
+const $q = s => document.querySelector(s);
+const escH = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const TODAY = new Date().toISOString().slice(0, 10);
+const FL = [['clinical','Clinical'],['research','Research'],['pharmacology','Pharmacology'],['facilitation','Facilitation'],['harm-reduction','Harm reduction'],['law-policy','Law and policy'],['education','Education'],['advocacy','Advocacy'],['industry','Industry'],['media','Media']];
+let FEED = null, KB = null, WANT = null, PTN = {}, results = [], posted = [], COMP = '';
+const COMPN = { posted: 'recently posted jobs', project: 'IPN live projects', fellowship: 'IPN Labs Fellowship listings' };
+try { posted = JSON.parse(localStorage.getItem('fyp-posted') || '[]'); } catch (e) {}
+const roleOf = id => KB.roles.find(r => r.id === id);
+const placeName = id => (KB.places.find(p => p.id === id) || {}).n || id;
+const chainOf = id => { const out = []; let p = KB.places.find(x => x.id === id); while (p) { out.push(p.id); p = p.p ? KB.places.find(x => x.id === p.p) : null; } out.push('world'); return out.concat(KB.places.filter(x => x.p === id).map(x => x.id)); };
+const DEGN = { high_school: 'High school diploma', associate: 'Associate degree', bachelors: "Bachelor's degree", masters: "Master's degree", doctorate: 'Doctorate or professional degree' };
+const STAGEHINT = ['no degree yet', "in or finished a bachelor's", 'in or finished graduate school', 'licensed or working in the field'];
+function routeState() { let st = {}; try { st = JSON.parse(localStorage.getItem('fyp-route') || '{}'); } catch (e) {} return st; }
+let applied = '';
+function carry() {
+  let raw = ''; try { raw = localStorage.getItem('fyp-route') || ''; } catch (e) {}
+  if (!raw || raw === applied) return; applied = raw;
+  const st = routeState();
+  const set = (id, v) => { const s = $q('#' + id); if (v != null && [...s.options].some(o => o.value === String(v))) s.value = String(v); };
+  set('obfield', st.field);
+  set('obplace', String(st.place || '').replace(/^place:/, ''));
+  set('obstage', (st.holds || []).length ? 3 : ['masters', 'doctorate'].includes(st.deg) ? 2 : st.deg === 'bachelors' ? 1 : 0);
+}
+function routeHave() {
+  const st = routeState();
+  return OpenProjects.haveFrom(st.deg || '', (st.holds || []).length > 0);
+}
+function card(r, have) {
+  const x = r.x, miss = have ? OpenProjects.missing(x, have) : [], conf = have ? OpenProjects.toConfirm(x, have) : x.req.filter(q => q !== 'none');
+  const where = x.mode === 'remote' ? (x.remoteIn ? 'Remote, ' + placeName(x.remoteIn) + ' only' : 'Remote') : (x.mode === 'hybrid' ? 'Hybrid, ' : '') + (x.city || placeName(x.place));
+  const fits = x.roles.filter(roleOf).map(i => roleOf(i).n);
+  let h = `<article class="oc"><div class="row">${x.component === 'posted' ? `<span class="pill paid">Recently posted${x.src === 'wip' ? ' · Work in Psychedelics' : ''}</span>` : x.component === 'fellowship' ? '<span class="pill">IPN Labs Fellowship</span>' : '<span class="pill">IPN live project</span>'}${x.example ? '<span class="pill ex">Example listing</span>' : ''}${x.pay === 'stipend' ? '<span class="pill paid">Stipend</span>' : ''}${r.status === 'soon' ? '<span class="pill ex">Closes soon</span>' : ''}<span class="pill">${escH(OpenProjects.TYPES[x.type] || x.type)}</span></div>`
+    + `<h4>${escH(x.title)}</h4><p class="host">${escH(x.host)} · ${escH(where)}</p>`;
+  if (x.desc) h += `<p style="margin:0">${escH(x.desc)}</p>`;
+  if (x.component !== 'posted') h += `<dl>${x.trust ? `<dt>Why we trust it</dt><dd>${escH(x.trust)}</dd>` : ''}<dt>Time</dt><dd>${escH(x.timeText || `${x.hours} hours a week for ${x.weeks} weeks`)}</dd>${x.credit ? `<dt>You get back</dt><dd>${escH(x.credit)}</dd>` : ''}${x.training ? `<dt>Training</dt><dd>${escH(x.training)}</dd>` : ''}${x.supervisor ? `<dt>Supervisor</dt><dd>${escH(x.supervisor)}</dd>` : ''}${x.elig ? `<dt>Who can apply</dt><dd>${escH(x.elig)}</dd>` : ''}<dt>Career stage</dt><dd>${escH(x.stage.map(s => OpenProjects.STAGES[s]).join(', '))}</dd><dt>Closes</dt><dd>${escH(x.closes)}</dd></dl>`;
+  else h += `<p class="empty" style="font-size:14px;margin:6px 0 0">Listed by Work in Psychedelics (${escH(x.category)}); copy read ${escH(x.readOn)} and may have changed.</p>`;
+  const gives = (x.projectTypes || []).map(i => PTN[i]).filter(Boolean);
+  if (gives.length) h += `<p class="empty" style="font-size:14px;margin:8px 0 0">Experience it gives: ${escH(gives.join('; '))}</p>`;
+  if (fits.length) h += `<p class="empty" style="font-size:14px;margin:4px 0 0">Fits: ${escH(fits.join(', '))}</p>`;
+  if (miss.length) h += `<p class="miss"><b>You may be missing:</b> ${escH(miss.map(q => OpenProjects.QUALS[q]).join('; '))}</p>`;
+  if (conf.length) h += `<p class="miss"><b>${have ? 'You will confirm' : 'Must-haves'}:</b> ${escH(conf.map(q => q === 'lang' && x.lang ? x.lang : OpenProjects.QUALS[q]).join('; '))}</p>`;
+  h += `<div class="act">${x.component === 'posted' ? `<a href="${escH(x.apply)}" target="_blank" rel="noopener">Apply on ${x.src === 'wip' ? 'Work in Psychedelics' : 'the posting site'}</a>` : `<button type="button" disabled title="Applications open through the IPN member portal">Apply through the member portal</button>`}</div></article>`;
+  return h;
+}
+window.OPcard = card;
+function list() {
+  const f = $q('#obfield').value, pl = $q('#obplace').value, stg = $q('#obstage').value;
+  const have = routeHave(), qual = $q('#obqual').checked, ch = pl ? chainOf(pl) : null;
+  const rows = results.filter(r => OpenProjects.visible(r)).filter(r => {
+    const x = r.x;
+    if (COMP && (x.component || 'project') !== COMP) return false;
+    if (!COMP && x.component !== 'posted' && !$q('#obipn').checked) return false;
+    if (!COMP && x.component === 'posted' && !$q('#obwip').checked) return false;
+    if (x.mode === 'remote' && !$q('#obremote').checked) return false;
+    if (f && !x.roles.some(i => { const r0 = roleOf(i); return r0 && (r0.f === f || (r0.also || []).includes(f)); })) return false;
+    if (ch && (x.mode === 'remote' ? (x.remoteIn && !ch.includes(x.remoteIn)) : !ch.includes(x.place))) return false;
+    if (stg !== '' && !x.stage.includes(+stg)) return false;
+    if (qual && OpenProjects.missing(x, have).length) return false;
+    return true;
+  }).sort((a, b) => ((a.x.component === 'posted') - (b.x.component === 'posted')) || a.x.title.localeCompare(b.x.title));
+  { let has = false; try { has = !!localStorage.getItem('fyp-route'); } catch (e) {}
+    const st = routeState(), n = (st.holds || []).length;
+    $q('#obusing').textContent = has ? `Using from Build my route: ${st.deg ? DEGN[st.deg] + (st.dfield ? ' in ' + st.dfield : '') : 'no degree yet'}${n ? `, ${n} license${n === 1 ? '' : 's'} or certification${n === 1 ? '' : 's'}` : ''}.` : 'Nothing from Build my route yet; answer step 3 there first.'; }
+  $q('#obcount').textContent = `${rows.length} open listing${rows.length === 1 ? '' : 's'}${qual ? ', filtered by what you told Build my route' : ''}.${COMP ? ` Showing ${COMPN[COMP]} only; click the box again to show everything.` : ''}`;
+  $q('#oblist').innerHTML = rows.length ? rows.map(r => card(r, qual ? have : null)).join('') : `<p class="empty">${COMP === 'fellowship' ? 'No IPN Labs Fellowship cohort is open right now.' : 'Nothing open matches these filters yet. Try another place or include remote.'}</p>`;
+}
+function coord() {
+  const hc = results.filter(r => r.need.length || r.status === 'review').length;
+  $q('#obhc').textContent = hc ? `(${hc})` : '';
+  $q('#obcoord').innerHTML = results.map(r => `<tr><td data-l="Listing">${escH(r.x.title)}<br><small>${escH(r.x.host)}</small></td><td data-l="Status"><span class="st ${r.status}">${escH(r.status)}</span></td><td data-l="Fixed"><ul class="chk">${r.fix.map(t => `<li>${escH(t)}</li>`).join('')}</ul></td><td data-l="Needs a person"><ul class="chk">${r.need.map(t => `<li>${escH(t)}</li>`).join('')}</ul></td><td data-l="Worth a look"><ul class="chk">${r.note.map(t => `<li>${escH(t)}</li>`).join('')}</ul></td></tr>`).join('');
+}
+function wanted() {
+  const C = OpenProjects.COMPONENTS;
+  const sel = $q('#obwp');
+  if (!sel.options.length) {
+    sel.innerHTML = Object.entries(WANT.places).map(([id, p]) => `<option value="${id}">${escH(p.name)}</option>`).join('');
+    sel.addEventListener('change', wanted);
+  }
+  const W = WANT.places[sel.value];
+  $q('#obwsum').textContent = `${W.stepsEmpty} of ${W.steps} experience steps across all careers have nowhere to be done here yet.`;
+  $q('#obwanted').innerHTML = W.rows.map(r => `<article class="oc wt">${r.priority ? '<span class="pri">IPN project needed</span>' : ''}<h4>${escH(r.name)}</h4>`
+    + `<p class="host">${r.careers} career${r.careers === 1 ? '' : 's'} need it · ${escH(r.fields.slice(0, 3).join(', '))}</p><p style="margin:0">${escH(r.does)}</p>`
+    + `<dl><dt>Who supplies it</dt><dd>${escH(r.supplies.map(x => C[x]).join(', '))}</dd>`
+    + `<dt>Steps with nowhere to do it</dt><dd>${r.stepsEmpty} of ${r.steps}</dd>`
+    + `<dt>Already on those steps</dt><dd>${r.orgCount ? r.orgCount + ' organization' + (r.orgCount === 1 ? '' : 's') + ', such as ' + escH(r.orgs.join('; ')) : 'No organization yet'}</dd>`
+    + `<dt>Open listings</dt><dd>${r.listings.project} real IPN project${r.listings.project === 1 ? '' : 's'}, ${r.listings.projectExamples} example, ${r.listings.fellowship} fellowship, ${r.listings.posted} posted job${r.listings.posted === 1 ? '' : 's'}</dd>`
+    + `<dt>Hosts to approach</dt><dd>${escH(r.hosts)}</dd></dl></article>`).join('');
+}
+function runChecks() { results = [...FEED.listings, ...posted].map(l => OpenProjects.check(l, TODAY)); window.OPresults = results; coord(); }
+function fill() {
+  $q('#obfield').innerHTML = '<option value="">All fields</option>' + FL.map(([k, l]) => `<option value="${k}">${escH(l)}</option>`).join('');
+  const us = KB.places.filter(p => p.p === 'us').sort((a, b) => a.n.localeCompare(b.n)), ca = KB.places.filter(p => p.p === 'ca').sort((a, b) => a.n.localeCompare(b.n));
+  const other = KB.places.filter(p => p.l === 'country' && !['us', 'ca'].includes(p.id)).sort((a, b) => a.n.localeCompare(b.n));
+  const o = p => `<option value="${p.id}">${escH(p.n)}</option>`;
+  const plo = `<optgroup label="United States"><option value="us">United States (anywhere)</option>${us.map(o).join('')}</optgroup><optgroup label="Canada"><option value="ca">Canada (anywhere)</option>${ca.map(o).join('')}</optgroup><optgroup label="Other countries">${other.map(o).join('')}</optgroup>`;
+  $q('#obplace').innerHTML = '<option value="">Anywhere</option>' + plo;
+  $q('#pf-place').innerHTML = '<option value="">—</option>' + plo;
+  $q('#obstage').innerHTML += OpenProjects.STAGES.map((s, i) => `<option value="${i}">${escH(s)}: ${escH(STAGEHINT[i])}</option>`).join('');
+  $q('#pf-pt').innerHTML = '<option value="">Choose one</option>' + Object.entries(KB.pts || {}).filter(([, p]) => p.su.includes('project')).map(([id, p]) => ({ id, name: p.n })).sort((a, b) => a.name.localeCompare(b.name)).map(r => `<option value="${r.id}">${escH(r.name)}</option>`).join('');
+  $q('#pf-type').innerHTML = Object.entries(OpenProjects.TYPES).filter(([k]) => k !== 'job').map(([k, l]) => `<option value="${k}">${escH(l)}</option>`).join('');
+  $q('#pf-roles').innerHTML = FL.map(([k, l]) => `<optgroup label="${escH(l)}">${KB.roles.filter(r => r.f === k).sort((a, b) => a.n.localeCompare(b.n)).map(r => `<option value="${r.id}">${escH(r.n)}</option>`).join('')}</optgroup>`).join('');
+  $q('#pf-req').innerHTML = Object.entries(OpenProjects.QUALS).map(([k, l]) => `<label><input type="checkbox" value="${k}"> ${escH(l)}</label>`).join('');
+}
+$q('#obform').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = id => $q('#' + id).value.trim();
+  const x = { id: 'u' + Date.now(), src: 'ipn', component: v('pf-who') === 'fellowship' ? 'fellowship' : 'project', admin: v('pf-who') !== 'host', projectTypes: v('pf-pt') ? [v('pf-pt')] : [], example: false, mine: true, review: v('pf-who') === 'host' ? 'pending' : 'approved', title: v('pf-title'), host: v('pf-host'), type: v('pf-type'), desc: v('pf-desc'), mode: v('pf-mode'), place: v('pf-place') || null, city: v('pf-city'), hours: +v('pf-hours') || 0, weeks: +v('pf-weeks') || null, pay: v('pf-pay'), roles: [...$q('#pf-roles').selectedOptions].map(o => o.value), stage: [], req: [...document.querySelectorAll('#pf-req input:checked')].map(i => i.value), pref: [], lang: v('pf-lang'), training: v('pf-training'), credit: v('pf-credit'), supervisor: v('pf-sup'), elig: v('pf-elig'), ethics: v('pf-ethics'), posted: TODAY, closes: v('pf-close') || TODAY };
+  const r = OpenProjects.check(x, TODAY);
+  posted.push(x); try { localStorage.setItem('fyp-posted', JSON.stringify(posted)); } catch (e2) {}
+  runChecks(); list();
+  $q('#obpostout').innerHTML = `<div class="next" style="margin-top:14px"><b>${x.admin ? 'Posted by IPN admin.' : 'Submitted for review.'}</b> ${r.need.length ? 'Before it can go live: ' + escH(r.need.join('; ')) + '.' : x.admin ? 'It meets the listing standard and is live on the board.' : 'It meets the listing standard and waits for the Connections Coordinator.'}${r.fix.length ? '<br>Fixed automatically: ' + escH(r.fix.join('; ')) + '.' : ''}${r.note.length ? '<br>Worth a look: ' + escH(r.note.join('; ')) + '.' : ''}</div>`;
+});
+document.addEventListener('click', e => {
+  const c = e.target.closest('.comp button[data-c]'); if (!c) return;
+  COMP = COMP === c.dataset.c ? '' : c.dataset.c;
+  document.querySelectorAll('.comp button[data-c]').forEach(x => x.setAttribute('aria-pressed', x.dataset.c === COMP));
+  document.querySelectorAll('.obsub button').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === 'list'));
+  ['list', 'post', 'wanted', 'coord'].forEach(k => $q('#ob-' + k).hidden = k !== 'list');
+  if (FEED) list();
+  $q('#ob-list').scrollIntoView({ block: 'start', behavior: 'smooth' });
+});
+document.addEventListener('click', e => {
+  const b = e.target.closest('.obsub button'); if (!b) return;
+  document.querySelectorAll('.obsub button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  ['list', 'post', 'wanted', 'coord'].forEach(k => $q('#ob-' + k).hidden = k !== b.dataset.v);
+});
+document.addEventListener('change', e => { if (FEED && e.target.closest && e.target.closest('#ob-list')) list(); });
+let loading = null;
+window.OPload = () => loading || (loading = Promise.all([fetch('listings.json').then(r => r.json()), fetch('kb.json').then(r => r.json()), fetch('wanted.json').then(r => r.json())]).then(([f, k, w]) => { FEED = f; KB = k; WANT = w; Object.entries(k.pts || {}).forEach(([id, p]) => PTN[id] = p.n); runChecks(); wanted(); return results; }));
+const go = () => { if ((location.hash || '') === '#board') OPload().then(() => { if (!$q('#obfield').options.length) fill(); carry(); list(); }); };
+addEventListener('hashchange', go); go();
+}
+</script>

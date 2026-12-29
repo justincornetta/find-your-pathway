@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Health Ministry order No. 5 (List I, point 65); Criminal Code art. 259",
+  "id": "rule:lt:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:lt",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:lt:euda-penalties"
+   },
+   {
+    "source": "source:lt:magic-mushrooms-eu"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal. List I names Psilocybe fruiting bodies, mycelium and spores, so mushrooms, truffles and grow kits are all covered. A small amount for personal use is a criminal misdemeanour punished by community service, a fine, restriction of liberty or arrest; a larger amount without intent to sell carries a fine of 1,900 to 76,000 euros, arrest or up to two years. Undeclared border crossing is smuggling.",
+  "type": "rule"
+ }
+]

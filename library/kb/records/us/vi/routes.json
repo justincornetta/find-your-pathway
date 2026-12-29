@@ -1,0 +1,376 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vi:aprn",
+  "fees": [
+   "fee:us-vi:aprn-cert",
+   "fee:us-vi:aprn-renewal"
+  ],
+  "id": "route:us-vi:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN) certification",
+  "place": "place:us-vi",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-bnl-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-vi:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-vi:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-vi:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Virgin Islands)",
+  "place": "place:us-vi",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vi:cisw",
+  "fees": [
+   "fee:us-vi:cisw-application",
+   "fee:us-vi:cisw-license"
+  ],
+  "id": "route:us-vi:cisw",
+  "kind": "original",
+  "name": "Certified Independent Social Worker (CISW)",
+  "place": "place:us-vi",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-sw-req"
+   },
+   {
+    "source": "source:us-vi:vi-naswvi"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-vi:cisw-exp"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-vi:cisw-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vi:lmft",
+  "fees": [
+   "fee:us-vi:mft-application",
+   "fee:us-vi:mft-background",
+   "fee:us-vi:mft-license",
+   "fee:us-vi:mft-renewal"
+  ],
+  "id": "route:us-vi:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-vi",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-27-4a"
+   },
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-vi:mft-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-vi:mft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vi:lpc",
+  "fees": [
+   "fee:us-vi:lpc-application",
+   "fee:us-vi:lpc-background",
+   "fee:us-vi:lpc-license",
+   "fee:us-vi:lpc-renewal"
+  ],
+  "id": "route:us-vi:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-vi",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-27-4a"
+   },
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-vi:lpc-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-vi:lpc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-vi:lpc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vi:lsac",
+  "fees": [
+   "fee:us-vi:sac-application",
+   "fee:us-vi:sac-background",
+   "fee:us-vi:sac-license",
+   "fee:us-vi:sac-renewal"
+  ],
+  "id": "route:us-vi:lsac",
+  "kind": "original",
+  "name": "Licensed Substance Abuse Counselor",
+  "place": "place:us-vi",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-27-4a"
+   },
+   {
+    "source": "source:us-vi:vi-counselor-req"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-vi:sac-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-vi:sac-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-vi:sac-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vi:pa",
+  "fees": [
+   "fee:us-vi:pa-application"
+  ],
+  "id": "route:us-vi:pa",
+  "kind": "original",
+  "name": "Physician Assistant license",
+  "place": "place:us-vi",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-bme-ua"
+   },
+   {
+    "source": "source:us-vi:vi-pa-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vi:pharmacist",
+  "fees": [
+   "fee:us-vi:pharm-application",
+   "fee:us-vi:pharm-license",
+   "fee:us-vi:pharm-renewal"
+  ],
+  "id": "route:us-vi:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-vi",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-pharm-app"
+   },
+   {
+    "source": "source:us-vi:vi-27-145"
+   },
+   {
+    "source": "source:us-vi:vi-27-146"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-vi:pharm-intern"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vi:physician",
+  "fees": [
+   "fee:us-vi:md-application",
+   "fee:us-vi:md-renewal"
+  ],
+  "id": "route:us-vi:physician",
+  "kind": "original",
+  "name": "Medical license (MD)",
+  "place": "place:us-vi",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-bme-ua"
+   },
+   {
+    "source": "source:us-vi:vi-bme-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-vi:md-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-vi:psychologist",
+  "fees": [
+   "fee:us-vi:psy-application",
+   "fee:us-vi:psy-license",
+   "fee:us-vi:psy-renewal"
+  ],
+  "id": "route:us-vi:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-vi",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-psy-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-vi:psy-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ }
+]

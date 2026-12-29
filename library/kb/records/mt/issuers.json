@@ -1,0 +1,57 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:mt:bar",
+  "kind": "regulator",
+  "name": "Malta bar (bar association or law society)",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:mt:cnm",
+  "kind": "regulator",
+  "name": "Council for Nurses and Midwives, Malta",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:cnm-home"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://nursesandmidwivesregistration.gov.mt/"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:mt:cpcm",
+  "kind": "regulator",
+  "name": "Council for the Professions Complementary to Medicine, Malta",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:wfot-working-in"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cpcm.gov.mt"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:mt:mppb",
+  "kind": "regulator",
+  "name": "Malta Psychology Profession Board (MPPB)",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:mppb-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.mppb.gov.mt"
+ }
+]

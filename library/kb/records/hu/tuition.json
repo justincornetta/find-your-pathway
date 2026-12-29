@@ -1,0 +1,81 @@
+[
+ {
+  "id": "source:hu:elte-onkoltseg",
+  "kind": "fee_schedule",
+  "name": "Költségtérítés / önköltség összege (2026/2027)",
+  "place": "place:hu",
+  "publisher": "Eötvös Loránd Tudományegyetem",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://barczi.elte.hu/koltsegterites-onkoltseg-osszege"
+ },
+ {
+  "id": "source:hu:semmelweis-aok-felveteli",
+  "kind": "agency_page",
+  "name": "Felvételi tájékoztató: általános orvos szak, önköltség összege",
+  "place": "place:hu",
+  "publisher": "Semmelweis Egyetem, Általános Orvostudományi Kar",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://semmelweis.hu/aok/felveteli/felveteli-tajekoztato/"
+ },
+ {
+  "basis": "Free with a state scholarship. Self-funded bachelor's students at Eötvös Loránd University pay 295,000 forints a semester (2026 entrants).",
+  "checked": "2026-12-18",
+  "currency": "HUF",
+  "high": 590000,
+  "id": "tuition:hu:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Hungary",
+  "per": "year",
+  "place": "place:hu",
+  "sources": [
+   {
+    "source": "source:hu:elte-onkoltseg"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Free with a state scholarship. Self-funded master's students at Eötvös Loránd University pay 415,000 forints a semester (2026 entrants).",
+  "checked": "2026-12-18",
+  "currency": "HUF",
+  "high": 830000,
+  "id": "tuition:hu:graduate",
+  "level": "graduate",
+  "low": 0,
+  "name": "Graduate degree tuition, Hungary",
+  "per": "year",
+  "place": "place:hu",
+  "sources": [
+   {
+    "source": "source:hu:elte-onkoltseg"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Free with a state scholarship. Self-funded medical students at Semmelweis University pay 1,950,000 forints a semester.",
+  "checked": "2026-12-18",
+  "currency": "HUF",
+  "high": 3900000,
+  "id": "tuition:hu:medicine",
+  "level": "medicine",
+  "low": 0,
+  "name": "Medical school tuition, Hungary",
+  "per": "year",
+  "place": "place:hu",
+  "sources": [
+   {
+    "source": "source:hu:semmelweis-aok-felveteli"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ }
+]

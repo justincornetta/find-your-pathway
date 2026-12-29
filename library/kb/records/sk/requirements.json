@@ -1,0 +1,37 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:sk:psych-masters",
+  "kind": "degree",
+  "name": "Bachelor's and master's in psychology, plus health specialisation",
+  "place": "place:sk",
+  "sources": [
+   {
+    "source": "source:sk:prouctovnik"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors",
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4.5,
+    "note": "A bachelor's and a master's together (270 to 360 credits), full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ }
+]

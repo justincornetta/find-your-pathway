@@ -1,0 +1,56 @@
+[
+ {
+  "about": [
+   "issuer:de:psychotherapist-chambers"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:de:mft-credential",
+  "name": "Is there a separate licence for family therapists in Germany?",
+  "notes": "No. Systemic therapy is one of the psychotherapy methods within the psychotherapist licence; association certificates are voluntary.",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:ptk-berlin-dues"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:de:state-approbation-authorities"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:de:np-credential",
+  "name": "When will Germany license advanced practice nurses or nurse practitioners?",
+  "notes": "Since January 2026 registered nurses may treat independently within certified competencies, but the planned law creating an advanced practice role was still pending in November 2026.",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:pflbg"
+   },
+   {
+    "source": "source:de:dbfk-apn"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:de:medical-chambers"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:de:pa-credential",
+  "name": "Will Germany regulate physician assistants?",
+  "notes": "Physician assistants work under delegation with a bachelor's degree but have no professional law or protected title, except a state title in Saxony.",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:baek-pa"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

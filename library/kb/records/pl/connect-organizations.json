@@ -1,0 +1,27 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "organization:pl:jagiellonian-bola-lab",
+  "kind": "research",
+  "name": "Jagiellonian University Centre for Brain Research: psychedelics and altered states (Kraków)",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:pl",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-neuroscientist",
+   "role:world:psychedelic-researcher",
+   "role:world:psychedelic-social-scientist",
+   "role:world:research-technician"
+  ],
+  "role": "Studies how naturalistic psychedelic use affects emotion, the sense of self and spontaneous brain activity.",
+  "sources": [
+   {
+    "source": "source:pl:uj-bola-lab"
+   }
+  ],
+  "type": "organization",
+  "url": "https://brain.uj.edu.pl/research/Bola_lab/"
+ }
+]

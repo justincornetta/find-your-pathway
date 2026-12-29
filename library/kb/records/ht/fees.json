@@ -1,0 +1,20 @@
+[
+ {
+  "amount": 3500,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "HTG",
+  "for": "credential:ht:infirmiere",
+  "id": "fee:ht:infirmiere-permis",
+  "name": "Practice permit (nurses)",
+  "per": "once",
+  "place": "place:ht",
+  "sources": [
+   {
+    "source": "source:ht:mspp-dfpss-manual"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

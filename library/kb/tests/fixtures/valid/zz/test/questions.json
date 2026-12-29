@@ -1,0 +1,20 @@
+[
+ {
+  "about": [
+   "credential:zz-test:facilitator"
+  ],
+  "askOf": "issuer:zz-test:committee",
+  "checked": "2026-12-01",
+  "id": "question:zz-test:training-out-of-state",
+  "name": "Is out-of-state facilitator training accepted?",
+  "place": "place:zz-test",
+  "sources": [
+   {
+    "locator": "section 1",
+    "source": "source:zz-test:rules"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

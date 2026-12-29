@@ -1,0 +1,124 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:cr:cmc-ethics",
+  "kind": "training_program",
+  "name": "Complete the college's medical ethics and deontology course",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:cmc-incorporacion"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:cr:colfar-induction",
+  "kind": "training_program",
+  "name": "Complete the induction course for new members and the compulsory social service process",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:colfar-inscripcion"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:cr:coltras-ethics",
+  "kind": "training_program",
+  "name": "Pass the college's virtual professional ethics course",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:coltras-afiliacion"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:cr:cppcr-ethics",
+  "kind": "training_program",
+  "name": "Pass the 50-hour Professional Ethics and Deontology course",
+  "place": "place:cr",
+  "quantity": {
+   "unit": "hours",
+   "value": 50
+  },
+  "sources": [
+   {
+    "source": "source:cr:cppcr-incorporation"
+   }
+  ],
+  "summary": "Score of at least 80; valid one year.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:cr:ecom",
+  "kind": "exam",
+  "name": "Pass the Examen de Conocimientos Médicos (ECOM-CR)",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:cmc-incorporacion"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:cr:enfermeria-etica",
+  "kind": "training_program",
+  "name": "Professional ethics course of the Colegio de Enfermeras",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:enfermeras-requisitos"
+   }
+  ],
+  "summary": "The Colegio's professional ethics course, required for incorporation.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:cr:licenciatura-enfermeria",
+  "kind": "degree",
+  "name": "Licenciatura in nursing",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:enfermeras-reglamento-incorporacion"
+   }
+  ],
+  "summary": "A licenciatura in nursing from an authorised university, or a foreign degree recognised through CONARE.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:cr:licenciatura-psicologia",
+  "kind": "degree",
+  "name": "Licenciatura in psychology (foreign degrees recognized through CONARE)",
+  "place": "place:cr",
+  "sources": [
+   {
+    "source": "source:cr:cppcr-incorporation"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement"
+ }
+]

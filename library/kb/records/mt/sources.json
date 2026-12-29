@@ -1,0 +1,124 @@
+[
+ {
+  "id": "source:mt:cnm-home",
+  "kind": "agency_page",
+  "name": "Council for Nurses and Midwives: registration under the Health Care Professions Act",
+  "place": "place:mt",
+  "publisher": "Council for Nurses and Midwives, Malta",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nursesandmidwivesregistration.gov.mt/"
+ },
+ {
+  "id": "source:mt:euda-penalties",
+  "kind": "dataset",
+  "name": "EUDA: Penalties for drug law offences at a glance (possession for personal use; updated Sept 4, 2024)",
+  "notes": "Data submitted by national legal correspondents; amounts may predate later amendments.",
+  "place": "place:mt",
+  "publisher": "European Union Drugs Agency",
+  "retrieved": "2026-12-07",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://www.euda.europa.eu/publications/topic-overviews/content/drug-law-penalties-at-a-glance_en"
+ },
+ {
+  "id": "source:mt:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:mt",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:mt:mppb-faq",
+  "kind": "agency_page",
+  "name": "Malta Psychology Profession Board: FAQ (warrant requirements)",
+  "place": "place:mt",
+  "publisher": "Ministry for Social Policy",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://family.gov.mt/frequently-asked-questions-mppb/"
+ },
+ {
+  "id": "source:mt:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Malta: Avukat (lawyer)",
+  "place": "place:mt",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/657148"
+ },
+ {
+  "id": "source:mt:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Malta: Infermier Registrat tal-Ewwel Livell (nurse responsible for general care)",
+  "place": "place:mt",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655178"
+ },
+ {
+  "id": "source:mt:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Malta: Terapist Okkupazzjonali (occupational therapist) (occupational therapist)",
+  "place": "place:mt",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/657108"
+ },
+ {
+  "id": "source:mt:servizz-smg",
+  "kind": "agency_page",
+  "name": "Students' Maintenance Grants: stipend pay dates for academic year 2026-2027",
+  "place": "place:mt",
+  "publisher": "servizz.gov.mt",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.servizz.gov.mt/en/Services/web-00595"
+ },
+ {
+  "id": "source:mt:smg-overview",
+  "kind": "agency_page",
+  "name": "Students' Maintenance Grants: an overview of stipends and grants",
+  "place": "place:mt",
+  "publisher": "Students' Maintenance Grants Board",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://stipendsandgrants.gov.mt/en/?p=9102"
+ },
+ {
+  "id": "source:mt:therapyroute-mt",
+  "kind": "agency_page",
+  "name": "TherapyRoute: mental health licensing in Malta, citing servizz.gov.mt (30-euro warrant application; reviewed July 2026)",
+  "place": "place:mt",
+  "publisher": "TherapyRoute",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.therapyroute.com/article/mental-health-licensing-regulation-in-malta-2025-guide-by-therapyroute"
+ },
+ {
+  "id": "source:mt:wfot-working-in",
+  "kind": "agency_page",
+  "name": "Working in Malta: registration requirements for occupational therapists",
+  "place": "place:mt",
+  "publisher": "World Federation of Occupational Therapists",
+  "retrieved": "2026-12-22",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://wfot.org/member-organisations/malta-malta-association-of-occupational-therapists"
+ }
+]

@@ -1,0 +1,154 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:mx:cmp-exam",
+  "kind": "exam",
+  "name": "Pass the Consejo Mexicano de Psiquiatría certification exam",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:cmp-cert"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:mx:enarm",
+  "kind": "exam",
+  "name": "Pass the ENARM (national exam for medical residency applicants)",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:enarm-2026"
+   }
+  ],
+  "summary": "Held each September; selects residents.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:mx:licenciatura-derecho",
+  "kind": "degree",
+  "name": "Licenciatura (bachelor's degree) in law, with the title registered with the DGP",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:mx:sep-glosario-superior"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:mx:licenciatura-enfermeria",
+  "kind": "degree",
+  "name": "Licenciatura (bachelor's degree) in nursing, with the title registered with the DGP",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:mx:sep-glosario-superior"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:mx:licenciatura-psicologia",
+  "kind": "degree",
+  "name": "Licenciatura (bachelor's degree) in psychology, with the title registered with the DGP",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "summary": "The university sends the electronic title to the DGP.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:mx:sep-glosario-superior"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:mx:licenciatura-ts",
+  "kind": "degree",
+  "name": "Licenciatura (bachelor's degree) in social work, with the title registered with the DGP",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:mx:sep-glosario-superior"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ }
+]

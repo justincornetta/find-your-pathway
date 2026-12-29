@@ -1,0 +1,72 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:ie:bar",
+  "kind": "regulator",
+  "name": "Ireland bar (bar association or law society)",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:ie:coru",
+  "kind": "regulator",
+  "name": "CORU (Health and Social Care Professionals Council)",
+  "notes": "Regulates social workers now; registers for psychologists (from 2027) and for counsellors and psychotherapists are still being prepared.",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:coru-renewals"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.coru.ie"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:ie:medical-council",
+  "kind": "regulator",
+  "name": "Medical Council",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:medical-council-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.medicalcouncil.ie"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:ie:nmbi",
+  "kind": "regulator",
+  "name": "Nursing and Midwifery Board of Ireland (NMBI)",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:nmbi-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.nmbi.ie"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:ie:psi",
+  "kind": "regulator",
+  "name": "Pharmaceutical Society of Ireland (PSI)",
+  "place": "place:ie",
+  "sources": [
+   {
+    "source": "source:ie:psi-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.psi.ie"
+ }
+]

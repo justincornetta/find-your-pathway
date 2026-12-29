@@ -1,0 +1,155 @@
+[
+ {
+  "about": [
+   "issuer:lu:msss"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lu:addiction-credential",
+  "name": "Is tin Luxembourg a credential for addiction counsellors in Luxembourg?",
+  "notes": "None found.",
+  "place": "place:lu",
+  "sources": [
+   {
+    "source": "source:lu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lu:msss"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lu:mft-credential",
+  "name": "Is tin Luxembourg a licence for family therapists in Luxembourg?",
+  "notes": "None found.",
+  "place": "place:lu",
+  "sources": [
+   {
+    "source": "source:lu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lu:msss"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lu:np-credential",
+  "name": "Is tin Luxembourg a nurse practitioner licence in Luxembourg?",
+  "notes": "None found.",
+  "place": "place:lu",
+  "sources": [
+   {
+    "source": "source:lu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lu:msss"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lu:pa-credential",
+  "name": "Are tin Luxembourg physician assistants in Luxembourg?",
+  "notes": "None found.",
+  "place": "place:lu",
+  "sources": [
+   {
+    "source": "source:lu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lu:msss"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lu:peer-credential",
+  "name": "Is tin Luxembourg a credential for peer workers in Luxembourg?",
+  "notes": "None found.",
+  "place": "place:lu",
+  "sources": [
+   {
+    "source": "source:lu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lu:msss"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lu:pharmacist-credential",
+  "name": "What does pharmacist registration cost in Luxembourg?",
+  "notes": "Not checked.",
+  "place": "place:lu",
+  "sources": [
+   {
+    "source": "source:lu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lu:msss"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lu:physician-credential",
+  "name": "What does physician registration cost in Luxembourg?",
+  "notes": "Not checked.",
+  "place": "place:lu",
+  "sources": [
+   {
+    "source": "source:lu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lu:msss"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lu:psychologist-credential",
+  "name": "Is the psychologist title regulated in Luxembourg?",
+  "notes": "The psychotherapist profession is regulated; the psychologist title was not checked.",
+  "place": "place:lu",
+  "sources": [
+   {
+    "source": "source:lu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:lu:msss"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:lu:social-work-credential",
+  "name": "Is tin Luxembourg a licence for social workers in Luxembourg?",
+  "notes": "Not checked.",
+  "place": "place:lu",
+  "sources": [
+   {
+    "source": "source:lu:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

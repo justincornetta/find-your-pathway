@@ -1,0 +1,446 @@
+[
+ {
+  "amount": 160,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ar:aprn-prescriptive",
+  "id": "fee:us-ar:aprn-rx-certificate",
+  "name": "Certificate of prescriptive authority",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-asbn-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 1000.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-ar:bar-admission",
+  "id": "fee:us-ar:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $1,000.",
+  "per": "attempt",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:cprs",
+  "id": "fee:us-ar:cprs-application",
+  "name": "Peer application (NCPRSS credential)",
+  "notes": "DHS pays the rest of the $235 NAADAC fee; the Core Peer test costs the candidate nothing.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-dhs-naadac"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 265,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:ladac",
+  "id": "fee:us-ar:ladac-new",
+  "name": "LADAC new licensure fee",
+  "notes": "LAADAC is $215.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:sbeadac-faq"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:ladac",
+  "id": "fee:us-ar:ladac-renewal",
+  "name": "LADAC renewal",
+  "notes": "LAADAC renewal is $200.",
+  "per": "period",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:sbeadac-faq"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 5,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:lcsw",
+  "id": "fee:us-ar:lcsw-application",
+  "name": "LCSW application",
+  "notes": "$10.50 online; fees reduced from July 2023. The checklist lists no issuance or renewal fee and points to ASWB for the exam fee.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-swlb-checklist"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:lmft",
+  "id": "fee:us-ar:lmft-application",
+  "name": "LMFT initial application",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:lmft",
+  "id": "fee:us-ar:lmft-license",
+  "name": "LMFT license fee",
+  "notes": "LAMFT is $200.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:lmft",
+  "id": "fee:us-ar:lmft-renewal",
+  "name": "LMFT biennial renewal",
+  "per": "period",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:lpc",
+  "id": "fee:us-ar:lpc-application",
+  "name": "LPC initial application",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:lpc",
+  "id": "fee:us-ar:lpc-license",
+  "name": "LPC license fee",
+  "notes": "Associate licenses (LAC, LAMFT) are $200; a dual LPC and LMFT license is $400.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:lpc",
+  "id": "fee:us-ar:lpc-renewal",
+  "name": "LPC biennial renewal",
+  "notes": "Licenses expire May 31 of the renewal year; late renewal is $100 a month.",
+  "per": "period",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-rule-2026"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ar:physician",
+  "id": "fee:us-ar:md-application",
+  "name": "MD or DO application (with credentials verification assessment)",
+  "notes": "$20 application plus $100 credentials verification. The $20 is a temporary reduction to June 30, 2027.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-asmb-fees"
+   },
+   {
+    "source": "source:us-ar:ar-asmb-rule-46"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 11,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ar:physician",
+  "id": "fee:us-ar:md-renewal",
+  "name": "MD or DO annual renewal",
+  "notes": "Temporarily reduced from July 2023 to June 30, 2027; may rise after that.",
+  "per": "year",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-asmb-fees"
+   },
+   {
+    "source": "source:us-ar:ar-asmb-rule-46"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 4,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ar:pa",
+  "id": "fee:us-ar:pa-application",
+  "name": "PA application",
+  "notes": "Temporarily reduced from July 2023 to June 30, 2027; may rise after that.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-asmb-fees"
+   },
+   {
+    "source": "source:us-ar:ar-asmb-rule-46"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 3,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ar:pa",
+  "id": "fee:us-ar:pa-renewal",
+  "name": "PA annual renewal",
+  "notes": "Temporarily reduced from July 2023 to June 30, 2027; may rise after that.",
+  "per": "year",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-asmb-fees"
+   },
+   {
+    "source": "source:us-ar:ar-asmb-rule-46"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 25,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ar:pharmacist",
+  "id": "fee:us-ar:pharm-exam",
+  "name": "Pharmacist examination fee (board)",
+  "notes": "Plus the actual cost of the exams.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-pharmacy-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ar:pharmacist",
+  "id": "fee:us-ar:pharm-license",
+  "name": "Pharmacist initial license",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-pharmacy-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-ar:pharmacist",
+  "id": "fee:us-ar:pharm-renewal",
+  "name": "Pharmacist renewal",
+  "notes": "Billed as two annual fees for each biennial term.",
+  "per": "year",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-pharmacy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:psychologist",
+  "id": "fee:us-ar:psy-application",
+  "name": "Psychologist application",
+  "notes": "May be paid as a $50 deposit plus $150 on submission.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-psych-licensure-steps"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:psychologist",
+  "id": "fee:us-ar:psy-certification",
+  "name": "Certification fee on licensure",
+  "notes": "Plus a prorated first license fee the board states on approval.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:ar-psych-licensure-steps"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:psychologist",
+  "id": "fee:us-ar:psy-eppp-registration",
+  "name": "EPPP registration (board administrative cost)",
+  "notes": "ASPPB's own exam fee is separate.",
+  "per": "once",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:psych-applicants"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-ar:psychologist",
+  "id": "fee:us-ar:psy-provisional",
+  "name": "Provisional license",
+  "notes": "$100 per six months, up to 18 months.",
+  "per": "period",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:psych-applicants"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

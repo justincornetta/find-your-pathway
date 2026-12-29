@@ -1,0 +1,329 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:gb:counselling-training",
+  "kind": "exam",
+  "name": "Complete a BACP-accredited course or pass the Certificate of Proficiency",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:bacp-cop"
+   }
+  ],
+  "summary": "The Certificate of Proficiency is a free online multiple-choice assessment, taken up to three times.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:gb:cra",
+  "kind": "exam",
+  "name": "Pass the Common Registration Assessment",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:gphc-cra"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "requirement:gb:foundation-programme",
+  "kind": "supervised_hours",
+  "name": "Two-year paid Foundation Programme",
+  "place": "place:gb",
+  "quantity": {
+   "unit": "years",
+   "value": 2
+  },
+  "sources": [
+   {
+    "source": "source:gb:nhs-general-psychiatry"
+   }
+  ],
+  "summary": "Six placements in different settings after medical school.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:gb:hcpc-approved-art-therapy-programme",
+  "kind": "degree",
+  "name": "HCPC-approved art therapy programme",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-approved-programmes"
+   }
+  ],
+  "summary": "A art therapy programme approved by the Health and Care Professions Council (usually a master's).",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "The usual length of a bachelor's degree in England, Wales and Northern Ireland, full-time.",
+    "sources": [
+     {
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:gb:hcpc-approved-drama-therapy-programme",
+  "kind": "degree",
+  "name": "HCPC-approved drama therapy programme",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-approved-programmes"
+   }
+  ],
+  "summary": "A drama therapy programme approved by the Health and Care Professions Council (usually a master's).",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "The usual length of a bachelor's degree in England, Wales and Northern Ireland, full-time.",
+    "sources": [
+     {
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:gb:hcpc-approved-music-therapy-programme",
+  "kind": "degree",
+  "name": "HCPC-approved music therapy programme",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-approved-programmes"
+   }
+  ],
+  "summary": "A music therapy programme approved by the Health and Care Professions Council (usually a master's).",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "The usual length of a bachelor's degree in England, Wales and Northern Ireland, full-time.",
+    "sources": [
+     {
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:gb:hcpc-approved-ot-programme",
+  "kind": "degree",
+  "name": "HCPC-approved occupational therapy programme",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-approved-programmes"
+   }
+  ],
+  "summary": "An occupational therapy programme approved by the Health and Care Professions Council.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "The usual length of a bachelor's degree in England, Wales and Northern Ireland, full-time.",
+    "sources": [
+     {
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "requirement:gb:medical-degree",
+  "kind": "degree",
+  "name": "Undergraduate medical degree (usually five years, straight from school)",
+  "place": "place:gb",
+  "quantity": {
+   "unit": "years",
+   "value": 5
+  },
+  "sources": [
+   {
+    "source": "source:gb:nhs-training-doctor"
+   }
+  ],
+  "summary": "Most students go to medical school straight from school; graduates can take a four-year accelerated course.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:gb:nmc-mental-health-nursing-degree",
+  "kind": "degree",
+  "name": "NMC-approved nursing degree in the mental health field",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:nmc-uk-trained"
+   }
+  ],
+  "summary": "A pre-registration nursing degree approved by the Nursing and Midwifery Council, in the mental health field.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "The usual length of a bachelor's degree in England, Wales and Northern Ireland, full-time.",
+    "sources": [
+     {
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "requirement:gb:psychiatry-training",
+  "kind": "position",
+  "name": "Psychiatry specialty training (at least six years, paid)",
+  "place": "place:gb",
+  "quantity": {
+   "unit": "years",
+   "value": 6
+  },
+  "sources": [
+   {
+    "source": "source:gb:nhs-general-psychiatry"
+   }
+  ],
+  "summary": "Leads to the Certificate of Completion of Training and entry on the GMC specialist register.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:gb:qualifying-work-experience",
+  "kind": "experience_hours",
+  "name": "Two years of qualifying work experience",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:sra-sqe-route"
+   }
+  ],
+  "summary": "Two years full-time, or the equivalent, of legal work experience.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 2,
+    "note": "Two years full-time or the equivalent.",
+    "sources": [
+     {
+      "source": "source:gb:sra-sqe-route"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:gb:social-work-degree",
+  "kind": "degree",
+  "name": "Approved degree in social work",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:swe-fees"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "The usual length of a bachelor's degree in England, Wales and Northern Ireland, full-time.",
+    "sources": [
+     {
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:gb:sqe",
+  "kind": "exam",
+  "name": "Pass SQE1 and SQE2",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:sra-sqe-route"
+   }
+  ],
+  "summary": "Both parts of the Solicitors Qualifying Examination.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:gb:v300",
+  "kind": "training_program",
+  "name": "Independent and supplementary prescribing qualification (V300)",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:nmc-fees-rules"
+   }
+  ],
+  "summary": "Recorded on the NMC register.",
+  "type": "requirement"
+ }
+]

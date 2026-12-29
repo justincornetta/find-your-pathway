@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Narcotic Drugs (Punishments) Act 1968:64, ss. 1 and 2",
+  "id": "rule:se:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:se",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:se:narkotikastrafflag"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal, including personal use. Possessing or using any narcotic, including psilocybin, LSD and MDMA, is a crime with up to three years in prison; a minor offence is punished by a fine or up to six months. Sweden has no decriminalisation or psychedelic therapy route outside trials.",
+  "type": "rule"
+ }
+]

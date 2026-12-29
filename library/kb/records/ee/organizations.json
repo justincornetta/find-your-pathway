@@ -1,0 +1,28 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:ee:tartu-psychedelic-insight",
+  "kind": "research",
+  "name": "University of Tartu psychedelic insight research group",
+  "notes": "A route for neuroscience, psychology and computer science students interested in psychedelic-inspired methods.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:ee",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-neuroscientist",
+   "role:world:psychologist",
+   "role:world:software-engineer",
+   "role:world:psychedelic-researcher"
+  ],
+  "role": "A research group that produced a 2026 doctoral thesis on the neural computations behind psychedelic insight and built Psyrreal, a virtual reality environment that mimics psychedelic experiences, now in a controlled study for depression.",
+  "sources": [
+   {
+    "source": "source:ee:err-tartu-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://news.err.ee/1610119792/study-psychedelics-help-the-brain-break-out-of-old-patterns"
+ }
+]

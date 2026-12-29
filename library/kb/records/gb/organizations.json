@@ -1,0 +1,89 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:gb:exeter-epic",
+  "kind": "school",
+  "name": "Exeter Psychedelic Interdisciplinary Centre and MSc Psychedelics",
+  "notes": "Entry: a 2:1 degree in any subject. 2027 fees: on-campus MSc £15,000 home or £31,850 international; online MSc £15,000; PGCert £5,000.",
+  "place": "place:gb",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:psychedelic-studies-professor",
+   "role:world:psychedelic-social-scientist",
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:bioethicist"
+  ],
+  "role": "Offers the first on-campus MSc in psychedelics (mind, medicine and culture), an online MSc and an online PGCert, plus PhD study and a public colloquium.",
+  "sources": [
+   {
+    "source": "source:gb:exeter-epic"
+   },
+   {
+    "source": "source:gb:exeter-msc"
+   },
+   {
+    "source": "source:gb:exeter-pgcert"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.exeter.ac.uk/research-centres/psychedelic-interdisciplinary-centre/"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:gb:imperial-cippres",
+  "kind": "research_center",
+  "name": "Imperial College London Centre for Interventional Psychiatry and Psychedelic Research",
+  "notes": "Supervises master's projects through Imperial's MSc in Translational Neuroscience and MRes in Experimental Neuroscience; funded summer undergraduate placements (UROP) are possible if you secure funding; no unpaid internships; jobs posted on Imperial's jobs site.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:gb",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-neuroscientist",
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-coordinator",
+   "role:world:research-technician",
+   "role:world:trial-session-therapist"
+  ],
+  "role": "The world's first dedicated psychedelic research centre, running clinical, lab and survey studies.",
+  "sources": [
+   {
+    "source": "source:gb:imperial-cippres"
+   },
+   {
+    "source": "source:gb:imperial-cippres-faq"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.imperial.ac.uk/psychedelic-research-centre/"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:gb:kcl-psychoactive-trials",
+  "kind": "research",
+  "name": "King's College London Psychoactive Trials Group",
+  "notes": "Contact ptg@kcl.ac.uk.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:gb",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:trial-session-therapist",
+   "role:world:psychiatrist",
+   "role:world:psychologist",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychedelic-researcher"
+  ],
+  "role": "Runs controlled trials of psilocybin, 5-MeO-DMT and MDMA for depression and PTSD with the Maudsley NHS trust, and develops therapist training for NHS rollout if the drugs are licensed.",
+  "sources": [
+   {
+    "source": "source:gb:kcl-ptg"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.kcl.ac.uk/research/psychoactive-trials-group"
+ }
+]

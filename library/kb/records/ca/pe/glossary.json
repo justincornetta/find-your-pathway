@@ -1,0 +1,110 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates counselling therapists in PEI.",
+  "id": "term:ca-pe:cctpei",
+  "name": "CCTPEI",
+  "place": "place:ca-pe",
+  "refs": [
+   "issuer:ca-pe:cctpei"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-cctpei-fees"
+   }
+  ],
+  "stands": "College of Counselling Therapy of Prince Edward Island",
+  "type": "term",
+  "url": "https://www.cctpei.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The national NP exam replaced by the CNPLE.",
+  "id": "term:ca-pe:cnpe",
+  "name": "CNPE",
+  "place": "place:ca-pe",
+  "refs": [
+   "credential:ca-pe:np"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-peicnm-fees"
+   }
+  ],
+  "stands": "Canadian Nurse Practitioner Examination",
+  "type": "term",
+  "url": "https://peicnm.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates physicians and physician assistants in PEI.",
+  "id": "term:ca-pe:cpspei",
+  "name": "CPSPEI",
+  "place": "place:ca-pe",
+  "refs": [
+   "issuer:ca-pe:cpspei"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-cpspei-fees"
+   }
+  ],
+  "stands": "College of Physicians and Surgeons of Prince Edward Island",
+  "type": "term",
+  "url": "https://www.cpspei.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Canada's smallest province.",
+  "id": "term:ca-pe:pei",
+  "name": "PEI",
+  "place": "place:ca-pe",
+  "refs": [
+   "issuer:ca-pe:swrb"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-swrb"
+   }
+  ],
+  "stands": "Prince Edward Island",
+  "type": "term",
+  "url": "https://www.princeedwardisland.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates nurses and nurse practitioners in PEI.",
+  "id": "term:ca-pe:peicnm",
+  "name": "PEICNM",
+  "place": "place:ca-pe",
+  "refs": [
+   "issuer:ca-pe:peicnm"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-peicnm-fees"
+   }
+  ],
+  "stands": "Prince Edward Island College of Nursing and Midwifery",
+  "type": "term",
+  "url": "https://peicnm.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "PEI's social work title.",
+  "id": "term:ca-pe:r-s-w",
+  "name": "R.S.W.",
+  "place": "place:ca-pe",
+  "refs": [
+   "credential:ca-pe:rsw"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-swrb"
+   }
+  ],
+  "stands": "Registered Social Worker",
+  "type": "term",
+  "url": "https://socialworkpei.ca"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Ley 50-88 sobre Drogas y Sustancias Controladas, as amended",
+  "id": "rule:do:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:do",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:do:ley-50-88"
+   },
+   {
+    "source": "source:do:diariolibre-2026"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "mdma",
+   "lsd",
+   "mescaline",
+   "ketamine"
+  ],
+  "summary": "Illegal. Law 50-88 controls hallucinogens and other psychotropics in line with the UN conventions, and simple possession is punishable by six months to two years in prison and a fine of RD$1,500 to 2,500, with larger amounts treated as distribution or trafficking. A 2026 Senate bill would replace prison for users with non-criminal measures. There is no psychedelic exemption or retreat framework.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "Senate bill amending Ley 50-88",
+  "id": "rule:do:possession-reform-bill",
+  "kind": "statute",
+  "name": "Bill to end prison for drug possession and use (2026)",
+  "place": "place:do",
+  "psychedelic": true,
+  "related": [
+   "rule:do:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:do:diariolibre-2026"
+   }
+  ],
+  "status": "proposed",
+  "summary": "Would replace prison sentences for people found using or possessing drugs with alternative measures, leaving trafficking penalties unchanged.",
+  "type": "rule"
+ }
+]

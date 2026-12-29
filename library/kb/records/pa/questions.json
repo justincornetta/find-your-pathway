@@ -1,0 +1,148 @@
+[
+ {
+  "about": [
+   "issuer:pa:ctp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pa:addiction-credential",
+  "name": "Is there a certification for addiction counsellors in Panama?",
+  "notes": "None found.",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:minseg-boletin"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:pa:ctp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pa:counselor-credential",
+  "name": "How are counsellors regulated in Panama?",
+  "notes": "No separate counselling licence; clinical and counselling psychology are psychology specialties under the CTP.",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:ley-55-2002"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:pa:ctp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pa:mft-credential",
+  "name": "How are family therapists recognized in Panama?",
+  "notes": "No separate licence found.",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:ley-55-2002"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:pa:cts"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pa:np-credential",
+  "name": "Does Panama have nurse practitioners with prescribing authority?",
+  "notes": "None found.",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:cts-requisitos"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:pa:cts"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pa:pa-credential",
+  "name": "Does Panama recognize physician assistants?",
+  "notes": "None found.",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:cts-requisitos"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:pa:ctp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pa:peer-credential",
+  "name": "Is there a certification for peer support workers in Panama?",
+  "notes": "None found.",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:minseg-boletin"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "rule:pa:baseline-legal-status"
+  ],
+  "answer": "Article 320 of the Penal Code: buying or possessing a small quantity for one's own use is punished by 50 to 250 day-fines, weekend arrest or community service; a dependent user gets a security measure instead. Possession not for personal use carries eight to twelve years (art. 321).",
+  "answered": "2026-12-07",
+  "checked": "2026-12-07",
+  "id": "question:pa:possession-verify",
+  "name": "How does Panama's Penal Code treat possession of a small amount for personal use?",
+  "notes": "Confirm the article and penalty for simple possession.",
+  "place": "place:pa",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:pa:codigo-penal"
+   },
+   {
+    "source": "source:pa:cp-pa-mp"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:pa:trabajador-social"
+  ],
+  "askOf": "issuer:pa:ctts",
+  "checked": "2026-12-07",
+  "id": "question:pa:trabajador-social-fees",
+  "name": "What does the Social worker certificate of idoneidad cost to apply for and renew?",
+  "notes": "The Consejo Técnico de Trabajo Social publishes no fee online; the laws set requirements but no amount.",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:ley-17-1981"
+   },
+   {
+    "source": "source:pa:ley-16-2009"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

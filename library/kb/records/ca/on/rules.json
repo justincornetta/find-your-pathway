@@ -1,0 +1,48 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "CDSA s. 4 and Schedules I and III",
+  "id": "rule:ca-on:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:ca-on",
+  "psychedelic": true,
+  "related": [
+   "rule:ca:cdsa",
+   "rule:ca:csr-2026",
+   "rule:ca:sap-restricted-drugs"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-on:on-rhpa"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd",
+   "ketamine",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal to possess without federal authorization. Ontario has no provincial psychedelic licensing scheme or decriminalization; psychedelic-assisted psychotherapy can only be delivered by members of the six colleges allowed to perform the controlled act of psychotherapy, using drugs authorized federally. Federal law governs possession everywhere in Canada: psilocybin, psilocin, LSD, DMT and mescaline are Schedule III and MDMA and ketamine Schedule I under the Controlled Drugs and Substances Act. Legal paths that exist anyway: Health Canada's Special Access Program, individual section 56 exemptions, authorized clinical trials, and ketamine prescribed by a licensed clinician.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Regulated Health Professions Act, 1991, s. 27(2), para. 14",
+  "id": "rule:ca-on:psychotherapy-controlled-act",
+  "kind": "statute",
+  "name": "Controlled act of psychotherapy",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-rhpa"
+   }
+  ],
+  "status": "in_force",
+  "summary": "Since December 31, 2017, treating a serious disorder of thought, cognition, mood, emotional regulation, perception or memory through a therapeutic relationship is a controlled act in Ontario. Only members of six colleges may perform it: psychotherapists, psychologists, social workers, nurses, occupational therapists and physicians. Counsellors who do this work must register with CRPO; counselling that falls short of the controlled act is unregulated.",
+  "type": "rule"
+ }
+]

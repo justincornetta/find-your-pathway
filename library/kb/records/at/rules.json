@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Narcotic Substances Act, ss. 27, 30 and 35",
+  "id": "rule:at:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:at",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:at:smg"
+   },
+   {
+    "source": "source:at:smg-27"
+   },
+   {
+    "source": "source:at:smg-35"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal, with diversion for personal use. Psilocybin, LSD, MDMA and other psychedelics are controlled; possession for personal use carries up to six months or a fine. Mushrooms themselves are an unusual case: the law punishes offering, supplying or growing psilocybin mushrooms for drug misuse rather than simply having them. For personal-use offences prosecutors must provisionally withdraw prosecution for a one- to two-year probation, with a health measure where needed.",
+  "type": "rule"
+ }
+]

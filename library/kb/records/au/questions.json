@@ -1,0 +1,121 @@
+[
+ {
+  "about": [
+   "issuer:au:ahpra"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:au:addiction-credential",
+  "name": "Is there a credential for alcohol and other drug workers in Australia?",
+  "notes": "No licence; the workforce usually holds a vocational Certificate IV in Alcohol and Other Drugs. Not checked further.",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:au-states-psilocybin"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:au:pacfa"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:au:mft-credential",
+  "name": "Is there a licence for family therapists in Australia?",
+  "notes": "No; PACFA's College of Relationship Counselling certifies relationship counsellors.",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:pacfa-renewal"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:au:ahpra"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:au:mushroom-coverage",
+  "name": "Do state laws outside South Australia and the ACT reach the mushrooms themselves?",
+  "notes": "Most states list only the chemicals; whether that reaches fresh or wild mushrooms in court was not checked.",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:au-states-psilocybin"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:au:ahpra"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:au:pa-credential",
+  "name": "Does Australia register physician assistants?",
+  "notes": "Physician assistants are not a registered profession under Ahpra.",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:mba-fees"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:au:ahpra"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:au:peer-credential",
+  "name": "Is there a credential for peer workers in Australia?",
+  "notes": "No licence; a vocational Certificate IV in Mental Health Peer Work exists. Not checked further.",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:au-states-psilocybin"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:au:pharmacist"
+  ],
+  "askOf": "issuer:au:ahpra",
+  "checked": "2026-12-18",
+  "id": "question:au:pharmacy-written-exam-fee",
+  "name": "What does the Australian Pharmacy Council charge for the intern written exam?",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:pharm-provisional-general"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:au:ahpra"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:au:social-work-credential",
+  "name": "Is there a licence for social workers in Australia?",
+  "notes": "No. South Australia legislated a register, but in June 2026 the government decided not to start it; the AASW is a voluntary association whose fees were not checked.",
+  "place": "place:au",
+  "sources": [
+   {
+    "source": "source:au:sa-swrb-cancel"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

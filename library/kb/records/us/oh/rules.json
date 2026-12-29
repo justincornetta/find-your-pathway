@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Ohio Rev. Code 2925.11(C)(1); 2925.03",
+  "id": "rule:us-oh:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-oh",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-oh:oh-psilocybin-summary"
+   },
+   {
+    "source": "source:us-oh:oh-hb96-mha"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I in Ohio. Possessing less than the bulk amount (30 grams or ten unit doses) is a fifth-degree felony, with higher felony tiers and mandatory prison at larger amounts; selling is aggravated trafficking, a fourth-degree felony at the base level. Ohio has no psilocybin therapy program or decriminalization law; a legislative committee is studying ibogaine. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Am. Sub. H.B. 96 (136th General Assembly), Section 751.40",
+  "id": "rule:us-oh:ibogaine-study-committee",
+  "kind": "statute",
+  "name": "Ibogaine Treatment Study Committee (H.B. 96, 2025)",
+  "place": "place:us-oh",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-oh:oh-hb96-mha"
+   },
+   {
+    "source": "source:us-oh:oh-hb96-ibogaine-amend"
+   },
+   {
+    "source": "source:us-oh:oh-ibogaine-committee-news"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "ibogaine"
+  ],
+  "summary": "Ohio's 2026-2027 operating budget created a legislative committee to evaluate ibogaine for people with substance use disorders and for veterans with PTSD, depression and mild traumatic brain injury. It first met in December 2025 and must report recommendations for legislation to the General Assembly by December 31, 2027, with the Department of Behavioral Health providing support.",
+  "type": "rule"
+ }
+]

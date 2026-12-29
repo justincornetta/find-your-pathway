@@ -1,0 +1,348 @@
+[
+ {
+  "amount": 1800,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:physician",
+  "id": "fee:ca-ab:md-annual",
+  "name": "Practice permit annual renewal, 2027",
+  "notes": "$2,000 in 2026; the 2027 permit runs 13 months.",
+  "per": "year",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cpsa-fees"
+   },
+   {
+    "source": "source:ca-ab:ab-cpsa-2027"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 800,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:physician",
+  "id": "fee:ca-ab:md-registration",
+  "name": "Registration administration fee (first-time applicants)",
+  "notes": "Waived, with the first annual fee, for physicians finishing residency or fellowship in Alberta between July 1, 2025 and June 30, 2027.",
+  "per": "once",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cpsa-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:physician",
+  "id": "fee:ca-ab:md-review",
+  "name": "Review of qualifications",
+  "notes": "Plus GST; non-refundable.",
+  "per": "once",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cpsa-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:np",
+  "id": "fee:ca-ab:np-account",
+  "name": "One-time account creation (application) fee",
+  "notes": "$183.75 with GST.",
+  "per": "once",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-crna-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 460,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:np",
+  "id": "fee:ca-ab:np-permit",
+  "name": "Annual practice permit, Oct 1, 2026 to Sept 30, 2027",
+  "notes": "$483.00 with GST; down from $480 the year before.",
+  "per": "year",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-crna-fees"
+   },
+   {
+    "source": "source:ca-ab:ab-crna-2026-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 450,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:pa",
+  "id": "fee:ca-ab:pa-annual",
+  "name": "Practice permit annual renewal, 2027",
+  "notes": "$500 in 2026.",
+  "per": "year",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cpsa-pa"
+   },
+   {
+    "source": "source:ca-ab:ab-cpsa-2027"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:pa",
+  "id": "fee:ca-ab:pa-registration",
+  "name": "Registration fee",
+  "per": "once",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cpsa-pa"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 1005,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:pharmacist",
+  "id": "fee:ca-ab:pharm-permit",
+  "name": "Pharmacist practice permit",
+  "notes": "Plus GST ($1,055.25); $553 pro-rated for January to June.",
+  "per": "year",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-acp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 670,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:pharmacist",
+  "id": "fee:ca-ab:pharm-registration",
+  "name": "Initial registration (provisional pharmacist)",
+  "notes": "Plus GST.",
+  "per": "once",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-acp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 1000,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:psychologist",
+  "id": "fee:ca-ab:psy-annual",
+  "name": "Annual practice permit fee, 2026-2027",
+  "notes": "As listed for mobility applicants; $950 for 2025-2026.",
+  "per": "year",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cap-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:psychologist",
+  "id": "fee:ca-ab:psy-application",
+  "name": "Application for registration as a provisional psychologist",
+  "notes": "Plus GST, with a pro-rated first practice permit.",
+  "per": "once",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cap-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:psychologist",
+  "id": "fee:ca-ab:psy-credentials",
+  "name": "Evaluation of academic credentials (Canadian degree)",
+  "notes": "$400 for a U.S. or foreign degree; plus GST.",
+  "per": "once",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cap-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:psychologist",
+  "id": "fee:ca-ab:psy-eppp",
+  "name": "CAP EPPP processing fee",
+  "notes": "Plus GST; the EPPP fee itself is paid to ASPPB.",
+  "per": "attempt",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cap-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:psychologist",
+  "id": "fee:ca-ab:psy-leap",
+  "name": "LEAP exam",
+  "per": "attempt",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cap-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:rcsw",
+  "id": "fee:ca-ab:rcsw-annual",
+  "name": "Clinical practice enhancement annual fee",
+  "notes": "The ASWB clinical exam fee is paid to ASWB in U.S. dollars.",
+  "per": "year",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-acsw-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:rcsw",
+  "id": "fee:ca-ab:rcsw-application",
+  "name": "Clinical practice enhancement application",
+  "per": "once",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-acsw-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:rcsw",
+  "id": "fee:ca-ab:rsw-annual",
+  "name": "RSW annual registration fee (active)",
+  "per": "year",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-acsw-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ab:rcsw",
+  "id": "fee:ca-ab:rsw-application",
+  "name": "RSW registration application",
+  "per": "once",
+  "place": "place:ca-ab",
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-acsw-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

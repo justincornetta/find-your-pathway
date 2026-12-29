@@ -1,0 +1,61 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:es:iceers",
+  "kind": "research",
+  "name": "ICEERS (International Center for Ethnobotanical Education, Research and Service), Barcelona",
+  "notes": "Relevant for ethnobotany, policy, law and harm reduction paths.",
+  "offers": [
+   "projecttype:world:benefit-sharing-research",
+   "projecttype:world:peer-support-volunteer",
+   "projecttype:world:policy-research-brief"
+  ],
+  "place": "place:es",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:ethnobotanist",
+   "role:world:psychedelic-social-scientist",
+   "role:world:drug-policy-attorney",
+   "role:world:harm-reduction-educator",
+   "role:world:policy-advocate"
+  ],
+  "role": "A nonprofit researching ayahuasca and other traditional plant medicines, publishing technical reports, and working on legal advocacy and drug policy for psychoactive plants.",
+  "serves": [
+   "place:world"
+  ],
+  "sources": [
+   {
+    "source": "source:es:iceers-research"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.iceers.org/en/how-we-help/research-and-innovation/"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:es:sjd-anima",
+  "kind": "research",
+  "name": "Sant Joan de Déu ANIMA psychedelic therapy research program (Barcelona)",
+  "notes": "Based at Parc Sanitari Sant Joan de Déu.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:es",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychiatrist",
+   "role:world:psychologist",
+   "role:world:trial-session-therapist",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychedelic-researcher"
+  ],
+  "role": "A hospital research program running trials of psychedelic-assisted therapy for treatment-resistant depression and fibromyalgia, developing group protocols, and studying psychedelic safety through emergency data.",
+  "sources": [
+   {
+    "source": "source:es:irsjd-anima"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.irsjd.org/en/research/74/advanced-new-interventions-for-the-mind-and-awareness-anima"
+ }
+]

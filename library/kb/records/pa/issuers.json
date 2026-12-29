@@ -1,0 +1,49 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:pa:ctp",
+  "kind": "board",
+  "name": "Consejo Técnico de Psicología (CTP)",
+  "notes": "Inter-ministerial council under the Ministry of Social Development that grants the psychology idoneidad.",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:ley-55-2002"
+   },
+   {
+    "source": "source:pa:ctp-idoneidad"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ctppanama.com"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:pa:cts",
+  "kind": "board",
+  "name": "Consejo Técnico de Salud, Ministerio de Salud (CTS)",
+  "notes": "Grants idoneidad to physicians, pharmacists and other health professionals.",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:cts-requisitos"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.minsa.gob.pa"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:pa:ctts",
+  "kind": "board",
+  "name": "Consejo Técnico de Trabajo Social",
+  "place": "place:pa",
+  "sources": [
+   {
+    "source": "source:pa:ley-17-1981"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://panama.justia.com/federales/leyes/17-de-1981-jul-29-1981/gdoc/"
+ }
+]

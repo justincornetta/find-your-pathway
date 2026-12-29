@@ -1,0 +1,60 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:bb:courts-admission",
+  "kind": "board",
+  "name": "Admission as attorney-at-law in Barbados (the courts and bar of Barbados)",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:bb:nursing-council",
+  "kind": "board",
+  "name": "General Nursing Council of Barbados",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:world:cxc-renr-guide"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:bb:pharmacy-council",
+  "kind": "regulator",
+  "name": "Pharmacy Council of Barbados",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:bb:pharmacy-council"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.health.gov.bb/Councils/Pharmacy-Council"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:bb:ppc",
+  "kind": "regulator",
+  "name": "Paramedical Professions Council",
+  "notes": "Registers 25 allied health professions, including clinical and counselling psychology; certificates are issued by the Registrar of the Supreme Court.",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:bb:ppc"
+   },
+   {
+    "source": "source:bb:cap-372c"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.health.gov.bb/Councils/Paramedical-Professions-Council"
+ }
+]

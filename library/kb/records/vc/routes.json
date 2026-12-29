@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:vc:attorney-at-law",
+  "id": "route:vc:attorney-at-law",
+  "kind": "original",
+  "name": "Attorney-at-law (St Vincent and the Grenadines)",
+  "place": "place:vc",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   },
+   {
+    "source": "source:jm:nmls-two-year"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:legal-education-certificate"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:vc:registered-nurse",
+  "id": "route:vc:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (St Vincent and the Grenadines)",
+  "place": "place:vc",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:world:cxc-renr-guide"
+   },
+   {
+    "source": "source:world:cxc-renr-blueprint"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:caribbean-basic-nursing-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:renr"
+   }
+  ],
+  "type": "route"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:fr:ghu-paris-neuromodulation",
+  "kind": "research",
+  "name": "GHU Paris Institut de Neuromodulation (Sainte-Anne) psilocybin research",
+  "notes": "Recruiting from June 2026 through 2029 in Paris; contact the research team about roles.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:fr",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:psychiatrist",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:clinical-research-coordinator",
+   "role:world:trial-session-therapist"
+  ],
+  "role": "Runs PSILOTRAZ, a publicly funded trial testing whether psilocybin's antidepressant effect depends on the psychedelic experience, with brain recordings and scans.",
+  "sources": [
+   {
+    "source": "source:fr:ghu-psilotraz"
+   },
+   {
+    "source": "source:fr:nct07210112"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.ghu-paris.fr/fr/etude-psilotraz-recherche-sur-la-psilocybine-dans-la-depression-resistante"
+ }
+]

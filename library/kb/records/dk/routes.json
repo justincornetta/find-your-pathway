@@ -1,0 +1,153 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:dk:lawyer",
+  "id": "route:dk:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Denmark)",
+  "place": "place:dk",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:dk:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:dk:nurse",
+  "fees": [
+   "fee:dk:rn-auth"
+  ],
+  "id": "route:dk:nurse",
+  "kind": "original",
+  "name": "Authorised nurse (psychiatric nursing)",
+  "place": "place:dk",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:dk:bek-gebyr"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:dk:occupational-therapist",
+  "id": "route:dk:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Denmark)",
+  "place": "place:dk",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:dk:regprof-ot"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:dk:physician",
+  "fees": [
+   "fee:dk:md-independent",
+   "fee:dk:md-specialist"
+  ],
+  "id": "route:dk:physician",
+  "kind": "original",
+  "name": "Physician with permission for independent practice and specialist designation in psychiatry",
+  "place": "place:dk",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:dk:bek-gebyr"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:dk:psychologist",
+  "fees": [
+   "fee:dk:psy-auth",
+   "fee:dk:psy-clinical"
+  ],
+  "id": "route:dk:psychologist",
+  "kind": "original",
+  "name": "Authorised psychologist (with clinical psychologist designation after practice training)",
+  "place": "place:dk",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:dk:stps-psychologists"
+   },
+   {
+    "source": "source:dk:bek-gebyr"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:dk:cand-psych"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:dk:nurse",
+  "id": "route:dk:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Denmark)",
+  "place": "place:dk",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:dk:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
+   }
+  ],
+  "type": "route"
+ }
+]

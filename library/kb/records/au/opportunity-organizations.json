@@ -1,0 +1,72 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:au:dancewize",
+  "kind": "network",
+  "name": "DanceWize (Harm Reduction Victoria)",
+  "notes": "Volunteers have lived or living experience and are trained in first aid and mental health first aid.",
+  "offers": [
+   "projecttype:world:peer-support-volunteer"
+  ],
+  "place": "place:au",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:event-harm-reduction-worker",
+   "role:world:harm-reduction-educator",
+   "role:world:peer-support-specialist"
+  ],
+  "role": "Australia's original peer-run harm reduction and event care program at music festivals, with more than 200 trained volunteers; a sister program runs in New South Wales.",
+  "sources": [
+   {
+    "source": "source:au:dancewize-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.hrvic.org.au/dancewize"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:au:prism",
+  "kind": "research",
+  "name": "Psychedelic Research in Science and Medicine (PRISM)",
+  "offers": [
+   "projecttype:world:published-work",
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:au",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-coordinator",
+   "role:world:science-communicator"
+  ],
+  "role": "An Australian charity, since 2011, that starts, coordinates and supports research into medicinal psychedelics.",
+  "sources": [
+   {
+    "source": "source:au:prism-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.prism.org.au/"
+ },
+ {
+  "id": "source:au:dancewize-home",
+  "kind": "agency_page",
+  "name": "DanceWize (Harm Reduction Victoria): program page",
+  "place": "place:au",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.hrvic.org.au/dancewize"
+ },
+ {
+  "id": "source:au:prism-home",
+  "kind": "agency_page",
+  "name": "PRISM: home page",
+  "place": "place:au",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.prism.org.au/"
+ }
+]

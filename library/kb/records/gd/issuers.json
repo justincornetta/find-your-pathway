@@ -1,0 +1,28 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:gd:courts-admission",
+  "kind": "board",
+  "name": "Admission as attorney-at-law in Grenada (the courts and bar of Grenada)",
+  "place": "place:gd",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:gd:nursing-council",
+  "kind": "board",
+  "name": "General Nursing Council of Grenada",
+  "place": "place:gd",
+  "sources": [
+   {
+    "source": "source:world:cxc-renr-guide"
+   }
+  ],
+  "type": "issuer"
+ }
+]

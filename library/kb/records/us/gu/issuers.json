@@ -1,0 +1,114 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-gu:bar-admissions",
+  "kind": "board",
+  "name": "Guam bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-gu:gbahe",
+  "kind": "board",
+  "name": "Guam Board of Allied Health Examiners (GBAHE)",
+  "notes": "Licenses clinical psychologists, professional and mental health counselors, and marriage and family therapists through the Health Professional Licensing Office.",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p1"
+   },
+   {
+    "source": "source:us-gu:gu-25gar-10"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://guamhplo.org/gbahe"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-gu:gbep",
+  "kind": "board",
+  "name": "Guam Board of Examiners for Pharmacy (GBEP)",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p1"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://guamhplo.org/gbep"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-gu:gbme",
+  "kind": "board",
+  "name": "Guam Board of Medical Examiners (GBME)",
+  "notes": "Licenses physicians and physician assistants.",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p1"
+   },
+   {
+    "source": "source:us-gu:gu-25gar-11"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://guamhplo.org/gbme"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-gu:gbne",
+  "kind": "board",
+  "name": "Guam Board of Nurse Examiners (GBNE)",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p1"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://guamhplo.org/gbne"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-gu:gbsw",
+  "kind": "board",
+  "name": "Guam Board of Social Work (GBSW)",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-10gca-12-p2"
+   },
+   {
+    "source": "source:us-gu:gu-gbsw-001"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://guamhplo.org/gbsw"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-gu:psamhcb",
+  "kind": "certifying_body",
+  "name": "Pacific Substance Abuse Mental Health Certification Board (PSAMHCB)",
+  "notes": "Regional IC&RC member board run by the Pacific Behavioral Health Collaborating Council (PBHCC), based in Saipan.",
+  "place": "place:us-gu",
+  "sources": [
+   {
+    "source": "source:us-gu:gu-icrc"
+   },
+   {
+    "source": "source:us-gu:gu-pbhcc"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.pbhcc.com"
+ }
+]

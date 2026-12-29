@@ -1,0 +1,103 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:lt:lawyer",
+  "id": "route:lt:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Lithuania)",
+  "place": "place:lt",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:lt:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:lt:occupational-therapist",
+  "id": "route:lt:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Lithuania)",
+  "place": "place:lt",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:lt:regprof-ot"
+   },
+   {
+    "source": "source:lt:wfot-working-in"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:lt:psychologist",
+  "id": "route:lt:psychologist",
+  "kind": "original",
+  "name": "Licensed psychologist (psychologist practice licence)",
+  "place": "place:lt",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:lt:psych-law"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:lt:psych-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:lt:supervised-practice"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:lt:registered-nurse",
+  "id": "route:lt:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Lithuania)",
+  "place": "place:lt",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:lt:regprof-nurse"
+   },
+   {
+    "source": "source:lt:vaspvt-nurse-licensing"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
+   }
+  ],
+  "type": "route"
+ }
+]

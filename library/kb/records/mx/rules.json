@@ -1,0 +1,87 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Ley General de Salud arts. 245(I), 247 to 249, 479; Código Penal Federal arts. 193 to 199",
+  "id": "rule:mx:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:mx",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:mx:lgs-245"
+   },
+   {
+    "source": "source:mx:lgs-psychotropics"
+   },
+   {
+    "source": "source:mx:cpf-193"
+   },
+   {
+    "source": "source:mx:cpf-195bis-explainer"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mescaline",
+   "peyote",
+   "lsd",
+   "mdma",
+   "dmt",
+   "ketamine"
+  ],
+  "summary": "Illegal outside narrow exceptions. Psilocybin, psilocin, hallucinogenic mushrooms and mescaline are in Group I of art. 245 of the General Health Law, substances deemed to have little or no therapeutic value; the Health Ministry may authorize them only for scientific research. Federal penal law limits prosecution for peyote or hallucinogenic mushrooms used in the ceremonies and customs of Indigenous peoples. Ketamine is a controlled prescription medicine. Mushroom retreats operating in Mexico rely on the ceremonial exemption, which does not amount to legalization.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "Gaceta Parlamentaria, January 21, 2026",
+  "id": "rule:mx:lgs-245-reform-bill",
+  "kind": "statute",
+  "name": "Initiative to reform art. 245 on psychoactive mushrooms (2026)",
+  "place": "place:mx",
+  "psychedelic": true,
+  "related": [
+   "rule:mx:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:lgs-245-bill-2026"
+   }
+  ],
+  "status": "proposed",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "A Chamber of Deputies initiative would reform art. 245 of the General Health Law on the consumption of psychoactive mushrooms. Earlier proposals sought to move psilocybin and psilocin into a group recognized as having therapeutic value.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "SCJN, AR 374/2020",
+  "id": "rule:mx:scjn-mushrooms-case",
+  "kind": "court_decision",
+  "name": "Supreme Court challenge to the prohibition of hallucinogenic mushrooms (Amparo en Revisión 374/2020)",
+  "place": "place:mx",
+  "psychedelic": true,
+  "related": [
+   "rule:mx:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:scjn-374-2020"
+   },
+   {
+    "source": "source:mx:scjn-374-sent-on"
+   }
+  ],
+  "status": "proposed",
+  "substances": [
+   "psilocybin",
+   "mescaline"
+  ],
+  "summary": "A draft judgment would have held that the absolute ban on personal use of hallucinogenic mushrooms violates the right to free development of personality, following the court's cannabis rulings. On August 13, 2025 the outgoing First Chamber set the draft aside and left the case to the new justices who took office in September 2025. No ruling had changed the law as of late 2026.",
+  "type": "rule"
+ }
+]

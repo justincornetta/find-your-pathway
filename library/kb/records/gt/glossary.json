@@ -1,0 +1,38 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for the quetzal.",
+  "id": "term:gt:gtq",
+  "name": "GTQ",
+  "place": "place:gt",
+  "refs": [
+   "credential:gt:psicologo"
+  ],
+  "sources": [
+   {
+    "source": "source:gt:cpg-inscripciones"
+   }
+  ],
+  "stands": "Guatemalan quetzales",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Guatemala's national anti-addiction secretariat.",
+  "id": "term:gt:seccatid",
+  "name": "SECCATID",
+  "place": "place:gt",
+  "refs": [
+   "question:gt:addiction-credential"
+  ],
+  "sources": [
+   {
+    "source": "source:gt:decreto-48-92"
+   }
+  ],
+  "stands": "Secretaría Ejecutiva de la Comisión contra las Adicciones y el Tráfico Ilícito de Drogas",
+  "type": "term",
+  "url": "https://www.seccatid.gob.gt"
+ }
+]

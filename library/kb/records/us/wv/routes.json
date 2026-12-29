@@ -1,0 +1,462 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wv:adc",
+  "fees": [
+   "fee:us-wv:adc-application",
+   "fee:us-wv:adc-recert"
+  ],
+  "id": "route:us-wv:adc",
+  "kind": "original",
+  "name": "Alcohol and Drug Counselor (ADC)",
+  "place": "place:us-wv",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-cbapp-apps"
+   },
+   {
+    "source": "source:us-wv:wv-cbapp-faq"
+   },
+   {
+    "source": "source:us-wv:wv-cbapp-recert"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-wv:adc-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wv:adc-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-wv:adc-supervision"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-wv:adc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wv:aprn",
+  "fees": [
+   "fee:us-wv:aprn-application",
+   "fee:us-wv:aprn-rxa",
+   "fee:us-wv:aprn-renewal",
+   "fee:us-wv:aprn-rxa-renewal"
+  ],
+  "id": "route:us-wv:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-wv",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-rn-fees"
+   },
+   {
+    "source": "source:us-wv:wv-rxa-reqs"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-wv:aprn-collab"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-wv:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-wv:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-wv:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (West Virginia)",
+  "place": "place:us-wv",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wv:licsw",
+  "fees": [
+   "fee:us-wv:licsw-license",
+   "fee:us-wv:licsw-renewal"
+  ],
+  "id": "route:us-wv:licsw",
+  "kind": "original",
+  "name": "Licensed Independent Clinical Social Worker (LICSW)",
+  "place": "place:us-wv",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-licsw-page"
+   },
+   {
+    "source": "source:us-wv:wv-sw-fees-2022"
+   },
+   {
+    "source": "source:us-wv:wv-sw-fees-2026"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wv:licsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wv:lmft",
+  "fees": [
+   "fee:us-wv:lmft-application",
+   "fee:us-wv:lmft-renewal"
+  ],
+  "id": "route:us-wv:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-wv",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-mft-fees"
+   },
+   {
+    "source": "source:us-wv:wv-aamft"
+   },
+   {
+    "source": "source:us-wv:wv-bec-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wv:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wv:lpc",
+  "fees": [
+   "fee:us-wv:lpc-application",
+   "fee:us-wv:lpc-renewal"
+  ],
+  "id": "route:us-wv:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-wv",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-30-31-8"
+   },
+   {
+    "source": "source:us-wv:wv-lpc-rule"
+   },
+   {
+    "source": "source:us-wv:wv-lpc-fees"
+   },
+   {
+    "source": "source:us-wv:wv-bec-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wv:lpc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-wv:lpc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wv:pa",
+  "fees": [
+   "fee:us-wv:pa-application",
+   "fee:us-wv:pa-renewal"
+  ],
+  "id": "route:us-wv:pa",
+  "kind": "original",
+  "name": "Physician Assistant license",
+  "place": "place:us-wv",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-bom-fees"
+   },
+   {
+    "source": "source:us-wv:wv-30-3e-9"
+   },
+   {
+    "source": "source:us-wv:wv-30-3e-10a"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-wv:pa-notification"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wv:pharmacist",
+  "fees": [
+   "fee:us-wv:pharm-application",
+   "fee:us-wv:pharm-renewal"
+  ],
+  "id": "route:us-wv:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-wv",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-bop-app"
+   },
+   {
+    "source": "source:us-wv:wv-bop-renew"
+   },
+   {
+    "source": "source:us-wv:wv-bop-steps"
+   },
+   {
+    "source": "source:us-wv:wv-bop-prn"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-wv:pharm-intern"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wv:physician",
+  "fees": [
+   "fee:us-wv:md-application",
+   "fee:us-wv:md-renewal"
+  ],
+  "id": "route:us-wv:physician",
+  "kind": "original",
+  "name": "License to practice medicine and surgery (MD)",
+  "place": "place:us-wv",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-bom-fees"
+   },
+   {
+    "source": "source:us-wv:wv-bom-renewal"
+   },
+   {
+    "source": "source:us-wv:wv-30-3-10"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-wv:md-gme"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wv:prss",
+  "fees": [
+   "fee:us-wv:prss-application",
+   "fee:us-wv:prss-recert"
+  ],
+  "id": "route:us-wv:prss",
+  "kind": "original",
+  "name": "Peer Recovery Support Specialist (PRSS-SUD or PRSS-MH)",
+  "place": "place:us-wv",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-cbapp-apps"
+   },
+   {
+    "source": "source:us-wv:wv-cbapp-faq"
+   },
+   {
+    "source": "source:us-wv:wv-prss-recert"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wv:prss-education"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-wv:prss-experience"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-wv:prss-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wv:psychologist",
+  "fees": [
+   "fee:us-wv:psy-application",
+   "fee:us-wv:psy-oral",
+   "fee:us-wv:psy-supervision",
+   "fee:us-wv:psy-renewal"
+  ],
+  "id": "route:us-wv:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-wv",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-psy-fees"
+   },
+   {
+    "source": "source:us-wv:wv-psy-doctoral"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wv:psy-supervision"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-wv:psy-oral"
+   }
+  ],
+  "type": "route"
+ }
+]

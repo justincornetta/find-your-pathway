@@ -1,0 +1,62 @@
+[
+ {
+  "checked": "2026-12-01",
+  "credential": "credential:zz-test:lc",
+  "fees": [
+   "fee:zz-test:lc-application"
+  ],
+  "id": "route:zz-test:lc-original",
+  "kind": "original",
+  "name": "LC by original application",
+  "place": "place:zz-test",
+  "sources": [
+   {
+    "locator": "section 1",
+    "source": "source:zz-test:rules"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:zz-test:degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:zz-test:hours"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:zz-test:exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-01",
+  "id": "route:zz-test:researcher-typical",
+  "kind": "typical",
+  "name": "Typical road into research",
+  "place": "place:zz-test",
+  "role": "role:world:researcher",
+  "sources": [
+   {
+    "locator": "section 1",
+    "source": "source:zz-test:rules"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:zz-test:degree"
+   }
+  ],
+  "supports": [
+   {
+    "label": "A fellowship",
+    "url": "https://example.org/fellowship",
+    "why": "Funds the first research year"
+   }
+  ],
+  "type": "route"
+ }
+]

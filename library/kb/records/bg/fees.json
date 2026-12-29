@@ -1,0 +1,57 @@
+[
+ {
+  "amount": 148.8,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:bg:physician",
+  "id": "fee:bg:md-dues",
+  "name": "Minimum membership dues (2026)",
+  "notes": "12.40 euros a month, set at 2 percent of the minimum wage; regional colleges may charge more.",
+  "per": "year",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:bls-dues"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 74.4,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "EUR",
+  "for": "credential:bg:registered-nurse",
+  "id": "fee:bg:rn-dues",
+  "name": "BAPZG membership dues (6.20 euros a month)",
+  "per": "year",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:bapzg-membership"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 31,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "EUR",
+  "for": "credential:bg:registered-nurse",
+  "id": "fee:bg:rn-entry",
+  "name": "BAPZG entry fee",
+  "per": "once",
+  "place": "place:bg",
+  "sources": [
+   {
+    "source": "source:bg:bapzg-membership"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

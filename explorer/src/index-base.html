@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pathway KB explorer</title>
+<meta name="claude:search" content="A career path finder for psychedelic professions. Pick a field and a role to see what it involves, the degrees, trainings and certifications that lead to it, and what changes in a chosen country, state or province; a second view previews the branch as a pull request. Violet and lavender, like a course catalog or a code review page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Work+Sans:wght@400;600&display=swap">
+<style>
+/* VOICE work, shown to colleagues on a screen share
+   IDEA a registry browser: places on the left, the record card on the right, plus a code-review page for the branch
+   PICTURE a night band with mycelium fibers joining the regions built, key figures on it
+   COLOUR IPN lavender canvas, white surface, violet heads, night band, one sun accent
+   TYPE Poppins 700 + Work Sans
+   LAYOUT night band on top; below, list | record at laptop width, stacked on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#F9F5FD,#2B1A40);--sf:light-dark(#FFFFFF,#402754);--lav:light-dark(#EFE6F8,#49305E);--rule:light-dark(#E2D6EE,#9275A4);--ink:light-dark(#2B1A40,#F8F4FC);--head:light-dark(#6F469F,#F8F4FC);--body:light-dark(#38313F,#F8F4FC);--mut:light-dark(#675C73,#E2D6EE);--vi:light-dark(#7040A0,#CBB8E0);--sun:#FFD23F;--stint:light-dark(#FFF3C4,#6B5000);--sdeep:light-dark(#6B5000,#FFF3C4);--night:light-dark(#2B1A40,#191220);--np:light-dark(#402754,#281E34)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--body);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;font-weight:700;line-height:1.1;margin:0;color:var(--head)}
+a{color:var(--vi)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+button,input,select{font:inherit}
+:focus-visible{outline:2px solid var(--vi);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--night);color:#F8F4FC;position:relative;overflow:hidden}
+.top .hero{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;padding-block:32px 28px}
+.top h1{color:#F8F4FC;font-size:clamp(28px,3.4vw,40px);letter-spacing:-.01em;text-wrap:balance}
+.top p{color:#E2D6EE;margin:12px 0 0;max-width:56ch}
+.fib{position:absolute;inset:0;width:100%;height:100%;opacity:.35}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-content:center}
+.fg{background:var(--np);border-radius:12px;padding:14px 16px}
+.fg b{display:block;font:700 clamp(24px,3vw,32px)/1 Poppins,sans-serif;color:#F8F4FC;font-variant-numeric:tabular-nums}
+.fg span{font-size:13px;color:#E2D6EE}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;position:relative}
+.tabs a{color:#E2D6EE;text-decoration:none;padding:10px 14px 12px;border-bottom:3px solid transparent;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.tabs a[aria-current=page]{color:#F8F4FC;border-color:var(--sun)}
+@media(max-width:760px){.top .hero{grid-template-columns:1fr}}
+</style>
+<header class="top">
+<svg class="fib" id="fib" aria-hidden="true"></svg>
+<div class="wrap hero">
+<div>
+<h1>Find Your Pathway: the knowledge base behind each breakdown</h1>
+<p>Ten fields, 132 roles and the routes into each, from first degree to practice, with what changes by place. Branch <b>engine/kb-structure</b>, in draft pull request #8 for review.</p>
+</div>
+<div class="figs" id="figs"></div>
+</div>
+<nav class="wrap tabs" aria-label="Views"><a href="#explore">Explore careers</a><a href="#pull-request">Pull request preview</a><a href="#gaps">What is still unknown</a></nav>
+</header>
+
+<style>
+.view{display:none}.view.on{display:block}
+.ex{display:grid;grid-template-columns:300px minmax(0,1fr);gap:24px;padding-block:24px 64px}
+.side{background:var(--sf);border:1px solid var(--rule);border-radius:12px;padding:12px;align-self:start;position:sticky;top:12px;max-height:calc(100vh - 24px);display:flex;flex-direction:column}
+.side input,.side select,.where select{width:100%;height:44px;border:1px solid #CBB8E0;border-radius:8px;padding:0 12px;background:var(--bg);color:var(--ink)}
+.fields{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+.fb{border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600;cursor:pointer;min-height:36px}
+.fb[aria-pressed=true]{background:var(--vi);border-color:var(--vi);color:#fff}
+:root[data-theme=dark] .fb[aria-pressed=true]{color:#2B1A40}
+.plist{overflow-y:auto;overflow-x:hidden;margin-top:8px}
+.grp{font-size:13px;font-weight:600;color:var(--mut);margin:10px 6px 4px}
+.pl{display:block;width:100%;text-align:left;border:0;background:none;color:var(--body);padding:8px;border-radius:8px;cursor:pointer;min-height:40px}
+.pl:hover{background:var(--lav)}.pl[aria-selected=true]{background:var(--lav);color:var(--ink);font-weight:600}
+.card{background:var(--sf);border:1px solid var(--rule);border-radius:12px;padding:22px 24px;margin-bottom:18px}
+.tag{font-size:13px;font-weight:700;color:var(--vi);font-family:Poppins,sans-serif}
+.rec h2{font-size:clamp(26px,3vw,36px);margin-top:4px}
+.rec .lead{font-size:18px;line-height:1.6;margin:12px 0 0;max-width:72ch}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{background:var(--lav);color:var(--ink);border-radius:999px;padding:3px 10px;font-size:13px;font-weight:600;border:0;font-family:inherit}
+button.chip{cursor:pointer;min-height:32px}button.chip:hover{background:var(--rule)}
+.chip.sun{background:var(--stint);color:var(--sdeep)}
+.sec h3{font-size:20px;margin-bottom:6px}
+.sec>p.sub{margin:0 0 12px;color:var(--mut);font-size:15px}
+.rt{border-top:1px solid var(--rule);padding:14px 0}
+.rt:first-of-type{border-top:0}
+.rt summary{cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:baseline;list-style:none}
+.rt summary::-webkit-details-marker{display:none}
+.rt summary b{color:var(--ink)}
+.rt summary span{color:var(--mut);font-size:14px;white-space:nowrap}
+.steps{margin:12px 0 0;padding-left:22px}
+.steps li{margin:6px 0}
+.steps small{display:block;color:var(--mut);font-size:14px}
+.fees{margin:10px 0 0;font-size:14px;color:var(--mut)}
+.fees b{color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.where{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,260px);gap:16px;align-items:end;margin-bottom:12px}
+.where label{font-size:13px;font-weight:600;color:var(--mut);display:block;margin-bottom:6px}
+.next{background:var(--stint);color:var(--sdeep);border-radius:12px;padding:14px 16px;font-size:15px;margin:12px 0}
+.law p{margin:0 0 8px;max-width:75ch}
+.src{font-size:14px;color:var(--mut);margin:6px 0 0;padding-left:18px}
+.tier{font-size:12px;font-weight:600;color:var(--vi);margin-left:6px}
+details.ctx{border-top:1px solid var(--rule);padding-top:12px;margin-top:12px}
+details.ctx summary{cursor:pointer;font-weight:600;color:var(--ink)}
+.empty{color:var(--mut)}
+.q{border-top:1px solid var(--rule);padding:10px 0}.q:first-of-type{border-top:0}.q b{color:var(--ink);font-weight:600}.q p{margin:4px 0 0;color:var(--mut);font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink);font-weight:600}
+@media(max-width:800px){.ex{grid-template-columns:1fr}.side{position:static;max-height:420px}.where{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0}.stack td::before{content:attr(data-l);color:var(--mut);font-weight:600}}
+</style>
+<main>
+<section class="view wrap" id="v-explore"><div class="ex">
+<aside class="side"><label for="find" class="grp" style="margin:0 0 6px">Find a career path</label><input id="find" type="search" placeholder="Researcher, facilitator, policy…" autocomplete="off"><div class="fields" id="fields" role="group" aria-label="Fields"></div><div class="plist" id="plist" role="listbox" aria-label="Roles"></div></aside>
+<div class="rec" id="rec" aria-live="polite"></div>
+</div></section>
+
+<style>
+.pr{padding-block:24px 64px}
+.prh{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.state{background:var(--vi);color:#fff;border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px}
+:root[data-theme=dark] .state{color:#2B1A40}
+.br code{background:var(--lav);color:var(--ink);padding:2px 8px;border-radius:5px;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px;margin-top:18px}
+.stat{background:var(--sf);border:1px solid var(--rule);border-radius:12px;padding:14px 16px}
+.stat b{display:block;font:700 26px/1.1 Poppins,sans-serif;color:var(--head);font-variant-numeric:tabular-nums}
+.stat span{font-size:14px;color:var(--mut)}
+.checks li{list-style:none;display:flex;gap:10px;align-items:baseline;padding:6px 0}
+.checks{padding:0;margin:0}
+.ok{width:12px;height:12px;border-radius:50%;background:#2E8B57;flex:none;transform:translateY(1px)}
+.wait{width:12px;height:12px;border-radius:50%;background:var(--sun);flex:none}
+.day{font-weight:600;color:var(--mut);font-size:14px;margin:16px 0 4px}
+.cm{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:10px;padding:6px 0;border-top:1px solid var(--rule)}
+.cm code{color:var(--vi);font-size:14px}
+.note{font-size:14px;color:var(--mut);margin-top:10px}
+</style>
+<section class="view wrap pr" id="v-pull-request">
+<div class="prh"><span class="state">Preview, not opened</span><h2 style="font-size:clamp(24px,3vw,34px)">Pathway Breakdown Engine knowledge base</h2></div>
+<p class="br">Would merge <code>engine/kb-structure</code> into <code>main</code> on jvenerecoyle-eng/find-your-pathway. Nothing is pushed until Joseph approves.</p>
+<div class="stats" id="prstats"></div>
+<div class="card" style="margin-top:18px"><h3 style="font-size:19px;margin-bottom:6px">Checks</h3>
+<ul class="checks">
+<li><span class="ok"></span><span><b>Tests:</b> 0 failures</span></li>
+<li><span class="ok"></span><span><b>Validator:</b> 0 errors, 11 warnings (pending rules on watch)</span></li>
+<li><span class="ok"></span><span><b>Independent verifier, Dec 7:</b> 48 records sampled, 34 confirmed, 14 corrected</span></li>
+<li><span class="wait"></span><span><b>Walkthrough with Justin and Luke:</b> to schedule</span></li>
+<li><span class="wait"></span><span><b>Joseph's approval to push:</b> pending</span></li>
+</ul></div>
+<div class="card"><h3 style="font-size:19px">Commits</h3><div id="commits"></div></div>
+</section>
+
+<section class="view wrap pr" id="v-gaps">
+<h2 style="font-size:clamp(24px,3vw,34px)">What is still unknown, and why</h2>
+<p style="max-width:70ch">Nothing is guessed. Where a board does not publish a fee or a rule is unsettled, the knowledge base records a question instead of a number.</p>
+<div class="stats" id="gapstats"></div>
+<div class="card" style="margin-top:18px"><h3 style="font-size:19px">Parked: needs someone to ask the issuing body</h3><div id="parked"></div></div>
+<div class="card"><h3 style="font-size:19px">Open questions by place</h3><div class="scroll"><table class="stack"><thead><tr><th>Place</th><th>Open</th><th>Example</th></tr></thead><tbody id="openq"></tbody></table></div></div>
+</section>
+<p class="wrap note" id="load" style="padding-block:24px">Loading the knowledge base…</p>
+</main>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const FIELDS=[['clinical','Clinical'],['research','Research'],['pharmacology','Pharmacology'],['facilitation','Facilitation'],['harm-reduction','Harm reduction'],['law-policy','Law and policy'],['education','Education'],['advocacy','Advocacy'],['industry','Industry'],['media','Media']];
+const FN=Object.fromEntries(FIELDS);
+const EU='at be bg hr cy cz dk ee fi fr de gr hu ie it lv lt lu mt nl pl pt ro sk si es se'.split(' ');
+const AM='mx gt bz sv hn ni cr pa jm bs bb tt do cu ht ag dm gd kn lc vc'.split(' ');
+const KIND={original:'First-time route',alternative:'Alternative route',endorsement:'By endorsement',reciprocity:'Reciprocity',grandfather:'Grandparenting',upgrade:'Upgrade'};
+const PER={once:'once',year:'a year',period:'per renewal',attempt:'per attempt',month:'a month'};
+let D,pmap={},roleMap={},rtBy={},qBy={},progBy={},field='research',role=null,place='us-nj';
+function region(p){const t=p.id.split('-')[0];if(t==='us')return'United States';if(t==='ca')return'Canada';if(t==='eu'||EU.includes(t)||t==='gb'||t==='ch')return'Europe';if(AM.includes(t))return'Mexico, Central America and Caribbean';if(t==='au')return'Australia';return'Other'}
+const ORDER=['United States','Canada','Mexico, Central America and Caribbean','Europe','Australia','Other'];
+function money(a,c){if(a==null)return'';try{return new Intl.NumberFormat('en-US',{style:'currency',currency:c||'USD',maximumFractionDigits:a%1?2:0}).format(a)}catch(e){return a+' '+(c||'')}}
+function figs(){const c=D.counts;const items=[[c.role,'roles in 10 fields'],[c.route,'routes into them'],[D.complete.length,'places built'],[c.organization,'organizations'],[c.projecttype,'kinds of hands-on experience'],[c.source,'sources']];$('#figs').innerHTML=items.map(([n,l])=>`<div class="fg"><b>${n.toLocaleString('en-US')}</b><span>${l}</span></div>`).join('')}
+function fibers(){const s=$('#fib');const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W)return;let x=12345;const r=()=>(x=x*16807%2147483647)/2147483647;const n=26,pts=[];for(let i=0;i<n;i++)pts.push([r()*W,r()*H]);let h='';pts.forEach((p,i)=>{const q=pts[(i*7+3)%n];h+=`<path d="M${p[0]|0} ${p[1]|0} Q${((p[0]+q[0])/2+(r()-.5)*120)|0} ${((p[1]+q[1])/2+(r()-.5)*80)|0} ${q[0]|0} ${q[1]|0}" fill="none" stroke="#9275A4" stroke-width="1"/>`});pts.forEach((p,i)=>{h+=`<circle cx="${p[0]|0}" cy="${p[1]|0}" r="${i===5?5:2.5}" fill="${i===5?'#FFD23F':'#AF8BCD'}"/>`});s.innerHTML=h};const ro=new ResizeObserver(draw);ro.observe(s)}
+function fieldBtns(){const cnt={};D.roles.forEach(r=>{cnt[r.f]=(cnt[r.f]||0)+1});$('#fields').innerHTML=FIELDS.map(([k,l])=>`<button class="fb" data-f="${k}" aria-pressed="${field===k}">${esc(l)} <span style="opacity:.75">${cnt[k]||0}</span></button>`).join('')}
+function list(){const f=$('#find').value.trim().toLowerCase();let rs=f?D.roles.filter(r=>(r.n+' '+r.su).toLowerCase().includes(f)):D.roles.filter(r=>r.f===field||r.also.includes(field));rs.sort((a,b)=>(b.f===field)-(a.f===field)||a.n.localeCompare(b.n));
+$('#plist').innerHTML=(f?`<div class="grp">${rs.length} matches</div>`:`<div class="grp">${esc(FN[field])}</div>`)+rs.map(r=>`<button class="pl" role="option" data-r="${esc(r.id)}" aria-selected="${role===r.id}">${esc(r.n)}${!f&&r.f!==field?` <span style="color:var(--mut);font-size:13px">· also ${esc(FN[r.f])}</span>`:''}</button>`).join('')||'<p class="empty" style="padding:8px">No role matches.</p>'}
+function chain(id){const out=[];let p=pmap[id];while(p){out.unshift(p.id);p=pmap[p.p]}return out}
+function routeHtml(rt,open){const cr=D.creds[rt.cr];const fs=rt.fe.map(id=>D.fees[id]).filter(Boolean);
+return`<details class="rt"${open?' open':''}><summary><b>${esc(rt.n)}</b><span>${esc(KIND[rt.k]||rt.k||'')}${rt.st.length?' · '+rt.st.length+' steps':''}</span></summary>${rt.su?`<p style="margin:10px 0 0">${esc(rt.su)}</p>`:''}<ol class="steps">${rt.st.map(id=>{const q=D.reqs[id];return q?`<li>${esc(q.n)}${q.co?`<small>${esc(q.co)}</small>`:''}</li>`:''}).join('')}${cr?`<li>Earn the <b>${esc(cr.n)}</b>${cr.is?' from '+esc(cr.is):''}${cr.u?` · <a href="${esc(cr.u)}" target="_blank" rel="noopener">official page</a>`:''}${cr.rn?`<small>Renews every ${cr.rn%12?cr.rn+' months':(cr.rn/12)+(cr.rn===12?' year':' years')}.</small>`:''}</li>`:''}</ol>${fs.length?`<p class="fees">Costs: ${fs.map(f=>`${esc(f.n)} <b>${esc(money(f.a,f.c))}</b> ${esc(PER[f.per]||'')}`).join(' · ')}</p>`:(cr?'<p class="fees">Fees not published by the issuer.</p>':'')}</details>`}
+function placeOpts(){const g={};D.places.filter(p=>p.l!=='world'&&p.id!=='world').forEach(p=>(g[region(p)]=g[region(p)]||[]).push(p));return ORDER.filter(k=>g[k]).map(k=>`<optgroup label="${esc(k)}">${g[k].sort((a,b)=>(a.l==='state'||a.l==='province'||a.l==='territory')-(b.l==='state'||b.l==='province'||b.l==='territory')||a.n.localeCompare(b.n)).map(p=>`<option value="${esc(p.id)}"${p.id===place?' selected':''}>${esc(p.n)}</option>`).join('')}</optgroup>`).join('')}
+function show(id){role=id;const r=roleMap[id];if(!r)return;list();try{localStorage.setItem('fyp-role',id);localStorage.setItem('fyp-place',place)}catch(e){}
+const all=rtBy[id]||[];const world=all.filter(x=>x.pl==='world');const ch=chain(place);const local=all.filter(x=>ch.includes(x.pl));const p=pmap[place];
+let h=`<div class="card"><span class="tag">${esc(FN[r.f])}${r.also.length?' · also '+r.also.map(a=>esc(FN[a]||a)).join(', '):''}</span><h2>${esc(r.n)}</h2><p class="lead">${esc(r.su)}</p>${r.rel.length?`<div class="meta">${r.rel.map(x=>roleMap[x]?`<button class="chip" data-r="${esc(x)}">${esc(roleMap[x].n)}</button>`:'').join('')}</div>`:''}${r.di.length?`<details class="ctx"><summary>How this differs from similar roles</summary>${r.di.map(([o,t])=>`<p style="margin:8px 0 0"><b>${esc((roleMap[o]||{}).n||'')}:</b> ${esc(t)}</p>`).join('')}</details>`:''}</div>`;
+h+=`<div class="card sec"><h3>Ways in, anywhere</h3><p class="sub">${world.length?'Degrees, trainings and certifications that work across places.':'This role is reached through place-specific licences; choose a place below.'}</p>${world.map((x,i)=>routeHtml(x,i===0)).join('')}</div>`;
+{const SW={organization:'organizations doing this work',posted:'recently posted jobs',project:'IPN live projects',fellowship:'the IPN Labs Fellowship',school:'a degree, residency or training program',self:'your own life and community'};
+const ptIds=[...new Set(world.flatMap(x=>x.st).flatMap(q=>(D.ptBy||{})[q]||[]))].filter(x=>(D.pts||{})[x]);
+if(ptIds.length)h+=`<div class="card sec"><h3>Hands-on experience that counts</h3><p class="sub">The experience steps on these routes, and the kinds of project that satisfy them. Build my route shows where to get each one.</p>`+ptIds.map(x=>{const q=D.pts[x];return `<div class="q"><b>${esc(q.n)}</b><p style="color:var(--body)">${esc(q.d)}</p><p style="font-size:14px;color:var(--mut)">Who supplies it: ${esc(q.su.map(k=>SW[k]).join(', '))}</p></div>`}).join('')+`</div>`;}
+const progs=ch.flatMap(c=>progBy[c]||[]);
+h+=`<div class="card sec"><div class="where"><div><h3>Where you are</h3><p class="sub" style="margin:0">What changes for this path in a specific place.</p></div><div><label for="pick">Place</label><select id="pick">${placeOpts()}</select></div></div>`;
+h+=local.length?`<p class="sub">${local.length} route${local.length>1?'s':''} in ${esc(p.n)}${ch.length>1?' and '+esc(pmap[ch[0]].n):''}:</p>`+local.map(x=>routeHtml(x,false)).join(''):`<p class="empty">No place-specific licence or route is recorded for this role in ${esc(p.n)}; the routes above apply.</p>`;
+const KN={research_center:'Research center',research:'Lab or study',training_program:'Course or training',school:'University course',network:'Student group',clinic:'Clinical site',government:'State program'};
+const kids=D.places.filter(x=>x.p===place).map(x=>x.id);const here=o=>ch.includes(o.pl)||kids.includes(o.pl);const away=o=>!here(o)&&(o.sv||[]).some(x=>x==='world'||ch.includes(x));let og=D.orgs.filter(o=>here(o)||away(o));
+const relSet=new Set(r.rel);const fieldOf=x=>(roleMap[x]||{}).f;
+const tier=o=>o.rel.includes(id)?1:o.rel.some(x=>relSet.has(x))?2:o.rel.some(x=>fieldOf(x)===r.f)?3:4;
+og=og.filter(o=>!(away(o)&&tier(o)>3));og.sort((a,b)=>(away(a)-away(b))||tier(a)-tier(b)||a.n.localeCompare(b.n));
+const t1=og.filter(o=>tier(o)===1),t2=og.filter(o=>tier(o)===2),t3=og.filter(o=>tier(o)===3),t4=og.filter(o=>tier(o)===4);
+const oc=o=>`<div class="q"><b>${o.u?`<a href="${esc(o.u)}" target="_blank" rel="noopener">${esc(o.n)}</a>`:esc(o.n)}</b> <span class="chip">${esc(KN[o.k]||o.k)}</span><p style="color:var(--body)">${esc(o.ro)}</p>${away(o)?`<p>Based in ${esc((pmap[o.pl]||{n:o.pl}).n)}; takes people from here.</p>`:''}${o.no?`<p>${esc(o.no)}</p>`:''}${(o.of||[]).length&&D.pts?`<p style="font-size:14px;color:var(--mut)">Experience it offers: ${esc(o.of.map(x=>(D.pts[x]||{}).n).filter(Boolean).join('; '))}</p>`:''}${o.rel.length?`<div class="meta" style="margin-top:8px"><span style="font-size:13px;color:var(--mut);align-self:center">Fits:</span>${o.rel.filter(x=>roleMap[x]).map(x=>`<button class="chip${x===id?' sun':''}" data-r="${esc(x)}">${esc(roleMap[x].n)}</button>`).join('')}</div>`:''}</div>`;
+if(window.OPresults&&window.OPcard){const info=x=>{const q=roleMap[x];return q&&{field:q.f,also:q.also,related:q.rel}};const op=OpenProjects.forRoute(window.OPresults,id,ch.concat(D.places.filter(x=>x.p===place).map(x=>x.id)),OpenProjects.haveFrom('',false),info);if(op.length){h+=`<h3 style="font-size:19px;margin:18px 0 4px">Open now${place?' in '+esc(p.n):''} <a href="#board" style="font-size:14px;font-weight:400">See all</a></h3>`+op.slice(0,3).map(r=>window.OPcard(r,null)).join('');if(op.length>3)h+=`<details class="ctx"><summary>${op.length-3} more open now</summary>${op.slice(3).map(r=>window.OPcard(r,null)).join('')}</details>`}}
+if(og.length){h+=`<h3 style="font-size:19px;margin:18px 0 4px">Opportunities in ${esc(p.n)} for this path</h3>`+(kids.length?`<p class="sub" style="margin:0">Spread across ${esc(p.n)}. Choose a state, province or territory to see the ones closest to you.</p>`:'');
+if(t1.length)h+=`<p class="grp" style="margin:10px 0 0">Directly on this path (${t1.length})</p>`+t1.map(oc).join('');
+if(t2.length)h+=`<p class="grp" style="margin:14px 0 0">Through closely related roles (${t2.length})</p>`+t2.map(oc).join('');
+if(!t1.length&&!t2.length)h+=`<p class="empty">Nothing in ${esc(p.n)} is aimed at this role yet.${t3.length?' These are the closest, in the same field:':''}</p>`+t3.map(oc).join('');
+else if(t3.length)h+=`<details class="ctx"><summary>Also in ${esc(FN[r.f])} (${t3.length})</summary>${t3.map(oc).join('')}</details>`;
+if(t4.length)h+=`<details class="ctx"><summary>Other opportunities in ${esc(p.n)} (${t4.length})</summary>${t4.map(oc).join('')}</details>`}
+else if(place==='us'||place==='ca'||place==='eu')h+=`<div class="next">Opportunities are listed by ${place==='us'?'state or territory':place==='ca'?'province':'country'}. Choose one from the place menu to see what is open to you there.</div>`;
+else if(ch.some(x=>(D.oppsChecked||[]).includes(x)))h+=`<div class="next">We found no psychedelic research centers, courses, trials or state programs based in ${esc(p.n)} as of December 2026. The ways in above still apply, nearby states may have options, and national trials sometimes add local sites.</div>`;
+else h+=`<div class="next">Opportunities for ${esc(p.n)} (research centers, courses, trials and state programs) are being added place by place and have not reached here yet.</div>`;
+if(progs.length)h+=`<details class="ctx" open><summary>Psychedelic programs and pending changes here</summary>${progs.map(g=>`<div class="q"><b>${esc(g.n)}</b>${g.st&&g.st!=='in_force'?` <span class="chip sun">${esc(g.st.replace('_',' '))}</span>`:''}<p>${esc(g.su)}</p></div>`).join('')}</details>`;
+const lw=D.law[place]||D.law[ch[0]];if(lw)h+=`<details class="ctx"><summary>Legal status of psychedelics here</summary><div class="law"><p style="margin-top:8px">${esc(lw.su)}</p><ul class="src">${lw.s.map(s=>`<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a><span class="tier">${esc(s[2])}</span></li>`).join('')}</ul></div></details>`;
+h+=`</div>`;$('#rec').innerHTML=h}
+function pr(){const d=D.diff;const st=[[D.commits.length,'commits'],[d.files.toLocaleString('en-US'),'files added'],['+'+d.ins.toLocaleString('en-US'),'lines'],[d.del,'lines removed']];$('#prstats').innerHTML=st.map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');let last='',h='';D.commits.forEach(([s,dt,m])=>{if(dt!==last){last=dt;const n=D.commits.filter(c=>c[1]===dt).length;h+=`<div class="day">${new Date(dt+'T12:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})} · ${n} commits</div>`}h+=`<div class="cm"><code>${esc(s)}</code><span>${esc(m)}</span></div>`});$('#commits').innerHTML=h}
+function gaps(){const q=D.qs;const par=q.filter(x=>x.st==='parked');const op=q.filter(x=>x.st==='open');const st=[[op.length,'open questions'],[q.filter(x=>x.st==='answered').length,'answered in the final pass'],[par.length,'parked for an inquiry'],[D.tiers.primary.toLocaleString('en-US'),'primary sources of '+D.counts.source.toLocaleString('en-US')]];$('#gapstats').innerHTML=st.map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
+$('#parked').innerHTML=par.map(x=>`<div class="q"><b>${esc((pmap[x.pl]||{}).n||x.pl)}: ${esc(x.n)}</b><p>${esc(x.no)}</p></div>`).join('');
+const g={};op.forEach(x=>(g[x.pl]=g[x.pl]||[]).push(x));$('#openq').innerHTML=Object.entries(g).sort((a,b)=>b[1].length-a[1].length).map(([pl,xs])=>`<tr><td data-l="Place">${esc((pmap[pl]||{}).n||pl)}</td><td class="n" data-l="Open">${xs.length}</td><td data-l="Example">${esc(xs[0].n)}</td></tr>`).join('')}
+function route(){const v=(location.hash||'#explore').slice(1);const ok=['explore','pull-request','gaps'].includes(v)?v:'explore';document.querySelectorAll('.view').forEach(e=>e.classList.toggle('on',e.id==='v-'+ok));document.querySelectorAll('.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+ok)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}
+fibers();
+addEventListener('DOMContentLoaded',()=>{window.OPload&&window.OPload().then(()=>{if(D&&role)show(role)}).catch(()=>{})});
+fetch('kb.json').then(r=>r.json()).then(d=>{D=d;D.places.forEach(p=>pmap[p.id]=p);D.roles.forEach(r=>roleMap[r.id]=r);D.routes.forEach(x=>(rtBy[x.ro]=rtBy[x.ro]||[]).push(x));D.qs.forEach(q=>(qBy[q.pl]=qBy[q.pl]||[]).push(q));D.prog.forEach(g=>(progBy[g.pl]=progBy[g.pl]||[]).push(g));
+$('#load').remove();figs();pr();gaps();let r0='role:world:psychedelic-researcher';try{r0=localStorage.getItem('fyp-role')||r0;place=localStorage.getItem('fyp-place')||place}catch(e){}if(!roleMap[r0])r0='role:world:psychedelic-researcher';if(!pmap[place])place='us-nj';field=roleMap[r0].f;fieldBtns();show(r0);route()}).catch(()=>{$('#load').textContent='The knowledge base file could not be loaded.'});
+$('#find').addEventListener('input',list);
+$('#fields').addEventListener('click',e=>{const b=e.target.closest('.fb');if(!b)return;field=b.dataset.f;$('#find').value='';fieldBtns();list()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(b){const r=roleMap[b.dataset.r];if(r&&!b.classList.contains('pl')){field=r.f;fieldBtns()}show(b.dataset.r);if(!b.classList.contains('pl'))$('#rec').scrollIntoView({block:'start'})}});
+document.addEventListener('change',e=>{if(e.target.id==='pick'){place=e.target.value;show(role)}});
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>

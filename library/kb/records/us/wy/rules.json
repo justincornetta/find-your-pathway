@@ -1,0 +1,35 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "W.S. 35-7-1014 (Schedule I), 35-7-1031(c)",
+  "id": "rule:us-wy:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-wy",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wy:wy-35-7-1031"
+   },
+   {
+    "source": "source:us-wy:wy-recordinglaw"
+   },
+   {
+    "source": "source:us-wy:wy-shroomap"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocin are Schedule I. Possessing up to the statute's form-based amounts is a misdemeanor (up to 12 months and $1,000); larger amounts are a felony punishable by up to five years. No psychedelics bill was introduced in the 2024 to 2026 sessions. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

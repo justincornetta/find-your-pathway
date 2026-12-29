@@ -1,0 +1,411 @@
+[
+ {
+  "amount": 80,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:adc",
+  "id": "fee:us-id:adc-application",
+  "name": "ADC application",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-ibadcc-adc"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 235,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:adc",
+  "id": "fee:us-id:adc-exam",
+  "name": "IC&RC ADC exam",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-ibadcc-adc"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 102,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:aprn",
+  "id": "fee:us-id:aprn-application",
+  "name": "APRN initial application",
+  "notes": "Includes the $37 fingerprint fee.",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-bon-board"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 70,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:aprn",
+  "id": "fee:us-id:aprn-renewal",
+  "name": "APRN renewal",
+  "per": "period",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-bon-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 600.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-id:bar-admission",
+  "id": "fee:us-id:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $600.",
+  "per": "attempt",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 650,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-id:cpss",
+  "id": "fee:us-id:cpss-training",
+  "name": "CPSS training (typical cost, exam included)",
+  "notes": "One state-recognized trainer's price; other recognized trainers set their own. Certification itself has no separate fee.",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-cpss-copeland"
+   },
+   {
+    "source": "source:us-id:id-16-07-19"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:lcpc",
+  "id": "fee:us-id:lcpc-application",
+  "name": "LPC or LCPC initial application",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-cou-board"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 240,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:lcpc",
+  "id": "fee:us-id:lcpc-renewal",
+  "name": "LPC or LCPC biennial renewal",
+  "notes": "$120 if renewing annually.",
+  "per": "period",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-cou-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 180,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:lcsw",
+  "id": "fee:us-id:lcsw-renewal",
+  "name": "LCSW biennial renewal",
+  "notes": "$90 if renewing annually.",
+  "per": "period",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-swo-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 210,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:lcsw",
+  "id": "fee:us-id:lcsw-upgrade",
+  "name": "LCSW upgrade application (exam)",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-swo-board"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:lmft",
+  "id": "fee:us-id:lmft-application",
+  "name": "LAMFT or LMFT initial application",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-cou-board"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 240,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:lmft",
+  "id": "fee:us-id:lmft-renewal",
+  "name": "LAMFT or LMFT biennial renewal",
+  "per": "period",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-cou-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 160,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:physician",
+  "id": "fee:us-id:md-application",
+  "name": "MD or DO application",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-bom-board"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 160,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:physician",
+  "id": "fee:us-id:md-initial",
+  "name": "MD or DO initial license",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-bom-board"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 160,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:physician",
+  "id": "fee:us-id:md-renewal",
+  "name": "MD or DO renewal",
+  "per": "period",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-bom-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 84,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:pa",
+  "id": "fee:us-id:pa-license",
+  "name": "PA initial license fee",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-paac"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 84,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:pa",
+  "id": "fee:us-id:pa-renewal",
+  "name": "PA biennial renewal",
+  "notes": "$42 if renewing annually.",
+  "per": "period",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-paac"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 140,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:pharmacist",
+  "id": "fee:us-id:pharm-license",
+  "name": "Pharmacist license",
+  "notes": "2020 fee rule.",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-bop-fees-2020"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:psychologist",
+  "id": "fee:us-id:psy-application",
+  "name": "Psychologist application (exam)",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-psy-board"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:psychologist",
+  "id": "fee:us-id:psy-renewal",
+  "name": "Psychologist renewal",
+  "notes": "$500 if renewing biennially.",
+  "per": "year",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-psy-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:prescribing-psychologist",
+  "id": "fee:us-id:rxp-application",
+  "name": "Prescribing psychologist application",
+  "notes": "Current board fee table; the 2023 application forms listed $250.",
+  "per": "once",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-psy-board"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-id:prescribing-psychologist",
+  "id": "fee:us-id:rxp-renewal",
+  "name": "Prescribing psychologist renewal",
+  "notes": "$500 if renewing biennially.",
+  "per": "year",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-psy-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

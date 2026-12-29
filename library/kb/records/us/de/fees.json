@@ -1,0 +1,245 @@
+[
+ {
+  "amount": 181,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:aprn",
+  "id": "fee:us-de:aprn-application",
+  "name": "APRN application (all types)",
+  "notes": "Prescriptive authority comes with the license.",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-nursing-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 210,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:aprn",
+  "id": "fee:us-de:aprn-csr",
+  "name": "Delaware controlled substance registration (APRN)",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-csr-fees"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 900.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-de:bar-admission",
+  "id": "fee:us-de:bar-exam-high",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $700 / $900.",
+  "per": "attempt",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 700.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-de:bar-admission",
+  "id": "fee:us-de:bar-exam-low",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $700 / $900.",
+  "per": "attempt",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-de:cprs",
+  "id": "fee:us-de:cprs-application",
+  "name": "CPRS application and exam",
+  "notes": "Includes the IC&RC peer recovery exam.",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-cprs-copeland"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 272,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:lcdp",
+  "id": "fee:us-de:lcdp-application",
+  "name": "LCDP application",
+  "notes": "Renewal amounts are set at renewal time; moving from an associate to the full license is $55.",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-mhcdp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 205,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:lcsw",
+  "id": "fee:us-de:lcsw-application",
+  "name": "LCSW application",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-sw-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 55,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:lmft",
+  "id": "fee:us-de:lmft-upgrade",
+  "name": "Upgrade from associate to LMFT",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-mhcdp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 272,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:lpcmh",
+  "id": "fee:us-de:lpcmh-application",
+  "name": "LPCMH application",
+  "notes": "Renewal amounts are set at renewal time; moving from an associate to the full license is $55.",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-mhcdp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 430,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:physician",
+  "id": "fee:us-de:md-application",
+  "name": "Physician (MD or DO) application",
+  "notes": "Nonrefundable; the renewal amount is set at renewal time.",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-medical-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 222,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:pa",
+  "id": "fee:us-de:pa-application",
+  "name": "PA application",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-medical-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 226,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:pharmacist",
+  "id": "fee:us-de:pharm-application",
+  "name": "Pharmacist application",
+  "notes": "The intern permit is $55.",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-pharmacy-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 301,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-de:psychologist",
+  "id": "fee:us-de:psy-application",
+  "name": "Psychologist application",
+  "notes": "$55 to upgrade from psychological assistant.",
+  "per": "once",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-psych-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

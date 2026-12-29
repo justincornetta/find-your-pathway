@@ -1,0 +1,50 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:hr:ot-internship-exam",
+  "kind": "supervised_hours",
+  "name": "Supervised work year and professional exam",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:wfot-working-in"
+   }
+  ],
+  "summary": "A year of practice under a licensed occupational therapist, then the state professional exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:hr:psych-masters",
+  "kind": "degree",
+  "name": "Master's in psychology and supervised traineeship",
+  "place": "place:hr",
+  "sources": [
+   {
+    "source": "source:hr:hpk-faq"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1.5,
+    "note": "The usual length of a master's (second cycle, 90 to 120 credits), full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ }
+]

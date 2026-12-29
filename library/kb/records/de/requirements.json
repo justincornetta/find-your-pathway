@@ -1,0 +1,127 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:de:exin-course",
+  "kind": "training_program",
+  "name": "Complete a certified EX-IN course",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:exin-mv"
+   }
+  ],
+  "summary": "Twelve weekend modules, two practicums (40 and 80 hours) and a portfolio.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:de:hp-check",
+  "kind": "exam",
+  "name": "Pass the health office knowledge check (written and oral)",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:hamburg-hp-fees"
+   }
+  ],
+  "summary": "Applicants must be at least 25, live or plan to work in the office's area, and have at least a secondary school certificate. Psychology graduates with clinical psychology may be checked on paper.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:de:psychotherapy-exam",
+  "kind": "exam",
+  "name": "Pass the state psychotherapy examination",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:berlin-psychth-exam"
+   }
+  ],
+  "summary": "An oral-practical case exam and an applied skills circuit, held in March and September.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:de:psychotherapy-masters",
+  "kind": "degree",
+  "name": "Bachelor's and master's in psychotherapy",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:nizza-approbation"
+   }
+  ],
+  "summary": "A university course accredited under the Psychotherapists Act.",
+  "tuitionLevel": [
+   "bachelors",
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4.5,
+    "note": "A bachelor's and a master's together (270 to 360 credits), full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:de:social-work-bachelor",
+  "kind": "degree",
+  "name": "Bachelor's in social work with a recognised practice phase",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:kassel-sozarb"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:de:sucht-training",
+  "kind": "training_program",
+  "name": "Three-year recognised addiction therapy training (600 teaching units)",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:dgws"
+   }
+  ],
+  "summary": "Behavioural, psychoanalytic or systemic track, with supervision and self-experience.",
+  "type": "requirement"
+ }
+]

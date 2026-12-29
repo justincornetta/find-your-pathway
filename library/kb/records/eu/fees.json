@@ -1,0 +1,97 @@
+[
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:eu:ecp",
+  "id": "fee:eu:ecp-annual",
+  "name": "European Register of Psychotherapists annual fee (Western Europe)",
+  "notes": "The first five years are paid with the application.",
+  "per": "year",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:ecp-fees"
+   },
+   {
+    "source": "source:eu:ecp-doc"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 20,
+  "audience": "reduced",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:eu:ecp",
+  "id": "fee:eu:ecp-annual-east",
+  "name": "European Register of Psychotherapists annual fee (Eastern Europe)",
+  "per": "year",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:ecp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:eu:ecp",
+  "id": "fee:eu:ecp-application",
+  "name": "ECP application (Western Europe)",
+  "notes": "For direct award or grandparenting; split between the EAP and the national and modality organisations.",
+  "per": "once",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:ecp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "reduced",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:eu:ecp",
+  "id": "fee:eu:ecp-application-east",
+  "name": "ECP application (Eastern Europe)",
+  "per": "once",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:ecp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:eu:ecp",
+  "id": "fee:eu:ecp-reissue",
+  "name": "ECP reissue",
+  "per": "once",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:ecp-fees"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ }
+]

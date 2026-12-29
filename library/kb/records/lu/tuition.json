@@ -1,0 +1,51 @@
+[
+ {
+  "id": "source:lu:eurydice-funding",
+  "kind": "agency_page",
+  "name": "Luxembourg: higher education funding",
+  "place": "place:lu",
+  "publisher": "Eurydice (European Commission)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://eurydice.eacea.ec.europa.eu/eurypedia/luxembourg/higher-education-funding"
+ },
+ {
+  "basis": "University of Luxembourg enrolment fee: 400 euros a semester in the first year, 200 a semester after.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 800,
+  "id": "tuition:lu:bachelors",
+  "level": "bachelors",
+  "low": 400,
+  "name": "Bachelor's degree tuition, Luxembourg",
+  "per": "year",
+  "place": "place:lu",
+  "sources": [
+   {
+    "source": "source:lu:eurydice-funding"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "University of Luxembourg master's enrolment fee for most programmes: 200 euros a semester.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 400,
+  "id": "tuition:lu:graduate",
+  "level": "graduate",
+  "low": 400,
+  "name": "Graduate degree tuition, Luxembourg",
+  "per": "year",
+  "place": "place:lu",
+  "sources": [
+   {
+    "source": "source:lu:eurydice-funding"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

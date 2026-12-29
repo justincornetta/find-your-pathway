@@ -1,0 +1,1055 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "National membership group for nurse practitioners; members get a discount on some board exams.",
+  "id": "term:us:aanp",
+  "name": "AANP",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:registerednursing-pmhnp"
+   }
+  ],
+  "stands": "American Association of Nurse Practitioners",
+  "type": "term",
+  "url": "https://www.aanp.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "National lawyers' association whose Council accredits US law schools.",
+  "id": "term:us:aba",
+  "name": "ABA",
+  "place": "place:us",
+  "refs": [
+   "source:us:aba-accreditation"
+  ],
+  "sources": [
+   {
+    "source": "source:us:aba-accreditation"
+   }
+  ],
+  "stands": "American Bar Association",
+  "type": "term",
+  "url": "https://www.americanbar.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Accredits occupational therapy degree programs in the US.",
+  "id": "term:us:acote",
+  "name": "ACOTE",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nbcot-eligibility"
+   }
+  ],
+  "stands": "Accreditation Council for Occupational Therapy Education",
+  "type": "term",
+  "url": "https://acoteonline.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Accredits US pharmacy degree programs and pharmacy continuing education.",
+  "id": "term:us:acpe",
+  "name": "ACPE",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nabp-bulletin-apply"
+   }
+  ],
+  "stands": "Accreditation Council for Pharmacy Education",
+  "type": "term",
+  "url": "https://www.acpe-accredit.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The US Attorney General signs orders that schedule or reschedule controlled substances.",
+  "id": "term:us:ag",
+  "name": "AG",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:fr-2026-08176"
+   }
+  ],
+  "stands": "Attorney General",
+  "type": "term",
+  "url": "https://www.justice.gov/ag"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "National nursing association; its members get a discount on ANCC certification exams.",
+  "id": "term:us:ana",
+  "name": "ANA",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:registerednursing-pmhnp"
+   }
+  ],
+  "stands": "American Nurses Association",
+  "type": "term",
+  "url": "https://www.nursingworld.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Used in NCC AP, NAADAC's National Certification Commission for Addiction Professionals.",
+  "id": "term:us:ap",
+  "name": "AP",
+  "place": "place:us",
+  "refs": [
+   "organization:us:ncc-ap"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ncac-fee-guide"
+   }
+  ],
+  "stands": "Addiction Professionals",
+  "type": "term",
+  "url": "https://www.naadac.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Membership group for psychiatric and mental health nurses.",
+  "id": "term:us:apna",
+  "name": "APNA",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:registerednursing-pmhnp"
+   }
+  ],
+  "stands": "American Psychiatric Nurses Association",
+  "type": "term",
+  "url": "https://www.apna.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Art Therapy Credentials Board credential; ATR-BC adds board certification.",
+  "id": "term:us:atr",
+  "name": "ATR",
+  "place": "place:us",
+  "refs": [
+   "credential:us:atr-bc"
+  ],
+  "sources": [
+   {
+    "source": "source:us:atcb-bc"
+   }
+  ],
+  "stands": "Registered Art Therapist",
+  "type": "term",
+  "url": "https://atcb.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Suffix in credentials such as ATR-BC, MT-BC and PMHNP-BC.",
+  "id": "term:us:bc",
+  "name": "BC",
+  "place": "place:us",
+  "refs": [
+   "credential:us:atr-bc"
+  ],
+  "sources": [
+   {
+    "source": "source:us:atcb-bc"
+   }
+  ],
+  "stands": "Board Certified",
+  "type": "term",
+  "url": "https://www.credentialingexcellence.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "LSAC service that gathers law school applicants' transcripts and letters.",
+  "id": "term:us:cas",
+  "name": "CAS",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us-co:bha-cac-handbook"
+   }
+  ],
+  "stands": "Credential Assembly Service",
+  "type": "term",
+  "url": "https://www.lsac.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Recovery community organization whose Recovery Coach Academy trains peer recovery coaches.",
+  "id": "term:us:ccar",
+  "name": "CCAR",
+  "place": "place:us",
+  "refs": [
+   "credential:us:ccar-rcp"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ccar-rcp-aims"
+   }
+  ],
+  "stands": "Connecticut Community for Addiction Recovery",
+  "type": "term",
+  "url": "https://ccar.us"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Independent board that awards compliance and ethics certifications such as the CCEP.",
+  "id": "term:us:ccb",
+  "name": "CCB",
+  "place": "place:us",
+  "refs": [
+   "organization:us:ccb"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ccb-fees"
+   }
+  ],
+  "stands": "Compliance Certification Board",
+  "type": "term",
+  "url": "https://corporatecompliance.org/certification"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The collected permanent rules of US federal agencies; DEA rules are in Title 21.",
+  "id": "term:us:cfr",
+  "name": "CFR",
+  "place": "place:us",
+  "sources": [
+   {
+    "locator": "1301.18(a), (b)",
+    "source": "source:us:cfr-1301-18"
+   }
+  ],
+  "stands": "Code of Federal Regulations",
+  "type": "term",
+  "url": "https://www.ecfr.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "USMLE Step 2 CK tests the medical knowledge needed for supervised patient care.",
+  "id": "term:us:ck",
+  "name": "CK",
+  "place": "place:us",
+  "refs": [
+   "exam:us:usmle"
+  ],
+  "sources": [
+   {
+    "source": "source:us:fsmb-usmle"
+   }
+  ],
+  "stands": "Clinical Knowledge",
+  "type": "term",
+  "url": "https://www.usmle.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licensing exam series for osteopathic physicians (DOs); the counterpart of the USMLE.",
+  "id": "term:us:comlex",
+  "name": "COMLEX",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:fsmb-usmle"
+   }
+  ],
+  "stands": "Comprehensive Osteopathic Medical Licensing Examination",
+  "type": "term",
+  "url": "https://www.nbome.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The US federal law that sorts drugs into Schedules I to V; most psychedelics are Schedule I.",
+  "id": "term:us:csa",
+  "name": "CSA",
+  "place": "place:us",
+  "refs": [
+   "rule:us:schedule-i"
+  ],
+  "sources": [
+   {
+    "locator": "Psilocybin 7437, Psilocyn 7438, Dimethyltryptamine 7435, 5-MeO-DMT 7431, MDMA 7405, LSD 7315, Mescaline 7381, Peyote 7415, Ibogaine 7260; all Schedule I",
+    "source": "source:us:dea-cs-alpha"
+   }
+  ],
+  "stands": "Controlled Substances Act",
+  "type": "term",
+  "url": "https://www.deadiversion.usdoj.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "term:us:dc",
+  "name": "DC",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:atcb-fees"
+   }
+  ],
+  "stands": "District of Columbia (Washington, DC)",
+  "type": "term",
+  "url": "https://dc.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Federal agency that enforces US controlled-substance law and registers anyone who handles controlled substances, including researchers working with Schedule I psychedelics.",
+  "id": "term:us:dea",
+  "name": "DEA",
+  "place": "place:us",
+  "refs": [
+   "credential:us:dea-practitioner"
+  ],
+  "sources": [
+   {
+    "locator": "DEA Form 224",
+    "source": "source:us:dea-registration"
+   }
+  ],
+  "stands": "Drug Enforcement Administration",
+  "type": "term",
+  "url": "https://www.deadiversion.usdoj.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Part of the number DEA's Diversion Control Division gives its guidance documents, as in EO-DEA-007.",
+  "id": "term:us:eo",
+  "name": "EO",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:dea-rfra-guidance"
+   }
+  ],
+  "stands": "Prefix of a DEA guidance document number",
+  "type": "term",
+  "url": "https://www.deadiversion.usdoj.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "NRSA fellowship for PhD students.",
+  "id": "term:us:f31",
+  "name": "F31",
+  "place": "place:us",
+  "refs": [
+   "requirement:us:nih-f31"
+  ],
+  "sources": [
+   {
+    "locator": "11.2.1",
+    "source": "source:us:nih-gps-nrsa"
+   }
+  ],
+  "stands": "NIH F31 fellowship",
+  "type": "term",
+  "url": "https://grants.nih.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "NRSA fellowship for postdoctoral researchers.",
+  "id": "term:us:f32",
+  "name": "F32",
+  "place": "place:us",
+  "refs": [
+   "requirement:us:nih-f32"
+  ],
+  "sources": [
+   {
+    "locator": "11.2.1",
+    "source": "source:us:nih-gps-nrsa"
+   }
+  ],
+  "stands": "NIH F32 fellowship",
+  "type": "term",
+  "url": "https://grants.nih.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Federal agency that approves medicines, oversees clinical trials and sets safety programs such as REMS.",
+  "id": "term:us:fda",
+  "name": "FDA",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:world:bls-lawyers"
+   }
+  ],
+  "stands": "U.S. Food and Drug Administration",
+  "type": "term",
+  "url": "https://www.fda.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "NABP program that certifies pharmacists educated outside the US before they can sit the NAPLEX.",
+  "id": "term:us:fpgec",
+  "name": "FPGEC",
+  "place": "place:us",
+  "refs": [
+   "organization:us:nabp"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nabp-bulletin-apply"
+   }
+  ],
+  "stands": "Foreign Pharmacy Graduate Examination Committee",
+  "type": "term",
+  "url": "https://nabp.pharmacy"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The US government's daily publication of proposed and final rules.",
+  "id": "term:us:fr",
+  "name": "FR",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:fr-2026-08176"
+   }
+  ],
+  "stands": "Federal Register",
+  "type": "term",
+  "url": "https://www.federalregister.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "High school equivalency credential, accepted where a diploma is required.",
+  "id": "term:us:ged",
+  "name": "GED",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:world:ncprss-guide"
+   }
+  ],
+  "stands": "General Educational Development test",
+  "type": "term",
+  "url": "https://ged.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Membership association for health care compliance professionals; a partner of the Compliance Certification Board.",
+  "id": "term:us:hcca",
+  "name": "HCCA",
+  "place": "place:us",
+  "refs": [
+   "organization:us:ccb"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ccb-fees"
+   }
+  ],
+  "stands": "Health Care Compliance Association",
+  "type": "term",
+  "url": "https://hcca-info.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Body under the American Society for Bioethics and Humanities that runs the HEC-C credential.",
+  "id": "term:us:hcec",
+  "name": "HCEC",
+  "place": "place:us",
+  "refs": [
+   "organization:us:asbh"
+  ],
+  "sources": [
+   {
+    "source": "source:us:hec-c-application"
+   }
+  ],
+  "stands": "Healthcare Ethics Consultant Certification Commission",
+  "type": "term",
+  "url": "https://heccertification.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Used in HEC-C, Healthcare Ethics Consultant-Certified.",
+  "id": "term:us:hec",
+  "name": "HEC",
+  "place": "place:us",
+  "refs": [
+   "credential:us:hec-c"
+  ],
+  "sources": [
+   {
+    "source": "source:us:hec-c-application"
+   }
+  ],
+  "stands": "Healthcare Ethics Consultant",
+  "type": "term",
+  "url": "https://heccertification.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Federal department over the FDA and NIH; it gives the DEA scientific advice on scheduling drugs.",
+  "id": "term:us:hhs",
+  "name": "HHS",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:natlaw-psilocybin-hhs"
+   }
+  ],
+  "stands": "U.S. Department of Health and Human Services",
+  "type": "term",
+  "url": "https://www.hhs.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Advanced NAADAC credential for addiction counselors with a master's degree.",
+  "id": "term:us:mac",
+  "name": "MAC",
+  "place": "place:us",
+  "refs": [
+   "organization:us:ncc-ap"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ncac-fee-guide"
+   }
+  ],
+  "stands": "Master Addiction Counselor",
+  "type": "term",
+  "url": "https://www.naadac.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Multiple-choice part of most US bar exams.",
+  "id": "term:us:mbe",
+  "name": "MBE",
+  "place": "place:us",
+  "refs": [
+   "exam:us:bar"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ncbe-mbe"
+   }
+  ],
+  "stands": "Multistate Bar Examination",
+  "type": "term",
+  "url": "https://www.ncbex.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Advanced-level version of the CHES, for experienced health educators.",
+  "id": "term:us:mches",
+  "name": "MCHES",
+  "place": "place:us",
+  "refs": [
+   "organization:us:nchec"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ches-guide"
+   }
+  ],
+  "stands": "Master Certified Health Education Specialist",
+  "type": "term",
+  "url": "https://www.nchec.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licensed therapist trained to work with couples and families; licensure uses the AMFTRB national exam.",
+  "id": "term:us:mft",
+  "name": "MFT",
+  "place": "place:us",
+  "refs": [
+   "organization:us:amftrb"
+  ],
+  "sources": [
+   {
+    "source": "source:us:amftrb-roadmap"
+   }
+  ],
+  "stands": "Marriage and Family Therapist",
+  "type": "term",
+  "url": "https://amftrb.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Used in MT-BC, Music Therapist-Board Certified.",
+  "id": "term:us:mt",
+  "name": "MT",
+  "place": "place:us",
+  "refs": [
+   "credential:us:mt-bc"
+  ],
+  "sources": [
+   {
+    "source": "source:us:cbmt-exam"
+   }
+  ],
+  "stands": "Music Therapist",
+  "type": "term",
+  "url": "https://www.cbmt.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "US addiction professionals' association; its NCC AP awards national addiction counselor and peer credentials.",
+  "id": "term:us:naadac",
+  "name": "NAADAC",
+  "place": "place:us",
+  "refs": [
+   "organization:us:ncc-ap"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ncac-fee-guide"
+   }
+  ],
+  "stands": "NAADAC, the Association for Addiction Professionals",
+  "type": "term",
+  "url": "https://www.naadac.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "National paralegal association that awards the Certified Paralegal (CP) credential.",
+  "id": "term:us:nala",
+  "name": "NALA",
+  "place": "place:us",
+  "refs": [
+   "organization:us:nala"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nala-fees"
+   }
+  ],
+  "stands": "NALA, The Paralegal Association",
+  "type": "term",
+  "url": "https://nala.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Writes the USMLE with the Federation of State Medical Boards.",
+  "id": "term:us:nbme",
+  "name": "NBME",
+  "place": "place:us",
+  "refs": [
+   "organization:us:fsmb"
+  ],
+  "sources": [
+   {
+    "source": "source:us:fsmb-usmle"
+   }
+  ],
+  "stands": "National Board of Medical Examiners",
+  "type": "term",
+  "url": "https://www.nbme.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Short for NCC AP, NAADAC's National Certification Commission for Addiction Professionals.",
+  "id": "term:us:ncc",
+  "name": "NCC",
+  "place": "place:us",
+  "refs": [
+   "organization:us:ncc-ap"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ncac-fee-guide"
+   }
+  ],
+  "stands": "National Certification Commission",
+  "type": "term",
+  "url": "https://www.naadac.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The exam every US state uses to license nurses (NCLEX-RN for registered nurses).",
+  "id": "term:us:nclex",
+  "name": "NCLEX",
+  "place": "place:us",
+  "refs": [
+   "exam:us:nclex-rn"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nclex-fees"
+   }
+  ],
+  "stands": "National Council Licensure Examination",
+  "type": "term",
+  "url": "https://www.ncsbn.org/nclex"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "NBCC case-based exam many states require for professional counselor licensure.",
+  "id": "term:us:ncmhce",
+  "name": "NCMHCE",
+  "place": "place:us",
+  "refs": [
+   "organization:us:nbcc"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nbcc-nce"
+   }
+  ],
+  "stands": "National Clinical Mental Health Counseling Examination",
+  "type": "term",
+  "url": "https://www.nbcc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The filing a company submits to ask the FDA to approve a medicine.",
+  "id": "term:us:nda",
+  "name": "NDA",
+  "place": "place:us",
+  "refs": [
+   "question:us:mdma-approval"
+  ],
+  "sources": [
+   {
+    "source": "source:us:hcplive-mdma-nda"
+   }
+  ],
+  "stands": "New Drug Application",
+  "type": "term",
+  "url": "https://www.fda.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "An NIH institute; one of the institutes that funds research training fellowships.",
+  "id": "term:us:nichd",
+  "name": "NICHD",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nichd-fellowships"
+   }
+  ],
+  "stands": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+  "type": "term",
+  "url": "https://www.nichd.nih.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The main federal funder of medical research, including research training fellowships.",
+  "id": "term:us:nih",
+  "name": "NIH",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:world:ich-e6"
+   }
+  ],
+  "stands": "U.S. National Institutes of Health",
+  "type": "term",
+  "url": "https://www.nih.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "term:us:nj",
+  "name": "NJ",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:world:ncprss-guide"
+   }
+  ],
+  "stands": "New Jersey",
+  "type": "term",
+  "url": "https://www.nj.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "NIH fellowship program for research training; F31 and F32 are NRSA fellowships.",
+  "id": "term:us:nrsa",
+  "name": "NRSA",
+  "place": "place:us",
+  "refs": [
+   "requirement:us:nih-f31"
+  ],
+  "sources": [
+   {
+    "locator": "11.2.1",
+    "source": "source:us:nih-gps-nrsa"
+   }
+  ],
+  "stands": "Ruth L. Kirschstein National Research Service Award",
+  "type": "term",
+  "url": "https://grants.nih.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "term:us:nyc",
+  "name": "NYC",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nyc-drug-checking-guide"
+   }
+  ],
+  "stands": "New York City",
+  "type": "term",
+  "url": "https://www.nyc.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "NBCOT review of an occupational therapy degree earned outside the US.",
+  "id": "term:us:oted",
+  "name": "OTED",
+  "place": "place:us",
+  "refs": [
+   "requirement:us:nbcot"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nbcot-eligibility"
+   }
+  ],
+  "stands": "Occupational Therapy Eligibility Determination",
+  "type": "term",
+  "url": "https://www.nbcot.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licensed clinician who practices medicine on a team with physicians; PA-C means certified by NCCPA.",
+  "id": "term:us:pa",
+  "name": "PA",
+  "place": "place:us",
+  "refs": [
+   "credential:us:pa-c"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nccpa-key-dates"
+   }
+  ],
+  "stands": "Physician Assistant (also called physician associate)",
+  "type": "term",
+  "url": "https://www.nccpa.net"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "VA office that writes medication protocols such as the VA esketamine protocol.",
+  "id": "term:us:pbm",
+  "name": "PBM",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:va-esketamine-protocol"
+   }
+  ],
+  "stands": "Pharmacy Benefits Management",
+  "type": "term",
+  "url": "https://www.pbm.va.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Advanced practice nurse who can diagnose and treat mental health conditions and, in most states, prescribe.",
+  "id": "term:us:pmhnp",
+  "name": "PMHNP",
+  "place": "place:us",
+  "refs": [
+   "credential:us:pmhnp-bc"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ancc-pmhnp"
+   }
+  ],
+  "stands": "Psychiatric-Mental Health Nurse Practitioner",
+  "type": "term",
+  "url": "https://www.nursingworld.org/our-certifications/psychiatric-mental-health-nurse-practitioner/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "US public relations association and a partner in the Universal Accreditation Board, which awards the APR.",
+  "id": "term:us:prsa",
+  "name": "PRSA",
+  "place": "place:us",
+  "refs": [
+   "organization:us:uab"
+  ],
+  "sources": [
+   {
+    "source": "source:us:apr-fees"
+   }
+  ],
+  "stands": "Public Relations Society of America",
+  "type": "term",
+  "url": "https://www.prsa.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "FDA-required safety program for some medicines; SPRAVATO (esketamine) may only be given in REMS-certified settings.",
+  "id": "term:us:rems",
+  "name": "REMS",
+  "place": "place:us",
+  "refs": [
+   "credential:us:spravato-rems-setting"
+  ],
+  "sources": [
+   {
+    "source": "source:us:spravato-rems"
+   }
+  ],
+  "stands": "Risk Evaluation and Mitigation Strategy",
+  "type": "term",
+  "url": "https://www.spravatorems.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "US federal law that can protect religious use of a controlled substance; the DEA has a process for asking for an exemption.",
+  "id": "term:us:rfra",
+  "name": "RFRA",
+  "place": "place:us",
+  "refs": [
+   "role:world:religious-freedom-attorney"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-lawyers"
+   }
+  ],
+  "stands": "Religious Freedom Restoration Act",
+  "type": "term",
+  "url": "https://www.deadiversion.usdoj.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licensed nurse; licensure requires passing the NCLEX-RN.",
+  "id": "term:us:rn",
+  "name": "RN",
+  "place": "place:us",
+  "refs": [
+   "exam:us:nclex-rn"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nclex-fees"
+   }
+  ],
+  "stands": "Registered Nurse",
+  "type": "term",
+  "url": "https://www.ncsbn.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Federal agency for addiction and mental health services, including harm reduction and peer support.",
+  "id": "term:us:samhsa",
+  "name": "SAMHSA",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us-de:de-cprs-copeland"
+   }
+  ],
+  "stands": "Substance Abuse and Mental Health Services Administration",
+  "type": "term",
+  "url": "https://www.samhsa.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A bill introduced in a state Senate, such as Colorado SB23-290.",
+  "id": "term:us:sb",
+  "name": "SB",
+  "place": "place:us",
+  "refs": [
+   "rule:us-co:nmha"
+  ],
+  "sources": [
+   {
+    "source": "source:us-co:prop-122-packet"
+   }
+  ],
+  "stands": "Senate Bill",
+  "type": "term",
+  "url": "https://www.ncsl.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Membership association for compliance professionals; a partner of the Compliance Certification Board.",
+  "id": "term:us:scce",
+  "name": "SCCE",
+  "place": "place:us",
+  "refs": [
+   "organization:us:ccb"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ccb-fees"
+   }
+  ],
+  "stands": "Society of Corporate Compliance and Ethics",
+  "type": "term",
+  "url": "https://corporatecompliance.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "FDA-approved for treatment-resistant depression; written in capitals as the brand name, not an acronym.",
+  "id": "term:us:spravato",
+  "name": "SPRAVATO",
+  "place": "place:us",
+  "refs": [
+   "credential:us:spravato-rems-setting"
+  ],
+  "sources": [
+   {
+    "source": "source:us:spravato-rems"
+   }
+  ],
+  "stands": "Brand name of esketamine nasal spray",
+  "type": "term",
+  "url": "https://www.spravatorems.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Standard bar exam whose score transfers between the US jurisdictions that accept it.",
+  "id": "term:us:ube",
+  "name": "UBE",
+  "place": "place:us",
+  "refs": [
+   "exam:us:bar"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ncbe-mbe"
+   }
+  ],
+  "stands": "Uniform Bar Examination",
+  "type": "term",
+  "url": "https://www.ncbex.org/exams/ube"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Shared pharmacy law exam some states use in place of the MPJE.",
+  "id": "term:us:umpje",
+  "name": "UMPJE",
+  "place": "place:us",
+  "refs": [
+   "exam:us:mpje"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nabp-bulletin-apply"
+   }
+  ],
+  "stands": "Uniform Multistate Pharmacy Jurisprudence Examination",
+  "type": "term",
+  "url": "https://nabp.pharmacy"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Runs veterans' health care, including its own esketamine protocol.",
+  "id": "term:us:va",
+  "name": "VA",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us-al:nct06793397-al"
+   }
+  ],
+  "stands": "U.S. Department of Veterans Affairs",
+  "type": "term",
+  "url": "https://www.va.gov"
+ }
+]

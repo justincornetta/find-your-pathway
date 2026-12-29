@@ -1,0 +1,35 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Misuse of Drugs Act 1977, s. 3; S.I. 53/2006 and 55/2006",
+  "id": "rule:ie:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:ie",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:ie:mda-1977"
+   },
+   {
+    "source": "source:ie:si-55-2006"
+   },
+   {
+    "source": "source:ie:si-53-2006"
+   },
+   {
+    "source": "source:ie:garda-hrs"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal. Psilocin and its esters are Schedule 1 controlled drugs, and since January 2006 so is any fungus containing them, fresh or dried. Possession is a criminal offence. Since September 1, 2026, a first-time adult offender found with drugs for personal use may be offered a health referral instead of prosecution.",
+  "type": "rule"
+ }
+]

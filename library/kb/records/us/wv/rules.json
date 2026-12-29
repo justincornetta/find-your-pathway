@@ -1,0 +1,61 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "W. Va. Code §§ 60A-2-204 (Schedule I), 60A-4-401(c)",
+  "id": "rule:us-wv:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-wv",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wv:wv-60a-4-401"
+   },
+   {
+    "source": "source:us-wv:wv-sb906-enr"
+   },
+   {
+    "source": "source:us-wv:wv-hb4626-veto"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin is Schedule I, and possessing it is a misdemeanor punishable by 90 days to 6 months in jail, a fine up to $1,000, or both; first offenders may get a conditional discharge. A 2026 trigger law (SB 906) allows prescriptions only after FDA approval and DEA rescheduling, and a 2026 ibogaine research bill was vetoed. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "W. Va. Code §§ 60A-2-201, 60A-2-204 (2026 Acts ch. 249, SB 906)",
+  "id": "rule:us-wv:sb906-psilocybin-trigger",
+  "kind": "statute",
+  "name": "Psilocybin prescription trigger law (SB 906)",
+  "place": "place:us-wv",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-wv:wv-sb906-enr"
+   },
+   {
+    "source": "source:us-wv:wv-sb906-history"
+   },
+   {
+    "source": "source:us-wv:wv-drugpolicy"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Approved March 27, 2026 and in effect June 12, 2026. If the FDA approves a drug containing psilocybin (including crystalline polymorph psilocybin) and the DEA reschedules it, the drug may be prescribed, dispensed and marketed in West Virginia as the FDA recommends. Nothing changes until then. A separate 2026 ibogaine research grant bill (HB 4626) passed both chambers unanimously but was vetoed in April 2026.",
+  "type": "rule"
+ }
+]

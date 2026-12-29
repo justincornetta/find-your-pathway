@@ -1,0 +1,70 @@
+[
+ {
+  "id": "source:gb:student-finance-tuition-loan",
+  "kind": "agency_page",
+  "name": "GOV.UK: Student finance for new full-time undergraduates (Tuition Fee Loan up to the full fee, 2025 to 2027)",
+  "place": "place:gb",
+  "publisher": "GOV.UK",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.gov.uk/student-finance/new-fulltime-students"
+ },
+ {
+  "basis": "The most a university in England can charge a home undergraduate each year, and the Tuition Fee Loan that covers it. Scotland, Wales and Northern Ireland set their own fees.",
+  "checked": "2026-12-18",
+  "currency": "GBP",
+  "high": 9790,
+  "id": "tuition:gb:bachelors",
+  "level": "bachelors",
+  "low": 9790,
+  "name": "Bachelor's degree tuition, England",
+  "per": "year",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:student-finance-tuition-loan"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "The most a university in England can charge a home undergraduate each year, and the Tuition Fee Loan that covers it. Scotland, Wales and Northern Ireland set their own fees. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "GBP",
+  "high": 9790,
+  "id": "tuition:gb:medicine",
+  "level": "medicine",
+  "low": 9790,
+  "name": "Medical school tuition, England",
+  "per": "year",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:student-finance-tuition-loan"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "The most a university in England can charge a home undergraduate each year, and the Tuition Fee Loan that covers it. Scotland, Wales and Northern Ireland set their own fees. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "GBP",
+  "high": 9790,
+  "id": "tuition:gb:professional",
+  "level": "professional",
+  "low": 9790,
+  "name": "Law and pharmacy degree tuition, England",
+  "per": "year",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:student-finance-tuition-loan"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ }
+]

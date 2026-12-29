@@ -1,0 +1,70 @@
+[
+ {
+  "id": "source:gt:usac-csu-acta-16-2025",
+  "kind": "agency_page",
+  "name": "Acta 16-2025: exoneración del pago de matrícula estudiantil, ciclo 2026 (normal fee Q101 first year, Q91 after)",
+  "place": "place:gt",
+  "publisher": "Universidad de San Carlos de Guatemala, Consejo Superior Universitario",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://secgen.usac.edu.gt/actascsu/archivos/ACTA_No_16-2025.pdf"
+ },
+ {
+  "basis": "Universidad de San Carlos, the public university, charges Guatemalan undergraduates only a yearly enrolment fee of 91 quetzales (101 in the first year), waived for 2026. Medicine and law are undergraduate degrees there.",
+  "checked": "2026-12-18",
+  "currency": "GTQ",
+  "high": 91,
+  "id": "tuition:gt:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Guatemala",
+  "per": "year",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:usac-csu-acta-16-2025"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Universidad de San Carlos, the public university, charges Guatemalan undergraduates only a yearly enrolment fee of 91 quetzales (101 in the first year), waived for 2026. Medicine and law are undergraduate degrees there.",
+  "checked": "2026-12-18",
+  "currency": "GTQ",
+  "high": 91,
+  "id": "tuition:gt:medicine",
+  "level": "medicine",
+  "low": 0,
+  "name": "Medical school tuition, Guatemala",
+  "per": "year",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:usac-csu-acta-16-2025"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Universidad de San Carlos, the public university, charges Guatemalan undergraduates only a yearly enrolment fee of 91 quetzales (101 in the first year), waived for 2026. Medicine and law are undergraduate degrees there.",
+  "checked": "2026-12-18",
+  "currency": "GTQ",
+  "high": 91,
+  "id": "tuition:gt:professional",
+  "level": "professional",
+  "low": 0,
+  "name": "Law and pharmacy degree tuition, Guatemala",
+  "per": "year",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:usac-csu-acta-16-2025"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

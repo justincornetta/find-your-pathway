@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:ca:capa",
+  "kind": "professional_association",
+  "name": "Canadian Association of Physician Assistants (CAPA)",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:capa-membership"
+   }
+  ],
+  "type": "organization",
+  "url": "https://capa-acam.ca"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:ca:cfpc",
+  "kind": "certifying_body",
+  "name": "College of Family Physicians of Canada (CFPC)",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:cfpc-fees"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.cfpc.ca"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:ca:mcc",
+  "kind": "certifying_body",
+  "name": "Medical Council of Canada (MCC)",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:mcc-fees"
+   }
+  ],
+  "type": "organization",
+  "url": "https://mcc.ca"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "organization:ca:pebc",
+  "kind": "certifying_body",
+  "name": "Pharmacy Examining Board of Canada (PEBC)",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:pebc-fees"
+   }
+  ],
+  "type": "organization",
+  "url": "https://pebc.ca"
+ }
+]

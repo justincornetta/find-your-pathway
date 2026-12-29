@@ -1,0 +1,364 @@
+[
+ {
+  "amount": 350,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:physician",
+  "id": "fee:ca-ns:md-application",
+  "name": "Application for medical registration",
+  "notes": "Waived for physicians fully licensed elsewhere in Canada.",
+  "per": "once",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-cpsns-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 2400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:physician",
+  "id": "fee:ca-ns:md-licence",
+  "name": "Annual licence (2027)",
+  "per": "year",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-cpsns-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:physician",
+  "id": "fee:ca-ns:md-registration",
+  "name": "One-time registration fee",
+  "per": "once",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-cpsns-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:np",
+  "id": "fee:ca-ns:np-application",
+  "name": "Application for assessment for NP registration",
+  "notes": "Plus HST.",
+  "per": "once",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nsnmr-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:np",
+  "id": "fee:ca-ns:np-exam-admin",
+  "name": "NP exam administration fee",
+  "notes": "Plus HST.",
+  "per": "attempt",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nsnmr-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:np",
+  "id": "fee:ca-ns:np-initial",
+  "name": "NP initial fee",
+  "notes": "Plus HST.",
+  "per": "once",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nsnmr-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 428.05,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:np",
+  "id": "fee:ca-ns:np-licence",
+  "name": "Annual practising licence (2026-2027)",
+  "notes": "Plus $159.50 liability protection and HST ($669.81 total).",
+  "per": "year",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nsnmr-annual"
+   },
+   {
+    "source": "source:ca-ns:ns-nsnmr-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 420,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:pa",
+  "id": "fee:ca-ns:pa-licence",
+  "name": "Annual physician assistant licence (2027)",
+  "notes": "Also charged on first licensing; $210 from July 1.",
+  "per": "year",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-cpsns-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 420,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:pharmacist",
+  "id": "fee:ca-ns:pharm-application",
+  "name": "Initial application (new Canadian graduate)",
+  "notes": "Plus HST.",
+  "per": "once",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nspr-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 425,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:pharmacist",
+  "id": "fee:ca-ns:pharm-jp",
+  "name": "Jurisprudence exam",
+  "notes": "Plus HST.",
+  "per": "attempt",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nspr-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 1398,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:pharmacist",
+  "id": "fee:ca-ns:pharm-licence",
+  "name": "Direct patient care licence (2026)",
+  "notes": "Plus HST; half after June 30.",
+  "per": "year",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nspr-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 805,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:psychologist",
+  "id": "fee:ca-ns:psy-annual",
+  "name": "Regular annual fee (practising or conditional register)",
+  "notes": "Halved for licences starting January to June.",
+  "per": "year",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nsrp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:psychologist",
+  "id": "fee:ca-ns:psy-application",
+  "name": "Application for registration",
+  "per": "once",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nsrp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 500,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:psychologist",
+  "id": "fee:ca-ns:psy-oral",
+  "name": "Oral or transfer exam",
+  "per": "attempt",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nsrp-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 260,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:rct",
+  "id": "fee:ca-ns:rct-application",
+  "name": "RCT-Candidate application (approved program)",
+  "notes": "$360 for programs not on the approved list.",
+  "per": "once",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nscct-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 520,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:rct",
+  "id": "fee:ca-ns:rct-licence",
+  "name": "Annual licence fee (RCT and RCT-Candidate)",
+  "notes": "Pro-rated quarterly in the first year.",
+  "per": "year",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nscct-fees"
+   },
+   {
+    "source": "source:ca-ns:ns-nscct-faq"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 526,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:clinical-sw",
+  "id": "fee:ca-ns:sw-annual",
+  "name": "Annual registration, clinical specialist (2026/27)",
+  "notes": "$476 base plus $50 clinical; $559 in 2027/28.",
+  "per": "year",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nscsw-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:clinical-sw",
+  "id": "fee:ca-ns:sw-application",
+  "name": "Registration application",
+  "per": "once",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nscsw-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-ns:clinical-sw",
+  "id": "fee:ca-ns:sw-clinical-application",
+  "name": "Clinical specialization application",
+  "notes": "Plus $350 for the substantial equivalency route.",
+  "per": "once",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nscsw-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

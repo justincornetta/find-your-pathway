@@ -1,0 +1,121 @@
+[
+ {
+  "about": [
+   "issuer:bb:ppc"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bb:addiction-credential",
+  "name": "Is there a certification for addiction counsellors in Barbados?",
+  "notes": "None found.",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:bb:cap-131"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bb:ppc"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bb:mft-credential",
+  "name": "Are family therapists regulated in Barbados?",
+  "notes": "None found.",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:bb:cap-372c"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bb:ppc"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bb:np-credential",
+  "name": "Does Barbados license nurse practitioners?",
+  "notes": "Not confirmed; check the Barbados Nursing Council.",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:bb:cap-372c"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bb:ppc"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bb:pa-credential",
+  "name": "Does Barbados recognize physician assistants?",
+  "notes": "None found.",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:bb:cap-372c"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bb:ppc"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bb:peer-credential",
+  "name": "Is there a certification for peer support workers in Barbados?",
+  "notes": "None found.",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:bb:cap-131"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bb:ppc"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bb:physician-credential",
+  "name": "What does the Barbados Medical Council charge to register a physician, and how is psychiatry recognized?",
+  "notes": "Physicians register under the Medical Registration Act; the fee tier in Cap. 373 for medical practitioners was not confirmed.",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:bb:cap-373"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bb:ppc"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bb:social-work-credential",
+  "name": "Are social workers regulated in Barbados?",
+  "notes": "Not among the paramedical professions found.",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:bb:cap-372c"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

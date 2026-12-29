@@ -1,0 +1,40 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:us-ca:access-to-doorways",
+  "kind": "clinic",
+  "name": "Access to Doorways",
+  "offers": [
+   "projecttype:world:clinical-practicum-site"
+  ],
+  "place": "place:us-ca",
+  "practicumFor": [
+   "undergraduate",
+   "counseling"
+  ],
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:mental-health-counselor",
+   "role:world:ketamine-assisted-clinician",
+   "role:world:clinical-social-worker"
+  ],
+  "role": "An Oakland nonprofit with a practicum for pre-graduate students and a supervised ketamine-assisted psychotherapy practicum for licensed clinicians and post-graduates.",
+  "sources": [
+   {
+    "source": "source:us-ca:access-to-doorways-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://access2doorways.com/practicum/"
+ },
+ {
+  "id": "source:us-ca:access-to-doorways-home",
+  "kind": "agency_page",
+  "name": "Access to Doorways: practicum",
+  "place": "place:us-ca",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://access2doorways.com/practicum/"
+ }
+]

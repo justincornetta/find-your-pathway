@@ -1,0 +1,170 @@
+[
+ {
+  "amount": 990,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "SEK",
+  "for": "credential:se:kurator",
+  "id": "fee:se:kurator-licence",
+  "name": "Licence application",
+  "per": "once",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:sos-kurator"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 990,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "SEK",
+  "for": "credential:se:physician",
+  "id": "fee:se:md-licence",
+  "name": "Physician licence application",
+  "notes": "Fee class 2 under the Patient Safety Ordinance; the same 990 kronor as the health care counsellor licence.",
+  "per": "once",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   },
+   {
+    "source": "source:se:sos-kurator"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 3300,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "SEK",
+  "for": "credential:se:physician",
+  "id": "fee:se:md-specialist",
+  "name": "Specialist competence certificate",
+  "notes": "Fee class 4.",
+  "per": "once",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   },
+   {
+    "source": "source:se:sos-psychotherapist"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 990,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "SEK",
+  "for": "credential:se:pharmacist",
+  "id": "fee:se:pharm-licence",
+  "name": "Licence application",
+  "notes": "Fee class 2 under the Patient Safety Ordinance; the same 990 kronor as the health care counsellor licence.",
+  "per": "once",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   },
+   {
+    "source": "source:se:sos-kurator"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 3300,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "SEK",
+  "for": "credential:se:psychologist",
+  "id": "fee:se:psy-licence",
+  "name": "Licence application",
+  "notes": "Fee class 4, the same as the psychotherapist licence.",
+  "per": "once",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   },
+   {
+    "source": "source:se:sos-psychotherapist"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 3300,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "SEK",
+  "for": "credential:se:psychotherapist",
+  "id": "fee:se:pt-licence",
+  "name": "Licence application",
+  "per": "once",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:sos-psychotherapist"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 990,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "SEK",
+  "for": "credential:se:specialist-nurse",
+  "id": "fee:se:rn-licence",
+  "name": "Nurse licence application",
+  "notes": "Fee class 2 under the Patient Safety Ordinance; the same 990 kronor as the health care counsellor licence.",
+  "per": "once",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   },
+   {
+    "source": "source:se:sos-kurator"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 990,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "SEK",
+  "for": "credential:se:specialist-nurse",
+  "id": "fee:se:sn-certificate",
+  "name": "Specialist nurse certificate",
+  "notes": "Fee class 2 under the Patient Safety Ordinance; the same 990 kronor as the health care counsellor licence.",
+  "per": "once",
+  "place": "place:se",
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   },
+   {
+    "source": "source:se:sos-kurator"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

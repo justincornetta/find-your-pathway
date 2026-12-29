@@ -1,0 +1,3369 @@
+[
+ {
+  "abbrev": "CCRA",
+  "checked": "2026-12-03",
+  "id": "credential:world:acrp-ccra",
+  "issuer": "organization:world:acrp",
+  "kind": "certification",
+  "name": "Certified Clinical Research Associate (CCRA)",
+  "place": "place:world",
+  "renewal": {
+   "periodMonths": 24
+  },
+  "scope": "For monitors who oversee trials for sponsors and contract research organizations.",
+  "sources": [
+   {
+    "source": "source:world:acrp-fees-2026"
+   },
+   {
+    "source": "source:world:acrp-handbook"
+   }
+  ],
+  "type": "credential",
+  "url": "https://acrpnet.org/certification"
+ },
+ {
+  "abbrev": "CCRC",
+  "checked": "2026-12-03",
+  "id": "credential:world:acrp-ccrc",
+  "issuer": "organization:world:acrp",
+  "kind": "certification",
+  "name": "Certified Clinical Research Coordinator (CCRC)",
+  "place": "place:world",
+  "renewal": {
+   "notes": "Renew every two years with continuing education points.",
+   "periodMonths": 24
+  },
+  "scope": "Shows a coordinator has the experience and knowledge to run a trial at a study site. Not legally required anywhere, but many employers list it.",
+  "sources": [
+   {
+    "source": "source:world:acrp-crc"
+   },
+   {
+    "source": "source:world:acrp-handbook"
+   }
+  ],
+  "type": "credential",
+  "url": "https://acrpnet.org/certification/crc-certification"
+ },
+ {
+  "abbrev": "ACRP-CP",
+  "checked": "2026-12-03",
+  "id": "credential:world:acrp-cp",
+  "issuer": "organization:world:acrp",
+  "kind": "certification",
+  "name": "ACRP Certified Professional (ACRP-CP)",
+  "place": "place:world",
+  "renewal": {
+   "periodMonths": 24
+  },
+  "scope": "ACRP's role-neutral certification for anyone working in clinical research.",
+  "sources": [
+   {
+    "source": "source:world:acrp-cp-2026"
+   },
+   {
+    "source": "source:world:acrp-cp"
+   }
+  ],
+  "type": "credential",
+  "url": "https://acrpnet.org/certification"
+ },
+ {
+  "abbrev": "CPI",
+  "checked": "2026-12-03",
+  "id": "credential:world:acrp-cpi",
+  "issuer": "organization:world:acrp",
+  "kind": "certification",
+  "name": "Certified Principal Investigator (CPI)",
+  "place": "place:world",
+  "renewal": {
+   "periodMonths": 24
+  },
+  "scope": "For investigators who lead trials at a site. ACRP can waive 1,500 of the experience hours for applicants with a doctorate.",
+  "sources": [
+   {
+    "source": "source:world:acrp-cpi"
+   },
+   {
+    "source": "source:world:acrp-fees-2026"
+   }
+  ],
+  "type": "credential",
+  "url": "https://acrpnet.org/certification/pi-certification"
+ },
+ {
+  "abbrev": "CIP",
+  "checked": "2026-12-03",
+  "id": "credential:world:primr-cip",
+  "issuer": "organization:world:primr",
+  "kind": "certification",
+  "name": "Certified IRB Professional (CIP)",
+  "place": "place:world",
+  "renewal": {
+   "periodMonths": 36
+  },
+  "scope": "For people who run or staff the review boards that approve and oversee research with human participants.",
+  "sources": [
+   {
+    "source": "source:world:primr-cip-eligibility"
+   },
+   {
+    "source": "source:world:primr-cip"
+   }
+  ],
+  "type": "credential",
+  "url": "https://primr.org/cip/cip-eligibility"
+ },
+ {
+  "abbrev": "RAC-Drugs",
+  "checked": "2026-12-03",
+  "id": "credential:world:raps-rac-drugs",
+  "issuer": "organization:world:raps",
+  "kind": "certification",
+  "name": "Regulatory Affairs Certification, Pharmaceuticals (RAC-Drugs)",
+  "place": "place:world",
+  "scope": "For people who manage how drugs move through regulators to approval, at companies, agencies and consultancies. A RAC-Devices version exists for medical devices.",
+  "sources": [
+   {
+    "source": "source:world:raps-eligibility"
+   },
+   {
+    "source": "source:world:raps-rac"
+   }
+  ],
+  "type": "credential",
+  "url": "https://www.raps.org/rac/rac-eligibility"
+ },
+ {
+  "abbrev": "CCDA",
+  "checked": "2026-12-03",
+  "id": "credential:world:scdm-ccda",
+  "issuer": "organization:world:scdm",
+  "kind": "certification",
+  "name": "Certified Clinical Data Associate (CCDA)",
+  "place": "place:world",
+  "scope": "SCDM's entry-level certification for people starting in clinical data management.",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccda"
+   }
+  ],
+  "type": "credential",
+  "url": "https://scdm.org/?p=2917"
+ },
+ {
+  "abbrev": "CCDM",
+  "checked": "2026-12-03",
+  "id": "credential:world:scdm-ccdm",
+  "issuer": "organization:world:scdm",
+  "kind": "certification",
+  "name": "Certified Clinical Data Manager (CCDM)",
+  "place": "place:world",
+  "renewal": {
+   "periodMonths": 36
+  },
+  "scope": "Shows experience and knowledge in managing clinical trial data.",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccdm-handbook"
+   },
+   {
+    "source": "source:world:scdm-ccdm-fees"
+   }
+  ],
+  "type": "credential",
+  "url": "https://scdm.org/wp-content/uploads/2026/07/SCDM-CCDM-certification-handbook-26.pdf"
+ },
+ {
+  "abbrev": "CCRP",
+  "checked": "2026-12-03",
+  "id": "credential:world:socra-ccrp",
+  "issuer": "organization:world:socra",
+  "kind": "certification",
+  "name": "Certified Clinical Research Professional (CCRP)",
+  "place": "place:world",
+  "renewal": {
+   "notes": "Three-year certification period, renewed with continuing education.",
+   "periodMonths": 36
+  },
+  "scope": "A generalist certification for anyone working in clinical research: coordinators, monitors, nurses, investigators.",
+  "sources": [
+   {
+    "source": "source:world:socra-eligibility"
+   },
+   {
+    "source": "source:world:socra-quick-facts"
+   }
+  ],
+  "type": "credential",
+  "url": "https://socra.org/certification/ccrp-certification-exam/candidate-eligibility/"
+ },
+ {
+  "amount": 460,
+  "audience": "member",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:acrp-ccrc",
+  "id": "fee:world:acrp-exam-member",
+  "name": "ACRP certification exam, member",
+  "notes": "Regular registration. Early-bird: $435. Same table for CCRC, CCRA, CPI and ACRP-CP; includes the non-refundable application fee.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:acrp-fees-2026"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 600,
+  "audience": "nonmember",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:acrp-ccrc",
+  "id": "fee:world:acrp-exam-nonmember",
+  "name": "ACRP certification exam, nonmember",
+  "notes": "Regular registration. Early-bird: $485. ACRP membership is not required to certify.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:acrp-fees-2026"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 425,
+  "audience": "everyone",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:primr-cip",
+  "id": "fee:world:primr-cip",
+  "name": "PRIM&R CIP exam",
+  "notes": "One price for members and nonmembers since January 2025; paid when scheduling the exam.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:primr-faq"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 620,
+  "audience": "member",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:raps-rac-drugs",
+  "id": "fee:world:raps-rac-member",
+  "name": "RAPS RAC exam, member",
+  "notes": "2027 pricing ($605 in 2026). Same fee for RAC-Devices. Member rate needs membership confirmed before applying.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "locator": "Exam Fees",
+    "source": "source:world:raps-rac"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 780,
+  "audience": "nonmember",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:raps-rac-drugs",
+  "id": "fee:world:raps-rac-nonmember",
+  "name": "RAPS RAC exam, nonmember",
+  "notes": "2027 pricing ($760 in 2026).",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "locator": "Exam Fees",
+    "source": "source:world:raps-rac"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "member",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:scdm-ccda",
+  "id": "fee:world:scdm-ccda-member",
+  "name": "SCDM CCDA exam, member",
+  "notes": "High-income countries. Upper-middle income: $100; low and lower-middle income: $60.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccda"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "nonmember",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:scdm-ccda",
+  "id": "fee:world:scdm-ccda-nonmember",
+  "name": "SCDM CCDA exam, nonmember",
+  "notes": "High-income countries. Upper-middle income: $125; low and lower-middle income: $100.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccda"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "member",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:scdm-ccdm",
+  "id": "fee:world:scdm-ccdm-member",
+  "name": "SCDM CCDM exam, member",
+  "notes": "High-income countries. Upper-middle income: $200; low and lower-middle income: $125.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccdm-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "nonmember",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:scdm-ccdm",
+  "id": "fee:world:scdm-ccdm-nonmember",
+  "name": "SCDM CCDM exam, nonmember",
+  "notes": "High-income countries. Upper-middle income: $250; low and lower-middle income: $200.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccdm-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 510,
+  "audience": "member",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:socra-ccrp",
+  "id": "fee:world:socra-exam-member",
+  "name": "SOCRA CCRP exam, member",
+  "notes": "$395 exam plus the $115 computer-based testing fee in the US, Canada and Mexico ($175 elsewhere). Includes three years of SOCRA membership after passing. A three-year installment plan is available.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "locator": "Application Fee",
+    "source": "source:world:socra-handbook-dec-2026"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 565,
+  "audience": "nonmember",
+  "checked": "2026-12-03",
+  "currency": "USD",
+  "for": "credential:world:socra-ccrp",
+  "id": "fee:world:socra-exam-nonmember",
+  "name": "SOCRA CCRP exam, nonmember",
+  "notes": "$450 exam plus the $115 computer-based testing fee in the US, Canada and Mexico ($175 elsewhere). Retest: $275 plus testing fee.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "locator": "Application Fee",
+    "source": "source:world:socra-handbook-dec-2026"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "organization:world:acrp",
+  "kind": "certifying_body",
+  "name": "Association of Clinical Research Professionals (ACRP)",
+  "place": "place:world",
+  "role": "Certifies clinical research coordinators, associates and investigators; offers training and a professional network.",
+  "sources": [
+   {
+    "source": "source:world:acrp-crc"
+   }
+  ],
+  "type": "organization",
+  "url": "https://acrpnet.org"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "organization:world:primr",
+  "kind": "certifying_body",
+  "name": "PRIM&R (Public Responsibility in Medicine and Research)",
+  "place": "place:world",
+  "role": "Certifies IRB and human research protection professionals and runs research ethics education.",
+  "sources": [
+   {
+    "source": "source:world:primr-cip"
+   }
+  ],
+  "type": "organization",
+  "url": "https://primr.org"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "organization:world:raps",
+  "kind": "certifying_body",
+  "name": "Regulatory Affairs Professionals Society (RAPS)",
+  "place": "place:world",
+  "role": "Runs the Regulatory Affairs Certification and training for people who get drugs and devices approved.",
+  "sources": [
+   {
+    "source": "source:world:raps-rac"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.raps.org"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "organization:world:scdm",
+  "kind": "certifying_body",
+  "name": "Society for Clinical Data Management (SCDM)",
+  "place": "place:world",
+  "role": "Certifies clinical data managers and publishes the Good Clinical Data Management Practices.",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccdm-handbook"
+   }
+  ],
+  "type": "organization",
+  "url": "https://scdm.org"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "organization:world:socra",
+  "kind": "certifying_body",
+  "name": "Society of Clinical Research Associates (SOCRA)",
+  "place": "place:world",
+  "role": "Certifies clinical research professionals (CCRP) and runs education and a career center.",
+  "sources": [
+   {
+    "source": "source:world:socra-eligibility"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.socra.org"
+ },
+ {
+  "checked": "2026-12-03",
+  "conditions": "ACRP can grant one waiver of 1,500 hours, for example to applicants who hold an active ACRP certification; the CPI waiver also covers a doctorate. Internships and experience older than ten years don't count.",
+  "id": "requirement:world:acrp-experience",
+  "kind": "experience_hours",
+  "name": "3,000 hours of paid clinical research work (ACRP)",
+  "place": "place:world",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:world:acrp-crc"
+   },
+   {
+    "source": "source:world:acrp-cp"
+   }
+  ],
+  "summary": "ACRP's CCRC, CCRA, CPI and ACRP-CP all need 3,000 hours of verifiable, paid work in human-subject research.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:biostat-graduate",
+  "kind": "degree",
+  "name": "Master's or PhD in biostatistics or statistics",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-statisticians"
+   }
+  ],
+  "summary": "Statisticians typically need a master's degree; leading trial design and analysis usually takes a PhD.",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "quote": "second cycle (typically 90- 120 ECTS credits, with a minimum of 60 credits",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:cdm-experience",
+  "kind": "experience_hours",
+  "name": "Clinical data management experience (SCDM)",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccdm-handbook"
+   }
+  ],
+  "summary": "For the CCDM: a bachelor's or higher plus two years full-time clinical data management work, an associate's degree plus three years, or four years with no degree. Part-time work counts at its full-time equivalent. The entry-level CCDA has no such experience bar.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 4,
+    "low": 2,
+    "note": "Two years with a bachelor's, three with an associate's, four with no degree.",
+    "sources": [
+     {
+      "source": "source:world:scdm-ccdm-handbook"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:cert-exam-other",
+  "kind": "exam",
+  "name": "Pass the certification exam",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:raps-rac"
+   },
+   {
+    "source": "source:world:primr-faq"
+   },
+   {
+    "source": "source:world:scdm-ccdm-handbook"
+   }
+  ],
+  "summary": "Each certifying body runs its own exam, at a test center or remotely proctored.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:cra-path",
+  "kind": "position",
+  "name": "Move into monitoring",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:acrp-fees-2026"
+   }
+  ],
+  "summary": "Monitors usually start as coordinators or research nurses at a site, then join a sponsor or contract research organization as a clinical research associate.",
+  "supports": [
+   {
+    "label": "ACRP certifications",
+    "url": "https://acrpnet.org/certification/crc-certification",
+    "why": "The CCRA is the monitor certification"
+   }
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 1.5,
+    "low": 1.5,
+    "note": "About 3,000 hours of monitoring work, around a year and a half full-time.",
+    "sources": [
+     {
+      "source": "source:us:acrp-ccra"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:crc-exam",
+  "kind": "exam",
+  "name": "Pass a coordinator certification exam",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:acrp-handbook"
+   },
+   {
+    "source": "source:world:socra-handbook-2026"
+   }
+  ],
+  "summary": "ACRP and SOCRA each run their own exam, taken at a test center or proctored at home.",
+  "supports": [
+   {
+    "label": "ACRP CCRC",
+    "url": "https://acrpnet.org/certification/crc-certification"
+   },
+   {
+    "label": "SOCRA CCRP",
+    "url": "https://www.socra.org/certification/ccrp-certification/"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "conditions": "ACRP can waive up to 1,500 hours for some applicants; unpaid internships and degree coursework don't count toward ACRP hours.",
+  "id": "requirement:world:crc-experience",
+  "kind": "experience_hours",
+  "name": "Paid clinical research experience for certification",
+  "place": "place:world",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:world:acrp-crc"
+   },
+   {
+    "source": "source:world:socra-eligibility"
+   }
+  ],
+  "summary": "ACRP's CCRC needs 3,000 hours of verifiable work experience. SOCRA's CCRP needs two years full time (or 3,500 hours part time) in the last five years, or one year with a qualifying degree or certificate.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "conditions": "Which courses count, and how often to refresh, is set by funders and countries; in the US, NIH requires it every three years for NIH-funded trials.",
+  "id": "requirement:world:gcp-training",
+  "kind": "training_program",
+  "name": "Good Clinical Practice and human-subjects training",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:ich-e6"
+   }
+  ],
+  "summary": "Training in Good Clinical Practice, the international standard for running trials with people (ICH E6), and in protecting research participants. Nearly every research site requires it before you can work on a study, and it is usually refreshed every few years.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 1,
+    "low": 0,
+    "note": "An online course of about 4 to 6 hours.",
+    "sources": [
+     {
+      "quote": "free, 4-6 hour course",
+      "source": "source:us:uw-gcp-training"
+     }
+    ],
+    "unit": "months"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-03",
+  "conditions": "Medical scientists typically need a doctoral or professional degree. Training, funding, licensing and degree structures differ by country; the place layer for where you study or work adds the specifics.",
+  "id": "requirement:world:graduate-research-degree",
+  "kind": "degree",
+  "name": "Graduate research degree",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "summary": "Leading research usually takes a PhD (neuroscience, pharmacology, psychology, or a related science) or an MD, sometimes both. A master's can lead to research staff roles and is a common step toward a PhD.",
+  "supports": [
+   {
+    "library": "exeter",
+    "why": "Graduate programs with a psychedelic focus"
+   },
+   {
+    "library": "uottawa-ma",
+    "why": "Graduate programs with a psychedelic focus"
+   },
+   {
+    "library": "uottawa-micro",
+    "why": "Graduate programs with a psychedelic focus"
+   },
+   {
+    "library": "usp",
+    "why": "Graduate programs with a psychedelic focus"
+   },
+   {
+    "library": "alef-msc",
+    "why": "Graduate programs with a psychedelic focus"
+   },
+   {
+    "library": "uwm",
+    "why": "Graduate training in psychoactive drug investigation"
+   },
+   {
+    "library": "uwm-capstone",
+    "why": "Graduate training in psychoactive drug investigation"
+   },
+   {
+    "library": "cihs-ma",
+    "why": "Psychedelics-focused MA; check its licensure note before choosing it for a clinical path"
+   },
+   {
+    "library": "lisbon-fmul",
+    "why": "Postgraduate certificates in psychedelic research and clinic"
+   },
+   {
+    "library": "usach",
+    "why": "Postgraduate certificates in psychedelic research and clinic"
+   }
+  ],
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 5,
+    "note": "Median of 5.6 years from starting a doctoral program (2023).",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "locator": "All fields, since starting doctoral program",
+      "quote": "5.6",
+      "source": "source:us:ncses-sed-2023-time-to-degree"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:glasgow-scqf-levels"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 3,
+    "note": "Three to four years in the UK and Australia; longer in the US.",
+    "sources": [
+     {
+      "source": "source:us:ncses-sed-2023-time-to-degree"
+     },
+     {
+      "source": "source:gb:glasgow-scqf-levels"
+     },
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-03",
+  "conditions": "The CIP tests US regulations; other countries' research ethics systems come in with their place layers.",
+  "id": "requirement:world:irb-experience",
+  "kind": "experience_hours",
+  "name": "Two years of IRB or research protection work (PRIM&R)",
+  "place": "place:world",
+  "quantity": {
+   "unit": "months",
+   "value": 24
+  },
+  "sources": [
+   {
+    "source": "source:world:primr-cip-eligibility"
+   }
+  ],
+  "summary": "At least 24 months of full-time work running or staffing an IRB or human research protection program within the past seven years. Part-time work counts by percentage of effort; serving as an IRB member or as study staff dealing with an IRB does not count.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:lab-degree",
+  "kind": "degree",
+  "name": "Associate's or bachelor's in a lab science",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-biotech"
+   }
+  ],
+  "summary": "Biological technicians typically need a bachelor's in biology or a related field, with hands-on lab coursework.",
+  "tuitionLevel": [
+   "associate",
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 2,
+    "note": "The usual length for this level of degree here, full-time.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-03",
+  "conditions": "Training, funding, licensing and degree structures differ by country; the place layer for where you study or work adds the specifics.",
+  "id": "requirement:world:neuroscience-phd",
+  "kind": "degree",
+  "name": "PhD in neuroscience or a related field",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "summary": "Most psychedelic neuroscience is done by people with a PhD in neuroscience, pharmacology or psychology, often after lab experience as an undergraduate.",
+  "supports": [
+   {
+    "library": "imperial",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "ucsf",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "ucsd",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "mgh",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "nru",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "auckland",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "uba",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "tau",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "hadassah",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "ucdavis",
+    "why": "Labs doing psychedelic neuroscience, where PhD students and postdocs train"
+   },
+   {
+    "library": "ecnp",
+    "why": "Research networks for early-career scientists"
+   },
+   {
+    "library": "stanford",
+    "why": "Research networks for early-career scientists"
+   }
+  ],
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 5,
+    "note": "Median of 5.6 years from starting a doctoral program (2023).",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "locator": "All fields, since starting doctoral program",
+      "quote": "5.6",
+      "source": "source:us:ncses-sed-2023-time-to-degree"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:glasgow-scqf-levels"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 3,
+    "note": "Three to four years in the UK and Australia; longer in the US.",
+    "sources": [
+     {
+      "source": "source:us:ncses-sed-2023-time-to-degree"
+     },
+     {
+      "source": "source:gb:glasgow-scqf-levels"
+     },
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:nursing-degree",
+  "kind": "degree",
+  "name": "Nursing degree and registered nurse license",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-rn"
+   }
+  ],
+  "summary": "A nursing degree and a registered nurse license where you work. The license steps come from each place's nursing board as places are built.",
+  "supports": [
+   {
+    "library": "upep",
+    "why": "Psychedelic education program for nurses"
+   },
+   {
+    "library": "ciis",
+    "why": "Psychedelic therapy trainings open to nurses"
+   },
+   {
+    "library": "mma",
+    "why": "Psychedelic therapy trainings open to nurses"
+   },
+   {
+    "library": "mind",
+    "why": "Psychedelic therapy trainings open to nurses"
+   }
+  ],
+  "tuitionLevel": [
+   "associate",
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "note": "A four-year nursing bachelor's; a two-year associate degree is a shorter route to the registered nurse license.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:fmarion-bsn"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "places": [
+     "place:ca"
+    ],
+    "sources": [
+     {
+      "source": "source:ca:casn-baccalaureate"
+     },
+     {
+      "source": "source:ca:usask-bsn"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:sheffield-health-programmes"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "sources": [
+     {
+      "source": "source:us:fmarion-bsn"
+     },
+     {
+      "source": "source:ca:usask-bsn"
+     },
+     {
+      "source": "source:gb:sheffield-health-programmes"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-03",
+  "conditions": "Training, funding, licensing and degree structures differ by country; the place layer for where you study or work adds the specifics.",
+  "id": "requirement:world:public-health-graduate",
+  "kind": "degree",
+  "name": "Master's or PhD in public health or epidemiology",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-epidemiologists"
+   }
+  ],
+  "summary": "Epidemiologists typically need at least a master's, usually an MPH; leading studies usually takes a PhD.",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "quote": "second cycle (typically 90- 120 ECTS credits, with a minimum of 60 credits",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:regulatory-experience",
+  "kind": "experience_hours",
+  "name": "Regulatory affairs experience (RAPS)",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:raps-eligibility"
+   }
+  ],
+  "summary": "A bachelor's degree plus three years of regulatory or regulatory-related work, a master's plus two, a doctorate plus one, or ten years without a degree. Quality assurance, quality control, approval-related clinical research and product project management count.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 10,
+    "low": 2,
+    "note": "Two years with a master's, three with a bachelor's, ten without a degree.",
+    "sources": [
+     {
+      "source": "source:world:raps-eligibility"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:research-assistant-position",
+  "kind": "position",
+  "name": "Research assistant or lab position",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:onet-crc"
+   }
+  ],
+  "summary": "Paid or student work in a lab or clinical research team. It is how most people get the experience every later step asks for, and it is where hours toward coordinator certification start.",
+  "supports": [
+   {
+    "library": "nudz-intern",
+    "why": "Programs set up for students to join psychedelic research teams"
+   },
+   {
+    "library": "prisma",
+    "why": "Programs set up for students to join psychedelic research teams"
+   },
+   {
+    "library": "hopkins",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "nyu",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "ucsf",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "ucsd",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "ucdavis",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "mpsyc",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "upsi",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "wisc-cpre",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "dell",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "yale",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "sinai",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "ucla",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "uw-ntap",
+    "why": "US psychedelic research centers; check their jobs and volunteer pages"
+   },
+   {
+    "library": "imperial",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "kcl",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "uzh",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "basel-liechti",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "nudz",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "cimh-mannheim",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "monash-lab",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "hadassah",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "tau",
+    "why": "Research centers outside the US"
+   },
+   {
+    "library": "champalimaud",
+    "why": "Research centers outside the US"
+   }
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "note": "One to two years is the usual length of a research job between college and graduate school.",
+    "sources": [
+     {
+      "quote": "spend one or two years performing full-time research",
+      "source": "source:us:nih-postbac-irta"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-03",
+  "conditions": "Fellowship funders differ by country (in the US, NIH's F31 and F32); the place layer lists them.",
+  "id": "requirement:world:research-fellowship",
+  "kind": "fellowship",
+  "name": "Postdoctoral or research training fellowship",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "summary": "A funded period of mentored research after the PhD or MD, where most investigators build their own line of work and publications.",
+  "supports": [
+   {
+    "library": "hopkins-bpru-postdoc",
+    "why": "Psychedelic research training programs"
+   },
+   {
+    "library": "nyu-train",
+    "why": "Psychedelic research training programs"
+   }
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 2,
+    "note": "US federal fellowships fund up to three years.",
+    "sources": [
+     {
+      "source": "source:us:nih-gps-nrsa-period"
+     },
+     {
+      "source": "source:us:hrsa-nrsa-faq"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:research-leadership",
+  "kind": "position",
+  "name": "Several years of research work, then leading teams",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:onet-nsm"
+   }
+  ],
+  "summary": "Program managers and center directors usually come up through research or coordinating roles and take on budgets, staff and operations.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 10,
+    "low": 5,
+    "note": "Usually more than five years of experience.",
+    "sources": [
+     {
+      "source": "source:us:onet-nsm-job-zone"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-03",
+  "conditions": "Each country has its own licence for controlled-substance research (in the US, the DEA Schedule I researcher registration); the place layer adds it.",
+  "id": "requirement:world:schedule-i-authority",
+  "kind": "holds_credential",
+  "name": "Authority to handle the substance you study",
+  "place": "place:world",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "summary": "Running a study with a controlled psychedelic needs government permission where the work happens, usually tied to an approved research protocol.",
+  "timing": "alongside",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "conditions": "Training, funding, licensing and degree structures differ by country; the place layer for where you study or work adds the specifics.",
+  "id": "requirement:world:science-bachelors",
+  "kind": "degree",
+  "name": "Bachelor's degree in a related science",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:onet-crc"
+   },
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "summary": "A bachelor's in psychology, neuroscience, biology, chemistry, public health, anthropology or a related field. It is the usual starting point for every research role and enough on its own for coordinator jobs.",
+  "supports": [
+   {
+    "library": "ciis-bs",
+    "why": "An online degree-completion BS in psychedelic studies"
+   },
+   {
+    "library": "hopkins-course",
+    "why": "Short courses that build a psychedelic science foundation alongside a degree"
+   },
+   {
+    "library": "monash-course",
+    "why": "Short courses that build a psychedelic science foundation alongside a degree"
+   },
+   {
+    "library": "groningen-summer",
+    "why": "Summer schools that add research exposure"
+   },
+   {
+    "library": "uva-psy-universe",
+    "why": "Summer schools that add research exposure"
+   }
+  ],
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:ku-bachelors-length"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Three years in England, Wales and Northern Ireland; four in Scotland.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "locator": "Annex D",
+      "quote": "full-time honours degrees usually take place over three years; in Scotland, they take place over four years",
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:qld-qualifications"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Bachelor's degrees in Europe are typically three or four years of full-time study.",
+    "sources": [
+     {
+      "quote": "first cycle (typically 180-240 ECTS credits)",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "quote": "60 ECTS credits are the equivalent of a full year of study",
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-03",
+  "conditions": "Training, funding, licensing and degree structures differ by country; the place layer for where you study or work adds the specifics.",
+  "id": "requirement:world:social-science-degree",
+  "kind": "degree",
+  "name": "Degree in a social science or humanities field",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "summary": "Anthropology, religious studies, philosophy, sociology, history or public health, through to a master's or PhD for research careers. These fields study psychedelics' cultural, ethical and social sides.",
+  "supports": [
+   {
+    "library": "alef-msc",
+    "why": "Programs covering psychedelics in culture and consciousness"
+   },
+   {
+    "library": "exeter",
+    "why": "Programs covering psychedelics in culture and consciousness"
+   },
+   {
+    "library": "uottawa-ma",
+    "why": "Programs covering psychedelics in culture and consciousness"
+   },
+   {
+    "library": "uva-psy-universe",
+    "why": "Programs covering psychedelics in culture and consciousness"
+   },
+   {
+    "library": "ciis-bs",
+    "why": "Programs covering psychedelics in culture and consciousness"
+   },
+   {
+    "library": "harvard-psc",
+    "why": "Centers and certificates in the social and spiritual study of psychedelics"
+   },
+   {
+    "library": "emory",
+    "why": "Centers and certificates in the social and spiritual study of psychedelics"
+   },
+   {
+    "library": "osu",
+    "why": "Centers and certificates in the social and spiritual study of psychedelics"
+   },
+   {
+    "library": "takiwasi",
+    "why": "Field research settings"
+   },
+   {
+    "library": "brazil",
+    "why": "Field research settings"
+   }
+  ],
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "The usual length of a bachelor's degree in England, Wales and Northern Ireland, full-time.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:socra-experience",
+  "kind": "experience_hours",
+  "name": "Clinical research experience (SOCRA)",
+  "place": "place:world",
+  "quantity": {
+   "unit": "hours",
+   "value": 3500
+  },
+  "sources": [
+   {
+    "source": "source:world:socra-eligibility"
+   },
+   {
+    "source": "source:world:socra-handbook-dec-2026"
+   }
+  ],
+  "summary": "Two years full time (or 3,500 hours part time) as a clinical research professional within the last five years, or one year full time (1,750 hours) in the last two years with a qualifying clinical research degree or certificate.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:world:stats-degree",
+  "kind": "degree",
+  "name": "Bachelor's in statistics, mathematics or a quantitative field",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-statisticians"
+   }
+  ],
+  "summary": "Statistics, mathematics, computer science or another quantitative degree, ideally with biology or health coursework.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:ku-bachelors-length"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Three years in England, Wales and Northern Ireland; four in Scotland.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "locator": "Annex D",
+      "quote": "full-time honours degrees usually take place over three years; in Scotland, they take place over four years",
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:qld-qualifications"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Bachelor's degrees in Europe are typically three or four years of full-time study.",
+    "sources": [
+     {
+      "quote": "first cycle (typically 180-240 ECTS credits)",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "quote": "60 ECTS credits are the equivalent of a full year of study",
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "alsoIn": [
+   "pharmacology",
+   "industry"
+  ],
+  "checked": "2026-12-03",
+  "field": "research",
+  "id": "role:world:biostatistician",
+  "interests": [
+   "science-and-data",
+   "technology"
+  ],
+  "libraryOutcome": "researcher",
+  "name": "Biostatistician",
+  "outlook": {
+   "growth": {
+    "code": "15-2041",
+    "percent": 11.0,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Statisticians",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:clinical-data-manager",
+   "role:world:psychedelic-researcher"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-statisticians"
+   }
+  ],
+  "summary": "Designs how trials are measured and analyzes the results: sample sizes, randomization, statistical plans, and what the data can and can't show.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry"
+  ],
+  "checked": "2026-12-03",
+  "credentials": [
+   "credential:world:scdm-ccda",
+   "credential:world:scdm-ccdm"
+  ],
+  "field": "research",
+  "id": "role:world:clinical-data-manager",
+  "interests": [
+   "science-and-data",
+   "technology"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Clinical data manager",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:biostatistician"
+  ],
+  "sources": [
+   {
+    "source": "source:world:scdm-ccdm-handbook"
+   }
+  ],
+  "summary": "Builds and runs the systems that capture trial data, cleans and checks it, and gets it ready for analysis and regulators.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry",
+   "pharmacology"
+  ],
+  "checked": "2026-12-03",
+  "credentials": [
+   "credential:world:acrp-ccra",
+   "credential:world:socra-ccrp"
+  ],
+  "distinctions": [
+   {
+    "difference": "Coordinators run the study day to day at a site; associates usually work for the sponsor or a CRO and monitor sites.",
+    "role": "role:world:clinical-research-coordinator"
+   }
+  ],
+  "field": "research",
+  "id": "role:world:clinical-research-associate",
+  "interests": [
+   "science-and-data"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Clinical research associate (monitor)",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:clinical-research-coordinator"
+  ],
+  "sources": [
+   {
+    "source": "source:world:acrp-fees-2026"
+   }
+  ],
+  "summary": "Travels to or remotely checks trial sites for a sponsor or contract research organization, making sure data and procedures meet the protocol and regulations.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical"
+  ],
+  "checked": "2026-12-03",
+  "codes": {
+   "onet": "11-9121.01"
+  },
+  "credentials": [
+   "credential:world:acrp-ccrc",
+   "credential:world:socra-ccrp",
+   "credential:world:acrp-cp"
+  ],
+  "distinctions": [
+   {
+    "difference": "Coordinators run the study day to day at a site; associates usually work for the sponsor or a CRO and monitor sites.",
+    "role": "role:world:clinical-research-associate"
+   }
+  ],
+  "field": "research",
+  "id": "role:world:clinical-research-coordinator",
+  "interests": [
+   "science-and-data"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Clinical research coordinator",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-associate",
+   "role:world:clinical-data-manager",
+   "role:world:clinical-research-nurse",
+   "role:world:irb-professional"
+  ],
+  "sources": [
+   {
+    "source": "source:world:onet-crc"
+   }
+  ],
+  "summary": "Runs the day-to-day of a study at a site: screening and scheduling participants, keeping records, and making sure the protocol and regulations are followed. One of the most common ways into psychedelic research with a bachelor's degree.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical"
+  ],
+  "checked": "2026-12-03",
+  "credentials": [
+   "credential:world:socra-ccrp",
+   "credential:world:acrp-ccrc"
+  ],
+  "field": "research",
+  "id": "role:world:clinical-research-nurse",
+  "interests": [
+   "science-and-data",
+   "one-on-one-care"
+  ],
+  "libraryOutcome": "nurse",
+  "licensed": true,
+  "name": "Clinical research nurse",
+  "outlook": {
+   "growth": {
+    "code": "29-1141",
+    "percent": 5.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Registered nurses",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:clinical-research-coordinator"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-rn"
+   }
+  ],
+  "summary": "A registered nurse on a study team: screening and caring for participants, giving study drugs, monitoring safety. In psychedelic trials, nurses often sit with participants during dosing sessions.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "law-policy"
+  ],
+  "checked": "2026-12-03",
+  "credentials": [
+   "credential:world:primr-cip"
+  ],
+  "field": "research",
+  "id": "role:world:irb-professional",
+  "interests": [
+   "science-and-data",
+   "law-and-policy"
+  ],
+  "libraryOutcome": "researcher",
+  "name": "Research ethics and IRB professional",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:clinical-research-coordinator"
+  ],
+  "sources": [
+   {
+    "source": "source:world:primr-cip-eligibility"
+   }
+  ],
+  "summary": "Runs or staffs the boards that review and oversee research with people, checking consent, risk and participant protections. Psychedelic studies bring particular questions on consent, vulnerability and session conduct.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "pharmacology"
+  ],
+  "checked": "2026-12-03",
+  "codes": {
+   "soc": "19-1042"
+  },
+  "field": "research",
+  "id": "role:world:psychedelic-neuroscientist",
+  "interests": [
+   "science-and-data"
+  ],
+  "libraryOutcome": "neuro",
+  "name": "Psychedelic neuroscientist",
+  "outlook": {
+   "growth": {
+    "code": "19-1042",
+    "percent": 12.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Medical scientists, except epidemiologists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:psychedelic-researcher"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "dmt",
+   "5-meo-dmt",
+   "mdma",
+   "ketamine"
+  ],
+  "summary": "Studies how psychedelics act on the brain, through imaging, animal and cellular work, or pharmacology, usually in a university or research institute lab.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical",
+   "pharmacology"
+  ],
+  "checked": "2026-12-03",
+  "codes": {
+   "soc": "19-1042"
+  },
+  "credentials": [
+   "credential:us:dea-schedule-i-researcher",
+   "credential:world:acrp-cpi"
+  ],
+  "field": "research",
+  "id": "role:world:psychedelic-researcher",
+  "interests": [
+   "science-and-data"
+  ],
+  "libraryOutcome": "researcher",
+  "name": "Psychedelic clinical researcher",
+  "outlook": {
+   "growth": {
+    "code": "19-1042",
+    "percent": 12.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Medical scientists, except epidemiologists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:clinical-research-coordinator",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:psychedelic-social-scientist",
+   "role:world:clinical-research-associate",
+   "role:world:research-program-manager",
+   "role:world:regulatory-affairs-specialist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd",
+   "dmt",
+   "5-meo-dmt",
+   "ibogaine",
+   "ketamine"
+  ],
+  "summary": "Designs and leads studies of psychedelic treatments, usually as a principal investigator at a university or medical center: writing protocols, getting approvals and funding, running trials and publishing results.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "law-policy",
+   "education"
+  ],
+  "checked": "2026-12-03",
+  "field": "research",
+  "id": "role:world:psychedelic-social-scientist",
+  "interests": [
+   "science-and-data",
+   "writing-and-media"
+  ],
+  "libraryOutcome": "anthro",
+  "name": "Social science and humanities researcher",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-researcher"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "summary": "Studies psychedelics' history, culture, ethics, religious and Indigenous use, and social impact, through fieldwork, interviews, texts and policy analysis.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "harm-reduction",
+   "law-policy"
+  ],
+  "checked": "2026-12-03",
+  "codes": {
+   "soc": "19-1041"
+  },
+  "field": "research",
+  "id": "role:world:public-health-researcher",
+  "interests": [
+   "science-and-data",
+   "safety-and-public-health"
+  ],
+  "libraryOutcome": "harm",
+  "name": "Public health and epidemiology researcher",
+  "outlook": {
+   "growth": {
+    "code": "19-1041",
+    "percent": 18.7,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Epidemiologists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-social-scientist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-epidemiologists"
+   }
+  ],
+  "summary": "Studies psychedelic use across populations: who uses what, harms and benefits, and the effects of laws such as Oregon's and Colorado's programs.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "pharmacology",
+   "law-policy",
+   "industry"
+  ],
+  "checked": "2026-12-03",
+  "credentials": [
+   "credential:world:raps-rac-drugs"
+  ],
+  "field": "research",
+  "id": "role:world:regulatory-affairs-specialist",
+  "interests": [
+   "science-and-data",
+   "law-and-policy"
+  ],
+  "libraryOutcome": "drugdev",
+  "name": "Regulatory affairs specialist",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-researcher"
+  ],
+  "sources": [
+   {
+    "source": "source:world:raps-eligibility"
+   }
+  ],
+  "summary": "Guides a drug through regulators: planning submissions, writing applications, and keeping studies and products compliant. Central to getting any psychedelic medicine approved.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry"
+  ],
+  "checked": "2026-12-03",
+  "codes": {
+   "onet": "11-9121.00"
+  },
+  "field": "research",
+  "id": "role:world:research-program-manager",
+  "interests": [
+   "science-and-data"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Research program manager or center director",
+  "outlook": {
+   "growth": {
+    "code": "11-9121",
+    "percent": 8.2,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Natural sciences managers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-coordinator"
+  ],
+  "sources": [
+   {
+    "source": "source:world:onet-nsm"
+   }
+  ],
+  "summary": "Runs the operations of a research center or program: staff, budgets, studies, partnerships and compliance.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "pharmacology"
+  ],
+  "checked": "2026-12-03",
+  "field": "research",
+  "id": "role:world:research-technician",
+  "interests": [
+   "science-and-data"
+  ],
+  "libraryOutcome": "neuro",
+  "name": "Research technician",
+  "outlook": {
+   "growth": {
+    "code": "19-4021",
+    "percent": 7.4,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Biological technicians",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-neuroscientist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-biotech"
+   }
+  ],
+  "summary": "Runs experiments and keeps a lab going: preparing samples, running assays and imaging, recording data. A common first job in psychedelic neuroscience and pharmacology labs.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:world:acrp-ccra",
+  "fees": [
+   "fee:world:acrp-exam-member",
+   "fee:world:acrp-exam-nonmember"
+  ],
+  "id": "route:world:acrp-ccra",
+  "kind": "original",
+  "name": "ACRP CCRA certification",
+  "place": "place:world",
+  "role": "role:world:clinical-research-associate",
+  "sources": [
+   {
+    "source": "source:world:acrp-fees-2026"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:acrp-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:world:acrp-ccrc",
+  "fees": [
+   "fee:world:acrp-exam-member",
+   "fee:world:acrp-exam-nonmember"
+  ],
+  "id": "route:world:acrp-ccrc",
+  "kind": "original",
+  "name": "ACRP CCRC certification",
+  "place": "place:world",
+  "role": "role:world:clinical-research-coordinator",
+  "sources": [
+   {
+    "source": "source:world:acrp-crc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:acrp-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:world:acrp-cp",
+  "fees": [
+   "fee:world:acrp-exam-member",
+   "fee:world:acrp-exam-nonmember"
+  ],
+  "id": "route:world:acrp-cp",
+  "kind": "original",
+  "name": "ACRP-CP certification",
+  "place": "place:world",
+  "role": "role:world:clinical-research-coordinator",
+  "sources": [
+   {
+    "source": "source:world:acrp-cp-2026"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:acrp-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:world:acrp-cpi",
+  "fees": [
+   "fee:world:acrp-exam-member",
+   "fee:world:acrp-exam-nonmember"
+  ],
+  "id": "route:world:acrp-cpi",
+  "kind": "original",
+  "name": "ACRP CPI certification",
+  "place": "place:world",
+  "role": "role:world:psychedelic-researcher",
+  "sources": [
+   {
+    "source": "source:world:acrp-cpi"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:acrp-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:biostatistician-typical",
+  "kind": "typical",
+  "name": "Typical road to biostatistics",
+  "place": "place:world",
+  "role": "role:world:biostatistician",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-statisticians"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:stats-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:biostat-graduate"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:gcp-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:coordinator-typical",
+  "kind": "typical",
+  "name": "Typical road to clinical research coordinator",
+  "place": "place:world",
+  "role": "role:world:clinical-research-coordinator",
+  "sources": [
+   {
+    "source": "source:world:onet-crc"
+   },
+   {
+    "source": "source:world:acrp-crc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:gcp-training"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:crc-experience"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:cra-typical",
+  "kind": "typical",
+  "name": "Typical road to monitoring",
+  "place": "place:world",
+  "role": "role:world:clinical-research-associate",
+  "sources": [
+   {
+    "source": "source:world:acrp-fees-2026"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:gcp-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:cra-path"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:acrp-experience"
+   },
+   {
+    "optional": true,
+    "order": 5,
+    "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:data-manager-typical",
+  "kind": "typical",
+  "name": "Typical road to clinical data management",
+  "place": "place:world",
+  "role": "role:world:clinical-data-manager",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccdm-handbook"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:cdm-experience"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:cert-exam-other"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "fees": [
+   "fee:world:primr-cip"
+  ],
+  "id": "route:world:irb-typical",
+  "kind": "typical",
+  "name": "Typical road to research ethics and IRB work",
+  "place": "place:world",
+  "role": "role:world:irb-professional",
+  "sources": [
+   {
+    "source": "source:world:primr-cip-eligibility"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:gcp-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:irb-experience"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:cert-exam-other"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:neuroscientist-typical",
+  "kind": "typical",
+  "name": "Typical road to psychedelic neuroscience",
+  "place": "place:world",
+  "psychedelic": true,
+  "role": "role:world:psychedelic-neuroscientist",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:neuroscience-phd"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:research-fellowship"
+   },
+   {
+    "optional": true,
+    "order": 5,
+    "requirement": "requirement:world:schedule-i-authority"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:world:primr-cip",
+  "fees": [
+   "fee:world:primr-cip"
+  ],
+  "id": "route:world:primr-cip",
+  "kind": "original",
+  "name": "PRIM&R CIP certification",
+  "place": "place:world",
+  "role": "role:world:irb-professional",
+  "sources": [
+   {
+    "source": "source:world:primr-cip-eligibility"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:irb-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:cert-exam-other"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:program-manager-typical",
+  "kind": "typical",
+  "name": "Typical road to running a research program",
+  "place": "place:world",
+  "role": "role:world:research-program-manager",
+  "sources": [
+   {
+    "source": "source:world:onet-nsm"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:crc-experience"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:research-leadership"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:public-health-typical",
+  "kind": "typical",
+  "name": "Typical road to public health research on psychedelics",
+  "place": "place:world",
+  "role": "role:world:public-health-researcher",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-epidemiologists"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:public-health-graduate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:research-fellowship"
+   }
+  ],
+  "supports": [
+   {
+    "library": "uw-ntap",
+    "why": "Addiction research and harm reduction settings that work with population data"
+   },
+   {
+    "library": "dancesafe",
+    "why": "Addiction research and harm reduction settings that work with population data"
+   },
+   {
+    "library": "fireside",
+    "why": "Addiction research and harm reduction settings that work with population data"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:world:raps-rac-drugs",
+  "fees": [
+   "fee:world:raps-rac-member",
+   "fee:world:raps-rac-nonmember"
+  ],
+  "id": "route:world:raps-rac",
+  "kind": "original",
+  "name": "RAPS RAC certification",
+  "place": "place:world",
+  "role": "role:world:regulatory-affairs-specialist",
+  "sources": [
+   {
+    "source": "source:world:raps-eligibility"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:regulatory-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:cert-exam-other"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:regulatory-typical",
+  "kind": "typical",
+  "name": "Typical road to regulatory affairs",
+  "place": "place:world",
+  "role": "role:world:regulatory-affairs-specialist",
+  "sources": [
+   {
+    "source": "source:world:raps-eligibility"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:regulatory-experience"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:cert-exam-other"
+   }
+  ],
+  "supports": [
+   {
+    "library": "uwm",
+    "why": "Graduate training in psychoactive pharmaceutical investigation, including regulatory science"
+   },
+   {
+    "library": "uwm-capstone",
+    "why": "Graduate training in psychoactive pharmaceutical investigation, including regulatory science"
+   },
+   {
+    "library": "poplar",
+    "why": "Psychedelics law and regulation research"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:research-nurse-typical",
+  "kind": "typical",
+  "name": "Typical road to clinical research nursing",
+  "place": "place:world",
+  "role": "role:world:clinical-research-nurse",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-rn"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:gcp-training"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:socra-experience"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:researcher-typical",
+  "kind": "typical",
+  "name": "Typical road to leading psychedelic research",
+  "place": "place:world",
+  "psychedelic": true,
+  "role": "role:world:psychedelic-researcher",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:gcp-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:graduate-research-degree"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:research-fellowship"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:world:schedule-i-authority"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:researcher-via-coordinator",
+  "kind": "alternative",
+  "name": "Into research through coordinating trials",
+  "place": "place:world",
+  "psychedelic": true,
+  "role": "role:world:psychedelic-researcher",
+  "sources": [
+   {
+    "source": "source:world:onet-crc"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:gcp-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:crc-experience"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:graduate-research-degree"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:world:research-fellowship"
+   }
+  ],
+  "summary": "Work as a coordinator first, then go to graduate school with trial experience behind you.",
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:world:scdm-ccda",
+  "fees": [
+   "fee:world:scdm-ccda-member",
+   "fee:world:scdm-ccda-nonmember"
+  ],
+  "id": "route:world:scdm-ccda",
+  "kind": "original",
+  "name": "SCDM CCDA certification",
+  "place": "place:world",
+  "role": "role:world:clinical-data-manager",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccda"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:cert-exam-other"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:world:scdm-ccdm",
+  "fees": [
+   "fee:world:scdm-ccdm-member",
+   "fee:world:scdm-ccdm-nonmember"
+  ],
+  "id": "route:world:scdm-ccdm",
+  "kind": "original",
+  "name": "SCDM CCDM certification",
+  "place": "place:world",
+  "role": "role:world:clinical-data-manager",
+  "sources": [
+   {
+    "source": "source:world:scdm-ccdm-handbook"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:cdm-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:cert-exam-other"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:social-scientist-typical",
+  "kind": "typical",
+  "name": "Typical road to social science research on psychedelics",
+  "place": "place:world",
+  "role": "role:world:psychedelic-social-scientist",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-medsci"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:social-science-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:research-fellowship"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "credential": "credential:world:socra-ccrp",
+  "fees": [
+   "fee:world:socra-exam-member",
+   "fee:world:socra-exam-nonmember"
+  ],
+  "id": "route:world:socra-ccrp",
+  "kind": "original",
+  "name": "SOCRA CCRP certification",
+  "place": "place:world",
+  "role": "role:world:clinical-research-coordinator",
+  "sources": [
+   {
+    "source": "source:world:socra-eligibility"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:socra-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:crc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:world:technician-typical",
+  "kind": "typical",
+  "name": "Typical road to research technician",
+  "place": "place:world",
+  "role": "role:world:research-technician",
+  "sources": [
+   {
+    "source": "source:world:bls-ooh-biotech"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:lab-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:world:acrp-cp",
+  "kind": "agency_page",
+  "name": "ACRP: ACRP-CP certification",
+  "place": "place:world",
+  "publisher": "organization:world:acrp",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://acrpnet.org/certification/acrp-cp-certification/"
+ },
+ {
+  "id": "source:world:acrp-cp-2026",
+  "kind": "fee_schedule",
+  "name": "ACRP: The ACRP Certified Professional (ACRP-CP), Requirements, Cost and Renewal 2026",
+  "place": "place:world",
+  "publisher": "organization:world:acrp",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://careers.acrpnet.org/career-resources/on-the-job-3/the-acrp-certified-professional-acrp-cp-requirements-cost-and-renewal-2026-92"
+ },
+ {
+  "id": "source:world:acrp-cpi",
+  "kind": "agency_page",
+  "name": "ACRP: Principal Investigator Certification (CPI)",
+  "place": "place:world",
+  "publisher": "organization:world:acrp",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://acrpnet.org/certification/pi-certification"
+ },
+ {
+  "id": "source:world:acrp-crc",
+  "kind": "agency_page",
+  "name": "ACRP: Clinical Research Coordinator Certification (CCRC)",
+  "place": "place:world",
+  "publisher": "organization:world:acrp",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://acrpnet.org/certification/crc-certification"
+ },
+ {
+  "id": "source:world:acrp-fees-2026",
+  "kind": "fee_schedule",
+  "name": "ACRP: The Certified Clinical Research Coordinator (CCRC), Requirements and Cost 2026",
+  "notes": "ACRP states the same fee table applies to CCRC, CCRA, CPI and ACRP-CP.",
+  "place": "place:world",
+  "publisher": "organization:world:acrp",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://careers.acrpnet.org/career-resources/on-the-job-3/the-certified-clinical-research-coordinator-ccrc-requirements-cost-and-renewal-2026-89"
+ },
+ {
+  "id": "source:world:acrp-handbook",
+  "kind": "handbook",
+  "name": "ACRP Certification Handbook (2024)",
+  "place": "place:world",
+  "publisher": "organization:world:acrp",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://acrpnet.org/wp-content/uploads/2024/06/ACRP_Cert_Handbook_r2.pdf",
+  "version": "2024"
+ },
+ {
+  "id": "source:world:bls-ooh-biotech",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Biological Technicians",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/life-physical-and-social-science/biological-technicians.htm"
+ },
+ {
+  "id": "source:world:bls-ooh-epidemiologists",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Epidemiologists",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/life-physical-and-social-science/epidemiologists.htm"
+ },
+ {
+  "id": "source:world:bls-ooh-medsci",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Medical Scientists",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm"
+ },
+ {
+  "id": "source:world:bls-ooh-rn",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Registered Nurses",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+ },
+ {
+  "id": "source:world:bls-ooh-statisticians",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Mathematicians and Statisticians",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm"
+ },
+ {
+  "id": "source:world:casrai-acrp-socra",
+  "kind": "agency_page",
+  "name": "CASRAI: ACRP or SOCRA Certification, eligibility and fees",
+  "notes": "Used only for renewal details and 2026 fees; confirm on ACRP and SOCRA pages.",
+  "place": "place:world",
+  "publisher": "CASRAI",
+  "retrieved": "2026-12-03",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://casrai.org/compare/acrp-vs-socra-certification"
+ },
+ {
+  "effective": "2025-07-23",
+  "id": "source:world:ich-e6",
+  "kind": "standard_doc",
+  "name": "ICH E6(R3) Guideline for Good Clinical Practice (EMA page)",
+  "notes": "Principles and Annex 1 effective July 23, 2025; Annex 2 effective January 15, 2027.",
+  "place": "place:world",
+  "publisher": "International Council for Harmonisation",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ema.europa.eu/en/scientific-guidelines/ich-e6-good-clinical-practice"
+ },
+ {
+  "id": "source:world:onet-crc",
+  "kind": "dataset",
+  "name": "O*NET OnLine: 11-9121.01 Clinical Research Coordinators",
+  "place": "place:world",
+  "publisher": "U.S. Department of Labor, O*NET",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.onetonline.org/link/details/11-9121.01"
+ },
+ {
+  "id": "source:world:onet-nsm",
+  "kind": "dataset",
+  "name": "O*NET OnLine: 11-9121.00 Natural Sciences Managers",
+  "place": "place:world",
+  "publisher": "U.S. Department of Labor, O*NET",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.onetonline.org/link/details/11-9121.00"
+ },
+ {
+  "id": "source:world:primr-cip",
+  "kind": "agency_page",
+  "name": "PRIM&R: CIP credential",
+  "place": "place:world",
+  "publisher": "organization:world:primr",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://primr.org/cip/"
+ },
+ {
+  "id": "source:world:primr-cip-eligibility",
+  "kind": "agency_page",
+  "name": "PRIM&R: Certified IRB Professional eligibility",
+  "place": "place:world",
+  "publisher": "organization:world:primr",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://primr.org/cip/cip-eligibility"
+ },
+ {
+  "id": "source:world:primr-faq",
+  "kind": "agency_page",
+  "name": "PRIM&R: CIP and CPIA Exam FAQs",
+  "place": "place:world",
+  "publisher": "organization:world:primr",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://primr.org/cip-cpia-exam-faqs/"
+ },
+ {
+  "id": "source:world:raps-eligibility",
+  "kind": "agency_page",
+  "name": "RAPS: RAC eligibility",
+  "place": "place:world",
+  "publisher": "organization:world:raps",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.raps.org/rac/rac-eligibility"
+ },
+ {
+  "id": "source:world:raps-rac",
+  "kind": "fee_schedule",
+  "name": "RAPS: Regulatory Affairs Certification (RAC), fees",
+  "place": "place:world",
+  "publisher": "organization:world:raps",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.raps.org/rac/apply-for-the-rac.aspx"
+ },
+ {
+  "id": "source:world:scdm-ccda",
+  "kind": "fee_schedule",
+  "name": "SCDM: Certified Clinical Data Associate (CCDA) program",
+  "place": "place:world",
+  "publisher": "organization:world:scdm",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://scdm.org/?p=2917"
+ },
+ {
+  "id": "source:world:scdm-ccdm-fees",
+  "kind": "fee_schedule",
+  "name": "SCDM: CCDM certification (fee table)",
+  "place": "place:world",
+  "publisher": "organization:world:scdm",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://scdm.org/?p=539"
+ },
+ {
+  "id": "source:world:scdm-ccdm-handbook",
+  "kind": "handbook",
+  "name": "SCDM CCDM Certification Handbook 2026",
+  "place": "place:world",
+  "publisher": "organization:world:scdm",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://scdm.org/wp-content/uploads/2026/07/SCDM-CCDM-certification-handbook-26.pdf",
+  "version": "2026"
+ },
+ {
+  "id": "source:world:socra-eligibility",
+  "kind": "agency_page",
+  "name": "SOCRA: CCRP Candidate Eligibility",
+  "place": "place:world",
+  "publisher": "organization:world:socra",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://socra.org/certification/ccrp-certification-exam/candidate-eligibility/"
+ },
+ {
+  "id": "source:world:socra-handbook-2026",
+  "kind": "handbook",
+  "name": "SOCRA CCRP Candidate Handbook 2026",
+  "place": "place:world",
+  "publisher": "organization:world:socra",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.socra.org/assets/Uploads/SOCRA-CCRP-Candidate-Handbook-2026.pdf",
+  "version": "2026"
+ },
+ {
+  "id": "source:world:socra-handbook-dec-2026",
+  "kind": "handbook",
+  "name": "SOCRA CCRP Candidate Handbook (December 2026)",
+  "place": "place:world",
+  "publisher": "organization:world:socra",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://socra.org/wp-content/uploads/2026/12/CCRP-Candidate-Handbook-2026-dec.pdf",
+  "version": "December 2026"
+ },
+ {
+  "id": "source:world:socra-quick-facts",
+  "kind": "agency_page",
+  "name": "SOCRA: CCRP Certification Quick Facts",
+  "place": "place:world",
+  "publisher": "organization:world:socra",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.socra.org/certification/certification-program/CCRP-certification-quick-facts/"
+ }
+]

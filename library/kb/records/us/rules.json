@@ -1,0 +1,285 @@
+[
+ {
+  "checked": "2026-12-02",
+  "citation": "21 U.S.C. 801 et seq.",
+  "id": "rule:us:csa",
+  "kind": "statute",
+  "name": "Controlled Substances Act",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:dea-schedules"
+   }
+  ],
+  "status": "in_force",
+  "summary": "The federal law that sorts drugs into five schedules. Every state program sits under it; a state can allow what federal law still prohibits, but federal law is unchanged by that.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-02",
+  "citation": "Exec. Order No. 14401 (Apr 18, 2026)",
+  "effective": "2026-04-18",
+  "id": "rule:us:eo-14401",
+  "kind": "policy",
+  "name": "Executive Order 14401: Accelerating Medical Treatments for Serious Mental Illness",
+  "place": "place:us",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us:eo-14401"
+   },
+   {
+    "source": "source:us:eo-14401-fr"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "ibogaine",
+   "psilocybin",
+   "mdma"
+  ],
+  "summary": "Directs FDA to prioritize review of psychedelic drugs with Breakthrough Therapy designation, expands Right to Try use, and funds partnerships with states that have or are building psychedelic programs. It changes no drug's schedule.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-02",
+  "citation": "Docket FDA-2023-D-1987 (final July 2026)",
+  "effective": "2026-07-14",
+  "id": "rule:us:fda-psychedelic-guidance",
+  "kind": "guidance",
+  "name": "FDA final guidance: Psychedelic Drugs, Considerations for Clinical Investigations",
+  "place": "place:us",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us:fda-psychedelic-guidance"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma"
+  ],
+  "summary": "How sponsors should design trials of psychedelic drugs for psychiatric and substance use disorders. It finalizes the 2023 draft and governs research, not who may practice.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "DEA rulemaking on rescheduling marijuana (formal hearing began June 29, 2026)",
+  "governs": [
+   "rule:us:schedule-i"
+  ],
+  "id": "rule:us:marijuana-full-rescheduling",
+  "kind": "scheduling",
+  "name": "Proposed move of all marijuana to Schedule III",
+  "place": "place:us",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us:crs-lsb11424"
+   },
+   {
+    "source": "source:us:marijuana-hearing-paused"
+   },
+   {
+    "source": "source:us:mm-rescheduling-final-briefs"
+   }
+  ],
+  "status": "proposed",
+  "substances": [
+   "cannabis"
+  ],
+  "summary": "A separate rulemaking on moving all marijuana to Schedule III. The hearing ran from June 29, 2026; after a pause to admit a federal watchdog report on scheduling, final briefs were filed November 5, 2026 and DEA asked the judge to recommend Schedule III. No recommended decision or final rule had been published as of December 7, 2026. Until a final rule, adult-use marijuana remains Schedule I.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-02",
+  "citation": "91 FR 22714 (Apr 28, 2026), AG Order No. 6754-2026",
+  "effective": "2026-04-28",
+  "governs": [
+   "credential:us:dea-medical-marijuana-registration"
+  ],
+  "id": "rule:us:marijuana-medical-schedule-iii",
+  "kind": "scheduling",
+  "name": "Medical marijuana under a state license moved to Schedule III",
+  "place": "place:us",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us:fr-2026-08176"
+   },
+   {
+    "source": "source:us:crs-lsb11424"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "cannabis"
+  ],
+  "summary": "FDA-approved drug products containing marijuana, and marijuana covered by a state license to manufacture, distribute or dispense it for medical purposes, are now Schedule III, with an expedited DEA registration for those state licensees. All other marijuana, adult-use included, stays Schedule I.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-02",
+  "citation": "21 CFR 1307.31",
+  "id": "rule:us:nac-peyote",
+  "kind": "regulation",
+  "name": "Native American Church peyote exemption",
+  "place": "place:us",
+  "psychedelic": true,
+  "sources": [
+   {
+    "locator": "21 CFR 1307.31",
+    "source": "source:us:cfr-1307-31"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "peyote"
+  ],
+  "summary": "The Schedule I listing of peyote does not apply to its nondrug use in bona fide religious ceremonies of the Native American Church; members using it that way are exempt from registration, while anyone supplying peyote to the Church must register annually.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-02",
+  "citation": "DEA Guidance EO-DEA-007 (Version 2), Nov 20, 2020",
+  "id": "rule:us:rfra-petitions",
+  "kind": "guidance",
+  "name": "DEA process for religious exemption petitions",
+  "place": "place:us",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us:dea-rfra-guidance"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "ayahuasca",
+   "dmt",
+   "psilocybin",
+   "peyote"
+  ],
+  "summary": "Under the Religious Freedom Restoration Act, a religious group may petition DEA for an exemption to use a controlled substance such as ayahuasca. DEA calls the guidance an interim measure. Exemptions are granted group by group; none applies to individual practitioners.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-02",
+  "citation": "21 CFR 1308.11",
+  "governs": [
+   "credential:us:dea-schedule-i-researcher"
+  ],
+  "id": "rule:us:schedule-i",
+  "kind": "regulation",
+  "name": "Schedule I listing of psychedelics",
+  "place": "place:us",
+  "psychedelic": true,
+  "sources": [
+   {
+    "locator": "Psilocybin 7437, Psilocyn 7438, Dimethyltryptamine 7435, 5-MeO-DMT 7431, MDMA 7405, LSD 7315, Mescaline 7381, Peyote 7415, Ibogaine 7260; all Schedule I",
+    "source": "source:us:dea-cs-alpha"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "ayahuasca",
+   "5-meo-dmt",
+   "mdma",
+   "lsd",
+   "mescaline",
+   "peyote",
+   "ibogaine",
+   "cannabis"
+  ],
+  "summary": "Psilocybin and psilocyn, DMT, 5-MeO-DMT, MDMA, LSD, mescaline, peyote and ibogaine are Schedule I: no accepted medical use under federal law, so outside approved research or a specific exemption they cannot be legally possessed or given. Ayahuasca is not listed by name; it is controlled through its DMT content. Marijuana outside FDA-approved products and state medical licenses also remains Schedule I.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-02",
+  "citation": "21 CFR 1308.13",
+  "governs": [
+   "credential:us:dea-practitioner"
+  ],
+  "id": "rule:us:schedule-iii-ketamine",
+  "kind": "regulation",
+  "name": "Schedule III listing of ketamine",
+  "place": "place:us",
+  "sources": [
+   {
+    "locator": "Ketamine 7285, Schedule III, non-narcotic",
+    "source": "source:us:dea-cs-alpha"
+   },
+   {
+    "source": "source:us:dea-ketamine"
+   },
+   {
+    "locator": "Schedule IIIN examples",
+    "source": "source:us:dea-schedules"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "ketamine",
+   "esketamine"
+  ],
+  "summary": "Ketamine, including its isomer esketamine, is Schedule III: it has accepted medical use and can be prescribed and administered by a DEA-registered practitioner, which is why ketamine clinics operate legally in every state where state law allows the practice.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-02",
+  "citation": "90 FR (Dec 31, 2025), FR Doc. 2025-24123",
+  "effective": "2026-01-01",
+  "expires": "2026-12-31",
+  "governs": [
+   "credential:us:dea-practitioner"
+  ],
+  "id": "rule:us:telemedicine-2026",
+  "kind": "regulation",
+  "name": "Telemedicine flexibilities for prescribing controlled medications (fourth extension)",
+  "place": "place:us",
+  "recheckDays": 30,
+  "sources": [
+   {
+    "locator": "DATES",
+    "source": "source:us:fr-2025-24123"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "ketamine"
+  ],
+  "summary": "Through Dec 31, 2026, DEA-registered practitioners may prescribe Schedule II to V medications, ketamine included, by audio-video telemedicine without a prior in-person visit.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "91 FR 77660 (Dec 2, 2026), FR Doc. 2026-24421",
+  "effective": "2027-01-01",
+  "governs": [
+   "credential:us:dea-practitioner",
+   "credential:us:dea-telemedicine-registration"
+  ],
+  "id": "rule:us:telemedicine-special-registration",
+  "kind": "regulation",
+  "name": "Special Registrations for Telemedicine (final rule)",
+  "place": "place:us",
+  "replaces": "rule:us:telemedicine-2026",
+  "sources": [
+   {
+    "source": "source:us:fr-2026-24421"
+   },
+   {
+    "source": "source:us:dea-telemedicine-press"
+   }
+  ],
+  "status": "adopted_pending",
+  "substances": [
+   "ketamine"
+  ],
+  "summary": "Takes effect Jan 1, 2027. Current audio-video prescribing carries on through Aug 15, 2027; to keep prescribing controlled medications to patients never seen in person after that, a practitioner needs a new DEA special registration plus a state telemedicine registration for each state where patients are located. Applications filed by Aug 15, 2027 allow prescribing to continue while DEA reviews them; DEA expects to open online applications by June 15, 2027.",
+  "type": "rule"
+ }
+]

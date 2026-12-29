@@ -1,0 +1,168 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ch:lawyer",
+  "id": "route:ch:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Switzerland)",
+  "place": "place:ch",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ch:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ch:occupational-therapist",
+  "id": "route:ch:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Switzerland)",
+  "place": "place:ch",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:ch:regprof-ot"
+   },
+   {
+    "source": "source:ch:gesbg"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ch:pharmacist",
+  "fees": [
+   "fee:ch:pharm-bab",
+   "fee:ch:pharm-renewal"
+  ],
+  "id": "route:ch:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist with cantonal licence for independent practice",
+  "place": "place:ch",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:ch:zh-pharmacist"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ch:physician",
+  "fees": [
+   "fee:ch:md-bab",
+   "fee:ch:md-bab-renewal"
+  ],
+  "id": "route:ch:physician",
+  "kind": "original",
+  "name": "Physician with federal specialist title in psychiatry and psychotherapy and cantonal practice licence",
+  "place": "place:ch",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:ch:zh-bab"
+   },
+   {
+    "source": "source:ch:bag-limited-use"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ch:psychotherapist",
+  "fees": [
+   "fee:ch:pt-title",
+   "fee:ch:pt-bab",
+   "fee:ch:pt-bab-renewal"
+  ],
+  "id": "route:ch:psychotherapist",
+  "kind": "original",
+  "name": "Federally recognised psychological psychotherapist with cantonal practice licence",
+  "place": "place:ch",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:ch:psyg"
+   },
+   {
+    "source": "source:ch:bag-psyg-faq"
+   },
+   {
+    "source": "source:ch:zh-bab"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ch:psych-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ch:psychotherapy-postgrad"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ch:registered-nurse",
+  "id": "route:ch:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Switzerland)",
+  "place": "place:ch",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ch:regprof-nurse"
+   },
+   {
+    "source": "source:ch:gesbg"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ch:nursing-education"
+   }
+  ],
+  "type": "route"
+ }
+]

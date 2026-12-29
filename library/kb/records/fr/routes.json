@@ -1,0 +1,230 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:fr:assistant-service-social",
+  "id": "route:fr:assistant-service-social",
+  "kind": "original",
+  "name": "Social worker (assistant de service social, state diploma)",
+  "place": "place:fr",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:fr:ars-paca-rpps"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:fr:deass"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:fr:ipa-psy",
+  "fees": [
+   "fee:fr:ipa-dues"
+  ],
+  "id": "route:fr:ipa-psy",
+  "kind": "original",
+  "name": "Advanced practice nurse, psychiatry and mental health (IPA)",
+  "place": "place:fr",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:fr:decret-2019-836"
+   },
+   {
+    "source": "source:fr:paps-ipa"
+   },
+   {
+    "source": "source:fr:oni-dues"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:fr:ipa-diploma"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:fr:lawyer",
+  "id": "route:fr:lawyer",
+  "kind": "original",
+  "name": "Lawyer (France)",
+  "place": "place:fr",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:fr:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:fr:medecin-psychiatre",
+  "fees": [
+   "fee:fr:md-dues"
+  ],
+  "id": "route:fr:medecin-psychiatre",
+  "kind": "original",
+  "name": "Physician registered with the Order, specialist in psychiatry",
+  "place": "place:fr",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:fr:cnom-2026"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:fr:occupational-therapist",
+  "id": "route:fr:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (France)",
+  "place": "place:fr",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:fr:regprof-ot"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:fr:pharmacien",
+  "id": "route:fr:pharmacien",
+  "kind": "original",
+  "name": "Pharmacist registered with the Order",
+  "place": "place:fr",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:fr:cnop-budget"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:fr:psychologue",
+  "fees": [
+   "fee:fr:rpps-registration"
+  ],
+  "id": "route:fr:psychologue",
+  "kind": "original",
+  "name": "Psychologist (titre de psychologue, RPPS)",
+  "place": "place:fr",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:fr:ars-na-psy"
+   },
+   {
+    "source": "source:fr:ars-paca-rpps"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:fr:psych-licence-master"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:fr:psychotherapeute",
+  "fees": [
+   "fee:fr:pt-registration"
+  ],
+  "id": "route:fr:psychotherapeute",
+  "kind": "original",
+  "name": "Psychotherapist (titre de psychothérapeute, RPPS)",
+  "place": "place:fr",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:fr:loi-2004-art52"
+   },
+   {
+    "source": "source:fr:paps-psychotherapeute"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:fr:psychopathology-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:fr:registered-nurse",
+  "id": "route:fr:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (France)",
+  "place": "place:fr",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:fr:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
+   }
+  ],
+  "type": "route"
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-md:jh-cpcr",
+  "kind": "research_center",
+  "name": "Johns Hopkins Center for Psychedelic and Consciousness Research",
+  "notes": "Student internships (paid or for credit, 10 to 15 hours a week) are open only to current Johns Hopkins students; interns help with recruitment, data and study sessions. Also runs postdoctoral training and posts staff jobs; a free online course on psychedelic science is open to anyone.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-md",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-coordinator",
+   "role:world:research-technician",
+   "role:world:trial-session-therapist",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:biostatistician",
+   "role:world:pharmacologist"
+  ],
+  "role": "The world's largest psychedelic research center, with over 150 published studies on addiction, depression, anorexia, PTSD, chronic pain, cancer distress and healthy volunteers.",
+  "sources": [
+   {
+    "source": "source:us-md:jh-cpcr"
+   },
+   {
+    "source": "source:us-md:jh-cpcr-interns"
+   },
+   {
+    "source": "source:us-md:jh-cpcr-who"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.hopkinspsychedelic.org/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-md:md-psychedelics-task-force",
+  "kind": "government",
+  "name": "Maryland Task Force on Responsible Use of Natural Psychedelic Substances",
+  "notes": "Extended to December 31, 2027, with an updated report due October 31, 2026. Public listening sessions are a way to follow and comment.",
+  "place": "place:us-md",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:policy-analyst",
+   "role:world:government-regulator",
+   "role:world:legislative-staffer",
+   "role:world:policy-advocate",
+   "role:world:drug-policy-researcher"
+  ],
+  "role": "A 19-member state task force recommending how Maryland could create a natural psychedelic substance access program, covering facilitator permits, production rules and record relief.",
+  "sources": [
+   {
+    "source": "source:us-md:md-task-force"
+   },
+   {
+    "source": "source:us-md:md-hb427-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://cannabis.maryland.gov/Pages/Natural_Psychedelic_Substances.aspx"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-md:umb-psychedelic-education",
+  "kind": "school",
+  "name": "University of Maryland, Baltimore interprofessional psychedelic education",
+  "notes": "The pharmacy school's medical cannabis master's program includes a 3-credit course, Medical Psychedelic Science and Therapeutics; two cross-school elective courses are in development. The pharmacy school's associate dean chairs the state task force.",
+  "place": "place:us-md",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:pharmacist",
+   "role:world:psychiatric-pharmacist",
+   "role:world:clinical-social-worker",
+   "role:world:psychiatric-nurse",
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:pharmacologist"
+  ],
+  "role": "The schools of pharmacy, social work and nursing are building shared psychedelic coursework, continuing education and a planned certificate in psychedelic-assisted therapy.",
+  "sources": [
+   {
+    "source": "source:us-md:umb-elm-2025"
+   },
+   {
+    "source": "source:us-md:umsop-mcst618"
+   }
+  ],
+  "type": "organization",
+  "url": "https://elm.umaryland.edu/elm-stories/2025/From-Policy-to-Practice-UMBs-Interprofessional-Leadership-in-Psychedelic-Education.php"
+ }
+]

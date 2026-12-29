@@ -1,0 +1,156 @@
+[
+ {
+  "about": [
+   "issuer:bz:mcb"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bz:addiction-credential",
+  "name": "Is there a certification for addiction counsellors in Belize?",
+  "notes": "Check the National Drug Abuse Control Council.",
+  "place": "place:bz",
+  "sources": [
+   {
+    "source": "source:bz:cap-103"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bz:mcb"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bz:counselor-credential",
+  "name": "Are counsellors regulated in Belize?",
+  "notes": "No regulator found.",
+  "place": "place:bz",
+  "sources": [
+   {
+    "source": "source:bz:mcb-registration"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bz:mcb"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bz:mft-credential",
+  "name": "Are family therapists regulated in Belize?",
+  "notes": "None found.",
+  "place": "place:bz",
+  "sources": [
+   {
+    "source": "source:bz:mcb-registration"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bz:mcb"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bz:pa-credential",
+  "name": "Does Belize recognize physician assistants?",
+  "notes": "None found.",
+  "place": "place:bz",
+  "sources": [
+   {
+    "source": "source:bz:mcb-registration"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bz:mcb"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bz:peer-credential",
+  "name": "Is there a certification for peer support workers in Belize?",
+  "notes": "None found.",
+  "place": "place:bz",
+  "sources": [
+   {
+    "source": "source:bz:cap-103"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bz:mcb"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bz:pharmacist-credential",
+  "name": "How are pharmacists registered in Belize, and at what cost?",
+  "notes": "The drug regulations refer to chemists and druggists; the registering body and fees were not confirmed.",
+  "place": "place:bz",
+  "sources": [
+   {
+    "source": "source:bz:cap-103-regs"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:bz:physician"
+  ],
+  "askOf": "issuer:bz:mcb",
+  "checked": "2026-12-07",
+  "id": "question:bz:physician-fees",
+  "name": "What does the Medical practitioner full registration cost to apply for and renew?",
+  "notes": "The Medical Council lists proof of payment of a registration fee as a requirement but publishes no amount.",
+  "place": "place:bz",
+  "sources": [
+   {
+    "source": "source:bz:mcb-registration"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bz:mcb"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bz:psychologist-credential",
+  "name": "Are psychologists regulated in Belize?",
+  "notes": "No regulator found.",
+  "place": "place:bz",
+  "sources": [
+   {
+    "source": "source:bz:mcb-registration"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:bz:mcb"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:bz:social-work-credential",
+  "name": "Are social workers regulated in Belize?",
+  "notes": "No regulator found.",
+  "place": "place:bz",
+  "sources": [
+   {
+    "source": "source:bz:mcb-registration"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

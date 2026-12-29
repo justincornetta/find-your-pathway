@@ -1,0 +1,436 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-dc:aprn",
+  "fees": [
+   "fee:us-dc:aprn-application",
+   "fee:us-dc:aprn-renewal"
+  ],
+  "id": "route:us-dc:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-dc",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-hora"
+   },
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-dc:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-dc:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-dc:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (District of Columbia)",
+  "place": "place:us-dc",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-dc:cac-ii",
+  "fees": [
+   "fee:us-dc:cac-application",
+   "fee:us-dc:cac-renewal"
+  ],
+  "id": "route:us-dc:cac-ii",
+  "kind": "original",
+  "name": "Certified Addiction Counselor II (CAC II)",
+  "place": "place:us-dc",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-3-1208-52"
+   },
+   {
+    "source": "source:us-dc:dc-cac-regs"
+   },
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-dc:cac-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-dc:cac-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-dc:cps",
+  "fees": [
+   "fee:us-dc:cps-training"
+  ],
+  "id": "route:us-dc:cps",
+  "kind": "original",
+  "name": "Certified Peer Specialist (CPS)",
+  "place": "place:us-dc",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-dbh-peer"
+   },
+   {
+    "source": "source:us-dc:dc-peer-rule"
+   },
+   {
+    "source": "source:us-dc:dc-copeland"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-dc:cps-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-dc:licsw",
+  "fees": [
+   "fee:us-dc:licsw-application",
+   "fee:us-dc:licsw-renewal"
+  ],
+  "id": "route:us-dc:licsw",
+  "kind": "original",
+  "name": "Licensed Independent Clinical Social Worker (LICSW)",
+  "place": "place:us-dc",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-3-1208-04"
+   },
+   {
+    "source": "source:us-dc:dc-sw-instr"
+   },
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-dc:licsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-dc:lmft",
+  "fees": [
+   "fee:us-dc:lmft-application",
+   "fee:us-dc:lmft-renewal"
+  ],
+  "id": "route:us-dc:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-dc",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-mft-regs"
+   },
+   {
+    "source": "source:us-dc:dc-mft-instr"
+   },
+   {
+    "source": "source:us-dc:dc-mft-checklist"
+   },
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-dc:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-dc:lpc",
+  "fees": [
+   "fee:us-dc:lpc-application",
+   "fee:us-dc:lpc-renewal"
+  ],
+  "id": "route:us-dc:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-dc",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-lgpc-regs"
+   },
+   {
+    "source": "source:us-dc:dc-lpc-regs"
+   },
+   {
+    "source": "source:us-dc:dc-lpc-checklist"
+   },
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-dc:lpc-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-dc:lpc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:nce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-dc:pa",
+  "fees": [
+   "fee:us-dc:pa-application",
+   "fee:us-dc:pa-renewal"
+  ],
+  "id": "route:us-dc:pa",
+  "kind": "original",
+  "name": "Physician Assistant license",
+  "place": "place:us-dc",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-pa-instr"
+   },
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-dc:pharmacist",
+  "fees": [
+   "fee:us-dc:pharm-application",
+   "fee:us-dc:pharm-renewal"
+  ],
+  "id": "route:us-dc:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-dc",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-pharm-checklist"
+   },
+   {
+    "source": "source:us-dc:dc-pharm-fee"
+   },
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-dc:pharm-intern"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-dc:physician",
+  "fees": [
+   "fee:us-dc:md-application",
+   "fee:us-dc:md-renewal"
+  ],
+  "id": "route:us-dc:physician",
+  "kind": "original",
+  "name": "License to practice medicine (MD)",
+  "place": "place:us-dc",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-bomed-regs"
+   },
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-dc:md-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-dc:psychologist",
+  "fees": [
+   "fee:us-dc:psy-application",
+   "fee:us-dc:psy-renewal"
+  ],
+  "id": "route:us-dc:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-dc",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-3-1208-82"
+   },
+   {
+    "source": "source:us-dc:dc-psy-ppe"
+   },
+   {
+    "source": "source:us-dc:dc-eppp-policy"
+   },
+   {
+    "source": "source:us-dc:dc-psy-checklist"
+   },
+   {
+    "source": "source:us-dc:dc-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-dc:psy-ppe"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-dc:psy-juris"
+   }
+  ],
+  "type": "route"
+ }
+]

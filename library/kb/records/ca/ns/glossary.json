@@ -1,0 +1,182 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Provides liability protection for nurses.",
+  "id": "term:ca-ns:cnps",
+  "name": "CNPS",
+  "place": "place:ca-ns",
+  "refs": [
+   "credential:ca-ns:np"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nsnmr-fees"
+   }
+  ],
+  "stands": "Canadian Nurses Protective Society",
+  "type": "term",
+  "url": "https://cnps.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates physicians and physician assistants in Nova Scotia.",
+  "id": "term:ca-ns:cpsns",
+  "name": "CPSNS",
+  "place": "place:ca-ns",
+  "refs": [
+   "issuer:ca-ns:cpsns"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-cpsns-fees"
+   }
+  ],
+  "stands": "College of Physicians and Surgeons of Nova Scotia",
+  "type": "term",
+  "url": "https://cpsns.ns.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Former name of the Nova Scotia Regulator of Psychology.",
+  "id": "term:ca-ns:nsbep",
+  "name": "NSBEP",
+  "place": "place:ca-ns",
+  "refs": [
+   "issuer:ca-ns:nsrp"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nsrp-fees"
+   }
+  ],
+  "stands": "Nova Scotia Board of Examiners in Psychology",
+  "type": "term",
+  "url": "https://ns-rp.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates counselling therapists in Nova Scotia.",
+  "id": "term:ca-ns:nscct",
+  "name": "NSCCT",
+  "place": "place:ca-ns",
+  "refs": [
+   "issuer:ca-ns:nscct"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nscct-fees"
+   }
+  ],
+  "stands": "Nova Scotia College of Counselling Therapists",
+  "type": "term",
+  "url": "https://nscct.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Former name of the Nova Scotia Nursing and Midwifery Regulator.",
+  "id": "term:ca-ns:nscn",
+  "name": "NSCN",
+  "place": "place:ca-ns",
+  "refs": [
+   "issuer:ca-ns:nsnmr"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nsnmr-fees"
+   }
+  ],
+  "stands": "Nova Scotia College of Nursing",
+  "type": "term",
+  "url": "https://www.nsnmr.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates social workers in Nova Scotia.",
+  "id": "term:ca-ns:nscsw",
+  "name": "NSCSW",
+  "place": "place:ca-ns",
+  "refs": [
+   "issuer:ca-ns:nscsw"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nscsw-fees"
+   }
+  ],
+  "stands": "Nova Scotia College of Social Workers",
+  "type": "term",
+  "url": "https://nscsw.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates nurses and nurse practitioners in Nova Scotia.",
+  "id": "term:ca-ns:nsnmr",
+  "name": "NSNMR",
+  "place": "place:ca-ns",
+  "refs": [
+   "issuer:ca-ns:nsnmr"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nsnmr-fees"
+   }
+  ],
+  "stands": "Nova Scotia Nursing and Midwifery Regulator",
+  "type": "term",
+  "url": "https://www.nsnmr.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates pharmacists in Nova Scotia.",
+  "id": "term:ca-ns:nspr",
+  "name": "NSPR",
+  "place": "place:ca-ns",
+  "refs": [
+   "issuer:ca-ns:nspr"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nspr-fees"
+   }
+  ],
+  "stands": "Nova Scotia Pharmacy Regulator",
+  "type": "term",
+  "url": "https://nspharmacy.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates psychologists in Nova Scotia.",
+  "id": "term:ca-ns:nsrp",
+  "name": "NSRP",
+  "place": "place:ca-ns",
+  "refs": [
+   "issuer:ca-ns:nsrp"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nsrp-fees"
+   }
+  ],
+  "stands": "Nova Scotia Regulator of Psychology",
+  "type": "term",
+  "url": "https://ns-rp.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Nova Scotia's regulated counselling title.",
+  "id": "term:ca-ns:rct",
+  "name": "RCT",
+  "place": "place:ca-ns",
+  "refs": [
+   "credential:ca-ns:rct"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nscct-canadian"
+   }
+  ],
+  "stands": "Registered Counselling Therapist",
+  "type": "term",
+  "url": "https://nscct.ca"
+ }
+]

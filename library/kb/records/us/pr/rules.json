@@ -1,0 +1,66 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Ley 4-1971, Arts. 202 (Clasificación I) and 404(a) (24 L.P.R.A. § 2404)",
+  "id": "rule:us-pr:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-pr",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-pr:pr-ley-4-1971"
+   },
+   {
+    "source": "source:us-pr:pr-ta-404"
+   },
+   {
+    "source": "source:us-pr:pr-oe-2026-037"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are in Clasificación I of Puerto Rico's Controlled Substances Act, and simple possession under Art. 404(a) is a felony carrying a fixed three-year term, with diversion to treatment available for eligible defendants. Executive Order OE-2026-037 (August 2026) only orders a study of a clinical research pilot; it changes no penalty. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "OE-2026-037 (August 4, 2026)",
+  "id": "rule:us-pr:oe-2026-037",
+  "kind": "policy",
+  "name": "Executive Order OE-2026-037 (Pilot Clinical Research Program for Emerging Therapies)",
+  "place": "place:us-pr",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-pr:pr-oe-2026-037"
+   },
+   {
+    "source": "source:us-pr:pr-oe-prfaa"
+   },
+   {
+    "source": "source:us-pr:pr-oe-stardaily"
+   },
+   {
+    "source": "source:us-pr:pr-oe-mm"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "ibogaine",
+   "psilocybin",
+   "mdma"
+  ],
+  "summary": "Signed by Gov. Jenniffer González-Colón on August 4, 2026. Directs an assessment of whether to establish a Pilot Clinical Research Program for Emerging Therapies, with ibogaine, psilocybin and MDMA in view, and creates a Scientific and Regulatory Advisory Committee. It does not authorize general clinical use of any of these compounds.",
+  "type": "rule"
+ }
+]

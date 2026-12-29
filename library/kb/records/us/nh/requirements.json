@@ -1,0 +1,226 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nh:crsw-education",
+  "kind": "training_program",
+  "name": "46 hours of education",
+  "place": "place:us-nh",
+  "quantity": {
+   "unit": "hours",
+   "value": 46
+  },
+  "sources": [
+   {
+    "source": "source:us-nh:nh-alc-rules"
+   }
+  ],
+  "summary": "A high school diploma or equivalent is also required.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nh:crsw-exam",
+  "kind": "exam",
+  "name": "Pass the board's exam",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-alc-rules"
+   },
+   {
+    "source": "source:us-nh:nh-icrc-exams"
+   }
+  ],
+  "summary": "The IC&RC peer recovery exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nh:crsw-hours",
+  "kind": "supervised_hours",
+  "name": "500 hours of paid or volunteer work experience",
+  "place": "place:us-nh",
+  "quantity": {
+   "unit": "hours",
+   "value": 500
+  },
+  "sources": [
+   {
+    "source": "source:us-nh:nh-alc-rules"
+   }
+  ],
+  "summary": "Within the last 10 years, rated by a supervisor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nh:lcmhc-exam",
+  "kind": "exam",
+  "name": "Pass the NCMHCE",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-mhp-300"
+   }
+  ],
+  "summary": "The National Clinical Mental Health Counselor Exam from NBCC.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nh:lcmhc-hours",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised clinical work, 3,000 hours",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-mhp-300"
+   }
+  ],
+  "summary": "At least 1,500 hours a year, with one hour a week of individual face-to-face supervision for a total of 100 hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nh:licsw-hours",
+  "kind": "supervised_hours",
+  "name": "Two years and 3,000 hours of post-master's supervised clinical work",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-mhp-300"
+   }
+  ],
+  "summary": "With 100 hours of individual face-to-face supervision, finished between two and four years after supervision begins.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nh:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "Two years and 3,000 hours of supervised MFT experience",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-mhp-300"
+   }
+  ],
+  "summary": "Including 1,000 hours of face-to-face client contact with 200 hours of face-to-face supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nh:mladc-degree",
+  "kind": "degree",
+  "name": "60-credit master's degree in a clinical field",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-alc-rules"
+   }
+  ],
+  "summary": "Such as clinical mental health counseling.",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 2,
+    "note": "About two years full-time for a 60-credit master's, longer part-time.",
+    "sources": [
+     {
+      "source": "source:us:cacrep-2024-standards"
+     },
+     {
+      "source": "source:us:bu-mhcbm-2025"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nh:mladc-education",
+  "kind": "training_program",
+  "name": "300 hours of substance use and co-occurring disorders education and 300 hours of supervised practical training",
+  "place": "place:us-nh",
+  "quantity": {
+   "unit": "hours",
+   "value": 600
+  },
+  "sources": [
+   {
+    "source": "source:us-nh:nh-alc-rules"
+   }
+  ],
+  "summary": "As set out in the board's rules.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nh:mladc-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Advanced Alcohol and Drug Counselor exam",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-icrc-exams"
+   }
+  ],
+  "summary": "The board's examination for this license.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nh:mladc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-master's clinically supervised counseling",
+  "place": "place:us-nh",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-nh:nh-alc-rules"
+   }
+  ],
+  "summary": "Treating substance use and co-occurring disorders.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nh:pgy",
+  "kind": "position",
+  "name": "Postgraduate training",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-med-fees"
+   }
+  ],
+  "summary": "Accredited residency training before full licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-nh:psy-experience",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised experience",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-psy-rsa"
+   },
+   {
+    "source": "source:us-nh:nh-psy-instructions"
+   }
+  ],
+  "summary": "At least 1,500 predoctoral and 1,500 postdoctoral hours.",
+  "type": "requirement"
+ }
+]

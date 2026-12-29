@@ -1,0 +1,91 @@
+[
+ {
+  "about": [
+   "credential:ca-yt:np"
+  ],
+  "askOf": "issuer:ca-yt:yrna",
+  "checked": "2026-12-09",
+  "id": "question:ca-yt:np-fees",
+  "name": "What does the Nurse practitioner licence cost to apply for and renew?",
+  "notes": "Searched YRNA and Government of Yukon pages; YRNA fees were not found online.",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-nursing"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "role:world:occupational-therapist"
+  ],
+  "answer": "Occupational therapy is not regulated in the territories; therapists working there can register with a provincial regulator.",
+  "answered": "2026-12-22",
+  "checked": "2026-12-22",
+  "id": "question:ca-yt:ot-regulation",
+  "name": "How do occupational therapists practise in Yukon?",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-yt:pharmacist"
+  ],
+  "askOf": "issuer:ca-yt:plra",
+  "checked": "2026-12-09",
+  "id": "question:ca-yt:pharmacist-fees",
+  "name": "What does the Pharmacist licence (full) cost to apply for and renew?",
+  "notes": "The Government of Yukon pharmacist page lists fees inside its online portal; amounts were not shown publicly.",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-pharmacist"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-yt:physician"
+  ],
+  "askOf": "issuer:ca-yt:ymc",
+  "checked": "2026-12-09",
+  "id": "question:ca-yt:physician-fees",
+  "name": "What does the Medical licence cost to apply for and renew?",
+  "notes": "Searched Government of Yukon pages; Yukon Medical Council fees were not found.",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-registers"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "role:world:clinical-social-worker"
+  ],
+  "checked": "2026-12-09",
+  "id": "question:ca-yt:social-worker-licensing",
+  "name": "Are social workers registered in Yukon?",
+  "notes": "Social work is not on Yukon's list of licensed professions.",
+  "place": "place:ca-yt",
+  "sources": [
+   {
+    "source": "source:ca-yt:yt-registers"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

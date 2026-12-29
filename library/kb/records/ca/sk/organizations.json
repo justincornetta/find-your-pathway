@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-09",
+  "id": "organization:ca-sk:usask-psychedelic-history",
+  "kind": "research",
+  "name": "Psychedelic history and culture research, University of Saskatchewan (Erika Dyck)",
+  "notes": "Hosts postdoctoral fellows; the festival project began in 2026.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:ca-sk",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-social-scientist",
+   "role:world:drug-policy-researcher",
+   "role:world:psychedelic-researcher",
+   "role:world:public-health-researcher",
+   "role:world:harm-reduction-educator"
+  ],
+  "role": "A long-running research program on the history and culture of psychedelics in Saskatchewan, where 1950s psychedelic therapy began; a new federally funded project studies risk-taking and harm reduction at psychedelic festivals.",
+  "sources": [
+   {
+    "source": "source:ca-sk:usask-dyck-2023"
+   },
+   {
+    "source": "source:ca-sk:usask-dyck-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://news.usask.ca/articles/research/2023/usask-researchers-explore-untold-history-of-psychedelics.php"
+ }
+]

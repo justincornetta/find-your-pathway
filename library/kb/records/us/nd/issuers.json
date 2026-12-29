@@ -1,0 +1,149 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nd:addiction-board",
+  "kind": "board",
+  "name": "North Dakota Board of Addiction Counseling Examiners",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lac-rules"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ndlegis.gov/api/acdata/pdf/4.5-02.1-01.pdf"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-nd:bar-admissions",
+  "kind": "board",
+  "name": "North Dakota bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nd:bhd",
+  "kind": "agency",
+  "name": "North Dakota Behavioral Health Division",
+  "notes": "Part of the Department of Health and Human Services; certifies peer support specialists.",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-peer-rules"
+   },
+   {
+    "source": "source:us-nd:nd-peer-page"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.hhs.nd.gov/behavioral-health/peer-support/certification"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nd:counselor-board",
+  "kind": "board",
+  "name": "North Dakota Board of Counselor Examiners",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lpc-rules"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ndbce.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nd:medical-board",
+  "kind": "board",
+  "name": "North Dakota Board of Medicine",
+  "notes": "Licenses physicians and physician assistants.",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-md-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ndlegis.gov/api/acdata/pdf/50-02-07.1.pdf"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nd:mft-board",
+  "kind": "board",
+  "name": "North Dakota Marriage and Family Therapy Licensure Board",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-mft-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ndlegis.gov/api/acdata/pdf/111-02-04.pdf"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nd:nursing-board",
+  "kind": "board",
+  "name": "North Dakota Board of Nursing",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-aprn-rules"
+   },
+   {
+    "source": "source:us-nd:nd-bon-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ndbon.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nd:pharmacy-board",
+  "kind": "board",
+  "name": "North Dakota State Board of Pharmacy",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-pharm-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.nodakpharmacy.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nd:psychology-board",
+  "kind": "board",
+  "name": "North Dakota State Board of Psychologist Examiners",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-psy-rules"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ndlegis.gov/api/acdata/pdf/66-02-01.pdf"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nd:sw-board",
+  "kind": "board",
+  "name": "North Dakota Board of Social Work Examiners",
+  "place": "place:us-nd",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-sw-rules"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ndbswe.com"
+ }
+]

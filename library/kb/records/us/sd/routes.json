@@ -1,0 +1,425 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-sd:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-sd:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-sd:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (South Dakota)",
+  "place": "place:us-sd",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:bar-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-sd:cnp",
+  "fees": [
+   "fee:us-sd:cnp-initial",
+   "fee:us-sd:cnp-renewal"
+  ],
+  "id": "route:us-sd:cnp",
+  "kind": "original",
+  "name": "Certified Nurse Practitioner (CNP)",
+  "place": "place:us-sd",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-cnp-fees"
+   },
+   {
+    "source": "source:us-sd:sd-cnp-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-sd:cnp-transition"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-sd:cpss",
+  "fees": [
+   "fee:us-sd:cpss-application",
+   "fee:us-sd:cpss-exam",
+   "fee:us-sd:cpss-certification",
+   "fee:us-sd:cpss-renewal"
+  ],
+  "id": "route:us-sd:cpss",
+  "kind": "original",
+  "name": "Certified Peer Support Specialist",
+  "place": "place:us-sd",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-hb1029"
+   },
+   {
+    "source": "source:us-sd:sd-bapp-cert-rule"
+   },
+   {
+    "source": "source:us-sd:sd-bapp-fee-rule"
+   },
+   {
+    "source": "source:us-sd:sd-bapp-ce-rule"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-sd:cpss-education"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-sd:cpss-experience"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-sd:cpss-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-sd:csw-pip",
+  "fees": [
+   "fee:us-sd:cswpip-application",
+   "fee:us-sd:cswpip-renewal"
+  ],
+  "id": "route:us-sd:csw-pip",
+  "kind": "original",
+  "name": "Certified Social Worker-Private Independent Practice (CSW-PIP)",
+  "place": "place:us-sd",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-sw-fees"
+   },
+   {
+    "source": "source:us-sd:sd-sw-statute"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-sd:cswpip-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-sd:lac",
+  "fees": [
+   "fee:us-sd:lac-application",
+   "fee:us-sd:lac-exam",
+   "fee:us-sd:lac-license",
+   "fee:us-sd:lac-renewal"
+  ],
+  "id": "route:us-sd:lac",
+  "kind": "original",
+  "name": "Licensed Addiction Counselor (LAC)",
+  "place": "place:us-sd",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-bapp-fee-rule"
+   },
+   {
+    "source": "source:us-sd:sd-bapp-renewal"
+   },
+   {
+    "source": "source:us-sd:sd-lac-app"
+   },
+   {
+    "source": "source:us-sd:sd-bapp-ce-rule"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-sd:lac-requirements"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-sd:lac-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-sd:lmft",
+  "fees": [
+   "fee:us-sd:lmft-application",
+   "fee:us-sd:lmft-license"
+  ],
+  "id": "route:us-sd:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-sd",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-mft-fees"
+   },
+   {
+    "source": "source:us-sd:sd-mft-hours"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-sd:lmft-supervision"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-sd:lpc-mh",
+  "fees": [
+   "fee:us-sd:lpcmh-application",
+   "fee:us-sd:lpcmh-license"
+  ],
+  "id": "route:us-sd:lpc-mh",
+  "kind": "original",
+  "name": "Licensed Professional Counselor-Mental Health (LPC-MH)",
+  "place": "place:us-sd",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-lpcmh-fees"
+   },
+   {
+    "source": "source:us-sd:sd-lpcmh-statute"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-sd:lpcmh-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-sd:lpcmh-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-sd:lpcmh-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-sd:pa",
+  "fees": [
+   "fee:us-sd:pa-application",
+   "fee:us-sd:pa-renewal"
+  ],
+  "id": "route:us-sd:pa",
+  "kind": "original",
+  "name": "Physician Assistant license",
+  "place": "place:us-sd",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-pa-fees"
+   },
+   {
+    "source": "source:us-sd:sd-pa-page"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-sd:pharmacist",
+  "fees": [
+   "fee:us-sd:pharm-initial",
+   "fee:us-sd:pharm-renewal"
+  ],
+  "id": "route:us-sd:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-sd",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-pharm-fees"
+   },
+   {
+    "source": "source:us-sd:sd-pharm-req"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-sd:physician",
+  "fees": [
+   "fee:us-sd:md-application",
+   "fee:us-sd:md-renewal"
+  ],
+  "id": "route:us-sd:physician",
+  "kind": "original",
+  "name": "Physician and surgeon license",
+  "place": "place:us-sd",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-md-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-sd:psychologist",
+  "fees": [
+   "fee:us-sd:psy-application",
+   "fee:us-sd:psy-initial",
+   "fee:us-sd:psy-renewal"
+  ],
+  "id": "route:us-sd:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-sd",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-psy-rules"
+   },
+   {
+    "source": "source:us-sd:sd-psy-initial"
+   },
+   {
+    "source": "source:us-sd:sd-psy-licensing"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-sd:psy-postdoc"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-sd:psy-oral"
+   }
+  ],
+  "type": "route"
+ }
+]

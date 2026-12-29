@@ -1,0 +1,155 @@
+[
+ {
+  "id": "source:us:aacp-tuition-2025",
+  "kind": "dataset",
+  "name": "2025-26 Tuition and Fees at U.S. Colleges and Schools of Pharmacy (average yearly Pharm.D. tuition: public resident, public nonresident, private)",
+  "place": "place:us",
+  "publisher": "American Association of Colleges of Pharmacy",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://public.tableau.com/app/profile/aacpdata/viz/2025-26TuitionandFeesatU_S_CollegesandSchoolsofPharmacy/TuitionandFeesDashboard"
+ },
+ {
+  "id": "source:us:aamc-tuition-2025",
+  "kind": "agency_page",
+  "name": "Tuition and student fees for first-year students, summary statistics 2013-14 through 2026-27 (data as of November 2026)",
+  "place": "place:us",
+  "publisher": "Association of American Medical Colleges",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.aamc.org/media/8381/download"
+ },
+ {
+  "id": "source:us:accesslex-aba-tuition-2025",
+  "kind": "dataset",
+  "name": "Thinking about law school: average annual full-time tuition, 2025 academic year (public resident, public nonresident, private)",
+  "place": "place:us",
+  "publisher": "AccessLex Institute (American Bar Association required disclosures)",
+  "retrieved": "2026-12-18",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.accesslex.org/sites/default/files/2026-09/AccessLex_ThinkingAboutLawSchool_Infographic_092526.pdf"
+ },
+ {
+  "id": "source:us:nces-digest-330-10",
+  "kind": "dataset",
+  "name": "NCES Digest of Education Statistics 2024, table 330.10: average undergraduate tuition and fees, by level and control of institution, through 2023-24",
+  "place": "place:us",
+  "publisher": "National Center for Education Statistics",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nces.ed.gov/programs/digest/d24/tables/dt24_330.10.asp"
+ },
+ {
+  "id": "source:us:nces-digest-330-50",
+  "kind": "dataset",
+  "name": "NCES Digest of Education Statistics 2022, table 330.50: average graduate tuition and required fees, by control of institution, through 2021-22",
+  "place": "place:us",
+  "publisher": "National Center for Education Statistics",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_330.50.asp"
+ },
+ {
+  "basis": "Average yearly tuition and required fees at 2-year colleges: public (in-district) to private nonprofit.",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "high": 20772,
+  "id": "tuition:us:associate",
+  "level": "associate",
+  "low": 3670,
+  "name": "Associate degree tuition, United States",
+  "per": "year",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nces-digest-330-10"
+   }
+  ],
+  "type": "tuition",
+  "year": "2023-24"
+ },
+ {
+  "basis": "Average yearly tuition and required fees at 4-year colleges: public (in-state) to private nonprofit.",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "high": 39408,
+  "id": "tuition:us:bachelors",
+  "level": "bachelors",
+  "low": 9872,
+  "name": "Bachelor's degree tuition, United States",
+  "per": "year",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nces-digest-330-10"
+   }
+  ],
+  "type": "tuition",
+  "year": "2023-24"
+ },
+ {
+  "basis": "Average yearly graduate tuition and required fees: public (in-state) to private nonprofit. Excludes professional doctorates such as medicine and law.",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "high": 29931,
+  "id": "tuition:us:graduate",
+  "level": "graduate",
+  "low": 12596,
+  "name": "Graduate degree tuition, United States",
+  "per": "year",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nces-digest-330-50"
+   }
+  ],
+  "type": "tuition",
+  "year": "2021-22"
+ },
+ {
+  "basis": "Average first-year tuition, fees and health insurance at US medical schools: public (resident) to private (resident).",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "high": 68313,
+  "id": "tuition:us:medicine",
+  "level": "medicine",
+  "low": 43016,
+  "name": "Medical school tuition, United States",
+  "per": "year",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:aamc-tuition-2025"
+   }
+  ],
+  "type": "tuition",
+  "year": "2025-26"
+ },
+ {
+  "basis": "Average yearly tuition: Pharm.D. programmes run from about $25,500 (public, in-state) to $47,900 (private); law schools from about $32,000 (public, resident) to $59,600 (private).",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "high": 59565,
+  "id": "tuition:us:professional",
+  "level": "professional",
+  "low": 25477,
+  "name": "Law and pharmacy degree tuition, United States",
+  "per": "year",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:aacp-tuition-2025"
+   },
+   {
+    "source": "source:us:accesslex-aba-tuition-2025"
+   }
+  ],
+  "type": "tuition",
+  "year": "2025-26"
+ }
+]

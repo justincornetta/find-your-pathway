@@ -1,0 +1,1237 @@
+[
+ {
+  "abbrev": "CMP",
+  "checked": "2026-12-04",
+  "id": "credential:world:cmp",
+  "issuer": "organization:world:eic",
+  "kind": "certification",
+  "name": "Certified Meeting Professional (CMP)",
+  "place": "place:world",
+  "renewal": {
+   "periodMonths": 60
+  },
+  "scope": "International certification for meeting and event professionals; recertify every five years.",
+  "sources": [
+   {
+    "source": "source:world:cmp-guide"
+   }
+  ],
+  "type": "credential",
+  "url": "https://www.eventscouncil.org/CMP"
+ },
+ {
+  "amount": 375,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:world:cmp",
+  "id": "fee:world:cmp-application",
+  "name": "CMP application",
+  "notes": "Confirm on eventscouncil.org.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:cmp-guide"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 535,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:world:cmp",
+  "id": "fee:world:cmp-exam",
+  "name": "CMP exam",
+  "notes": "Retake after 90 days; confirm on eventscouncil.org.",
+  "per": "attempt",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:cmp-guide"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:world:eic",
+  "kind": "certifying_body",
+  "name": "Events Industry Council (EIC)",
+  "place": "place:world",
+  "role": "Awards the Certified Meeting Professional (CMP), recognized internationally.",
+  "sources": [
+   {
+    "source": "source:world:cmp-guide"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.eventscouncil.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:cmp-exam",
+  "kind": "exam",
+  "name": "Pass the CMP exam",
+  "place": "place:world",
+  "refs": [
+   "credential:world:cmp"
+  ],
+  "sources": [
+   {
+    "source": "source:world:cmp-guide"
+   }
+  ],
+  "summary": "After the application is approved; one year to pass.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:communications-degree",
+  "kind": "degree",
+  "name": "Degree in journalism, communications or a related field",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-reporters"
+   }
+  ],
+  "summary": "Usually a bachelor's in journalism, communications, English or a related field; science reporting often adds a science background.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:ku-bachelors-length"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Three years in England, Wales and Northern Ireland; four in Scotland.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "locator": "Annex D",
+      "quote": "full-time honours degrees usually take place over three years; in Scotland, they take place over four years",
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:qld-qualifications"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Bachelor's degrees in Europe are typically three or four years of full-time study.",
+    "sources": [
+     {
+      "quote": "first cycle (typically 180-240 ECTS credits)",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "quote": "60 ECTS credits are the equivalent of a full year of study",
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:event-experience",
+  "kind": "experience_hours",
+  "name": "Event planning experience",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-event-planners"
+   }
+  ],
+  "summary": "Work organizing meetings, conferences or community events; the CMP asks for documented experience.",
+  "timing": "alongside",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:language-fluency",
+  "kind": "skill",
+  "name": "Professional fluency in two or more languages",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-translators"
+   }
+  ],
+  "summary": "Native-level command of the target language and strong command of the source; specialized terms for medical, research or legal work.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:portfolio",
+  "kind": "skill",
+  "name": "Portfolio of published work",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-writers"
+   }
+  ],
+  "summary": "Clips, episodes, designs or projects that show your work; often built through student media, freelancing or internships.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:production-experience",
+  "kind": "experience_hours",
+  "name": "Production experience",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-producers"
+   }
+  ],
+  "summary": "Work on shoots, edits or shows, often starting as an assistant or on independent projects.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 5,
+    "low": 0,
+    "note": "Usually less than five years of related work experience.",
+    "sources": [
+     {
+      "source": "source:world:bls-producers"
+     },
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Producers make ongoing shows and episodes; documentary filmmakers make standalone films, often over months or years.",
+    "role": "role:world:podcast-video-producer"
+   }
+  ],
+  "field": "media",
+  "id": "role:world:documentary-filmmaker",
+  "interests": [
+   "writing-and-media",
+   "creative-arts"
+  ],
+  "libraryOutcome": "anthro",
+  "name": "Documentary filmmaker",
+  "outlook": {
+   "growth": {
+    "code": "27-2012",
+    "percent": 4.0,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Producers and directors",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:podcast-video-producer",
+   "role:world:equity-advocate"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-producers"
+   }
+  ],
+  "summary": "Makes films about psychedelic history, research, policy and traditional practice, which raises consent and representation questions with Indigenous communities.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "field": "media",
+  "id": "role:world:editor",
+  "interests": [
+   "writing-and-media"
+  ],
+  "libraryOutcome": "philosophy",
+  "name": "Editor",
+  "outlook": {
+   "growth": {
+    "code": "27-3041",
+    "percent": -1.1,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Editors",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:journalist",
+   "role:world:writer-author"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-editors"
+   }
+  ],
+  "summary": "Shapes and checks writing for publications, journals, books and organizations, including fact-checking claims about psychedelics.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry",
+   "advocacy"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Event producers plan the whole event (venue, program, logistics); volunteer coordinators recruit and support the people who staff it.",
+    "role": "role:world:volunteer-coordinator"
+   }
+  ],
+  "field": "media",
+  "id": "role:world:event-producer",
+  "interests": [
+   "writing-and-media",
+   "community-and-organizing"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Conference and event producer",
+  "outlook": {
+   "growth": {
+    "code": "13-1121",
+    "percent": 5.8,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Meeting, convention, and event planners",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:volunteer-coordinator",
+   "role:world:event-harm-reduction-worker"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-event-planners"
+   }
+  ],
+  "summary": "Plans and runs conferences, summits and community events, such as psychedelic science conferences and student events.",
+  "supports": [
+   {
+    "library": "doubleblind",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "chacruna",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "drugscience",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "blossom",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "maps-events",
+    "why": "Conferences and community event calendars where media and event work happens"
+   },
+   {
+    "library": "breaking",
+    "why": "Conferences and community event calendars where media and event work happens"
+   },
+   {
+    "library": "ps27",
+    "why": "Conferences and community event calendars where media and event work happens"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry"
+  ],
+  "checked": "2026-12-04",
+  "field": "media",
+  "id": "role:world:graphic-designer",
+  "interests": [
+   "writing-and-media",
+   "creative-arts"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Graphic or visual designer",
+  "outlook": {
+   "growth": {
+    "code": "27-1024",
+    "percent": -1.7,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Graphic designers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:marketing-communications"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-graphic-designers"
+   }
+  ],
+  "summary": "Designs brands, publications, educational materials and data visuals for psychedelic organizations, research groups and campaigns.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Journalists report independently on what is happening, including criticism; science communicators explain research to the public, often from inside a lab, university or organization.",
+    "role": "role:world:science-communicator"
+   },
+   {
+    "difference": "Marketing and communications staff speak for an organization; journalists report on organizations from the outside.",
+    "role": "role:world:marketing-communications"
+   }
+  ],
+  "field": "media",
+  "id": "role:world:journalist",
+  "interests": [
+   "writing-and-media"
+  ],
+  "libraryOutcome": "philosophy",
+  "name": "Journalist or reporter",
+  "outlook": {
+   "growth": {
+    "code": "27-3023",
+    "percent": -5.9,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "News analysts, reporters, and journalists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:science-communicator",
+   "role:world:editor"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-reporters"
+   }
+  ],
+  "summary": "Reports on psychedelic science, policy, business and culture for news outlets, magazines and newsletters; accuracy and source handling matter as much as the story.",
+  "supports": [
+   {
+    "library": "doubleblind",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "chacruna",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "drugscience",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "blossom",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "maps-events",
+    "why": "Conferences and community event calendars where media and event work happens"
+   },
+   {
+    "library": "breaking",
+    "why": "Conferences and community event calendars where media and event work happens"
+   },
+   {
+    "library": "ps27",
+    "why": "Conferences and community event calendars where media and event work happens"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "industry",
+   "advocacy"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Marketing and communications staff speak for an organization; journalists report on organizations from the outside.",
+    "role": "role:world:journalist"
+   }
+  ],
+  "field": "media",
+  "id": "role:world:marketing-communications",
+  "interests": [
+   "writing-and-media"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Marketing and communications specialist",
+  "outlook": {
+   "growth": {
+    "code": "27-3031",
+    "percent": 1.8,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Public relations specialists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:social-media-manager",
+   "role:world:business-development"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-pr"
+   }
+  ],
+  "summary": "Tells an organization's story to the public, press and partners, within the advertising rules that apply to medicines, clinics and regulated products.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Producers make ongoing shows and episodes; documentary filmmakers make standalone films, often over months or years.",
+    "role": "role:world:documentary-filmmaker"
+   }
+  ],
+  "field": "media",
+  "id": "role:world:podcast-video-producer",
+  "interests": [
+   "writing-and-media",
+   "creative-arts"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Podcast or video producer",
+  "outlook": {
+   "growth": {
+    "code": "27-2012",
+    "percent": 4.0,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Producers and directors",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:documentary-filmmaker",
+   "role:world:science-communicator"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-producers"
+   }
+  ],
+  "summary": "Produces podcasts, video series and livestreams: booking guests, recording, editing and publishing.",
+  "supports": [
+   {
+    "library": "doubleblind",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "chacruna",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "drugscience",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "blossom",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "maps-events",
+    "why": "Conferences and community event calendars where media and event work happens"
+   },
+   {
+    "library": "breaking",
+    "why": "Conferences and community event calendars where media and event work happens"
+   },
+   {
+    "library": "ps27",
+    "why": "Conferences and community event calendars where media and event work happens"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "education",
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Journalists report independently on what is happening, including criticism; science communicators explain research to the public, often from inside a lab, university or organization.",
+    "role": "role:world:journalist"
+   }
+  ],
+  "field": "media",
+  "id": "role:world:science-communicator",
+  "interests": [
+   "writing-and-media",
+   "teaching-and-training"
+  ],
+  "libraryOutcome": "researcher",
+  "name": "Science communicator or public educator",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:journalist",
+   "role:world:psychedelic-studies-professor"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-writers"
+   }
+  ],
+  "summary": "Explains psychedelic research to the public through talks, articles, videos and social media, often while working as a researcher or educator.",
+  "supports": [
+   {
+    "library": "doubleblind",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "chacruna",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "drugscience",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "blossom",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "maps-events",
+    "why": "Conferences and community event calendars where media and event work happens"
+   },
+   {
+    "library": "breaking",
+    "why": "Conferences and community event calendars where media and event work happens"
+   },
+   {
+    "library": "ps27",
+    "why": "Conferences and community event calendars where media and event work happens"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "advocacy"
+  ],
+  "checked": "2026-12-04",
+  "field": "media",
+  "id": "role:world:social-media-manager",
+  "interests": [
+   "writing-and-media"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Social media and community manager",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:marketing-communications",
+   "role:world:student-organizer"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-pr"
+   }
+  ],
+  "summary": "Runs an organization's social channels and online community, including moderation and safe messaging about drug use.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical",
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "field": "media",
+  "id": "role:world:translator-interpreter",
+  "interests": [
+   "writing-and-media"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Translator or interpreter",
+  "outlook": {
+   "growth": {
+    "code": "27-3091",
+    "percent": 2.0,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Interpreters and translators",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:clinical-research-coordinator",
+   "role:world:science-communicator"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-translators"
+   }
+  ],
+  "summary": "Translates research, consent forms, trainings and media, or interprets in clinical and trial settings; essential as psychedelic care goes global.",
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "media",
+  "id": "role:world:writer-author",
+  "interests": [
+   "writing-and-media"
+  ],
+  "libraryOutcome": "philosophy",
+  "name": "Writer or author",
+  "outlook": {
+   "growth": {
+    "code": "27-3043",
+    "percent": -0.3,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Writers and authors",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:editor",
+   "role:world:journalist"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-writers"
+   }
+  ],
+  "summary": "Writes books, essays, guides and content about psychedelics, from memoir and history to practical guides.",
+  "supports": [
+   {
+    "library": "doubleblind",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "chacruna",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "drugscience",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "blossom",
+    "why": "Psychedelic media, education and research outlets"
+   },
+   {
+    "library": "maps-events",
+    "why": "Conferences and community event calendars where media and event work happens"
+   },
+   {
+    "library": "breaking",
+    "why": "Conferences and community event calendars where media and event work happens"
+   },
+   {
+    "library": "ps27",
+    "why": "Conferences and community event calendars where media and event work happens"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "route:world:designer-typical",
+  "kind": "typical",
+  "name": "Typical road to graphic design",
+  "place": "place:world",
+  "role": "role:world:graphic-designer",
+  "sources": [
+   {
+    "source": "source:world:bls-graphic-designers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:graphic-design-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:portfolio"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:editor-typical",
+  "kind": "typical",
+  "name": "Typical road to editing",
+  "place": "place:world",
+  "role": "role:world:editor",
+  "sources": [
+   {
+    "source": "source:world:bls-editors"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:communications-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:portfolio"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-18",
+  "credential": "credential:world:cmp",
+  "fees": [
+   "fee:world:cmp-application",
+   "fee:world:cmp-exam"
+  ],
+  "id": "route:world:event-producer-typical",
+  "kind": "typical",
+  "name": "Typical road to event production",
+  "place": "place:world",
+  "role": "role:world:event-producer",
+  "sources": [
+   {
+    "source": "source:world:bls-event-planners"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:bachelors-any"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:event-experience"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:cmp-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "route:world:filmmaker-typical",
+  "kind": "typical",
+  "name": "Typical road to documentary filmmaking",
+  "place": "place:world",
+  "role": "role:world:documentary-filmmaker",
+  "sources": [
+   {
+    "source": "source:world:bls-producers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:bachelors-any"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:production-experience"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:access-benefit-sharing"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:journalist-typical",
+  "kind": "typical",
+  "name": "Typical road to journalism",
+  "place": "place:world",
+  "role": "role:world:journalist",
+  "sources": [
+   {
+    "source": "source:world:bls-reporters"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:communications-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:portfolio"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:marketing-typical",
+  "kind": "typical",
+  "name": "Typical road to marketing and communications",
+  "place": "place:world",
+  "role": "role:world:marketing-communications",
+  "sources": [
+   {
+    "source": "source:world:bls-pr"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:communications-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:portfolio"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:producer-typical",
+  "kind": "typical",
+  "name": "Typical road to podcast and video production",
+  "place": "place:world",
+  "role": "role:world:podcast-video-producer",
+  "sources": [
+   {
+    "source": "source:world:bls-producers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:production-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:portfolio"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "route:world:scicomm-typical",
+  "kind": "typical",
+  "name": "Typical road to science communication",
+  "place": "place:world",
+  "role": "role:world:science-communicator",
+  "sources": [
+   {
+    "source": "source:world:bls-writers"
+   }
+  ],
+  "steps": [
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 1,
+    "requirement": "requirement:world:communications-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:portfolio"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "route:world:social-media-typical",
+  "kind": "typical",
+  "name": "Typical road to social media and community management",
+  "place": "place:world",
+  "role": "role:world:social-media-manager",
+  "sources": [
+   {
+    "source": "source:world:bls-pr"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:communications-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:portfolio"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:translator-typical",
+  "kind": "typical",
+  "name": "Typical road to translation and interpreting",
+  "place": "place:world",
+  "role": "role:world:translator-interpreter",
+  "sources": [
+   {
+    "source": "source:world:bls-translators"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:language-fluency"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:portfolio"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "route:world:writer-typical",
+  "kind": "typical",
+  "name": "Typical road to writing",
+  "place": "place:world",
+  "role": "role:world:writer-author",
+  "sources": [
+   {
+    "source": "source:world:bls-writers"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:portfolio"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:communications-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:world:bls-editors",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Editors",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/media-and-communication/editors.htm"
+ },
+ {
+  "id": "source:world:bls-event-planners",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Meeting, Convention, and Event Planners",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/business-and-financial/meeting-convention-and-event-planners.htm"
+ },
+ {
+  "id": "source:world:bls-graphic-designers",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Graphic Designers",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm"
+ },
+ {
+  "id": "source:world:bls-pr",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Public Relations Specialists",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/media-and-communication/public-relations-specialists.htm"
+ },
+ {
+  "id": "source:world:bls-producers",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Producers and Directors",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/entertainment-and-sports/producers-and-directors.htm"
+ },
+ {
+  "id": "source:world:bls-reporters",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: News Analysts, Reporters, and Journalists",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/media-and-communication/reporters-correspondents-and-broadcast-news-analysts.htm"
+ },
+ {
+  "id": "source:world:bls-translators",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Interpreters and Translators",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/media-and-communication/interpreters-and-translators.htm"
+ },
+ {
+  "id": "source:world:bls-writers",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Writers and Authors",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm"
+ },
+ {
+  "id": "source:world:cmp-guide",
+  "kind": "agency_page",
+  "name": "Events Industry Council: fees and requirements",
+  "notes": "Fee figures; confirm on eventscouncil.org.",
+  "place": "place:world",
+  "publisher": "Events Industry Council (CMP program)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cmp.eventscouncil.org/apply/"
+ }
+]

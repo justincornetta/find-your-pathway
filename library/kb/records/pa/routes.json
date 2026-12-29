@@ -1,0 +1,141 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:pa:enfermera",
+  "id": "route:pa:enfermera",
+  "kind": "original",
+  "name": "Nurse with idoneidad (Panama)",
+  "place": "place:pa",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:pa:idoneidad-enfermera"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:pa:licenciatura-enfermeria"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:pa:enfermeria-internado"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:pa:farmaceutico",
+  "fees": [
+   "fee:pa:far-filing",
+   "fee:pa:far-collect"
+  ],
+  "id": "route:pa:farmaceutico",
+  "kind": "original",
+  "name": "Pharmacist idoneidad",
+  "place": "place:pa",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:pa:conalfarm-faq"
+   },
+   {
+    "source": "source:pa:cts-requisitos"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:pa:farm-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:pa:medico",
+  "fees": [
+   "fee:pa:md-collect"
+  ],
+  "id": "route:pa:medico",
+  "kind": "original",
+  "name": "Physician idoneidad and licence (Consejo Técnico de Salud)",
+  "place": "place:pa",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:pa:cts-requisitos"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:pa:psicologo",
+  "fees": [
+   "fee:pa:psi-licenciatura"
+  ],
+  "id": "route:pa:psicologo",
+  "kind": "original",
+  "name": "Psychologist certificate of professional fitness (idoneidad)",
+  "place": "place:pa",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:pa:ley-55-2002"
+   },
+   {
+    "source": "source:pa:ctp-idoneidad"
+   },
+   {
+    "source": "source:pa:panamadigital-psi"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:pa:licenciatura-psicologia"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:pa:trabajador-social",
+  "id": "route:pa:trabajador-social",
+  "kind": "original",
+  "name": "Social worker certificate of idoneidad",
+  "place": "place:pa",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:pa:ley-17-1981"
+   },
+   {
+    "source": "source:pa:ley-16-2009"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:pa:licenciatura-ts"
+   }
+  ],
+  "type": "route"
+ }
+]

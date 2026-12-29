@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:dk:noesis",
+  "kind": "research",
+  "name": "NOESIS, Copenhagen University Clinic for Psychedelic Research",
+  "notes": "Contact the clinic lead about research and student involvement.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:dk",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychologist",
+   "role:world:trial-session-therapist",
+   "role:world:psychedelic-researcher",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:clinical-research-coordinator"
+  ],
+  "role": "A psychology department research clinic studying psilocybin therapy, working with Rigshospitalet's Neurobiology Research Unit; leads an EU-funded (6.5 million euro) project on psilocybin therapy for incurable illness.",
+  "sources": [
+   {
+    "source": "source:dk:ku-noesis"
+   }
+  ],
+  "type": "organization",
+  "url": "https://psy.ku.dk/noesis/"
+ }
+]

@@ -1,0 +1,43 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ct:yale-ypps",
+  "kind": "research_center",
+  "name": "Yale Program for Psychedelic Science (incl. the ENACT lab)",
+  "notes": "The ENACT lab runs a psychedelic medicine fellowship for clinician-scientists and facilitation training for study therapists (not a practice certification). The research unit supports postdoctoral fellows and students. Connecticut's Department of Mental Health and Addiction Services funds one study.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-ct",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:psychiatrist",
+   "role:world:trial-session-therapist",
+   "role:world:clinical-research-coordinator",
+   "role:world:clinical-research-nurse",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:research-technician"
+  ],
+  "role": "Yale's psychedelic research community: trials of psilocybin for OCD and depression, MDMA brain imaging in PTSD, and a state-funded psilocybin study across diagnoses, run partly on a research inpatient unit at the Connecticut Mental Health Center.",
+  "sources": [
+   {
+    "source": "source:us-ct:yale-ypps"
+   },
+   {
+    "source": "source:us-ct:yale-ypps-research"
+   },
+   {
+    "source": "source:us-ct:yale-enact"
+   },
+   {
+    "source": "source:us-ct:yale-enact-about"
+   },
+   {
+    "source": "source:us-ct:yale-cnru"
+   }
+  ],
+  "type": "organization",
+  "url": "https://medicine.yale.edu/psychiatry/research/clinics-and-programs/psychedelic/"
+ }
+]

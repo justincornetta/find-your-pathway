@@ -1,0 +1,128 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates social workers in Costa Rica.",
+  "id": "term:cr:coltras",
+  "name": "COLTRAS",
+  "place": "place:cr",
+  "refs": [
+   "issuer:cr:coltras"
+  ],
+  "sources": [
+   {
+    "source": "source:cr:coltras-afiliacion"
+   }
+  ],
+  "stands": "Colegio de Trabajadores Sociales de Costa Rica",
+  "type": "term",
+  "url": "https://trabajosocial.or.cr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Costa Rica's council of public university rectors, which recognizes foreign degrees.",
+  "id": "term:cr:conare",
+  "name": "CONARE",
+  "place": "place:cr",
+  "refs": [
+   "credential:cr:psicologo"
+  ],
+  "sources": [
+   {
+    "source": "source:cr:cppcr-incorporation"
+   }
+  ],
+  "stands": "Consejo Nacional de Rectores",
+  "type": "term",
+  "url": "https://www.conare.ac.cr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates psychologists in Costa Rica.",
+  "id": "term:cr:cppcr",
+  "name": "CPPCR",
+  "place": "place:cr",
+  "refs": [
+   "issuer:cr:cppcr"
+  ],
+  "sources": [
+   {
+    "source": "source:cr:cppcr-incorporation"
+   }
+  ],
+  "stands": "Colegio de Profesionales en Psicología de Costa Rica",
+  "type": "term",
+  "url": "https://psicologiacr.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for the Costa Rican colón.",
+  "id": "term:cr:crc",
+  "name": "CRC",
+  "place": "place:cr",
+  "refs": [
+   "credential:cr:psicologo"
+  ],
+  "sources": [
+   {
+    "source": "source:cr:cppcr-incorporation"
+   }
+  ],
+  "stands": "Costa Rican colones",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Costa Rica's medical knowledge exam for licensure.",
+  "id": "term:cr:ecom",
+  "name": "ECOM",
+  "place": "place:cr",
+  "refs": [
+   "credential:cr:medico"
+  ],
+  "sources": [
+   {
+    "source": "source:cr:cmc-incorporacion"
+   }
+  ],
+  "stands": "Examen de Conocimientos Médicos (ECOM-CR)",
+  "type": "term",
+  "url": "https://medicos.cr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Costa Rica's national institute on alcoholism and drug dependence.",
+  "id": "term:cr:iafa",
+  "name": "IAFA",
+  "place": "place:cr",
+  "refs": [
+   "question:cr:addiction-credential"
+  ],
+  "sources": [
+   {
+    "source": "source:cr:ley-8204"
+   }
+  ],
+  "stands": "Instituto sobre Alcoholismo y Farmacodependencia",
+  "type": "term",
+  "url": "https://www.iafa.go.cr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Costa Rica's largest public university.",
+  "id": "term:cr:ucr",
+  "name": "UCR",
+  "place": "place:cr",
+  "refs": [
+   "organization:cr:ucr-psilocybe-project"
+  ],
+  "sources": [
+   {
+    "source": "source:cr:ucr-c5990"
+   }
+  ],
+  "stands": "Universidad de Costa Rica",
+  "type": "term",
+  "url": "https://www.ucr.ac.cr"
+ }
+]

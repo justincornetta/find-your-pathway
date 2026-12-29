@@ -1,0 +1,106 @@
+[
+ {
+  "about": [
+   "credential:us-vi:cisw"
+  ],
+  "askOf": "issuer:us-vi:bswl",
+  "checked": "2026-12-04",
+  "id": "question:us-vi:cisw-renewal-verify",
+  "name": "Is the CISW renewal fee the same as the $195 license fee?",
+  "notes": "Parked Dec 7, 2026: DLCA lists $195 for a CISW license and says licenses run two years, but not whether renewal costs the same. Ask the Board of Social Work Licensure.",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-sw-req"
+   }
+  ],
+  "status": "parked",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-vi:pa"
+  ],
+  "askOf": "issuer:us-vi:bme",
+  "checked": "2026-12-04",
+  "id": "question:us-vi:pa-renewal-verify",
+  "name": "What do physician assistant license issuance and renewal cost?",
+  "notes": "Parked Dec 7, 2026: 27 V.I.C. § 50f leaves renewal fees to the board, and only the $125 application fee is published. Ask the Board of Medical Examiners.",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-bme-ua"
+   },
+   {
+    "source": "source:us-vi:vi-pa-app"
+   }
+  ],
+  "status": "parked",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:us-vi:bopc"
+  ],
+  "checked": "2026-12-04",
+  "id": "question:us-vi:peer-credential",
+  "name": "Does the U.S. Virgin Islands have any peer specialist certification? None was found from the Department of Health or a regional board.",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-sw-req"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-vi:pharmacist"
+  ],
+  "answer": "Every year, for $80, paid between December 1 and 31 (27 V.I.C. § 148).",
+  "answered": "2026-12-07",
+  "askOf": "issuer:us-vi:bop",
+  "checked": "2026-12-04",
+  "id": "question:us-vi:pharm-renewal-verify",
+  "name": "How often does a pharmacist license renew, and for how much?",
+  "notes": "The application and the code sections reviewed give no pharmacist renewal amount.",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-pharm-app"
+   },
+   {
+    "source": "source:us-vi:vi-27-148"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-vi:psychologist"
+  ],
+  "answer": "At least $250 for the original license; licenses run two years and renew for $300 ($250 for associate psychologists), plus $50 if late.",
+  "answered": "2026-12-07",
+  "askOf": "issuer:us-vi:bpe",
+  "checked": "2026-12-04",
+  "id": "question:us-vi:psy-renewal-verify",
+  "name": "What does the psychology board charge to issue and renew a license, and how often does it renew?",
+  "notes": "The application lists only the $125 application fee.",
+  "place": "place:us-vi",
+  "sources": [
+   {
+    "source": "source:us-vi:vi-psy-app"
+   },
+   {
+    "source": "source:us-vi:vi-psy-board-faq"
+   },
+   {
+    "source": "source:us-vi:vi-psy-board-renew"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ }
+]

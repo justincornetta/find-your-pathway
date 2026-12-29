@@ -1,0 +1,129 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-dc:bar-admissions",
+  "kind": "board",
+  "name": "District of Columbia bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-dc:bomed",
+  "kind": "board",
+  "name": "DC Board of Medicine",
+  "notes": "Licenses physicians and, through an advisory committee, physician assistants.",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-bomed-regs"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dchealth.dc.gov/bomed"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-dc:bomft",
+  "kind": "board",
+  "name": "DC Board of Marriage and Family Therapy",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-mft-regs"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dchealth.dc.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-dc:bon",
+  "kind": "board",
+  "name": "DC Board of Nursing",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-hora"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dchealth.dc.gov/node/149382"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-dc:bopc",
+  "kind": "board",
+  "name": "DC Board of Professional Counseling",
+  "notes": "Licenses professional and graduate professional counselors and certifies addiction counselors; DC Health credentials now renew every two years in the holder's birth month.",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-pc-page"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dchealth.dc.gov/service/professional-counseling-licensing"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-dc:bopharm",
+  "kind": "board",
+  "name": "DC Board of Pharmacy",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-pharm-checklist"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dchealth.dc.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-dc:bopsy",
+  "kind": "board",
+  "name": "DC Board of Psychology",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-3-1208-82"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dchealth.dc.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-dc:bosw",
+  "kind": "board",
+  "name": "DC Board of Social Work",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-3-1208-04"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dchealth.dc.gov/service/social-work-licensing"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-dc:dbh",
+  "kind": "agency",
+  "name": "DC Department of Behavioral Health (DBH)",
+  "place": "place:us-dc",
+  "sources": [
+   {
+    "source": "source:us-dc:dc-dbh-peer"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dbh.dc.gov"
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ht:infirmiere",
+  "fees": [
+   "fee:ht:infirmiere-permis"
+  ],
+  "id": "route:ht:infirmiere",
+  "kind": "original",
+  "name": "Nurse with practice permit (Haiti)",
+  "place": "place:ht",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ht:mspp-dfpss-manual"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ht:sciences-infirmieres"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ht:examen-etat-infirmier"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ht:service-social"
+   }
+  ],
+  "type": "route"
+ }
+]

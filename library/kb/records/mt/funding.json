@@ -1,0 +1,33 @@
+[
+ {
+  "amount": {
+   "currency": "EUR",
+   "high": 798.81,
+   "low": 565.87,
+   "per": "year"
+  },
+  "checked": "2026-12-28",
+  "covers": "A yearly grant plus a stipend paid every four weeks, ten times a year. For a University of Malta degree the yearly grant is €565.87 for general courses and €798.81 for prescribed or high-priority ones, and the stipend is higher for prescribed and high-priority courses. Amounts rise each February with the cost-of-living adjustment.",
+  "eligibility": "Students at approved post-secondary, vocational and tertiary institutions who meet the scheme regulations. Apply and confirm online between 30 September and 31 December to be paid from the start of the year.",
+  "id": "funding:mt:students-maintenance-grants",
+  "kind": "stipend",
+  "levels": [
+   "associate",
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Students' Maintenance Grants (student stipend)",
+  "place": "place:mt",
+  "provider": "Students' Maintenance Grants Board, Ministry for Education",
+  "sources": [
+   {
+    "source": "source:mt:smg-overview"
+   },
+   {
+    "source": "source:mt:servizz-smg"
+   }
+  ],
+  "type": "funding",
+  "url": "https://stipendsandgrants.gov.mt/en/?p=9102"
+ }
+]

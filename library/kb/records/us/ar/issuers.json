@@ -1,0 +1,128 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ar:abec",
+  "kind": "board",
+  "name": "Arkansas Board of Examiners in Counseling and Marriage and Family Therapy",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:abec-home"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://healthy.arkansas.gov/boards-commissions/boards/examiners-in-counseling-arkansas-state-board/"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-ar:bar-admissions",
+  "kind": "board",
+  "name": "Arkansas bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ar:dhs",
+  "kind": "agency",
+  "name": "Arkansas Department of Human Services, Office of Substance Abuse and Mental Health",
+  "notes": "Runs the Arkansas Peer Specialist Program; NAADAC is its approved certifying entity.",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:dhs-peer-certified"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://humanservices.arkansas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ar:medical-board",
+  "kind": "board",
+  "name": "Arkansas State Medical Board",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:asmb-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://armedicalboard.adh.arkansas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ar:nursing-board",
+  "kind": "board",
+  "name": "Arkansas State Board of Nursing (ASBN)",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:asbn-aprn"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://healthy.arkansas.gov/programs-services/topics/arsbn-adv.-practice"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ar:pharmacy-board",
+  "kind": "board",
+  "name": "Arkansas State Board of Pharmacy",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:asbp-intern"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://healthy.arkansas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ar:psychology-board",
+  "kind": "board",
+  "name": "Arkansas Psychology Board",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:psych-applicants"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://psychologyboard.arkansas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ar:sbeadac",
+  "kind": "board",
+  "name": "Arkansas State Board of Examiners of Alcoholism and Drug Abuse Counselors (SBEADAC)",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:sbeadac-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://healthy.arkansas.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ar:swlb",
+  "kind": "board",
+  "name": "Arkansas Social Work Licensing Board",
+  "place": "place:us-ar",
+  "sources": [
+   {
+    "source": "source:us-ar:swlb-home"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://healthy.arkansas.gov/programs-services/topics/arkansas-social-work-licensing-board"
+ }
+]

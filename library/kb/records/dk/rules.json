@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Act on Euphoriant Substances; Executive Order 405/2026, List A",
+  "id": "rule:dk:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:dk",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:dk:bek-euforiserende"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal. Psilocybin, psilocin and mushrooms or spores containing them are on List A, which may not exist in Denmark except by special permit, and the other psychedelics are controlled; possession for personal use is an offence usually punished by a fine. Use is allowed only for medical or scientific purposes under permit.",
+  "type": "rule"
+ }
+]

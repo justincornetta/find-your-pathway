@@ -1,0 +1,118 @@
+[
+ {
+  "amount": 750,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "BBD",
+  "for": "credential:bb:counselling-psychologist",
+  "id": "fee:bb:cp-annual",
+  "name": "Annual registration fee",
+  "notes": "Doubled if not paid in January.",
+  "per": "year",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:bb:cap-373"
+   },
+   {
+    "source": "source:bb:cap-372c"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 750,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "BBD",
+  "for": "credential:bb:counselling-psychologist",
+  "id": "fee:bb:cp-first",
+  "name": "First registration fee (psychologist)",
+  "notes": "Reduced by one-twelfth for each month after June.",
+  "per": "once",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:bb:cap-373"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 750,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "BBD",
+  "for": "credential:bb:pharmacist",
+  "id": "fee:bb:pharm-annual",
+  "name": "Annual registration fee",
+  "per": "year",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:bb:cap-373"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 750,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "BBD",
+  "for": "credential:bb:pharmacist",
+  "id": "fee:bb:pharm-first",
+  "name": "First registration fee",
+  "per": "once",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:bb:cap-373"
+   },
+   {
+    "source": "source:bb:cap-372d"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 750,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "BBD",
+  "for": "credential:bb:clinical-psychologist",
+  "id": "fee:bb:psy-annual",
+  "name": "Annual registration fee",
+  "per": "year",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:bb:cap-373"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 750,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "BBD",
+  "for": "credential:bb:clinical-psychologist",
+  "id": "fee:bb:psy-first",
+  "name": "First registration fee (psychologist)",
+  "per": "once",
+  "place": "place:bb",
+  "sources": [
+   {
+    "source": "source:bb:cap-373"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

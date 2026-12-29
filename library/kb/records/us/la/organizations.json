@@ -1,0 +1,60 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-la:lsuhs-psychedelic-trials",
+  "kind": "research_center",
+  "name": "LSU Health Shreveport psychedelic trial suite (Louisiana Addiction Research Center)",
+  "notes": "PhD students in pharmacology, toxicology and neuroscience have designed its trial protocols; the team includes psychiatrists, neuropsychologists, coordinators and regulatory staff.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-la",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-coordinator",
+   "role:world:pharmacologist",
+   "role:world:psychiatrist",
+   "role:world:regulatory-affairs-specialist",
+   "role:world:addiction-counselor"
+  ],
+  "role": "A 10-room trial suite for psychedelic and ketamine studies with brain imaging, running a psilocybin trial for methamphetamine use disorder and other psychedelic compound trials.",
+  "sources": [
+   {
+    "source": "source:us-la:lsuhs-trial-suite"
+   },
+   {
+    "source": "source:us-la:lsuhs-murnane-lab"
+   }
+  ],
+  "type": "organization",
+  "url": "https://research.lsuhs.edu/tools/innovation-tech-transfer/advancing-military-medicine/advanced-clinical-trial-suite-for-psychedelic-therapeutics-and-behavioral-health-research"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-la:psychedelic-therapy-initiative",
+  "kind": "government",
+  "name": "Louisiana Psychedelic-Assisted Therapy Initiative (Department of Health)",
+  "notes": "Effective August 1, 2026; no new state appropriation. Participating centers must report yearly to the Department of Health.",
+  "place": "place:us-la",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:addiction-counselor",
+   "role:world:regulatory-affairs-specialist",
+   "role:world:policy-analyst",
+   "role:world:government-regulator"
+  ],
+  "role": "A 2026 state initiative that tracks academic health centers running ibogaine, MDMA and psilocybin studies for addiction and treatment-resistant conditions, helps parishes use opioid settlement money to enroll patients, and lets centers form drug development consortia.",
+  "sources": [
+   {
+    "source": "source:us-la:la-rs-28-211"
+   },
+   {
+    "source": "source:us-la:la-rs-28-212"
+   }
+  ],
+  "type": "organization",
+  "url": "https://legis.la.gov/Legis/Law.aspx?d=85122"
+ }
+]

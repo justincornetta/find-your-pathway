@@ -1,0 +1,135 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-id:bar-admissions",
+  "kind": "board",
+  "name": "Idaho bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-id:cou-board",
+  "kind": "board",
+  "name": "Idaho Licensing Board of Professional Counselors and Marriage and Family Therapists",
+  "notes": "Licenses LPCs, LCPCs, LAMFTs and LMFTs within the Division of Occupational and Professional Licenses (DOPL).",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-cou-board"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dopl.idaho.gov/cou/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-id:dhw",
+  "kind": "board",
+  "name": "Idaho Department of Health and Welfare (DHW), Division of Behavioral Health",
+  "notes": "Sets peer support specialist certification rules; a contractor administers the process.",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-dhw-peer"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://healthandwelfare.idaho.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-id:ibadcc",
+  "kind": "board",
+  "name": "Idaho Board of Alcohol/Drug Counselor Certification (IBADCC)",
+  "notes": "Nonprofit IC&RC member board for addiction counselors, prevention specialists and recovery coaches.",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-dhw-recovery"
+   },
+   {
+    "source": "source:us-id:id-ibadcc-adc"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ibadcc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-id:medicine-board",
+  "kind": "board",
+  "name": "Idaho Board of Medicine",
+  "notes": "Licenses MDs, DOs and physician assistants.",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-bom-rules"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dopl.idaho.gov/bom/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-id:nursing-board",
+  "kind": "board",
+  "name": "Idaho Board of Nursing",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-bon-rules"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dopl.idaho.gov/bon/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-id:pharmacy-board",
+  "kind": "board",
+  "name": "Idaho Board of Pharmacy",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-bop-pharmacists"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dopl.idaho.gov/bop/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-id:psychology-board",
+  "kind": "board",
+  "name": "Idaho Board of Psychologist Examiners",
+  "notes": "Also certifies prescribing psychologists, one of the few US boards to do so.",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-54-2307"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dopl.idaho.gov/psy/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-id:sw-board",
+  "kind": "board",
+  "name": "Idaho Board of Social Work Examiners",
+  "place": "place:us-id",
+  "sources": [
+   {
+    "source": "source:us-id:id-swo-board"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dopl.idaho.gov/swo/"
+ }
+]

@@ -1,0 +1,450 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ak:aprn",
+  "fees": [
+   "fee:us-ak:aprn-application",
+   "fee:us-ak:aprn-license",
+   "fee:us-ak:aprn-rx-controlled"
+  ],
+  "id": "route:us-ak:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN) license with prescriptive authority",
+  "place": "place:us-ak",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-ak:aprn-app"
+   },
+   {
+    "source": "source:us-ak:aprn-instructions"
+   },
+   {
+    "source": "source:us-ak:aanp-ak"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ak:aprn-rn"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ak:rx-pharmacology"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-ak:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-ak:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-ak:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Alaska)",
+  "place": "place:us-ak",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ak:cdc-ii",
+  "fees": [
+   "fee:us-ak:cdc-ii-initial",
+   "fee:us-ak:cdc-ii-recert"
+  ],
+  "id": "route:us-ak:cdc-ii",
+  "kind": "original",
+  "name": "Chemical Dependency Counselor II (CDC II)",
+  "place": "place:us-ak",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-ak:post-disclosure"
+   },
+   {
+    "source": "source:us-ak:impactce-ak"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-ak:cdc-ii-hours"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ak:cdc-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ak:cdc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ak:lcsw",
+  "fees": [
+   "fee:us-ak:lcsw-license",
+   "fee:us-ak:lcsw-renewal"
+  ],
+  "id": "route:us-ak:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-ak",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-ak:csw-faq"
+   },
+   {
+    "source": "source:us-ak:csw-exam-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ak:lcsw-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ak:lpc",
+  "fees": [
+   "fee:us-ak:lpc-application",
+   "fee:us-ak:lpc-license",
+   "fee:us-ak:lpc-renewal"
+  ],
+  "id": "route:us-ak:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-ak",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-ak:pco-exam-app"
+   },
+   {
+    "source": "source:us-ak:pco-faq"
+   },
+   {
+    "source": "source:us-ak:pco-regs-2026"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ak:associate-counselor"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ak:lpc-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:nce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ak:mft",
+  "fees": [
+   "fee:us-ak:mft-application",
+   "fee:us-ak:mft-license"
+  ],
+  "id": "route:us-ak:mft",
+  "kind": "original",
+  "name": "Licensed Marital and Family Therapist (MFT)",
+  "place": "place:us-ak",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-ak:mft-exams"
+   },
+   {
+    "source": "source:us-ak:mft-statutes"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ak:mft-associate"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ak:mft-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:amftrb"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-ak:mft-jurisprudence"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ak:pa",
+  "fees": [
+   "fee:us-ak:pa-application",
+   "fee:us-ak:pa-license",
+   "fee:us-ak:pa-collab-plan-fee"
+  ],
+  "id": "route:us-ak:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-ak",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-ak:med-4226"
+   },
+   {
+    "source": "source:us-ak:med-4892"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ak:pa-collab-plan"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ak:peer-support",
+  "fees": [
+   "fee:us-ak:peer-application",
+   "fee:us-ak:peer-renewal"
+  ],
+  "id": "route:us-ak:peer-support",
+  "kind": "original",
+  "name": "Peer Support Professional certification",
+  "place": "place:us-ak",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-ak:doh-peer"
+   },
+   {
+    "source": "source:us-ak:impactce-ak"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ak:peer-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ak:pharmacist",
+  "fees": [
+   "fee:us-ak:pharm-application",
+   "fee:us-ak:pharm-license",
+   "fee:us-ak:pharm-renewal"
+  ],
+  "id": "route:us-ak:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license by examination",
+  "place": "place:us-ak",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-ak:pha-exam-app"
+   },
+   {
+    "source": "source:us-ak:ttuhsc-pharm"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ak:intern-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ak:physician",
+  "fees": [
+   "fee:us-ak:physician-application",
+   "fee:us-ak:physician-license"
+  ],
+  "id": "route:us-ak:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-ak",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-ak:med-4105"
+   },
+   {
+    "source": "source:us-ak:med-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ak:postgrad-training"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-ak:pain-opioid-education"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ak:psychologist",
+  "fees": [
+   "fee:us-ak:psy-application",
+   "fee:us-ak:psy-license",
+   "fee:us-ak:psy-renewal"
+  ],
+  "id": "route:us-ak:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-ak",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-ak:psy-temp-app"
+   },
+   {
+    "source": "source:us-ak:aac-60-080"
+   },
+   {
+    "source": "source:us-ak:psy-exam-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ak:psy-temp-license"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ak:psy-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-ak:psy-law-ethics"
+   }
+  ],
+  "type": "route"
+ }
+]

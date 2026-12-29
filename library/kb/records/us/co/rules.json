@@ -1,0 +1,143 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "1 CCR 213-1",
+  "governs": [
+   "credential:us-co:healing-center",
+   "credential:us-co:micro-healing-center",
+   "credential:us-co:handler"
+  ],
+  "id": "rule:us-co:ccr-213-1",
+  "kind": "regulation",
+  "name": "Colorado Regulated Natural Medicine Rules (Department of Revenue)",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-co:dor-fee-rule"
+   },
+   {
+    "source": "source:us-co:dnm-healing-centers"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Business licenses (healing centers, micro healing centers, cultivation, manufacturing, testing), owner and handler licenses, and their fees.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "4 CCR 755-1",
+  "governs": [
+   "credential:us-co:facilitator",
+   "credential:us-co:clinical-facilitator",
+   "credential:us-co:facilitator-training",
+   "credential:us-co:distinguished-educator"
+  ],
+  "id": "rule:us-co:ccr-755-1",
+  "kind": "regulation",
+  "name": "Natural Medicine Licensure Rules (DORA)",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-co:ccr-755-1-2"
+   },
+   {
+    "source": "source:us-co:ccr-755-1-3"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Facilitator license types, training (150 hours of didactic education, 40 hours of supervised practicum, 40 hours of consultation), endorsement routes, continuing education and standards of practice.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "HB26-1325; C.R.S. 27-60-207",
+  "id": "rule:us-co:hb26-1325",
+  "kind": "statute",
+  "name": "HB26-1325 (2026): ibogaine research pilot program",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-co:hb26-1325"
+   },
+   {
+    "source": "source:us-co:hb26-1325-fiscal"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "ibogaine"
+  ],
+  "summary": "Signed June 4, 2026. Creates an ibogaine research pilot program in the Behavioral Health Administration with up to five pilot sites, once $150,000 in gifts, grants or donations and federal approval are in place. Also directs DORA to write rules for ibogaine administration, including medical requirements.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Proposition 122 (2022); SB23-290; C.R.S. title 12, article 170 and title 44, article 50",
+  "governs": [
+   "credential:us-co:facilitator",
+   "credential:us-co:clinical-facilitator",
+   "credential:us-co:facilitator-training",
+   "credential:us-co:distinguished-educator",
+   "credential:us-co:healing-center",
+   "credential:us-co:micro-healing-center",
+   "credential:us-co:handler"
+  ],
+  "id": "rule:us-co:nmha",
+  "kind": "statute",
+  "name": "Natural Medicine Health Act (Proposition 122) and SB23-290",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-co:prop-122-packet"
+   },
+   {
+    "source": "source:us-co:dpo-nmha-home"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "ibogaine",
+   "mescaline"
+  ],
+  "summary": "Approved by voters in 2022 and put into effect by SB23-290 in 2023. Creates a regulated program for supervised use of natural medicine at licensed healing centers for adults 21 and older, with DORA licensing facilitators and the Department of Revenue licensing businesses. Healing centers began with psilocybin; regulators may add DMT, ibogaine or mescaline (not peyote) on the advisory board's recommendation.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "C.R.S. 18-18-434",
+  "id": "rule:us-co:personal-use",
+  "kind": "statute",
+  "name": "Personal use of natural medicine",
+  "place": "place:us-co",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-co:crs-18-18-434"
+   },
+   {
+    "source": "source:us-co:prop-122-packet"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "ibogaine",
+   "mescaline"
+  ],
+  "summary": "For adults 21 and older, possessing, growing, using and sharing (without payment) psilocybin, psilocin, DMT, ibogaine and mescaline (excluding peyote) is not a state crime. Selling outside the licensed program is still an offense. Federal law is unchanged.",
+  "type": "rule"
+ }
+]

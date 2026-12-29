@@ -1,0 +1,31 @@
+[
+ {
+  "amount": {
+   "currency": "EUR",
+   "high": 481,
+   "per": "month"
+  },
+  "checked": "2026-12-28",
+  "covers": "A monthly grant worth six and a half times the basic social benefit, which comes to €481 a month in 2026.",
+  "eligibility": "Students at Lithuanian higher education institutions who receive or are entitled to social assistance, have a disability or reduced capacity for work, or are orphans. Apply to the foundation in its main application window.",
+  "id": "funding:lt:socialine-stipendija",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Socialinė stipendija (social grant)",
+  "place": "place:lt",
+  "provider": "Valstybinis studijų fondas (State Studies Foundation)",
+  "sources": [
+   {
+    "source": "source:lt:vsf-socialines-2026"
+   },
+   {
+    "source": "source:lt:eurydice-parama"
+   }
+  ],
+  "type": "funding",
+  "url": "https://vsf.lrv.lt/"
+ }
+]

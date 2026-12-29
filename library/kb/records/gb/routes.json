@@ -1,0 +1,367 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:gb:art-therapist",
+  "id": "route:gb:art-therapist",
+  "kind": "original",
+  "name": "Art therapist (United Kingdom)",
+  "place": "place:gb",
+  "role": "role:world:art-therapist",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-protected-titles"
+   },
+   {
+    "source": "source:gb:hcpc-approved-programmes"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:gb:hcpc-approved-art-therapy-programme"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:gb:bacp-registered",
+  "fees": [
+   "fee:gb:bacp-annual"
+  ],
+  "id": "route:gb:bacp-registered",
+  "kind": "original",
+  "name": "Registered Member of BACP (MBACP)",
+  "place": "place:gb",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:gb:bacp-registered"
+   },
+   {
+    "source": "source:gb:bacp-cop"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:gb:counselling-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-18",
+  "credential": "credential:gb:doctor",
+  "fees": [
+   "fee:gb:md-annual",
+   "fee:gb:md-cct",
+   "fee:gb:md-full"
+  ],
+  "id": "route:gb:doctor",
+  "kind": "original",
+  "name": "Doctor with a licence to practise (GMC), on the specialist register in psychiatry",
+  "place": "place:gb",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:gb:gmc-doctors"
+   },
+   {
+    "source": "source:gb:nhs-general-psychiatry"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:gb:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:gb:foundation-programme"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:gb:psychiatry-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:gb:drama-therapist",
+  "id": "route:gb:drama-therapist",
+  "kind": "original",
+  "name": "Drama therapist (United Kingdom)",
+  "place": "place:gb",
+  "role": "role:world:drama-therapist",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-protected-titles"
+   },
+   {
+    "source": "source:gb:hcpc-approved-programmes"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:gb:hcpc-approved-drama-therapy-programme"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:gb:mental-health-nurse-prescriber",
+  "fees": [
+   "fee:gb:rmn-registration",
+   "fee:gb:rmn-annual",
+   "fee:gb:rmn-v300"
+  ],
+  "id": "route:gb:mental-health-nurse-prescriber",
+  "kind": "original",
+  "name": "Registered mental health nurse with independent prescribing (NMC)",
+  "place": "place:gb",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:gb:nmc-uk-trained"
+   },
+   {
+    "source": "source:gb:nmc-fees-rules"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:gb:v300"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:gb:music-therapist",
+  "id": "route:gb:music-therapist",
+  "kind": "original",
+  "name": "Music therapist (United Kingdom)",
+  "place": "place:gb",
+  "role": "role:world:music-therapist",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-protected-titles"
+   },
+   {
+    "source": "source:gb:hcpc-approved-programmes"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:gb:hcpc-approved-music-therapy-programme"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:gb:occupational-therapist",
+  "id": "route:gb:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (United Kingdom)",
+  "place": "place:gb",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-protected-titles"
+   },
+   {
+    "source": "source:gb:hcpc-approved-programmes"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:gb:hcpc-approved-ot-programme"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:gb:pharmacist",
+  "fees": [
+   "fee:gb:pharm-cra",
+   "fee:gb:pharm-application",
+   "fee:gb:pharm-entry",
+   "fee:gb:pharm-renewal"
+  ],
+  "id": "route:gb:pharmacist",
+  "kind": "original",
+  "name": "Registered pharmacist (GPhC)",
+  "place": "place:gb",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:gb:gphc-cra"
+   },
+   {
+    "source": "source:gb:gphc-fees-note"
+   },
+   {
+    "source": "source:gb:gphc-renew"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:gb:cra"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:gb:physician-associate",
+  "fees": [
+   "fee:gb:pa-registration",
+   "fee:gb:pa-annual"
+  ],
+  "id": "route:gb:physician-associate",
+  "kind": "original",
+  "name": "Physician associate (GMC), to be renamed physician assistant",
+  "place": "place:gb",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:gb:gmc-pa"
+   },
+   {
+    "source": "source:gb:gmc-reform-consult"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:gb:practitioner-psychologist",
+  "fees": [
+   "fee:gb:psy-scrutiny",
+   "fee:gb:psy-registration",
+   "fee:gb:psy-renewal"
+  ],
+  "id": "route:gb:practitioner-psychologist",
+  "kind": "original",
+  "name": "Practitioner psychologist (HCPC), for example clinical or counselling psychologist",
+  "place": "place:gb",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:gb:hcpc-reg-fee"
+   },
+   {
+    "source": "source:gb:hcpc-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:gb:registered-mental-health-nurse",
+  "fees": [
+   "fee:gb:rmhn-registration"
+  ],
+  "id": "route:gb:registered-mental-health-nurse",
+  "kind": "original",
+  "name": "Registered mental health nurse (United Kingdom)",
+  "place": "place:gb",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:gb:nmc-uk-trained"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:gb:nmc-mental-health-nursing-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:gb:social-worker",
+  "fees": [
+   "fee:gb:sw-initial",
+   "fee:gb:sw-renewal"
+  ],
+  "id": "route:gb:social-worker",
+  "kind": "original",
+  "name": "Registered social worker (Social Work England)",
+  "place": "place:gb",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:gb:swe-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:gb:social-work-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:gb:solicitor",
+  "id": "route:gb:solicitor",
+  "kind": "original",
+  "name": "Solicitor (England and Wales)",
+  "place": "place:gb",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:gb:sra-sqe-route"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:bachelors-any"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:gb:sqe"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:gb:qualifying-work-experience"
+   }
+  ],
+  "type": "route"
+ }
+]

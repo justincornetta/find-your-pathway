@@ -1,0 +1,72 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-ns:clinical-specialist",
+  "kind": "application",
+  "name": "Apply to the Board of Examiners for the clinical specialist designation",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nscsw-fees"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-ns:np-program",
+  "kind": "exam",
+  "name": "Complete an approved nurse practitioner program and pass the national NP exam",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nsnmr-fees"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-ns:nspr-jp",
+  "kind": "exam",
+  "name": "Pass the jurisprudence exam",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nspr-fees"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-ns:nsrp-oral",
+  "kind": "exam",
+  "name": "Pass the NSRP oral or transfer exam",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nsrp-fees"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-ns:rct-candidacy",
+  "kind": "supervised_hours",
+  "name": "Complete the candidacy period: 2,000 hours of supervised counselling therapy practice as an RCT-Candidate",
+  "place": "place:ca-ns",
+  "sources": [
+   {
+    "source": "source:ca-ns:ns-nscct-faq"
+   }
+  ],
+  "summary": "Hours count only after receiving an NSCCT registration number; practicum hours do not count.",
+  "type": "requirement"
+ }
+]

@@ -1,0 +1,55 @@
+[
+ {
+  "about": [
+   "credential:ca-nt:np"
+  ],
+  "askOf": "issuer:ca-nt:cannn",
+  "checked": "2026-12-09",
+  "id": "question:ca-nt:np-fees",
+  "name": "What does the Nurse practitioner registration cost to apply for and renew?",
+  "notes": "Searched CANNN pages; fees are in a registration policy that was not published as a current schedule.",
+  "place": "place:ca-nt",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-cannn"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "role:world:occupational-therapist"
+  ],
+  "answer": "Occupational therapy is not regulated in the territories; therapists working there can register with a provincial regulator.",
+  "answered": "2026-12-22",
+  "checked": "2026-12-22",
+  "id": "question:ca-nt:ot-regulation",
+  "name": "How do occupational therapists practise in the Northwest Territories?",
+  "place": "place:ca-nt",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ },
+ {
+  "about": [
+   "role:world:physician-assistant-psychiatry"
+  ],
+  "checked": "2026-12-09",
+  "id": "question:ca-nt:pa-regulation",
+  "name": "Are physician assistants licensed in the Northwest Territories?",
+  "notes": "Physician assistants are not on the territory's list of licensed professions.",
+  "place": "place:ca-nt",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-professional-licensing"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

@@ -1,0 +1,210 @@
+[
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:us:dea-schedule-i-step",
+  "kind": "holds_credential",
+  "name": "DEA Schedule I researcher registration",
+  "place": "place:us",
+  "psychedelic": true,
+  "refs": [
+   "credential:us:dea-schedule-i-researcher"
+  ],
+  "sources": [
+   {
+    "source": "source:us:nih-fellowships"
+   }
+  ],
+  "summary": "In the US, handling psilocybin, MDMA or another Schedule I substance for research needs a DEA Schedule I researcher registration with an approved protocol; see the federal layer for the route.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:us:nih-f31",
+  "kind": "fellowship",
+  "name": "NIH predoctoral fellowship (F31)",
+  "place": "place:us",
+  "sources": [
+   {
+    "locator": "11.2.1",
+    "source": "source:us:nih-gps-nrsa"
+   },
+   {
+    "source": "source:us:nih-fellowships"
+   }
+  ],
+  "summary": "Funds dissertation research training toward a PhD in health-related science. Open to US citizens and permanent residents; NRSA support is limited to five years for predoctoral students.",
+  "supports": [
+   {
+    "label": "NIH fellowships kiosk",
+    "url": "https://researchtraining.nih.gov/programs/fellowships"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:us:nih-f32",
+  "kind": "fellowship",
+  "name": "NIH postdoctoral fellowship (F32)",
+  "place": "place:us",
+  "sources": [
+   {
+    "locator": "11.2.1",
+    "source": "source:us:nih-gps-nrsa"
+   },
+   {
+    "source": "source:us:nih-ico-fellowships"
+   }
+  ],
+  "summary": "Funds mentored postdoctoral training for people aiming to become independent investigators; up to three years of NRSA support. Open to US citizens and permanent residents.",
+  "supports": [
+   {
+    "label": "NIH fellowships kiosk",
+    "url": "https://researchtraining.nih.gov/programs/fellowships"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:us:nih-gcp-training",
+  "kind": "training_program",
+  "name": "GCP training for NIH-funded trials",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:nih-gcp-policy"
+   },
+   {
+    "source": "source:us:nih-gcp-page"
+   }
+  ],
+  "summary": "NIH expects everyone working on an NIH-funded clinical trial to be trained in Good Clinical Practice and to refresh it at least every three years. NIH lists free courses that count.",
+  "supports": [
+   {
+    "label": "NIH's list of free GCP courses",
+    "url": "https://www.grants.nih.gov/node/386",
+    "why": "Free and accepted for the NIH requirement"
+   }
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "route:us:researcher-nih-funded",
+  "kind": "alternative",
+  "name": "Psychedelic researcher, with NIH training funding",
+  "place": "place:us",
+  "psychedelic": true,
+  "role": "role:world:psychedelic-researcher",
+  "sources": [
+   {
+    "source": "source:us:nih-fellowships"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:science-bachelors"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:research-assistant-position"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:nih-gcp-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:graduate-research-degree"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:us:nih-f31"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:us:nih-f32"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:research-fellowship"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us:dea-schedule-i-step"
+   }
+  ],
+  "summary": "The typical road, with NIH fellowships funding the PhD and postdoc years.",
+  "type": "route"
+ },
+ {
+  "id": "source:us:nichd-fellowships",
+  "kind": "agency_page",
+  "name": "NICHD: Individual Research Fellowships (F)",
+  "place": "place:us",
+  "publisher": "National Institutes of Health",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nichd.nih.gov/grants-contracts/training-careers/extramural/individual"
+ },
+ {
+  "id": "source:us:nih-fellowships",
+  "kind": "agency_page",
+  "name": "NIH Individual Fellowships (F) Kiosk",
+  "place": "place:us",
+  "publisher": "National Institutes of Health",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://researchtraining.nih.gov/programs/fellowships"
+ },
+ {
+  "id": "source:us:nih-gcp-page",
+  "kind": "agency_page",
+  "name": "NIH Grants: Good Clinical Practice Training (free courses)",
+  "place": "place:us",
+  "publisher": "National Institutes of Health",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.grants.nih.gov/node/386"
+ },
+ {
+  "id": "source:us:nih-gcp-policy",
+  "kind": "agency_page",
+  "name": "NIH NOT-OD-16-148: Policy on Good Clinical Practice Training for NIH Awardees",
+  "place": "place:us",
+  "publisher": "National Institutes of Health",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-16-148.html"
+ },
+ {
+  "id": "source:us:nih-gps-nrsa",
+  "kind": "agency_page",
+  "name": "NIH Grants Policy Statement 11.2.1: Kirschstein-NRSA individual fellowships",
+  "place": "place:us",
+  "publisher": "National Institutes of Health",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://grants.nih.gov/grants/policy/nihgps/HTML5/section_11/11.2.1_general.htm"
+ },
+ {
+  "id": "source:us:nih-ico-fellowships",
+  "kind": "agency_page",
+  "name": "NIH: Individual Fellowships Funding Considerations and Contacts",
+  "place": "place:us",
+  "publisher": "National Institutes of Health",
+  "retrieved": "2026-12-03",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.grants.nih.gov/funding/funding-categories/research-training-and-career-development/individual-fellowships/ico-funding-considerations"
+ }
+]

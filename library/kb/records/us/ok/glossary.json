@@ -1,0 +1,147 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Oklahoma's master's-level addiction counselor license.",
+  "id": "term:us-ok:ladc",
+  "name": "LADC",
+  "place": "place:us-ok",
+  "refs": [
+   "credential:us-ok:ladc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ok:ok-ladc-req"
+   }
+  ],
+  "stands": "Licensed Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://oklahoma.gov/obladc.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "In Oklahoma's LADC/MH designation, marks an addiction counselor also qualified to assess, diagnose and treat mental health disorders.",
+  "id": "term:us-ok:mh",
+  "name": "MH",
+  "place": "place:us-ok",
+  "refs": [
+   "credential:us-ok:ladc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ok:ok-ladc-req"
+   }
+  ],
+  "stands": "mental health",
+  "type": "term",
+  "url": "https://oklahoma.gov/obladc.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Certifies peer recovery support specialists in Oklahoma.",
+  "id": "term:us-ok:odmhsas",
+  "name": "ODMHSAS",
+  "place": "place:us-ok",
+  "refs": [
+   "issuer:us-ok:odmhsas"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ok:ok-prss-page"
+   }
+  ],
+  "stands": "Oklahoma Department of Mental Health and Substance Abuse Services",
+  "type": "term",
+  "url": "https://oklahoma.gov/odmhsas.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Oklahoma's jurisprudence exam for counselors.",
+  "id": "term:us-ok:olere",
+  "name": "OLERE",
+  "place": "place:us-ok",
+  "refs": [
+   "credential:us-ok:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ok:ok-lpc-fees"
+   }
+  ],
+  "stands": "Oklahoma Legal and Ethical Responsibilities Examination",
+  "type": "term",
+  "url": "https://oklahoma.gov/behavioralhealth.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses psychologists in Oklahoma.",
+  "id": "term:us-ok:osbep",
+  "name": "OSBEP",
+  "place": "place:us-ok",
+  "refs": [
+   "credential:us-ok:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ok:ok-psy-fees"
+   }
+  ],
+  "stands": "Oklahoma State Board of Examiners of Psychologists",
+  "type": "term",
+  "url": "https://oklahoma.gov/psychology.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses allopathic physicians and physician assistants in Oklahoma.",
+  "id": "term:us-ok:osbmls",
+  "name": "OSBMLS",
+  "place": "place:us-ok",
+  "refs": [
+   "credential:us-ok:physician",
+   "credential:us-ok:pa"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ok:ok-md-fees"
+   }
+  ],
+  "stands": "Oklahoma State Board of Medical Licensure and Supervision",
+  "type": "term",
+  "url": "https://oklahoma.gov/medicalboard.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses pharmacists in Oklahoma.",
+  "id": "term:us-ok:osbp",
+  "name": "OSBP",
+  "place": "place:us-ok",
+  "refs": [
+   "credential:us-ok:pharmacist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ok:ok-pharm-fees"
+   }
+  ],
+  "stands": "Oklahoma State Board of Pharmacy",
+  "type": "term",
+  "url": "https://oklahoma.gov/pharmacy.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Oklahoma's peer support certification.",
+  "id": "term:us-ok:prss",
+  "name": "PRSS",
+  "place": "place:us-ok",
+  "refs": [
+   "credential:us-ok:prss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ok:ok-prss-page"
+   }
+  ],
+  "stands": "Peer Recovery Support Specialist",
+  "type": "term",
+  "url": "https://oklahoma.gov/odmhsas.html"
+ }
+]

@@ -1,0 +1,28 @@
+[
+ {
+  "amount": {
+   "currency": "DKK",
+   "high": 7608,
+   "per": "month"
+  },
+  "checked": "2026-12-24",
+  "covers": "7,608 kroner a month before tax from 2027 for a student in higher education who lives away from home, with an optional SU loan on top.",
+  "eligibility": "Students in approved higher education in Denmark, usually Danish citizens or those with equal status; the grant is limited to the standard length of your programme.",
+  "id": "funding:dk:statens-uddannelsesstotte",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Statens Uddannelsesstøtte (SU) student grant",
+  "place": "place:dk",
+  "provider": "Uddannelses- og Forskningsstyrelsen (SU)",
+  "sources": [
+   {
+    "source": "source:dk:su-satser"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.su.dk/satser/"
+ }
+]

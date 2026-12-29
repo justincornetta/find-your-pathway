@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:pt:champalimaud-neuropsychiatry",
+  "kind": "research",
+  "name": "Champalimaud Foundation neuropsychiatry (Lisbon)",
+  "notes": "Other PsyPal sites are in Groningen, Klecany (Czechia) and Copenhagen.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:pt",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:trial-session-therapist",
+   "role:world:psychiatrist",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychologist"
+  ],
+  "role": "The Lisbon site of PsyPal, the first EU-funded multi-site psilocybin therapy trial, studying distress in people with advanced parkinsonian disorders.",
+  "sources": [
+   {
+    "source": "source:pt:champalimaud-psypal"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.fchampalimaud.org/news/first-patient-included-marks-major-milestone-eu-funded-clinical-trial"
+ }
+]

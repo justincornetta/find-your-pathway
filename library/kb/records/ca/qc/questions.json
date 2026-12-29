@@ -1,0 +1,72 @@
+[
+ {
+  "about": [
+   "credential:ca-qc:ipssm"
+  ],
+  "answer": "The exam's structure is confirmed in the OIIQ's IPS exam guide (two parts, offered in May and November). The $770.33 fee is not on an OIIQ page read; the last amount the OIIQ published, on its 2020 registration form, was $735.84.",
+  "answered": "2026-12-07",
+  "askOf": "issuer:ca-qc:oiiq",
+  "checked": "2026-12-04",
+  "id": "question:ca-qc:ipssm-verify",
+  "name": "Confirm the IPSSM specialty exam fee and requirements on the OIIQ site.",
+  "notes": "The fee comes from a dated secondary summary of OIIQ pages.",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-ipssm"
+   },
+   {
+    "source": "source:ca-qc:oiiq-ips-exam-guide"
+   },
+   {
+    "source": "source:ca-qc:oiiq-ips-exam-form-2020"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca:ccpa-pa"
+  ],
+  "askOf": "issuer:ca-qc:cmq",
+  "checked": "2026-12-04",
+  "id": "question:ca-qc:pa-credential",
+  "name": "Does Quebec license physician assistants?",
+  "notes": "No CMQ fee or permit for physician assistants was found.",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-cmq-fees"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-qc:pharmacist"
+  ],
+  "answer": "Students pay $352.44 (taxes included) to join the Ordre's student register, covering the whole program and 30 days after it. The permit fee varies with the month the permit is issued and is charged with the first dues and insurance; the Ordre's tariff list could not be read.",
+  "answered": "2026-12-07",
+  "askOf": "issuer:ca-qc:ordre-pharmaciens",
+  "checked": "2026-12-04",
+  "id": "question:ca-qc:pharmacist-entry-verify",
+  "name": "What are the Ordre des pharmaciens' permit application and internship fees for new graduates?",
+  "notes": "Final pass Dec 7, 2026: student register and permit fee rules found on the Ordre's pages.",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-pharm-dues"
+   },
+   {
+    "source": "source:ca-qc:opq-students"
+   },
+   {
+    "source": "source:ca-qc:opq-permis"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ }
+]

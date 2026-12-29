@@ -1,0 +1,263 @@
+[
+ {
+  "checked": "2026-12-03",
+  "conditions": "Under HB 4040, a program approved by another state with curriculum that meets or exceeds Oregon's can qualify; how OPS will check this is in the 2026 rulemaking.",
+  "id": "requirement:us-or:approved-training",
+  "kind": "training_program",
+  "name": "Complete an OPS-approved facilitator training program",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "quantity": {
+   "unit": "hours",
+   "value": 120
+  },
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   },
+   {
+    "source": "source:us-or:ops-training-approval"
+   },
+   {
+    "locator": "333-333-3050",
+    "source": "source:us-or:oar-333-333"
+   }
+  ],
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "The program's curriculum must be approved by OPS, and the program itself licensed by HECC (or told by HECC that no license is needed). Core training is at least 120 hours of instruction.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 2,
+    "low": 1,
+    "note": "At least 128 hours of training plus a 40-hour practicum: about one month full-time or two months half-time.",
+    "sources": [
+     {
+      "quote": "at least 128 hours of instruction",
+      "source": "source:us-or:oar-333-333-3050"
+     },
+     {
+      "source": "source:world:opm-2087-hours"
+     }
+    ],
+    "unit": "months"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:us-or:facilitator-age",
+  "kind": "age",
+  "name": "Be 21 or older",
+  "place": "place:us-or",
+  "quantity": {
+   "unit": "age",
+   "value": 21
+  },
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "summary": "Facilitator applicants must be 21 or older.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:us-or:facilitator-application",
+  "kind": "application",
+  "name": "Apply to OPS",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "summary": "Apply through the OPS licensing system and pay the application fee; on approval, pay the annual license fee.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:us-or:facilitator-background",
+  "kind": "background_check",
+  "name": "Pass a criminal background check",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "summary": "Facilitator applicants must pass a criminal background check.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:us-or:facilitator-ce",
+  "kind": "continuing_education",
+  "name": "Four hours of continuing facilitator education a year",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "quantity": {
+   "unit": "hours",
+   "value": 4
+  },
+  "sources": [
+   {
+    "source": "source:us-or:ops-scope-fact-sheet"
+   },
+   {
+    "locator": "333-333-3300",
+    "source": "source:us-or:oar-333-333"
+   }
+  ],
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Licensed facilitators complete four hours of continuing education every license year to renew.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:us-or:facilitator-diploma",
+  "kind": "degree",
+  "name": "High school diploma or equivalent",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "summary": "Facilitator applicants need a high school diploma or the equivalent; no college degree or prior clinical license is required.",
+  "tuitionLevel": [
+   "secondary"
+  ],
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:us-or:mwp-age",
+  "kind": "age",
+  "name": "Be 21 or older",
+  "place": "place:us-or",
+  "quantity": {
+   "unit": "age",
+   "value": 21
+  },
+  "sources": [
+   {
+    "source": "source:us-or:olcc-worker-permit"
+   }
+  ],
+  "substances": [
+   "cannabis"
+  ],
+  "summary": "Marijuana worker permits are issued only to people 21 or older.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:us-or:mwp-application",
+  "kind": "application",
+  "name": "Apply in CAMP with a background check",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:olcc-worker-permit"
+   }
+  ],
+  "substances": [
+   "cannabis"
+  ],
+  "summary": "Apply and pay in OLCC's CAMP system; a separate background check is run, and a temporary permit is issued while OLCC processes the application.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:us-or:mwp-course",
+  "kind": "exam",
+  "name": "Read the education material and pass the worker permit test",
+  "place": "place:us-or",
+  "sources": [
+   {
+    "source": "source:us-or:olcc-worker-permit"
+   }
+  ],
+  "substances": [
+   "cannabis"
+  ],
+  "summary": "Complete OLCC's marijuana worker permit education workbook and pass the test before applying.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:us-or:ops-exam",
+  "kind": "exam",
+  "name": "Pass the OPS facilitator exam",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "quantity": {
+   "unit": "score",
+   "value": 75
+  },
+  "sources": [
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Pass the state exam run by OPS with a score of 75 percent or higher; it can be retaken until passed.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:us-or:practicum",
+  "kind": "practicum",
+  "name": "Practicum at a licensed service center",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "quantity": {
+   "unit": "hours",
+   "value": 40
+  },
+  "sources": [
+   {
+    "locator": "333-333-3070",
+    "source": "source:us-or:oar-333-333"
+   },
+   {
+    "locator": "Changes in Practicum Requirements",
+    "source": "source:us-or:ops-letter-tps-2024"
+   }
+  ],
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "At least 40 hours of practicum, including at least 30 hours of direct practice. From Jan 1, 2026, every practicum must take place at a licensed service center; the alternative practicum option ended.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-03",
+  "id": "requirement:us-or:program-exam",
+  "kind": "exam",
+  "name": "Pass the training program's comprehensive exam",
+  "place": "place:us-or",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-or:ops-student-info"
+   },
+   {
+    "source": "source:us-or:ops-facilitator-fact-sheet"
+   }
+  ],
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Each approved program gives a comprehensive exam as part of finishing the program.",
+  "type": "requirement"
+ }
+]

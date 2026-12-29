@@ -1,0 +1,51 @@
+[
+ {
+  "id": "source:lt:studyin-fees",
+  "kind": "agency_page",
+  "name": "Tuition fees",
+  "place": "place:lt",
+  "publisher": "Education Exchanges Support Foundation (Study in Lithuania)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://studyin.lt/how-to-apply/tuition-fees/"
+ },
+ {
+  "basis": "Free on a state-funded place; paid places start at about 1,300 euros a year.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 1300,
+  "id": "tuition:lt:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Lithuania",
+  "per": "year",
+  "place": "place:lt",
+  "sources": [
+   {
+    "source": "source:lt:studyin-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Free on a state-funded place; paid master's places start at about 2,300 euros a year.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 2300,
+  "id": "tuition:lt:graduate",
+  "level": "graduate",
+  "low": 0,
+  "name": "Graduate degree tuition, Lithuania",
+  "per": "year",
+  "place": "place:lt",
+  "sources": [
+   {
+    "source": "source:lt:studyin-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

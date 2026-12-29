@@ -1,0 +1,27 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "Government student loans for tertiary study. The Special Loan for the Economically Disadvantaged is secured by the government, so it needs no collateral from you.",
+  "eligibility": "Nationals of Saint Vincent and the Grenadines, applying through the Ministry of Education.",
+  "id": "funding:vc:national-student-loan",
+  "kind": "loan",
+  "levels": [
+   "associate",
+   "bachelors",
+   "graduate"
+  ],
+  "name": "National Student Loan Programme and Special Loan for the Economically Disadvantaged",
+  "place": "place:vc",
+  "provider": "Ministry of Education and the National Student Loan Advisory Committee",
+  "sources": [
+   {
+    "source": "source:vc:gov-edsl"
+   },
+   {
+    "source": "source:vc:hepo-financing"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.gov.vc/index.php/media-center/4249-applications-for-economically-disadvantaged-student-loans"
+ }
+]

@@ -1,0 +1,94 @@
+[
+ {
+  "about": [
+   "credential:us-pr:cprs"
+  ],
+  "askOf": "issuer:us-pr:irbo",
+  "checked": "2026-12-04",
+  "id": "question:us-pr:cprs-fees",
+  "name": "What does the Certified Peer Recovery Specialist (CPRS) cost to apply for and renew?",
+  "notes": "IRBO lists a non-refundable application fee for the CPRS but publishes no amount. The ASSMCA peer training is free.",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-irbo-cprs"
+   },
+   {
+    "source": "source:us-pr:pr-icrc-boards"
+   },
+   {
+    "source": "source:us-pr:pr-copeland"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:us-pr:jecp"
+  ],
+  "askOf": "issuer:us-pr:jecp",
+  "checked": "2026-12-04",
+  "id": "question:us-pr:mft-credential",
+  "name": "Puerto Rico does not license marriage and family therapists. Which credential do family therapists practice under?",
+  "notes": "Family therapy is usually practiced under the professional counselor, psychologist or social work license.",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-mft-triad"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-pr:pharmacist"
+  ],
+  "askOf": "issuer:us-pr:jfarm",
+  "checked": "2026-12-04",
+  "id": "question:us-pr:pharm-license-fee-verify",
+  "name": "Does the pharmacy board charge a separate license fee after the reválida, and how much?",
+  "notes": "Parked Dec 7, 2026: the statute sets a $100 pharmacist license fee only until the board sets fees by regulation, and the board's current exam and renewal fees differ from the statute's, so the $100 may be superseded. The board's practice application is a scanned image.",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-farm-page"
+   },
+   {
+    "source": "source:us-pr:pr-farm-exam"
+   },
+   {
+    "source": "source:us-pr:pr-20-lpra-409n"
+   }
+  ],
+  "status": "parked",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-pr:psychologist"
+  ],
+  "answer": "The board's 2018 exam and licensing manual lists $100 for the license and $30 to register it; no newer amount was found.",
+  "answered": "2026-12-07",
+  "askOf": "issuer:us-pr:jep",
+  "checked": "2026-12-04",
+  "id": "question:us-pr:psy-license-fee-verify",
+  "name": "Does the psychology board charge a fee to issue the license after the exam, and how much?",
+  "notes": "The board publishes the $75 exam fee and the $60 recertification fee; no license issuance amount was found.",
+  "place": "place:us-pr",
+  "sources": [
+   {
+    "source": "source:us-pr:pr-jep-page"
+   },
+   {
+    "source": "source:us-pr:pr-psy-exam"
+   },
+   {
+    "source": "source:us-pr:pucpr-psy-costs"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ }
+]

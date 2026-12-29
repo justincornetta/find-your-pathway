@@ -1,0 +1,521 @@
+[
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nv:aprn",
+  "id": "fee:us-nv:aprn-application",
+  "name": "APRN application",
+  "notes": "$300 when applying for the RN license at the same time.",
+  "per": "once",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nursing-fees"
+   },
+   {
+    "source": "source:us-nv:nv-aprn-instructions"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nv:aprn",
+  "id": "fee:us-nv:aprn-renewal",
+  "name": "APRN renewal",
+  "notes": "$300 with the RN renewal.",
+  "per": "period",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nursing-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 1197.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-nv:bar-admission",
+  "id": "fee:us-nv:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $1,197 for all exam components.",
+  "per": "attempt",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 165,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nv:cprss",
+  "id": "fee:us-nv:cprss-application",
+  "name": "Application (includes exam)",
+  "per": "once",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-prss-pamphlet"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nv:cprss",
+  "id": "fee:us-nv:cprss-renewal",
+  "name": "Renewal (two years)",
+  "per": "period",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-prss-pamphlet"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nv:lcadc",
+  "id": "fee:us-nv:lcadc-application",
+  "name": "Initial application",
+  "per": "once",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641c-240"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nv:lcadc",
+  "id": "fee:us-nv:lcadc-exam",
+  "name": "Examination",
+  "notes": "Plus any testing company fee.",
+  "per": "attempt",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641c-240"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nv:lcadc",
+  "id": "fee:us-nv:lcadc-license",
+  "name": "Initial license issuance",
+  "per": "once",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641c-240"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nv:lcadc",
+  "id": "fee:us-nv:lcadc-renewal",
+  "name": "Renewal",
+  "notes": "Certified intern renewals are $75.",
+  "per": "period",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641c-240"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nv:lcpc",
+  "id": "fee:us-nv:lcpc-application",
+  "name": "Initial application",
+  "notes": "Military members, veterans and their spouses pay half.",
+  "per": "once",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641a"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nv:lcpc",
+  "id": "fee:us-nv:lcpc-license",
+  "name": "Initial license issuance",
+  "per": "once",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641a"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 450,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nv:lcpc",
+  "id": "fee:us-nv:lcpc-renewal",
+  "name": "Biennial renewal (active)",
+  "notes": "Intern licenses renew for $150.",
+  "per": "period",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641a"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nv:lcsw",
+  "id": "fee:us-nv:lcsw-application",
+  "name": "Initial application",
+  "per": "once",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641b-115"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nv:lcsw",
+  "id": "fee:us-nv:lcsw-license",
+  "name": "Initial license issuance",
+  "per": "once",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641b-115"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 187.5,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nv:lcsw",
+  "id": "fee:us-nv:lcsw-renewal",
+  "name": "Annual renewal",
+  "per": "year",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641b-115"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nv:lmft",
+  "id": "fee:us-nv:lmft-application",
+  "name": "Initial application",
+  "per": "once",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641a"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nv:lmft",
+  "id": "fee:us-nv:lmft-license",
+  "name": "Initial license issuance",
+  "per": "once",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641a"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 450,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nv:lmft",
+  "id": "fee:us-nv:lmft-renewal",
+  "name": "Biennial renewal (active)",
+  "per": "period",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-nac-641a"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 600,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nv:physician",
+  "id": "fee:us-nv:md-application",
+  "name": "Application",
+  "notes": "Plus $75 for the background check.",
+  "per": "once",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-med-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 800,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nv:physician",
+  "id": "fee:us-nv:md-registration",
+  "name": "Biennial registration",
+  "notes": "Half the registration fee in the second half of a biennium.",
+  "per": "period",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-med-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nv:pa",
+  "id": "fee:us-nv:pa-application",
+  "name": "Application",
+  "notes": "Plus $75 for the background check.",
+  "per": "once",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-med-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nv:pa",
+  "id": "fee:us-nv:pa-registration",
+  "name": "Biennial registration",
+  "per": "period",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-med-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nv:pharmacist",
+  "id": "fee:us-nv:pharm-registration",
+  "name": "Investigation or registration",
+  "notes": "The original certificate is another $50; exams are charged at cost.",
+  "per": "once",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-pharm-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nv:pharmacist",
+  "id": "fee:us-nv:pharm-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-pharm-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nv:psychologist",
+  "id": "fee:us-nv:psy-application",
+  "name": "Application for licensure",
+  "per": "once",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-psy-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 25,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nv:psychologist",
+  "id": "fee:us-nv:psy-license",
+  "name": "Initial license issuance",
+  "per": "once",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-psy-nac-019"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 650,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nv:psychologist",
+  "id": "fee:us-nv:psy-renewal",
+  "name": "Biennial renewal",
+  "notes": "Raised from $600 by a regulation filed in September 2024.",
+  "per": "period",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-psy-r084-24"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nv:psychologist",
+  "id": "fee:us-nv:psy-state-exam",
+  "name": "State examination",
+  "per": "attempt",
+  "place": "place:us-nv",
+  "sources": [
+   {
+    "source": "source:us-nv:nv-psy-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ }
+]

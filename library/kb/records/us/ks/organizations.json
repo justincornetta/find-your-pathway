@@ -1,0 +1,28 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ks:kumc-psychedelic-trials",
+  "kind": "research",
+  "name": "University of Kansas Medical Center psychedelic trial site",
+  "notes": "The department lists its research administrative manager and clinical research coordinators as contacts.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-ks",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:clinical-research-associate",
+   "role:world:psychiatrist",
+   "role:world:trial-session-therapist"
+  ],
+  "role": "KU Medical Center psychiatry in Kansas City is a site for an industry trial of a short-acting psychedelic for depression and anxiety linked to cancer and other serious illness.",
+  "sources": [
+   {
+    "source": "source:us-ks:kumc-psych-studies"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.kumc.edu/school-of-medicine/academics/departments/psychiatry-and-behavioral-sciences/research/clinical-research-studies.html"
+ }
+]

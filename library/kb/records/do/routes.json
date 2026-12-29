@@ -1,0 +1,140 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:do:enfermera",
+  "fees": [
+   "fee:do:enf-exequatur"
+  ],
+  "id": "route:do:enfermera",
+  "kind": "original",
+  "name": "Nurse exequátur (Dominican Republic)",
+  "place": "place:do",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:do:msp-exequatur"
+   },
+   {
+    "source": "source:do:mescyt-exequatur"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:do:licenciatura-enfermeria"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:do:farmaceutico",
+  "fees": [
+   "fee:do:far-exequatur"
+  ],
+  "id": "route:do:farmaceutico",
+  "kind": "original",
+  "name": "Pharmacist exequátur",
+  "place": "place:do",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:do:msp-exequatur"
+   },
+   {
+    "source": "source:do:mescyt-exequatur"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:do:medico",
+  "fees": [
+   "fee:do:md-exequatur"
+  ],
+  "id": "route:do:medico",
+  "kind": "original",
+  "name": "Physician exequátur",
+  "place": "place:do",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:do:msp-exequatur"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:do:pasantia"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:do:psicologo",
+  "fees": [
+   "fee:do:psi-exequatur"
+  ],
+  "id": "route:do:psicologo",
+  "kind": "original",
+  "name": "Psychologist exequátur with CODOPSI membership",
+  "place": "place:do",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:do:msp-exequatur"
+   },
+   {
+    "source": "source:do:ley-22-01"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:do:licenciatura-psicologia"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:do:codopsi-membership"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:do:trabajador-social",
+  "id": "route:do:trabajador-social",
+  "kind": "original",
+  "name": "Social worker exequátur",
+  "place": "place:do",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:do:mescyt-exequatur"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:do:licenciatura-ts"
+   }
+  ],
+  "type": "route"
+ }
+]

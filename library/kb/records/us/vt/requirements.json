@@ -1,0 +1,278 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vt:aprn-ttp",
+  "kind": "supervised_hours",
+  "name": "24 months and 2,400 hours under a collaborative provider agreement",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-aprn-ttp"
+   }
+  ],
+  "summary": "With a physician or experienced APRN; 12 months and 1,600 hours for an additional role and population focus.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vt:ladc-degree",
+  "kind": "degree",
+  "name": "Master's degree in a human services field",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-ladc-statute"
+   }
+  ],
+  "summary": "Including human development, counseling techniques, ethics and a supervised clinical practicum.",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "note": "The usual length of a master's beyond a bachelor's, full-time.",
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vt:ladc-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC Advanced Alcohol and Drug Counselor exam",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-ladc-faq"
+   }
+  ],
+  "summary": "Or another exam the Director accepts.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vt:ladc-hours",
+  "kind": "supervised_hours",
+  "name": "2,000 hours of supervised practice",
+  "place": "place:us-vt",
+  "quantity": {
+   "unit": "hours",
+   "value": 2000
+  },
+  "sources": [
+   {
+    "source": "source:us-vt:vt-ladc-statute"
+   }
+  ],
+  "summary": "As set by rule.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vt:lcmhc-exams",
+  "kind": "exam",
+  "name": "Pass both the NCMHCE and the NCE",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-amh-apply"
+   }
+  ],
+  "summary": "Results must be from within five years of licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vt:lcmhc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised post-master's practice over at least two years, 2,000 of them direct",
+  "place": "place:us-vt",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-vt:vt-cmhc-statute"
+   },
+   {
+    "source": "source:us-vt:vt-amh-faq"
+   }
+  ],
+  "summary": "Including at least 100 hours of face-to-face supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vt:lcmhc-roster",
+  "kind": "application",
+  "name": "Enter the roster of nonlicensed psychotherapists before seeing clients",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-amh-apply"
+   },
+   {
+    "source": "source:us-vt:vt-roster-fees"
+   }
+  ],
+  "summary": "Required for anyone practicing psychotherapy while working toward licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vt:licsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised clinical social work practice",
+  "place": "place:us-vt",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-vt:vt-sw-statute"
+   }
+  ],
+  "summary": "As defined by rule, under a LICSW or another qualified mental health clinician; an LMSW must register with the Office first.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vt:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "Two calendar years of supervised MFT practice",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-mft-statute"
+   }
+  ],
+  "summary": "Hour totals are set by Board rule; supervisors are generally licensed MFTs or clinical social workers.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vt:md-training",
+  "kind": "position",
+  "name": "Two years of ACGME-accredited postgraduate training",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-md-training"
+   }
+  ],
+  "summary": "For graduates of U.S. or Canadian medical schools.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vt:pa-agreement",
+  "kind": "application",
+  "name": "File a practice agreement with a participating physician",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-pa-guidance"
+   }
+  ],
+  "summary": "The physician's specialty must be similar or related; the agreement is reviewed at each renewal.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vt:pharm-intern",
+  "kind": "supervised_hours",
+  "name": "1,740 internship hours, at least 500 outside the classroom",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-pharm-app"
+   },
+   {
+    "source": "source:us-vt:vt-pharm-intern"
+   }
+  ],
+  "summary": "No more than 1,240 hours may be earned concurrently with school; interns register with the Board.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vt:prss-apply",
+  "kind": "application",
+  "name": "Apply to OPR (age 18 or older, registry and criminal history checks)",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-peer-statute"
+   },
+   {
+    "source": "source:us-vt:vt-prss-manual"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vt:prss-crc",
+  "kind": "holds_credential",
+  "name": "Earn the Certified Recovery Coach credential from Prevention Works! Vermont",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-prss-manual"
+   }
+  ],
+  "summary": "Recovery Coach Academy training, 500 hours as a recovery coach (25 directly supervised) within seven years, and the IC&RC Peer Recovery exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vt:psy-hours",
+  "kind": "supervised_hours",
+  "name": "4,000 hours of supervised practice, at least 2,000 after the doctorate",
+  "place": "place:us-vt",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
+  "sources": [
+   {
+    "source": "source:us-vt:vt-psy-rules"
+   },
+   {
+    "source": "source:us-vt:vt-psy-app"
+   }
+  ],
+  "summary": "With two different post-degree supervisors of at least 500 hours each; supervisees practicing in Vermont join the psychotherapist roster.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-vt:psy-juris",
+  "kind": "exam",
+  "name": "Pass the Board's jurisprudence exam",
+  "place": "place:us-vt",
+  "sources": [
+   {
+    "source": "source:us-vt:vt-psy-rules"
+   }
+  ],
+  "summary": "On Vermont statutes and Board rules.",
+  "type": "requirement"
+ }
+]

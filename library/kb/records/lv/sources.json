@@ -1,0 +1,124 @@
+[
+ {
+  "id": "source:lv:euda-penalties",
+  "kind": "dataset",
+  "name": "EUDA: Penalties for drug law offences at a glance (possession for personal use; updated Sept 4, 2024)",
+  "notes": "Data submitted by national legal correspondents; amounts may predate later amendments.",
+  "place": "place:lv",
+  "publisher": "European Union Drugs Agency",
+  "retrieved": "2026-12-07",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://www.euda.europa.eu/publications/topic-overviews/content/drug-law-penalties-at-a-glance_en"
+ },
+ {
+  "id": "source:lv:ikvd-cert",
+  "kind": "fee_schedule",
+  "name": "State Service for Education Quality: psychologist certification (exam 200 euros; certificate 10 euros; valid seven years)",
+  "place": "place:lv",
+  "publisher": "Izglītības kvalitātes valsts dienests",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ikvd.gov.lv/lv/psihologu-sertifikacija-un-resertifikacija"
+ },
+ {
+  "id": "source:lv:ikvd-psych-reg",
+  "kind": "fee_schedule",
+  "name": "State Service for Education Quality: psychologist registration (state fee 10 euros)",
+  "place": "place:lv",
+  "publisher": "Izglītības kvalitātes valsts dienests",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ikvd.gov.lv/lv/pakalpojumi/psihologa-registracija"
+ },
+ {
+  "id": "source:lv:latvija-reg",
+  "kind": "agency_page",
+  "name": "State services portal: initial registration of medical practitioners (free; five years)",
+  "place": "place:lv",
+  "publisher": "Veselības inspekcija",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://latvija.gov.lv/Services/11003?lang=en"
+ },
+ {
+  "id": "source:lv:likumi-kreditesana",
+  "kind": "regulation",
+  "name": "Noteikumi par studiju un studējošo kreditēšanu studijām Latvijā no kredītiestāžu līdzekļiem, kas garantēti no valsts",
+  "place": "place:lv",
+  "publisher": "Latvijas Republikas tiesību akti (likumi.lv)",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://likumi.lv/ta/id/314184-noteikumi-par-studiju-un-studejoso-kreditesanu-studijam-latvija-no-kreditiestazu-lidzekliem-kasnbspgaranteti-no-valsts"
+ },
+ {
+  "id": "source:lv:lvportals-kredits",
+  "kind": "agency_page",
+  "name": "Studiju un studējošo kredīts ar valsts galvojumu",
+  "place": "place:lv",
+  "publisher": "LV portāls (official publisher Latvijas Vēstnesis)",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://lvportals.lv/skaidrojumi/373114-finansupratiba-studiju-un-studejoso-kredits-ar-valsts-galvojumu-iespeja-kas-jaizmanto-atbildigi-2025"
+ },
+ {
+  "id": "source:lv:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:lv",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:lv:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Latvia: Advokāts",
+  "place": "place:lv",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/658919"
+ },
+ {
+  "id": "source:lv:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Latvia: Māsa (vispārējās aprūpes māsa) (nurse responsible for general care)",
+  "place": "place:lv",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655183"
+ },
+ {
+  "id": "source:lv:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Latvia: Ergoterapeits (occupational therapist)",
+  "place": "place:lv",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/658766"
+ },
+ {
+  "id": "source:lv:vi-reg",
+  "kind": "agency_page",
+  "name": "Health Inspectorate: registration of medical practitioners (free; automatic for Latvian graduates)",
+  "place": "place:lv",
+  "publisher": "Veselības inspekcija",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.vi.gov.lv/lv/arstniecibas-personu-un-arstniecibas-atbalsta-personu-registracija"
+ }
+]

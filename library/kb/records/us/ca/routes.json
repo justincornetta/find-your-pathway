@@ -1,0 +1,459 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ca:aod-counselor",
+  "fees": [
+   "fee:us-ca:aod-registration",
+   "fee:us-ca:aod-registration-renewal",
+   "fee:us-ca:aod-sudcc"
+  ],
+  "id": "route:us-ca:aod-counselor",
+  "kind": "original",
+  "name": "Certified alcohol and other drug counselor (via a DHCS-approved certifying organization)",
+  "place": "place:us-ca",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-ca:dhcs-counselor"
+   },
+   {
+    "source": "source:us-ca:dhcs-cos"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-ca:aod-registration"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ca:aod-certify-5yr"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-ca:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-ca:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-ca:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (California)",
+  "place": "place:us-ca",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:bar-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ca:lcsw",
+  "fees": [
+   "fee:us-ca:lcsw-assoc-registration",
+   "fee:us-ca:lcsw-assoc-renewal",
+   "fee:us-ca:lcsw-law-ethics",
+   "fee:us-ca:lcsw-application",
+   "fee:us-ca:lcsw-initial",
+   "fee:us-ca:lcsw-renewal"
+  ],
+  "id": "route:us-ca:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-ca",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lcsw"
+   },
+   {
+    "source": "source:us-ca:camft-experience"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ca:asw"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ca:lcsw-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ca:ca-law-ethics"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ca:lmft",
+  "fees": [
+   "fee:us-ca:lmft-assoc-registration",
+   "fee:us-ca:lmft-assoc-renewal",
+   "fee:us-ca:lmft-law-ethics",
+   "fee:us-ca:lmft-application",
+   "fee:us-ca:lmft-initial",
+   "fee:us-ca:lmft-renewal",
+   "fee:us-ca:lmft-clinical-exam-fee"
+  ],
+  "id": "route:us-ca:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-ca",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lmft"
+   },
+   {
+    "source": "source:us-ca:camft-experience"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ca:amft"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ca:lmft-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ca:ca-law-ethics"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-ca:lmft-clinical-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ca:lpcc",
+  "fees": [
+   "fee:us-ca:lpcc-assoc-registration",
+   "fee:us-ca:lpcc-assoc-renewal",
+   "fee:us-ca:lpcc-law-ethics",
+   "fee:us-ca:lpcc-application",
+   "fee:us-ca:lpcc-initial",
+   "fee:us-ca:lpcc-renewal"
+  ],
+  "id": "route:us-ca:lpcc",
+  "kind": "original",
+  "name": "Licensed Professional Clinical Counselor (LPCC)",
+  "place": "place:us-ca",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lpcc"
+   },
+   {
+    "source": "source:us-ca:bbs-lpcc-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ca:apcc"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ca:lpcc-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ca:ca-law-ethics"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-ca:ncmhce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ca:np-103",
+  "fees": [
+   "fee:us-ca:np-certification",
+   "fee:us-ca:np-furnishing",
+   "fee:us-ca:np-renewal"
+  ],
+  "id": "route:us-ca:np-103",
+  "kind": "original",
+  "name": "103 Nurse Practitioner (practice without standardized procedures in a group setting)",
+  "place": "place:us-ca",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-ca:brn-ab890"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ca:np-certification"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ca:np-ttp"
+   },
+   {
+    "optional": true,
+    "order": 5,
+    "requirement": "requirement:us-ca:np-104"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ca:pa",
+  "fees": [
+   "fee:us-ca:pa-application",
+   "fee:us-ca:pa-initial",
+   "fee:us-ca:pa-renewal"
+  ],
+  "id": "route:us-ca:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-ca",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-ca:pab-faq"
+   },
+   {
+    "source": "source:us-ca:pab-fee-noa"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ca:pa-practice-agreement"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ca:peer-support-specialist",
+  "fees": [
+   "fee:us-ca:pss-application",
+   "fee:us-ca:pss-exam",
+   "fee:us-ca:pss-renewal"
+  ],
+  "id": "route:us-ca:peer-support-specialist",
+  "kind": "original",
+  "name": "Certified Medi-Cal Peer Support Specialist",
+  "place": "place:us-ca",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-ca:dhcs-peer-faq"
+   },
+   {
+    "source": "source:us-ca:lac-peer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ca:peer-80-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ca:peer-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ca:pharmacist",
+  "fees": [
+   "fee:us-ca:pharm-application"
+  ],
+  "id": "route:us-ca:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-ca",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-ca:cabop-exam"
+   },
+   {
+    "source": "source:us-ca:cabop-4209"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ca:pharm-intern-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ca:cpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ca:physician",
+  "fees": [
+   "fee:us-ca:md-application",
+   "fee:us-ca:md-initial",
+   "fee:us-ca:md-renewal"
+  ],
+  "id": "route:us-ca:physician",
+  "kind": "original",
+  "name": "Physician's and Surgeon's license",
+  "place": "place:us-ca",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-ca:mbc-ptl"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-ca:postgrad-12-36"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-ca:psychologist",
+  "fees": [
+   "fee:us-ca:psy-application",
+   "fee:us-ca:psy-initial"
+  ],
+  "id": "route:us-ca:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-ca",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-ca:psych-faq"
+   },
+   {
+    "source": "source:us-ca:psych-oos"
+   },
+   {
+    "source": "source:us-ca:psych-checklist"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-ca:psy-spe"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-ca:cplee"
+   }
+  ],
+  "type": "route"
+ }
+]

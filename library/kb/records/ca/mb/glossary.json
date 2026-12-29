@@ -1,0 +1,110 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates pharmacists in Manitoba.",
+  "id": "term:ca-mb:cphm",
+  "name": "CPhM",
+  "place": "place:ca-mb",
+  "refs": [
+   "issuer:ca-mb:cphm"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-cphm-fees"
+   }
+  ],
+  "stands": "College of Pharmacists of Manitoba",
+  "type": "term",
+  "url": "https://cphm.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates physicians and physician assistants in Manitoba.",
+  "id": "term:ca-mb:cpsm",
+  "name": "CPSM",
+  "place": "place:ca-mb",
+  "refs": [
+   "issuer:ca-mb:cpsm"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-cpsm-fees"
+   }
+  ],
+  "stands": "College of Physicians & Surgeons of Manitoba",
+  "type": "term",
+  "url": "https://cpsm.mb.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates registered nurses and nurse practitioners in Manitoba.",
+  "id": "term:ca-mb:crnm",
+  "name": "CRNM",
+  "place": "place:ca-mb",
+  "refs": [
+   "issuer:ca-mb:crnm"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-crnm-np"
+   }
+  ],
+  "stands": "College of Registered Nurses of Manitoba",
+  "type": "term",
+  "url": "https://www.crnm.mb.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "An organization working with 63 First Nations in Manitoba.",
+  "id": "term:ca-mb:fnhssm",
+  "name": "FNHSSM",
+  "place": "place:ca-mb",
+  "refs": [
+   "organization:ca-mb:fnhssm-pat-education"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-mb:nct07806786"
+   }
+  ],
+  "stands": "First Nations Health and Social Secretariat of Manitoba",
+  "type": "term",
+  "url": "https://clinicaltrials.gov/study/NCT07806786"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates social workers in Manitoba.",
+  "id": "term:ca-mb:mcsw",
+  "name": "MCSW",
+  "place": "place:ca-mb",
+  "refs": [
+   "issuer:ca-mb:mcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-mcsw-fees"
+   }
+  ],
+  "stands": "Manitoba College of Social Workers",
+  "type": "term",
+  "url": "https://mcsw.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates psychology in Manitoba.",
+  "id": "term:ca-mb:pam",
+  "name": "PAM",
+  "place": "place:ca-mb",
+  "refs": [
+   "issuer:ca-mb:pam"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-mb:mb-pam-fees"
+   }
+  ],
+  "stands": "Psychological Association of Manitoba",
+  "type": "term",
+  "url": "https://www.cpmb.ca"
+ }
+]

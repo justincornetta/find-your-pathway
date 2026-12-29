@@ -1,0 +1,75 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:be:bar",
+  "kind": "regulator",
+  "name": "Belgium bar (bar association or law society)",
+  "place": "place:be",
+  "sources": [
+   {
+    "source": "source:be:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:be:communities",
+  "kind": "agency",
+  "name": "Communities (Flemish, French, German-speaking) for recognition, with FPS Public Health visas",
+  "notes": "Communities recognise diplomas and specialties; the federal health service then issues the visa (licence to practise) automatically.",
+  "place": "place:be",
+  "sources": [
+   {
+    "source": "source:be:spf-psychologist"
+   },
+   {
+    "source": "source:be:spf-visa"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.health.belgium.be"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:be:compsy",
+  "kind": "regulator",
+  "name": "Psychologists' Commission (Commission des Psychologues)",
+  "place": "place:be",
+  "sources": [
+   {
+    "source": "source:be:compsy-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.compsy.be"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:be:ordre-medecins",
+  "kind": "regulator",
+  "name": "Order of Physicians (Ordre des médecins)",
+  "place": "place:be",
+  "sources": [
+   {
+    "source": "source:be:ordomedic-visa"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ordomedic.be"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:be:ordre-pharmaciens",
+  "kind": "regulator",
+  "name": "Order of Pharmacists (Ordre des pharmaciens)",
+  "place": "place:be",
+  "sources": [
+   {
+    "source": "source:be:ordre-pharma"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ordredespharmaciens.be"
+ }
+]

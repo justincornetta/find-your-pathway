@@ -1,0 +1,110 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "The IC&RC addiction counselor credential.",
+  "id": "term:us-wv:adc",
+  "name": "ADC",
+  "place": "place:us-wv",
+  "refs": [
+   "credential:us-wv:adc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wv:wv-cbapp-apps"
+   }
+  ],
+  "stands": "Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://wvcbapp.squarespace.com/applications"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A national counseling exam West Virginia accepts for the LPC.",
+  "id": "term:us-wv:crc",
+  "name": "CRC",
+  "place": "place:us-wv",
+  "refs": [
+   "credential:us-wv:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wv:wv-30-31-8"
+   }
+  ],
+  "stands": "Certified Rehabilitation Counselor exam",
+  "type": "term",
+  "url": "https://crccertification.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "West Virginia's compiled agency rules.",
+  "id": "term:us-wv:csr",
+  "name": "CSR",
+  "place": "place:us-wv",
+  "refs": [
+   "credential:us-wv:licsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wv:wv-licsw-page"
+   }
+  ],
+  "stands": "Code of State Rules",
+  "type": "term",
+  "url": "https://apps.sos.wv.gov/adlaw/csr/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Residency or other postgraduate medical training.",
+  "id": "term:us-wv:gme",
+  "name": "GME",
+  "place": "place:us-wv",
+  "refs": [
+   "credential:us-wv:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wv:wv-bom-fees"
+   }
+  ],
+  "stands": "Graduate medical education",
+  "type": "term",
+  "url": "https://www.acgme.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "West Virginia's peer recovery certification.",
+  "id": "term:us-wv:prss",
+  "name": "PRSS",
+  "place": "place:us-wv",
+  "refs": [
+   "credential:us-wv:prss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wv:wv-cbapp-apps"
+   }
+  ],
+  "stands": "Peer Recovery Support Specialist",
+  "type": "term",
+  "url": "https://wvcbapp.squarespace.com/applications"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Certifies addiction counselors and peer recovery specialists in West Virginia.",
+  "id": "term:us-wv:wvcbapp",
+  "name": "WVCBAPP",
+  "place": "place:us-wv",
+  "refs": [
+   "credential:us-wv:adc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-wv:wv-cbapp-apps"
+   }
+  ],
+  "stands": "West Virginia Certification Board for Addiction and Prevention Professionals",
+  "type": "term",
+  "url": "https://www.wvcbapp.org"
+ }
+]

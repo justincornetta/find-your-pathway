@@ -1,0 +1,400 @@
+[
+ {
+  "amount": 110,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:aprn",
+  "id": "fee:us-nh:aprn-application",
+  "name": "APRN application",
+  "notes": "The RN license is separate: $116 including the $28 health program fee.",
+  "per": "once",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-nursing-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 110,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:aprn",
+  "id": "fee:us-nh:aprn-renewal",
+  "name": "APRN renewal",
+  "per": "period",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-nursing-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 995.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-nh:bar-admission",
+  "id": "fee:us-nh:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $995.",
+  "per": "attempt",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 76,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:crsw",
+  "id": "fee:us-nh:crsw-application",
+  "name": "Application",
+  "notes": "Includes the mandatory $28 Professional Health Program fee.",
+  "per": "once",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-alc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 76,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:crsw",
+  "id": "fee:us-nh:crsw-renewal",
+  "name": "Renewal",
+  "notes": "Includes the mandatory $28 Professional Health Program fee.",
+  "per": "period",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-alc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:lcmhc",
+  "id": "fee:us-nh:lcmhc-application",
+  "name": "Application",
+  "notes": "Includes the mandatory $28 Professional Health Program fee. Candidates pay $50 to register, and $50 to renew.",
+  "per": "once",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-mhp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:lcmhc",
+  "id": "fee:us-nh:lcmhc-renewal",
+  "name": "Renewal (active)",
+  "notes": "Includes the mandatory $28 Professional Health Program fee.",
+  "per": "period",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-mhp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:licsw",
+  "id": "fee:us-nh:licsw-application",
+  "name": "Application",
+  "notes": "Includes the mandatory $28 Professional Health Program fee.",
+  "per": "once",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-mhp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:licsw",
+  "id": "fee:us-nh:licsw-renewal",
+  "name": "Renewal (active)",
+  "notes": "Includes the mandatory $28 Professional Health Program fee.",
+  "per": "period",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-mhp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:lmft",
+  "id": "fee:us-nh:lmft-application",
+  "name": "Application",
+  "notes": "Includes the mandatory $28 Professional Health Program fee.",
+  "per": "once",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-mhp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:lmft",
+  "id": "fee:us-nh:lmft-renewal",
+  "name": "Renewal (active)",
+  "notes": "Includes the mandatory $28 Professional Health Program fee.",
+  "per": "period",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-mhp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 413,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:physician",
+  "id": "fee:us-nh:md-application",
+  "name": "Application",
+  "notes": "Includes the mandatory $28 Professional Health Program fee.",
+  "per": "once",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-med-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 413,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:physician",
+  "id": "fee:us-nh:md-renewal",
+  "name": "Renewal",
+  "notes": "Includes the mandatory $28 Professional Health Program fee.",
+  "per": "period",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-med-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 261,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:mladc",
+  "id": "fee:us-nh:mladc-application",
+  "name": "Application",
+  "notes": "Includes the mandatory $28 Professional Health Program fee.",
+  "per": "once",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-alc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 261,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:mladc",
+  "id": "fee:us-nh:mladc-renewal",
+  "name": "Renewal (active)",
+  "notes": "Includes the mandatory $28 Professional Health Program fee.",
+  "per": "period",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-alc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 220,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:pa",
+  "id": "fee:us-nh:pa-application",
+  "name": "Application",
+  "notes": "Includes the mandatory $28 Professional Health Program fee.",
+  "per": "once",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-med-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 220,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:pa",
+  "id": "fee:us-nh:pa-renewal",
+  "name": "Renewal",
+  "notes": "Includes the mandatory $28 Professional Health Program fee.",
+  "per": "period",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-med-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 303,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:pharmacist",
+  "id": "fee:us-nh:pharm-application",
+  "name": "Application",
+  "notes": "Includes the mandatory $28 Professional Health Program fee.",
+  "per": "once",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-pharm-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 303,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:pharmacist",
+  "id": "fee:us-nh:pharm-renewal",
+  "name": "Renewal",
+  "notes": "Includes the mandatory $28 Professional Health Program fee.",
+  "per": "period",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-pharm-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 358,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:psychologist",
+  "id": "fee:us-nh:psy-application",
+  "name": "Application",
+  "notes": "Includes the mandatory $28 Professional Health Program fee.",
+  "per": "once",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-psy-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 358,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nh:psychologist",
+  "id": "fee:us-nh:psy-renewal",
+  "name": "Renewal",
+  "notes": "Includes the mandatory $28 Professional Health Program fee.",
+  "per": "period",
+  "place": "place:us-nh",
+  "sources": [
+   {
+    "source": "source:us-nh:nh-psy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

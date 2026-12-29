@@ -1,0 +1,23 @@
+[
+ {
+  "about": [
+   "place:us-ca"
+  ],
+  "checked": "2026-12-04",
+  "id": "question:us-ca:psilocybin-pilot",
+  "name": "Will California revive a psilocybin pilot for veterans and first responders after SB 751 died?",
+  "notes": "SB 751 (2025-26), a University of California psilocybin pilot in up to five counties, was returned to the Senate on February 2, 2026 and failed.",
+  "place": "place:us-ca",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-ca:sb751-status"
+   }
+  ],
+  "status": "open",
+  "substances": [
+   "psilocybin"
+  ],
+  "type": "question"
+ }
+]

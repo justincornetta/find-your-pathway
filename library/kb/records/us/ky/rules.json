@@ -1,0 +1,62 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "KRS 218A.1416; KRS 218A.010",
+  "id": "rule:us-ky:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-ky",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ky:ky-psilocybin-summary"
+   },
+   {
+    "source": "source:us-ky:ky-218a-1416"
+   },
+   {
+    "source": "source:us-ky:ky-218a-513"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "ibogaine"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule I in Kentucky, which adopts the federal schedules, and possessing them is second-degree possession, a Class A misdemeanor (up to 12 months) under KRS 218A.1416; trafficking is a felony. Kentucky has no psilocybin program or decriminalization. Since July 2026 a state fund supports FDA clinical trials of ibogaine for opioid use disorder, which does not make ibogaine legal outside those trials. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "KRS 218A.511 to 218A.519 (2026 Ky. Acts ch. 158)",
+  "id": "rule:us-ky:ibogaine-research-fund",
+  "kind": "statute",
+  "name": "Ibogaine research and intellectual property fund (2026 SB 77)",
+  "place": "place:us-ky",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-ky:ky-sb77"
+   },
+   {
+    "source": "source:us-ky:ky-sb77-votes"
+   },
+   {
+    "source": "source:us-ky:ky-218a-513"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "ibogaine"
+  ],
+  "summary": "Enacted over the governor's veto in April 2026 and effective July 15, 2026, the law creates a fund run by the Department of Agriculture to partner with a drug developer on FDA clinical trials of ibogaine for opioid use disorder and other conditions. The enacted version dropped the proposed $21 million a year from the opioid abatement trust fund.",
+  "type": "rule"
+ }
+]

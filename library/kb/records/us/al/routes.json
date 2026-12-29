@@ -1,0 +1,416 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-al:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-al:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-al:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Alabama)",
+  "place": "place:us-al",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-al:cps",
+  "id": "route:us-al:cps",
+  "kind": "original",
+  "name": "Certified Peer Specialist (CPS)",
+  "place": "place:us-al",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-al:admh-cps-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-al:cps-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-al:crnp",
+  "fees": [
+   "fee:us-al:collab-commencement"
+  ],
+  "id": "route:us-al:crnp",
+  "kind": "original",
+  "name": "Certified Registered Nurse Practitioner (CRNP) in collaborative practice",
+  "place": "place:us-al",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-al:albme-crnp"
+   },
+   {
+    "source": "source:us-al:ala-540-x-8-06"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-al:collaborative-practice"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-al:rx-pharmacology"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-al:crss",
+  "fees": [
+   "fee:us-al:crss-training"
+  ],
+  "id": "route:us-al:crss",
+  "kind": "original",
+  "name": "Certified Recovery Support Specialist (CRSS)",
+  "place": "place:us-al",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-al:admh-crss"
+   },
+   {
+    "source": "source:us-al:admh-crss-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-al:crss-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-al:crss-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-al:licsw",
+  "fees": [
+   "fee:us-al:licsw-exam",
+   "fee:us-al:licsw-pip",
+   "fee:us-al:licsw-renewal"
+  ],
+  "id": "route:us-al:licsw",
+  "kind": "original",
+  "name": "Licensed Independent Clinical Social Worker (LICSW)",
+  "place": "place:us-al",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-al:ala-850-x-2-02"
+   },
+   {
+    "source": "source:us-al:ala-850-x-3"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-al:lmsw-clinical"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-al:lmft",
+  "fees": [
+   "fee:us-al:lmft-credential-review",
+   "fee:us-al:lmft-license",
+   "fee:us-al:lmft-renewal"
+  ],
+  "id": "route:us-al:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-al",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-al:ala-536-x-2-02"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-al:lamfta"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-al:lmft-experience"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-al:lpc",
+  "fees": [
+   "fee:us-al:lpc-application"
+  ],
+  "id": "route:us-al:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-al",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-al:abec-lpc-app"
+   },
+   {
+    "source": "source:us-al:ala-255-x-3"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-al:alc"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-al:lpc-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:nce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-al:pa",
+  "fees": [
+   "fee:us-al:pa-application",
+   "fee:us-al:pa-renewal"
+  ],
+  "id": "route:us-al:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-al",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-al:al-540-x-7-04"
+   },
+   {
+    "source": "source:us-al:al-540-x-7-06"
+   },
+   {
+    "source": "source:us-al:al-540-x-7-07"
+   },
+   {
+    "source": "source:us-al:al-540-x-7-15"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-al:pa-registration"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-al:pharmacist",
+  "fees": [
+   "fee:us-al:pharm-exam",
+   "fee:us-al:pharm-initial"
+  ],
+  "id": "route:us-al:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-al",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-al:albop-pharmacist"
+   },
+   {
+    "source": "source:us-al:al-680-x-2-34"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-al:pharm-intern-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:mpje"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-al:pharm-interview"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-al:physician",
+  "fees": [
+   "fee:us-al:md-coq-application",
+   "fee:us-al:md-license"
+  ],
+  "id": "route:us-al:physician",
+  "kind": "original",
+  "name": "Physician license",
+  "place": "place:us-al",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-al:albme-annual-2023"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-al:postgrad-training"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-al:psychologist",
+  "fees": [
+   "fee:us-al:psy-application",
+   "fee:us-al:psy-renewal"
+  ],
+  "id": "route:us-al:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-al",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-al:abep-faq"
+   },
+   {
+    "source": "source:us-al:triad-al"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-al:pse"
+   }
+  ],
+  "type": "route"
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:nl:gz-training",
+  "kind": "training_program",
+  "name": "Two-year post-master health care psychologist training (GZ-opleiding)",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   }
+  ],
+  "summary": "A paid traineeship in a recognised institution combined with coursework.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:nl:manp",
+  "kind": "degree",
+  "name": "Master Advanced Nursing Practice (MANP), mental health track",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:ggzvs-registration"
+   }
+  ],
+  "summary": "Registered in the RSV training register throughout.",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1.5,
+    "note": "The usual length of a master's (second cycle, 90 to 120 credits), full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:nl:psych-masters",
+  "kind": "degree",
+  "name": "Master's in psychology with a clinical focus",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1.5,
+    "note": "The usual length of a master's (second cycle, 90 to 120 credits), full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:nl:psychotherapy-training",
+  "kind": "training_program",
+  "name": "Four-year post-master psychotherapy training",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   }
+  ],
+  "summary": "Open to psychologists with a master's and to physicians.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:nl:social-work-bachelor",
+  "kind": "degree",
+  "name": "Bachelor's in social work",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:registerplein-2026"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "Each canton runs its own grants (Stipendien), which do not have to be repaid, and loans (Darlehen), which do. This page lists every cantonal office.",
+  "eligibility": "Swiss citizens and foreign nationals who have lived in Switzerland for at least five years, in a programme leading to a recognised Swiss qualification. Apply to the canton where you or your parents live.",
+  "id": "funding:ch:kantonale-stipendien",
+  "kind": "finder",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Cantonal grants and loans (kantonale Stipendienstellen)",
+  "place": "place:ch",
+  "provider": "Your canton's grants office, listed by the Swiss Conference of Cantonal Ministers of Education",
+  "sources": [
+   {
+    "source": "source:ch:edk-stipendienstellen"
+   }
+  ],
+  "type": "funding",
+  "url": "https://edk.ch/de/themen/stipendien/stipendienstellen"
+ }
+]

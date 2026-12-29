@@ -1,0 +1,51 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "CDSA s. 4 and Schedules I and III",
+  "id": "rule:ca-qc:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:ca-qc",
+  "psychedelic": true,
+  "related": [
+   "rule:ca:cdsa",
+   "rule:ca:csr-2026",
+   "rule:ca:sap-restricted-drugs"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-psychotherapy-law"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma",
+   "lsd",
+   "ketamine",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal to possess without federal authorization. Quebec has no provincial psychedelic licensing scheme or decriminalization; psychotherapy, including any psychedelic-assisted psychotherapy, is reserved to physicians, psychologists and psychotherapist permit holders. Federal law governs possession everywhere in Canada: psilocybin, psilocin, LSD, DMT and mescaline are Schedule III and MDMA and ketamine Schedule I under the Controlled Drugs and Substances Act. Legal paths that exist anyway: Health Canada's Special Access Program, individual section 56 exemptions, authorized clinical trials, and ketamine prescribed by a licensed clinician.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Professional Code, CQLR c. C-26, ss. 187.1 to 187.3.2",
+  "id": "rule:ca-qc:psychotherapy-reserved",
+  "kind": "statute",
+  "name": "Reserved practice and title of psychotherapy",
+  "place": "place:ca-qc",
+  "sources": [
+   {
+    "source": "source:ca-qc:qc-psychotherapy-law"
+   },
+   {
+    "source": "source:ca-qc:qc-psychotherapy-fees"
+   }
+  ],
+  "status": "in_force",
+  "summary": "Since June 2012, psychotherapy is a reserved activity in Quebec. Only physicians, psychologists and holders of a psychotherapist permit may practise it, and the permit is issued by the Ordre des psychologues to members of certain other orders, or to people with a qualifying master's degree, who complete the required psychotherapy training and supervised internship.",
+  "type": "rule"
+ }
+]

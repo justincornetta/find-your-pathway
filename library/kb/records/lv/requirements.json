@@ -1,0 +1,50 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:lv:psych-cert-exam",
+  "kind": "exam",
+  "name": "Supervised practice and certification exam",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:ikvd-cert"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:lv:psych-masters",
+  "kind": "degree",
+  "name": "Master's in psychology",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:ikvd-psych-reg"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1.5,
+    "note": "The usual length of a master's (second cycle, 90 to 120 credits), full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ }
+]

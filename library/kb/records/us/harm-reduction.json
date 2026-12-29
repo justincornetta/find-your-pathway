@@ -1,0 +1,156 @@
+[
+ {
+  "abbrev": "RCP",
+  "checked": "2026-12-04",
+  "id": "credential:us:ccar-rcp",
+  "issuer": "organization:us:ccar",
+  "kind": "training_certificate",
+  "name": "CCAR Recovery Coach Professional (RCP)",
+  "place": "place:us",
+  "scope": "A designation after the Recovery Coach Academy and ethics training, an application and a panel interview. State peer certifications are separate.",
+  "sources": [
+   {
+    "source": "source:us:ccar-rcp-aims"
+   }
+  ],
+  "type": "credential",
+  "url": "https://ccar.us"
+ },
+ {
+  "amount": 149,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us:ccar-rcp",
+  "id": "fee:us:ccar-rcp",
+  "name": "CCAR Recovery Coach Professional application",
+  "notes": "Includes the exam; renewal is $98 for two years.",
+  "per": "attempt",
+  "place": "place:us",
+  "sources": [
+   {
+    "source": "source:us:ccar-rcp-aims"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us:ccar",
+  "kind": "training_program",
+  "name": "Connecticut Community for Addiction Recovery (CCAR)",
+  "offers": [
+   "projecttype:world:peer-support-volunteer"
+  ],
+  "place": "place:us",
+  "role": "Publishes the Recovery Coach Academy curriculum, taught by authorized trainers nationwide, and the Recovery Coach Professional designation.",
+  "sources": [
+   {
+    "source": "source:us:ccar-rca"
+   }
+  ],
+  "type": "organization",
+  "url": "https://ccar.us"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us:ccar-rcp",
+  "kind": "application",
+  "name": "Apply for the CCAR Recovery Coach Professional designation",
+  "place": "place:us",
+  "refs": [
+   "credential:us:ccar-rcp"
+  ],
+  "sources": [
+   {
+    "source": "source:us:ccar-rcp-aims"
+   }
+  ],
+  "summary": "Upload academy and ethics certificates, pay the fee, then complete a panel interview.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us:ccar-rcp",
+  "fees": [
+   "fee:us:ccar-rcp"
+  ],
+  "id": "route:us:recovery-coach",
+  "kind": "typical",
+  "name": "Recovery coach in the US",
+  "place": "place:us",
+  "role": "role:world:recovery-coach",
+  "sources": [
+   {
+    "source": "source:us:ccar-rcp-aims"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:recovery-coach-training"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:us:ccar-rcp"
+   },
+   {
+    "optional": true,
+    "order": 4,
+    "requirement": "requirement:us:ncprss"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:us:ccar-rca",
+  "kind": "agency_page",
+  "name": "Riverside: CCAR Recovery Coach Academy (30-hour training)",
+  "place": "place:us",
+  "publisher": "Connecticut Community for Addiction Recovery (via authorized trainer)",
+  "retrieved": "2026-12-04",
+  "tier": "official_copy",
+  "type": "source",
+  "url": "https://www.riversidecc.org/events/ccar-recovery-coach-academy-2/"
+ },
+ {
+  "id": "source:us:ccar-rcp-aims",
+  "kind": "agency_page",
+  "name": "Aims Community College: Recovery Professional Program (CCAR RCP steps)",
+  "notes": "Describes CCAR's $150 Recovery Coach Professional application; confirm on ccar.us.",
+  "place": "place:us",
+  "publisher": "CCAR (Connecticut Community for Addiction Recovery) Training",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://addictionrecoverytraining.org/product/rcp-designation-fee/"
+ },
+ {
+  "id": "source:us:nyc-drug-checking-guide",
+  "kind": "handbook",
+  "name": "NYC Health Department: Drug-Checking Program Implementation Guide",
+  "place": "place:us",
+  "publisher": "NYC Department of Health and Mental Hygiene",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.nyc.gov/assets/doh/downloads/pdf/basas/drug-checking-program-implementation-guide.pdf"
+ },
+ {
+  "id": "source:us:samhsa-harm-reduction",
+  "kind": "agency_page",
+  "name": "SAMHSA: Harm Reduction",
+  "place": "place:us",
+  "publisher": "Substance Abuse and Mental Health Services Administration",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://samhsa.gov/harm-reduction"
+ }
+]

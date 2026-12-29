@@ -1,0 +1,40 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:fi:psyty",
+  "kind": "network",
+  "name": "Finnish Association for Psychedelic Research (Psykedeelitutkimusyhdistys)",
+  "notes": "Site in Finnish and English.",
+  "offers": [
+   "projecttype:world:organizing-campaign",
+   "projecttype:world:research-team-project",
+   "projecttype:world:teaching-project"
+  ],
+  "place": "place:fi",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:science-communicator",
+   "role:world:event-producer",
+   "role:world:public-health-researcher"
+  ],
+  "role": "A multidisciplinary association, run by volunteers, that promotes psychedelic research in Finland, holds an international conference every two years, trains health and social care professionals and keeps a database of theses.",
+  "sources": [
+   {
+    "source": "source:fi:psyty-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://psyty.fi/en/main-page/"
+ },
+ {
+  "id": "source:fi:psyty-home",
+  "kind": "agency_page",
+  "name": "Finnish Association for Psychedelic Research: goals",
+  "place": "place:fi",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://psyty.fi/yhdistys/tavoitteet/"
+ }
+]

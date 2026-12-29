@@ -1,0 +1,59 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-il:breakthrough-therapies-veterans",
+  "kind": "government",
+  "name": "Illinois Breakthrough Therapies for Veteran Suicide Prevention Program",
+  "notes": "The council moves to the Illinois Department of Public Health on January 1, 2027 and will also advise on training for therapy providers.",
+  "place": "place:us-il",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:trial-session-therapist",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychiatrist",
+   "role:world:government-regulator",
+   "role:world:policy-analyst",
+   "role:world:patient-advocate"
+  ],
+  "role": "A state program funding clinical research on MDMA and psilocybin therapy for veterans at risk of suicide; a $6 million award for July 2026 to June 2027 went to Sunstone Therapies, with an advisory council on training and clinical infrastructure.",
+  "sources": [
+   {
+    "source": "source:us-il:il-btvsp-council"
+   },
+   {
+    "source": "source:us-il:il-btvsp-gata"
+   },
+   {
+    "source": "source:us-il:il-sb3926-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://omb.illinois.gov/public/gata/csfa/Program.aspx?csfa=3771"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-il:uchicago-psychedelic-research",
+  "kind": "school",
+  "name": "University of Chicago psychedelic research and coursework",
+  "notes": "Other Illinois trial sites include Rush, Northwestern and the University of Illinois Chicago.",
+  "place": "place:us-il",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-social-worker",
+   "role:world:psychedelic-researcher",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychedelic-assisted-therapist"
+  ],
+  "role": "UChicago is the most active psychedelic trial site in Illinois (12 registered trials), and its social work school teaches Foundations of Psychedelic Assisted Therapy.",
+  "sources": [
+   {
+    "source": "source:us-il:uchicago-crown-pat"
+   },
+   {
+    "source": "source:us-il:lsdcom-il"
+   }
+  ],
+  "type": "organization",
+  "url": "https://crownschool.uchicago.edu/academic-programs/course-catalog/foundations-psychedelic-assisted-therapy-62005"
+ }
+]

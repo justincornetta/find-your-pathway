@@ -1,0 +1,23 @@
+[
+ {
+  "about": [
+   "credential:us-hi:hcps"
+  ],
+  "askOf": "issuer:us-hi:amhd",
+  "checked": "2026-12-04",
+  "id": "question:us-hi:hcps-fees",
+  "name": "What does the Hawai'i Certified Peer Specialist (HCPS) cost to apply for and renew?",
+  "notes": "No fee is published: the AMHD program page, the HCPS training application packet and the Copeland Center summary all list no fee. Ask the AMHD Office of Consumer Affairs, (808) 586-4688.",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-hcps"
+   },
+   {
+    "source": "source:us-hi:hi-hcps-copeland"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

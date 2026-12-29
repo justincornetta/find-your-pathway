@@ -1,0 +1,167 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:cr:enfermera",
+  "fees": [
+   "fee:cr:enfermera-incorporacion"
+  ],
+  "id": "route:cr:enfermera",
+  "kind": "original",
+  "name": "Licensed nurse (Costa Rica)",
+  "place": "place:cr",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:cr:enfermeras-reglamento-incorporacion"
+   },
+   {
+    "source": "source:cr:enfermeras-requisitos"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:cr:licenciatura-enfermeria"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:cr:enfermeria-etica"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:cr:farmaceutico",
+  "fees": [
+   "fee:cr:far-incorporation",
+   "fee:cr:far-dues"
+  ],
+  "id": "route:cr:farmaceutico",
+  "kind": "original",
+  "name": "Pharmacist (Colegio de Farmacéuticos incorporation)",
+  "place": "place:cr",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:cr:colfar-inscripcion"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:cr:colfar-induction"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:cr:medico",
+  "fees": [
+   "fee:cr:md-ethics",
+   "fee:cr:md-dues"
+  ],
+  "id": "route:cr:medico",
+  "kind": "original",
+  "name": "Physician (Colegio de Médicos y Cirujanos incorporation)",
+  "place": "place:cr",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:cr:cmc-incorporacion"
+   },
+   {
+    "source": "source:cr:cmc-colegiatura"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:cr:cmc-ethics"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:cr:ecom"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:cr:psicologo",
+  "fees": [
+   "fee:cr:psi-incorporation",
+   "fee:cr:psi-dues"
+  ],
+  "id": "route:cr:psicologo",
+  "kind": "original",
+  "name": "Psychologist (CPPCR incorporation)",
+  "place": "place:cr",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:cr:cppcr-incorporation"
+   },
+   {
+    "source": "source:cr:cppcr-dues"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:cr:licenciatura-psicologia"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:cr:cppcr-ethics"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:cr:trabajador-social",
+  "fees": [
+   "fee:cr:ts-ethics",
+   "fee:cr:ts-incorporation",
+   "fee:cr:ts-dues"
+  ],
+  "id": "route:cr:trabajador-social",
+  "kind": "original",
+  "name": "Social worker (COLTRAS incorporation)",
+  "place": "place:cr",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:cr:coltras-afiliacion"
+   },
+   {
+    "source": "source:cr:coltras-cuotas"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:cr:coltras-ethics"
+   }
+  ],
+  "type": "route"
+ }
+]

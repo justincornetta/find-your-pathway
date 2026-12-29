@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "A.S.C.A. §§ 13.1006 (hallucinogens) and 13.1022 (possession)",
+  "id": "rule:us-as:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-as",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-as:as-13-1006"
+   },
+   {
+    "source": "source:us-as:as-13-1022"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal, with some of the harshest penalties in U.S. jurisdictions. Psilocybin is a listed hallucinogenic controlled substance, and possession of any controlled substance is a felony with mandatory penalties: for a first offense, a $5,000 to $20,000 fine, 5 to 10 years in prison, or both, with no parole. Cannabis is also fully illegal. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "NAC 453.510(4); NRS 453.336",
+  "id": "rule:us-nv:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-nv",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-nv:nv-psilocybin-summary"
+   },
+   {
+    "source": "source:us-nv:nv-sjr10"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocin are Schedule I in Nevada. Possessing under 14 grams is a category E felony (1 to 4 years) for a first or second offense, and on a guilty plea the court must defer judgment with the person's consent unless certain prior convictions apply; larger amounts carry category C or B felonies, and 100 grams or more is trafficking. A 2023 law created a study group only, a 2025 resolution (Senate Joint Resolution 10) urged Congress to act, and a 2025 pilot program bill (Assembly Bill 378) was not enacted. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "2023 Nev. Stat., Senate Bill 242",
+  "id": "rule:us-nv:psychedelic-medicines-working-group",
+  "kind": "statute",
+  "name": "Psychedelic Medicines Working Group (Senate Bill 242, 2023)",
+  "place": "place:us-nv",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-nv:nv-sb242"
+   },
+   {
+    "source": "source:us-nv:nv-pmwg-report"
+   },
+   {
+    "source": "source:us-nv:nv-psilocybin-summary"
+   }
+  ],
+  "status": "expired",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Created a working group in the Department of Health and Human Services to study therapeutic use of entheogens, including psilocybin and psilocin, during the 2023-2024 interim, with a report due by the end of 2024. It created no treatment program and left psilocybin in Schedule I.",
+  "type": "rule"
+ }
+]

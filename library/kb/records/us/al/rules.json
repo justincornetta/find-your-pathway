@@ -1,0 +1,35 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Ala. Code 20-2-23; 13A-12-212",
+  "id": "rule:us-al:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-al",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-al:ala-20-2-23"
+   },
+   {
+    "source": "source:us-al:ala-13a-12-212"
+   },
+   {
+    "source": "source:us-al:al-sb321"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Alabama lists psilocybin and psilocyn in Schedule I, and possessing any Schedule I to V substance without authorization is a Class D felony. Alabama has no psychedelic program, decriminalization or trigger law; SB 321 (2026) died in committee. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

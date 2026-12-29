@@ -1,0 +1,327 @@
+[
+ {
+  "amount": 665,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-bc:physician",
+  "id": "fee:ca-bc:md-application",
+  "name": "Full licence application",
+  "per": "once",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-cpsbc-bylaws"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 1925,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-bc:physician",
+  "id": "fee:ca-bc:md-renewal",
+  "name": "Annual licence renewal (2026)",
+  "notes": "Pro-rated monthly in the first year.",
+  "per": "year",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-cpsbc-bylaws"
+   },
+   {
+    "source": "source:ca-bc:bc-cpsbc-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 265,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-bc:np",
+  "id": "fee:ca-bc:np-application",
+  "name": "B.C. NP application assessment",
+  "notes": "Plus GST; $345 for applicants from elsewhere in Canada.",
+  "per": "once",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-bccnm-np-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 1131.5,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-bc:np",
+  "id": "fee:ca-bc:np-registration",
+  "name": "Annual practising NP registration, April 1, 2026 to March 31, 2027",
+  "per": "year",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-bccnm-np-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 340,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-bc:pa",
+  "id": "fee:ca-bc:pa-application",
+  "name": "Physician assistant licence application",
+  "per": "once",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-cpsbc-pa"
+   },
+   {
+    "source": "source:ca-bc:bc-cpsbc-bylaws"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 800,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-bc:pa",
+  "id": "fee:ca-bc:pa-renewal",
+  "name": "Annual physician assistant licence renewal",
+  "per": "year",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-cpsbc-bylaws"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 1280,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-bc:pharmacist",
+  "id": "fee:ca-bc:pharm-annual",
+  "name": "Annual registration fee, 2026/2027",
+  "notes": "Plus a one-time $70 special fee for 2026/27 and GST.",
+  "per": "year",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-cpbc-fees"
+   },
+   {
+    "source": "source:ca-bc:bc-cpbc-hpoa"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 704,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-bc:pharmacist",
+  "id": "fee:ca-bc:pharm-application",
+  "name": "Application for pre-registration (valid three years)",
+  "notes": "Plus GST.",
+  "per": "once",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-cpbc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 440,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-bc:pharmacist",
+  "id": "fee:ca-bc:pharm-je",
+  "name": "Jurisprudence examination",
+  "notes": "Plus GST.",
+  "per": "attempt",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-cpbc-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 380,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-bc:psychologist",
+  "id": "fee:ca-bc:psy-application",
+  "name": "Application for full or provisional registration",
+  "per": "once",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-chcpbc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-bc:psychologist",
+  "id": "fee:ca-bc:psy-eppp",
+  "name": "EPPP administrative fee",
+  "notes": "The EPPP fee itself is paid to ASPPB.",
+  "per": "attempt",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-chcpbc-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 1630,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-bc:psychologist",
+  "id": "fee:ca-bc:psy-licence",
+  "name": "Annual licence, full or provisional class (2026/2027)",
+  "notes": "$1,060 for a half-year licence starting on or after October 1.",
+  "per": "year",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-chcpbc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 930,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-bc:psychologist",
+  "id": "fee:ca-bc:psy-oral",
+  "name": "Oral examination",
+  "per": "attempt",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-chcpbc-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 436,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-bc:rcc",
+  "id": "fee:ca-bc:rcc-annual",
+  "name": "Regulated membership annual fee",
+  "per": "year",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-bcacc-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-bc:rcc",
+  "id": "fee:ca-bc:rcc-application",
+  "name": "RCC application",
+  "notes": "Waived for BCACC student members.",
+  "per": "once",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-bcacc-guide"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 447.9,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-bc:rcsw",
+  "id": "fee:ca-bc:rcsw-annual",
+  "name": "Annual clinical registration fee",
+  "notes": "Pro-rated semi-annually in the first year; due January 31.",
+  "per": "year",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-bccsw-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 378,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-bc:rcsw",
+  "id": "fee:ca-bc:rcsw-application",
+  "name": "Clinical registration application",
+  "notes": "Non-refundable; a criminal record check costs $28.",
+  "per": "once",
+  "place": "place:ca-bc",
+  "sources": [
+   {
+    "source": "source:ca-bc:bc-bccsw-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

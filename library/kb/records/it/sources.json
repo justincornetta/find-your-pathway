@@ -1,0 +1,233 @@
+[
+ {
+  "id": "source:it:cnf-how-to-become-lawyer",
+  "kind": "agency_page",
+  "name": "How to become a lawyer in Italy: 18-month traineeship",
+  "place": "place:it",
+  "publisher": "Consiglio Nazionale Forense",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.consiglionazionaleforense.it/documents/20182/730743/3-1-Presentation_Italy_how-to-become-a-Lawyer+%281%29.pdf/5b70ef2f-8ba8-4d15-914e-21f7a948a79d?t=1607676771000"
+ },
+ {
+  "id": "source:it:croas-lazio",
+  "kind": "fee_schedule",
+  "name": "Regional Order of Social Workers of Lazio: 2026 annual contribution (163 euros)",
+  "place": "place:it",
+  "publisher": "Consiglio Regionale Ordine Assistenti Sociali Lazio",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.oaslazio.it/avvisi/contributo-annuale-per-il-2026/"
+ },
+ {
+  "id": "source:it:ctis-2024-519844",
+  "kind": "dataset",
+  "name": "EU Clinical Trials register (CTIS): 2024-519844-34-03, psilocybin versus personalized neuromodulation in treatment-resistant depression",
+  "place": "place:it",
+  "publisher": "European Medicines Agency",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://euclinicaltrials.eu/ctis-public/view/2024-519844-34-03"
+ },
+ {
+  "id": "source:it:ctis-2025-523346",
+  "kind": "dataset",
+  "name": "EU Clinical Trials register (CTIS): 2025-523346-27-00, trazodone before psilocybin in treatment-resistant depression (Chieti)",
+  "place": "place:it",
+  "publisher": "European Medicines Agency",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://euclinicaltrials.eu/ctis-public/view/2025-523346-27-00"
+ },
+ {
+  "id": "source:it:ctis-psilo-modulation",
+  "kind": "dataset",
+  "name": "CTIS.eu: PSILO-MODULATION psilocybin versus personalized neuromodulation trial (EU CT 2024-519844-34-03)",
+  "place": "place:it",
+  "publisher": "CTIS.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://ctis.eu/trial/2024-519844-34-03"
+ },
+ {
+  "id": "source:it:dpr-309",
+  "kind": "statute",
+  "name": "DPR 309/1990, consolidated drug law (updated Oct 16, 2026)",
+  "place": "place:it",
+  "publisher": "Normattiva",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.normattiva.it/eli/id/1990/10/31/090G0363/CONSOLIDATED"
+ },
+ {
+  "id": "source:it:dpr-309-art75",
+  "kind": "statute",
+  "name": "DPR 309/1990 art. 75: administrative sanctions for personal possession (in force from Jan 1, 2025)",
+  "place": "place:it",
+  "publisher": "Portale Normativo",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://portalenormativo.it/articolo/dpr-1990-10-09-309/art-75"
+ },
+ {
+  "id": "source:it:farm-roma",
+  "kind": "fee_schedule",
+  "name": "Order of Pharmacists of Rome: 2026 annual fee (130 euros)",
+  "place": "place:it",
+  "publisher": "Ordine dei Farmacisti di Roma",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ordinefarmacistiroma.it/farmacista"
+ },
+ {
+  "id": "source:it:farm-roma-iscrizione",
+  "kind": "form",
+  "name": "Order of Pharmacists of Rome: documents and payments for registration (first registration 145 euros, government tax 168 euros)",
+  "place": "place:it",
+  "publisher": "Ordine dei Farmacisti di Roma",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ordinefarmacistiroma.it/files/documenti_e_pagamenti_necessari_per_liscrizione.pdf"
+ },
+ {
+  "id": "source:it:fuoriseduta-albo",
+  "kind": "agency_page",
+  "name": "Ordine degli Psicologi del Lazio: fees and requirements",
+  "place": "place:it",
+  "publisher": "Ordine degli Psicologi del Lazio",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ordinepsicologilazio.it/faq/1391"
+ },
+ {
+  "id": "source:it:mur-diritto-allo-studio",
+  "kind": "agency_page",
+  "name": "Diritto allo studio: Decreto Direttoriale n. 175 del 10 febbraio 2026, minimum scholarship amounts for 2026/2027 (7.171,11 euro fuori sede, 4.190,71 pendolari, 2.890,16 in sede)",
+  "place": "place:it",
+  "publisher": "Ministero dell’Università e della Ricerca (MUR)",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.mur.gov.it/it/aree-tematiche/universita/studenti-diritto-allo-studio-e-residenze/diritto-allo-studio"
+ },
+ {
+  "id": "source:it:omceo-roma",
+  "kind": "fee_schedule",
+  "name": "Order of Physicians of Rome: annual fee (180 euros for one register)",
+  "place": "place:it",
+  "publisher": "Ordine dei Medici Chirurghi e degli Odontoiatri di Roma",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ordinemediciroma.it/pagina136573_tassa.html/"
+ },
+ {
+  "id": "source:it:opi-roma",
+  "kind": "meeting_record",
+  "name": "Order of Nursing Professions of Rome: 2026 budget report (annual fee 67 euros)",
+  "place": "place:it",
+  "publisher": "OPI Roma",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://opi.roma.it/wp-content/uploads/2026/03/Relaz.prevent2026-Opi-Roma.pdf"
+ },
+ {
+  "id": "source:it:opt-annotazione",
+  "kind": "agency_page",
+  "name": "Ordine degli Psicologi della Toscana: psychotherapy annotation (16-euro revenue stamp; no change in annual dues)",
+  "place": "place:it",
+  "publisher": "Ordine degli Psicologi della Toscana",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ordinepsicologitoscana.it/come-fare-per/Annotazione-dell-attivit-psicoterapeutica.php"
+ },
+ {
+  "id": "source:it:prefettura-art75",
+  "kind": "handbook",
+  "name": "Prefecture: art. 75 possession for personal use (an administrative offence, not a crime)",
+  "place": "place:it",
+  "publisher": "Ministero dell'Interno",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://prefettura.interno.gov.it/sites/default/files/90/2025-11/art-75-d.p.r-309%5F90-possesso-per-uso-personale.pdf"
+ },
+ {
+  "id": "source:it:psi-lazio-iscrizione",
+  "kind": "fee_schedule",
+  "name": "Order of Psychologists of Lazio: registration (stamp duty 16 euros, government tax 168 euros, first-year fee 70 euros)",
+  "place": "place:it",
+  "publisher": "Ordine degli Psicologi del Lazio",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ordinepsicologilazio.it/iscrizione"
+ },
+ {
+  "id": "source:it:psi-lazio-quota",
+  "kind": "fee_schedule",
+  "name": "Order of Psychologists of Lazio: 2026 annual fee (140 euros)",
+  "place": "place:it",
+  "publisher": "Ordine degli Psicologi del Lazio",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://ordinepsicologilazio.it/quota"
+ },
+ {
+  "id": "source:it:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Italy: Avvocato",
+  "place": "place:it",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656766"
+ },
+ {
+  "id": "source:it:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Italy: Infermiere (nurse responsible for general care)",
+  "place": "place:it",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655181"
+ },
+ {
+  "id": "source:it:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Italy: Terapista occupazionale (occupational therapist)",
+  "place": "place:it",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656780"
+ },
+ {
+  "id": "source:it:wfot-working-in",
+  "kind": "agency_page",
+  "name": "Working in Italy: registration requirements for occupational therapists",
+  "place": "place:it",
+  "publisher": "World Federation of Occupational Therapists",
+  "retrieved": "2026-12-22",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://wfot.org/member-organisations/italy-associazione-italiana-dei-terapisti-occupazionali"
+ }
+]

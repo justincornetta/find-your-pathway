@@ -1,0 +1,81 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:world:caribbean-basic-nursing-program",
+  "kind": "degree",
+  "name": "Basic nursing education programme of at least three years",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:cxc-renr-guide"
+   }
+  ],
+  "summary": "A basic nursing programme of at least three years at a recognised school, approved by the national nursing council.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "At least three years.",
+    "sources": [
+     {
+      "source": "source:world:cxc-renr-guide"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:world:legal-education-certificate",
+  "kind": "training_program",
+  "name": "Legal Education Certificate (two years at a Council of Legal Education law school)",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   },
+   {
+    "source": "source:jm:nmls-two-year"
+   }
+  ],
+  "summary": "Two years of full-time professional training at the Norman Manley, Hugh Wooding or Eugene Dupuch law school after an LLB, including supervised practice.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 2,
+    "note": "Two academic years, full-time.",
+    "sources": [
+     {
+      "source": "source:jm:nmls-two-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "requirement:world:renr",
+  "kind": "exam",
+  "name": "Pass the Regional Examination for Nurse Registration (RENR)",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:cxc-renr-guide"
+   },
+   {
+    "source": "source:world:cxc-renr-blueprint"
+   }
+  ],
+  "summary": "The registration exam the Caribbean Community nursing councils set with the Caribbean Examinations Council. Passing it lets you use the title Registered Nurse.",
+  "type": "requirement"
+ }
+]

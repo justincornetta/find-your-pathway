@@ -1,0 +1,108 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:cy:lawyer",
+  "id": "route:cy:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Cyprus)",
+  "place": "place:cy",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:cy:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:cy:licensed-psychologist",
+  "fees": [
+   "fee:cy:psy-reg",
+   "fee:cy:psy-renewal"
+  ],
+  "id": "route:cy:licensed-psychologist",
+  "kind": "original",
+  "name": "Licensed psychologist (Register of Licensed Psychologists)",
+  "place": "place:cy",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:cy:cy-psych"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:cy:applied-masters"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:cy:occupational-therapist",
+  "fees": [
+   "fee:cy:ot-application",
+   "fee:cy:ot-registration",
+   "fee:cy:ot-renewal"
+  ],
+  "id": "route:cy:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Cyprus)",
+  "place": "place:cy",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:cy:regprof-ot"
+   },
+   {
+    "source": "source:cy:businessincyprus-ot"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:cy:registered-nurse",
+  "id": "route:cy:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Cyprus)",
+  "place": "place:cy",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:cy:regprof-nurse"
+   },
+   {
+    "source": "source:cy:nmc-registration"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
+   }
+  ],
+  "type": "route"
+ }
+]

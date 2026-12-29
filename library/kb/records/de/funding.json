@@ -1,0 +1,28 @@
+[
+ {
+  "amount": {
+   "currency": "EUR",
+   "high": 992,
+   "per": "month"
+  },
+  "checked": "2026-12-24",
+  "covers": "Up to 992 euros a month for students who live away from their parents and pay their own health insurance. Half is a grant and half an interest-free state loan, of which only part must be repaid.",
+  "eligibility": "Students at universities and Fachhochschulen, usually German citizens or long-term residents; the amount depends on your and your parents' income. A rise is planned for 2027.",
+  "id": "funding:de:bafog",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Bundesausbildungsförderung (BAföG) student support",
+  "place": "place:de",
+  "provider": "Your local Amt für Ausbildungsförderung (usually at the Studierendenwerk)",
+  "sources": [
+   {
+    "source": "source:de:bafog-hoechstsatz"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.xn--bafg-7qa.de/"
+ }
+]

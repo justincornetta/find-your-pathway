@@ -1,0 +1,417 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mt:aprn",
+  "fees": [
+   "fee:us-mt:aprn-specialty",
+   "fee:us-mt:aprn-rx",
+   "fee:us-mt:aprn-renewal"
+  ],
+  "id": "route:us-mt:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-mt",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-aprn-app"
+   },
+   {
+    "source": "source:us-mt:mt-nursing-fees"
+   },
+   {
+    "source": "source:us-mt:mt-aprn-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-mt:aprn-rx"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-mt:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-mt:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-mt:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Montana)",
+  "place": "place:us-mt",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mt:cbhpss",
+  "fees": [
+   "fee:us-mt:cbhpss-application",
+   "fee:us-mt:cbhpss-renewal"
+  ],
+  "id": "route:us-mt:cbhpss",
+  "kind": "original",
+  "name": "Certified Behavioral Health Peer Support Specialist (CBHPSS)",
+  "place": "place:us-mt",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-cbhpss-statute"
+   },
+   {
+    "source": "source:us-mt:mt-cbhpss-checklist"
+   },
+   {
+    "source": "source:us-mt:mt-bbh-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-mt:cbhpss-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mt:lac",
+  "fees": [
+   "fee:us-mt:lac-application",
+   "fee:us-mt:lac-renewal"
+  ],
+  "id": "route:us-mt:lac",
+  "kind": "original",
+  "name": "Licensed Addiction Counselor (LAC)",
+  "place": "place:us-mt",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-lac-checklist"
+   },
+   {
+    "source": "source:us-mt:mt-bbh-fees"
+   },
+   {
+    "source": "source:us-mt:mt-lac-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-mt:lac-education"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-mt:lac-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-mt:lac-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mt:lcpc",
+  "fees": [
+   "fee:us-mt:lcpc-application",
+   "fee:us-mt:lcpc-renewal"
+  ],
+  "id": "route:us-mt:lcpc",
+  "kind": "original",
+  "name": "Licensed Clinical Professional Counselor (LCPC)",
+  "place": "place:us-mt",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-lcpc-checklist"
+   },
+   {
+    "source": "source:us-mt:mt-24-219-604"
+   },
+   {
+    "source": "source:us-mt:mt-bbh-fees"
+   },
+   {
+    "source": "source:us-mt:mt-bbh-renewal-dates"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-mt:lcpc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-mt:lcpc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mt:lcsw",
+  "fees": [
+   "fee:us-mt:lcsw-application",
+   "fee:us-mt:lcsw-renewal"
+  ],
+  "id": "route:us-mt:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-mt",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-lcsw-checklist"
+   },
+   {
+    "source": "source:us-mt:mt-bbh-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-mt:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mt:lmft",
+  "fees": [
+   "fee:us-mt:lmft-application",
+   "fee:us-mt:lmft-renewal"
+  ],
+  "id": "route:us-mt:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-mt",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-lmft-checklist"
+   },
+   {
+    "source": "source:us-mt:mt-bbh-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-mt:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mt:pa",
+  "fees": [
+   "fee:us-mt:pa-application",
+   "fee:us-mt:pa-renewal"
+  ],
+  "id": "route:us-mt:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-mt",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-pa-app"
+   },
+   {
+    "source": "source:us-mt:mt-med-fees-2026"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mt:pharmacist",
+  "fees": [
+   "fee:us-mt:pharm-exam",
+   "fee:us-mt:pharm-license",
+   "fee:us-mt:pharm-renewal"
+  ],
+  "id": "route:us-mt:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-mt",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-pharm-fees"
+   },
+   {
+    "source": "source:us-mt:mt-pharm-exam-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mt:physician",
+  "fees": [
+   "fee:us-mt:md-application",
+   "fee:us-mt:md-renewal"
+  ],
+  "id": "route:us-mt:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-mt",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-med-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-mt:pgy"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mt:psychologist",
+  "fees": [
+   "fee:us-mt:psy-application",
+   "fee:us-mt:psy-renewal"
+  ],
+  "id": "route:us-mt:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-mt",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-mt:mt-psy-checklist"
+   },
+   {
+    "source": "source:us-mt:mt-psy-fees-2026"
+   },
+   {
+    "source": "source:us-mt:mt-psy-fees-adopted"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-mt:psy-supervision"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ }
+]

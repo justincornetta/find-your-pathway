@@ -1,0 +1,76 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-pe:cct-exam",
+  "kind": "exam",
+  "name": "Pass the COMPASS registration exam and the PEI jurisprudence exam",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-cctpei-education"
+   }
+  ],
+  "summary": "The registration exam fee is paid to the exam provider.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-pe:cct-hours",
+  "kind": "supervised_hours",
+  "name": "450 direct client contact hours (in education or supervised practice)",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-cctpei-general"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-pe:np-exam",
+  "kind": "exam",
+  "name": "Complete an approved NP program and pass the CNPLE",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-peicnm-fees"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-pe:psy-hours",
+  "kind": "supervised_hours",
+  "name": "1,700 hours of approved supervised post-degree practice",
+  "place": "place:ca-pe",
+  "quantity": {
+   "unit": "hours",
+   "value": 1700
+  },
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-psych"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-pe:psy-oral",
+  "kind": "exam",
+  "name": "Pass the board's oral exam on ethics, standards and local jurisprudence",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-psych"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

@@ -1,0 +1,218 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Team-based community mental health service.",
+  "id": "term:us-me:act",
+  "name": "ACT",
+  "place": "place:us-me",
+  "refs": [
+   "credential:us-me:cipss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-me:me-obh-ips"
+   }
+  ],
+  "stands": "Assertive Community Treatment",
+  "type": "term",
+  "url": "https://www.maine.gov/dhhs/obh/training-certification/intentional-peer-support"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "IC&RC exam for the Maine CADC.",
+  "id": "term:us-me:adc",
+  "name": "ADC",
+  "place": "place:us-me",
+  "refs": [
+   "credential:us-me:ladc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-me:me-6214-d"
+   }
+  ],
+  "stands": "Alcohol and Drug Counselor exam",
+  "type": "term",
+  "url": "https://www.maine.gov/pfr/professionallicensing/professions/adc/licensing-and-forms"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Maine's certified addiction counselor level.",
+  "id": "term:us-me:cadc",
+  "name": "CADC",
+  "place": "place:us-me",
+  "refs": [
+   "credential:us-me:ladc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-me:me-6214-d"
+   }
+  ],
+  "stands": "Certified Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://www.maine.gov/pfr/professionallicensing/professions/adc"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Administers counseling exams for the Maine board.",
+  "id": "term:us-me:cce",
+  "name": "CCE",
+  "place": "place:us-me",
+  "refs": [
+   "credential:us-me:lcpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-me:me-13858"
+   }
+  ],
+  "stands": "Center for Credentialing and Education",
+  "type": "term",
+  "url": "https://www.maine.gov/pfr/professionallicensing/professions/board-of-counseling-professionals-licensure/licensing-and-forms"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Maine's state mental health peer certification.",
+  "id": "term:us-me:cipss",
+  "name": "CIPSS",
+  "place": "place:us-me",
+  "refs": [
+   "credential:us-me:cipss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-me:me-obh-ips"
+   }
+  ],
+  "stands": "Certified Intentional Peer Support Specialist",
+  "type": "term",
+  "url": "https://www.maine.gov/dhhs/obh/training-certification/intentional-peer-support"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Runs the uniform licensing application Maine uses.",
+  "id": "term:us-me:fsmb",
+  "name": "FSMB",
+  "place": "place:us-me",
+  "refs": [
+   "credential:us-me:pa"
+  ],
+  "sources": [
+   {
+    "source": "source:us-me:me-bolim-pa"
+   }
+  ],
+  "stands": "Federation of State Medical Boards",
+  "type": "term",
+  "url": "https://www11.maine.gov/md/licensure/pa-license"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Maine's independent addiction counselor license.",
+  "id": "term:us-me:ladc",
+  "name": "LADC",
+  "place": "place:us-me",
+  "refs": [
+   "credential:us-me:ladc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-me:me-6214-d"
+   }
+  ],
+  "stands": "Licensed Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://www.maine.gov/pfr/professionallicensing/professions/adc"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Maine's clinical counselor license.",
+  "id": "term:us-me:lcpc",
+  "name": "LCPC",
+  "place": "place:us-me",
+  "refs": [
+   "credential:us-me:lcpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-me:me-13858"
+   }
+  ],
+  "stands": "Licensed Clinical Professional Counselor",
+  "type": "term",
+  "url": "https://www.maine.gov/pfr/professionallicensing/professions/board-of-counseling-professionals-licensure"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Maine's master's-level social work license.",
+  "id": "term:us-me:lmsw",
+  "name": "LMSW",
+  "place": "place:us-me",
+  "refs": [
+   "credential:us-me:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-me:me-7053"
+   }
+  ],
+  "stands": "Licensed Master Social Worker",
+  "type": "term",
+  "url": "https://www.maine.gov/pfr/professionallicensing/professions/state-board-social-worker-licensure"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Maine's nonclinical counselor license.",
+  "id": "term:us-me:lpc",
+  "name": "LPC",
+  "place": "place:us-me",
+  "refs": [
+   "credential:us-me:lcpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-me:me-13858"
+   }
+  ],
+  "stands": "Licensed Professional Counselor",
+  "type": "term",
+  "url": "https://www.maine.gov/pfr/professionallicensing/professions/board-of-counseling-professionals-licensure"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Citation prefix for Maine statutes.",
+  "id": "term:us-me:mrsa",
+  "name": "MRSA",
+  "place": "place:us-me",
+  "refs": [
+   "rule:us-me:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:us-me:me-psilocybin-summary"
+   }
+  ],
+  "stands": "Maine Revised Statutes Annotated",
+  "type": "term",
+  "url": "https://legislature.maine.gov/statutes/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Maine health department office that runs the CIPSS program.",
+  "id": "term:us-me:obh",
+  "name": "OBH",
+  "place": "place:us-me",
+  "refs": [
+   "issuer:us-me:obh"
+  ],
+  "sources": [
+   {
+    "source": "source:us-me:me-obh-ips"
+   }
+  ],
+  "stands": "Office of Behavioral Health",
+  "type": "term",
+  "url": "https://www.maine.gov/dhhs/obh"
+ }
+]

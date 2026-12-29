@@ -1,0 +1,153 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ms:aprn-collab",
+  "kind": "position",
+  "name": "Board-approved collaborative relationship",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-aanp-np"
+   }
+  ],
+  "summary": "With a Mississippi-licensed physician or dentist.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ms:cat-exam",
+  "kind": "exam",
+  "name": "Pass the DMH Addictions Therapist Examination",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-cat-req"
+   }
+  ],
+  "summary": "A comprehensive standardized exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ms:cat-experience",
+  "kind": "supervised_hours",
+  "name": "Two years (24 months) of qualifying work experience",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-cat-req"
+   }
+  ],
+  "summary": "Required for full certification; none is needed for the provisional level.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ms:cpssp-training",
+  "kind": "training_program",
+  "name": "Complete DMH's Certified Peer Support Specialist Professional training",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-cpss-proc"
+   }
+  ],
+  "summary": "And score at least 75% on the exam.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ms:lcsw-supervision",
+  "kind": "supervised_hours",
+  "name": "24 to 36 months of supervision with 1,000 hours of face-to-face client contact",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-1902-rules-update"
+   },
+   {
+    "source": "source:us-ms:ms-sw-supervision-guide"
+   }
+  ],
+  "summary": "At least one hour a week with an LCSW supervisor, for a minimum of 100 hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ms:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "Two years of post-graduate clinical experience with 1,000 direct client contact hours",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-1903-2-2"
+   }
+  ],
+  "summary": "With 200 hours of MFT supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ms:lpc-exam",
+  "kind": "exam",
+  "name": "Pass the NCE or the NCMHCE",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-2201-4-3"
+   }
+  ],
+  "summary": "Administered by NBCC; no prior board approval needed.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ms:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours over at least 18 months, 1,200 in direct services",
+  "place": "place:us-ms",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "months",
+    "value": 18
+   },
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-ms:ms-2201-4-3"
+   }
+  ],
+  "summary": "With 100 hours of individual supervision by a board-qualified LPC-S (up to 50 as group, two group hours per individual hour).",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ms:pgy",
+  "kind": "position",
+  "name": "Postgraduate training",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-msbml-fees"
+   }
+  ],
+  "summary": "Accredited residency training before full licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ms:psy-oral",
+  "kind": "exam",
+  "name": "Pass the oral and jurisprudence exams",
+  "place": "place:us-ms",
+  "sources": [
+   {
+    "source": "source:us-ms:ms-psy-app-req"
+   }
+  ],
+  "summary": "Scheduled by the board after the EPPP.",
+  "type": "requirement"
+ }
+]

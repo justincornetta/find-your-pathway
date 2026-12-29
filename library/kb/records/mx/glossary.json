@@ -1,0 +1,272 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "An appeal in an amparo (constitutional protection) case.",
+  "id": "term:mx:ar",
+  "name": "AR",
+  "place": "place:mx",
+  "refs": [
+   "rule:mx:scjn-mushrooms-case"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:scjn-374-2020"
+   }
+  ],
+  "stands": "Amparo en Revisión",
+  "type": "term",
+  "url": "https://www.scjn.gob.mx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Runs the ENARM.",
+  "id": "term:mx:cifrhs",
+  "name": "CIFRHS",
+  "place": "place:mx",
+  "refs": [
+   "credential:mx:psiquiatra"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:lfd-185"
+   }
+  ],
+  "stands": "Comisión Interinstitucional para la Formación de Recursos Humanos para la Salud",
+  "type": "term",
+  "url": "https://cifrhs.salud.gob.mx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mexico's psychiatry specialty council.",
+  "id": "term:mx:cmp",
+  "name": "CMP",
+  "place": "place:mx",
+  "refs": [
+   "issuer:mx:cmp"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:cmp-about"
+   }
+  ],
+  "stands": "Consejo Mexicano de Psiquiatría",
+  "type": "term",
+  "url": "https://consejomexicanopsiquiatria.org.mx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Recognizes Mexico's medical specialty councils.",
+  "id": "term:mx:conacem",
+  "name": "CONACEM",
+  "place": "place:mx",
+  "refs": [
+   "issuer:mx:cmp"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:cmp-about"
+   }
+  ],
+  "stands": "Comité Normativo Nacional de Consejos de Especialidades Médicas",
+  "type": "term",
+  "url": "https://conacem.org.mx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mexico's national mental health and addictions commission.",
+  "id": "term:mx:conasama",
+  "name": "CONASAMA",
+  "place": "place:mx",
+  "refs": [
+   "question:mx:addiction-credential"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "stands": "Comisión Nacional de Salud Mental y Adicciones",
+  "type": "term",
+  "url": "https://www.gob.mx/conasama"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mexico's body for workforce competency standards.",
+  "id": "term:mx:conocer",
+  "name": "CONOCER",
+  "place": "place:mx",
+  "refs": [
+   "question:mx:addiction-credential"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "stands": "Consejo Nacional de Normalización y Certificación de Competencias Laborales",
+  "type": "term",
+  "url": "https://conocer.gob.mx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The SEP office that registers titles and issues the cédula profesional.",
+  "id": "term:mx:dgp",
+  "name": "DGP",
+  "place": "place:mx",
+  "refs": [
+   "issuer:mx:dgp"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:lfd-185"
+   }
+  ],
+  "stands": "Dirección General de Profesiones",
+  "type": "term",
+  "url": "https://www.gob.mx/cedulaprofesional"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mexico's official gazette.",
+  "id": "term:mx:dof",
+  "name": "DOF",
+  "place": "place:mx",
+  "refs": [
+   "rule:mx:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:lgs-245"
+   }
+  ],
+  "stands": "Diario Oficial de la Federación",
+  "type": "term",
+  "url": "https://www.dof.gob.mx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mexico's national exam for medical residency applicants.",
+  "id": "term:mx:enarm",
+  "name": "ENARM",
+  "place": "place:mx",
+  "refs": [
+   "credential:mx:psiquiatra"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:lfd-185"
+   }
+  ],
+  "stands": "Examen Nacional para Aspirantes a Residencias Médicas",
+  "type": "term",
+  "url": "https://cifrhs.salud.gob.mx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mexico's General Health Law.",
+  "id": "term:mx:lgs",
+  "name": "LGS",
+  "place": "place:mx",
+  "refs": [
+   "rule:mx:baseline-legal-status"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:lgs-245"
+   }
+  ],
+  "stands": "Ley General de Salud",
+  "type": "term",
+  "url": "https://www.diputados.gob.mx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mexico's main pharmacy degree.",
+  "id": "term:mx:qfb",
+  "name": "QFB",
+  "place": "place:mx",
+  "refs": [
+   "credential:mx:cedula-farmacia"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:lfd-185"
+   }
+  ],
+  "stands": "Químico Farmacéutico Biólogo",
+  "type": "term",
+  "url": "https://www.gob.mx/cedulaprofesional"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Annual tax resolution that updates federal fee amounts.",
+  "id": "term:mx:rmf",
+  "name": "RMF",
+  "place": "place:mx",
+  "refs": [
+   "issuer:mx:dgp"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:lfd-185"
+   }
+  ],
+  "stands": "Resolución Miscelánea Fiscal",
+  "type": "term",
+  "url": "https://www.dof.gob.mx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mexico's Supreme Court.",
+  "id": "term:mx:scjn",
+  "name": "SCJN",
+  "place": "place:mx",
+  "refs": [
+   "rule:mx:scjn-mushrooms-case"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:scjn-374-2020"
+   }
+  ],
+  "stands": "Suprema Corte de Justicia de la Nación",
+  "type": "term",
+  "url": "https://www.scjn.gob.mx"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mexico's federal education ministry.",
+  "id": "term:mx:sep",
+  "name": "SEP",
+  "place": "place:mx",
+  "refs": [
+   "issuer:mx:dgp"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:lfd-185"
+   }
+  ],
+  "stands": "Secretaría de Educación Pública",
+  "type": "term",
+  "url": "https://www.gob.mx/sep"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mexico's national public university.",
+  "id": "term:mx:unam",
+  "name": "UNAM",
+  "place": "place:mx",
+  "refs": [
+   "organization:mx:unam-neuroplastogens"
+  ],
+  "sources": [
+   {
+    "source": "source:mx:infobae-unam-2026"
+   }
+  ],
+  "stands": "Universidad Nacional Autónoma de México",
+  "type": "term",
+  "url": "https://www.unam.mx"
+ }
+]

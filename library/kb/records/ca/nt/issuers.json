@@ -1,0 +1,43 @@
+[
+ {
+  "checked": "2026-12-09",
+  "id": "issuer:ca-nt:cannn",
+  "kind": "regulator",
+  "name": "College and Association of Nurses of the Northwest Territories and Nunavut (CANNN)",
+  "place": "place:ca-nt",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-cannn"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.rnantnu.ca"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:ca-nt:law-society",
+  "kind": "regulator",
+  "name": "Law Society of the Northwest Territories",
+  "place": "place:ca-nt",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-09",
+  "id": "issuer:ca-nt:plo",
+  "kind": "agency",
+  "name": "GNWT Professional Licensing Office, Department of Health and Social Services",
+  "place": "place:ca-nt",
+  "sources": [
+   {
+    "source": "source:ca-nt:nt-professional-licensing"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.hss.gov.nt.ca/en/services/professional-licensing"
+ }
+]

@@ -1,0 +1,43 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:lv:bar",
+  "kind": "regulator",
+  "name": "Latvia bar (bar association or law society)",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:regprof-lawyer"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:lv:ikvd",
+  "kind": "agency",
+  "name": "State Service for Education Quality and Psychologists' Certification Board",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:ikvd-psych-reg"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ikvd.gov.lv"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:lv:vi",
+  "kind": "agency",
+  "name": "Health Inspectorate (Veselības inspekcija)",
+  "place": "place:lv",
+  "sources": [
+   {
+    "source": "source:lv:vi-reg"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.vi.gov.lv"
+ }
+]

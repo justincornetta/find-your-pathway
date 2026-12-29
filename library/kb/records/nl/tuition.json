@@ -1,0 +1,89 @@
+[
+ {
+  "id": "source:nl:rijksoverheid-collegegeld",
+  "kind": "agency_page",
+  "name": "Wat is de hoogte van het collegegeld op de hogeschool of de universiteit?",
+  "place": "place:nl",
+  "publisher": "Rijksoverheid",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/hoger-onderwijs/hoogte-van-het-collegegeld-hogeschool-universiteit"
+ },
+ {
+  "basis": "Statutory tuition fee (wettelijk collegegeld) for a first bachelor's or master's.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 2694,
+  "id": "tuition:nl:bachelors",
+  "level": "bachelors",
+  "low": 2694,
+  "name": "Bachelor's degree tuition, Netherlands",
+  "per": "year",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:rijksoverheid-collegegeld"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Statutory tuition fee (wettelijk collegegeld) for a first bachelor's or master's.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 2694,
+  "id": "tuition:nl:graduate",
+  "level": "graduate",
+  "low": 2694,
+  "name": "Graduate degree tuition, Netherlands",
+  "per": "year",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:rijksoverheid-collegegeld"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Statutory tuition fee (wettelijk collegegeld) for a first bachelor's or master's. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 2694,
+  "id": "tuition:nl:medicine",
+  "level": "medicine",
+  "low": 2694,
+  "name": "Medical school tuition, Netherlands",
+  "per": "year",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:rijksoverheid-collegegeld"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Statutory tuition fee (wettelijk collegegeld) for a first bachelor's or master's. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 2694,
+  "id": "tuition:nl:professional",
+  "level": "professional",
+  "low": 2694,
+  "name": "Law and pharmacy degree tuition, Netherlands",
+  "per": "year",
+  "place": "place:nl",
+  "sources": [
+   {
+    "source": "source:nl:rijksoverheid-collegegeld"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ }
+]

@@ -1,0 +1,84 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Utah Code §§ 58-37-108 (Schedule I), 76-18-207",
+  "id": "rule:us-ut:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-ut",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ut:ut-psilocybin-summary"
+   },
+   {
+    "source": "source:us-ut:ut-58-37-309"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal outside two narrow pathways. Psilocybin and psilocyn are Schedule I; knowingly possessing them is a class A misdemeanor on a first or second conviction and a third degree felony on a third within seven years. Qualifying health systems may run psilocybin or MDMA treatment programs under § 58-37-309 until July 1, 2027, and a state-funded veterans study is authorized. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Utah Code § 58-37-309 (formerly § 58-37-3.5; S.B. 266, 2024)",
+  "id": "rule:us-ut:behavioral-health-drug-programs",
+  "kind": "statute",
+  "name": "Health-system behavioral health treatment programs using psilocybin or MDMA",
+  "place": "place:us-ut",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-ut:ut-58-37-309"
+   },
+   {
+    "source": "source:us-ut:ut-sb266-s1"
+   },
+   {
+    "source": "source:us-ut:ut-psilocybin-summary"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma"
+  ],
+  "summary": "Lets a qualifying health care system (a nonprofit system with at least 15 Utah hospitals, or one closely affiliated with a university) run a behavioral health treatment program using a form of psilocybin or MDMA that is in FDA Phase 3 testing, under its own licensed providers and not for anyone under 18. Programs had to report outcomes to the Health and Human Services Interim Committee before July 1, 2026. Effective May 1, 2024; the section is repealed July 1, 2027 unless extended.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Utah Code § 26B-7-126 (H.B. 390, 2026)",
+  "id": "rule:us-ut:veterans-psychedelic-study",
+  "kind": "statute",
+  "name": "Psychedelic-assisted therapy clinical study for veterans with treatment-resistant PTSD",
+  "place": "place:us-ut",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-ut:ut-hb390"
+   },
+   {
+    "source": "source:us-ut:ut-hmhi-hb390"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "mdma",
+   "psilocybin",
+   "5-meo-dmt"
+  ],
+  "summary": "Signed March 19, 2026 and effective May 6, 2026. Directs the Huntsman Mental Health Institute to run a state-funded clinical study of psychedelic-assisted therapy (MDMA, 5-MeO-DMT or psilocybin with trauma-informed psychotherapy) for veterans with treatment-resistant PTSD, within appropriations and gifts, after FDA, DEA and ethics board approvals. It does not open public access.",
+  "type": "rule"
+ }
+]

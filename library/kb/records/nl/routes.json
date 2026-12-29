@@ -1,0 +1,278 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:nl:gz-psycholoog",
+  "fees": [
+   "fee:nl:gz-big",
+   "fee:nl:gz-rereg"
+  ],
+  "id": "route:nl:gz-psycholoog",
+  "kind": "original",
+  "name": "Health care psychologist (gezondheidszorgpsycholoog, BIG)",
+  "place": "place:nl",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   },
+   {
+    "source": "source:nl:big-tariff-2027"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:nl:psych-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:nl:gz-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:nl:lawyer",
+  "id": "route:nl:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Netherlands)",
+  "place": "place:nl",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:nl:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:nl:pa",
+  "fees": [
+   "fee:nl:pa-big"
+  ],
+  "id": "route:nl:pa",
+  "kind": "original",
+  "name": "Physician assistant (BIG)",
+  "place": "place:nl",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:nl:big-pa"
+   },
+   {
+    "source": "source:nl:big-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:nl:peer-expert",
+  "fees": [
+   "fee:nl:peer-enrol",
+   "fee:nl:peer-annual"
+  ],
+  "id": "route:nl:peer-expert",
+  "kind": "original",
+  "name": "Registered expert by experience (ervaringsdeskundige, Registerplein)",
+  "place": "place:nl",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:nl:registerplein-peer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:nl:pharmacist",
+  "fees": [
+   "fee:nl:pharm-big"
+  ],
+  "id": "route:nl:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist (apotheker, BIG)",
+  "place": "place:nl",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:nl:psychiatrist",
+  "fees": [
+   "fee:nl:md-big",
+   "fee:nl:psy-rgs-training",
+   "fee:nl:psy-rgs-first",
+   "fee:nl:psy-rgs-rereg"
+  ],
+  "id": "route:nl:psychiatrist",
+  "kind": "original",
+  "name": "Physician (arts, BIG) registered as psychiatrist (RGS)",
+  "place": "place:nl",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   },
+   {
+    "source": "source:nl:rgs-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:nl:psychotherapeut",
+  "fees": [
+   "fee:nl:pt-big",
+   "fee:nl:pt-rereg"
+  ],
+  "id": "route:nl:psychotherapeut",
+  "kind": "original",
+  "name": "Psychotherapist (psychotherapeut, BIG)",
+  "place": "place:nl",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:nl:big-fees"
+   },
+   {
+    "source": "source:nl:big-tariff-2027"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:nl:psychotherapy-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:nl:registered-nurse",
+  "id": "route:nl:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Netherlands)",
+  "place": "place:nl",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:nl:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:nl:social-worker",
+  "fees": [
+   "fee:nl:sw-enrol",
+   "fee:nl:sw-annual"
+  ],
+  "id": "route:nl:social-worker",
+  "kind": "original",
+  "name": "Registered social worker (maatschappelijk werker, Registerplein)",
+  "place": "place:nl",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:nl:registerplein-2026"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:nl:social-work-bachelor"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:nl:vs-ggz",
+  "fees": [
+   "fee:nl:vs-big",
+   "fee:nl:vs-rsv"
+  ],
+  "id": "route:nl:vs-ggz",
+  "kind": "original",
+  "name": "Mental health nurse specialist (verpleegkundig specialist GGZ)",
+  "place": "place:nl",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:nl:vs-register"
+   },
+   {
+    "source": "source:nl:ggzvs-registration"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:nl:manp"
+   }
+  ],
+  "type": "route"
+ }
+]

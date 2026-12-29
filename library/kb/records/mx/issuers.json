@@ -1,0 +1,35 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:mx:cmp",
+  "kind": "certifying_body",
+  "name": "Consejo Mexicano de Psiquiatría (CMP)",
+  "notes": "Specialty council recognized by CONACEM; certifies psychiatrists for five-year terms.",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:cmp-about"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://consejomexicanopsiquiatria.org.mx"
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "issuer:mx:dgp",
+  "kind": "agency",
+  "name": "Dirección General de Profesiones, Secretaría de Educación Pública (DGP)",
+  "notes": "Issues the federal cédula profesional, the licence to practise any profession in Mexico, after registering the university title.",
+  "place": "place:mx",
+  "sources": [
+   {
+    "source": "source:mx:lfd-185"
+   },
+   {
+    "source": "source:mx:dgp-tramite"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.gob.mx/cedulaprofesional"
+ }
+]

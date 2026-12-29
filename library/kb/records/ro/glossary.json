@@ -1,0 +1,38 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Romania's psychology regulator.",
+  "id": "term:ro:copsi",
+  "name": "COPSI",
+  "place": "place:ro",
+  "refs": [
+   "issuer:ro:copsi"
+  ],
+  "sources": [
+   {
+    "source": "source:ro:mypraxio-cotizatie"
+   }
+  ],
+  "stands": "Colegiul Psihologilor din România (College of Psychologists of Romania)",
+  "type": "term",
+  "url": "https://www.copsi.ro"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for the Romanian leu.",
+  "id": "term:ro:ron",
+  "name": "RON",
+  "place": "place:ro",
+  "refs": [
+   "credential:ro:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:ro:cmb-fees"
+   }
+  ],
+  "stands": "Romanian leu",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ }
+]

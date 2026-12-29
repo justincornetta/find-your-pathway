@@ -1,0 +1,56 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for the Polish złoty.",
+  "id": "term:pl:pln",
+  "name": "PLN",
+  "place": "place:pl",
+  "refs": [
+   "credential:pl:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:pl:oil-warszawa"
+   }
+  ],
+  "stands": "Polish złoty",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A Polish psilocybin trial in treatment-resistant depression.",
+  "id": "term:pl:psinapse",
+  "name": "PSINAPSE",
+  "place": "place:pl",
+  "refs": [
+   "organization:pl:psinapse-trial"
+  ],
+  "sources": [
+   {
+    "source": "source:pl:keyclinic-psinapse"
+   }
+  ],
+  "stands": "PSINAPSE",
+  "type": "term",
+  "url": "https://fundacjakeyclinic.pl"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A common class of antidepressant.",
+  "id": "term:pl:ssri",
+  "name": "SSRI",
+  "place": "place:pl",
+  "refs": [
+   "organization:pl:psinapse-trial"
+  ],
+  "sources": [
+   {
+    "source": "source:pl:keyclinic-psinapse"
+   }
+  ],
+  "stands": "selective serotonin reuptake inhibitor",
+  "type": "term",
+  "url": "https://fundacjakeyclinic.pl"
+ }
+]

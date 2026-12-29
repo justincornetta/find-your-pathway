@@ -1,0 +1,114 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-on:cno",
+  "kind": "regulator",
+  "name": "College of Nurses of Ontario (CNO)",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cno-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.cno.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-on:cpbao",
+  "kind": "regulator",
+  "name": "College of Psychologists and Behaviour Analysts of Ontario (CPBAO)",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpbao-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://cpbao.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-on:cpso",
+  "kind": "regulator",
+  "name": "College of Physicians and Surgeons of Ontario (CPSO)",
+  "notes": "Regulates physicians and, since 2024, physician assistants.",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpso-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.cpso.on.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-on:crpo",
+  "kind": "regulator",
+  "name": "College of Registered Psychotherapists of Ontario (CRPO)",
+  "notes": "Regulates psychotherapists, including most counsellors and many marriage and family therapists.",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-crpo-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://crpo.ca"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:ca-on:law-society",
+  "kind": "regulator",
+  "name": "Law Society of Ontario",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-on:ocp",
+  "kind": "regulator",
+  "name": "Ontario College of Pharmacists (OCP)",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-ocp-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://ocpinfo.com"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:ca-on:ocswssw",
+  "kind": "regulator",
+  "name": "Ontario College of Social Workers and Social Service Workers (OCSWSSW)",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-ocswssw-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.ocswssw.org"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:ca-on:ot-regulator",
+  "kind": "regulator",
+  "name": "College of Occupational Therapists of Ontario",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "type": "issuer"
+ }
+]

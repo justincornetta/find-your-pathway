@@ -1,0 +1,236 @@
+[
+ {
+  "amount": 824,
+  "audience": "member",
+  "checked": "2026-12-07",
+  "currency": "CAD",
+  "for": "credential:ca:ccpa-pa",
+  "id": "fee:ca:capa-regular",
+  "name": "CAPA regular membership, 2025/2026 (required to sit the PA certification exam)",
+  "notes": "Student membership is $75.",
+  "per": "year",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:capa-membership"
+   },
+   {
+    "source": "source:ca:paccc-exam"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 95,
+  "audience": "member",
+  "checked": "2026-12-07",
+  "currency": "CAD",
+  "for": "credential:ca:ccc",
+  "id": "fee:ca:ccc-admin",
+  "name": "Canadian Certified Counsellor initial administration fee",
+  "notes": "Only CCPA members can apply.",
+  "per": "once",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:ccpa-ccc-form"
+   },
+   {
+    "source": "source:ca:ccpa-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 85,
+  "audience": "member",
+  "checked": "2026-12-07",
+  "currency": "CAD",
+  "for": "credential:ca:ccc",
+  "id": "fee:ca:ccc-annual",
+  "name": "Canadian Certified Counsellor annual certification fee",
+  "notes": "Refunded if certification is not granted.",
+  "per": "year",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:ccpa-ccc-form"
+   },
+   {
+    "source": "source:ca:ccpa-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 195,
+  "audience": "member",
+  "checked": "2026-12-07",
+  "currency": "CAD",
+  "for": "credential:ca:ccc",
+  "id": "fee:ca:ccpa-membership",
+  "name": "CCPA professional membership (required for the CCC)",
+  "notes": "Professional certified members pay $280 a year in total ($195 membership plus $85 certification).",
+  "per": "year",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:ccpa-fees"
+   }
+  ],
+  "stage": "other",
+  "type": "fee"
+ },
+ {
+  "amount": 5972,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CAD",
+  "for": "exam:ca:cfpc-certification",
+  "id": "fee:ca:cfpc-exam-practice",
+  "name": "CFPC certification exam, practice-eligible route (2026)",
+  "per": "attempt",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:cfpc-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 4478,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CAD",
+  "for": "exam:ca:cfpc-certification",
+  "id": "fee:ca:cfpc-exam-resident",
+  "name": "CFPC certification exam, residency-eligible route (2026)",
+  "per": "attempt",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:cfpc-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 1500,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CAD",
+  "for": "exam:ca:mccqe",
+  "id": "fee:ca:mccqe",
+  "name": "MCCQE application",
+  "notes": "Non-refundable except in some circumstances, less a $750 withdrawal fee.",
+  "per": "attempt",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:mcc-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 715,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CAD",
+  "for": "exam:ca:pebc-qualifying",
+  "id": "fee:ca:pebc-doc-eval",
+  "name": "PEBC document evaluation (international graduates)",
+  "per": "once",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:pebc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 870,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CAD",
+  "effective": "2027-01-01",
+  "for": "exam:ca:pebc-qualifying",
+  "id": "fee:ca:pebc-part1",
+  "name": "PEBC Qualifying Examination Part I (MCQ), 2027 fee",
+  "per": "attempt",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:pebc-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 1950,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CAD",
+  "effective": "2027-01-01",
+  "for": "exam:ca:pebc-qualifying",
+  "id": "fee:ca:pebc-part2",
+  "name": "PEBC Qualifying Examination Part II (OSCE), 2027 fee",
+  "per": "attempt",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:pebc-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CAD",
+  "for": "credential:ca:psc-certified-peer-supporter",
+  "id": "fee:ca:psc-application",
+  "name": "Peer Support Canada certification application",
+  "notes": "Non-refundable; no HST.",
+  "per": "once",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:psc-faq"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 1000,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "CAD",
+  "for": "credential:ca:psc-certified-peer-supporter",
+  "id": "fee:ca:psc-assessment",
+  "name": "Peer Support Canada certification assessment",
+  "notes": "Paid once the application is accepted, before booking the knowledge and competency assessments.",
+  "per": "once",
+  "place": "place:ca",
+  "sources": [
+   {
+    "source": "source:ca:psc-faq"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ }
+]

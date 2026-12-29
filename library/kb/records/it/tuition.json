@@ -1,0 +1,89 @@
+[
+ {
+  "id": "source:it:mur-contribuzione-2024",
+  "kind": "agency_page",
+  "name": "La contribuzione studentesca negli Atenei e negli Istituti AFAM, a.a. 2024-2025",
+  "place": "place:it",
+  "publisher": "Ministero dell'Università e della Ricerca (Ufficio di Statistica)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "http://ustat.mur.gov.it/media/1353/focus-la-contribuzione-studentesca-negli-atenei-e-negli-istituti-afam-nellanno-accademico-2024-2025.pdf"
+ },
+ {
+  "basis": "Average yearly student contribution at state universities: about 960 euros across all students, 1,550 among those who pay. Students from lower-income families pay nothing.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 1550,
+  "id": "tuition:it:bachelors",
+  "level": "bachelors",
+  "low": 960,
+  "name": "Bachelor's degree tuition, Italy",
+  "per": "year",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:mur-contribuzione-2024"
+   }
+  ],
+  "type": "tuition",
+  "year": "2024-25"
+ },
+ {
+  "basis": "Average yearly student contribution at state universities: about 960 euros across all students, 1,550 among those who pay. Students from lower-income families pay nothing.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 1550,
+  "id": "tuition:it:graduate",
+  "level": "graduate",
+  "low": 960,
+  "name": "Graduate degree tuition, Italy",
+  "per": "year",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:mur-contribuzione-2024"
+   }
+  ],
+  "type": "tuition",
+  "year": "2024-25"
+ },
+ {
+  "basis": "Average yearly student contribution at state universities: about 960 euros across all students, 1,550 among those who pay. Students from lower-income families pay nothing. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 1550,
+  "id": "tuition:it:medicine",
+  "level": "medicine",
+  "low": 960,
+  "name": "Medical school tuition, Italy",
+  "per": "year",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:mur-contribuzione-2024"
+   }
+  ],
+  "type": "tuition",
+  "year": "2024-25"
+ },
+ {
+  "basis": "Average yearly student contribution at state universities: about 960 euros across all students, 1,550 among those who pay. Students from lower-income families pay nothing. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 1550,
+  "id": "tuition:it:professional",
+  "level": "professional",
+  "low": 960,
+  "name": "Law and pharmacy degree tuition, Italy",
+  "per": "year",
+  "place": "place:it",
+  "sources": [
+   {
+    "source": "source:it:mur-contribuzione-2024"
+   }
+  ],
+  "type": "tuition",
+  "year": "2024-25"
+ }
+]

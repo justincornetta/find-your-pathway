@@ -1,0 +1,118 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-sd:bapp",
+  "kind": "board",
+  "name": "South Dakota Board of Addiction and Prevention Professionals (BAPP)",
+  "notes": "Licenses addiction counselors; House Bill 1029 (2026) added peer support specialists to its jurisdiction.",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-bapp-fees"
+   },
+   {
+    "source": "source:us-sd:sd-hb1029"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dss.sd.gov/licensingboards/bapp"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-sd:bar-admissions",
+  "kind": "board",
+  "name": "South Dakota bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-sd:counselor-board",
+  "kind": "board",
+  "name": "South Dakota Board of Examiners for Counselors and Marriage and Family Therapists",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-lpcmh-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dss.sd.gov/licensingboards/counselors"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-sd:medical-board",
+  "kind": "board",
+  "name": "South Dakota Board of Medical and Osteopathic Examiners",
+  "notes": "Licenses physicians and physician assistants.",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-md-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://sdbmoe.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-sd:nursing-board",
+  "kind": "board",
+  "name": "South Dakota Board of Nursing",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-cnp-app"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://doh.sd.gov/boards/nursing/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-sd:pharmacy-board",
+  "kind": "board",
+  "name": "South Dakota Board of Pharmacy",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-pharm-req"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://doh.sd.gov/boards/pharmacy/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-sd:psychology-board",
+  "kind": "board",
+  "name": "South Dakota Board of Examiners of Psychologists",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-psy-licensing"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dss.sd.gov/licensingboards/psych"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-sd:sw-board",
+  "kind": "board",
+  "name": "South Dakota Board of Social Work Examiners",
+  "place": "place:us-sd",
+  "sources": [
+   {
+    "source": "source:us-sd:sd-sw-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dss.sd.gov/licensingboards/socialwork"
+ }
+]

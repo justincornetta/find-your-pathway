@@ -1,0 +1,35 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "17-A MRSA §1102; 17-A MRSA §1107-A(1)(D)",
+  "id": "rule:us-me:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-me",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-me:me-psilocybin-summary"
+   },
+   {
+    "source": "source:us-me:me-ld1034-docket"
+   },
+   {
+    "source": "source:us-me:me-ld1034-news"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal. Psilocybin and psilocyn are Schedule X drugs in Maine, and possessing them is a Class D crime, punishable by less than one year in jail and a fine up to $2,000. In June 2025 a bill to decriminalize possession of up to one ounce for adults 21 and older (Legislative Document 1034) passed both chambers by one vote but failed final enactment, so the law is unchanged. Maine has no psilocybin program. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ }
+]

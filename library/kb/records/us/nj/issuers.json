@@ -1,0 +1,162 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nj:adc-committee",
+  "kind": "committee",
+  "name": "New Jersey Alcohol and Drug Counselor Committee",
+  "notes": "A committee of the Board of Marriage and Family Therapy Examiners.",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-adc-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://njconsumeraffairs.gov/adc"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-nj:bar-admissions",
+  "kind": "board",
+  "name": "New Jersey bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nj:certbd",
+  "kind": "certifying_body",
+  "name": "Certification Board of New Jersey",
+  "notes": "IC&RC member board; certifies peer recovery specialists and administers the addiction counselor exams.",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-cprs-certbd"
+   },
+   {
+    "source": "source:us-nj:nj-lcadc-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://certbd.org"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "issuer:us-nj:certification-board",
+  "kind": "certifying_body",
+  "name": "Addiction Professionals Certification Board of New Jersey (Certification Board)",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:certbd-oral"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://certbd.org/test-overview/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nj:medical-board",
+  "kind": "board",
+  "name": "New Jersey State Board of Medical Examiners",
+  "notes": "Licenses physicians and physician assistants.",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-med-regs"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://njconsumeraffairs.gov/bme"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nj:mft-board",
+  "kind": "board",
+  "name": "New Jersey Board of Marriage and Family Therapy Examiners",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-mft-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://njconsumeraffairs.gov/mft"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nj:nursing-board",
+  "kind": "board",
+  "name": "New Jersey Board of Nursing",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-nursing-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://njconsumeraffairs.gov/nur"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nj:pc-committee",
+  "kind": "committee",
+  "name": "New Jersey Professional Counselor Examiners Committee",
+  "notes": "A committee of the Board of Marriage and Family Therapy Examiners.",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-pc-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://njconsumeraffairs.gov/pc"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nj:pharmacy-board",
+  "kind": "board",
+  "name": "New Jersey State Board of Pharmacy",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-pharm-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://njconsumeraffairs.gov/phar"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nj:psychology-board",
+  "kind": "board",
+  "name": "New Jersey State Board of Psychological Examiners",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-psy-regs"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://njconsumeraffairs.gov/psy"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-nj:sw-board",
+  "kind": "board",
+  "name": "New Jersey State Board of Social Work Examiners",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-sw-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://njconsumeraffairs.gov/sw"
+ }
+]

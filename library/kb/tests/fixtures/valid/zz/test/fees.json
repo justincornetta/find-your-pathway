@@ -1,0 +1,20 @@
+[
+ {
+  "amount": 100,
+  "checked": "2026-12-01",
+  "currency": "USD",
+  "for": "credential:zz-test:lc",
+  "id": "fee:zz-test:lc-application",
+  "name": "LC application fee",
+  "per": "once",
+  "place": "place:zz-test",
+  "sources": [
+   {
+    "locator": "section 1",
+    "source": "source:zz-test:rules"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

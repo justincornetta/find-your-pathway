@@ -1,0 +1,89 @@
+[
+ {
+  "id": "source:dk:studyindenmark-fees",
+  "kind": "agency_page",
+  "name": "Tuition fees and scholarships",
+  "place": "place:dk",
+  "publisher": "Danish Agency for Higher Education and Science (Study in Denmark)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://studyindenmark.dk/study-options/tuition-fees-and-scholarships"
+ },
+ {
+  "basis": "Public universities charge home and European (EU, Iceland, Liechtenstein, Norway, Swiss) students no tuition.",
+  "checked": "2026-12-18",
+  "currency": "DKK",
+  "high": 0,
+  "id": "tuition:dk:bachelors",
+  "level": "bachelors",
+  "low": 0,
+  "name": "Bachelor's degree tuition, Denmark",
+  "per": "year",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:studyindenmark-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Public universities charge home and European (EU, Iceland, Liechtenstein, Norway, Swiss) students no tuition.",
+  "checked": "2026-12-18",
+  "currency": "DKK",
+  "high": 0,
+  "id": "tuition:dk:graduate",
+  "level": "graduate",
+  "low": 0,
+  "name": "Graduate degree tuition, Denmark",
+  "per": "year",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:studyindenmark-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Public universities charge home and European (EU, Iceland, Liechtenstein, Norway, Swiss) students no tuition. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "DKK",
+  "high": 0,
+  "id": "tuition:dk:medicine",
+  "level": "medicine",
+  "low": 0,
+  "name": "Medical school tuition, Denmark",
+  "per": "year",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:studyindenmark-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Public universities charge home and European (EU, Iceland, Liechtenstein, Norway, Swiss) students no tuition. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "DKK",
+  "high": 0,
+  "id": "tuition:dk:professional",
+  "level": "professional",
+  "low": 0,
+  "name": "Law and pharmacy degree tuition, Denmark",
+  "per": "year",
+  "place": "place:dk",
+  "sources": [
+   {
+    "source": "source:dk:studyindenmark-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

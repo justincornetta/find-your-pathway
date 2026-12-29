@@ -1,0 +1,24 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "Government education loans for technical, undergraduate and graduate study in Costa Rica or abroad. Loans approved under the 2026 plan charge no interest while you study, and some programmes charge none at all if you finish.",
+  "eligibility": "Costa Rican students who need financing for their studies.",
+  "id": "funding:cr:conape",
+  "kind": "loan",
+  "levels": [
+   "associate",
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Préstamos de la Comisión Nacional de Préstamos para Educación (CONAPE)",
+  "place": "place:cr",
+  "provider": "Comisión Nacional de Préstamos para Educación (CONAPE)",
+  "sources": [
+   {
+    "source": "source:cr:conape-pagc-2026"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.conape.go.cr/"
+ }
+]

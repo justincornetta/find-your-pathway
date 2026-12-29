@@ -1,0 +1,41 @@
+[
+ {
+  "about": [
+   "issuer:us-al:admh"
+  ],
+  "askOf": "issuer:us-al:admh",
+  "checked": "2026-12-04",
+  "id": "question:us-al:addiction-counselor-credential",
+  "name": "Which addiction counselor credential do Alabama employers and ADMH accept, and what does it require?",
+  "notes": "Alabama has no state addiction counselor license; ADMH-certified programs accept certification from the Alabama Association of Addiction Counselors, NAADAC, the Alabama Alcohol and Drug Abuse Association or IC&RC.",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:ala-580-2-20-03"
+   },
+   {
+    "source": "source:us-al:triad-al"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:us-al:cps"
+  ],
+  "askOf": "issuer:us-al:admh",
+  "checked": "2026-12-04",
+  "id": "question:us-al:cps-fees",
+  "name": "What does the Certified Peer Specialist (CPS) cost to apply for and renew?",
+  "notes": "No fee is published: the ADMH CPS program guidelines and training application list no fee and do not say the training is free. Ask the ADMH Office of Consumer Relations, (334) 242-3456.",
+  "place": "place:us-al",
+  "sources": [
+   {
+    "source": "source:us-al:admh-cps-app"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

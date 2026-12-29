@@ -1,0 +1,245 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ma:aprn-supervised",
+  "kind": "position",
+  "name": "Two years of supervised prescriptive practice",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-244-4-07"
+   }
+  ],
+  "summary": "With a qualified healthcare professional, then an attestation to the board; two years of independent practice elsewhere is equivalent.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ma:cps-eligibility",
+  "kind": "position",
+  "name": "High school diploma or equivalent and a year of active recovery",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-cps-copeland-2"
+   }
+  ],
+  "summary": "Applicants interview and provide two letters of recommendation.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ma:cps-training",
+  "kind": "training_program",
+  "name": "Complete the 60-hour CPS training and pass the certification test",
+  "place": "place:us-ma",
+  "quantity": {
+   "unit": "hours",
+   "value": 60
+  },
+  "sources": [
+   {
+    "source": "source:us-ma:ma-cps-copeland"
+   },
+   {
+    "source": "source:us-ma:ma-dmh-cps"
+   }
+  ],
+  "summary": "Run virtually by Kiva Centers about eight times a year.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ma:ladc-degree",
+  "kind": "degree",
+  "name": "Master's or doctoral degree in the behavioral sciences",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-ladc-info"
+   }
+  ],
+  "summary": "As set by 105 CMR 168.000.",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "note": "The usual length of a master's beyond a bachelor's, full-time.",
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ma:ladc-education",
+  "kind": "coursework",
+  "name": "270 hours of BSAS-approved addiction education and 300 hours of supervised practical training",
+  "place": "place:us-ma",
+  "quantity": {
+   "unit": "hours",
+   "value": 570
+  },
+  "sources": [
+   {
+    "source": "source:us-ma:ma-ladc-info"
+   }
+  ],
+  "summary": "Covering the full range of substance addiction counseling.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ma:ladc-exam",
+  "kind": "exam",
+  "name": "Pass the required exam",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-ladc-info"
+   }
+  ],
+  "summary": "As designated by the department.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ma:ladc-hours",
+  "kind": "supervised_hours",
+  "name": "6,000 hours of supervised alcohol and drug counseling work",
+  "place": "place:us-ma",
+  "quantity": {
+   "unit": "hours",
+   "value": 6000
+  },
+  "sources": [
+   {
+    "source": "source:us-ma:ma-ladc-info"
+   }
+  ],
+  "summary": "Plus three letters of recommendation.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ma:licsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,500 hours of post-graduate clinical social work over at least two years",
+  "place": "place:us-ma",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3500
+  },
+  "sources": [
+   {
+    "source": "source:us-ma:ma-258-9-03"
+   }
+  ],
+  "summary": "With at least 100 hours of individual, face-to-face clinical supervision from an LICSW.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ma:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised post-master's MFT experience with 1,000 face-to-face client hours",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-262-3-03"
+   }
+  ],
+  "summary": "With 200 hours of supervision, 100 individual; private practice settings do not count.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ma:lmhc-hours",
+  "kind": "supervised_hours",
+  "name": "3,360 hours of supervised post-master's experience, 960 in direct client contact",
+  "place": "place:us-ma",
+  "quantity": {
+   "unit": "hours",
+   "value": 3360
+  },
+  "sources": [
+   {
+    "source": "source:us-ma:ma-lmhc-lesley"
+   },
+   {
+    "source": "source:us-ma:ma-lmhc-guide"
+   }
+  ],
+  "summary": "About two years full time, with 130 hours of post-master's supervision; at least 75 of the 200 total supervision hours must come from a licensed mental health counselor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ma:lmhc-ncmhce",
+  "kind": "exam",
+  "name": "Pass the NCMHCE",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-lmhc-guide"
+   }
+  ],
+  "summary": "No other exam is accepted.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ma:pgy",
+  "kind": "position",
+  "name": "Postgraduate training",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-borim-fees"
+   }
+  ],
+  "summary": "Accredited residency training before full licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ma:psy-experience",
+  "kind": "supervised_hours",
+  "name": "Two years (3,200 hours) of supervised experience within 60 months",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-251-3"
+   }
+  ],
+  "summary": "A one-year internship of at least 1,600 hours counts as one year.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ma:psy-jurisprudence",
+  "kind": "exam",
+  "name": "Pass the Massachusetts jurisprudence exam",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-251-3"
+   }
+  ],
+  "summary": "Taken as the last step before licensure.",
+  "type": "requirement"
+ }
+]

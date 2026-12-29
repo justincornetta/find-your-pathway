@@ -1,0 +1,167 @@
+[
+ {
+  "id": "source:ch:bag-limited-use",
+  "kind": "agency_page",
+  "name": "FOPH: limited medical use of prohibited narcotics (exceptional authorisations)",
+  "place": "place:ch",
+  "publisher": "Federal Office of Public Health",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bag.admin.ch/de/beschraenkte-medizinische-anwendung-von-verbotenen-betaeubungsmitteln"
+ },
+ {
+  "id": "source:ch:bag-psyg-faq",
+  "kind": "agency_page",
+  "name": "FOPH: FAQ on the Psychology Professions Act (federal title and PsyReg entry 250 francs)",
+  "place": "place:ch",
+  "publisher": "Federal Office of Public Health",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bag.admin.ch/de/haeufige-fragen-faq-zum-psychologieberufegesetz-psyg"
+ },
+ {
+  "id": "source:ch:betmg",
+  "kind": "statute",
+  "name": "Federal Narcotics Act (BetmG), SR 812.121",
+  "place": "place:ch",
+  "publisher": "Fedlex",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1952/241_241_245/de"
+ },
+ {
+  "id": "source:ch:edk-stipendienstellen",
+  "kind": "agency_page",
+  "name": "Stipendien: kantonale Stellen",
+  "place": "place:ch",
+  "publisher": "Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK)",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://edk.ch/de/themen/stipendien/stipendienstellen"
+ },
+ {
+  "id": "source:ch:gesbg",
+  "kind": "statute",
+  "name": "Federal Act on Health Professions (GesBG), SR 811.21: practice licences and required degrees",
+  "place": "place:ch",
+  "publisher": "Fedlex (Swiss federal law)",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.fedlex.admin.ch/eli/cc/2020/16/de"
+ },
+ {
+  "id": "source:ch:liechti-2025",
+  "kind": "dataset",
+  "name": "FOPH expert report: LSD-, psilocybin- and MDMA-assisted therapy in Switzerland 2020 to 2024 (Feb 2025)",
+  "place": "place:ch",
+  "publisher": "Federal Office of Public Health",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bag.admin.ch/dam/de/sd-web/7g3b6SYAsiyU/Expertenbericht%20BAG%20Aerzte%20Hallus%20MDMA%20Liechti_2025.pdf"
+ },
+ {
+  "id": "source:ch:psyg",
+  "kind": "statute",
+  "name": "Psychology Professions Act (PsyG), SR 935.81",
+  "place": "place:ch",
+  "publisher": "Fedlex",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.fedlex.admin.ch/eli/cc/2012/268/de"
+ },
+ {
+  "id": "source:ch:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Switzerland: Rechtsanwalt / Anwalt / avocat",
+  "place": "place:ch",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/657198"
+ },
+ {
+  "id": "source:ch:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Switzerland: Pflegefachfrau / Pflegefachmann; infirmière / infirmier; infermiera / infermiere (nurse responsible for general care)",
+  "place": "place:ch",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655990"
+ },
+ {
+  "id": "source:ch:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Switzerland: Ergotherapeutin / Ergotherapeut; ergothérapeute (occupational therapist)",
+  "place": "place:ch",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656898"
+ },
+ {
+  "id": "source:ch:unibas-kfs-about",
+  "kind": "agency_page",
+  "name": "University of Basel KFS: clinical research on substance-assisted therapy (team)",
+  "place": "place:ch",
+  "publisher": "University of Basel",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://kfs.medizin.unibas.ch/en/about-us/"
+ },
+ {
+  "id": "source:ch:unibas-kfs-projects",
+  "kind": "agency_page",
+  "name": "University of Basel KFS: projects (LSD, DMT, therapist training study)",
+  "place": "place:ch",
+  "publisher": "University of Basel",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://kfs.medizin.unibas.ch/en/projects/"
+ },
+ {
+  "id": "source:ch:who-internships",
+  "kind": "agency_page",
+  "name": "WHO Internship Programme (6 to 24 weeks; eligibility)",
+  "place": "place:ch",
+  "publisher": "World Health Organization",
+  "retrieved": "2026-12-22",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.who.int/careers/internship-programme"
+ },
+ {
+  "id": "source:ch:zh-bab",
+  "kind": "fee_schedule",
+  "name": "Canton of Zurich: apply for a practice licence (1,000 francs for physicians and psychotherapists; 800 for other health professions)",
+  "place": "place:ch",
+  "publisher": "Kanton Zürich",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.zh.ch/de/gesundheit/gesundheitsberufe/bewilligungen/berufsausuebungsbewilligung/berufsausuebungsbewilligung-beantragen.html"
+ },
+ {
+  "id": "source:ch:zh-pharmacist",
+  "kind": "fee_schedule",
+  "name": "Canton of Zurich: licence for independent practice as a pharmacist (1,000 francs; renewal 250)",
+  "place": "place:ch",
+  "publisher": "Kanton Zürich",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.zh.ch/de/gesundheit/gesundheitsberufe/fachspezifische-informationen/pharmazie/bewilligung-eigenverantwortliche-taetigkeit.html"
+ }
+]

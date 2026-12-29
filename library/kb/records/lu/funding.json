@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "Grants and an interest-bearing student loan with interest subsidies: a basic grant for every eligible student, plus mobility, social and family grants depending on your situation. A new law reshaping the aid went through parliament in 2026, so check current amounts on the page.",
+  "eligibility": "Students in higher education in Luxembourg or abroad who meet the residence or other eligibility rules described on the page.",
+  "id": "funding:lu:aidefi",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Aide financière de l'État pour études supérieures (AideFi)",
+  "place": "place:lu",
+  "provider": "Ministère de la Recherche et de l'Enseignement supérieur, through its student information centre",
+  "sources": [
+   {
+    "source": "source:lu:guichet-aidefi"
+   }
+  ],
+  "type": "funding",
+  "url": "https://guichet.public.lu/fr/citoyens/famille-education/etudes-superieures/aides-logement/aide-financiere.html"
+ }
+]

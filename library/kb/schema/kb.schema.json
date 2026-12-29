@@ -1,0 +1,1805 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/jvenerecoyle-eng/find-your-pathway/library/kb/schema/kb.schema.json",
+ "title": "Find Your Pathway knowledge base record",
+ "description": "One record in the breakdown engine's knowledge base. Files under library/kb/records are JSON arrays of these, nested from largest place to smallest (records/us/ for national, records/us/nj/ for New Jersey). The 'type' field picks which definition applies.",
+ "oneOf": [
+  {
+   "$ref": "#/$defs/place"
+  },
+  {
+   "$ref": "#/$defs/source"
+  },
+  {
+   "$ref": "#/$defs/issuer"
+  },
+  {
+   "$ref": "#/$defs/credential"
+  },
+  {
+   "$ref": "#/$defs/requirement"
+  },
+  {
+   "$ref": "#/$defs/route"
+  },
+  {
+   "$ref": "#/$defs/fee"
+  },
+  {
+   "$ref": "#/$defs/exam"
+  },
+  {
+   "$ref": "#/$defs/rule"
+  },
+  {
+   "$ref": "#/$defs/standard"
+  },
+  {
+   "$ref": "#/$defs/organization"
+  },
+  {
+   "$ref": "#/$defs/question"
+  },
+  {
+   "$ref": "#/$defs/role"
+  },
+  {
+   "$ref": "#/$defs/term"
+  },
+  {
+   "$ref": "#/$defs/projecttype"
+  },
+  {
+   "$ref": "#/$defs/tuition"
+  },
+  {
+   "$ref": "#/$defs/funding"
+  },
+  {
+   "$ref": "#/$defs/program"
+  },
+  {
+   "$ref": "#/$defs/practice"
+  },
+  {
+   "$ref": "#/$defs/signal"
+  }
+ ],
+ "$defs": {
+  "date": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "url": {
+   "type": "string",
+   "pattern": "^https?://"
+  },
+  "placeId": {
+   "type": "string",
+   "pattern": "^place:(world|[a-z]{2}(-[a-z0-9]{1,12})*)$",
+   "description": "ISO 3166-1 alpha-2, then ISO 3166-2 subdivision, then optional local slug, all lowercase. place:us, place:us-nj, place:us-co-denver, place:au, place:gb-eng. place:zz-* is reserved for test fixtures. place:world holds things true everywhere, such as roles."
+  },
+  "ref": {
+   "type": "string",
+   "pattern": "^[a-z]+:[a-z0-9-]+(:[a-z0-9-]+)?$"
+  },
+  "citation": {
+   "type": "object",
+   "description": "Where a fact comes from. 'locator' is the section, page or table so a checker can find it in seconds.",
+   "required": [
+    "source"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "source": {
+     "$ref": "#/$defs/ref"
+    },
+    "locator": {
+     "type": "string"
+    },
+    "quote": {
+     "type": "string",
+     "description": "Short exact wording from the source, when the number or rule could be misread."
+    }
+   }
+  },
+  "verification": {
+   "type": "object",
+   "required": [
+    "date",
+    "method"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "date": {
+     "$ref": "#/$defs/date"
+    },
+    "method": {
+     "enum": [
+      "walkthrough",
+      "team_review",
+      "independent_agent",
+      "practitioner",
+      "issuer_confirmed"
+     ]
+    },
+    "by": {
+     "type": "string"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "base": {
+   "description": "Fields every record except place and source carries.",
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "name",
+    "place",
+    "sources",
+    "checked"
+   ],
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/ref"
+    },
+    "type": {
+     "type": "string"
+    },
+    "name": {
+     "type": "string",
+     "minLength": 1
+    },
+    "place": {
+     "$ref": "#/$defs/placeId"
+    },
+    "sources": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/citation"
+     }
+    },
+    "checked": {
+     "$ref": "#/$defs/date",
+     "description": "Last date someone compared this record against its sources."
+    },
+    "psychedelic": {
+     "type": "boolean",
+     "description": "True puts the record on the 30-day re-check cycle."
+    },
+    "recheckDays": {
+     "type": "integer",
+     "minimum": 1,
+     "description": "Overrides the default cycle in recheck.json."
+    },
+    "verified": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/verification"
+     }
+    },
+    "notes": {
+     "type": "string"
+    },
+    "substances": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/substance"
+     },
+     "description": "Which substances the record covers, so a breakdown can say what a person may work with in that place."
+    },
+    "supports": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/support"
+     },
+     "description": "Where to send a member for help with this record."
+    }
+   }
+  },
+  "codes": {
+   "type": "object",
+   "description": "Occupation codes that tie a credential or role to national and international classifications.",
+   "additionalProperties": false,
+   "properties": {
+    "soc": {
+     "type": "string",
+     "pattern": "^\\d{2}-\\d{4}$"
+    },
+    "onet": {
+     "type": "string",
+     "pattern": "^\\d{2}-\\d{4}\\.\\d{2}$"
+    },
+    "isco": {
+     "type": "string",
+     "pattern": "^\\d{1,4}$"
+    },
+    "esco": {
+     "$ref": "#/$defs/url"
+    },
+    "noc": {
+     "type": "string",
+     "pattern": "^\\d{5}$"
+    },
+    "anzsco": {
+     "type": "string",
+     "pattern": "^\\d{6}$"
+    }
+   }
+  },
+  "quantity": {
+   "type": "object",
+   "required": [
+    "value",
+    "unit"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "value": {
+     "type": "number",
+     "minimum": 0
+    },
+    "unit": {
+     "enum": [
+      "hours",
+      "credits",
+      "semester_hours",
+      "courses",
+      "months",
+      "years",
+      "sessions",
+      "count",
+      "score",
+      "age"
+     ]
+    },
+    "cap": {
+     "type": "object",
+     "required": [
+      "value",
+      "per"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "value": {
+       "type": "number"
+      },
+      "per": {
+       "enum": [
+        "week",
+        "month",
+        "year"
+       ]
+      }
+     }
+    },
+    "minimumSpan": {
+     "type": "object",
+     "required": [
+      "value",
+      "unit"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "value": {
+       "type": "number"
+      },
+      "unit": {
+       "enum": [
+        "months",
+        "years"
+       ]
+      }
+     }
+    }
+   }
+  },
+  "place": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "name",
+    "level"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/placeId"
+    },
+    "type": {
+     "const": "place"
+    },
+    "name": {
+     "type": "string"
+    },
+    "level": {
+     "enum": [
+      "world",
+      "supranational",
+      "country",
+      "state",
+      "province",
+      "territory",
+      "region",
+      "county",
+      "city",
+      "tribal_nation"
+     ]
+    },
+    "parent": {
+     "$ref": "#/$defs/placeId"
+    },
+    "members": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/placeId"
+     },
+     "description": "For supranational places such as the EU."
+    },
+    "notes": {
+     "type": "string"
+    }
+   }
+  },
+  "source": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "name",
+    "url",
+    "tier",
+    "kind",
+    "retrieved"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/ref"
+    },
+    "type": {
+     "const": "source"
+    },
+    "name": {
+     "type": "string"
+    },
+    "url": {
+     "$ref": "#/$defs/url"
+    },
+    "publisher": {
+     "type": "string",
+     "description": "An issuer or organization id, or plain text when the publisher has no record."
+    },
+    "place": {
+     "$ref": "#/$defs/placeId"
+    },
+    "tier": {
+     "enum": [
+      "primary",
+      "official_copy",
+      "official_aggregator",
+      "secondary"
+     ],
+     "description": "primary: the issuer, legislature or official register itself. official_copy: a government-run copy such as a state library scan. official_aggregator: a government compilation such as CareerOneStop, good for finding sources but not for citing a requirement. secondary: anything else, such as Justia or Cornell LII mirrors. Recorded on every source; whether a fact may cite only aggregator or secondary sources is not enforced yet."
+    },
+    "kind": {
+     "enum": [
+      "statute",
+      "regulation",
+      "proposed_regulation",
+      "register_notice",
+      "agency_page",
+      "form",
+      "fee_schedule",
+      "handbook",
+      "exam_bulletin",
+      "dataset",
+      "standard_doc",
+      "court_decision",
+      "ballot_measure",
+      "meeting_record"
+     ]
+    },
+    "retrieved": {
+     "$ref": "#/$defs/date"
+    },
+    "effective": {
+     "$ref": "#/$defs/date"
+    },
+    "version": {
+     "type": "string"
+    },
+    "archived": {
+     "$ref": "#/$defs/url",
+     "description": "A saved copy, so a later check can see what the page said on the retrieved date."
+    },
+    "watch": {
+     "$ref": "#/$defs/url",
+     "description": "Rulemaking or news page to check for announced changes."
+    },
+    "notes": {
+     "type": "string"
+    }
+   }
+  },
+  "issuer": {
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "properties": {
+    "type": {
+     "const": "issuer"
+    },
+    "kind": {
+     "enum": [
+      "board",
+      "committee",
+      "agency",
+      "division",
+      "ministry",
+      "regulator",
+      "certifying_body",
+      "accreditor",
+      "ethics_committee"
+     ]
+    },
+    "parent": {
+     "$ref": "#/$defs/ref",
+     "description": "Issuer this one sits under, for example a committee under a board."
+    },
+    "url": {
+     "$ref": "#/$defs/url"
+    },
+    "lookup": {
+     "$ref": "#/$defs/url",
+     "description": "Public license verification page."
+    }
+   },
+   "required": [
+    "kind"
+   ]
+  },
+  "credential": {
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "properties": {
+    "type": {
+     "const": "credential"
+    },
+    "abbrev": {
+     "type": "string"
+    },
+    "kind": {
+     "enum": [
+      "license",
+      "certification",
+      "registration",
+      "authorisation",
+      "permit",
+      "degree",
+      "training_certificate"
+     ]
+    },
+    "issuer": {
+     "$ref": "#/$defs/ref"
+    },
+    "scope": {
+     "type": "string",
+     "description": "What the credential lets someone do, in one or two plain sentences."
+    },
+    "independent": {
+     "type": "boolean",
+     "description": "True when the holder may practice without supervision."
+    },
+    "renewal": {
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "periodMonths": {
+       "type": "integer",
+       "minimum": 1
+      },
+      "ce": {
+       "$ref": "#/$defs/quantity"
+      },
+      "notes": {
+       "type": "string"
+      }
+     }
+    },
+    "codes": {
+     "$ref": "#/$defs/codes"
+    },
+    "rules": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Statutes and regulations that create or govern it."
+    },
+    "url": {
+     "$ref": "#/$defs/url",
+     "description": "The credential's own page on the issuer's site (the issuer's homepage when no deeper official page was found)."
+    }
+   },
+   "required": [
+    "kind",
+    "issuer"
+   ]
+  },
+  "requirement": {
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "properties": {
+    "type": {
+     "const": "requirement"
+    },
+    "kind": {
+     "enum": [
+      "degree",
+      "coursework",
+      "training_program",
+      "supervised_hours",
+      "experience_hours",
+      "practicum",
+      "exam",
+      "holds_credential",
+      "supervision",
+      "age",
+      "background_check",
+      "first_aid",
+      "application",
+      "continuing_education",
+      "affiliation",
+      "other",
+      "position",
+      "fellowship",
+      "research_experience",
+      "publication",
+      "skill",
+      "volunteer",
+      "networking"
+     ]
+    },
+    "summary": {
+     "type": "string"
+    },
+    "quantity": {
+     "$ref": "#/$defs/quantity"
+    },
+    "refs": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Exams, credentials, standards or organizations this requirement points to."
+    },
+    "anyOf": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Any one of these satisfies it, for example any of several qualifying secondary licenses."
+    },
+    "conditions": {
+     "type": "string",
+     "description": "When it applies or how it can be met differently."
+    },
+    "typicalTime": {
+     "type": "array",
+     "description": "How long this step usually takes, for the engine's 'about X years' totals. One entry per system it differs in; an entry without places is the default. Every entry cites its sources.",
+     "items": {
+      "type": "object",
+      "required": [
+       "low",
+       "high",
+       "unit",
+       "sources"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "low": {
+        "type": "number",
+        "minimum": 0
+       },
+       "high": {
+        "type": "number",
+        "minimum": 0
+       },
+       "unit": {
+        "enum": [
+         "months",
+         "years"
+        ]
+       },
+       "places": {
+        "type": "array",
+        "items": {
+         "$ref": "#/$defs/placeId"
+        },
+        "description": "Where this entry applies; the engine uses the deepest match in the student's chain of places."
+       },
+       "fullTime": {
+        "type": "boolean",
+        "description": "True when the length assumes full-time study or work."
+       },
+       "sources": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+         "$ref": "#/$defs/citation"
+        }
+       },
+       "note": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "tuitionLevel": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "enum": [
+       "secondary",
+       "associate",
+       "bachelors",
+       "graduate",
+       "professional",
+       "medicine"
+      ]
+     },
+     "description": "For degree steps: the level of schooling, so the engine can attach typical tuition. Set by tools/connect/tuition.py. graduate covers master's and research doctorates; medicine covers medical degrees; professional covers pharmacy, law and professional psychology doctorates."
+    },
+    "timing": {
+     "enum": [
+      "alongside"
+     ],
+     "description": "alongside: the step has no set length of its own and is built up during the other steps (volunteering, ongoing supervision, permits held by an employer). Set by tools/connect/lengths.py."
+    }
+   },
+   "required": [
+    "kind",
+    "summary"
+   ]
+  },
+  "route": {
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "properties": {
+    "type": {
+     "const": "route"
+    },
+    "credential": {
+     "$ref": "#/$defs/ref",
+     "description": "The credential this route earns. Every route names a credential, a role, or both."
+    },
+    "kind": {
+     "enum": [
+      "original",
+      "endorsement",
+      "reciprocity",
+      "grandfather",
+      "upgrade",
+      "provisional",
+      "waiver",
+      "military",
+      "typical",
+      "alternative",
+      "career_change"
+     ]
+    },
+    "from": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Credentials someone must already hold to use this route."
+    },
+    "steps": {
+     "type": "array",
+     "minItems": 1,
+     "description": "Requirements in the order a person usually meets them. Steps sharing an order number can happen at the same time.",
+     "items": {
+      "type": "object",
+      "required": [
+       "requirement",
+       "order"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "requirement": {
+        "$ref": "#/$defs/ref"
+       },
+       "order": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "optional": {
+        "type": "boolean"
+       }
+      }
+     }
+    },
+    "fees": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "role": {
+     "$ref": "#/$defs/ref",
+     "description": "The role this route leads to, when it ends at a role rather than a credential."
+    },
+    "summary": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "kind",
+    "steps"
+   ]
+  },
+  "fee": {
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "properties": {
+    "type": {
+     "const": "fee"
+    },
+    "for": {
+     "$ref": "#/$defs/ref",
+     "description": "The credential, exam or route the fee belongs to."
+    },
+    "stage": {
+     "enum": [
+      "application",
+      "exam",
+      "initial_license",
+      "renewal",
+      "late",
+      "reinstatement",
+      "verification",
+      "training",
+      "other"
+     ]
+    },
+    "amount": {
+     "type": "number",
+     "minimum": 0
+    },
+    "currency": {
+     "type": "string",
+     "pattern": "^[A-Z]{3}$"
+    },
+    "per": {
+     "enum": [
+      "once",
+      "attempt",
+      "year",
+      "period"
+     ]
+    },
+    "waivedIf": {
+     "type": "string"
+    },
+    "effective": {
+     "$ref": "#/$defs/date"
+    },
+    "audience": {
+     "enum": [
+      "everyone",
+      "member",
+      "nonmember",
+      "reduced"
+     ],
+     "description": "Who pays this amount. Certifying bodies often charge members and nonmembers differently; record one fee per audience."
+    }
+   },
+   "required": [
+    "for",
+    "stage",
+    "amount",
+    "currency"
+   ]
+  },
+  "exam": {
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "properties": {
+    "type": {
+     "const": "exam"
+    },
+    "abbrev": {
+     "type": "string"
+    },
+    "administrator": {
+     "$ref": "#/$defs/ref"
+    },
+    "format": {
+     "type": "string"
+    },
+    "passing": {
+     "type": "string"
+    },
+    "retake": {
+     "type": "string"
+    },
+    "acceptedFor": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    }
+   },
+   "required": [
+    "administrator"
+   ]
+  },
+  "rule": {
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "properties": {
+    "type": {
+     "const": "rule"
+    },
+    "citation": {
+     "type": "string",
+     "description": "Official cite, for example N.J.A.C. 13:34C or OAR 333-333."
+    },
+    "kind": {
+     "enum": [
+      "statute",
+      "regulation",
+      "guidance",
+      "policy",
+      "court_decision",
+      "ballot_measure",
+      "scheduling",
+      "local_ordinance",
+      "treaty"
+     ]
+    },
+    "status": {
+     "enum": [
+      "in_force",
+      "adopted_pending",
+      "proposed",
+      "expired",
+      "repealed",
+      "struck_down",
+      "unimplemented"
+     ]
+    },
+    "effective": {
+     "$ref": "#/$defs/date"
+    },
+    "expires": {
+     "$ref": "#/$defs/date"
+    },
+    "governs": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "replaces": {
+     "$ref": "#/$defs/ref"
+    },
+    "summary": {
+     "type": "string"
+    },
+    "related": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Other rules this one sits on or works alongside, for example the federal scheduling a state baseline points to."
+    }
+   },
+   "required": [
+    "citation",
+    "kind",
+    "status"
+   ]
+  },
+  "standard": {
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "properties": {
+    "type": {
+     "const": "standard"
+    },
+    "kind": {
+     "enum": [
+      "ethics_code",
+      "competency_framework",
+      "practice_guideline",
+      "curriculum_standard",
+      "accreditation_standard",
+      "scope_statement"
+     ]
+    },
+    "publisher": {
+     "$ref": "#/$defs/ref"
+    },
+    "edition": {
+     "type": "string"
+    },
+    "binding": {
+     "type": "boolean",
+     "description": "True when a rule makes it enforceable for a credential."
+    },
+    "appliesTo": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    }
+   },
+   "required": [
+    "kind",
+    "publisher"
+   ]
+  },
+  "organization": {
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "properties": {
+    "type": {
+     "const": "organization"
+    },
+    "kind": {
+     "enum": [
+      "professional_association",
+      "certifying_body",
+      "exam_vendor",
+      "accreditor",
+      "training_program",
+      "school",
+      "employer",
+      "network",
+      "advocacy",
+      "research",
+      "research_center",
+      "funder",
+      "government",
+      "clinic",
+      "company"
+     ]
+    },
+    "url": {
+     "$ref": "#/$defs/url"
+    },
+    "role": {
+     "type": "string",
+     "description": "What it does on a road, in one sentence."
+    },
+    "relatedTo": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "offers": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Project types this organization can supply: the experience a member gets by working with it."
+    },
+    "careers": {
+     "$ref": "#/$defs/url",
+     "description": "Its jobs or internships page, read by the recently posted feed."
+    },
+    "serves": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Places beyond its own that it takes people from, for an international network or a remote program: place:world for anywhere, place:eu for the European Union, or countries."
+    },
+    "practicumFor": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "counseling",
+       "social work",
+       "psychology",
+       "marriage and family therapy",
+       "nursing",
+       "medicine",
+       "pharmacy",
+       "undergraduate"
+      ]
+     },
+     "description": "For a practicum or shadowing site: the student programs it says it takes."
+    }
+   },
+   "required": [
+    "kind",
+    "url"
+   ]
+  },
+  "question": {
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "properties": {
+    "type": {
+     "const": "question"
+    },
+    "about": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "status": {
+     "enum": [
+      "open",
+      "answered",
+      "parked"
+     ]
+    },
+    "askOf": {
+     "type": "string",
+     "description": "Who can answer it, usually an issuer id."
+    },
+    "answer": {
+     "type": "string"
+    },
+    "answered": {
+     "$ref": "#/$defs/date"
+    }
+   },
+   "required": [
+    "about",
+    "status"
+   ]
+  },
+  "substance": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+   "description": "Any substance, as a lowercase slug. Not a closed list: add whatever a region needs. In use so far: psilocybin, mdma, ketamine, esketamine, dmt, ayahuasca, 5-meo-dmt, lsd, mescaline, peyote, ibogaine, cannabis. Each substance tends to bring its own credentials and roles, which is why records carry it."
+  },
+  "field": {
+   "enum": [
+    "clinical",
+    "research",
+    "pharmacology",
+    "law-policy",
+    "facilitation",
+    "harm-reduction",
+    "industry",
+    "education",
+    "advocacy",
+    "media"
+   ],
+   "description": "The field a role sits in. Add a value here to open a new field."
+  },
+  "support": {
+   "type": "object",
+   "additionalProperties": false,
+   "description": "Something that helps a member with a step: a library entry, an organization, or an outside page to go to.",
+   "properties": {
+    "library": {
+     "type": "string",
+     "pattern": "^[a-z0-9-]+$",
+     "description": "An id from library/resources.json."
+    },
+    "ref": {
+     "$ref": "#/$defs/ref",
+     "description": "An organization or other record."
+    },
+    "url": {
+     "$ref": "#/$defs/url"
+    },
+    "label": {
+     "type": "string"
+    },
+    "why": {
+     "type": "string"
+    }
+   }
+  },
+  "role": {
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "required": [
+    "field",
+    "summary"
+   ],
+   "properties": {
+    "type": {
+     "const": "role"
+    },
+    "field": {
+     "$ref": "#/$defs/field"
+    },
+    "alsoIn": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/field"
+     },
+     "description": "Other fields this role overlaps."
+    },
+    "summary": {
+     "type": "string",
+     "description": "What the work is, in two or three plain sentences."
+    },
+    "licensed": {
+     "type": "boolean",
+     "description": "True when practicing the role needs a license somewhere; its place layers then supply those steps."
+    },
+    "credentials": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Credentials that lead to or are needed for this role, in any place."
+    },
+    "related": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Neighbouring roles a member might also consider."
+    },
+    "libraryOutcome": {
+     "type": "string",
+     "description": "The matching 'outcomes' id in library/resources.json, so library entries link up automatically."
+    },
+    "codes": {
+     "$ref": "#/$defs/codes"
+    },
+    "distinctions": {
+     "type": "array",
+     "description": "Similar roles a member might confuse with this one, and how they differ (training, credential, scope, setting). Overlap is expected; this says where the paths split.",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "role",
+       "difference"
+      ],
+      "properties": {
+       "role": {
+        "$ref": "#/$defs/ref"
+       },
+       "difference": {
+        "type": "string",
+        "minLength": 1,
+        "description": "One or two plain sentences on how the roles differ."
+       }
+      }
+     }
+    },
+    "licenseVia": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Roles whose license this role builds on, in order of preference. Where the role has no license route of its own in a place, the engine uses those roles' local license routes."
+    },
+    "interests": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "one-on-one-care",
+       "science-and-data",
+       "writing-and-media",
+       "law-and-policy",
+       "business-and-building",
+       "teaching-and-training",
+       "community-and-organizing",
+       "spirituality-and-ritual",
+       "plants-and-chemistry",
+       "safety-and-public-health",
+       "creative-arts",
+       "technology"
+      ]
+     },
+     "description": "What someone drawn to this role tends to care about or like doing, for exploring careers without choosing a field first."
+    },
+    "outlook": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "psychedelicWork",
+      "why"
+     ],
+     "properties": {
+      "psychedelicWork": {
+       "enum": [
+        "established",
+        "emerging",
+        "awaiting_approval"
+       ],
+       "description": "established: the profession exists widely and psychedelic work is one setting in it. emerging: new work inside legal programs or harm reduction that already run. awaiting_approval: scales only if regulators approve psychedelic medicines now in trials or review."
+      },
+      "why": {
+       "type": "string"
+      },
+      "growth": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "code",
+        "title",
+        "percent",
+        "years",
+        "sources"
+       ],
+       "properties": {
+        "code": {
+         "type": "string"
+        },
+        "title": {
+         "type": "string"
+        },
+        "percent": {
+         "type": "number"
+        },
+        "years": {
+         "type": "string"
+        },
+        "sources": {
+         "type": "array",
+         "minItems": 1,
+         "items": {
+          "$ref": "#/$defs/citation"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "term": {
+   "description": "Glossary entry: an acronym or short form a member may meet in the knowledge base, what it stands for, and where to learn more.",
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "properties": {
+    "type": {
+     "const": "term"
+    },
+    "name": {
+     "type": "string",
+     "minLength": 1,
+     "description": "The acronym or short form exactly as written."
+    },
+    "stands": {
+     "type": "string",
+     "minLength": 1,
+     "description": "What it stands for."
+    },
+    "definition": {
+     "type": "string",
+     "description": "One or two plain sentences on what it is and why a member would meet it."
+    },
+    "url": {
+     "$ref": "#/$defs/url",
+     "description": "Official site of the organization, exam, law or program."
+    },
+    "refs": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Records this term belongs to."
+    }
+   },
+   "required": [
+    "stands"
+   ]
+  },
+  "projecttype": {
+   "description": "A kind of hands-on experience that satisfies one or more requirements, worked backwards from careers: what the member does, what they come away with, and which IPN Connect component can supply it.",
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "properties": {
+    "type": {
+     "const": "projecttype"
+    },
+    "field": {
+     "type": "string"
+    },
+    "satisfies": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "does": {
+     "type": "string"
+    },
+    "deliverable": {
+     "type": "string"
+    },
+    "hoursPerWeek": {
+     "type": "object",
+     "required": [
+      "low",
+      "high"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "low": {
+       "type": "number",
+       "minimum": 0
+      },
+      "high": {
+       "type": "number",
+       "minimum": 0
+      }
+     }
+    },
+    "months": {
+     "type": "object",
+     "required": [
+      "low",
+      "high"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "low": {
+       "type": "number",
+       "minimum": 0
+      },
+      "high": {
+       "type": "number",
+       "minimum": 0
+      }
+     }
+    },
+    "supervisor": {
+     "type": "string"
+    },
+    "supplies": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "enum": [
+       "organization",
+       "posted",
+       "project",
+       "fellowship",
+       "school",
+       "self"
+      ]
+     },
+     "description": "Which part of IPN Connect fills it. organization: organizations doing this work (automated). posted: recently posted jobs (automated feed). project: IPN live projects from U-PEP faculty, investigators and IPN teams (human in the loop). fellowship: the IPN Labs Fellowship. school: a degree, residency or training program IPN directs to. self: the member does it in their own life."
+    },
+    "hosts": {
+     "type": "string"
+    },
+    "notes": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "satisfies",
+    "does",
+    "supplies"
+   ]
+  },
+  "tuition": {
+   "description": "Typical yearly tuition for one level of schooling in one place, from official statistics or government fee rules. The engine multiplies it by a degree step's typical length to estimate school costs.",
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "properties": {
+    "type": {
+     "const": "tuition"
+    },
+    "level": {
+     "enum": [
+      "associate",
+      "bachelors",
+      "graduate",
+      "medicine",
+      "professional"
+     ]
+    },
+    "low": {
+     "type": "number",
+     "minimum": 0
+    },
+    "high": {
+     "type": "number",
+     "minimum": 0
+    },
+    "currency": {
+     "type": "string",
+     "pattern": "^[A-Z]{3}$"
+    },
+    "per": {
+     "const": "year"
+    },
+    "year": {
+     "type": "string",
+     "description": "The academic year the figures are for."
+    },
+    "basis": {
+     "type": "string",
+     "description": "What the low and high figures are, in plain words."
+    }
+   },
+   "required": [
+    "level",
+    "low",
+    "high",
+    "currency",
+    "per",
+    "year",
+    "basis"
+   ]
+  },
+  "funding": {
+   "description": "A way to pay for part of a route: a grant, scholarship, funded fellowship, loan repayment or forgiveness program, traineeship grant, discount, a public student loan (kind loan), or an official place to look for more such as a national aid portal or search tool (kind finder). Shown beside costs, never as a cost.",
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "required": [
+    "kind",
+    "url",
+    "covers"
+   ],
+   "properties": {
+    "type": {
+     "const": "funding"
+    },
+    "kind": {
+     "enum": [
+      "grant",
+      "scholarship",
+      "fellowship",
+      "loan_repayment",
+      "loan_forgiveness",
+      "traineeship_grant",
+      "discount",
+      "stipend",
+      "loan",
+      "finder"
+     ]
+    },
+    "provider": {
+     "type": "string",
+     "description": "Who offers it, in plain words."
+    },
+    "url": {
+     "$ref": "#/$defs/url"
+    },
+    "covers": {
+     "type": "string",
+     "description": "What it pays for and how much, in one or two plain sentences."
+    },
+    "eligibility": {
+     "type": "string",
+     "description": "Who can get it, in one or two plain sentences."
+    },
+    "amount": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "high",
+      "currency",
+      "per"
+     ],
+     "properties": {
+      "low": {
+       "type": "number",
+       "minimum": 0
+      },
+      "high": {
+       "type": "number",
+       "minimum": 0
+      },
+      "currency": {
+       "type": "string",
+       "pattern": "^[A-Z]{3}$"
+      },
+      "per": {
+       "enum": [
+        "once",
+        "year",
+        "month",
+        "total"
+       ]
+      }
+     }
+    },
+    "roles": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Roles it applies to. With neither roles nor fields it applies to every role."
+    },
+    "fields": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/field"
+     }
+    },
+    "levels": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "associate",
+       "bachelors",
+       "graduate",
+       "medicine",
+       "professional"
+      ]
+     },
+     "description": "Degree levels it helps pay for; it then shows on those degree steps."
+    },
+    "stepKinds": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "degree",
+       "coursework",
+       "training_program",
+       "supervised_hours",
+       "experience_hours",
+       "practicum",
+       "exam",
+       "holds_credential",
+       "supervision",
+       "age",
+       "background_check",
+       "first_aid",
+       "application",
+       "continuing_education",
+       "affiliation",
+       "other",
+       "position",
+       "fellowship",
+       "research_experience",
+       "publication",
+       "skill",
+       "volunteer",
+       "networking"
+      ]
+     },
+     "description": "Kinds of step it helps with (for example supervised_hours); it then shows on those steps."
+    },
+    "held": {
+     "type": "boolean",
+     "description": "true while a person reviews it (a new draft, or a record whose page changed); members do not see it."
+    }
+   }
+  },
+  "program": {
+   "description": "An IPN program that supports a member on a step: mentorship, seminars, the fellowship, opportunity matching, training access, clinical learning. Support, not a placement: members make their own applications and outreach.",
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "required": [
+    "kind",
+    "status",
+    "url",
+    "does"
+   ],
+   "properties": {
+    "type": {
+     "const": "program"
+    },
+    "kind": {
+     "enum": [
+      "mentorship",
+      "seminar",
+      "fellowship",
+      "opportunity_matching",
+      "training_access",
+      "clinical_learning"
+     ]
+    },
+    "status": {
+     "enum": [
+      "live",
+      "pilot",
+      "planned"
+     ],
+     "description": "planned: named in IPN planning but not open; shown as coming."
+    },
+    "url": {
+     "$ref": "#/$defs/url"
+    },
+    "does": {
+     "type": "string",
+     "description": "How it helps, in one or two plain sentences."
+    },
+    "roles": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "fields": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/field"
+     }
+    },
+    "stepKinds": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "degree",
+       "coursework",
+       "training_program",
+       "supervised_hours",
+       "experience_hours",
+       "practicum",
+       "exam",
+       "holds_credential",
+       "supervision",
+       "age",
+       "background_check",
+       "first_aid",
+       "application",
+       "continuing_education",
+       "affiliation",
+       "other",
+       "position",
+       "fellowship",
+       "research_experience",
+       "publication",
+       "skill",
+       "volunteer",
+       "networking"
+      ]
+     }
+    },
+    "projectTypes": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     },
+     "description": "Kinds of hands-on experience it helps with; it then shows on the steps those satisfy."
+    }
+   }
+  },
+  "practice": {
+   "description": "What to know before working on your own in a role: where its scope ends, liability, setting up a business, insurance, records and privacy, working across borders, advertising.",
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "required": [
+    "topic",
+    "summary"
+   ],
+   "properties": {
+    "type": {
+     "const": "practice"
+    },
+    "topic": {
+     "enum": [
+      "scope",
+      "liability",
+      "business",
+      "insurance",
+      "records",
+      "telehealth",
+      "advertising"
+     ]
+    },
+    "summary": {
+     "type": "string"
+    },
+    "roles": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    },
+    "fields": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/field"
+     }
+    },
+    "licensed": {
+     "type": "boolean",
+     "description": "true: only for roles that need a license somewhere; false: only for roles that do not."
+    }
+   }
+  },
+  "signal": {
+   "description": "A dated development that changes where a field or role is heading: an approval under review, a state program opening, licenses issued. On the 30-day re-check cycle.",
+   "allOf": [
+    {
+     "$ref": "#/$defs/base"
+    }
+   ],
+   "required": [
+    "summary",
+    "date",
+    "fields"
+   ],
+   "properties": {
+    "type": {
+     "const": "signal"
+    },
+    "summary": {
+     "type": "string"
+    },
+    "date": {
+     "$ref": "#/$defs/date"
+    },
+    "fields": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/field"
+     }
+    },
+    "roles": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ref"
+     }
+    }
+   }
+  }
+ }
+}

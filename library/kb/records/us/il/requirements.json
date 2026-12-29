@@ -1,0 +1,264 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-il:aprn-fpa",
+  "kind": "supervised_hours",
+  "name": "Full practice authority: 4,000 clinical hours and 250 hours of continuing education",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-aprn-fpa-quals"
+   },
+   {
+    "source": "source:us-il:il-1300-465"
+   }
+  ],
+  "summary": "In the APRN's certified specialty, attested by notarized statement; a separate controlled substance license follows.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-il:cadc-training",
+  "kind": "coursework",
+  "name": "225 clock hours of training",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-cadc-model"
+   }
+  ],
+  "summary": "Including 100 hours specific to alcohol and other drugs, 6 of ethics and 10 of race and equity.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-il:cadc-work",
+  "kind": "supervised_hours",
+  "name": "One year (2,000 hours) of paid alcohol and drug counseling work in the past four years",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-cadc-model"
+   }
+  ],
+  "summary": "At least 51% direct counseling, plus 150 hours of face-to-face clinical supervision across the 12 core skills.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-il:crss-exam",
+  "kind": "exam",
+  "name": "Pass the CRSS exam",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-crss"
+   }
+  ],
+  "summary": "Aligned with the IC&RC peer recovery standards.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-il:crss-training",
+  "kind": "coursework",
+  "name": "100 hours of training",
+  "place": "place:us-il",
+  "quantity": {
+   "unit": "hours",
+   "value": 100
+  },
+  "sources": [
+   {
+    "source": "source:us-il:il-77-380-130"
+   },
+   {
+    "source": "source:us-il:il-govst-icb"
+   }
+  ],
+  "summary": "40 in the domains of recovery support, mentoring, advocacy and professional responsibility, 6 of ethics, and 54 more.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-il:crss-work",
+  "kind": "supervised_hours",
+  "name": "2,000 hours of paid or volunteer peer work with 100 hours of supervision",
+  "place": "place:us-il",
+  "quantity": {
+   "unit": "hours",
+   "value": 2000
+  },
+  "sources": [
+   {
+    "source": "source:us-il:il-govst-icb"
+   },
+   {
+    "source": "source:us-il:il-copeland"
+   }
+  ],
+  "summary": "One year of experience delivering recovery support.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-il:icrc-adc",
+  "kind": "exam",
+  "name": "Pass the IC&RC Alcohol and Drug Counselor (ADC) exam",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-icb-cadc-model"
+   }
+  ],
+  "summary": "150 questions; 500 of 800 to pass.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-il:lcpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,360 hours of supervised clinical experience, 1,920 of them face to face",
+  "place": "place:us-il",
+  "quantity": {
+   "unit": "hours",
+   "value": 3360
+  },
+  "sources": [
+   {
+    "source": "source:us-il:il-imhca-guide"
+   },
+   {
+    "source": "source:us-il:il-lcpc-quals"
+   }
+  ],
+  "summary": "Two years of full-time work (1,680 hours a year, 960 face to face) after the master's degree; a 48-hour degree is assumed.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-il:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised clinical experience after the MSW",
+  "place": "place:us-il",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-il:il-lcsw-quals"
+   }
+  ],
+  "summary": "Supervised by an LCSW, averaging at least four hours of supervision a month; 2,000 hours with a doctorate in social work.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-il:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of experience with 1,000 hours of direct client contact",
+  "place": "place:us-il",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-il:il-lmft-quals"
+   },
+   {
+    "source": "source:us-il:il-1283-20"
+   }
+  ],
+  "summary": "After the degree, over two to five years; at least 350 direct hours of individual therapy and 350 of conjoint therapy, with 200 hours of supervision.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-il:ncmhce",
+  "kind": "exam",
+  "name": "Pass the National Clinical Mental Health Counselor Examination (NCMHCE)",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-lcpc-quals"
+   }
+  ],
+  "summary": "IDFPR approves the exam once the LCPC application is filed.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-il:pa-collab",
+  "kind": "position",
+  "name": "Written collaborative agreement and notice of collaboration",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1350-40"
+   }
+  ],
+  "summary": "The PA may not practice until the notice is filed.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-il:pgy",
+  "kind": "position",
+  "name": "Postgraduate clinical training",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1285-70"
+   }
+  ],
+  "summary": "At least one year for US graduates; international graduates need two.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-il:psy-experience",
+  "kind": "supervised_hours",
+  "name": "Two years of supervised experience, one an internship and one postdoctoral",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1400-100"
+   },
+   {
+    "source": "source:us-il:il-psy-quals"
+   }
+  ],
+  "summary": "Supervised by a licensed clinical psychologist; at least half the postdoctoral hours in direct service.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-il:rxp-licensed",
+  "kind": "holds_credential",
+  "name": "Illinois clinical psychologist license plus a master's in clinical psychopharmacology",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1400-210"
+   }
+  ],
+  "summary": "The prescribing license is an add-on for licensed clinical psychologists.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-il:rxp-rotations",
+  "kind": "supervised_hours",
+  "name": "Supervised clinical rotations and the prescribing exam",
+  "place": "place:us-il",
+  "sources": [
+   {
+    "source": "source:us-il:il-1400-210"
+   }
+  ],
+  "summary": "Rotations at a program the department approves, then the national psychopharmacology exam.",
+  "type": "requirement"
+ }
+]

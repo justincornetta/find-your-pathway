@@ -1,0 +1,21 @@
+[
+ {
+  "amount": 30,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:mt:psychologist",
+  "id": "fee:mt:warrant-application",
+  "name": "Warrant application (online)",
+  "notes": "Per application; amount from a secondary summary of the government service page on servizz.gov.mt, which could not be read directly.",
+  "per": "once",
+  "place": "place:mt",
+  "sources": [
+   {
+    "source": "source:mt:therapyroute-mt"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

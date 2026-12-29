@@ -1,0 +1,146 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "New York's addiction counselor credential.",
+  "id": "term:us-ny:casac",
+  "name": "CASAC",
+  "place": "place:us-ny",
+  "refs": [
+   "credential:us-ny:casac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ny:ny-casac-app"
+   }
+  ],
+  "stands": "Credentialed Alcoholism and Substance Abuse Counselor",
+  "type": "term",
+  "url": "https://oasas.ny.gov/credentialing/casac"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New York's peer recovery credential.",
+  "id": "term:us-ny:crpa",
+  "name": "CRPA",
+  "place": "place:us-ny",
+  "refs": [
+   "credential:us-ny:crpa"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ny:ny-crpa-oasas"
+   }
+  ],
+  "stands": "Certified Recovery Peer Advocate",
+  "type": "term",
+  "url": "https://www.asapnys.org/ny-certification-board/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mount Sinai's model of MDMA-assisted therapy for PTSD.",
+  "id": "term:us-ny:imap",
+  "name": "IMAP",
+  "place": "place:us-ny",
+  "refs": [
+   "organization:us-ny:sinai-parsons"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ny:sinai-parsons"
+   }
+  ],
+  "stands": "Integrative MDMA-Assisted Psychotherapy",
+  "type": "term",
+  "url": "https://icahn.mssm.edu/research/center-psychedelic-parsons-research/training-education"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New York's independent counselor license.",
+  "id": "term:us-ny:lmhc",
+  "name": "LMHC",
+  "place": "place:us-ny",
+  "refs": [
+   "credential:us-ny:lmhc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ny:ny-lmhc-req"
+   }
+  ],
+  "stands": "Licensed Mental Health Counselor",
+  "type": "term",
+  "url": "https://www.op.nysed.gov/professions/mental-health-counselors"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New York's master's-level social work license.",
+  "id": "term:us-ny:lmsw",
+  "name": "LMSW",
+  "place": "place:us-ny",
+  "refs": [
+   "credential:us-ny:lcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ny:ny-lcsw-req"
+   }
+  ],
+  "stands": "Licensed Master Social Worker",
+  "type": "term",
+  "url": "https://www.op.nysed.gov/professions/licensed-clinical-social-worker"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses most New York professions through its Office of the Professions.",
+  "id": "term:us-ny:nysed",
+  "name": "NYSED",
+  "place": "place:us-ny",
+  "refs": [
+   "issuer:us-ny:nysed-op"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ny:ny-op-fees"
+   }
+  ],
+  "stands": "New York State Education Department",
+  "type": "term",
+  "url": "https://www.op.nysed.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A private research university in New York City.",
+  "id": "term:us-ny:nyu",
+  "name": "NYU",
+  "place": "place:us-ny",
+  "refs": [
+   "organization:us-ny:nyu-cpm"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ny:nyu-cpm"
+   }
+  ],
+  "stands": "New York University",
+  "type": "term",
+  "url": "https://www.nyu.edu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "New York agency that credentials addiction workers.",
+  "id": "term:us-ny:oasas",
+  "name": "OASAS",
+  "place": "place:us-ny",
+  "refs": [
+   "issuer:us-ny:oasas"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ny:ny-casac-app"
+   }
+  ],
+  "stands": "Office of Addiction Services and Supports",
+  "type": "term",
+  "url": "https://oasas.ny.gov"
+ }
+]

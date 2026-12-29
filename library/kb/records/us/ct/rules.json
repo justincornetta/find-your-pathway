@@ -1,0 +1,76 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "Conn. Gen. Stat. 20-87a",
+  "id": "rule:us-ct:aprn-independent-practice",
+  "kind": "statute",
+  "name": "APRN practice without a collaborative agreement after three years and 2,000 hours",
+  "place": "place:us-ct",
+  "sources": [
+   {
+    "source": "source:us-ct:dph-aprn"
+   }
+  ],
+  "status": "in_force",
+  "summary": "APRNs collaborate with a physician for their first three years and at least 2,000 hours, then may notify DPH and practice without a collaborative agreement.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Regs. Conn. State Agencies 21a-243-7; Conn. Gen. Stat. 21a-279(a)",
+  "id": "rule:us-ct:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-ct",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ct:hb7065-ba"
+   },
+   {
+    "source": "source:us-ct:hb7065-status"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "mdma"
+  ],
+  "summary": "Illegal outside the state pilot. Connecticut's scheduling regulation lists psilocybin in Schedule I, and a first possession offense is a class A misdemeanor (up to 364 days, a $2,000 fine, or both). A 2025 bill to make small amounts a $150 fine passed the House but died in the Senate. The state's own carve-out is the MDMA and psilocybin therapy pilot (PA 26-108). Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "Conn. Gen. Stat. 17a-484g, as amended by PA 26-108",
+  "id": "rule:us-ct:pat-pilot",
+  "kind": "statute",
+  "name": "Psychedelic-assisted therapy pilot program (PA 26-108)",
+  "place": "place:us-ct",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-ct:pa-26-108"
+   },
+   {
+    "source": "source:us-ct:pa-26-108-sum"
+   },
+   {
+    "source": "source:us-ct:sb191-jfr"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "mdma",
+   "psilocybin"
+  ],
+  "summary": "DMHAS runs, through a Connecticut medical school, a pilot giving MDMA- or psilocybin-assisted therapy in FDA-approved research. First set up in 2023 for veterans, retired first responders and health care workers; PA 26-108 (effective July 1, 2026) opens it to any adult resident who meets clinical criteria and lets it continue after federal rescheduling.",
+  "type": "rule"
+ }
+]

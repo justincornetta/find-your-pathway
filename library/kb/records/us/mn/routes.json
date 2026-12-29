@@ -1,0 +1,419 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mn:aprn",
+  "fees": [
+   "fee:us-mn:aprn-license",
+   "fee:us-mn:aprn-renewal"
+  ],
+  "id": "route:us-mn:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-mn",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-nursing-fees"
+   },
+   {
+    "source": "source:us-mn:mn-aprn-info"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-mn:aprn-2080"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-mn:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-mn:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-mn:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Minnesota)",
+  "place": "place:us-mn",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mn:cps",
+  "id": "route:us-mn:cps",
+  "kind": "original",
+  "name": "Certified Peer Specialist (CPS)",
+  "place": "place:us-mn",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-cps-dhs"
+   },
+   {
+    "source": "source:us-mn:mn-cps-training"
+   },
+   {
+    "source": "source:us-mn:mn-cps-copeland"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-mn:cps-eligibility"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-mn:cps-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mn:ladc",
+  "fees": [
+   "fee:us-mn:ladc-application",
+   "fee:us-mn:ladc-renewal"
+  ],
+  "id": "route:us-mn:ladc",
+  "kind": "original",
+  "name": "Licensed Alcohol and Drug Counselor (LADC)",
+  "place": "place:us-mn",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-ladc"
+   },
+   {
+    "source": "source:us-mn:mn-148f-115"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-mn:ladc-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-mn:ladc-education"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-mn:ladc-practicum"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-mn:ladc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mn:licsw",
+  "fees": [
+   "fee:us-mn:licsw-application",
+   "fee:us-mn:licsw-license",
+   "fee:us-mn:licsw-renewal"
+  ],
+  "id": "route:us-mn:licsw",
+  "kind": "original",
+  "name": "Licensed Independent Clinical Social Worker (LICSW)",
+  "place": "place:us-mn",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-licsw"
+   },
+   {
+    "source": "source:us-mn:mn-148e-180"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-mn:licsw-clock-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-mn:licsw-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mn:lmft",
+  "fees": [
+   "fee:us-mn:lmft-application",
+   "fee:us-mn:lmft-license",
+   "fee:us-mn:lmft-renewal"
+  ],
+  "id": "route:us-mn:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-mn",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-5300-0150"
+   },
+   {
+    "source": "source:us-mn:mn-mft-checklist"
+   },
+   {
+    "source": "source:us-mn:mn-mft-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:amftrb"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-mn:lmft-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mn:lpcc",
+  "fees": [
+   "fee:us-mn:lpcc-application",
+   "fee:us-mn:lpcc-license",
+   "fee:us-mn:lpcc-renewal"
+  ],
+  "id": "route:us-mn:lpcc",
+  "kind": "original",
+  "name": "Licensed Professional Clinical Counselor (LPCC)",
+  "place": "place:us-mn",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-lpcc-app"
+   },
+   {
+    "source": "source:us-mn:mn-apply-lpc"
+   },
+   {
+    "source": "source:us-mn:mn-148b-5301"
+   },
+   {
+    "source": "source:us-mn:mn-148b-53"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-mn:lpcc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-mn:lpcc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mn:pa",
+  "fees": [
+   "fee:us-mn:pa-initial",
+   "fee:us-mn:pa-renewal"
+  ],
+  "id": "route:us-mn:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-mn",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-bmp-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mn:pharmacist",
+  "fees": [
+   "fee:us-mn:pharm-license",
+   "fee:us-mn:pharm-renewal"
+  ],
+  "id": "route:us-mn:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-mn",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-151-065"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mn:physician",
+  "fees": [
+   "fee:us-mn:md-initial",
+   "fee:us-mn:md-renewal"
+  ],
+  "id": "route:us-mn:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-mn",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-bmp-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-mn:pgy"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-mn:psychologist",
+  "fees": [
+   "fee:us-mn:psy-application",
+   "fee:us-mn:psy-exams",
+   "fee:us-mn:psy-renewal"
+  ],
+  "id": "route:us-mn:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist (LP)",
+  "place": "place:us-mn",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-mn:mn-lp-checklist"
+   },
+   {
+    "source": "source:us-mn:mn-psych-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-mn:psy-postdoc"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-mn:psy-pre"
+   }
+  ],
+  "type": "route"
+ }
+]

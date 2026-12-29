@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Act on the Production and Trade of Illicit Drugs, art. 33; Decree on classification of illicit drugs",
+  "id": "rule:si:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:si",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:si:euda-penalties"
+   },
+   {
+    "source": "source:si:magic-mushrooms-eu"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal, with possession a minor offence rather than a crime. Possessing any amount is fined 200 to 625 euros, and a small amount for one-time own use 40 to 200 euros, with lighter treatment for people who enter treatment. Psilocybin and psilocin are listed drugs; an October 2026 amendment moves psilocybin to group II so it can be used in approved clinical trials, while psilocin stays in group I.",
+  "type": "rule"
+ }
+]

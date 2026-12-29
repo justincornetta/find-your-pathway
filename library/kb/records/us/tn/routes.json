@@ -1,0 +1,424 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tn:aprn",
+  "fees": [
+   "fee:us-tn:aprn-initial",
+   "fee:us-tn:aprn-renewal"
+  ],
+  "id": "route:us-tn:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse certificate (nurse practitioner)",
+  "place": "place:us-tn",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-nursing"
+   },
+   {
+    "source": "source:us-tn:tn-md-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-tn:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-tn:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-tn:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Tennessee)",
+  "place": "place:us-tn",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tn:cprs",
+  "fees": [
+   "fee:us-tn:cprs-training"
+  ],
+  "id": "route:us-tn:cprs",
+  "kind": "original",
+  "name": "Certified Peer Recovery Specialist (CPRS)",
+  "place": "place:us-tn",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-cprs-part1"
+   },
+   {
+    "source": "source:us-tn:tn-cprs-milestone"
+   },
+   {
+    "source": "source:us-tn:tn-cprs-j"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-tn:cprs-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-tn:cprs-supervised"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tn:ladac-ii",
+  "fees": [
+   "fee:us-tn:ladac-application",
+   "fee:us-tn:ladac-license",
+   "fee:us-tn:ladac-renewal"
+  ],
+  "id": "route:us-tn:ladac-ii",
+  "kind": "original",
+  "name": "Licensed Alcohol and Drug Abuse Counselor, Level II (LADAC II)",
+  "place": "place:us-tn",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-adac-fees"
+   },
+   {
+    "source": "source:us-tn:tn-adac-edu"
+   },
+   {
+    "source": "source:us-tn:tn-adac-rule-2018"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-tn:ladac-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-tn:ladac-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-tn:ladac-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tn:lcsw",
+  "fees": [
+   "fee:us-tn:lcsw-application",
+   "fee:us-tn:lcsw-license",
+   "fee:us-tn:lcsw-renewal"
+  ],
+  "id": "route:us-tn:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-tn",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-sw-fees"
+   },
+   {
+    "source": "source:us-tn:tn-sw-newsletter"
+   },
+   {
+    "source": "source:us-tn:tn-sw-board"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-tn:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tn:lmft",
+  "fees": [
+   "fee:us-tn:lmft-application",
+   "fee:us-tn:lmft-renewal"
+  ],
+  "id": "route:us-tn:lmft",
+  "kind": "original",
+  "name": "Licensed Marital and Family Therapist (LMFT)",
+  "place": "place:us-tn",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-mft-fees"
+   },
+   {
+    "source": "source:us-tn:tn-mft-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-tn:lmft-experience"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-tn:lmft-oral"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tn:lpc-mhsp",
+  "fees": [
+   "fee:us-tn:lpc-application",
+   "fee:us-tn:lpc-renewal"
+  ],
+  "id": "route:us-tn:lpc-mhsp",
+  "kind": "original",
+  "name": "Licensed Professional Counselor with Mental Health Service Provider designation (LPC/MHSP)",
+  "place": "place:us-tn",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-lpc-fees"
+   },
+   {
+    "source": "source:us-tn:tn-lpc-app"
+   },
+   {
+    "source": "source:us-tn:tn-lpc-quals"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-tn:lpcmhsp-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-tn:lpcmhsp-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-tn:lpcmhsp-exams"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tn:pa",
+  "fees": [
+   "fee:us-tn:pa-application",
+   "fee:us-tn:pa-renewal"
+  ],
+  "id": "route:us-tn:pa",
+  "kind": "original",
+  "name": "Physician Assistant license",
+  "place": "place:us-tn",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-pa-fees"
+   },
+   {
+    "source": "source:us-tn:tn-pa-minutes-2025"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tn:pharmacist",
+  "fees": [
+   "fee:us-tn:pharm-exam",
+   "fee:us-tn:pharm-registration",
+   "fee:us-tn:pharm-renewal"
+  ],
+  "id": "route:us-tn:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-tn",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-pharm-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tn:physician",
+  "fees": [
+   "fee:us-tn:md-application",
+   "fee:us-tn:md-renewal"
+  ],
+  "id": "route:us-tn:physician",
+  "kind": "original",
+  "name": "Medical license (MD)",
+  "place": "place:us-tn",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-md-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-tn:psychologist",
+  "fees": [
+   "fee:us-tn:psy-application",
+   "fee:us-tn:psy-exam",
+   "fee:us-tn:psy-license",
+   "fee:us-tn:psy-renewal"
+  ],
+  "id": "route:us-tn:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-tn",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-psy-fees"
+   },
+   {
+    "source": "source:us-tn:tn-psy-app"
+   },
+   {
+    "source": "source:us-tn:tn-psy-qual"
+   },
+   {
+    "source": "source:us-tn:tn-psy-hsp"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-tn:psy-hsp-experience"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-tn:psy-ethics"
+   }
+  ],
+  "type": "route"
+ }
+]

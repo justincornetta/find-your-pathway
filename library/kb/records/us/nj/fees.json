@@ -1,0 +1,611 @@
+[
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:apn",
+  "id": "fee:us-nj:apn-application",
+  "name": "APN certification application",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-nursing-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 160,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:apn",
+  "id": "fee:us-nj:apn-cert",
+  "name": "Initial certification (first year of the biennium)",
+  "notes": "$80 in the second year.",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-nursing-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 160,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:apn",
+  "id": "fee:us-nj:apn-renewal",
+  "name": "Biennial certification renewal (active)",
+  "notes": "The RN license renews separately for $120.",
+  "per": "period",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-nursing-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 675.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-nj:bar-admission",
+  "id": "fee:us-nj:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $675.",
+  "per": "attempt",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nj:cprs",
+  "id": "fee:us-nj:cprs-application",
+  "name": "Initial application review",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-cprs-certbd"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nj:cprs",
+  "id": "fee:us-nj:cprs-renewal",
+  "name": "Renewal (two years)",
+  "notes": "Plus $15 a month if late.",
+  "per": "period",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-cprs-certbd"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:lcadc",
+  "id": "fee:us-nj:lcadc-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-adc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:lcadc",
+  "id": "fee:us-nj:lcadc-license",
+  "name": "Initial license (first year of the biennium)",
+  "notes": "$125 in the second year.",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-adc-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "exam:us-nj:icrc-adc-oral",
+  "id": "fee:us-nj:lcadc-oral-exam",
+  "name": "IC&RC oral exam (case presentation), through the Certification Board",
+  "notes": "$200 test fee; paying online adds a card fee.",
+  "per": "attempt",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:certbd-oral"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:lcadc",
+  "id": "fee:us-nj:lcadc-renewal",
+  "name": "Biennial renewal",
+  "notes": "The CADC certification renews for $180.",
+  "per": "period",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-adc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 216.3,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "exam:us-nj:icrc-adc-written",
+  "id": "fee:us-nj:lcadc-written-exam",
+  "name": "IC&RC written exam (ADC), through the Certification Board",
+  "notes": "Paid online, including a 3% card fee. Requires the Committee's approval-to-test letter.",
+  "per": "attempt",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:certbd-adc-written"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:lcsw",
+  "id": "fee:us-nj:lcsw-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-sw-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 160,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:lcsw",
+  "id": "fee:us-nj:lcsw-license",
+  "name": "Initial clinical license (first year of the biennium)",
+  "notes": "$80 in the second year.",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-sw-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 160,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:lcsw",
+  "id": "fee:us-nj:lcsw-renewal",
+  "name": "Biennial clinical license renewal",
+  "per": "period",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-sw-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:lmft",
+  "id": "fee:us-nj:lmft-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-mft-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:lmft",
+  "id": "fee:us-nj:lmft-license",
+  "name": "Initial license (first year of the biennium)",
+  "notes": "$125 in the second year. The associate license is $180 ($90), renewing for $180.",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-mft-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:lmft",
+  "id": "fee:us-nj:lmft-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-mft-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:lpc",
+  "id": "fee:us-nj:lpc-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-pc-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:lpc",
+  "id": "fee:us-nj:lpc-license",
+  "name": "Initial license (first year of the biennium)",
+  "notes": "$125 in the second year. The associate license is $180 ($90), renewing for $180.",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-pc-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:lpc",
+  "id": "fee:us-nj:lpc-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-pc-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 325,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nj:physician",
+  "id": "fee:us-nj:md-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-med-regs"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 580,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nj:physician",
+  "id": "fee:us-nj:md-license",
+  "name": "Initial license (first year of the biennium)",
+  "notes": "$290 in the second year.",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-med-regs"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 580,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nj:physician",
+  "id": "fee:us-nj:md-renewal",
+  "name": "Biennial license",
+  "per": "period",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-med-regs"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nj:pa",
+  "id": "fee:us-nj:pa-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-med-regs"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 220,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nj:pa",
+  "id": "fee:us-nj:pa-license",
+  "name": "Initial license (first year of the biennium)",
+  "notes": "$110 in the second year.",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-med-regs"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 220,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nj:pa",
+  "id": "fee:us-nj:pa-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-med-regs"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:pharmacist",
+  "id": "fee:us-nj:pharm-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-pharm-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 140,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:pharmacist",
+  "id": "fee:us-nj:pharm-license",
+  "name": "Initial license (first year of the biennium)",
+  "notes": "$70 in the second year.",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-pharm-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 140,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-nj:pharmacist",
+  "id": "fee:us-nj:pharm-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-pharm-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nj:psychologist",
+  "id": "fee:us-nj:psy-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-psy-regs"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nj:psychologist",
+  "id": "fee:us-nj:psy-juris",
+  "name": "Jurisprudence exam",
+  "per": "attempt",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-psy-regs"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nj:psychologist",
+  "id": "fee:us-nj:psy-license",
+  "name": "Initial license (first year of the biennium)",
+  "notes": "$150 in the second year.",
+  "per": "once",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-psy-regs"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-nj:psychologist",
+  "id": "fee:us-nj:psy-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-nj",
+  "sources": [
+   {
+    "source": "source:us-nj:nj-psy-regs"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

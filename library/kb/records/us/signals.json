@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-22",
+  "date": "2026-11-09",
+  "fields": [
+   "clinical",
+   "pharmacology",
+   "industry",
+   "research"
+  ],
+  "id": "signal:us:comp360-nda",
+  "name": "A psilocybin medicine is under review in the United States",
+  "place": "place:us",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us:compass-comp360-nda"
+   }
+  ],
+  "summary": "Compass Pathways finished filing its application to market COMP360 psilocybin for treatment-resistant depression on November 9, 2026. It is not approved. If it is, the drug must also be moved out of the most restricted federal and state drug schedules before it can be prescribed; the company expects a launch in the first half of 2027 if approved.",
+  "type": "signal"
+ }
+]

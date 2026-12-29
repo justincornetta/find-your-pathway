@@ -1,0 +1,337 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-on:lawyer",
+  "id": "route:ca-on:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Ontario)",
+  "place": "place:ca-on",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ca:flsc-bar-admissions"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:bar-admission-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-on:np",
+  "fees": [
+   "fee:ca-on:np-application",
+   "fee:ca-on:np-jurisprudence",
+   "fee:ca-on:np-registration",
+   "fee:ca-on:np-annual"
+  ],
+  "id": "route:ca-on:np",
+  "kind": "original",
+  "name": "Nurse Practitioner (Extended Class)",
+  "place": "place:ca-on",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cno-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-on:np-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca-on:cnple"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-on:occupational-therapist",
+  "id": "route:ca-on:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Ontario)",
+  "place": "place:ca-on",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:ca:acotro-regulators"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:notce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-on:pa",
+  "fees": [
+   "fee:ca-on:pa-application",
+   "fee:ca-on:pa-annual"
+  ],
+  "id": "route:ca-on:pa",
+  "kind": "original",
+  "name": "Physician Assistant certificate of registration",
+  "place": "place:ca-on",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpso-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:paccc"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-on:pharmacist",
+  "fees": [
+   "fee:ca-on:pharm-preregistration",
+   "fee:ca-on:pharm-application",
+   "fee:ca-on:pharm-je",
+   "fee:ca-on:pharm-issuance",
+   "fee:ca-on:pharm-renewal"
+  ],
+  "id": "route:ca-on:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist (Part A)",
+  "place": "place:ca-on",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:ca-on:on-ocp-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:pebc"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca-on:ocp-je"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-on:physician",
+  "fees": [
+   "fee:ca-on:md-application",
+   "fee:ca-on:md-annual"
+  ],
+  "id": "route:ca-on:physician",
+  "kind": "original",
+  "name": "Physician certificate of registration (independent practice)",
+  "place": "place:ca-on",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpso-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:mccqe"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:psychiatry-residency"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:ca:specialty-certification"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-on:psychologist",
+  "fees": [
+   "fee:ca-on:psy-application",
+   "fee:ca-on:psy-jee",
+   "fee:ca-on:psy-oral",
+   "fee:ca-on:psy-supervised-annual",
+   "fee:ca-on:psy-annual"
+  ],
+  "id": "route:ca-on:psychologist",
+  "kind": "original",
+  "name": "Psychologist (autonomous practice)",
+  "place": "place:ca-on",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:ca-on:on-cpbao-fees"
+   },
+   {
+    "source": "source:ca-on:on-cpbao-exams"
+   },
+   {
+    "source": "source:ca-on:on-cpbao-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca-on:cpbao-jee"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:ca-on:cpbao-oral"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ca-on:registered-nurse",
+  "id": "route:ca-on:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Ontario)",
+  "place": "place:ca-on",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ca:ccrnr-registered-nurses"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ca:rn-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca:nclex-rn"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-on:rp",
+  "fees": [
+   "fee:ca-on:rp-jurisprudence",
+   "fee:ca-on:rp-application",
+   "fee:ca-on:rp-exam",
+   "fee:ca-on:rp-qualifying",
+   "fee:ca-on:rp-annual"
+  ],
+  "id": "route:ca-on:rp",
+  "kind": "original",
+  "name": "Registered Psychotherapist (RP)",
+  "place": "place:ca-on",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:ca-on:on-crpo-apply"
+   },
+   {
+    "source": "source:ca-on:on-crpo-exam"
+   },
+   {
+    "source": "source:ca-on:on-crpo-fees"
+   },
+   {
+    "source": "source:ca-on:on-crpo-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:ca-on:crpo-jurisprudence"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:ca-on:crpo-exam"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:ca-on:crpo-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:ca-on:rsw",
+  "fees": [
+   "fee:ca-on:rsw-application",
+   "fee:ca-on:rsw-registration"
+  ],
+  "id": "route:ca-on:rsw",
+  "kind": "original",
+  "name": "Registered Social Worker (RSW)",
+  "place": "place:ca-on",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:ca-on:on-ocswssw-fees"
+   },
+   {
+    "source": "source:ca-on:on-ocswssw-2027"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   }
+  ],
+  "type": "route"
+ }
+]

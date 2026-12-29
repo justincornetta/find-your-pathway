@@ -1,0 +1,58 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:lc:attorney-at-law",
+  "id": "route:lc:attorney-at-law",
+  "kind": "original",
+  "name": "Attorney-at-law (Saint Lucia)",
+  "place": "place:lc",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   },
+   {
+    "source": "source:jm:nmls-two-year"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:legal-education-certificate"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:lc:registered-nurse",
+  "id": "route:lc:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Saint Lucia)",
+  "place": "place:lc",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:world:cxc-renr-guide"
+   },
+   {
+    "source": "source:world:cxc-renr-blueprint"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:caribbean-basic-nursing-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:renr"
+   }
+  ],
+  "type": "route"
+ }
+]

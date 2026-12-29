@@ -1,0 +1,146 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Delaware's peer support credential.",
+  "id": "term:us-de:cprs",
+  "name": "CPRS",
+  "place": "place:us-de",
+  "refs": [
+   "credential:us-de:cprs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-de:dsamh-peer"
+   }
+  ],
+  "stands": "Certified Peer Recovery Specialist",
+  "type": "term",
+  "url": "https://dhss.delaware.gov/dsamh/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Delaware's agency that houses the licensing boards.",
+  "id": "term:us-de:dpr",
+  "name": "DPR",
+  "place": "place:us-de",
+  "refs": [
+   "issuer:us-de:mhcdp-board"
+  ],
+  "sources": [
+   {
+    "source": "source:us-de:dpr-mhcdp"
+   }
+  ],
+  "stands": "Division of Professional Regulation",
+  "type": "term",
+  "url": "https://dpr.delaware.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Delaware's behavioral health agency; runs the peer support program.",
+  "id": "term:us-de:dsamh",
+  "name": "DSAMH",
+  "place": "place:us-de",
+  "refs": [
+   "credential:us-de:cprs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-de:dsamh-peer"
+   }
+  ],
+  "stands": "Division of Substance Abuse and Mental Health",
+  "type": "term",
+  "url": "https://dhss.delaware.gov/dsamh/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Delaware's associate counselor license.",
+  "id": "term:us-de:lacmh",
+  "name": "LACMH",
+  "place": "place:us-de",
+  "refs": [
+   "credential:us-de:lpcmh"
+  ],
+  "sources": [
+   {
+    "source": "source:us-de:de-3000-2023"
+   }
+  ],
+  "stands": "Licensed Associate Counselor of Mental Health",
+  "type": "term",
+  "url": "https://dpr.delaware.gov/boards/profcounselors/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Delaware's associate MFT license.",
+  "id": "term:us-de:lamft",
+  "name": "LAMFT",
+  "place": "place:us-de",
+  "refs": [
+   "credential:us-de:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-de:de-3000-5"
+   }
+  ],
+  "stands": "Licensed Associate Marriage and Family Therapist",
+  "type": "term",
+  "url": "https://dpr.delaware.gov/boards/profcounselors/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Delaware's master's-level addiction counselor license.",
+  "id": "term:us-de:lcdp",
+  "name": "LCDP",
+  "place": "place:us-de",
+  "refs": [
+   "credential:us-de:lcdp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-de:dpr-lcdp-exp"
+   }
+  ],
+  "stands": "Licensed Chemical Dependency Professional",
+  "type": "term",
+  "url": "https://dpr.delaware.gov/boards/profcounselors/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Delaware's independent counselor license.",
+  "id": "term:us-de:lpcmh",
+  "name": "LPCMH",
+  "place": "place:us-de",
+  "refs": [
+   "credential:us-de:lpcmh"
+  ],
+  "sources": [
+   {
+    "source": "source:us-de:de-3000-2023"
+   }
+  ],
+  "stands": "Licensed Professional Counselor of Mental Health",
+  "type": "term",
+  "url": "https://dpr.delaware.gov/boards/profcounselors/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "NAADAC's master's-level addiction credential.",
+  "id": "term:us-de:mac",
+  "name": "MAC",
+  "place": "place:us-de",
+  "refs": [
+   "credential:us-de:lcdp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-de:dpr-lcdp-exp"
+   }
+  ],
+  "stands": "Master Addiction Counselor",
+  "type": "term",
+  "url": "https://www.naadac.org"
+ }
+]

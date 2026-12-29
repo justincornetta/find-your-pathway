@@ -1,0 +1,30 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:cz:nudz-psychedelic-research-center",
+  "kind": "research_center",
+  "name": "Psychedelic Research Center, National Institute of Mental Health (Klecany)",
+  "notes": "Works with Maastricht, Copenhagen and Lisbon; contact the centre coordinator about student and research roles.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:cz",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-neuroscientist",
+   "role:world:psychedelic-researcher",
+   "role:world:analytical-chemist",
+   "role:world:clinical-research-coordinator",
+   "role:world:psychiatrist",
+   "role:world:drug-checking-technician"
+  ],
+  "role": "Studies psychedelics from molecules and animal models to brain imaging and trials, including a psilocybin versus ketamine trial for treatment-resistant depression, plus new psychoactive substances.",
+  "sources": [
+   {
+    "source": "source:cz:nudz-prc"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.nudz.cz/en/research/psychedelic-research-center"
+ }
+]

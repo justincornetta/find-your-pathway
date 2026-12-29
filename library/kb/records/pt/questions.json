@@ -1,0 +1,87 @@
+[
+ {
+  "about": [
+   "issuer:pt:opp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pt:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in Portugal?",
+  "notes": "None found.",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:lei-30-2000"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:pt:opp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pt:counselor-credential",
+  "name": "Is there a licence for counsellors in Portugal?",
+  "notes": "No; psychotherapy is practised mainly by psychologists and psychiatrists, with OPP specialty titles.",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:opp-faq"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:pt:opp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pt:mft-credential",
+  "name": "Is there a licence for family therapists in Portugal?",
+  "notes": "None; association accreditation only.",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:opp-faq"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:pt:om"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pt:pa-credential",
+  "name": "Does Portugal have physician assistants?",
+  "notes": "No.",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:om-quotas"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:pt:opp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:pt:peer-credential",
+  "name": "Is there a credential for peer workers in Portugal?",
+  "notes": "None found.",
+  "place": "place:pt",
+  "sources": [
+   {
+    "source": "source:pt:lei-30-2000"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

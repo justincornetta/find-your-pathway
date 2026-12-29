@@ -1,0 +1,37 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:cy:applied-masters",
+  "kind": "degree",
+  "name": "Psychology degree, two-year applied postgraduate degree and 1,000 traineeship hours",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:cy-psych"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "bachelors",
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 6,
+    "low": 4.5,
+    "note": "A bachelor's and a master's together (270 to 360 credits), full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ }
+]

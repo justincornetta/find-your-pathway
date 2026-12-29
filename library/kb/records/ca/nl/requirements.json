@@ -1,0 +1,36 @@
+[
+ {
+  "checked": "2026-12-09",
+  "id": "requirement:ca-nl:np-program",
+  "kind": "degree",
+  "name": "Complete an approved nurse practitioner program",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-nurses-regs"
+   }
+  ],
+  "summary": "Licence requirements are set in the Nurses Regulations (2026).",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 2,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:ca:ubc-mn-np"
+     },
+     {
+      "source": "source:ca:umanitoba-mn-np"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ }
+]

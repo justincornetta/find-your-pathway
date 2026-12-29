@@ -1,0 +1,59 @@
+[
+ {
+  "amount": 95,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:be:clinical-psychologist",
+  "id": "fee:be:compsy-annual",
+  "name": "Annual Commission registration",
+  "notes": "110 euros if renewed after the end of February.",
+  "per": "year",
+  "place": "place:be",
+  "sources": [
+   {
+    "source": "source:be:compsy-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 95,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:be:clinical-psychologist",
+  "id": "fee:be:compsy-first",
+  "name": "First Commission registration",
+  "notes": "10 euros if registering in the year of graduation.",
+  "per": "once",
+  "place": "place:be",
+  "sources": [
+   {
+    "source": "source:be:compsy-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 0,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:be:pharmacist",
+  "id": "fee:be:pharm-registration",
+  "name": "Order registration",
+  "notes": "Free; an annual membership fee applies, which the Order does not publish.",
+  "per": "once",
+  "place": "place:be",
+  "sources": [
+   {
+    "source": "source:be:ordre-pharma"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

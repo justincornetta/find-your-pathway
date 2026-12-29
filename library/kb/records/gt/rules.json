@@ -1,0 +1,52 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Decreto 48-92 (Ley contra la Narcoactividad), arts. 2 and 39",
+  "id": "rule:gt:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:gt",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:gt:decreto-48-92"
+   },
+   {
+    "source": "source:gt:tni-gt"
+   },
+   {
+    "source": "source:gt:lig-psychedelics"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "mescaline",
+   "mdma",
+   "lsd",
+   "ketamine"
+  ],
+  "summary": "Illegal. The narcotics law names no substances itself; it reaches psilocybin, psilocin, DMT and the other psychedelics through the international conventions Guatemala has ratified. Possessing drugs for one's own use is a crime punishable by four months to two years in prison and a fine of 200 quetzales to 10,000, quetzales with no quantity threshold separating personal use from trafficking. There is no exemption for ceremonial or therapeutic use.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "Constitution art. 90; Decreto 72-2001 (Ley de Colegiación Profesional Obligatoria)",
+  "id": "rule:gt:colegiacion-obligatoria",
+  "kind": "statute",
+  "name": "Compulsory professional membership",
+  "place": "place:gt",
+  "sources": [
+   {
+    "source": "source:gt:lig-colegiado"
+   },
+   {
+    "source": "source:gt:cpg-inscripciones"
+   }
+  ],
+  "status": "in_force",
+  "summary": "Every university-trained professional must join their professional college within six months of graduating and stay current on dues (colegiado activo) to practise; late registration is fined up to 1,000 quetzales.",
+  "type": "rule"
+ }
+]

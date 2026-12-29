@@ -1,0 +1,44 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "A yearly grant for students from lower-income households in French-speaking higher education, which also makes your enrolment fee (minerval) free.",
+  "eligibility": "Students at a French-speaking Belgian university, haute école or école supérieure des arts whose household income is under the year's limits. Apply online, usually between July and October.",
+  "id": "funding:be:allocation-etudes-fwb",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Allocation d'études (Fédération Wallonie-Bruxelles)",
+  "place": "place:be",
+  "provider": "Direction des allocations d'études, Fédération Wallonie-Bruxelles",
+  "sources": [
+   {
+    "source": "source:be:fwb-allocations-etudes"
+   }
+  ],
+  "type": "funding",
+  "url": "https://aides-etudes.cfwb.be/"
+ },
+ {
+  "checked": "2026-12-28",
+  "covers": "A yearly grant for students in Flemish higher education whose family income is low enough, which also lowers your tuition.",
+  "eligibility": "Students at a Flemish university or college who meet the nationality, income and study-progress rules.",
+  "id": "funding:be:studietoelage-vlaanderen",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Studietoelage hoger onderwijs (Vlaanderen)",
+  "place": "place:be",
+  "provider": "Vlaamse overheid, Afdeling Studietoelagen",
+  "sources": [
+   {
+    "source": "source:be:vlaanderen-studietoelage"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.vlaanderen.be/fr/allocations-detudes-pour-lenseignement-superieur"
+ }
+]

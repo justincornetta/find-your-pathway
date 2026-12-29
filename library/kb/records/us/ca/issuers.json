@@ -1,0 +1,130 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-ca:bar-admissions",
+  "kind": "board",
+  "name": "California bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ca:bbs",
+  "kind": "board",
+  "name": "California Board of Behavioral Sciences (BBS)",
+  "notes": "Licenses LMFTs, LCSWs, LPCCs and LEPs, and registers their associates.",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lpcc"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.bbs.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ca:brn",
+  "kind": "board",
+  "name": "California Board of Registered Nursing (BRN)",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:brn-ab890"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://rn.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ca:calmhsa",
+  "kind": "agency",
+  "name": "California Mental Health Services Authority (CalMHSA)",
+  "notes": "Joint powers authority of counties; the only Medi-Cal Peer Support Specialist certification program.",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:dhcs-peer-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.capeercertification.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ca:dhcs",
+  "kind": "agency",
+  "name": "California Department of Health Care Services (DHCS)",
+  "notes": "Sets peer support and alcohol and drug counselor certification standards; approves the organizations that certify counselors.",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:dhcs-counselor"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.dhcs.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ca:mbc",
+  "kind": "board",
+  "name": "Medical Board of California",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:mbc-ptl"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mbc.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ca:pab",
+  "kind": "board",
+  "name": "California Physician Assistant Board (PAB)",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:pab-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://pab.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ca:pharmacy-board",
+  "kind": "board",
+  "name": "California State Board of Pharmacy",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:cabop-exam"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://pharmacy.ca.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ca:psychology-board",
+  "kind": "board",
+  "name": "California Board of Psychology",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:psych-faq"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://psychology.ca.gov"
+ }
+]

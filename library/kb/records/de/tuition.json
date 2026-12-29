@@ -1,0 +1,89 @@
+[
+ {
+  "id": "source:de:daad-costs",
+  "kind": "agency_page",
+  "name": "Costs of education and living: tuition fees and the semester contribution",
+  "place": "place:de",
+  "publisher": "DAAD (German Academic Exchange Service)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.daad.de/en/studying-in-germany/living-in-germany/finances/"
+ },
+ {
+  "basis": "Public universities charge no tuition; students pay a semester contribution of about 150 to 400 euros, twice a year. Baden-Württemberg and Bavaria may charge non-EU students.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 800,
+  "id": "tuition:de:bachelors",
+  "level": "bachelors",
+  "low": 300,
+  "name": "Bachelor's degree tuition, Germany",
+  "per": "year",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:daad-costs"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Public universities charge no tuition; students pay a semester contribution of about 150 to 400 euros, twice a year. Baden-Württemberg and Bavaria may charge non-EU students.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 800,
+  "id": "tuition:de:graduate",
+  "level": "graduate",
+  "low": 300,
+  "name": "Graduate degree tuition, Germany",
+  "per": "year",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:daad-costs"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Public universities charge no tuition; students pay a semester contribution of about 150 to 400 euros, twice a year. Baden-Württemberg and Bavaria may charge non-EU students. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 800,
+  "id": "tuition:de:medicine",
+  "level": "medicine",
+  "low": 300,
+  "name": "Medical school tuition, Germany",
+  "per": "year",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:daad-costs"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ },
+ {
+  "basis": "Public universities charge no tuition; students pay a semester contribution of about 150 to 400 euros, twice a year. Baden-Württemberg and Bavaria may charge non-EU students. The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "EUR",
+  "high": 800,
+  "id": "tuition:de:professional",
+  "level": "professional",
+  "low": 300,
+  "name": "Law and pharmacy degree tuition, Germany",
+  "per": "year",
+  "place": "place:de",
+  "sources": [
+   {
+    "source": "source:de:daad-costs"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026"
+ }
+]

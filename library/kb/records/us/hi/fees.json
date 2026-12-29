@@ -1,0 +1,417 @@
+[
+ {
+  "amount": 40,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-hi:aprn",
+  "id": "fee:us-hi:aprn-application",
+  "name": "APRN application",
+  "per": "once",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-16-53-27"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 36,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:aprn",
+  "id": "fee:us-hi:aprn-renewal",
+  "name": "APRN renewal (active)",
+  "notes": "Biennial.",
+  "per": "period",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-nursing-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 500.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-hi:bar-admission",
+  "id": "fee:us-hi:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $500 (plus character and fitness fee).",
+  "per": "attempt",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 25,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:csac",
+  "id": "fee:us-hi:csac-application",
+  "name": "CSAC application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-csac-instructions"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:csac",
+  "id": "fee:us-hi:csac-exam",
+  "name": "CSAC exam",
+  "notes": "A missed or late exam costs $150 to reschedule.",
+  "per": "once",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-csac-instructions"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 25,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:csac",
+  "id": "fee:us-hi:csac-renewal",
+  "name": "CSAC renewal",
+  "per": "period",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-csac-instructions"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:lcsw",
+  "id": "fee:us-hi:lcsw-application",
+  "name": "LCSW application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-lcsw-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 418,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:lcsw",
+  "id": "fee:us-hi:lcsw-license",
+  "name": "LCSW license fee (first year of the triennium)",
+  "notes": "License fee, compliance resolution fund and two-thirds renewal; $328 in the second year, $238 in the third (totals excluding the $60 application).",
+  "per": "once",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-lcsw-app"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-18",
+  "currency": "USD",
+  "for": "credential:us-hi:lmft",
+  "id": "fee:us-hi:lmft-application",
+  "name": "MFT application",
+  "per": "once",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-16-53-22-5"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 396,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:lmft",
+  "id": "fee:us-hi:lmft-license",
+  "name": "MFT license fee (first year of the triennium)",
+  "notes": "License fee, compliance resolution fund and two-thirds renewal; $261 in the second year, $126 in the third.",
+  "per": "once",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-mft-app"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 405,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:lmft",
+  "id": "fee:us-hi:lmft-renewal",
+  "name": "MFT renewal (active)",
+  "notes": "Triennial.",
+  "per": "period",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-mft-program"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 60,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:lmhc",
+  "id": "fee:us-hi:lmhc-application",
+  "name": "Mental health counselor application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-mhc-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 444,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:lmhc",
+  "id": "fee:us-hi:lmhc-license",
+  "name": "Mental health counselor license fee (first year of the triennium)",
+  "notes": "Includes the compliance resolution fund and two-thirds of the renewal; $350 in the second year, $256 in the third.",
+  "per": "once",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-mhc-app"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 282,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:lmhc",
+  "id": "fee:us-hi:lmhc-renewal",
+  "name": "Mental health counselor renewal (active)",
+  "notes": "Triennial.",
+  "per": "period",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-mhc-program"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 408,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:physician",
+  "id": "fee:us-hi:md-renewal",
+  "name": "Physician (MD) license renewal",
+  "notes": "Biennial, due June 30 of even years.",
+  "per": "period",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-medical-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 182,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:pa",
+  "id": "fee:us-hi:pa-application",
+  "name": "PA application and license",
+  "notes": "When applying in the first year of the biennium; includes a $20 nonrefundable application fee (2022 form).",
+  "per": "once",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-pa-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:pa",
+  "id": "fee:us-hi:pa-renewal",
+  "name": "PA renewal (active)",
+  "notes": "Due January 31 of even years.",
+  "per": "period",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-medical-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:pharmacist",
+  "id": "fee:us-hi:pharm-application",
+  "name": "Pharmacist application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-pharmacist-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 190,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:pharmacist",
+  "id": "fee:us-hi:pharm-renewal",
+  "name": "Pharmacist renewal (active)",
+  "notes": "Biennial.",
+  "per": "period",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-pharmacy-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:psychologist",
+  "id": "fee:us-hi:psy-application",
+  "name": "Psychologist application",
+  "notes": "Nonrefundable.",
+  "per": "once",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-psychologist-app"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 38,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:psychologist",
+  "id": "fee:us-hi:psy-license",
+  "name": "Psychologist license fee",
+  "notes": "Plus the compliance resolution fund and a partial renewal, billed when requirements are met.",
+  "per": "once",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-psychologist-app"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 278,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-hi:psychologist",
+  "id": "fee:us-hi:psy-renewal",
+  "name": "Psychologist renewal (active)",
+  "notes": "Biennial.",
+  "per": "period",
+  "place": "place:us-hi",
+  "sources": [
+   {
+    "source": "source:us-hi:hi-psych-board"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Drug Abuse (Prevention and Control) Act, Cap. 131, First Schedule Part II",
+  "id": "rule:bb:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:bb",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:bb:cap-131"
+   },
+   {
+    "source": "source:bb:2cb-barbados"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "dmt",
+   "mdma",
+   "lsd",
+   "mescaline"
+  ],
+  "summary": "Illegal. Psilocybin and psilocin are listed psychotropic substances, and possession of any controlled drug is an offence, with possession of a trafficable quantity presumed to be for supply. The schedule names the compounds, not the mushrooms. There is no psychedelic exemption.",
+  "type": "rule"
+ }
+]

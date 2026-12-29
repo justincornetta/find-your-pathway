@@ -1,0 +1,200 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses Alabama's professional counselors.",
+  "id": "term:us-al:abec",
+  "name": "ABEC",
+  "place": "place:us-al",
+  "refs": [
+   "issuer:us-al:abec"
+  ],
+  "sources": [
+   {
+    "source": "source:us-al:abec-lpc-app"
+   }
+  ],
+  "stands": "Alabama Board of Examiners in Counseling",
+  "type": "term",
+  "url": "https://abec.alabama.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Certifies mental health and substance use providers and peer specialists.",
+  "id": "term:us-al:admh",
+  "name": "ADMH",
+  "place": "place:us-al",
+  "refs": [
+   "issuer:us-al:admh"
+  ],
+  "sources": [
+   {
+    "source": "source:us-al:ala-580-2-20-03"
+   }
+  ],
+  "stands": "Alabama Department of Mental Health",
+  "type": "term",
+  "url": "https://mh.alabama.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Reviews physician applicants and co-regulates nurse practitioner collaboration.",
+  "id": "term:us-al:albme",
+  "name": "ALBME",
+  "place": "place:us-al",
+  "refs": [
+   "issuer:us-al:albme"
+  ],
+  "sources": [
+   {
+    "source": "source:us-al:albme-crnp"
+   }
+  ],
+  "stands": "Alabama Board of Medical Examiners",
+  "type": "term",
+  "url": "https://albme.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Alabama's pre-licensure counselor license.",
+  "id": "term:us-al:alc",
+  "name": "ALC",
+  "place": "place:us-al",
+  "refs": [
+   "credential:us-al:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-al:abec-lpc-app"
+   }
+  ],
+  "stands": "Associate Licensed Counselor",
+  "type": "term",
+  "url": "https://abec.alabama.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Alabama's mental health peer credential.",
+  "id": "term:us-al:cps",
+  "name": "CPS",
+  "place": "place:us-al",
+  "refs": [
+   "issuer:us-al:admh"
+  ],
+  "sources": [
+   {
+    "source": "source:us-al:ala-580-2-20-03"
+   }
+  ],
+  "stands": "Certified Peer Specialist",
+  "type": "term",
+  "url": "https://mh.alabama.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Alabama's nurse practitioner credential, used in collaborative practice.",
+  "id": "term:us-al:crnp",
+  "name": "CRNP",
+  "place": "place:us-al",
+  "refs": [
+   "credential:us-al:crnp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-al:albme-crnp"
+   }
+  ],
+  "stands": "Certified Registered Nurse Practitioner",
+  "type": "term",
+  "url": "https://www.abn.alabama.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Alabama's substance use peer credential.",
+  "id": "term:us-al:crss",
+  "name": "CRSS",
+  "place": "place:us-al",
+  "refs": [
+   "issuer:us-al:admh"
+  ],
+  "sources": [
+   {
+    "source": "source:us-al:ala-580-2-20-03"
+   }
+  ],
+  "stands": "Certified Recovery Support Specialist",
+  "type": "term",
+  "url": "https://mh.alabama.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Alabama's associate MFT license.",
+  "id": "term:us-al:lamfta",
+  "name": "LAMFTA",
+  "place": "place:us-al",
+  "refs": [
+   "credential:us-al:lmft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-al:ala-536-x-2-02"
+   }
+  ],
+  "stands": "Licensed Marriage and Family Therapy Associate",
+  "type": "term",
+  "url": "https://mft.alabama.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Alabama's independent clinical social work license.",
+  "id": "term:us-al:licsw",
+  "name": "LICSW",
+  "place": "place:us-al",
+  "refs": [
+   "credential:us-al:licsw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-al:ala-850-x-2-02"
+   }
+  ],
+  "stands": "Licensed Independent Clinical Social Worker",
+  "type": "term",
+  "url": "https://socialwork.alabama.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A public research university and academic medical center.",
+  "id": "term:us-al:uab",
+  "name": "UAB",
+  "place": "place:us-al",
+  "refs": [
+   "organization:us-al:uab-psilocybin-research"
+  ],
+  "sources": [
+   {
+    "source": "source:us-al:nct06793397-al"
+   }
+  ],
+  "stands": "University of Alabama at Birmingham",
+  "type": "term",
+  "url": "https://www.uab.edu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The federal agency that runs veterans' health care.",
+  "id": "term:us-al:va",
+  "name": "VA",
+  "place": "place:us-al",
+  "refs": [
+   "organization:us-al:uab-psilocybin-research"
+  ],
+  "sources": [
+   {
+    "source": "source:us-al:nct06793397-al"
+   }
+  ],
+  "stands": "US Department of Veterans Affairs",
+  "type": "term",
+  "url": "https://www.va.gov"
+ }
+]

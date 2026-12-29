@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-tn:hope-treatment-act",
+  "kind": "government",
+  "name": "Tennessee HOPE Treatment Act (ibogaine clinical trials)",
+  "notes": "Authorizes participation but does not fund trials; watch Tennessee academic medical centers for ibogaine study roles.",
+  "place": "place:us-tn",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:clinical-research-coordinator",
+   "role:world:psychiatrist",
+   "role:world:clinical-research-nurse",
+   "role:world:addiction-counselor",
+   "role:world:regulatory-affairs-specialist"
+  ],
+  "role": "A 2026 law allowing Tennessee hospitals, academic medical centers and universities to take part in federally authorized ibogaine trials for opioid use disorder, PTSD and brain injury, under physician direction, with state liability protection.",
+  "sources": [
+   {
+    "source": "source:us-tn:tn-pc1119-2026"
+   }
+  ],
+  "type": "organization",
+  "url": "https://publications.tnsosfiles.com/acts/114/pub/pc1119.pdf"
+ }
+]

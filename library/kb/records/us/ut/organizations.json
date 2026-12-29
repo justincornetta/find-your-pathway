@@ -1,0 +1,60 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ut:health-system-programs",
+  "kind": "government",
+  "name": "Utah health system psilocybin and MDMA treatment programs",
+  "notes": "Programs had to report outcomes to the legislature before July 1, 2026; ask Utah's large health systems and universities whether they run one.",
+  "place": "place:us-ut",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychiatrist",
+   "role:world:psychiatric-nurse-practitioner",
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:clinic-manager",
+   "role:world:policy-analyst"
+  ],
+  "role": "A 2024 Utah law lets large health systems and university-affiliated systems run behavioral health programs using psilocybin or MDMA that are in phase 3 FDA trials, supervised by licensed providers, for adults.",
+  "sources": [
+   {
+    "source": "source:us-ut:ut-code-58-37-309"
+   }
+  ],
+  "type": "organization",
+  "url": "https://le.utah.gov/xcode/Title58/Chapter37/C58-37-S309_2026050620260506.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "organization:us-ut:uu-upsi",
+  "kind": "research_center",
+  "name": "University of Utah Psychedelic Science Initiative (Huntsman Mental Health Institute)",
+  "notes": "Offers education for clinicians, students and the community; ran the first modern full-group psilocybin trial (for cancer patients). The state trial requires licensed, trained therapists.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:us-ut",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:trial-session-therapist",
+   "role:world:psychologist",
+   "role:world:psychiatrist",
+   "role:world:clinical-research-coordinator",
+   "role:world:biostatistician"
+  ],
+  "role": "Studies group-based and mindfulness-integrated psychedelic therapy, and leads Utah's state-funded trial of MDMA, psilocybin and 5-MeO-DMT for veterans with treatment-resistant PTSD ($1 million, to start by January 1, 2027 if funded).",
+  "sources": [
+   {
+    "source": "source:us-ut:uu-upsi"
+   },
+   {
+    "source": "source:us-ut:uu-hb390-news"
+   },
+   {
+    "source": "source:us-ut:ut-code-26b-7-126"
+   }
+  ],
+  "type": "organization",
+  "url": "https://medicine.utah.edu/psychiatry/research/labs/upsi"
+ }
+]

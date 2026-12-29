@@ -1,0 +1,164 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Ohio's APRN designation for nurse practitioners.",
+  "id": "term:us-oh:cnp",
+  "name": "CNP",
+  "place": "place:us-oh",
+  "refs": [
+   "credential:us-oh:aprn-cnp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-oh:oh-nur-fees"
+   }
+  ],
+  "stands": "Certified Nurse Practitioner",
+  "type": "term",
+  "url": "https://nursing.ohio.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Ohio's peer support certification.",
+  "id": "term:us-oh:cprs",
+  "name": "CPRS",
+  "place": "place:us-oh",
+  "refs": [
+   "credential:us-oh:cprs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-oh:oh-peer-rule"
+   }
+  ],
+  "stands": "Certified Peer Recovery Supporter",
+  "type": "term",
+  "url": "https://mha.ohio.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Ohio's independent MFT license.",
+  "id": "term:us-oh:imft",
+  "name": "IMFT",
+  "place": "place:us-oh",
+  "refs": [
+   "credential:us-oh:imft"
+  ],
+  "sources": [
+   {
+    "source": "source:us-oh:oh-imft-rules"
+   }
+  ],
+  "stands": "Independent Marriage and Family Therapist",
+  "type": "term",
+  "url": "https://cswmft.ohio.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Ohio's lower addiction counseling licenses, levels II and III.",
+  "id": "term:us-oh:lcdc",
+  "name": "LCDC",
+  "place": "place:us-oh",
+  "refs": [
+   "credential:us-oh:licdc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-oh:oh-licdc-rule"
+   }
+  ],
+  "stands": "Licensed Chemical Dependency Counselor",
+  "type": "term",
+  "url": "https://ocdp.ohio.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Ohio's master's-level independent addiction counseling license.",
+  "id": "term:us-oh:licdc",
+  "name": "LICDC",
+  "place": "place:us-oh",
+  "refs": [
+   "credential:us-oh:licdc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-oh:oh-licdc-rule"
+   }
+  ],
+  "stands": "Licensed Independent Chemical Dependency Counselor",
+  "type": "term",
+  "url": "https://ocdp.ohio.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Ohio's independent social work license.",
+  "id": "term:us-oh:lisw",
+  "name": "LISW",
+  "place": "place:us-oh",
+  "refs": [
+   "credential:us-oh:lisw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-oh:oh-lisw-rules"
+   }
+  ],
+  "stands": "Licensed Independent Social Worker",
+  "type": "term",
+  "url": "https://cswmft.ohio.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Ohio's independent counselor license.",
+  "id": "term:us-oh:lpcc",
+  "name": "LPCC",
+  "place": "place:us-oh",
+  "refs": [
+   "credential:us-oh:lpcc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-oh:oh-lpcc-rule"
+   }
+  ],
+  "stands": "Licensed Professional Clinical Counselor",
+  "type": "term",
+  "url": "https://cswmft.ohio.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Ohio's first-level social work license.",
+  "id": "term:us-oh:lsw",
+  "name": "LSW",
+  "place": "place:us-oh",
+  "refs": [
+   "credential:us-oh:lisw"
+  ],
+  "sources": [
+   {
+    "source": "source:us-oh:oh-lisw-rules"
+   }
+  ],
+  "stands": "Licensed Social Worker",
+  "type": "term",
+  "url": "https://cswmft.ohio.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A US nonprofit that funds psychedelic research and runs clinical and harm reduction training.",
+  "id": "term:us-oh:maps",
+  "name": "MAPS",
+  "place": "place:us-oh",
+  "refs": [
+   "organization:us-oh:peace-program"
+  ],
+  "sources": [
+   {
+    "source": "source:us-oh:cpdre-peace"
+   }
+  ],
+  "stands": "Multidisciplinary Association for Psychedelic Studies",
+  "type": "term",
+  "url": "https://maps.org"
+ }
+]

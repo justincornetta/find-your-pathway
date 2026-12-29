@@ -1,0 +1,26 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "organization:ca-bc:viu-pat-certificate",
+  "kind": "school",
+  "name": "Vancouver Island University Psychedelic-assisted Therapy graduate certificate",
+  "notes": "Cohort-based and not eligible for government student loans; prior learning can be assessed to challenge the practicum. Graduates practise under their existing professional regulation.",
+  "place": "place:ca-bc",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:ketamine-assisted-clinician",
+   "role:world:mental-health-counselor",
+   "role:world:chaplain",
+   "role:world:clinical-social-worker"
+  ],
+  "role": "A one-year, 15-credit accredited graduate certificate, online and in person, training clinicians, therapists and clergy for psychedelic-assisted therapy, with a final practicum.",
+  "sources": [
+   {
+    "source": "source:ca-bc:viu-pat"
+   }
+  ],
+  "type": "organization",
+  "url": "https://hshs.viu.ca/psychedelic-assisted-therapy"
+ }
+]

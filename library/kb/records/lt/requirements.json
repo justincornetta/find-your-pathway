@@ -1,0 +1,54 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:lt:psych-masters",
+  "kind": "degree",
+  "name": "Psychologist qualification (master's)",
+  "place": "place:lt",
+  "sources": [
+   {
+    "source": "source:lt:psych-law"
+   }
+  ],
+  "summary": "",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1.5,
+    "note": "The usual length of a master's (second cycle, 90 to 120 credits), full-time.",
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-07",
+  "id": "requirement:lt:supervised-practice",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of supervised practice within two years",
+  "place": "place:lt",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
+  "sources": [
+   {
+    "source": "source:lt:psych-law"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

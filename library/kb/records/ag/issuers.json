@@ -1,0 +1,28 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:ag:courts-admission",
+  "kind": "board",
+  "name": "Admission as attorney-at-law in Antigua and Barbuda (the courts and bar of Antigua and Barbuda)",
+  "place": "place:ag",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:ag:nursing-council",
+  "kind": "board",
+  "name": "General Nursing Council of Antigua and Barbuda",
+  "place": "place:ag",
+  "sources": [
+   {
+    "source": "source:world:cxc-renr-guide"
+   }
+  ],
+  "type": "issuer"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-24",
+  "covers": "A monthly grant whose maximum depends on age and living situation, less what your parents are expected to contribute. Students who supported themselves for four years before studying can get up to €1,151 a month in 2026/27.",
+  "eligibility": "Students at Austrian universities, Fachhochschulen and colleges who are Austrian citizens or have equal status, study within the standard time and show progress, and whose own income stays under €17,677 a year.",
+  "id": "funding:at:studienbeihilfe",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Studienbeihilfe (Austrian student grant)",
+  "place": "place:at",
+  "provider": "Studienbeihilfenbehörde (stipendium.at)",
+  "sources": [
+   {
+    "source": "source:at:bgbl-2026-ii-221"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.stipendium.at/"
+ }
+]

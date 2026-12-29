@@ -1,0 +1,64 @@
+[
+ {
+  "checked": "2026-12-04",
+  "citation": "D.C. Code §§ 48-902.04 (Schedule I), 48-904.01(d)",
+  "id": "rule:us-dc:baseline-legal-status",
+  "kind": "scheduling",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:us-dc",
+  "psychedelic": true,
+  "related": [
+   "rule:us:schedule-i",
+   "rule:us:schedule-iii-ketamine",
+   "rule:us:nac-peyote",
+   "rule:us:rfra-petitions",
+   "rule:us:fda-psychedelic-guidance"
+  ],
+  "sources": [
+   {
+    "source": "source:us-dc:dc-48-904-01"
+   },
+   {
+    "source": "source:us-dc:dc-recordinglaw"
+   },
+   {
+    "source": "source:us-dc:dc-law-23-268"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "Illegal, with enforcement deprioritized. Psilocybin and psilocyn are Schedule I, and possession is a misdemeanor punishable by up to 180 days in jail and a fine. Since March 2021, Initiative 81 makes noncommercial adult activity with entheogenic plants and fungi among the police's lowest priorities, but it changes no penalty, and federal law applies on federal land. Legal paths that exist anyway: FDA-authorized clinical trials, ketamine prescribed by a licensed clinician (federal Schedule III), and the federal peyote exemption for Native American Church ceremonies. Federal Schedule I still applies everywhere.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-04",
+  "citation": "D.C. Law 23-268 (2021)",
+  "id": "rule:us-dc:initiative-81",
+  "kind": "statute",
+  "name": "Entheogenic Plant and Fungus Policy Act (Initiative 81)",
+  "place": "place:us-dc",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-dc:dc-law-23-268"
+   },
+   {
+    "source": "source:us-dc:dc-imicro"
+   },
+   {
+    "source": "source:us-dc:dc-drugpolicy"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "ibogaine",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Approved by voters in November 2020 and in effect since March 2021. Noncommercial possession, use and cultivation of entheogenic plants and fungi (ibogaine, DMT, mescaline, psilocybin and psilocyn) by adults are among the Metropolitan Police Department's lowest enforcement priorities. The substances remain Schedule I and federal law still applies; no 2026 therapeutic-access bill was confirmed.",
+  "type": "rule"
+ }
+]

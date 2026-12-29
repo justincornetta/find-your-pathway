@@ -1,0 +1,334 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:amft",
+  "kind": "holds_credential",
+  "name": "Register as an Associate Marriage and Family Therapist (AMFT)",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lmft"
+   }
+  ],
+  "summary": "Postdegree California hours must be earned while registered.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:aod-certify-5yr",
+  "kind": "other",
+  "name": "Complete certification within five years of registering",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:dhcs-counselor"
+   }
+  ],
+  "summary": "Education, supervised hours and exam requirements are set by the chosen organization.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:aod-registration",
+  "kind": "application",
+  "name": "Register with a DHCS-approved certifying organization",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:dhcs-counselor"
+   }
+  ],
+  "summary": "Registration must come before providing counseling services.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:apcc",
+  "kind": "holds_credential",
+  "name": "Register as an Associate Professional Clinical Counselor (APCC)",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lpcc"
+   }
+  ],
+  "summary": "California hours must be earned while registered, except under the 90-day rule after graduation.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:asw",
+  "kind": "holds_credential",
+  "name": "Register as an Associate Clinical Social Worker (ASW)",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lcsw"
+   }
+  ],
+  "summary": "Postdegree California hours must be earned while registered.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:ca-law-ethics",
+  "kind": "exam",
+  "name": "Pass the California Law and Ethics Exam",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lpcc"
+   }
+  ],
+  "summary": "Taken during associate registration; must be passed before a subsequent associate registration is issued.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:cpje",
+  "kind": "exam",
+  "name": "Pass the California Practice Standards and Jurisprudence Examination (CPJE)",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:cabop-exam"
+   }
+  ],
+  "summary": "California's own law exam, taken instead of the multistate MPJE.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:cplee",
+  "kind": "exam",
+  "name": "Pass the California Psychology Law and Ethics Examination (CPLEE)",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:psych-faq"
+   }
+  ],
+  "summary": "Taken after the EPPP.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 supervised hours over at least 104 weeks, 2,000 clinical",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lcsw"
+   },
+   {
+    "source": "source:us-ca:camft-experience"
+   }
+  ],
+  "summary": "At least 2,000 hours of clinical psychosocial diagnosis, assessment and treatment, including psychotherapy.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:lmft-clinical-exam",
+  "kind": "exam",
+  "name": "Pass the California LMFT Clinical Exam",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lmft"
+   }
+  ],
+  "summary": "Set by the BBS.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 supervised hours over at least 104 weeks, 500 with couples, families or children",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lmft"
+   },
+   {
+    "source": "source:us-ca:camft-experience"
+   }
+  ],
+  "summary": "At least 1,750 hours of direct counseling, including 500 diagnosing and treating couples, families or children.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:lpcc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 supervised hours over at least 104 weeks",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lpcc"
+   },
+   {
+    "source": "source:us-ca:bbs-lpcc-app"
+   }
+  ],
+  "summary": "At least 1,750 hours of direct clinical counseling and no more than 1,250 nonclinical.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:ncmhce",
+  "kind": "exam",
+  "name": "Pass the National Clinical Mental Health Counseling Examination (NCMHCE)",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:bbs-lpcc-app"
+   }
+  ],
+  "summary": "The clinical exam for LPCC licensure.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:np-104",
+  "kind": "experience_hours",
+  "name": "104 NP: three more years in good standing as a 103 NP",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:brn-ab890"
+   }
+  ],
+  "summary": "Allows practice outside group settings.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:np-certification",
+  "kind": "application",
+  "name": "California nurse practitioner certification",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:brn-ab890"
+   }
+  ],
+  "summary": "Certification by the Board of Registered Nursing as an NP.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:np-ttp",
+  "kind": "experience_hours",
+  "name": "Transition to practice: three full-time years or 4,600 hours",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:brn-ab890"
+   }
+  ],
+  "summary": "Direct patient care in California within five years of applying.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:pa-practice-agreement",
+  "kind": "position",
+  "name": "Signed practice agreement with a supervising physician",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:pab-faq"
+   }
+  ],
+  "summary": "Required by BPC 3502.3 before practice begins.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:peer-80-hours",
+  "kind": "training_program",
+  "name": "Complete 80 hours of CalMHSA-approved core competency training",
+  "place": "place:us-ca",
+  "quantity": {
+   "unit": "hours",
+   "value": 80
+  },
+  "sources": [
+   {
+    "source": "source:us-ca:lac-peer"
+   },
+   {
+    "source": "source:us-ca:dhcs-peer-faq"
+   }
+  ],
+  "summary": "From an approved training vendor; specialization hours do not count toward the 80.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:peer-exam",
+  "kind": "exam",
+  "name": "Pass the DHCS-approved certification exam",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:dhcs-peer-faq"
+   }
+  ],
+  "summary": "The exam cannot be waived; applicants also agree to the Medi-Cal peer code of ethics.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:pharm-intern-hours",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of pharmacy practice experience as an intern",
+  "place": "place:us-ca",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
+  "sources": [
+   {
+    "source": "source:us-ca:cabop-4209"
+   }
+  ],
+  "summary": "Required by BPC 4209 before the licensure exam; graduates of recognized schools after 2016 meet it through their curriculum.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:postgrad-12-36",
+  "kind": "position",
+  "name": "12 months of approved postgraduate training to apply; 36 months by the first renewal",
+  "place": "place:us-ca",
+  "sources": [
+   {
+    "source": "source:us-ca:mbc-ptl"
+   }
+  ],
+  "summary": "U.S. and Canadian graduates need 12 months to apply (international graduates 24), and 36 months must be credited before the first license renewal.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ca:psy-spe",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised professional experience, 1,500 postdoctoral",
+  "place": "place:us-ca",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-ca:psych-faq"
+   }
+  ],
+  "summary": "1,500 hours (pre- or postdoctoral) make you eligible for the EPPP; the full 3,000 are needed for the law and ethics exam.",
+  "type": "requirement"
+ }
+]

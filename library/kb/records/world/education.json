@@ -1,0 +1,1020 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:advising-degree",
+  "kind": "degree",
+  "name": "Graduate degree in counseling, student affairs or a related field",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-career-counselors"
+   }
+  ],
+  "summary": "Most school counselors need a master's in school counseling; career and academic advisors often hold a master's in counseling or higher education.",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "quote": "second cycle (typically 90- 120 ECTS credits, with a minimum of 60 credits",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "requirement:world:bachelors-any",
+  "kind": "degree",
+  "name": "Bachelor's degree (the field depends on the employer)",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-event-planners"
+   },
+   {
+    "source": "source:world:bls-fundraisers"
+   },
+   {
+    "source": "source:world:bls-producers"
+   },
+   {
+    "source": "source:world:bls-service-managers"
+   },
+   {
+    "source": "source:world:bls-top-executives"
+   }
+  ],
+  "summary": "In the US, a bachelor's degree is the typical entry-level education for this work (Bureau of Labor Statistics).",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "The usual length of a bachelor's degree in England, Wales and Northern Ireland, full-time.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:education-degree",
+  "kind": "degree",
+  "name": "Graduate degree in education or curriculum and instruction",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-instructional-coordinators"
+   }
+  ],
+  "summary": "Usually a master's in education or curriculum and instruction, sometimes paired with subject expertise.",
+  "tuitionLevel": [
+   "graduate"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:studyaustralia-postgraduate"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 2,
+    "low": 1,
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "quote": "second cycle (typically 90- 120 ECTS credits, with a minimum of 60 credits",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "requirement:world:forensic-lab-training",
+  "kind": "position",
+  "name": "On-the-job training in a forensic lab",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-forensic"
+   }
+  ],
+  "summary": "New technicians usually train on the job to reach competency (moderate-term training).",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 12,
+    "low": 1,
+    "note": "Moderate-term on-the-job training: more than a month and up to a year.",
+    "sources": [
+     {
+      "source": "source:world:bls-forensic"
+     },
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "months"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "requirement:world:graphic-design-bachelors",
+  "kind": "degree",
+  "name": "Bachelor's degree in graphic design or a related field",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-graphic-designers"
+   }
+  ],
+  "summary": "Usually needed, along with a portfolio that shows creativity and originality.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "The usual length for this level of degree here, full-time.",
+    "places": [
+     "place:eu"
+    ],
+    "sources": [
+     {
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 3,
+    "low": 3,
+    "note": "The usual length of a bachelor's degree in England, Wales and Northern Ireland, full-time.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:health-education-degree",
+  "kind": "degree",
+  "name": "Degree in health education or public health",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-health-educators"
+   }
+  ],
+  "summary": "At least a bachelor's; for the CHES, a degree with a health education major or enough health education coursework.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "places": [
+     "place:us"
+    ],
+    "sources": [
+     {
+      "source": "source:us:ku-bachelors-length"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Three years in England, Wales and Northern Ireland; four in Scotland.",
+    "places": [
+     "place:gb"
+    ],
+    "sources": [
+     {
+      "locator": "Annex D",
+      "quote": "full-time honours degrees usually take place over three years; in Scotland, they take place over four years",
+      "source": "source:gb:qaa-fheq-2024"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "places": [
+     "place:au"
+    ],
+    "sources": [
+     {
+      "source": "source:au:qld-qualifications"
+     }
+    ],
+    "unit": "years"
+   },
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 3,
+    "note": "Bachelor's degrees in Europe are typically three or four years of full-time study.",
+    "sources": [
+     {
+      "quote": "first cycle (typically 180-240 ECTS credits)",
+      "source": "source:world:ehea-qualifications-frameworks"
+     },
+     {
+      "quote": "60 ECTS credits are the equivalent of a full year of study",
+      "source": "source:world:ec-ects-year"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:supervision-training",
+  "kind": "training_program",
+  "name": "Clinical supervision training",
+  "place": "place:world",
+  "quantity": {
+   "unit": "hours",
+   "value": 45
+  },
+  "sources": [
+   {
+    "source": "source:us:cce-acs"
+   }
+  ],
+  "summary": "Training in how to supervise clinicians; the ACS credential asks for 45 hours.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:world:teaching-experience",
+  "kind": "experience_hours",
+  "name": "Teaching or training experience",
+  "place": "place:world",
+  "sources": [
+   {
+    "source": "source:world:bls-instructional-coordinators"
+   }
+  ],
+  "summary": "Years of teaching, training or program work before leading curriculum or programs.",
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "high": 5,
+    "low": 5,
+    "note": "Usually five years or more of related work experience.",
+    "sources": [
+     {
+      "source": "source:world:bls-instructional-coordinators"
+     },
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "field": "education",
+  "id": "role:world:career-advisor",
+  "interests": [
+   "teaching-and-training",
+   "one-on-one-care"
+  ],
+  "libraryOutcome": "counselor",
+  "name": "Academic or career advisor",
+  "outlook": {
+   "growth": {
+    "code": "21-1012",
+    "percent": 2.9,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Educational, guidance, and career counselors and advisors",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:psychedelic-studies-professor"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-career-counselors"
+   }
+  ],
+  "summary": "Helps students choose programs and careers, including the emerging paths into psychedelic research, therapy and policy.",
+  "supports": [
+   {
+    "library": "mentor",
+    "why": "IPN programs that connect students with mentors and projects"
+   },
+   {
+    "library": "labs",
+    "why": "IPN programs that connect students with mentors and projects"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical"
+  ],
+  "checked": "2026-12-18",
+  "distinctions": [
+   {
+    "difference": "Clinical supervisors are licensed clinicians supervising clinicians toward licensure; practicum supervisors oversee facilitator students in a facilitation program.",
+    "role": "role:world:practicum-supervisor"
+   }
+  ],
+  "field": "education",
+  "id": "role:world:clinical-supervisor",
+  "interests": [
+   "teaching-and-training",
+   "one-on-one-care"
+  ],
+  "libraryOutcome": "counselor",
+  "licenseVia": [
+   "role:world:psychologist",
+   "role:world:mental-health-counselor",
+   "role:world:clinical-social-worker"
+  ],
+  "licensed": true,
+  "name": "Clinical supervisor and educator",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:practicum-supervisor",
+   "role:world:psychedelic-assisted-therapist"
+  ],
+  "sources": [
+   {
+    "source": "source:us:cce-acs"
+   }
+  ],
+  "summary": "Supervises and teaches clinicians in training, including those adding psychedelic-assisted therapy to their practice. Usually an experienced licensed clinician.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "clinical"
+  ],
+  "checked": "2026-12-04",
+  "field": "education",
+  "id": "role:world:continuing-education-director",
+  "interests": [
+   "teaching-and-training"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Continuing education program director",
+  "outlook": {
+   "growth": {
+    "code": "11-9033",
+    "percent": 1.8,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Education administrators, postsecondary",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:curriculum-developer",
+   "role:world:clinical-supervisor"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-instructional-coordinators"
+   }
+  ],
+  "summary": "Runs continuing education for licensed professionals, such as psychedelic therapy CE for counselors, nurses and physicians, including accreditation with the approving bodies.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "facilitation"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Curriculum developers design the course and materials; facilitator trainers teach it, drawing on their own facilitation experience.",
+    "role": "role:world:facilitator-trainer"
+   }
+  ],
+  "field": "education",
+  "id": "role:world:curriculum-developer",
+  "interests": [
+   "teaching-and-training",
+   "writing-and-media"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Curriculum developer or instructional designer",
+  "outlook": {
+   "growth": {
+    "code": "25-9031",
+    "percent": 1.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Instructional coordinators",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:facilitator-trainer",
+   "role:world:psychedelic-studies-professor"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-instructional-coordinators"
+   }
+  ],
+  "summary": "Designs courses and training: facilitator programs, clinician trainings, continuing education and online courses.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "harm-reduction"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Health education specialists usually hold a health education degree (and may hold the CHES) and teach broad health programs; harm reduction educators come up through harm reduction work and focus on safer use.",
+    "role": "role:world:harm-reduction-educator"
+   }
+  ],
+  "field": "education",
+  "id": "role:world:health-education-specialist",
+  "interests": [
+   "teaching-and-training",
+   "safety-and-public-health"
+  ],
+  "libraryOutcome": "harm",
+  "name": "Health education specialist (drug education)",
+  "outlook": {
+   "growth": {
+    "code": "21-1091",
+    "percent": 5.6,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Health education specialists",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "related": [
+   "role:world:harm-reduction-educator",
+   "role:world:overdose-response-trainer"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-health-educators"
+   }
+  ],
+  "summary": "Plans and teaches health programs, including drug and psychedelic safety education in schools, campuses and health departments. Some employers prefer the CHES credential.",
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research",
+   "industry"
+  ],
+  "checked": "2026-12-04",
+  "field": "education",
+  "id": "role:world:program-director",
+  "interests": [
+   "teaching-and-training"
+  ],
+  "libraryOutcome": "coordinator",
+  "name": "Psychedelic studies program or center director",
+  "outlook": {
+   "psychedelicWork": "established",
+   "why": "The profession exists well beyond psychedelics, and psychedelic work is one setting within it, so the training and jobs are there whatever happens with psychedelic policy."
+  },
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:psychedelic-studies-professor",
+   "role:world:research-program-manager"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-education-administrators"
+   }
+  ],
+  "summary": "Builds and runs a university program, certificate or research center: curriculum, faculty, funding and partnerships.",
+  "supports": [
+   {
+    "library": "exeter",
+    "why": "Degree and certificate programs in psychedelic studies"
+   },
+   {
+    "library": "uottawa-ma",
+    "why": "Degree and certificate programs in psychedelic studies"
+   },
+   {
+    "library": "uottawa-micro",
+    "why": "Degree and certificate programs in psychedelic studies"
+   },
+   {
+    "library": "ciis-bs",
+    "why": "Degree and certificate programs in psychedelic studies"
+   },
+   {
+    "library": "cihs-ma",
+    "why": "Degree and certificate programs in psychedelic studies"
+   },
+   {
+    "library": "naropa-minor",
+    "why": "Degree and certificate programs in psychedelic studies"
+   },
+   {
+    "library": "osu",
+    "why": "Degree and certificate programs in psychedelic studies"
+   },
+   {
+    "library": "hopkins-course",
+    "why": "Online foundations courses that faculty and students use"
+   },
+   {
+    "library": "monash-course",
+    "why": "Online foundations courses that faculty and students use"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "alsoIn": [
+   "research"
+  ],
+  "checked": "2026-12-04",
+  "distinctions": [
+   {
+    "difference": "Professors teach in any discipline; bioethicists focus on the ethical questions and often advise institutions and policymakers beyond teaching.",
+    "role": "role:world:bioethicist"
+   }
+  ],
+  "field": "education",
+  "id": "role:world:psychedelic-studies-professor",
+  "interests": [
+   "teaching-and-training"
+  ],
+  "libraryOutcome": "researcher",
+  "name": "Professor or lecturer in psychedelic studies",
+  "outlook": {
+   "growth": {
+    "code": "25-1000",
+    "percent": 6.0,
+    "sources": [
+     {
+      "source": "source:us:bls-ep-table-1-2"
+     }
+    ],
+    "title": "Postsecondary teachers",
+    "years": "2025–35"
+   },
+   "psychedelicWork": "emerging",
+   "why": "This work happens inside psychedelic programs and services that already run legally in some places, such as state psilocybin programs, research centers and harm reduction services. It is growing but small, and depends on where those programs exist."
+  },
+  "place": "place:world",
+  "psychedelic": true,
+  "related": [
+   "role:world:bioethicist",
+   "role:world:psychedelic-researcher",
+   "role:world:program-director"
+  ],
+  "sources": [
+   {
+    "source": "source:world:bls-postsecondary"
+   }
+  ],
+  "summary": "Teaches courses on psychedelic science, history, therapy, policy or culture at a college or university, usually alongside research. The discipline you train in (neuroscience, psychology, anthropology, law, religious studies) shapes what you teach.",
+  "supports": [
+   {
+    "library": "exeter",
+    "why": "Degree and certificate programs in psychedelic studies"
+   },
+   {
+    "library": "uottawa-ma",
+    "why": "Degree and certificate programs in psychedelic studies"
+   },
+   {
+    "library": "uottawa-micro",
+    "why": "Degree and certificate programs in psychedelic studies"
+   },
+   {
+    "library": "ciis-bs",
+    "why": "Degree and certificate programs in psychedelic studies"
+   },
+   {
+    "library": "cihs-ma",
+    "why": "Degree and certificate programs in psychedelic studies"
+   },
+   {
+    "library": "naropa-minor",
+    "why": "Degree and certificate programs in psychedelic studies"
+   },
+   {
+    "library": "osu",
+    "why": "Degree and certificate programs in psychedelic studies"
+   },
+   {
+    "library": "hopkins-course",
+    "why": "Online foundations courses that faculty and students use"
+   },
+   {
+    "library": "monash-course",
+    "why": "Online foundations courses that faculty and students use"
+   }
+  ],
+  "type": "role"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:career-advisor-typical",
+  "kind": "typical",
+  "name": "Typical road to academic and career advising",
+  "place": "place:world",
+  "role": "role:world:career-advisor",
+  "sources": [
+   {
+    "source": "source:world:bls-career-counselors"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:advising-degree"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:professional-license"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-18",
+  "id": "route:world:ce-director-typical",
+  "kind": "typical",
+  "name": "Typical road to continuing education leadership",
+  "place": "place:world",
+  "role": "role:world:continuing-education-director",
+  "sources": [
+   {
+    "source": "source:world:bls-instructional-coordinators"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:education-degree"
+   },
+   {
+    "optional": true,
+    "order": 1,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:teaching-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:clinical-supervisor-typical",
+  "kind": "typical",
+  "name": "Typical road to clinical supervision",
+  "place": "place:world",
+  "role": "role:world:clinical-supervisor",
+  "sources": [
+   {
+    "source": "source:us:cce-acs"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:professional-license"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:supervised-clinical-practice"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:supervision-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:curriculum-typical",
+  "kind": "typical",
+  "name": "Typical road to curriculum development",
+  "place": "place:world",
+  "role": "role:world:curriculum-developer",
+  "sources": [
+   {
+    "source": "source:world:bls-instructional-coordinators"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:education-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:teaching-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:health-educator-typical",
+  "kind": "typical",
+  "name": "Typical road to health education",
+  "place": "place:world",
+  "role": "role:world:health-education-specialist",
+  "sources": [
+   {
+    "source": "source:world:bls-health-educators"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:health-education-degree"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:harm-reduction-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:professor-typical",
+  "kind": "typical",
+  "name": "Typical road to university teaching",
+  "place": "place:world",
+  "role": "role:world:psychedelic-studies-professor",
+  "sources": [
+   {
+    "source": "source:world:bls-postsecondary"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:graduate-research-degree"
+   },
+   {
+    "optional": true,
+    "order": 2,
+    "requirement": "requirement:world:research-fellowship"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:world:teaching-experience"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "route:world:program-director-typical",
+  "kind": "typical",
+  "name": "Typical road to program leadership",
+  "place": "place:world",
+  "role": "role:world:program-director",
+  "sources": [
+   {
+    "source": "source:world:bls-education-administrators"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:graduate-research-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:teaching-experience"
+   },
+   {
+    "optional": true,
+    "order": 3,
+    "requirement": "requirement:world:research-leadership"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "id": "source:world:bls-career-counselors",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: School and Career Counselors and Advisors",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/community-and-social-service/school-and-career-counselors.htm"
+ },
+ {
+  "id": "source:world:bls-education-administrators",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Postsecondary Education Administrators",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/management/postsecondary-education-administrators.htm"
+ },
+ {
+  "id": "source:world:bls-health-educators",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Health Education Specialists",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/community-and-social-service/health-educators.htm"
+ },
+ {
+  "id": "source:world:bls-instructional-coordinators",
+  "kind": "dataset",
+  "name": "BLS Occupational Outlook Handbook: Instructional Coordinators",
+  "place": "place:world",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "retrieved": "2026-12-04",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.bls.gov/ooh/education-training-and-library/instructional-coordinators.htm"
+ }
+]

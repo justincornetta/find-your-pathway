@@ -1,0 +1,236 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates pharmacists and pharmacies in Alberta.",
+  "id": "term:ca-ab:acp",
+  "name": "ACP",
+  "place": "place:ca-ab",
+  "refs": [
+   "issuer:ca-ab:acp"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-acp-fees"
+   }
+  ],
+  "stands": "Alberta College of Pharmacy",
+  "type": "term",
+  "url": "https://abpharmacy.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates social workers in Alberta.",
+  "id": "term:ca-ab:acsw",
+  "name": "ACSW",
+  "place": "place:ca-ab",
+  "refs": [
+   "issuer:ca-ab:acsw"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-acsw-fees"
+   }
+  ],
+  "stands": "Alberta College of Social Workers",
+  "type": "term",
+  "url": "https://acsw.ab.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Voluntary association pushing for regulation of counselling therapists.",
+  "id": "term:ca-ab:acta",
+  "name": "ACTA",
+  "place": "place:ca-ab",
+  "refs": [
+   "rule:ca-ab:counselling-therapy-regulation"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-counselling-cap"
+   }
+  ],
+  "stands": "Association of Counselling Therapy of Alberta",
+  "type": "term",
+  "url": "https://acta-alberta.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates psychologists in Alberta.",
+  "id": "term:ca-ab:cap",
+  "name": "CAP",
+  "place": "place:ca-ab",
+  "refs": [
+   "issuer:ca-ab:cap"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cap-fees"
+   }
+  ],
+  "stands": "College of Alberta Psychologists",
+  "type": "term",
+  "url": "https://www.cap.ab.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates physicians and physician assistants in Alberta.",
+  "id": "term:ca-ab:cpsa",
+  "name": "CPSA",
+  "place": "place:ca-ab",
+  "refs": [
+   "issuer:ca-ab:cpsa"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cpsa-fees"
+   }
+  ],
+  "stands": "College of Physicians & Surgeons of Alberta",
+  "type": "term",
+  "url": "https://cpsa.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Regulates registered nurses and nurse practitioners in Alberta.",
+  "id": "term:ca-ab:crna",
+  "name": "CRNA",
+  "place": "place:ca-ab",
+  "refs": [
+   "issuer:ca-ab:crna"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-crna-fees"
+   }
+  ],
+  "stands": "College of Registered Nurses of Alberta",
+  "type": "term",
+  "url": "https://www.nurses.ab.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Canada's 5% federal sales tax, added to many Alberta registration fees.",
+  "id": "term:ca-ab:gst",
+  "name": "GST",
+  "place": "place:ca-ab",
+  "refs": [
+   "fee:ca-ab:psy-application"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cap-fees"
+   }
+  ],
+  "stands": "Goods and Services Tax",
+  "type": "term",
+  "url": "https://www.canada.ca/en/revenue-agency.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Alberta's psychology jurisprudence exam.",
+  "id": "term:ca-ab:leap",
+  "name": "LEAP",
+  "place": "place:ca-ab",
+  "refs": [
+   "credential:ca-ab:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-cap-process"
+   }
+  ],
+  "stands": "Law and Ethics for Alberta Psychologists",
+  "type": "term",
+  "url": "https://www.cap.ab.ca/registration/examinations"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A University of Calgary lab.",
+  "id": "term:ca-ab:pact",
+  "name": "PaCT",
+  "place": "place:ca-ab",
+  "refs": [
+   "organization:ca-ab:ucalgary-psychedelic-research"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ucalgary-pact"
+   }
+  ],
+  "stands": "Psychedelics and Cannabinoid Therapeutics",
+  "type": "term",
+  "url": "https://www.pactlab.ca/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A psychiatric disorder that can follow trauma.",
+  "id": "term:ca-ab:ptsd",
+  "name": "PTSD",
+  "place": "place:ca-ab",
+  "refs": [
+   "rule:ca-ab:psychedelic-treatment-services"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-mhspr"
+   }
+  ],
+  "stands": "Post-traumatic stress disorder",
+  "type": "term",
+  "url": "https://www.canlii.org/en/ab/laws/regu/alta-reg-114-2021/latest/alta-reg-114-2021.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Alberta's protected clinical social work title.",
+  "id": "term:ca-ab:rcsw",
+  "name": "RCSW",
+  "place": "place:ca-ab",
+  "refs": [
+   "credential:ca-ab:rcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-acsw-clinical"
+   }
+  ],
+  "stands": "Registered Clinical Social Worker",
+  "type": "term",
+  "url": "https://acsw.ab.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Alberta's general social work registration.",
+  "id": "term:ca-ab:rsw",
+  "name": "RSW",
+  "place": "place:ca-ab",
+  "refs": [
+   "credential:ca-ab:rcsw"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ab-acsw-clinical"
+   }
+  ],
+  "stands": "Registered Social Worker",
+  "type": "term",
+  "url": "https://acsw.ab.ca"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A public research university in Vancouver.",
+  "id": "term:ca-ab:ubc",
+  "name": "UBC",
+  "place": "place:ca-ab",
+  "refs": [
+   "organization:ca-ab:ucalgary-psychedelic-research"
+  ],
+  "sources": [
+   {
+    "source": "source:ca-ab:ucalgary-pact"
+   }
+  ],
+  "stands": "University of British Columbia",
+  "type": "term",
+  "url": "https://www.ubc.ca"
+ }
+]

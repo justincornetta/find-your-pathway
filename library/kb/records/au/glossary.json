@@ -1,0 +1,182 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Voluntary professional body for social workers.",
+  "id": "term:au:aasw",
+  "name": "AASW",
+  "place": "place:au",
+  "refs": [
+   "question:au:social-work-credential"
+  ],
+  "sources": [
+   {
+    "source": "source:au:sa-swrb-cancel"
+   }
+  ],
+  "stands": "Australian Association of Social Workers",
+  "type": "term",
+  "url": "https://www.aasw.asn.au"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A self-regulating counselling body.",
+  "id": "term:au:aca",
+  "name": "ACA",
+  "place": "place:au",
+  "refs": [
+   "issuer:au:aca"
+  ],
+  "sources": [
+   {
+    "source": "source:au:aca-levels"
+   }
+  ],
+  "stands": "Australian Counselling Association",
+  "type": "term",
+  "url": "https://theaca.net.au"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Runs national registration for 16 health professions with the National Boards.",
+  "id": "term:au:ahpra",
+  "name": "AHPRA",
+  "place": "place:au",
+  "refs": [
+   "issuer:au:ahpra"
+  ],
+  "sources": [
+   {
+    "source": "source:au:pba-fees"
+   }
+  ],
+  "stands": "Australian Health Practitioner Regulation Agency",
+  "type": "term",
+  "url": "https://www.ahpra.gov.au"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for the Australian dollar.",
+  "id": "term:au:aud",
+  "name": "AUD",
+  "place": "place:au",
+  "refs": [
+   "issuer:au:ahpra"
+  ],
+  "sources": [
+   {
+    "source": "source:au:pba-fees"
+   }
+  ],
+  "stands": "Australian dollar",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Mind Medicine Australia's clinician training.",
+  "id": "term:au:cpat",
+  "name": "CPAT",
+  "place": "place:au",
+  "refs": [
+   "organization:au:mma-cpat"
+  ],
+  "sources": [
+   {
+    "source": "source:au:mma-cpat"
+   }
+  ],
+  "stands": "Certificate in Psychedelic-Assisted Therapies",
+  "type": "term",
+  "url": "https://cpat.mindmedicineaustralia.org.au/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Australia's 10 percent consumption tax.",
+  "id": "term:au:gst",
+  "name": "GST",
+  "place": "place:au",
+  "refs": [
+   "credential:au:pacfa-counsellor"
+  ],
+  "sources": [
+   {
+    "source": "source:au:pacfa-renewal"
+   }
+  ],
+  "stands": "Goods and services tax",
+  "type": "term",
+  "url": "https://www.ato.gov.au"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Australia's most populous state, which runs its own complaints system for health practitioners.",
+  "id": "term:au:nsw",
+  "name": "NSW",
+  "place": "place:au",
+  "refs": [
+   "issuer:au:ahpra"
+  ],
+  "sources": [
+   {
+    "source": "source:au:pba-fees"
+   }
+  ],
+  "stands": "New South Wales",
+  "type": "term",
+  "url": "https://www.nsw.gov.au"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A self-regulating counselling and psychotherapy body.",
+  "id": "term:au:pacfa",
+  "name": "PACFA",
+  "place": "place:au",
+  "refs": [
+   "issuer:au:pacfa"
+  ],
+  "sources": [
+   {
+    "source": "source:au:pacfa-renewal"
+   }
+  ],
+  "stands": "Psychotherapy and Counselling Federation of Australia",
+  "type": "term",
+  "url": "https://pacfa.org.au"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Trains and awards fellowship in psychiatry.",
+  "id": "term:au:ranzcp",
+  "name": "RANZCP",
+  "place": "place:au",
+  "refs": [
+   "credential:au:psychiatrist"
+  ],
+  "sources": [
+   {
+    "source": "source:au:mba-fees"
+   }
+  ],
+  "stands": "Royal Australian and New Zealand College of Psychiatrists",
+  "type": "term",
+  "url": "https://www.ranzcp.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Australia's medicines regulator.",
+  "id": "term:au:tga",
+  "name": "TGA",
+  "place": "place:au",
+  "refs": [
+   "issuer:au:tga"
+  ],
+  "sources": [
+   {
+    "source": "source:au:tga-ap-guidance"
+   }
+  ],
+  "stands": "Therapeutic Goods Administration",
+  "type": "term",
+  "url": "https://www.tga.gov.au"
+ }
+]

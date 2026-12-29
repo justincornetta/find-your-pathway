@@ -1,0 +1,117 @@
+[
+ {
+  "amount": 160,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:fi:physician",
+  "id": "fee:fi:md-licence",
+  "name": "Physician licensing (Finnish-trained)",
+  "per": "once",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:lvv-fees-2026"
+   },
+   {
+    "source": "source:fi:lvv-rights"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:fi:pharmacist",
+  "id": "fee:fi:pharm-licence",
+  "name": "Licensing (Finnish-trained)",
+  "per": "once",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:lvv-fees-2026"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:fi:psychologist",
+  "id": "fee:fi:psy-licence",
+  "name": "Licensing (Finnish-trained)",
+  "notes": "20 percent more if not filed electronically.",
+  "per": "once",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:lvv-fees-2026"
+   },
+   {
+    "source": "source:fi:lvv-rights"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:fi:psychotherapist",
+  "id": "fee:fi:pt-title",
+  "name": "Protected title registration",
+  "per": "once",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:lvv-fees-2026"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:fi:nurse",
+  "id": "fee:fi:rn-licence",
+  "name": "Licensing (Finnish-trained)",
+  "per": "once",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:lvv-fees-2026"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 120,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:fi:social-worker",
+  "id": "fee:fi:sw-licence",
+  "name": "Licensing (Finnish-trained)",
+  "per": "once",
+  "place": "place:fi",
+  "sources": [
+   {
+    "source": "source:fi:lvv-fees-2026"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

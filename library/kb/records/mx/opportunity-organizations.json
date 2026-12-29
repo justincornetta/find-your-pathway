@@ -1,0 +1,76 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:mx:mucd",
+  "kind": "advocacy",
+  "name": "México Unido Contra la Delincuencia (drug policy program)",
+  "notes": "Site in Spanish.",
+  "offers": [
+   "projecttype:world:organizing-campaign",
+   "projecttype:world:policy-research-brief"
+  ],
+  "place": "place:mx",
+  "psychedelic": false,
+  "relatedTo": [
+   "role:world:policy-advocate",
+   "role:world:drug-policy-attorney",
+   "role:world:policy-analyst",
+   "role:world:drug-policy-researcher"
+  ],
+  "role": "A Mexican nonprofit whose drug policy program does research, trains advocates and works on legislation and strategic litigation.",
+  "sources": [
+   {
+    "source": "source:mx:mucd-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://www.mucd.org.mx/objetivos-politica-de-drogas/"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "organization:mx:nierika",
+  "kind": "research",
+  "name": "Nierika A.C. (Instituto de Medicina Intercultural)",
+  "notes": "Site in Spanish.",
+  "offers": [
+   "projecttype:world:benefit-sharing-research",
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:mx",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:ethnobotanist",
+   "role:world:psychedelic-researcher",
+   "role:world:equity-advocate",
+   "role:world:psychedelic-social-scientist"
+  ],
+  "role": "A Mexican nonprofit researching and preserving Indigenous traditions with sacred plants, running clinical research protocols and proposing regulation.",
+  "sources": [
+   {
+    "source": "source:mx:nierika-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://nierika.info/nosotros/"
+ },
+ {
+  "id": "source:mx:mucd-home",
+  "kind": "agency_page",
+  "name": "MUCD: drug policy goals",
+  "place": "place:mx",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.mucd.org.mx/objetivos-politica-de-drogas/"
+ },
+ {
+  "id": "source:mx:nierika-home",
+  "kind": "agency_page",
+  "name": "Nierika A.C.: about us",
+  "place": "place:mx",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://nierika.info/nosotros/"
+ }
+]

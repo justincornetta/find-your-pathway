@@ -1,0 +1,433 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-nc:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-nc:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-nc:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (North Carolina)",
+  "place": "place:us-nc",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nc:cpss",
+  "fees": [
+   "fee:us-nc:cpss-application",
+   "fee:us-nc:cpss-exam"
+  ],
+  "id": "route:us-nc:cpss",
+  "kind": "original",
+  "name": "North Carolina Certified Peer Support Specialist (NCCPSS)",
+  "place": "place:us-nc",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-cpss"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nc:cpss-recovery"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nc:cpss-training"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-nc:cpss-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nc:lcas",
+  "fees": [
+   "fee:us-nc:lcas-application",
+   "fee:us-nc:lcas-registration",
+   "fee:us-nc:lcas-exam",
+   "fee:us-nc:lcas-renewal"
+  ],
+  "id": "route:us-nc:lcas",
+  "kind": "original",
+  "name": "Licensed Clinical Addictions Specialist (LCAS)",
+  "place": "place:us-nc",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcas-statute"
+   },
+   {
+    "source": "source:us-nc:nc-lcas-period"
+   },
+   {
+    "source": "source:us-nc:nc-lcas-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-nc:lcas-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nc:lcas-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nc:lcas-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nc:lcmhc",
+  "fees": [
+   "fee:us-nc:lcmhc-application",
+   "fee:us-nc:lcmhc-juris",
+   "fee:us-nc:lcmhc-renewal"
+  ],
+  "id": "route:us-nc:lcmhc",
+  "kind": "original",
+  "name": "Licensed Clinical Mental Health Counselor (LCMHC)",
+  "place": "place:us-nc",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-lcmhc-applying"
+   },
+   {
+    "source": "source:us-nc:nc-lcmhca-page"
+   },
+   {
+    "source": "source:us-nc:nc-lcmhc-app-fee"
+   },
+   {
+    "source": "source:us-nc:nc-lcmhc-renewal-fee"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nc:lcmhc-exam"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nc:lcmhc-hours"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-nc:lcmhc-juris"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nc:lcsw",
+  "fees": [
+   "fee:us-nc:lcsw-application",
+   "fee:us-nc:lcsw-renewal"
+  ],
+  "id": "route:us-nc:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-nc",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-sw-cert"
+   },
+   {
+    "source": "source:us-nc:nc-sw-app-fee"
+   },
+   {
+    "source": "source:us-nc:nc-sw-renewal-fee"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nc:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nc:lmft",
+  "fees": [
+   "fee:us-nc:lmft-exam",
+   "fee:us-nc:lmft-application",
+   "fee:us-nc:lmft-renewal"
+  ],
+  "id": "route:us-nc:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-nc",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-mft-fees"
+   },
+   {
+    "source": "source:us-nc:nc-mft-renewal"
+   },
+   {
+    "source": "source:us-nc:nc-mft-supervision"
+   },
+   {
+    "source": "source:us-nc:nc-mft-aamft"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nc:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nc:np",
+  "fees": [
+   "fee:us-nc:np-application",
+   "fee:us-nc:np-renewal"
+  ],
+  "id": "route:us-nc:np",
+  "kind": "original",
+  "name": "Nurse Practitioner approval to practice",
+  "place": "place:us-nc",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-np-rules"
+   },
+   {
+    "source": "source:us-nc:nc-np-fees"
+   },
+   {
+    "source": "source:us-nc:nc-np-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nc:np-cpa"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nc:pa",
+  "fees": [
+   "fee:us-nc:pa-application",
+   "fee:us-nc:pa-renewal"
+  ],
+  "id": "route:us-nc:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-nc",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-ncmb-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nc:pharmacist",
+  "fees": [
+   "fee:us-nc:pharm-application",
+   "fee:us-nc:pharm-renewal"
+  ],
+  "id": "route:us-nc:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-nc",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-pharm-exam"
+   },
+   {
+    "source": "source:us-nc:nc-pharm-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nc:physician",
+  "fees": [
+   "fee:us-nc:md-application",
+   "fee:us-nc:md-renewal"
+  ],
+  "id": "route:us-nc:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-nc",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-ncmb-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nc:pgy"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nc:psychologist",
+  "fees": [
+   "fee:us-nc:psy-application",
+   "fee:us-nc:psy-national-exam",
+   "fee:us-nc:psy-state-exam",
+   "fee:us-nc:psy-renewal"
+  ],
+  "id": "route:us-nc:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-nc",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-nc:nc-psy-fees"
+   },
+   {
+    "source": "source:us-nc:nc-psy-exam"
+   },
+   {
+    "source": "source:us-nc:nc-psy-statute"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nc:psy-state-exam"
+   }
+  ],
+  "type": "route"
+ }
+]

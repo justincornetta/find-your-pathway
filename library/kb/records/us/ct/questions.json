@@ -1,0 +1,23 @@
+[
+ {
+  "about": [
+   "place:us-ct"
+  ],
+  "checked": "2026-12-04",
+  "id": "question:us-ct:psilocybin-decriminalization",
+  "name": "Will Connecticut make small psilocybin possession an infraction?",
+  "notes": "HB 7065 (2025) would have made possessing under half an ounce a $150 fine; it passed the House on May 19, 2025 but died on the Senate calendar, as similar bills did in 2023 and 2024.",
+  "place": "place:us-ct",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:us-ct:hb7065-status"
+   }
+  ],
+  "status": "open",
+  "substances": [
+   "psilocybin"
+  ],
+  "type": "question"
+ }
+]

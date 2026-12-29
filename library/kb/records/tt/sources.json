@@ -1,0 +1,112 @@
+[
+ {
+  "id": "source:tt:camhanach-counselling",
+  "kind": "agency_page",
+  "name": "Counselling services in Trinidad and Tobago: a guide (no licensure of psychologists or counsellors), updated Aug 2025",
+  "place": "place:tt",
+  "publisher": "Camhanach",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.camhanach.org/post/counselling-in-trinidad-and-tobago"
+ },
+ {
+  "id": "source:tt:dda-2019",
+  "kind": "statute",
+  "name": "Dangerous Drugs (Amendment) Act, 2019 (Act No. 24 of 2019)",
+  "place": "place:tt",
+  "publisher": "Parliament of Trinidad and Tobago",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ttparliament.org/wp-content/uploads/2021/10/a2019-24.pdf"
+ },
+ {
+  "id": "source:tt:dda-2019-bill",
+  "kind": "register_notice",
+  "name": "Dangerous Drugs (Amendment) Bill, 2019: explanatory notes (adds ecstasy, LSD and ketamine)",
+  "place": "place:tt",
+  "publisher": "Government of Trinidad and Tobago",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://news.gov.tt/sites/default/files/E-Gazette/Gazette%202019/Bills/HOR/H.O.R.%20Bill%20No.%2024%20of%202019.pdf"
+ },
+ {
+  "id": "source:tt:jsc-2017",
+  "kind": "meeting_record",
+  "name": "Joint Select Committee verbatim (June 7, 2017): no registration or licensing of psychologists",
+  "place": "place:tt",
+  "publisher": "Parliament of Trinidad and Tobago",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.ttparliament.org/wp-content/uploads/2022/01/2684.pdf"
+ },
+ {
+  "id": "source:tt:mbtt-fees",
+  "kind": "fee_schedule",
+  "name": "Medical Board of Trinidad and Tobago: fees and annual retention fee (TT$1,000)",
+  "place": "place:tt",
+  "publisher": "Medical Board of Trinidad and Tobago",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://mbtt.org/annual-retention-fee/"
+ },
+ {
+  "id": "source:tt:mbtt-registration",
+  "kind": "agency_page",
+  "name": "Medical Board of Trinidad and Tobago: registration",
+  "place": "place:tt",
+  "publisher": "Medical Board of Trinidad and Tobago",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://mbtt.org/registration/"
+ },
+ {
+  "id": "source:tt:moe-gate-faqs",
+  "kind": "agency_page",
+  "name": "Government Assistance for Tuition Expenses (GATE) Programme: FAQs",
+  "place": "place:tt",
+  "publisher": "Ministry of Education, Trinidad and Tobago",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.moe.gov.tt/gate-faqs/"
+ },
+ {
+  "id": "source:tt:nursing-act",
+  "kind": "statute",
+  "name": "Nursing Personnel Act, Chap. 29:53, and regulations (advanced practice nurses; fee schedule; unofficial consolidation)",
+  "place": "place:tt",
+  "publisher": "Government of the Republic of Trinidad and Tobago, Laws of Trinidad and Tobago",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "http://laws.gov.tt/ttdll-web/revision/download/117160?type=amendment"
+ },
+ {
+  "id": "source:tt:pharmacy-regs",
+  "kind": "regulation",
+  "name": "Pharmacy Board Act, Chap. 29:52, regulations: Second Schedule fees (unofficial consolidation)",
+  "place": "place:tt",
+  "publisher": "Government of the Republic of Trinidad and Tobago, Laws of Trinidad and Tobago",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://laws.gov.tt/ttdll-web2/revision/download/117158?type=amendment"
+ },
+ {
+  "id": "source:tt:uwi-gate",
+  "kind": "agency_page",
+  "name": "GATE: postgraduate programmes eligible for grants covering 50% of tuition",
+  "place": "place:tt",
+  "publisher": "The University of the West Indies",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://global.uwi.edu/undergraduate/gate"
+ }
+]

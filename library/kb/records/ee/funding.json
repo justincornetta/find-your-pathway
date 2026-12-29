@@ -1,0 +1,23 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "A monthly allowance during the study months, larger the lower your family income per person. Students can also take a state-guaranteed study loan.",
+  "eligibility": "Bachelor's and master's students in Estonia (not doctoral) whose family's average income per member is under the yearly limit.",
+  "id": "funding:ee:vajaduspohine-oppetoetus",
+  "kind": "grant",
+  "levels": [
+   "bachelors",
+   "graduate"
+  ],
+  "name": "Vajaduspõhine õppetoetus (needs-based study allowance)",
+  "place": "place:ee",
+  "provider": "Haridus- ja Teadusministeerium (Ministry of Education and Research)",
+  "sources": [
+   {
+    "source": "source:ee:eurydice-rahastamine"
+   }
+  ],
+  "type": "funding",
+  "url": "https://eurydice.eacea.ec.europa.eu/et/eurypedia/estonia/32-korghariduse-rahastamine"
+ }
+]

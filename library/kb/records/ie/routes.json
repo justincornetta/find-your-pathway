@@ -1,0 +1,179 @@
+[
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ie:doctor",
+  "fees": [
+   "fee:ie:md-retention"
+  ],
+  "id": "route:ie:doctor",
+  "kind": "original",
+  "name": "Registered medical practitioner, specialist division (psychiatry)",
+  "place": "place:ie",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:ie:medical-council-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ie:lawyer",
+  "id": "route:ie:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Ireland)",
+  "place": "place:ie",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:ie:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ie:occupational-therapist",
+  "id": "route:ie:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Ireland)",
+  "place": "place:ie",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:ie:regprof-ot"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ie:pharmacist",
+  "fees": [
+   "fee:ie:pharm-first",
+   "fee:ie:pharm-continued"
+  ],
+  "id": "route:ie:pharmacist",
+  "kind": "original",
+  "name": "Registered pharmacist (PSI)",
+  "place": "place:ie",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:ie:psi-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ie:ranp-mental-health",
+  "fees": [
+   "fee:ie:ranp-registration",
+   "fee:ie:ranp-retention"
+  ],
+  "id": "route:ie:ranp-mental-health",
+  "kind": "original",
+  "name": "Registered advanced nurse practitioner, mental health (NMBI)",
+  "place": "place:ie",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:ie:nmbi-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:ie:registered-nurse",
+  "id": "route:ie:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Ireland)",
+  "place": "place:ie",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:ie:regprof-nurse"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:ie:social-worker",
+  "fees": [
+   "fee:ie:sw-application",
+   "fee:ie:sw-renewal"
+  ],
+  "id": "route:ie:social-worker",
+  "kind": "original",
+  "name": "Registered social worker (CORU)",
+  "place": "place:ie",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:ie:coru-renewals"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:ie:social-work-qualification"
+   }
+  ],
+  "type": "route"
+ }
+]

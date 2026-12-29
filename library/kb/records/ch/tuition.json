@@ -1,0 +1,89 @@
+[
+ {
+  "id": "source:ch:swissuniversities-fees",
+  "kind": "agency_page",
+  "name": "Tuition fees at universities, academic year 2026-27",
+  "place": "place:ch",
+  "publisher": "swissuniversities",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.swissuniversities.ch/fileadmin/swissuniversities/Dokumente/Lehre/Studiengebuehren/Gesamtgebuehren_Universities.pdf"
+ },
+ {
+  "basis": "Yearly tuition plus compulsory fees for Swiss students at cantonal universities and the federal institutes: from about 1,000 francs (Geneva) to 4,000 (Università della Svizzera italiana).",
+  "checked": "2026-12-18",
+  "currency": "CHF",
+  "high": 4000,
+  "id": "tuition:ch:bachelors",
+  "level": "bachelors",
+  "low": 1000,
+  "name": "Bachelor's degree tuition, Switzerland",
+  "per": "year",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:swissuniversities-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Yearly tuition plus compulsory fees for Swiss students at cantonal universities and the federal institutes: from about 1,000 francs (Geneva) to 4,000 (Università della Svizzera italiana).",
+  "checked": "2026-12-18",
+  "currency": "CHF",
+  "high": 4000,
+  "id": "tuition:ch:graduate",
+  "level": "graduate",
+  "low": 1000,
+  "name": "Graduate degree tuition, Switzerland",
+  "per": "year",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:swissuniversities-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Yearly tuition plus compulsory fees for Swiss students at cantonal universities and the federal institutes: from about 1,000 francs (Geneva) to 4,000 (Università della Svizzera italiana). The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "CHF",
+  "high": 4000,
+  "id": "tuition:ch:medicine",
+  "level": "medicine",
+  "low": 1000,
+  "name": "Medical school tuition, Switzerland",
+  "per": "year",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:swissuniversities-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ },
+ {
+  "basis": "Yearly tuition plus compulsory fees for Swiss students at cantonal universities and the federal institutes: from about 1,000 francs (Geneva) to 4,000 (Università della Svizzera italiana). The same fee applies to medicine, law and pharmacy degrees at public universities.",
+  "checked": "2026-12-18",
+  "currency": "CHF",
+  "high": 4000,
+  "id": "tuition:ch:professional",
+  "level": "professional",
+  "low": 1000,
+  "name": "Law and pharmacy degree tuition, Switzerland",
+  "per": "year",
+  "place": "place:ch",
+  "sources": [
+   {
+    "source": "source:ch:swissuniversities-fees"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ }
+]

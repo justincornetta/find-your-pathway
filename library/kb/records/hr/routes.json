@@ -1,0 +1,140 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:hr:lawyer",
+  "id": "route:hr:lawyer",
+  "kind": "original",
+  "name": "Lawyer (Croatia)",
+  "place": "place:hr",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:hr:regprof-lawyer"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:eu:lawyer-traineeship-admission"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:hr:occupational-therapist",
+  "id": "route:hr:occupational-therapist",
+  "kind": "original",
+  "name": "Occupational therapist (Croatia)",
+  "place": "place:hr",
+  "role": "role:world:occupational-therapist",
+  "sources": [
+   {
+    "source": "source:hr:regprof-ot"
+   },
+   {
+    "source": "source:hr:wfot-working-in"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:ot-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:hr:ot-internship-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:hr:physician",
+  "fees": [
+   "fee:hr:md-enrol",
+   "fee:hr:md-dues"
+  ],
+  "id": "route:hr:physician",
+  "kind": "original",
+  "name": "Physician, Croatian Medical Chamber member, specialist in psychiatry",
+  "place": "place:hr",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:hr:hlk-dues"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:hr:psychologist",
+  "fees": [
+   "fee:hr:psy-enrol",
+   "fee:hr:psy-trainee",
+   "fee:hr:psy-dues"
+  ],
+  "id": "route:hr:psychologist",
+  "kind": "original",
+  "name": "Licensed psychologist (Croatian Psychological Chamber member)",
+  "place": "place:hr",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:hr:hpk-register"
+   },
+   {
+    "source": "source:hr:hpk-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:hr:psych-masters"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:hr:registered-nurse",
+  "id": "route:hr:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Croatia)",
+  "place": "place:hr",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:hr:regprof-nurse"
+   },
+   {
+    "source": "source:hr:hkms-licence"
+   },
+   {
+    "source": "source:eu:dir-2005-36"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:eu:general-care-nurse-training"
+   }
+  ],
+  "type": "route"
+ }
+]

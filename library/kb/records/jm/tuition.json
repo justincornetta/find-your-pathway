@@ -1,0 +1,32 @@
+[
+ {
+  "id": "source:jm:uwi-mona-fees-2026",
+  "kind": "agency_page",
+  "name": "2026/2027 undergraduate fee schedule (May 2026)",
+  "place": "place:jm",
+  "publisher": "The University of the West Indies, Mona",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.mona.uwi.edu/sites/default/files/uwi/uwi-mona_2026-2027_undergraduate_fee_schedule_may_2026.pdf"
+ },
+ {
+  "basis": "UWI Mona yearly tuition for most undergraduate programmes: government-sponsored to non-sponsored Jamaican students.",
+  "checked": "2026-12-18",
+  "currency": "JMD",
+  "high": 587821,
+  "id": "tuition:jm:bachelors",
+  "level": "bachelors",
+  "low": 346533,
+  "name": "Bachelor's degree tuition, Jamaica",
+  "per": "year",
+  "place": "place:jm",
+  "sources": [
+   {
+    "source": "source:jm:uwi-mona-fees-2026"
+   }
+  ],
+  "type": "tuition",
+  "year": "2026-27"
+ }
+]

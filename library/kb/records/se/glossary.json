@@ -1,0 +1,74 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Sweden's first randomized psilocybin trial for depression.",
+  "id": "term:se:psipet",
+  "name": "PSIPET",
+  "place": "place:se",
+  "refs": [
+   "organization:se:karolinska-psychedelics"
+  ],
+  "sources": [
+   {
+    "source": "source:se:ki-psychedelics-2024"
+   }
+  ],
+  "stands": "PSIPET",
+  "type": "term",
+  "url": "https://news.ki.se"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Supervised year required before a psychologist licence.",
+  "id": "term:se:ptp",
+  "name": "PTP",
+  "place": "place:se",
+  "refs": [
+   "credential:se:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   }
+  ],
+  "stands": "Praktisk tjänstgöring för psykolog (practical service year for psychologists)",
+  "type": "term",
+  "url": "https://legitimation.socialstyrelsen.se"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Currency code for the Swedish krona.",
+  "id": "term:se:sek",
+  "name": "SEK",
+  "place": "place:se",
+  "refs": [
+   "credential:se:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   }
+  ],
+  "stands": "Swedish krona",
+  "type": "term",
+  "url": "https://www.iso.org/iso-4217-currency-codes.html"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Official collection of Swedish laws.",
+  "id": "term:se:sfs",
+  "name": "SFS",
+  "place": "place:se",
+  "refs": [
+   "credential:se:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:se:psf-8"
+   }
+  ],
+  "stands": "Svensk författningssamling (Swedish Code of Statutes)",
+  "type": "term",
+  "url": "https://www.riksdagen.se"
+ }
+]

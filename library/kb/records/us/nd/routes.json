@@ -1,0 +1,413 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nd:aprn",
+  "fees": [
+   "fee:us-nd:aprn-initial",
+   "fee:us-nd:aprn-rx-initial",
+   "fee:us-nd:aprn-renewal",
+   "fee:us-nd:aprn-rx-renewal"
+  ],
+  "id": "route:us-nd:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN) license",
+  "place": "place:us-nd",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-aprn-rules"
+   },
+   {
+    "source": "source:us-nd:nd-bon-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-nd:aprn-rx"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-nd:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-nd:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-nd:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (North Dakota)",
+  "place": "place:us-nd",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nd:cpss",
+  "fees": [
+   "fee:us-nd:cpss-application",
+   "fee:us-nd:cpss-recert"
+  ],
+  "id": "route:us-nd:cpss",
+  "kind": "original",
+  "name": "Certified Peer Support Specialist I (CPSS I)",
+  "place": "place:us-nd",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-peer-rules"
+   },
+   {
+    "source": "source:us-nd:nd-peer-page"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nd:cpss-recovery"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nd:cpss-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nd:lac",
+  "fees": [
+   "fee:us-nd:lac-initial",
+   "fee:us-nd:lac-exam-admin",
+   "fee:us-nd:lac-renewal"
+  ],
+  "id": "route:us-nd:lac",
+  "kind": "original",
+  "name": "Licensed Addiction Counselor (LAC)",
+  "place": "place:us-nd",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lac-rules"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-nd:lac-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nd:lac-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nd:lac-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nd:lcsw",
+  "fees": [
+   "fee:us-nd:sw-application",
+   "fee:us-nd:sw-initial",
+   "fee:us-nd:sw-renewal"
+  ],
+  "id": "route:us-nd:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-nd",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-sw-rules"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nd:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nd:lmft",
+  "fees": [
+   "fee:us-nd:lmft-oral-exam",
+   "fee:us-nd:lmft-original",
+   "fee:us-nd:lmft-renewal"
+  ],
+  "id": "route:us-nd:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-nd",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-mft-req"
+   },
+   {
+    "source": "source:us-nd:nd-mft-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nd:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-nd:lmft-oral"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nd:lpcc",
+  "fees": [
+   "fee:us-nd:lpc-application",
+   "fee:us-nd:lpc-renewal",
+   "fee:us-nd:lpcc-application",
+   "fee:us-nd:lpcc-renewal"
+  ],
+  "id": "route:us-nd:lpcc",
+  "kind": "original",
+  "name": "Licensed Professional Clinical Counselor (LPCC)",
+  "place": "place:us-nd",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-lpc-rules"
+   },
+   {
+    "source": "source:us-nd:nd-lpcc-rules"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:nce"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-nd:lpc-supervision"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-nd:lpcc-hours"
+   },
+   {
+    "order": 5,
+    "requirement": "requirement:us-nd:lpcc-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nd:pa",
+  "fees": [
+   "fee:us-nd:pa-initial",
+   "fee:us-nd:pa-renewal"
+  ],
+  "id": "route:us-nd:pa",
+  "kind": "original",
+  "name": "Physician Assistant (PA) license",
+  "place": "place:us-nd",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-pa-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nd:pharmacist",
+  "fees": [
+   "fee:us-nd:pharm-exam",
+   "fee:us-nd:pharm-renewal"
+  ],
+  "id": "route:us-nd:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-nd",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-pharm-fees"
+   },
+   {
+    "source": "source:us-nd:nd-pharm-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nd:physician",
+  "fees": [
+   "fee:us-nd:md-license",
+   "fee:us-nd:md-renewal"
+  ],
+  "id": "route:us-nd:physician",
+  "kind": "original",
+  "name": "Physician license (MD or DO)",
+  "place": "place:us-nd",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-md-fees"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-nd:psychologist",
+  "fees": [
+   "fee:us-nd:psy-initiation",
+   "fee:us-nd:psy-oral-exam",
+   "fee:us-nd:psy-renewal"
+  ],
+  "id": "route:us-nd:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-nd",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-nd:nd-psy-rules"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-nd:psy-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-nd:psy-oral"
+   }
+  ],
+  "type": "route"
+ }
+]

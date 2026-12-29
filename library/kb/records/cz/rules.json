@@ -1,0 +1,61 @@
+[
+ {
+  "checked": "2026-12-07",
+  "citation": "Criminal Code ss. 284 and 285 and Addictive Substances Act s. 39, as amended by Act 270/2025",
+  "id": "rule:cz:baseline-legal-status",
+  "kind": "statute",
+  "name": "Baseline legal status of psychedelics",
+  "place": "place:cz",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:cz:act-270-2025-tz"
+   },
+   {
+    "source": "source:cz:act-270-2025-s39"
+   },
+   {
+    "source": "source:cz:magic-mushrooms-eu"
+   },
+   {
+    "source": "source:cz:nv-552-2025"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "mdma",
+   "dmt",
+   "mescaline"
+  ],
+  "summary": "Illegal outside medicine, with lenient personal-use rules. Psilocybin and psilocin are controlled and psilocybin mushrooms are named in the plant list. Possessing a small amount of any controlled drug for personal use is a misdemeanour punished by a fine; more than a small amount is a crime, up to one year for mushroom products and up to two years for other drugs. Since January 1, 2026, psychiatrists may prescribe psilocybin for therapy, the first such national medical route in the EU.",
+  "type": "rule"
+ },
+ {
+  "checked": "2026-12-07",
+  "citation": "Government Regulation 552/2025; Pharmaceuticals Act s. 79a; Addictive Substances Act s. 33l",
+  "id": "rule:cz:medical-psilocybin",
+  "kind": "regulation",
+  "name": "Medical psilocybin (psilocybin-assisted psychotherapy)",
+  "place": "place:cz",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:cz:nv-552-2025"
+   },
+   {
+    "source": "source:cz:nv-552-2025-en"
+   },
+   {
+    "source": "source:cz:psilocybin-guideline"
+   }
+  ],
+  "status": "in_force",
+  "substances": [
+   "psilocybin"
+  ],
+  "summary": "From January 1, 2026, a psychiatrist (or a physician with the medical psychotherapy subspecialty) may prescribe and personally administer pharmacy-prepared oral psilocybin when approved treatments have failed or are not tolerated, for depression linked to cancer, major depression without psychotic features, or a life-threatening acute worsening of another serious mental disorder. Limits: at most 35 mg and 0.4 mg/kg per dose, 75 mg and three doses a month at least seven days apart, stopping after three doses without benefit; a physician supervises each session for at least four to six hours. The provider needs a Ministry of Health handling permit.",
+  "type": "rule"
+ }
+]

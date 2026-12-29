@@ -1,0 +1,23 @@
+[
+ {
+  "amount": 8,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:gr:psychologist",
+  "id": "fee:gr:psy-licence",
+  "name": "State fee (e-paravolo 5015)",
+  "per": "once",
+  "place": "place:gr",
+  "sources": [
+   {
+    "source": "source:gr:pste-psych"
+   },
+   {
+    "source": "source:gr:seps"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ }
+]

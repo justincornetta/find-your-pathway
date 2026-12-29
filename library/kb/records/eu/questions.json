@@ -1,0 +1,43 @@
+[
+ {
+  "about": [
+   "role:world:art-therapist",
+   "role:world:drama-therapist",
+   "role:world:music-therapist"
+  ],
+  "answer": "Only Austria regulates music therapists. No other member state lists arts therapy as a regulated profession, so in most of Europe practice depends on professional association membership and the employer.",
+  "answered": "2026-12-22",
+  "checked": "2026-12-22",
+  "id": "question:eu:arts-therapy-regulation",
+  "name": "Are art, drama and music therapists regulated in the European Union?",
+  "place": "place:eu",
+  "sources": [
+   {
+    "source": "source:eu:regprof-arts-therapist-generic"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ },
+ {
+  "about": [
+   "rule:eu:medicines-authorisation"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:eu:psilocybin-maa",
+  "name": "Has any psilocybin or MDMA medicine been submitted to the EMA?",
+  "notes": "None as of the November 2026 list; recheck the monthly list during the final pass.",
+  "place": "place:eu",
+  "psychedelic": true,
+  "sources": [
+   {
+    "source": "source:eu:ema-under-evaluation"
+   },
+   {
+    "source": "source:eu:psyche-tracker"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

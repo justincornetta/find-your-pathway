@@ -1,0 +1,111 @@
+[
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:bz:attorney-at-law",
+  "id": "route:bz:attorney-at-law",
+  "kind": "original",
+  "name": "Attorney-at-law (Belize)",
+  "place": "place:bz",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:world:cle-caribbean"
+   },
+   {
+    "source": "source:jm:nmls-two-year"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:law-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:legal-education-certificate"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:bz:np",
+  "fees": [
+   "fee:bz:np-renewal"
+  ],
+  "id": "route:bz:np",
+  "kind": "original",
+  "name": "Registered Nurse with Nurse Practitioner registration",
+  "place": "place:bz",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:bz:nmcb-renewal"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:nursing-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-07",
+  "credential": "credential:bz:physician",
+  "id": "route:bz:physician",
+  "kind": "original",
+  "name": "Medical practitioner full registration",
+  "place": "place:bz",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:bz:mcb-registration"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:psychiatry-residency"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:bz:registered-nurse",
+  "id": "route:bz:registered-nurse",
+  "kind": "original",
+  "name": "Registered nurse (Belize)",
+  "place": "place:bz",
+  "role": "role:world:psychiatric-nurse",
+  "sources": [
+   {
+    "source": "source:world:cxc-renr-guide"
+   },
+   {
+    "source": "source:world:cxc-renr-blueprint"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:caribbean-basic-nursing-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:renr"
+   }
+  ],
+  "type": "route"
+ }
+]

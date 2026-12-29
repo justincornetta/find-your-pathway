@@ -1,0 +1,278 @@
+[
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-pe:cct",
+  "id": "fee:ca-pe:cct-application",
+  "name": "Application fee",
+  "notes": "Non-refundable; same for provisional registration.",
+  "per": "once",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-cctpei-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 75,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-pe:cct",
+  "id": "fee:ca-pe:cct-jurisprudence",
+  "name": "Jurisprudence exam",
+  "per": "attempt",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-cctpei-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 525,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-pe:cct",
+  "id": "fee:ca-pe:cct-registration",
+  "name": "Annual registration (general or provisional)",
+  "notes": "Less for partial years starting May 1 or September 1.",
+  "per": "year",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-cctpei-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-pe:physician",
+  "id": "fee:ca-pe:md-admin",
+  "name": "Administration fee",
+  "per": "once",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-cpspei-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-pe:physician",
+  "id": "fee:ca-pe:md-credentialing",
+  "name": "Credentialing fee",
+  "per": "once",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-cpspei-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 2300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-pe:physician",
+  "id": "fee:ca-pe:md-registration",
+  "name": "General registration fee (2026)",
+  "per": "year",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-cpspei-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 175,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-pe:np",
+  "id": "fee:ca-pe:np-application",
+  "name": "Canadian nurse application (NP)",
+  "per": "once",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-peicnm-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 125,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-pe:np",
+  "id": "fee:ca-pe:np-cnple-application",
+  "name": "CNPE/CNPLE application",
+  "per": "once",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-peicnm-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 465,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-pe:np",
+  "id": "fee:ca-pe:np-registration",
+  "name": "Annual NP registration (full year)",
+  "notes": "$265 for a partial year starting May 1.",
+  "per": "year",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-peicnm-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 1490,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-pe:pharmacist",
+  "id": "fee:ca-pe:pharm-initial",
+  "name": "General class initial registration (April 1 to July 31)",
+  "notes": "$1,100 from August 1; $700 from December 1.",
+  "per": "once",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-peicp-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 1190,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-pe:pharmacist",
+  "id": "fee:ca-pe:pharm-renewal",
+  "name": "General registration renewal (2026-2027)",
+  "per": "year",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-peicp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 685,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-pe:psychologist",
+  "id": "fee:ca-pe:psy-annual",
+  "name": "Annual registration fee",
+  "notes": "Pro-rated to the end of the fiscal year when first approved.",
+  "per": "year",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-psych"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 575,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-pe:psychologist",
+  "id": "fee:ca-pe:psy-application",
+  "name": "Application fee",
+  "per": "once",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-psych"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 285,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-pe:rsw",
+  "id": "fee:ca-pe:sw-application",
+  "name": "Processing and certificate fees",
+  "per": "once",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-swrb"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 285,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "CAD",
+  "for": "credential:ca-pe:rsw",
+  "id": "fee:ca-pe:sw-renewal",
+  "name": "Annual registration renewal",
+  "notes": "$50 late fee after February 19.",
+  "per": "year",
+  "place": "place:ca-pe",
+  "sources": [
+   {
+    "source": "source:ca-pe:pe-swrb"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

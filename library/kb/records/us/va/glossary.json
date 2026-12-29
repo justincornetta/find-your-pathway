@@ -1,0 +1,164 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "The Virginia Certification Board's peer credential.",
+  "id": "term:us-va:cprs",
+  "name": "CPRS",
+  "place": "place:us-va",
+  "refs": [
+   "credential:us-va:rprs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-va:va-rprs-fees"
+   }
+  ],
+  "stands": "Certified Peer Recovery Specialist",
+  "type": "term",
+  "url": "https://www.vacertboard.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Virginia's supervised addiction counselor certification.",
+  "id": "term:us-va:csac",
+  "name": "CSAC",
+  "place": "place:us-va",
+  "refs": [
+   "credential:us-va:lsatp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-va:va-lsatp-fees"
+   }
+  ],
+  "stands": "Certified Substance Abuse Counselor",
+  "type": "term",
+  "url": "https://www.dhp.virginia.gov/Boards/Counseling/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Virginia's behavioral health agency; sets peer recovery specialist standards.",
+  "id": "term:us-va:dbhds",
+  "name": "DBHDS",
+  "place": "place:us-va",
+  "refs": [
+   "credential:us-va:rprs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-va:va-rprs-fees"
+   }
+  ],
+  "stands": "Department of Behavioral Health and Developmental Services",
+  "type": "term",
+  "url": "https://dbhds.virginia.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A national addiction professional association that offers a peer recovery credential.",
+  "id": "term:us-va:naadac",
+  "name": "NAADAC",
+  "place": "place:us-va",
+  "refs": [
+   "credential:us-va:rprs"
+  ],
+  "sources": [
+   {
+    "source": "source:us-va:va-rprs-fees"
+   }
+  ],
+  "stands": "NAADAC, the Association for Addiction Professionals",
+  "type": "term",
+  "url": "https://www.naadac.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The general counselor exam from the National Board for Certified Counselors.",
+  "id": "term:us-va:nce",
+  "name": "NCE",
+  "place": "place:us-va",
+  "refs": [
+   "credential:us-va:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-va:va-lpc-fees"
+   }
+  ],
+  "stands": "National Counselor Examination",
+  "type": "term",
+  "url": "https://www.nbcc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The clinical counselor exam from the National Board for Certified Counselors.",
+  "id": "term:us-va:ncmhce",
+  "name": "NCMHCE",
+  "place": "place:us-va",
+  "refs": [
+   "credential:us-va:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-va:va-lpc-fees"
+   }
+  ],
+  "stands": "National Clinical Mental Health Counseling Examination",
+  "type": "term",
+  "url": "https://www.nbcc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The U.S. military health program.",
+  "id": "term:us-va:tricare",
+  "name": "TRICARE",
+  "place": "place:us-va",
+  "refs": [
+   "credential:us-va:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-va:va-lpc-fees"
+   }
+  ],
+  "stands": "TRICARE",
+  "type": "term",
+  "url": "https://www.tricare.mil"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Virginia's flagship public university, in Charlottesville.",
+  "id": "term:us-va:uva",
+  "name": "UVA",
+  "place": "place:us-va",
+  "refs": [
+   "organization:us-va:uva-psychedelic-research"
+  ],
+  "sources": [
+   {
+    "source": "source:us-va:uva-grief-trial"
+   }
+  ],
+  "stands": "University of Virginia",
+  "type": "term",
+  "url": "https://www.virginia.edu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A public research university in Richmond.",
+  "id": "term:us-va:vcu",
+  "name": "VCU",
+  "place": "place:us-va",
+  "refs": [
+   "organization:us-va:vcu-psychedelic-pharmacology"
+  ],
+  "sources": [
+   {
+    "source": "source:us-va:vcu-dukat-2026"
+   }
+  ],
+  "stands": "Virginia Commonwealth University",
+  "type": "term",
+  "url": "https://www.vcu.edu"
+ }
+]

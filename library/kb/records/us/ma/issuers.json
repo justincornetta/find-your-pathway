@@ -1,0 +1,147 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ma:amh-board",
+  "kind": "board",
+  "name": "Massachusetts Board of Registration of Allied Mental Health and Human Services Professions",
+  "notes": "Licenses mental health counselors, marriage and family therapists, rehabilitation counselors and educational psychologists.",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-lmhc-guide"
+   },
+   {
+    "source": "source:us-ma:ma-amh-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.mass.gov/orgs/board-of-registration-of-allied-mental-health-and-human-services-professions"
+ },
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-ma:bar-admissions",
+  "kind": "board",
+  "name": "Massachusetts bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ma:bsas",
+  "kind": "agency",
+  "name": "Massachusetts Department of Public Health, Bureau of Substance Addiction Services (BSAS)",
+  "notes": "Licenses alcohol and drug counselors at three levels.",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-ladc-info"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.mass.gov/orgs/bureau-of-substance-addiction-services"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ma:dmh",
+  "kind": "agency",
+  "name": "Massachusetts Department of Mental Health (DMH)",
+  "notes": "Funds the Certified Peer Specialist program, run under contract by Kiva Centers (the Transformation Center).",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-dmh-cps"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.mass.gov/orgs/massachusetts-department-of-mental-health"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ma:medical-board",
+  "kind": "board",
+  "name": "Massachusetts Board of Registration in Medicine",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-borim-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.mass.gov/orgs/board-of-registration-in-medicine"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ma:nursing-board",
+  "kind": "board",
+  "name": "Massachusetts Board of Registration in Nursing",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-aprn-auth"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.mass.gov/orgs/board-of-registration-in-nursing"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ma:pa-board",
+  "kind": "board",
+  "name": "Massachusetts Board of Registration of Physician Assistants",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-pa-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.mass.gov/orgs/board-of-registration-of-physician-assistants"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ma:pharmacy-board",
+  "kind": "board",
+  "name": "Massachusetts Board of Registration in Pharmacy",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-801-4"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.mass.gov/orgs/massachusetts-board-of-registration-in-pharmacy"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ma:psychology-board",
+  "kind": "board",
+  "name": "Massachusetts Board of Registration of Psychologists",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-psy-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.mass.gov/orgs/board-of-registration-of-psychologists"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ma:sw-board",
+  "kind": "board",
+  "name": "Massachusetts Board of Registration of Social Workers",
+  "place": "place:us-ma",
+  "sources": [
+   {
+    "source": "source:us-ma:ma-sw-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.mass.gov/orgs/board-of-registration-of-social-workers"
+ }
+]

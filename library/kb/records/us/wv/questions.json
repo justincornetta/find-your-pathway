@@ -1,0 +1,28 @@
+[
+ {
+  "about": [
+   "credential:us-wv:licsw"
+  ],
+  "answer": "Unchanged: the rule effective October 9, 2026 sets $90 to issue an LICSW biennial license and $76 to renew, with no separate application fee.",
+  "answered": "2026-12-07",
+  "askOf": "issuer:us-wv:sw-board",
+  "checked": "2026-12-04",
+  "id": "question:us-wv:licsw-fees-verify",
+  "name": "What LICSW license, application and renewal fees does West Virginia's social work fee rule effective October 9, 2026 set?",
+  "notes": "The Secretary of State lists a new 25 CSR 3 version effective October 9, 2026, authorized in 2026 (W. Va. Code § 64-9-24), but the rule file is a scanned image with no readable text, and the board's site lists no amounts. The record carries the July 2022 version's $90 license and $76 biennial renewal until the new amounts are confirmed.",
+  "place": "place:us-wv",
+  "sources": [
+   {
+    "source": "source:us-wv:wv-sw-fees-2026"
+   },
+   {
+    "source": "source:us-wv:wv-sw-fees-2022"
+   },
+   {
+    "source": "source:us-wv:wv-25csr3-2026"
+   }
+  ],
+  "status": "answered",
+  "type": "question"
+ }
+]

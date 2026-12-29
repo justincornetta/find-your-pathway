@@ -1,0 +1,212 @@
+[
+ {
+  "id": "source:mx:becas-benito-juarez",
+  "kind": "agency_page",
+  "name": "Becas para el Bienestar Benito Juárez",
+  "place": "place:mx",
+  "publisher": "Coordinación Nacional de Becas para el Bienestar Benito Juárez",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.gob.mx/becasbenitojuarez"
+ },
+ {
+  "id": "source:mx:cmp-about",
+  "kind": "agency_page",
+  "name": "Consejo Mexicano de Psiquiatría: who we are (CONACEM member)",
+  "place": "place:mx",
+  "publisher": "Consejo Mexicano de Psiquiatría",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://consejomexicanopsiquiatria.org.mx/somos/"
+ },
+ {
+  "id": "source:mx:cmp-cert",
+  "kind": "agency_page",
+  "name": "Consejo Mexicano de Psiquiatría: certification ($5,000 fee)",
+  "place": "place:mx",
+  "publisher": "Consejo Mexicano de Psiquiatría",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://consejomexicanopsiquiatria.org.mx/certificacion/"
+ },
+ {
+  "id": "source:mx:cmp-renewal",
+  "kind": "agency_page",
+  "name": "Consejo Mexicano de Psiquiatría: renewal every five years ($5,000 fee)",
+  "place": "place:mx",
+  "publisher": "Consejo Mexicano de Psiquiatría",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://consejomexicanopsiquiatria.org.mx/renovacion/"
+ },
+ {
+  "id": "source:mx:cpf-193",
+  "kind": "statute",
+  "name": "Código Penal Federal, arts. 193 to 199 (narcotics offences), last reformed DOF June 7, 2024",
+  "place": "place:mx",
+  "publisher": "Justia México",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://mexico.justia.com/federales/codigos/codigo-penal-federal/libro-segundo/titulo-septimo/capitulo-i"
+ },
+ {
+  "id": "source:mx:cpf-195bis-explainer",
+  "kind": "agency_page",
+  "name": "Mexico peyote and mushroom exemption explainer (art. 195 bis, Federal Penal Code)",
+  "place": "place:mx",
+  "publisher": "Mind Medicine Law",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://mindmedicinelaw.com/law/mexico-peyote-mushroom-exemption"
+ },
+ {
+  "id": "source:mx:dgp-tramite",
+  "kind": "agency_page",
+  "name": "Secretaría de Educación Pública: fees and requirements",
+  "notes": "Dated October 11, 2026; checks the fee against LFD art. 185.",
+  "place": "place:mx",
+  "publisher": "Secretaría de Educación Pública (Ley Federal de Derechos, art. 185, 2026 amounts)",
+  "retrieved": "2026-12-18",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dgesui.ses.sep.gob.mx/sites/default/files/2026-03/LFD.pdf"
+ },
+ {
+  "id": "source:mx:dof-ro-jef-2026",
+  "kind": "regulation",
+  "name": "Acuerdo número 33/12/25 por el que se emiten las Reglas de Operación del Programa Jóvenes Escribiendo el Futuro para el ejercicio fiscal 2026 (31/12/2025)",
+  "place": "place:mx",
+  "publisher": "Secretaría de Educación Pública, Diario Oficial de la Federación",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dof.gob.mx/nota_detalle.php?codigo=5777727&fecha=31/12/2025"
+ },
+ {
+  "id": "source:mx:dof-ro-jef-2026-mod",
+  "kind": "regulation",
+  "name": "Acuerdo número 05/07/26 por el que se modifican las Reglas de Operación del Programa Jóvenes Escribiendo el Futuro 2026 (13/07/2026)",
+  "place": "place:mx",
+  "publisher": "Secretaría de Educación Pública, Diario Oficial de la Federación",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://sidof.segob.gob.mx/notas/docFuente/5793385"
+ },
+ {
+  "id": "source:mx:enarm-2026",
+  "kind": "exam_bulletin",
+  "name": "50th ENARM 2026 call for applications ($3,300 exam fee)",
+  "place": "place:mx",
+  "publisher": "Secretaría de Salud (CIFRHS)",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://cifrhs.salud.gob.mx/site1/enarm/2026/site/docs/50-ENARM_Convocatoria.pdf"
+ },
+ {
+  "id": "source:mx:infobae-unam-2026",
+  "kind": "agency_page",
+  "name": "Infobae: UNAM studies psychedelic substances for treatment-resistant depression (Nov 29, 2026)",
+  "place": "place:mx",
+  "publisher": "Infobae",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.infobae.com/mexico/2026/11/29/unam-estudia-sustancias-psicodelicas-que-podrian-ayudar-a-pacientes-con-depresion-resistente-a-tratamientos/"
+ },
+ {
+  "id": "source:mx:lfd-185",
+  "kind": "fee_schedule",
+  "name": "Ley Federal de Derechos, art. 185 (registration and professional practice fees), 2026 amounts per RMF Annex 4 (DOF Dec 28, 2025)",
+  "place": "place:mx",
+  "publisher": "Cámara de Diputados (copy published by SEP)",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://dgesui.ses.sep.gob.mx/sites/default/files/2026-03/LFD.pdf"
+ },
+ {
+  "id": "source:mx:lgs-245",
+  "kind": "statute",
+  "name": "Ley General de Salud, art. 245 (psychotropic substances, Group I), as reformed DOF Jan 7, 2014",
+  "place": "place:mx",
+  "publisher": "Diario Oficial de la Federación (via Farmacopea)",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://farmacopea.org.mx/Repositorio/LegislacionFiles/ModificacionLGS07ene14.pdf"
+ },
+ {
+  "id": "source:mx:lgs-245-bill-2026",
+  "kind": "proposed_regulation",
+  "name": "Gaceta Parlamentaria, Jan 21, 2026: initiative to reform LGS art. 245 on psychoactive mushrooms (Dip. Laura Irais Ballesteros Mancilla)",
+  "place": "place:mx",
+  "publisher": "Cámara de Diputados",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://gaceta.diputados.gob.mx/PDF/66/2026/ene/20260121-II-6-1.pdf"
+ },
+ {
+  "id": "source:mx:lgs-psychotropics",
+  "kind": "statute",
+  "name": "Ley General de Salud, Title 12, Chapter VI: psychotropic substances",
+  "place": "place:mx",
+  "publisher": "Justia México",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://mexico.justia.com/federales/leyes/ley-general-de-salud/titulo-decimo-segundo/capitulo-vi"
+ },
+ {
+  "id": "source:mx:lifesynergy-mx-2026",
+  "kind": "agency_page",
+  "name": "Life Synergy Retreat: is psilocybin legal in Mexico (sources checked November 2026)",
+  "place": "place:mx",
+  "publisher": "Life Synergy Retreat",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://lifesynergyretreat.com/is-psilocybin-legal-in-mexico/"
+ },
+ {
+  "id": "source:mx:scjn-374-2020",
+  "kind": "court_decision",
+  "name": "SCJN, Amparo en Revisión 374/2020, draft judgment of Minister González Alcántara Carrancá (August 2025)",
+  "place": "place:mx",
+  "publisher": "Suprema Corte de Justicia de la Nación",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://www.scjn.gob.mx/sites/default/files/listas/documento_dos/2025-08/250806-AR-374-2020.pdf"
+ },
+ {
+  "id": "source:mx:scjn-374-sent-on",
+  "kind": "agency_page",
+  "name": "AP: Mexico's Supreme Court sends the hallucinogenic mushrooms case to the incoming justices (Aug 13, 2025)",
+  "place": "place:mx",
+  "publisher": "Associated Press (via Cadena 3)",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://www.cadena3.com/noticia/mundo/la-suprema-corte-de-mexico-remite-a-nuevos-ministros-el-caso-de-los-hongos-alucinogenos_454169"
+ },
+ {
+  "id": "source:mx:tecscience-inprf-2023",
+  "kind": "agency_page",
+  "name": "TecScience: psychedelic medicine in Mexico, the National Institute of Psychiatry psilocybin protocol (Nov 14, 2023)",
+  "place": "place:mx",
+  "publisher": "Tecnológico de Monterrey",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://tecscience.tec.mx/en/health/psychedelic-medicine-in-mexico/"
+ }
+]

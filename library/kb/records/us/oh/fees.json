@@ -1,0 +1,452 @@
+[
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:aprn-cnp",
+  "id": "fee:us-oh:aprn-application",
+  "name": "APRN license application",
+  "per": "once",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-nur-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 135,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:aprn-cnp",
+  "id": "fee:us-oh:aprn-renewal",
+  "name": "Biennial APRN renewal",
+  "notes": "The RN license renews separately for $65.",
+  "per": "period",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-nur-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 462.0,
+  "audience": "everyone",
+  "checked": "2026-12-22",
+  "currency": "USD",
+  "for": "credential:us-oh:bar-admission",
+  "id": "fee:us-oh:bar-exam",
+  "name": "Bar exam application fee, first-time takers",
+  "notes": "First-time applicant fee as listed by NCBE: $462.",
+  "per": "attempt",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 50,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:licdc",
+  "id": "fee:us-oh:cdp-application",
+  "name": "Application",
+  "per": "once",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-cdp-fees"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:licdc",
+  "id": "fee:us-oh:cdp-exam",
+  "name": "IC&RC alcohol and drug counselor exam (computer-based)",
+  "notes": "The paper exam is $100.",
+  "per": "attempt",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-cdp-fees"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 150,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:licdc",
+  "id": "fee:us-oh:cdp-renewal",
+  "name": "Renewal",
+  "notes": "$175 if filed after the lapse date.",
+  "per": "period",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-cdp-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 3.5,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:cprs",
+  "id": "fee:us-oh:cprs-application",
+  "name": "Application (eLicense processing)",
+  "notes": "The certification rule sets no fee; the state's 2021 occupational regulation report lists only the $3.50 eLicense fee, also charged at renewal.",
+  "per": "once",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-peer-fee-report"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:imft",
+  "id": "fee:us-oh:imft-license",
+  "name": "IMFT license (two years)",
+  "per": "once",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-csw-fees"
+   },
+   {
+    "source": "source:us-oh:oh-csw-fees-lsc"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:imft",
+  "id": "fee:us-oh:imft-renewal",
+  "name": "IMFT renewal (every two years)",
+  "per": "period",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-csw-fees"
+   },
+   {
+    "source": "source:us-oh:oh-csw-fees-lsc"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:lisw",
+  "id": "fee:us-oh:lisw-license",
+  "name": "LISW license (two years)",
+  "per": "once",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-csw-fees"
+   },
+   {
+    "source": "source:us-oh:oh-csw-fees-lsc"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:lisw",
+  "id": "fee:us-oh:lisw-renewal",
+  "name": "LISW renewal (every two years)",
+  "per": "period",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-csw-fees"
+   },
+   {
+    "source": "source:us-oh:oh-csw-fees-lsc"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 80,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:lpcc",
+  "id": "fee:us-oh:lpc-license",
+  "name": "LPC license (two years)",
+  "notes": "Renews for the same $80.",
+  "per": "once",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-csw-fees"
+   },
+   {
+    "source": "source:us-oh:oh-csw-fees-lsc"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:lpcc",
+  "id": "fee:us-oh:lpcc-license",
+  "name": "LPCC license (two years)",
+  "per": "once",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-csw-fees"
+   },
+   {
+    "source": "source:us-oh:oh-csw-fees-lsc"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 100,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:lpcc",
+  "id": "fee:us-oh:lpcc-renewal",
+  "name": "LPCC renewal (every two years)",
+  "notes": "Renewal fees equal initial license fees.",
+  "per": "period",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-csw-fees"
+   },
+   {
+    "source": "source:us-oh:oh-csw-fees-lsc"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 305,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:physician",
+  "id": "fee:us-oh:md-initial",
+  "name": "Initial license",
+  "per": "once",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-med-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 305,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:physician",
+  "id": "fee:us-oh:md-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-med-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 80,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:imft",
+  "id": "fee:us-oh:mft-license",
+  "name": "MFT license (two years)",
+  "per": "once",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-csw-fees-lsc"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 400,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:pa",
+  "id": "fee:us-oh:pa-initial",
+  "name": "Initial license",
+  "per": "once",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-med-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 200,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:pa",
+  "id": "fee:us-oh:pa-renewal",
+  "name": "Biennial renewal",
+  "per": "period",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-med-fees"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 110,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:pharmacist",
+  "id": "fee:us-oh:pharm-initial",
+  "name": "Initial license by examination",
+  "notes": "NAPLEX and MPJE fees are paid to NABP.",
+  "per": "once",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-pharm-fees"
+   }
+  ],
+  "stage": "initial_license",
+  "type": "fee"
+ },
+ {
+  "amount": 250,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:pharmacist",
+  "id": "fee:us-oh:pharm-renewal",
+  "name": "Biennial renewal",
+  "notes": "$287.50 if lapsed less than three years.",
+  "per": "period",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-pharm-fees"
+   },
+   {
+    "source": "source:us-oh:oh-pharm-renewal"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 300,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:psychologist",
+  "id": "fee:us-oh:psy-application",
+  "name": "Application and license",
+  "per": "once",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-psy-fees"
+   },
+   {
+    "source": "source:us-oh:oh-psy-greenbook"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 365,
+  "audience": "everyone",
+  "checked": "2026-12-04",
+  "currency": "USD",
+  "for": "credential:us-oh:psychologist",
+  "id": "fee:us-oh:psy-renewal",
+  "name": "Biennial registration (renewal)",
+  "per": "period",
+  "place": "place:us-oh",
+  "sources": [
+   {
+    "source": "source:us-oh:oh-psy-greenbook"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ }
+]

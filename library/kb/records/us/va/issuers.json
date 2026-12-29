@@ -1,0 +1,115 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-va:bar-admissions",
+  "kind": "board",
+  "name": "Virginia bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-11"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-va:counseling-board",
+  "kind": "board",
+  "name": "Virginia Board of Counseling",
+  "notes": "Within the Department of Health Professions; licenses counselors, MFTs and substance abuse treatment practitioners and registers peer recovery specialists.",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-coun-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.dhp.virginia.gov/Boards/Counseling/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-va:medicine-board",
+  "kind": "board",
+  "name": "Virginia Board of Medicine",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-md-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.dhp.virginia.gov/Boards/Medicine/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-va:nursing-board",
+  "kind": "board",
+  "name": "Virginia Board of Nursing (with the Board of Medicine for nurse practitioners)",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-np-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.dhp.virginia.gov/Boards/Nursing/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-va:pharmacy-board",
+  "kind": "board",
+  "name": "Virginia Board of Pharmacy",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-pharm-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.dhp.virginia.gov/Boards/Pharmacy/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-va:psychology-board",
+  "kind": "board",
+  "name": "Virginia Board of Psychology",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-psy-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.dhp.virginia.gov/Boards/Psychology/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-va:sw-board",
+  "kind": "board",
+  "name": "Virginia Board of Social Work",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-sw-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.dhp.virginia.gov/Boards/SocialWork/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-va:vcb",
+  "kind": "certifying_body",
+  "name": "Virginia Certification Board (VCB)",
+  "notes": "The state's IC&RC member board; issues the Certified Peer Recovery Specialist credential that Board of Counseling registration requires.",
+  "place": "place:us-va",
+  "sources": [
+   {
+    "source": "source:us-va:va-vcb-compare"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://www.vacertboard.org"
+ }
+]

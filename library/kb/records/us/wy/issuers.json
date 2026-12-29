@@ -1,0 +1,101 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-wy:bar-admissions",
+  "kind": "board",
+  "name": "Wyoming bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wy:bom",
+  "kind": "board",
+  "name": "Wyoming Board of Medicine",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-bom-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://wyomedboard.wyo.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wy:mhplb",
+  "kind": "board",
+  "name": "Wyoming Mental Health Professions Licensing Board",
+  "notes": "Licenses LPCs, LCSWs, LMFTs and licensed addictions therapists; licenses renew every two years on the birthday.",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-renewals-page"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://mentalhealth.wyo.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wy:pharm-board",
+  "kind": "board",
+  "name": "Wyoming Board of Pharmacy",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-pharm-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://pharmacyboard.wyo.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wy:psy-board",
+  "kind": "board",
+  "name": "Wyoming Board of Psychology",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-psy-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://psychology.wyo.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wy:recover-wy",
+  "kind": "certifying_body",
+  "name": "Recover Wyoming (Wyoming Certified Peer Specialist Certification Board)",
+  "notes": "IC&RC member board for peer recovery in Wyoming, in partnership with the Department of Health since 2021.",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-peer-page"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://health.wyo.gov/behavioralhealth/mhsa/peer-specialists/"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-wy:wsbn",
+  "kind": "board",
+  "name": "Wyoming State Board of Nursing",
+  "place": "place:us-wy",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-nursing-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://wsbn.wyo.gov"
+ }
+]

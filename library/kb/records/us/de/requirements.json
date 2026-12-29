@@ -1,0 +1,258 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-de:aprn-collab",
+  "kind": "experience_hours",
+  "name": "Two years and 4,000 hours under a collaborative agreement",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-1936"
+   }
+  ],
+  "summary": "Needed before independent practice.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-de:aprn-practice-hours",
+  "kind": "experience_hours",
+  "name": "Recent practice: 600 hours in two years or 1,500 in five, or a recent graduate",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-aprn"
+   }
+  ],
+  "summary": "In the role and population focus applied for.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-de:cprs-exam",
+  "kind": "exam",
+  "name": "Pass the IC&RC peer recovery exam",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:copeland-de"
+   }
+  ],
+  "summary": "Through the Delaware Certification Board.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-de:cprs-experience",
+  "kind": "experience_hours",
+  "name": "Three months working or volunteering under supervision in a peer role",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:dsamh-peer"
+   }
+  ],
+  "summary": "Required before the state-funded certification training, which is free.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-de:cprs-training",
+  "kind": "training_program",
+  "name": "46 hours of peer recovery specialist training",
+  "place": "place:us-de",
+  "quantity": {
+   "unit": "hours",
+   "value": 46
+  },
+  "sources": [
+   {
+    "source": "source:us-de:copeland-de"
+   }
+  ],
+  "summary": "Including 10 hours each in advocacy, mentoring and education, and recovery and wellness.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-de:internship",
+  "kind": "position",
+  "name": "Board-approved internship or equivalent training",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-code-1720"
+   }
+  ],
+  "summary": "U.S. and Canadian graduates need an approved internship; graduates of other unlisted schools need three years of ACGME residency.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-de:lacmh",
+  "kind": "holds_credential",
+  "name": "Licensed Associate Counselor of Mental Health (LACMH)",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-lpcmh-apply"
+   }
+  ],
+  "summary": "Hours are gained as an associate under a written supervision plan.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-de:lamft",
+  "kind": "holds_credential",
+  "name": "Licensed Associate Marriage and Family Therapist (LAMFT)",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-3000-5"
+   },
+   {
+    "source": "source:us-de:de-code-3053"
+   }
+  ],
+  "summary": "Usually required while gaining experience.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-de:lcdp-certification",
+  "kind": "holds_credential",
+  "name": "Hold an accepted addiction certification",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-3000-4"
+   }
+  ],
+  "summary": "Such as NAADAC's NCAC or MAC, or Delaware Certification Board certification.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-de:lcdp-hours",
+  "kind": "supervised_hours",
+  "name": "3,200 post-master's substance abuse counseling hours, 1,600 supervised",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-lcdp-exp"
+   },
+   {
+    "source": "source:us-de:de-3000-4"
+   }
+  ],
+  "summary": "At least 1,500 of the supervised hours must be face-to-face counseling.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-de:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,200 post-degree hours over two to five years, 1,600 under direct supervision",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-3900-3"
+   },
+   {
+    "source": "source:us-de:de-3900-2024"
+   }
+  ],
+  "summary": "Supervisors must meet the board's qualifications.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-de:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "3,200 hours, 1,600 under supervision",
+  "place": "place:us-de",
+  "quantity": {
+   "unit": "hours",
+   "value": 3200
+  },
+  "sources": [
+   {
+    "source": "source:us-de:de-3000-5"
+   },
+   {
+    "source": "source:us-de:de-code-3053"
+   }
+  ],
+  "summary": "Two years of supervised marriage and family therapy experience after the master's.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-de:lpcmh-hours",
+  "kind": "supervised_hours",
+  "name": "3,200 hours over two to four years, 1,600 under direct supervision",
+  "place": "place:us-de",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "years",
+    "value": 2
+   },
+   "unit": "hours",
+   "value": 3200
+  },
+  "sources": [
+   {
+    "source": "source:us-de:de-3000-2023"
+   }
+  ],
+  "summary": "At least 1,600 of the 3,200 hours must be supervised clinical experience by a qualified supervisor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-de:pa-collab",
+  "kind": "position",
+  "name": "Collaborative agreement with a Delaware physician",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:de-code-pa"
+   }
+  ],
+  "summary": "Required for practice until independent practice authority.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-de:pharm-hours",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of board-approved pre-licensure experience",
+  "place": "place:us-de",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
+  "sources": [
+   {
+    "source": "source:us-de:dpr-pharmacist"
+   }
+  ],
+  "summary": "Interns working in Delaware register and practice under a Delaware preceptor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-de:psych-assistant",
+  "kind": "supervised_hours",
+  "name": "Postdoctoral hours as a licensed psychological assistant",
+  "place": "place:us-de",
+  "sources": [
+   {
+    "source": "source:us-de:dpr-psych-assistant"
+   }
+  ],
+  "summary": "Under a supervising psychologist licensed at least two years.",
+  "type": "requirement"
+ }
+]

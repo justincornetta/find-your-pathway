@@ -1,0 +1,303 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:apc",
+  "kind": "holds_credential",
+  "name": "Associate Professional Counselor (APC) license",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-135-3-03"
+   },
+   {
+    "source": "source:us-ga:ga-nbcc-supplement"
+   }
+  ],
+  "summary": "Apply with a supervision contract; the board then approves you to sit for the NCE or NCMHCE.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:cadc-ii-degree",
+  "kind": "degree",
+  "name": "Bachelor's degree or higher",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-adacbga-cadc-ii"
+   }
+  ],
+  "summary": "Regionally accredited.",
+  "tuitionLevel": [
+   "bachelors"
+  ],
+  "type": "requirement",
+  "typicalTime": [
+   {
+    "fullTime": true,
+    "high": 4,
+    "low": 4,
+    "note": "The usual length for this level of degree here, full-time.",
+    "sources": [
+     {
+      "source": "source:us:bls-ooh-glossary"
+     }
+    ],
+    "unit": "years"
+   }
+  ]
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:cadc-ii-education",
+  "kind": "coursework",
+  "name": "300 hours of alcohol and drug education",
+  "place": "place:us-ga",
+  "quantity": {
+   "unit": "hours",
+   "value": 300
+  },
+  "sources": [
+   {
+    "source": "source:us-ga:ga-adacbga-cadc-ii"
+   }
+  ],
+  "summary": "Covering the IC&RC counselor domains, including ethics and trauma-informed care.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:cadc-ii-experience",
+  "kind": "supervised_hours",
+  "name": "4,000 hours of behavioral health work with 200 hours of clinical supervision",
+  "place": "place:us-ga",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
+  "sources": [
+   {
+    "source": "source:us-ga:ga-adacbga-cadc-ii"
+   }
+  ],
+  "summary": "Work with direct client responsibility.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:cps-application",
+  "kind": "application",
+  "name": "Written application and interview with the Georgia CPS Project",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-cps-application"
+   }
+  ],
+  "summary": "Open to Georgians 18 and older; training seats are limited.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:cps-exam",
+  "kind": "exam",
+  "name": "Pass the CPS certification exam",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-cps-application"
+   }
+  ],
+  "summary": "Usually two to four weeks after training.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:cps-training",
+  "kind": "training_program",
+  "name": "Five-day CPS training",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-gmhcn-faq"
+   }
+  ],
+  "summary": "Run by the Georgia Mental Health Consumer Network; requires a high school diploma and at least a year in recovery.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:ga-psych-jurisprudence",
+  "kind": "exam",
+  "name": "Pass the Georgia Jurisprudence (Laws and Rules) exam",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-psych-instructions"
+   }
+  ],
+  "summary": "Taken with the EPPP.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:ga-psych-oral",
+  "kind": "exam",
+  "name": "Pass the board's oral exam",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-psych-instructions"
+   }
+  ],
+  "summary": "Given monthly by Zoom.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:icrc-adc",
+  "kind": "exam",
+  "name": "Pass the IC&RC Alcohol and Drug Counselor (ADC) exam",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-adacbga-cadc-ii"
+   }
+  ],
+  "summary": "Within two years of applying.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:lcsw-experience",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised post-MSW practice with 120 hours of supervision",
+  "place": "place:us-ga",
+  "quantity": {
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-ga:ga-135-5-04"
+   }
+  ],
+  "summary": "Over 36 to 108 months; the first 2,000 hours in clinical social work; no more than half of supervision in groups, at least half from an LCSW.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:lmft-experience",
+  "kind": "supervised_hours",
+  "name": "Three years of supervised experience with 2,500 direct clinical hours and 200 hours of supervision",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-135-5-06"
+   }
+  ],
+  "summary": "At least two years and 2,000 hours in MFT practice; 100 supervision hours from an AAMFT or board-approved MFT supervisor; one year may be an approved practicum.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:lpc-experience",
+  "kind": "supervised_hours",
+  "name": "Three years of supervised experience after a 600-hour internship (four years without one)",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-135-5-02"
+   }
+  ],
+  "summary": "Each year is at least 1,000 hours with 35 hours of supervision; at least two years supervised by an LPC; all within the last 60 months.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:nurse-protocol",
+  "kind": "position",
+  "name": "Nurse protocol agreement with a delegating physician",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-410-11-14"
+   },
+   {
+    "source": "source:us-ga:ga-aprn-summary"
+   }
+  ],
+  "summary": "Required to prescribe; a physician may delegate to a limited number of APRNs at once.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:pa-job-description",
+  "kind": "position",
+  "name": "Board-filed job description with a primary supervising physician",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-43-34-103"
+   },
+   {
+    "source": "source:us-ga:ga-pa-faq"
+   }
+  ],
+  "summary": "Prescribing authority is delegated through the job description.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:pgy1",
+  "kind": "position",
+  "name": "One year of ACGME- or AOA-accredited postgraduate training",
+  "place": "place:us-ga",
+  "sources": [
+   {
+    "source": "source:us-ga:ga-physician"
+   },
+   {
+    "source": "source:us-ga:ga-360-2-01"
+   }
+  ],
+  "summary": "Three years for graduates of non-approved (most international) schools.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:pharm-intern",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of pharmacy internship",
+  "place": "place:us-ga",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
+  "sources": [
+   {
+    "source": "source:us-ga:ga-480-2"
+   }
+  ],
+  "summary": "Including retail and hospital settings; the intern license must be issued before hours begin.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-ga:psy-pdswe",
+  "kind": "supervised_hours",
+  "name": "1,500 hours of postdoctoral supervised work experience",
+  "place": "place:us-ga",
+  "quantity": {
+   "unit": "hours",
+   "value": 1500
+  },
+  "sources": [
+   {
+    "source": "source:us-ga:ga-510-2"
+   }
+  ],
+  "summary": "After the internship and the doctoral degree.",
+  "type": "requirement"
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "amount": 225,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:es:psicologo-general-sanitario",
+  "id": "fee:es:cop-annual",
+  "name": "Annual college dues (Madrid, 2026 to 2027)",
+  "notes": "Paid in two halves, January and July. Colleges are organised by region or province and set their own dues; Madrid's are shown.",
+  "per": "year",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:copm-cuotas"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 112.5,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:es:psicologo-general-sanitario",
+  "id": "fee:es:cop-enrol",
+  "name": "College enrolment fee (Madrid)",
+  "notes": "55.50 within a year of graduating or if unemployed. Colleges are organised by region or province and set their own dues; Madrid's are shown.",
+  "per": "once",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:copm-cuotas"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 23.33,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:es:enfermera-salud-mental",
+  "id": "fee:es:eir-exam",
+  "name": "EIR exam fee",
+  "per": "attempt",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:codem-eir"
+   }
+  ],
+  "stage": "exam",
+  "type": "fee"
+ },
+ {
+  "amount": 240.68,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:es:psiquiatra",
+  "id": "fee:es:md-dues",
+  "name": "Madrid college dues, more than eight years since graduation",
+  "notes": "Billed quarterly at 60.17 euros (college plus national council); 55.15, 27.08 or 20.94 a quarter for more recent graduates. A voluntary 25-euro quarterly foundation fee is separate.",
+  "per": "year",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:icomem-tipo-cuota"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 218.28,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:es:enfermera-salud-mental",
+  "id": "fee:es:nurse-dues",
+  "name": "College of Nursing dues (Madrid, 2026)",
+  "notes": "18.19 a month, charged quarterly; the 148-euro entry fee is waived in Madrid. Colleges are organised by region or province and set their own dues; Madrid's are shown.",
+  "per": "year",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:codem-ingreso"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 282.72,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:es:farmaceutico",
+  "id": "fee:es:pharm-dues",
+  "name": "College dues, practising outside a pharmacy (Madrid, 2026)",
+  "notes": "23.56 a month; 28.56 a month for pharmacy owners.",
+  "per": "year",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:cofm-cuotas"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 90,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:es:farmaceutico",
+  "id": "fee:es:pharm-enrol",
+  "name": "College entry fee (Madrid)",
+  "notes": "45 within six months of graduating. Colleges are organised by region or province and set their own dues; Madrid's are shown.",
+  "per": "once",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:cofm-cuotas"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ },
+ {
+  "amount": 130,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:es:trabajador-social",
+  "id": "fee:es:ts-annual",
+  "name": "Annual college dues (Madrid)",
+  "notes": "Paid as 65 a semester.",
+  "per": "year",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:cts-madrid"
+   }
+  ],
+  "stage": "renewal",
+  "type": "fee"
+ },
+ {
+  "amount": 40,
+  "audience": "everyone",
+  "checked": "2026-12-07",
+  "currency": "EUR",
+  "for": "credential:es:trabajador-social",
+  "id": "fee:es:ts-enrol",
+  "name": "College entry fee (Madrid)",
+  "notes": "15 for the two latest graduating classes or the unemployed. Colleges are organised by region or province and set their own dues; Madrid's are shown.",
+  "per": "once",
+  "place": "place:es",
+  "sources": [
+   {
+    "source": "source:es:cts-madrid"
+   }
+  ],
+  "stage": "application",
+  "type": "fee"
+ }
+]

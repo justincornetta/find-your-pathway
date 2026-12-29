@@ -1,0 +1,53 @@
+[
+ {
+  "about": [
+   "issuer:gb:bacp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gb:addiction-credential",
+  "name": "Is there a credential for addiction counsellors in the UK?",
+  "notes": "No statutory regulation; voluntary registers exist.",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:bacp-registered"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:gb:bacp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gb:mft-credential",
+  "name": "Is there a regulated credential for family therapists in the UK?",
+  "notes": "No statutory regulation; family and systemic psychotherapists register voluntarily with accredited registers.",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:bacp-registered"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:gb:bacp"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:gb:peer-credential",
+  "name": "Is there a credential for peer support workers in the UK?",
+  "notes": "No statutory regulation; NHS peer support roles are set by employers.",
+  "place": "place:gb",
+  "sources": [
+   {
+    "source": "source:gb:bacp-registered"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

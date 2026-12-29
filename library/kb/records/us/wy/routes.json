@@ -1,0 +1,427 @@
+[
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wy:aprn",
+  "fees": [
+   "fee:us-wy:aprn-application",
+   "fee:us-wy:aprn-rx",
+   "fee:us-wy:aprn-renewal"
+  ],
+  "id": "route:us-wy:aprn",
+  "kind": "original",
+  "name": "Advanced Practice Registered Nurse (APRN)",
+  "place": "place:us-wy",
+  "role": "role:world:psychiatric-nurse-practitioner",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-nursing-fees"
+   },
+   {
+    "source": "source:us-wy:wy-wsbn-practice"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:nclex"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:world:pmhnp-program"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:pmhnp-board"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-22",
+  "credential": "credential:us-wy:bar-admission",
+  "fees": [
+   "fee:us:lsat",
+   "fee:us:cas",
+   "fee:us-wy:bar-exam",
+   "fee:us:mpre"
+  ],
+  "id": "route:us-wy:bar-admission",
+  "kind": "original",
+  "name": "Admission to the bar (Wyoming)",
+  "place": "place:us-wy",
+  "role": "role:world:criminal-defense-attorney",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   },
+   {
+    "source": "source:us:ncbe-chart-6"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us:lsat"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:aba-jd"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpre"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us:ube"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wy:cps",
+  "id": "route:us-wy:cps",
+  "kind": "original",
+  "name": "Wyoming Certified Peer Specialist",
+  "place": "place:us-wy",
+  "role": "role:world:peer-support-specialist",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-peer-page"
+   },
+   {
+    "source": "source:us-wy:wy-peer-app"
+   },
+   {
+    "source": "source:us-wy:wy-peer-renew"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:peer-lived-experience"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wy:cps-training"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us-wy:cps-experience"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-wy:cps-exam"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wy:lat",
+  "fees": [
+   "fee:us-wy:lat-application",
+   "fee:us-wy:lat-renewal"
+  ],
+  "id": "route:us-wy:lat",
+  "kind": "original",
+  "name": "Licensed Addictions Therapist (LAT)",
+  "place": "place:us-wy",
+  "role": "role:world:addiction-counselor",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lat-rule"
+   },
+   {
+    "source": "source:us-wy:wy-lat-renewal"
+   },
+   {
+    "source": "source:us-wy:wy-lpc-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:us-wy:lat-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wy:lat-hours"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wy:lcsw",
+  "fees": [
+   "fee:us-wy:lcsw-application",
+   "fee:us-wy:lcsw-renewal"
+  ],
+  "id": "route:us-wy:lcsw",
+  "kind": "original",
+  "name": "Licensed Clinical Social Worker (LCSW)",
+  "place": "place:us-wy",
+  "role": "role:world:clinical-social-worker",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lcsw-rule"
+   },
+   {
+    "source": "source:us-wy:wy-renewal-form"
+   },
+   {
+    "source": "source:us-wy:wy-lpc-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:msw"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wy:lcsw-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:aswb-clinical"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wy:lmft",
+  "fees": [
+   "fee:us-wy:lmft-application",
+   "fee:us-wy:lmft-renewal"
+  ],
+  "id": "route:us-wy:lmft",
+  "kind": "original",
+  "name": "Licensed Marriage and Family Therapist (LMFT)",
+  "place": "place:us-wy",
+  "role": "role:world:marriage-family-therapist",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lmft-rule"
+   },
+   {
+    "source": "source:us-wy:wy-renewal-form"
+   },
+   {
+    "source": "source:us-wy:wy-lpc-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:mft-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wy:lmft-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:amftrb"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wy:lpc",
+  "fees": [
+   "fee:us-wy:lpc-application",
+   "fee:us-wy:lpc-renewal"
+  ],
+  "id": "route:us-wy:lpc",
+  "kind": "original",
+  "name": "Licensed Professional Counselor (LPC)",
+  "place": "place:us-wy",
+  "role": "role:world:mental-health-counselor",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-lpc-rule"
+   },
+   {
+    "source": "source:us-wy:wy-lpc-exam"
+   },
+   {
+    "source": "source:us-wy:wy-lpc-app"
+   },
+   {
+    "source": "source:us-wy:wy-renewal-form"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:counseling-masters"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wy:lpc-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:nce"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wy:pa",
+  "fees": [
+   "fee:us-wy:pa-application",
+   "fee:us-wy:pa-renewal"
+  ],
+  "id": "route:us-wy:pa",
+  "kind": "original",
+  "name": "Physician Assistant license",
+  "place": "place:us-wy",
+  "role": "role:world:physician-assistant-psychiatry",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-pa-fees"
+   },
+   {
+    "source": "source:us-wy:wy-pa-app"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pa-program"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:pance"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wy:pharmacist",
+  "fees": [
+   "fee:us-wy:pharm-initial",
+   "fee:us-wy:pharm-renewal"
+  ],
+  "id": "route:us-wy:pharmacist",
+  "kind": "original",
+  "name": "Pharmacist license",
+  "place": "place:us-wy",
+  "role": "role:world:pharmacist",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-pharm-fees"
+   },
+   {
+    "source": "source:us-wy:wy-pharm-faq"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:pharmacy-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:naplex"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:mpje"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-wy:pharm-intern"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wy:physician",
+  "fees": [
+   "fee:us-wy:md-application",
+   "fee:us-wy:md-renewal"
+  ],
+  "id": "route:us-wy:physician",
+  "kind": "original",
+  "name": "Physician license (MD)",
+  "place": "place:us-wy",
+  "role": "role:world:psychiatrist",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-bom-fees"
+   },
+   {
+    "source": "source:us-wy:wy-33-26-303"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:medical-degree"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us:usmle-1-2"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:usmle-3"
+   },
+   {
+    "order": 4,
+    "requirement": "requirement:us-wy:md-training"
+   }
+  ],
+  "type": "route"
+ },
+ {
+  "checked": "2026-12-04",
+  "credential": "credential:us-wy:psychologist",
+  "fees": [
+   "fee:us-wy:psy-application",
+   "fee:us-wy:psy-initial",
+   "fee:us-wy:psy-renewal"
+  ],
+  "id": "route:us-wy:psychologist",
+  "kind": "original",
+  "name": "Licensed Psychologist",
+  "place": "place:us-wy",
+  "role": "role:world:psychologist",
+  "sources": [
+   {
+    "source": "source:us-wy:wy-psy-fees"
+   },
+   {
+    "source": "source:us-wy:wy-psy-exp"
+   },
+   {
+    "source": "source:us-wy:wy-psy-exam"
+   }
+  ],
+  "steps": [
+   {
+    "order": 1,
+    "requirement": "requirement:world:psychology-doctorate"
+   },
+   {
+    "order": 2,
+    "requirement": "requirement:us-wy:psy-hours"
+   },
+   {
+    "order": 3,
+    "requirement": "requirement:us:eppp"
+   }
+  ],
+  "type": "route"
+ }
+]

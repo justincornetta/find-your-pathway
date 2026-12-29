@@ -1,0 +1,72 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-nb:cpnb-oral",
+  "kind": "exam",
+  "name": "Pass the CPNB oral exam or interview",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cpnb-fees"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-nb:lct-practicum",
+  "kind": "practicum",
+  "name": "Practicum with 150 direct and 150 indirect client hours",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cctnb-apply"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-nb:lct-supervision",
+  "kind": "supervised_hours",
+  "name": "Supervised practice as an LCT-Candidate with a college-approved supervisor",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cctnb-apply"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-nb:nbcp-exam",
+  "kind": "exam",
+  "name": "Pass the NBCP jurisprudence exam",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-nbcp-fees"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:ca-nb:np-program",
+  "kind": "exam",
+  "name": "Complete an approved nurse practitioner program and pass the national NP exam",
+  "place": "place:ca-nb",
+  "sources": [
+   {
+    "source": "source:ca-nb:nb-cnnb-fees"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ }
+]

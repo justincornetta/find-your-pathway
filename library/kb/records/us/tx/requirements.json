@@ -1,0 +1,190 @@
+[
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tx:lcdc-exam",
+  "kind": "exam",
+  "name": "Pass the Alcohol and Drug Counselor exam through the Texas Certification Board",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-lcdc-app"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tx:lcdc-hours",
+  "kind": "supervised_hours",
+  "name": "4,000 hours of supervised work experience as a registered counselor intern",
+  "place": "place:us-tx",
+  "quantity": {
+   "unit": "hours",
+   "value": 4000
+  },
+  "sources": [
+   {
+    "source": "source:us-tx:tx-lcdc-intern"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tx:lcsw-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of post-graduate supervised experience within 24 to 48 consecutive months",
+  "place": "place:us-tx",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "months",
+    "value": 24
+   },
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-tx:tx-lcsw-req"
+   }
+  ],
+  "summary": "In no more than three placements.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tx:lmft-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised practice over at least 24 months, 1,500 direct (500 with couples or families)",
+  "place": "place:us-tx",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "months",
+    "value": 24
+   },
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-tx:tx-mft-faq"
+   },
+   {
+    "source": "source:us-tx:tx-bhec-supervision"
+   }
+  ],
+  "summary": "With 200 hours of supervision, at least 100 individual.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tx:lpc-hours",
+  "kind": "supervised_hours",
+  "name": "3,000 hours of supervised experience over at least 18 months, 1,500 of them direct counseling",
+  "place": "place:us-tx",
+  "quantity": {
+   "minimumSpan": {
+    "unit": "months",
+    "value": 18
+   },
+   "unit": "hours",
+   "value": 3000
+  },
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bhec-supervision"
+   }
+  ],
+  "summary": "As an LPC Associate under a board-approved supervisor.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tx:lpc-juris",
+  "kind": "exam",
+  "name": "Pass the Texas jurisprudence exam",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-bhec-fees"
+   }
+  ],
+  "summary": "$39, within six months of applying.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tx:peer-hours",
+  "kind": "supervised_hours",
+  "name": "250 hours of supervised work experience during a six-month initial certification",
+  "place": "place:us-tx",
+  "quantity": {
+   "unit": "hours",
+   "value": 250
+  },
+  "sources": [
+   {
+    "source": "source:us-tx:tx-peer-tac"
+   },
+   {
+    "source": "source:us-tx:tx-rsps-app"
+   }
+  ],
+  "summary": "Then a two-year certification is issued.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tx:peer-training",
+  "kind": "training_program",
+  "name": "Complete core peer training and the mental health or recovery coach supplemental training (at least 46 hours)",
+  "place": "place:us-tx",
+  "quantity": {
+   "unit": "hours",
+   "value": 46
+  },
+  "sources": [
+   {
+    "source": "source:us-tx:tx-peer-hhsc"
+   },
+   {
+    "source": "source:us-tx:tx-rsps-app"
+   }
+  ],
+  "summary": "From a certified training entity.",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tx:psy-hours",
+  "kind": "supervised_hours",
+  "name": "3,500 supervised hours: 1,750 in a doctoral internship and 1,750 after the doctorate",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-psy-how"
+   }
+  ],
+  "summary": "",
+  "type": "requirement"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "requirement:us-tx:psy-juris",
+  "kind": "exam",
+  "name": "Pass the Texas jurisprudence exam",
+  "place": "place:us-tx",
+  "sources": [
+   {
+    "source": "source:us-tx:tx-psy-how"
+   },
+   {
+    "source": "source:us-tx:tx-bhec-fees"
+   }
+  ],
+  "summary": "$39.",
+  "type": "requirement"
+ }
+]

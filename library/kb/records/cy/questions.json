@@ -1,0 +1,155 @@
+[
+ {
+  "about": [
+   "issuer:cy:psych-council"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cy:addiction-credential",
+  "name": "Is tin Cyprus a credential for addiction counsellors in Cyprus?",
+  "notes": "None found.",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cy:psych-council"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cy:counselor-credential",
+  "name": "Is tin Cyprus a licence for counsellors in Cyprus?",
+  "notes": "Counselling psychology is a psychologist specialty; no separate counsellor licence.",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cy:psych-council"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cy:mft-credential",
+  "name": "Is tin Cyprus a licence for family therapists in Cyprus?",
+  "notes": "None found.",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cy:psych-council"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cy:np-credential",
+  "name": "Is tin Cyprus a nurse practitioner licence in Cyprus?",
+  "notes": "None found.",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cy:psych-council"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cy:pa-credential",
+  "name": "Are tin Cyprus physician assistants in Cyprus?",
+  "notes": "None found.",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cy:psych-council"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cy:peer-credential",
+  "name": "Is tin Cyprus a credential for peer workers in Cyprus?",
+  "notes": "None found.",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cy:psych-council"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cy:pharmacist-credential",
+  "name": "What does pharmacist registration cost in Cyprus?",
+  "notes": "Not checked.",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cy:psych-council"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cy:physician-credential",
+  "name": "What does physician registration cost in Cyprus?",
+  "notes": "Not checked.",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "issuer:cy:psych-council"
+  ],
+  "checked": "2026-12-07",
+  "id": "question:cy:social-work-credential",
+  "name": "Is tin Cyprus a licence for social workers in Cyprus?",
+  "notes": "Not checked.",
+  "place": "place:cy",
+  "sources": [
+   {
+    "source": "source:cy:magic-mushrooms-eu"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

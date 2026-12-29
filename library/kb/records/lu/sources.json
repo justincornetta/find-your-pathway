@@ -1,0 +1,91 @@
+[
+ {
+  "id": "source:lu:euda-penalties",
+  "kind": "dataset",
+  "name": "EUDA: Penalties for drug law offences at a glance (possession for personal use; updated Sept 4, 2024)",
+  "notes": "Data submitted by national legal correspondents; amounts may predate later amendments.",
+  "place": "place:lu",
+  "publisher": "European Union Drugs Agency",
+  "retrieved": "2026-12-07",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://www.euda.europa.eu/publications/topic-overviews/content/drug-law-penalties-at-a-glance_en"
+ },
+ {
+  "id": "source:lu:guichet-aidefi",
+  "kind": "agency_page",
+  "name": "Aide financière de l'État pour études supérieures (AideFi)",
+  "place": "place:lu",
+  "publisher": "Guichet.lu, Government of Luxembourg",
+  "retrieved": "2026-12-28",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://guichet.public.lu/fr/citoyens/famille-education/etudes-superieures/aides-logement/aide-financiere.html"
+ },
+ {
+  "id": "source:lu:guichet-psychotherapist",
+  "kind": "fee_schedule",
+  "name": "Guichet.lu: psychotherapists (licence fee 75 euros)",
+  "place": "place:lu",
+  "publisher": "Guichet.lu",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://guichet.public.lu/en/entreprises/creation-developpement/profession/autres-professions-liberales/psychotherapeutes.html"
+ },
+ {
+  "id": "source:lu:loi-2015",
+  "kind": "statute",
+  "name": "Amended law of July 14, 2015 creating the profession of psychotherapist",
+  "place": "place:lu",
+  "publisher": "Legilux",
+  "retrieved": "2026-12-07",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://legilux.public.lu/eli/etat/leg/loi/2015/07/14/n1/consolide/20180910"
+ },
+ {
+  "id": "source:lu:magic-mushrooms-eu",
+  "kind": "agency_page",
+  "name": "Magic mushroom laws per country, with sources (checked Oct 14, 2026)",
+  "place": "place:lu",
+  "publisher": "magic-mushrooms.eu",
+  "retrieved": "2026-12-07",
+  "tier": "secondary",
+  "type": "source",
+  "url": "https://magic-mushrooms.eu/countries"
+ },
+ {
+  "id": "source:lu:regprof-lawyer",
+  "kind": "dataset",
+  "name": "Regulated profession in Luxembourg: Avocat",
+  "place": "place:lu",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656223"
+ },
+ {
+  "id": "source:lu:regprof-nurse",
+  "kind": "dataset",
+  "name": "Regulated profession in Luxembourg: Infirmier (nurse responsible for general care)",
+  "place": "place:lu",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/655585"
+ },
+ {
+  "id": "source:lu:regprof-ot",
+  "kind": "dataset",
+  "name": "Regulated profession in Luxembourg: Ergothérapeute (occupational therapist)",
+  "place": "place:lu",
+  "publisher": "European Commission, Regulated Professions Database",
+  "retrieved": "2026-12-22",
+  "tier": "official_aggregator",
+  "type": "source",
+  "url": "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry/regprof/656226"
+ }
+]

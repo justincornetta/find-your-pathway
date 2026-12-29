@@ -1,0 +1,41 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "organization:nl:open-foundation",
+  "kind": "training_program",
+  "name": "OPEN Foundation",
+  "offers": [
+   "projecttype:world:own-practice-supervision"
+  ],
+  "place": "place:nl",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-assisted-therapist",
+   "role:world:psychologist",
+   "role:world:psychiatrist",
+   "role:world:facilitator-trainer",
+   "role:world:psychedelic-researcher"
+  ],
+  "role": "Europe's longest-running nonprofit for psychedelic science and therapy (since 2007); OPEN Academy trains mental health practitioners in psychedelic therapy.",
+  "serves": [
+   "place:eu"
+  ],
+  "sources": [
+   {
+    "source": "source:nl:open-foundation-home"
+   }
+  ],
+  "type": "organization",
+  "url": "https://open-foundation.org/"
+ },
+ {
+  "id": "source:nl:open-foundation-home",
+  "kind": "agency_page",
+  "name": "OPEN Foundation: home page",
+  "place": "place:nl",
+  "retrieved": "2026-12-17",
+  "tier": "primary",
+  "type": "source",
+  "url": "https://open-foundation.org/"
+ }
+]

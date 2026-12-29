@@ -1,0 +1,20 @@
+[
+ {
+  "about": [
+   "rule:ca-on:psychotherapy-controlled-act",
+   "credential:ca-on:rp"
+  ],
+  "checked": "2026-12-04",
+  "id": "question:ca-on:mft-credential",
+  "name": "How do marriage and family therapists practise in Ontario, which has no MFT licence?",
+  "notes": "Family therapists who perform psychotherapy must belong to one of the six colleges, usually CRPO or OCSWSSW; the RMFT title from the Ontario Association for Marriage and Family Therapy is voluntary.",
+  "place": "place:ca-on",
+  "sources": [
+   {
+    "source": "source:ca-on:on-rhpa"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

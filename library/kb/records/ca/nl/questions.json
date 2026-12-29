@@ -1,0 +1,80 @@
+[
+ {
+  "about": [
+   "credential:ca-nl:np"
+  ],
+  "askOf": "issuer:ca-nl:nlcn",
+  "checked": "2026-12-09",
+  "id": "question:ca-nl:np-fees",
+  "name": "What does the Nurse practitioner licence cost to apply for and renew?",
+  "notes": "Searched the college, the Nurses Act and the 2026 regulations; licence fees are set by college bylaw and were not found online.",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-nurses-act"
+   },
+   {
+    "source": "source:ca-nl:nl-nurses-regs"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-nl:pharmacist"
+  ],
+  "askOf": "issuer:ca-nl:cpnl",
+  "checked": "2026-12-09",
+  "id": "question:ca-nl:pharmacist-fees",
+  "name": "What does the Pharmacist registration and licence cost to apply for and renew?",
+  "notes": "Searched the college and the 2024 regulations; fees are set by bylaw and were not found online.",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-pharmacy-regs"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-nl:psychologist"
+  ],
+  "askOf": "issuer:ca-nl:nlpb",
+  "checked": "2026-12-09",
+  "id": "question:ca-nl:psychologist-fees",
+  "name": "What does the Registered Psychologist cost to apply for and renew?",
+  "notes": "Searched the board's pages and the Act; fees are set by the board and were not found online.",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-psychologists-act"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ },
+ {
+  "about": [
+   "credential:ca-nl:rsw"
+  ],
+  "askOf": "issuer:ca-nl:nlcsw",
+  "checked": "2026-12-09",
+  "id": "question:ca-nl:rsw-fees",
+  "name": "What does the Registered Social Worker (RSW) cost to apply for and renew?",
+  "notes": "Searched NLCSW pages and government notices; the college's fee schedule was not found online.",
+  "place": "place:ca-nl",
+  "sources": [
+   {
+    "source": "source:ca-nl:nl-frpa-regulators"
+   },
+   {
+    "source": "source:ca-nl:nl-sw-amendments"
+   }
+  ],
+  "status": "open",
+  "type": "question"
+ }
+]

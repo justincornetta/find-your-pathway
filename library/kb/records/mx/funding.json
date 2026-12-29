@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-28",
+  "covers": "A grant paid by bimester (every two months), up to five bimesters a year, to keep low-income students enrolled until they finish.",
+  "eligibility": "Low-income students up to 29 years old in a bachelor's, advanced technical or associate programme at a priority or eligible public institution. Register online in the call window.",
+  "id": "funding:mx:jovenes-escribiendo-el-futuro",
+  "kind": "grant",
+  "levels": [
+   "associate",
+   "bachelors"
+  ],
+  "name": "Beca Jóvenes Escribiendo el Futuro (higher education grant)",
+  "place": "place:mx",
+  "provider": "Coordinación Nacional de Becas para el Bienestar Benito Juárez",
+  "sources": [
+   {
+    "source": "source:mx:becas-benito-juarez"
+   },
+   {
+    "source": "source:mx:dof-ro-jef-2026"
+   },
+   {
+    "source": "source:mx:dof-ro-jef-2026-mod"
+   }
+  ],
+  "type": "funding",
+  "url": "https://www.gob.mx/becasbenitojuarez"
+ }
+]

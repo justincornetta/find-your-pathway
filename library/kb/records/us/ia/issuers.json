@@ -1,0 +1,140 @@
+[
+ {
+  "checked": "2026-12-22",
+  "id": "issuer:us-ia:bar-admissions",
+  "kind": "board",
+  "name": "Iowa bar admissions authority (board of law examiners under the highest court)",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us:ncbe-chart-7"
+   }
+  ],
+  "type": "issuer"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ia:bbs",
+  "kind": "board",
+  "name": "Iowa Board of Behavioral Science",
+  "notes": "Licenses mental health counselors and marital and family therapists within the Department of Inspections, Appeals, and Licensing (DIAL).",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-891-7"
+   },
+   {
+    "source": "source:us-ia:ia-5-3"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dial.iowa.gov/licenses/medical/mental-health"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ia:ibc",
+  "kind": "certifying_body",
+  "name": "Iowa Board of Certification (IBC)",
+  "notes": "Private nonprofit IC&RC member board for addiction counselors and peer recovery specialists.",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-ibc-cadc"
+   },
+   {
+    "source": "source:us-ia:ia-ibc-prs-handbook"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://iowabc.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ia:medicine-board",
+  "kind": "board",
+  "name": "Iowa Board of Medicine",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-653-8"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dial.iowa.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ia:nursing-board",
+  "kind": "board",
+  "name": "Iowa Board of Nursing",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-bon-fees"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dial.iowa.gov/licenses/medical/nursing-professional-midwifery"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ia:pa-board",
+  "kind": "board",
+  "name": "Iowa Board of Physician Associates",
+  "notes": "Iowa renamed physician assistants physician associates in 2025.",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-507-14"
+   },
+   {
+    "source": "source:us-ia:ia-780-4"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dial.iowa.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ia:pharmacy-board",
+  "kind": "board",
+  "name": "Iowa Board of Pharmacy",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-551-4"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dial.iowa.gov/licenses/health-professions/pharmacy"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ia:psychology-board",
+  "kind": "board",
+  "name": "Iowa Board of Psychology",
+  "notes": "Also issues prescription certificates to psychologists trained in psychopharmacology.",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-885-2025"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dial.iowa.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "id": "issuer:us-ia:sw-board",
+  "kind": "board",
+  "name": "Iowa Board of Social Work",
+  "place": "place:us-ia",
+  "sources": [
+   {
+    "source": "source:us-ia:ia-dial-sw"
+   }
+  ],
+  "type": "issuer",
+  "url": "https://dial.iowa.gov/licenses/other-professional-licensure/social-work"
+ }
+]

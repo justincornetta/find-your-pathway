@@ -1,0 +1,32 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:ch:basel-substance-assisted-therapy",
+  "kind": "research",
+  "name": "University of Basel substance-assisted therapy research (with University Hospital Basel)",
+  "notes": "Has PhD students, postdocs and study therapists.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:ch",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:trial-session-therapist",
+   "role:world:psychiatrist",
+   "role:world:clinical-pharmacologist",
+   "role:world:psychologist"
+  ],
+  "role": "A leading LSD research group: trials of LSD for depression, anxiety and alcohol use disorder, a DMT depression trial, and a study of personal experience in therapist training.",
+  "sources": [
+   {
+    "source": "source:ch:unibas-kfs-about"
+   },
+   {
+    "source": "source:ch:unibas-kfs-projects"
+   }
+  ],
+  "type": "organization",
+  "url": "https://kfs.medizin.unibas.ch/en/about-us/"
+ }
+]

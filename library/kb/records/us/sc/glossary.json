@@ -1,0 +1,111 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "South Carolina's behavioral health agency, formed in 2024.",
+  "id": "term:us-sc:bhdd",
+  "name": "BHDD",
+  "place": "place:us-sc",
+  "refs": [
+   "credential:us-sc:cpss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-sc:sc-cpss-training"
+   }
+  ],
+  "stands": "Department of Behavioral Health and Developmental Disabilities",
+  "type": "term",
+  "url": "https://bhdd.sc.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Reviews South Carolina counselor and MFT applications for the board.",
+  "id": "term:us-sc:cce",
+  "name": "CCE",
+  "place": "place:us-sc",
+  "refs": [
+   "credential:us-sc:lpc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "stands": "Center for Credentialing and Education",
+  "type": "term",
+  "url": "https://cce-global.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "South Carolina's peer support certification.",
+  "id": "term:us-sc:cpss",
+  "name": "CPSS",
+  "place": "place:us-sc",
+  "refs": [
+   "credential:us-sc:cpss"
+  ],
+  "sources": [
+   {
+    "source": "source:us-sc:sc-cpss-training"
+   }
+  ],
+  "stands": "Certified Peer Support Specialist",
+  "type": "term",
+  "url": "https://bhdd.sc.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "South Carolina's master's-level addiction counselor license.",
+  "id": "term:us-sc:lac",
+  "name": "LAC",
+  "place": "place:us-sc",
+  "refs": [
+   "credential:us-sc:lac"
+  ],
+  "sources": [
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "stands": "Licensed Addiction Counselor",
+  "type": "term",
+  "url": "https://llr.sc.gov/cou"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "South Carolina's independent clinical social work license.",
+  "id": "term:us-sc:lisw-cp",
+  "name": "LISW-CP",
+  "place": "place:us-sc",
+  "refs": [
+   "credential:us-sc:lisw-cp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-sc:sc-sw-fees"
+   }
+  ],
+  "stands": "Licensed Independent Social Worker, Clinical Practice",
+  "type": "term",
+  "url": "https://llr.sc.gov/sw"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "South Carolina's professional licensing agency.",
+  "id": "term:us-sc:llr",
+  "name": "LLR",
+  "place": "place:us-sc",
+  "refs": [
+   "credential:us-sc:lpc",
+   "credential:us-sc:lisw-cp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-sc:sc-fees-ch10"
+   }
+  ],
+  "stands": "Department of Labor, Licensing and Regulation",
+  "type": "term",
+  "url": "https://llr.sc.gov"
+ }
+]

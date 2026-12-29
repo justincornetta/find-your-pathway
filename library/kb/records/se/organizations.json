@@ -1,0 +1,28 @@
+[
+ {
+  "checked": "2026-12-07",
+  "id": "organization:se:karolinska-psychedelics",
+  "kind": "research",
+  "name": "Karolinska Institutet psychedelic research (Centre for Psychiatry Research)",
+  "notes": "PhD students work on the clinical trials; the centre hosts public webinars.",
+  "offers": [
+   "projecttype:world:research-team-project"
+  ],
+  "place": "place:se",
+  "psychedelic": true,
+  "relatedTo": [
+   "role:world:psychedelic-researcher",
+   "role:world:psychiatrist",
+   "role:world:psychedelic-neuroscientist",
+   "role:world:clinical-research-coordinator"
+  ],
+  "role": "Ran Sweden's first randomized psilocybin trial for depression (PSIPET) and studies psychedelic mechanisms in animal models; co-leads the European psychedelic research network.",
+  "sources": [
+   {
+    "source": "source:se:ki-psychedelics-2024"
+   }
+  ],
+  "type": "organization",
+  "url": "https://news.ki.se/a-european-perspective-on-psychedelics-research-from-pharmacology-to-clinical-effects"
+ }
+]

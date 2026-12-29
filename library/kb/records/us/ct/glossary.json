@@ -1,0 +1,254 @@
+[
+ {
+  "checked": "2026-12-04",
+  "definition": "Accredits U.S. medical residency and fellowship programs.",
+  "id": "term:us-ct:acgme",
+  "name": "ACGME",
+  "place": "place:us-ct",
+  "refs": [
+   "credential:us-ct:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ct:dph-physician"
+   }
+  ],
+  "stands": "Accreditation Council for Graduate Medical Education",
+  "type": "term",
+  "url": "https://www.acgme.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Accredited osteopathic residencies before the single ACGME system.",
+  "id": "term:us-ct:aoa",
+  "name": "AOA",
+  "place": "place:us-ct",
+  "refs": [
+   "credential:us-ct:physician"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ct:dph-physician"
+   }
+  ],
+  "stands": "American Osteopathic Association",
+  "type": "term",
+  "url": "https://osteopathic.org"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Connecticut's non-degree addiction counselor certification.",
+  "id": "term:us-ct:cadc",
+  "name": "CADC",
+  "place": "place:us-ct",
+  "refs": [
+   "credential:us-ct:ladc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ct:dph-ladc"
+   }
+  ],
+  "stands": "Certified Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://portal.ct.gov/dph/practitioner-licensing--investigations"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Connecticut's peer support credential, launched in 2026.",
+  "id": "term:us-ct:cpsrp",
+  "name": "CPSRP",
+  "place": "place:us-ct",
+  "refs": [
+   "credential:us-ct:cpsrp"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ct:dmhas-cpsrp"
+   }
+  ],
+  "stands": "Certified Peer Support and Recovery Professional",
+  "type": "term",
+  "url": "https://portal.ct.gov/dmhas"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Houses Connecticut's Commission of Pharmacy.",
+  "id": "term:us-ct:dcp",
+  "name": "DCP",
+  "place": "place:us-ct",
+  "refs": [
+   "issuer:us-ct:dcp-pharmacy"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ct:dcp-pharmacist"
+   }
+  ],
+  "stands": "Department of Consumer Protection",
+  "type": "term",
+  "url": "https://portal.ct.gov/dcp"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Connecticut's behavioral health agency; runs the psychedelic therapy pilot and peer credential.",
+  "id": "term:us-ct:dmhas",
+  "name": "DMHAS",
+  "place": "place:us-ct",
+  "refs": [
+   "issuer:us-ct:dmhas"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ct:dmhas-cpsrp"
+   }
+  ],
+  "stands": "Department of Mental Health and Addiction Services",
+  "type": "term",
+  "url": "https://portal.ct.gov/dmhas"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Licenses most Connecticut health professions directly.",
+  "id": "term:us-ct:dph",
+  "name": "DPH",
+  "place": "place:us-ct",
+  "refs": [
+   "issuer:us-ct:dph"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ct:dph-lpc"
+   }
+  ],
+  "stands": "Connecticut Department of Public Health",
+  "type": "term",
+  "url": "https://portal.ct.gov/dph/practitioner-licensing--investigations"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "The founding clinical research lab of the Yale Program for Psychedelic Science.",
+  "id": "term:us-ct:enact",
+  "name": "ENACT",
+  "place": "place:us-ct",
+  "refs": [
+   "organization:us-ct:yale-ypps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ct:yale-ypps"
+   }
+  ],
+  "stands": "ENACT lab",
+  "type": "term",
+  "url": "https://enactresearch.com/"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Connecticut's master's-level addiction counselor license.",
+  "id": "term:us-ct:ladc",
+  "name": "LADC",
+  "place": "place:us-ct",
+  "refs": [
+   "credential:us-ct:ladc"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ct:dph-ladc"
+   }
+  ],
+  "stands": "Licensed Alcohol and Drug Counselor",
+  "type": "term",
+  "url": "https://portal.ct.gov/dph/practitioner-licensing--investigations"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "A mental health condition of intrusive thoughts and repeated behaviors.",
+  "id": "term:us-ct:ocd",
+  "name": "OCD",
+  "place": "place:us-ct",
+  "refs": [
+   "organization:us-ct:yale-ypps"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ct:yale-ypps"
+   }
+  ],
+  "stands": "obsessive-compulsive disorder",
+  "type": "term",
+  "url": "https://medicine.yale.edu"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Connecticut's nonpartisan legislative research office.",
+  "id": "term:us-ct:olr",
+  "name": "OLR",
+  "place": "place:us-ct",
+  "refs": [
+   "rule:us-ct:pat-pilot"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ct:pa-26-108"
+   }
+  ],
+  "stands": "Office of Legislative Research",
+  "type": "term",
+  "url": "https://www.cga.ct.gov/olr"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "How Connecticut numbers enacted laws, for example PA 26-108.",
+  "id": "term:us-ct:pa",
+  "name": "PA",
+  "place": "place:us-ct",
+  "refs": [
+   "rule:us-ct:pat-pilot"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ct:pa-26-108"
+   }
+  ],
+  "stands": "Public Act",
+  "type": "term",
+  "url": "https://www.cga.ct.gov"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Therapy combining a psychedelic drug session with psychotherapy.",
+  "id": "term:us-ct:pat",
+  "name": "PAT",
+  "place": "place:us-ct",
+  "refs": [
+   "rule:us-ct:pat-pilot"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ct:pa-26-108"
+   }
+  ],
+  "stands": "Psychedelic-assisted therapy",
+  "type": "term",
+  "url": "https://portal.ct.gov/dmhas"
+ },
+ {
+  "checked": "2026-12-04",
+  "definition": "Lets psychologists in member states practice telepsychology across state lines.",
+  "id": "term:us-ct:psypact",
+  "name": "PSYPACT",
+  "place": "place:us-ct",
+  "refs": [
+   "credential:us-ct:psychologist"
+  ],
+  "sources": [
+   {
+    "source": "source:us-ct:dph-psych"
+   }
+  ],
+  "stands": "Psychology Interjurisdictional Compact",
+  "type": "term",
+  "url": "https://psypact.org"
+ }
+]
